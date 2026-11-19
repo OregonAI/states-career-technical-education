@@ -3,18 +3,20 @@ that is in one and not the other is a check that passes here and fails there (or
 
 Parity is read from the two files as text, with no knowledge of any one gate: every `run "<name>" <cmd>`
 line of gates.sh must appear as a `- run: <cmd>` step of ci.yml, except the named few that the toolkit's
-reusable workflows run in CI (the template gates, ADR-0014) or CI alone can run."""
+reusable workflows run in CI (the template gates, ADR-0014) or CI alone can run. ci.yml is parsed, not
+searched: a commented-out step or a step in another job is not a step of the `generated` job."""
 import re
 from pathlib import Path
+
+import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 GATES = (ROOT / "scripts" / "gates.sh").read_text()
 CI = (ROOT / ".github" / "workflows" / "ci.yml").read_text()
 
 # Run in CI by the toolkit's reusable workflows (validate-frontmatter, verify-provenance, template-gates),
-# not as steps of ci.yml; and the two that need git or a checkout rather than the venv.
-RUN_BY_REUSABLE_WORKFLOWS = {"placeholders", "llms.txt", "frontmatter", "provenance", "graph current",
-                             "status current"}
+# not as steps of ci.yml. The placeholder grep is NOT one of them: it is a `generated` step here.
+RUN_BY_REUSABLE_WORKFLOWS = {"llms.txt", "frontmatter", "provenance", "graph current", "status current"}
 SEPARATE_WORKFLOW = {"codeowners"}      # .github/workflows/codeowners-validate.yml
 THE_TEST_SUITE = {"unit tests"}         # the unit-tests job, with the system binaries it needs
 
@@ -24,7 +26,7 @@ def gate_commands() -> dict:
     found = {}
     for line in GATES.splitlines():
         m = re.match(r'^run\s+"([^"]+)"\s+(.*?)\s*$', line)
-        if m and not m.group(1).startswith("placeholders"):
+        if m:
             found[m.group(1)] = m.group(2)
     return found
 
@@ -35,11 +37,41 @@ def test_gates_sh_defines_the_gates_this_test_knows_how_to_place():
                      "frontmatter", "provenance", "graph current", "status current", "codeowners"}
 
 
-def test_every_other_gate_is_a_step_of_the_generated_job_in_ci_with_the_same_command():
-    for name, cmd in gate_commands().items():
-        if name in RUN_BY_REUSABLE_WORKFLOWS | SEPARATE_WORKFLOW | THE_TEST_SUITE:
-            continue
-        assert f"- run: {cmd}" in CI, f"gate {name!r} ({cmd}) is not a step of ci.yml"
+def generated_runs(ci_text: str) -> list:
+    """The `run` command of every step of the `generated` job, parsed from the workflow YAML."""
+    steps = yaml.safe_load(ci_text)["jobs"]["generated"]["steps"]
+    return [" ".join(st["run"].split()) for st in steps if "run" in st]
+
+
+# Steps of the `generated` job that install what the gates need; every other `run` there is a gate.
+SETUP = ("pip install", "sudo apt-get", "curl -sSL", "pandoc --version")
+
+
+def parity_problems(gates: dict, ci_text: str) -> list:
+    runs = generated_runs(ci_text)
+    expected = {" ".join(cmd.split()): name for name, cmd in gates.items()
+                if name not in RUN_BY_REUSABLE_WORKFLOWS | SEPARATE_WORKFLOW | THE_TEST_SUITE}
+    problems = [f"gate {name!r} ({cmd}) is not a step of the generated job in ci.yml"
+                for cmd, name in expected.items() if cmd not in runs]
+    problems += [f"ci.yml generated step {r!r} is not a gate in gates.sh"
+                 for r in runs if r not in expected and not r.startswith(SETUP)]
+    return problems
+
+
+def test_every_other_gate_is_a_step_of_the_generated_job_in_ci_with_the_same_command_and_no_other_gate_is():
+    assert parity_problems(gate_commands(), CI) == []
+
+
+def test_the_parity_check_can_fail_a_commented_out_step_a_misplaced_step_and_an_extra_step():
+    cmd = "python3 src/check_seed_list.py --check"
+    commented = CI.replace(f"      - run: {cmd}", f"      # - run: {cmd}")
+    assert commented != CI and parity_problems(gate_commands(), commented)
+    assert not any("check_seed_list" in p for p in parity_problems(gate_commands(), CI))
+    moved = CI.replace(f"      - run: {cmd}\n", "")
+    moved = moved.replace("      - run: python3 -m pytest tests/ -q", f"      - run: {cmd}\n      - run: python3 -m pytest tests/ -q")
+    assert any("check_seed_list" in p for p in parity_problems(gate_commands(), moved))
+    extra = CI.replace(f"      - run: {cmd}", f"      - run: {cmd}\n      - run: python3 src/new_check.py --check")
+    assert any("new_check" in p for p in parity_problems(gate_commands(), extra))
 
 
 def test_the_gates_run_by_the_reusable_workflows_really_are_called_in_ci():

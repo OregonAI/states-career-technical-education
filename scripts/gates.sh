@@ -12,7 +12,7 @@ export PATH="$PWD/.venv/bin:$PATH"
 fail=0
 run() { echo "== $1"; shift; "$@" || { echo "FAILED: $*"; fail=1; }; }
 
-run "placeholders"   bash -c '! grep -rnoE "\{\{[A-Z_]+\}\}" . --exclude-dir=.git --exclude-dir=.venv --exclude-dir=docs --exclude=corpus.yml --exclude=gates.sh'
+run "placeholders"   bash -c '! grep -rnoE "\{\{[A-Z_]+\}\}" . --exclude-dir=.git --exclude-dir=.venv --exclude-dir=docs --exclude=gates.sh'
 run "llms.txt"       bash -c '! grep -q "One annotated link per" llms.txt'
 run "llms.txt current"   python3 src/build_llms.py --check
 run "changelog current"  python3 src/build_changelog.py --check
