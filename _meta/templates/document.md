@@ -1,7 +1,7 @@
 ---
 schema_version: 1
-corpus: "states-government-it"
-jurisdiction: ""          # the state, from _meta/domain.yml `states` -- never the corpus default
+corpus: "states-career-technical-education"
+jurisdiction: ""          # the state, the name of its file in _meta/sources/ -- never the corpus default
 id: 
 title: ""
 doc_type: 
@@ -79,7 +79,7 @@ the toolkit resolves those against a sibling declared in `corpus.yml`
      verification time.
 
      Do not compute this by hand. Record the snapshot through the toolkit and take
-     the hash it returns (src/ingest_example.py does exactly this):
+     the hash it returns (src/ingest.py does exactly this):
 
        from corpus_toolkit.sources.snapshots import record_snapshot
        snap = record_snapshot(config, doc_id, raw_bytes, source_format, text)

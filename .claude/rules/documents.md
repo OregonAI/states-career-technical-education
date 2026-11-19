@@ -11,7 +11,7 @@ paths:
 # Documents
 
 One instrument per file at `<type>/<state>/<id>.md`, written by the ingester from an approved seed entry
-(`_meta/sources/<state>.yml`). Start from `_meta/templates/document.md` (the template's, added with the first document).
+(`_meta/sources/<state>.yml`). Start from `_meta/templates/document.md` (its `corpus:` is this corpus's id).
 
 - **`## Full text` is verbatim** from the committed snapshot, complete, in source order. The provenance gate
   diffs it. Your own words go only in `## At a glance`, `## Curator notes` and `## Cross-references`.
