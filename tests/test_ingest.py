@@ -1,6 +1,7 @@
 """Seam: src.ingest, the flow every state shares (the network is faked with httpx.MockTransport). Fixtures
 in tests/fixtures/shared/ are real bytes. State-specific text and identity tests are in tests/<state>/.
 HTML needs a state's cleanup, so these tests add a throwaway state module found by name, as a real one is."""
+import re
 import subprocess
 import sys
 import textwrap
@@ -305,7 +306,7 @@ def test_orphans_ignores_watch_only_entries_with_no_document(tmp_path):
     assert ing.orphans([*ALL, watch], cfg) == []
 
 
-def test_check_cli_runs_offline_and_passes_on_this_repo_with_zero_documents():
+def test_check_cli_runs_offline_and_passes_on_this_repo_whatever_it_holds():
     r = subprocess.run([sys.executable, "-m", "src.ingest", "--check"], cwd=ROOT, capture_output=True, text=True)
     assert r.returncode == 0, r.stdout + r.stderr
-    assert "0 documents" in r.stdout
+    assert re.search(r"ingest current: \d+ documents re-derived", r.stdout), r.stdout

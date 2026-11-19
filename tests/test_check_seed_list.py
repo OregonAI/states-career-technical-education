@@ -62,11 +62,13 @@ def test_a_state_file_with_no_entries_fails(tmp_path):
     assert any("oregon.yml" in m and "no entries" in m for m in seed_errs(tmp_path)[1])
 
 
-def test_the_repos_own_seed_directory_passes_today():
+def test_the_repos_own_seed_directory_passes_whatever_states_it_holds():
+    # The count is not pinned: the first state's PR adds a seed file and must not have to edit this test.
     r = subprocess.run([sys.executable, "-m", "src.check_seed_list", "--check"],
                        cwd=ROOT, capture_output=True, text=True)
     assert r.returncode == 0, r.stdout
-    assert "seed list ok: 0 entries" in r.stdout
+    n = sum(len(yaml.safe_load(f.read_text())["sources"]) for f in (ROOT / "_meta" / "sources").glob("*.yml"))
+    assert f"seed list ok: {n} entries" in r.stdout
 
 
 # ---- one entry ----
