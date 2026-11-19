@@ -13,7 +13,8 @@ ROOT = Path(__file__).resolve().parent.parent
 
 DOMAIN = {
     "instrument_types": {"statute": "x", "rule": "y", "perkins_plan": "z"},
-    "tags": {"governance": "x", "funding": "y", "level-secondary": "a", "level-postsecondary": "b"},
+    "tags": {"governance": "x", "funding": "y", "level-secondary": "a", "level-postsecondary": "b",
+             "level-adult": "c", "level-middle-grades": "d"},
 }
 LEFT = [{"text": "Nothing else found on the official page."}]
 
@@ -88,7 +89,8 @@ def test_missing_or_empty_required_field_is_named():
 
 def test_doc_type_outside_domain_fails_and_the_new_type_is_allowed():
     assert any("doc_type" in m for m in errs(entry(doc_type="agreement")))
-    assert errs(entry(doc_type="perkins_plan")) == []
+    all_levels = ["governance", "level-secondary", "level-postsecondary", "level-adult", "level-middle-grades"]
+    assert errs(entry(doc_type="perkins_plan", tags=all_levels)) == []
 
 
 def test_unknown_tag_fails():
@@ -98,6 +100,19 @@ def test_unknown_tag_fails():
 def test_a_document_must_carry_a_level_tag_but_a_watched_index_page_need_not():
     assert any("level" in m for m in errs(entry(tags=["governance"])))
     assert errs(entry(tags=["governance"], watch_only=True)) == []
+
+
+LEVELS = ["level-secondary", "level-postsecondary", "level-adult", "level-middle-grades"]
+
+
+def test_a_perkins_plan_carries_all_four_level_tags_and_a_watched_plan_page_need_not():
+    plan = dict(doc_type="perkins_plan")
+    for missing in LEVELS:
+        tags = ["governance"] + [lv for lv in LEVELS if lv != missing]
+        assert any(missing in m for m in errs(entry(tags=tags, **plan))), missing
+    assert errs(entry(tags=["governance", *LEVELS], **plan)) == []
+    assert errs(entry(tags=["governance", "level-secondary"], watch_only=True, **plan)) == []
+    assert errs(entry(tags=["governance", "level-secondary"])) == []     # other types: one level is enough
 
 
 def test_a_stub_needs_a_reason_and_still_names_its_level():

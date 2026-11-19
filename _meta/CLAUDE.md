@@ -16,7 +16,7 @@ instrument that state holds or is known to have. `corpus.yml` is toolkit configu
   to fetch.
 - **Each entry carries:** `id`, `url` (the official source), `format` (declared, never inferred),
   `citation`, `title`, `doc_type`, `jurisdiction`, `tags`, `why_relevant`. A document carries at least one
-  `level-*` tag; a perkins_plan carries every level it covers.
+  `level-*` tag; a perkins_plan carries all four (`check_seed_list.py` enforces it).
 - **`doc_type` and `tags` take only the values in `domain.yml`.** Apply the inclusion test there, and the
   CTE term list, before adding an entry. A new CTE term goes into `cte_terms` in the same PR.
 - **Citations and URLs are copied from the source page you fetched.**

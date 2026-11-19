@@ -13,7 +13,7 @@ edits those lines by regex when it records a baseline).
 
 Rules: a key written twice anywhere in the file (e.g. two `sources:` blocks) fails; every entry has the required fields, non-empty; `doc_type` and
 `tags` take only values from domain.yml, and a document (not a watched index page) carries at least one
-`level-*` tag (docs/spec.md, Corpus rules 1); `format` is declared from a known set; ids and
+`level-*` tag (docs/spec.md, Corpus rules 1), a perkins_plan all of them (spec, Levels); `format` is declared from a known set; ids and
 urls are unique; a stub carries `stub_reason`; `stub` and `watch_only` are true booleans
 and never both. A state file with no entries fails.
 """
@@ -108,6 +108,9 @@ def check(manifest: dict, domain: dict) -> list[str]:
                     bad(f"tags: {x!r} not in domain.yml tags")
             if not e.get("watch_only") and not any(isinstance(x, str) and x.startswith("level-") for x in t):
                 bad("tags: a document carries at least one level-* tag")
+            if e.get("doc_type") == "perkins_plan" and not e.get("watch_only"):
+                for lv in sorted(x for x in tags if x.startswith("level-") and x not in t):
+                    bad(f"tags: a perkins_plan carries every level (spec, Levels); {lv} is missing")
         elif t is not None:
             bad("tags must be a list")
         for flag in ("stub", "watch_only"):

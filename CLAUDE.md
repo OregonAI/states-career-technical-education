@@ -8,7 +8,7 @@ A research tool for a policy analyst, not a product.
 - **What and why:** `docs/spec.md` (once its PR is merged; until then the research notes in `docs/research/`).
   Scope, inclusion test, CTE term list and tags: `_meta/domain.yml`.
 - **Work queue:** GitHub issues on `OregonAI/states-career-technical-education`.
-- **Folder rules** load when you work there: `_meta/`, and `.claude/rules/documents.md` for the six
+- **Folder rules** load when you work there: `src/` (coding standards), `_meta/`, and `.claude/rules/documents.md` for the six
   content folders (`statutes/`, `rules/`, `executive-orders/`, `policies/`, `perkins-plans/`, `procedures/`).
 
 ## Workflow
@@ -27,7 +27,7 @@ in `_meta/corpus.yml` (it is `null` while there is no state file; a test fails i
 
 1. **Seed list per state.** Every document enters through a seed list an agent proposes and the owner
    approves. Nothing enters by crawling. An entry names the instrument and citation, its official URL,
-   its instrument type, and its tags, including the level tags (`level-*`).
+   its instrument type, and its tags, including the level tags (`level-*`): at least one, and all four for a Perkins plan.
 2. **Official sources only.** Text comes from the official state or federal host, never a third-party copy.
 3. **Oregon's ORS and OAR are fetched here** from the official sites even though
    executive-regulatory-frameworks (ERF) holds them; each such document records the matching ERF id.
@@ -41,7 +41,9 @@ in `_meta/corpus.yml` (it is `null` while there is no state file; a test fails i
 8. **In force only.** A replaced instrument is removed; git history is the record.
 9. **Access.** Fetches identify themselves honestly (toolkit Fetcher, no browser User-Agent), are
    rate-limited, and never work around a bot challenge. Content signals are honoured: this corpus uses text
-   for reference and retrieval and never trains on it.
+   for reference and retrieval and never trains on it, so `ai-train=no, use=reference` permits it.
+   robots.txt is set aside for the pilot, as in states-government-it.
+   **Florida's frameworks incorporated by rule stay out until counsel answers (#11):** do not seed them.
 10. **Check the bytes.** An HTTP 200 is not proof: the ingester checks that the bytes are the cited
     instrument (title or number printed in the file).
 11. **Perkins plans.** One document per Plan Guide block where the source marks them, else one per
