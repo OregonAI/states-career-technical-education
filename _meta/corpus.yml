@@ -1,0 +1,61 @@
+# Corpus configuration: the single source of truth the toolkit reads.
+corpus:
+  id: "states-career-technical-education"
+  name: "State Career and Technical Education Policy"
+  jurisdiction: "united-states"       # the corpus spans states; each document carries its own (oregon, washington, ...)
+  archetype: "document"
+  # No single official site: the seed lists name every official source, one file per state.
+  authoritative_source: "https://github.com/OregonAI/states-career-technical-education/tree/main/_meta/sources"
+  schema_version: 1
+  contract_version: 1
+
+# Instrument types the toolkit's bundled schema does not know. perkins_plan is declared here and
+# nowhere else (docs/spec.md, Architecture): no toolkit change. `verbatim: true` puts it in the
+# provenance gate's full-text set. `procedure` is the toolkit's own type and is not declared.
+schema:
+  doc_types:
+    - name: perkins_plan
+      verbatim: true
+
+content_roots:                       # one doc_type per root; each root holds one folder per state:
+                                     # statutes/oregon/, statutes/washington/, ...
+  - path: "statutes"
+    doc_type: "statute"
+  - path: "rules"
+    doc_type: "rule"
+  - path: "executive-orders"
+    doc_type: "executive_order"
+  - path: "policies"
+    doc_type: "policy"
+  - path: "perkins-plans"
+    doc_type: "perkins_plan"
+  - path: "procedures"
+    doc_type: "procedure"
+
+plugins:
+  # Vector search over the prebuilt embeddings artifact (corpus_toolkit.semantic.search).
+  # `_meta/embeddings/` is gitignored; platform-deploy bind-mounts it at runtime.
+  semantic_search_module: "corpus_toolkit.semantic.search"
+  extra_schema_checks: []
+
+disclaimer_marker: "NON-AUTHORITATIVE"
+graph_path: "_meta/graph.json"
+# NULL while _meta/sources/ holds no <state>.yml (this scaffold has zero documents): the toolkit refuses an
+# empty manifest directory, which stops corpus-generate-status. The first state's PR sets it to
+# "_meta/sources" in the same commit as its seed file; tests/test_corpus_config.py fails if it does not.
+# Written `null`, not left out: an absent key defaults to _meta/source-manifest.yml and fails the same way.
+source_manifest_path: null
+snapshot_dir: "_meta/snapshots"
+
+provenance:
+  coverage_fail_threshold: 0.70
+  coverage_warn_threshold: 0.90
+
+mcp:
+  server_name: "states-career-technical-education"
+  transports: [stdio, http]
+  # Fields to serve beyond the toolkit's own go HERE, not under plugins: (states-government-it#68).
+  # None yet: every attribute that is filtered or counted is a tag (docs/spec.md, Architecture).
+
+status:
+  reverify_days: 90                  # quarterly re-verification SLA
