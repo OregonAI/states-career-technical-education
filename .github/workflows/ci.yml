@@ -1,5 +1,6 @@
 # Adapted from OregonAI/states-government-it .github/workflows/ci.yml. Differences: no OCR (tesseract, ocrmypdf),
 # no analyst-question check (_meta/eval/ arrives with the test set), the content folders are this corpus's.
+# scheduled.yml (monthly drift, weekly full-corpus validation) and publish-index.yml are copied unchanged from it.
 # tests/test_gates_parity.py keeps the `generated` job equal to scripts/gates.sh.
 name: ci
 on:
