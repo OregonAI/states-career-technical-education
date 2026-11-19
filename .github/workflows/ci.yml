@@ -83,7 +83,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      # No unfilled template placeholder ({{X}}) anywhere outside docs/: none of the reusable workflows runs this.
+      # No unfilled double-brace template placeholder anywhere outside docs/: none of the reusable workflows runs this.
       - run: bash -c '! grep -rnoE "\{\{[A-Z_]+\}\}" . --exclude-dir=.git --exclude-dir=.venv --exclude-dir=docs --exclude=gates.sh'
       # The ingester and every state module (found lazily by src.states.modules()) must at least import against the pinned toolkit: a template that
       # ships a broken starting point ships it to every corpus instantiated from it.

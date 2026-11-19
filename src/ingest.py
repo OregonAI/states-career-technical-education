@@ -23,7 +23,6 @@ and the entry is skipped: the seed entry is then marked a stub by hand, with the
 from __future__ import annotations
 
 import argparse
-import inspect
 import subprocess
 import sys
 import urllib.parse
@@ -246,13 +245,11 @@ def orphans(all_sources, config=CONFIG) -> list[str]:
 
 
 def make_fetcher(config, cls=Fetcher):
-    """The Fetcher, with the toolkit's curl transport (ADR-0018) when the pinned toolkit has it.
-    cdt.ca.gov and gov.ca.gov challenge the Python client and answer system curl, with the same
-    honest User-Agent, with HTTP 200; a corpus on a toolkit without `curl_on_challenge` (v1.36.4)
-    gets the plain Fetcher and a challenged host stays a refusal. Passing the flag to a toolkit
-    that lacks it would be a TypeError, so the signature is read first."""
-    kwargs = {"curl_on_challenge": True} if "curl_on_challenge" in inspect.signature(cls.__init__).parameters else {}
-    return cls(config, **kwargs)
+    """The corpus's one Fetcher: the toolkit's honest User-Agent and per-host rate limit, as shipped.
+    The toolkit's curl transport (`curl_on_challenge`, ADR-0018, awaiting the owner's confirmation) is left
+    off: corpus rule 9 says a bot challenge is never worked around, so a challenged host stays a refusal
+    and its entry becomes a stub. Turning it on is an owner decision."""
+    return cls(config)
 
 
 def run(sources, fetcher, refetch, config=CONFIG):
