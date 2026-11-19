@@ -18,8 +18,9 @@ then owner review. Branch off `main`, one PR per issue, rebase to update (the or
 owner merges.
 
 **One state = one PR of new files:** `_meta/sources/<state>.yml`, `src/states/<state>.py`, `tests/<state>/`,
-`tests/fixtures/<state>/`, the documents and snapshots, `changelog.d/<state>-*.md`. No shared file is
-edited. Then run `scripts/regen.sh` (it rebuilds `_meta/graph.json`, `STATUS.md`, `llms.txt`, `CHANGELOG.md`),
+`tests/fixtures/<state>/`, the documents and snapshots, `changelog.d/<state>-*.md`. A state PR may also add
+terms to the CTE term list in `_meta/domain.yml` when its seed list relies on one; the owner approves
+that in the PR review. No other shared file is edited. Then run `scripts/regen.sh` (it rebuilds `_meta/graph.json`, `STATUS.md`, `llms.txt`, `CHANGELOG.md`),
 and run it again after every rebase. The first state's PR also sets `source_manifest_path: "_meta/sources"`
 in `_meta/corpus.yml` (it is `null` while there is no state file; a test fails if it is not set then).
 

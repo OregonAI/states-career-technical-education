@@ -1,7 +1,7 @@
 """Word files (.docx) read with pandoc, shared by every state's ingester.
 
 COPIED, NOT SHARED. This file is a verbatim copy of `src/ingest_docx.py` in OregonAI/states-government-it
-(local checkout /home/dzinck/states-it-governance, last changed at commit 63fe68a). The toolkit has no Word
+(last changed at commit 63fe68a). The toolkit has no Word
 reader; OregonAI/corpus-toolkit#219 proposes one that both corpora move to after a release, and this copy
 is then deleted. Until then it is kept in two repos: change it there first, and copy the change back here.
 The code below the docstring is unchanged from that commit.

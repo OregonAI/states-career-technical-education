@@ -48,7 +48,7 @@ def test_the_states_found_are_the_module_files_in_the_package_and_nothing_is_reg
 
 def test_a_new_state_file_is_discovered_and_its_hooks_are_used(neverland):
     assert neverland in states.modules(refresh=True)
-    assert ing.to_text(b"neverland act", "html", "statute", neverland) == "NEVERLAND ACT"
+    assert ing.to_text(b"neverland act", "html", "statute", jurisdiction=neverland) == "NEVERLAND ACT"
     src = {"id": "nv-1", "jurisdiction": neverland, "doc_type": "statute", "citation": "NV 1", "title": "t"}
     ing.check_identity(src, "NEVERLAND ACT")
     with pytest.raises(ValueError, match="not the cited instrument"):
@@ -59,13 +59,13 @@ def test_a_new_state_file_is_discovered_and_its_hooks_are_used(neverland):
 def test_an_effective_date_hook_can_decline_and_the_shared_label_reader_answers(neverland):
     assert ing.effective_date("DATED x", "policy", neverland) == "2001-02-03"
     assert ing.effective_date("Effective Date: March 5, 2020\n", "policy", neverland) == "2020-03-05"
-    assert ing.effective_date("DATED x", "statute", neverland) is None     # a statute never has one
+    assert ing.effective_date("DATED x", "statute", jurisdiction=neverland) is None     # a statute never has one
 
 
 def test_a_state_with_no_module_gets_the_shared_checks_and_no_html_cleanup():
     assert "nowhere" not in states.modules()
     with pytest.raises(ValueError, match="'nowhere' has no module in src/states/"):
-        ing.to_text(b"<p>x</p>", "html", "statute", "nowhere")
+        ing.to_text(b"<p>x</p>", "html", "statute", jurisdiction="nowhere")
     pdf_policy = {"id": "x", "jurisdiction": "nowhere", "doc_type": "policy",
                   "citation": "Policy 12", "title": "Career Pathways Policy"}
     ing.check_identity(pdf_policy, "Career Pathways Policy text")             # the shared title check
@@ -169,20 +169,20 @@ RANGE = {"section_start": "S1", "section_end_before": "S3"}
 
 def test_a_sliced_pdf_in_a_state_with_no_to_text_hook_is_refused():
     with pytest.raises(ValueError, match="no PDF slice"):
-        ing.to_text(b"%PDF-1.4", "pdf", "statute", "nowhere", RANGE)
+        ing.to_text(b"%PDF-1.4", "pdf", "statute", jurisdiction="nowhere", slice_=RANGE)
 
 
 def test_a_sliced_pdf_the_states_hook_declines_is_refused(neverland):
     states.modules(refresh=True)
     with pytest.raises(ValueError, match="no PDF slice"):
-        ing.to_text(b"%PDF-1.4", "pdf", "statute", neverland, RANGE)
+        ing.to_text(b"%PDF-1.4", "pdf", "statute", jurisdiction=neverland, slice_=RANGE)
 
 
 def test_a_sliced_html_source_the_hook_would_ingest_whole_is_refused(neverland):
     states.modules(refresh=True)
-    assert ing.to_text(b"s1 a s2 b", "html", "statute", neverland) == "S1 A S2 B"
+    assert ing.to_text(b"s1 a s2 b", "html", "statute", jurisdiction=neverland) == "S1 A S2 B"
     with pytest.raises(ValueError, match="no HTML slice"):
-        ing.to_text(b"s1 a s2 b", "html", "statute", neverland, RANGE)
+        ing.to_text(b"s1 a s2 b", "html", "statute", jurisdiction=neverland, slice_=RANGE)
 
 
 def test_a_sliced_html_source_the_hook_cuts_is_read_as_the_slice(tmp_path, monkeypatch):
@@ -190,6 +190,6 @@ def test_a_sliced_html_source_the_hook_cuts_is_read_as_the_slice(tmp_path, monke
     monkeypatch.setattr(states, "__path__", [*states.__path__, str(tmp_path)])
     monkeypatch.setattr(states, "_modules", None)
     try:
-        assert ing.to_text(b"S1 a S2 b S3 c", "html", "statute", "sliceland", RANGE) == " a S2 b "
+        assert ing.to_text(b"S1 a S2 b S3 c", "html", "statute", jurisdiction="sliceland", slice_=RANGE) == " a S2 b "
     finally:
         monkeypatch.setattr(states, "_modules", None)

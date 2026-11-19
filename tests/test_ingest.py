@@ -69,7 +69,7 @@ def corpus(tmp_path):
 # ---- to_text: one function per source format ----
 
 def test_pdf_text_is_layout_text_without_form_feeds_or_trailing_space():
-    t = ing.to_text(PDF, "pdf", "policy")
+    t = ing.to_text(PDF, "pdf", "policy", jurisdiction="oregon")
     assert "Mandatory Cloud Services" in t
     assert "\f" not in t and "\n\n\n" not in t
     assert all(line == line.rstrip() for line in t.splitlines())
@@ -77,12 +77,12 @@ def test_pdf_text_is_layout_text_without_form_feeds_or_trailing_space():
 
 def test_pdf_without_a_text_layer_is_refused_not_mirrored_empty():
     with pytest.raises(ValueError, match="text layer"):
-        ing.to_text(BLANK_PDF, "pdf", "policy")
+        ing.to_text(BLANK_PDF, "pdf", "policy", jurisdiction="oregon")
 
 
 def test_html_from_a_state_with_no_module_is_refused_rather_than_guessed():
     with pytest.raises(ValueError, match="no module"):
-        ing.to_text(b"<html><body>x</body></html>", "html", "policy", "nowhere")
+        ing.to_text(b"<html><body>x</body></html>", "html", "policy", jurisdiction="nowhere")
 
 
 # ---- dates are transcribed, never guessed ----

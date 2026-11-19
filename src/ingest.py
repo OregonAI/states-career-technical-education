@@ -110,9 +110,10 @@ def derive(src: dict, raw: bytes) -> tuple[str, str]:
         raise ValueError(f"{fmt} is not a format this corpus can read")
     if fmt != declared:
         print(f"  {src['id']}: manifest says {declared}, bytes say {fmt} -- correct the manifest")
-    text = to_text(raw, fmt, src["doc_type"], src["jurisdiction"], src.get("slice"),
-                   urllib.parse.urlsplit(src.get("url") or "").hostname or "",
-                   src.get("no_text_pages") or ())
+    text = to_text(raw, fmt, src["doc_type"], jurisdiction=src["jurisdiction"],
+                   slice_=src.get("slice"),
+                   host=urllib.parse.urlsplit(src.get("url") or "").hostname or "",
+                   no_text_pages=src.get("no_text_pages") or ())
     check_identity(src, text, fmt)
     return fmt, text
 

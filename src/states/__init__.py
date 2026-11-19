@@ -24,8 +24,9 @@ hooks it needs. Every hook is optional; a state whose sources are all PDFs and W
     snapshot(src, fetcher, dest, refetch) -> (bytes, fresh)
         Fetching that is not one GET of the entry's url (California's bulk download slices).
 
-A state module imports from `src.ingest_common`, `src.ingest_docx` and `src.ingest_ocr`, never from
-another state and never from `src.ingest`. Cleanup two states need goes into `src.ingest_common`.
+A state module imports from `src.ingest_common` and `src.ingest_docx`, never from another state and
+never from `src.ingest`. There is no OCR module yet: it is added test-first when a scanned source is
+seeded, as `src/ingest.py` says. Cleanup two states need goes into `src.ingest_common`.
 Tests for a state live in `tests/<state>/`, its fixtures in `tests/fixtures/<state>/`.
 """
 from __future__ import annotations
@@ -56,7 +57,7 @@ def hook(state: str, name: str):
     return getattr(modules().get(state), name, None)
 
 
-def to_text(raw: bytes, fmt: str, doc_type: str, jurisdiction: str = "oregon",
+def to_text(raw: bytes, fmt: str, doc_type: str, *, jurisdiction: str,
             slice_: dict | None = None, host: str = "", no_text_pages=()) -> str:
     """Bytes to the text committed as `<id>.txt` and hashed. A source this corpus has no
     cleanup for is refused: a generic tag-strip would commit navigation as law."""
