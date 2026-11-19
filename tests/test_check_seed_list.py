@@ -117,8 +117,15 @@ def test_a_perkins_plan_carries_all_four_level_tags_and_a_watched_plan_page_need
 
 def test_a_stub_needs_a_reason_and_still_names_its_level():
     assert any("stub_reason" in m for m in errs(entry(stub=True)))
-    assert errs(entry(stub=True, stub_reason="Not public.")) == []
-    assert any("level" in m for m in errs(entry(tags=["funding"], stub=True, stub_reason="Not public.")))
+    assert errs(entry(stub=True, stub_reason="Not public.", issuing_body="State Board")) == []
+    assert any("level" in m for m in errs(entry(tags=["funding"], stub=True, stub_reason="Not public.",
+                                                issuing_body="State Board")))
+
+
+def test_a_stub_names_its_issuing_body_and_other_entries_need_not():
+    assert any("issuing_body" in m for m in errs(entry(stub=True, stub_reason="Not public.")))
+    assert any("issuing_body" in m for m in errs(entry(stub=True, stub_reason="Not public.", issuing_body="  ")))
+    assert not any("issuing_body" in m for m in errs(entry()))
 
 
 def test_stub_and_watch_only_are_true_booleans_and_exclusive():
@@ -130,7 +137,8 @@ def test_stub_and_watch_only_are_true_booleans_and_exclusive():
 def test_bad_url_and_undeclared_format_fail():
     assert any("http" in m for m in errs(entry(url="ftp://x")))
     assert any("format" in m for m in errs(entry(format="rtf")))
-    assert errs(entry(format="doc", stub=True, stub_reason="Word-only source")) == []
+    assert errs(entry(format="doc", stub=True, stub_reason="Word-only source",
+                      issuing_body="State Board")) == []
 
 
 def test_duplicate_id_and_duplicate_url_fail():

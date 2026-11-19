@@ -16,12 +16,12 @@ sources:
     jurisdiction: ""      # the file name, e.g. oregon
     tags: []              # from _meta/domain.yml, including at least one level-* tag (not for watch_only)
     why_relevant: ""
-    issuing_body: ""      # optional
+    issuing_body: ""      # optional, except on a stub
     identity_text: ""     # optional: a phrase the file prints, required by the ingester before it writes
                           # anything; used when the printed title differs from `title`
     slice: {}             # optional: {section_start: "...", section_end_before: "..."}, a section range of
                           # the file at `url`; the state's to_text hook cuts it
-    stub: true            # optional; with stub_reason
+    stub: true            # optional; with stub_reason and a non-empty issuing_body
     stub_reason: ""
     watch_only: true      # optional: an index page the drift run watches; no document
 left_out:                 # required, non-empty

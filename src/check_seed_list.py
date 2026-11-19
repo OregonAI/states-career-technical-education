@@ -14,7 +14,7 @@ edits those lines by regex when it records a baseline).
 Rules: a key written twice anywhere in the file (e.g. two `sources:` blocks) fails; every entry has the required fields, non-empty; `doc_type` and
 `tags` take only values from domain.yml, and a document (not a watched index page) carries at least one
 `level-*` tag (docs/spec.md, Corpus rules 1), a perkins_plan all of them (spec, Levels); `format` is declared from a known set; ids and
-urls are unique; a stub carries `stub_reason`; `stub` and `watch_only` are true booleans
+urls are unique; a stub carries `stub_reason` and `issuing_body`; `stub` and `watch_only` are true booleans
 and never both. A state file with no entries fails.
 """
 from __future__ import annotations
@@ -118,6 +118,8 @@ def check(manifest: dict, domain: dict) -> list[str]:
                 bad(f"{flag} must be true when present (omit it otherwise)")
         if e.get("stub") is True and _blank(e.get("stub_reason")):
             bad("stub: true requires stub_reason")
+        if e.get("stub") is True and _blank(e.get("issuing_body")):
+            bad("stub: true requires issuing_body (a stub is title, issuer, citation, link, reason)")
         if e.get("stub") is True and e.get("watch_only") is True:
             bad("stub and watch_only are exclusive")
     return errors
