@@ -1,8 +1,423 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 0,
+ "n_nodes": 69,
  "n_edges": 0,
  "n_edges_external": 0,
- "nodes": [],
+ "nodes": [
+  {
+   "id": "or-ors-327-372",
+   "title": "ORS 327.372: Funding for activities related to science, technology, engineering and mathematics education and to career and technical education; report",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-327-372.md"
+  },
+  {
+   "id": "or-ors-327-820",
+   "title": "ORS 327.820: Connecting to the World of Work Program; strategic investments for program",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-327-820.md"
+  },
+  {
+   "id": "or-ors-327-865",
+   "title": "ORS 327.865: Portion of funds for career and technical education",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-327-865.md"
+  },
+  {
+   "id": "or-ors-327-910",
+   "title": "ORS 327.910: Coordination between Department of Education and Oregon FFA Association for agricultural education courses",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-327-910.md"
+  },
+  {
+   "id": "or-ors-327-915",
+   "title": "ORS 327.915: Grants to manage programs of study in agricultural science and technology",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-327-915.md"
+  },
+  {
+   "id": "or-ors-341-655",
+   "title": "ORS 341.655: Distribution of federal funds for career and technical education",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-341-655.md"
+  },
+  {
+   "id": "or-ors-344",
+   "title": "Chapter 344 — Career and Technical Education; Education Related to Employment (2025 Edition)",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-344.md"
+  },
+  {
+   "id": "or-ors-660-390",
+   "title": "ORS 660.390: Grant program for development of post-secondary career pathway programs; rules",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-660-390.md"
+  },
+  {
+   "id": "or-oar-581-017-0287",
+   "title": "OAR 581-017-0287: Definitions",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0287.md"
+  },
+  {
+   "id": "or-oar-581-017-0291",
+   "title": "OAR 581-017-0291: Purpose",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0291.md"
+  },
+  {
+   "id": "or-oar-581-017-0294",
+   "title": "OAR 581-017-0294: Funding",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0294.md"
+  },
+  {
+   "id": "or-oar-581-017-0297",
+   "title": "OAR 581-017-0297: Reporting",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0297.md"
+  },
+  {
+   "id": "or-oar-581-017-0301",
+   "title": "OAR 581-017-0301: Definitions",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0301.md"
+  },
+  {
+   "id": "or-oar-581-017-0302",
+   "title": "OAR 581-017-0302: Fiscal Agent for CTE and STEM Grants",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0302.md"
+  },
+  {
+   "id": "or-oar-581-017-0450",
+   "title": "OAR 581-017-0450: Establishment",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0450.md"
+  },
+  {
+   "id": "or-oar-581-017-0453",
+   "title": "OAR 581-017-0453: Eligibility",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0453.md"
+  },
+  {
+   "id": "or-oar-581-017-0456",
+   "title": "OAR 581-017-0456: Criteria",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0456.md"
+  },
+  {
+   "id": "or-oar-581-017-0459",
+   "title": "OAR 581-017-0459: Funding",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0459.md"
+  },
+  {
+   "id": "or-oar-581-017-0462",
+   "title": "OAR 581-017-0462: Reporting",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0462.md"
+  },
+  {
+   "id": "or-oar-581-017-0466",
+   "title": "OAR 581-017-0466: Definitions",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0466.md"
+  },
+  {
+   "id": "or-oar-581-017-0470",
+   "title": "OAR 581-017-0470: Establishment",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0470.md"
+  },
+  {
+   "id": "or-oar-581-017-0474",
+   "title": "OAR 581-017-0474: Eligibility",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0474.md"
+  },
+  {
+   "id": "or-oar-581-017-0478",
+   "title": "OAR 581-017-0478: Criteria",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0478.md"
+  },
+  {
+   "id": "or-oar-581-017-0482",
+   "title": "OAR 581-017-0482: Funding",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0482.md"
+  },
+  {
+   "id": "or-oar-581-017-0486",
+   "title": "OAR 581-017-0486: Reporting",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0486.md"
+  },
+  {
+   "id": "or-oar-581-017-0601",
+   "title": "OAR 581-017-0601: Definitions: FFA Summer Duty Extended Contract Grant",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0601.md"
+  },
+  {
+   "id": "or-oar-581-017-0604",
+   "title": "OAR 581-017-0604: Purpose: FFA Summer Duty Extended Contract Grant",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0604.md"
+  },
+  {
+   "id": "or-oar-581-017-0607",
+   "title": "OAR 581-017-0607: Funding: FFA Summer Duty Extended Contract Grant",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0607.md"
+  },
+  {
+   "id": "or-oar-581-017-0610",
+   "title": "OAR 581-017-0610: Eligibility: FFA Summer Duty Extended Contract Grant",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0610.md"
+  },
+  {
+   "id": "or-oar-581-017-0613",
+   "title": "OAR 581-017-0613: Criteria: FFA Summer Duty Extended Contract Grant",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0613.md"
+  },
+  {
+   "id": "or-oar-581-017-0616",
+   "title": "OAR 581-017-0616: Annual Report: FFA Summer Duty Extended Contract Grant",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0616.md"
+  },
+  {
+   "id": "or-oar-581-044",
+   "title": "Workforce 2000 Vocational Technical Education Program",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-044.md"
+  },
+  {
+   "id": "or-oar-584-230-0010",
+   "title": "OAR 584-230-0010: Definitions",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-584-230-0010.md"
+  },
+  {
+   "id": "or-oar-584-230-0020",
+   "title": "OAR 584-230-0020: Preliminary CTE Teaching License",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-584-230-0020.md"
+  },
+  {
+   "id": "or-oar-584-230-0030",
+   "title": "OAR 584-230-0030: Professional CTE Teaching License",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-584-230-0030.md"
+  },
+  {
+   "id": "or-oar-584-230-0040",
+   "title": "OAR 584-230-0040: Restricted CTE Teaching License",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-584-230-0040.md"
+  },
+  {
+   "id": "or-oar-584-230-0045",
+   "title": "OAR 584-230-0045: Five-Year CTE Teaching License",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-584-230-0045.md"
+  },
+  {
+   "id": "or-oar-584-230-0050",
+   "title": "OAR 584-230-0050: CTE Endorsements",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-584-230-0050.md"
+  },
+  {
+   "id": "or-oar-584-230-0060",
+   "title": "OAR 584-230-0060: CTE Instructor Appraisal Committees",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-584-230-0060.md"
+  },
+  {
+   "id": "or-oar-584-230-0070",
+   "title": "OAR 584-230-0070: CTE Professional Development Plan",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-584-230-0070.md"
+  },
+  {
+   "id": "or-oar-584-230-0080",
+   "title": "OAR 584-230-0080: CTE Industry Work Experience",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-584-230-0080.md"
+  },
+  {
+   "id": "or-oar-584-230-0100",
+   "title": "OAR 584-230-0100: Waivers",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-584-230-0100.md"
+  },
+  {
+   "id": "or-oar-584-230-0110",
+   "title": "OAR 584-230-0110: Reinstatement of CTE Teaching Licenses",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-584-230-0110.md"
+  },
+  {
+   "id": "or-oar-584-420-0050",
+   "title": "OAR 584-420-0050: Preliminary CTE License: Program Standards",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-584-420-0050.md"
+  },
+  {
+   "id": "or-oar-589-006-0050",
+   "title": "OAR 589-006-0050: Definitions",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-006-0050.md"
+  },
+  {
+   "id": "or-oar-589-006-0300",
+   "title": "OAR 589-006-0300: Approval of Career and Technical Education Courses, Certificate of Completion, Non-credit Training Certificate, Associate of Applied Science Degree, Bachelor of Applied Science Degree, and Bachelor of Science: Nursing Degree Programs",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-006-0300.md"
+  },
+  {
+   "id": "or-oar-589-006-0350",
+   "title": "OAR 589-006-0350: Maintaining Approval of Certificate of Completion, Associate of Applied Science Degree, Bachelor of Applied Science Degree, and Bachelor of Science: Nursing Degree Programs",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-006-0350.md"
+  },
+  {
+   "id": "or-statewide-cte-advisory-council-charter",
+   "title": "Statewide CTE Advisory Council: 2023 Charter",
+   "doc_type": "policy",
+   "path": "policies/oregon/or-statewide-cte-advisory-council-charter.md"
+  },
+  {
+   "id": "or-perkins-plan-app-a",
+   "title": "Appendix A: Community Partner Engagement",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/oregon/or-perkins-plan-app-a.md"
+  },
+  {
+   "id": "or-perkins-plan-app-b",
+   "title": "Appendix B: CTE Needs Assessment Templates",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/oregon/or-perkins-plan-app-b.md"
+  },
+  {
+   "id": "or-perkins-plan-app-c",
+   "title": "Appendix C: Implementing the Plan – Proposed Partner Actions",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/oregon/or-perkins-plan-app-c.md"
+  },
+  {
+   "id": "or-perkins-plan-app-d",
+   "title": "Appendix D: Oregon CTE without Limits Action Plan 2024 - 2028",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/oregon/or-perkins-plan-app-d.md"
+  },
+  {
+   "id": "or-perkins-plan-app-e",
+   "title": "Appendix E: Career and Technical Education (CTE) Program Approval Process for a CTE Program of Study",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/oregon/or-perkins-plan-app-e.md"
+  },
+  {
+   "id": "or-perkins-plan-app-f",
+   "title": "Appendix F: CTE Program Size, Scope, and Quality",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/oregon/or-perkins-plan-app-f.md"
+  },
+  {
+   "id": "or-perkins-plan-app-g",
+   "title": "Oregon CTE Program of Study Quality Rubric",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/oregon/or-perkins-plan-app-g.md"
+  },
+  {
+   "id": "or-perkins-plan-app-h",
+   "title": "Appendix H: Perkins Budget",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/oregon/or-perkins-plan-app-h.md"
+  },
+  {
+   "id": "or-perkins-plan-app-i",
+   "title": "Appendix I: Performance Targets",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/oregon/or-perkins-plan-app-i.md"
+  },
+  {
+   "id": "or-perkins-plan-app-j",
+   "title": "Appendix J: CTE State Plan Glossary",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/oregon/or-perkins-plan-app-j.md"
+  },
+  {
+   "id": "or-perkins-plan",
+   "title": "Oregon’s CTE State Plan, 2024 – 2028",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/oregon/or-perkins-plan.md"
+  },
+  {
+   "id": "or-cc-policy-process-book",
+   "title": "Oregon Community College Policy and Process Book",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-cc-policy-process-book.md"
+  },
+  {
+   "id": "or-cte-needs-assessment-guide",
+   "title": "Oregon CTE Local and Regional Needs Assessment Guide",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-cte-needs-assessment-guide.md"
+  },
+  {
+   "id": "or-cte-policy-guidebook",
+   "title": "Oregon CTE Policy Guidebook 2025-2026",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-cte-policy-guidebook.md"
+  },
+  {
+   "id": "or-postsecondary-clna-guide",
+   "title": "Oregon CTE Comprehensive Local Needs Assessment Guide: Community College Recipient Version",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-postsecondary-clna-guide.md"
+  },
+  {
+   "id": "or-scp-faq",
+   "title": "Secondary Career Pathways Funding: FAQs",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-scp-faq.md"
+  },
+  {
+   "id": "or-scp-milestones-guide",
+   "title": "Secondary Career Pathways (SCP) Milestones Report 25-26 Guide",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-scp-milestones-guide.md"
+  },
+  {
+   "id": "or-scp-overview",
+   "title": "Secondary Career Pathways Funding: Overview",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-scp-overview.md"
+  },
+  {
+   "id": "or-scp-roles",
+   "title": "Secondary Career Pathways Funding: Roles and Responsibilities",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-scp-roles.md"
+  },
+  {
+   "id": "or-secondary-cte-application-guide",
+   "title": "Application Guide for Secondary CTE Programs",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-secondary-cte-application-guide.md"
+  },
+  {
+   "id": "or-wbl-handbook",
+   "title": "Work-Based Learning Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-wbl-handbook.md"
+  }
+ ],
  "edges": []
 }
