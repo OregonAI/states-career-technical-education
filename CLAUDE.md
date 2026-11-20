@@ -40,8 +40,9 @@ in `_meta/corpus.yml` (it is `null` while there is no state file; a test fails i
    refuses an honest fetch is a stub: title, issuer, citation, link and reason. No unofficial copy.
 7. **Provenance.** Source URL, fetch date, content hash and, where the source gives one, the effective date.
 8. **In force only.** A replaced instrument is removed; git history is the record.
-9. **Access.** Fetches identify themselves honestly (toolkit Fetcher, no browser User-Agent), are
-   rate-limited, and never work around a bot challenge. Content signals are honoured: this corpus uses text
+9. **Access.** Fetches follow states-government-it's toolkit rules: the toolkit Fetcher's honest User-Agent
+   (no browser User-Agent), its rate limit, and its curl transport on a challenge (ADR-0018), which sends the
+   same User-Agent. Nothing else is done to get past a refusal. Content signals are honoured: this corpus uses text
    for reference and retrieval and never trains on it, so `ai-train=no, use=reference` permits it.
    robots.txt is set aside for the pilot, as in states-government-it.
    **Florida's frameworks incorporated by rule stay out until counsel answers (#11):** do not seed them.

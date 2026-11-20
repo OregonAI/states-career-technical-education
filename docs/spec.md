@@ -153,7 +153,9 @@ refer to it. The rules are kept in the shared register, OregonAI/.github#11. For
 8. **In force only.** A replaced instrument is removed; git history is the record.
 9. **Access.**
    - robots.txt is set aside for the pilot, as in states-government-it.
-   - Fetches identify themselves honestly and are rate-limited, and there are no workarounds for bot challenges.
+   - Fetches follow states-government-it's toolkit rules (owner decision 2026-11-19, amending decision 8 on
+     #6): the toolkit Fetcher's honest User-Agent and rate limit, and its curl transport when a host challenges
+     the Python client (ADR-0018), sending the same User-Agent. Nothing else is done to get past a refusal.
    - Content signals are honoured. This corpus uses text for reference and retrieval and never trains on it, so
      "ai-train=no, use=reference" permits it.
    - Florida's frameworks incorporated by rule stay out until counsel answers (#11).

@@ -1,7 +1,7 @@
 """Seam: src.ingest.make_fetcher, the one way this corpus builds its Fetcher. Corpus rule 9: every request says
-who we are (the toolkit's OregonAI-CivicCorpus/<version> token, no browser engine or platform token) and a bot
-challenge is never worked around, so the toolkit's curl transport (`curl_on_challenge`, ADR-0018, awaiting the
-owner's confirmation) stays off."""
+who we are (the toolkit's OregonAI-CivicCorpus/<version> token, no browser engine or platform token), and the
+corpus follows states-government-it's toolkit fetch rules: the toolkit's curl transport on a challenge
+(`curl_on_challenge`, ADR-0018) is on, sending the same honest User-Agent."""
 import inspect
 import re
 
@@ -31,11 +31,13 @@ class _Mocked(Fetcher):
     __init__.__signature__ = inspect.signature(Fetcher.__init__)
 
 
-def test_the_corpus_fetcher_does_not_turn_on_the_curl_challenge_fallback():
+def test_the_corpus_fetcher_turns_on_the_curl_transport_as_states_government_it_does():
+    """Same toolkit fetch rules as states-government-it (owner, 2026-11-19): the curl transport on a
+    challenge (toolkit ADR-0018), with the same honest User-Agent."""
     _Mocked.kwargs = {}
     with ing.make_fetcher(ing.CONFIG, cls=_Mocked) as f:
-        assert f.curl_on_challenge is False
-    assert not _Mocked.kwargs.get("curl_on_challenge")
+        assert f.curl_on_challenge is True
+    assert _Mocked.kwargs.get("curl_on_challenge") is True
 
 
 def test_the_fetcher_the_corpus_builds_sends_our_identity_and_nothing_that_overrides_it(tmp_path):
