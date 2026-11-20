@@ -1,6 +1,6 @@
 """Seams: src.ingest.derive / check for the instruments an agency publishes only as a Word file (.docx).
 The reader is the toolkit's (corpus_toolkit.docx_to_text, ADR-0020); its own behaviour is tested there. These
-are the tests of this repo's use of it: the Word path goes through it, an Excel or other OOXML file is
+are the tests of this repo's use of it: the Word path goes through it, an Excel or PowerPoint file is
 refused with a clear error, and ingest and --check work for a Word file. Text is one line per paragraph,
 heading, list item and table row, cells joined by ` | `.
 
@@ -87,6 +87,8 @@ def test_a_word_file_is_ingested_with_the_word_file_as_snapshot_and_says_how_it_
     assert fm["source_format"] == "docx" and fm["content_mode"] == "verbatim"
     assert fm["effective_date"] is None
     assert "pandoc" in fm["conversion_notes"] and "headers and footers" in fm["conversion_notes"]
+    assert "Text boxes" in fm["conversion_notes"] and "are read once" in fm["conversion_notes"]
+    assert "text inside text boxes" not in fm["conversion_notes"]       # the old, false claim
     assert (cfg.snapshot_dir / "wa-data-01-02-s.docx").read_bytes() == METADATA
     assert "OCR" not in fm["conversion_notes"]
 
@@ -149,10 +151,11 @@ def test_the_word_path_reads_through_the_toolkit_reader(monkeypatch):
     assert seen == [METADATA]
 
 
-def test_an_excel_file_is_refused_with_a_clear_error_not_read_as_word():
+@pytest.mark.parametrize("part,fmt", [("xl/workbook.xml", "xlsx"), ("ppt/presentation.xml", "pptx")])
+def test_an_excel_or_powerpoint_file_is_refused_whatever_the_manifest_declares(part, fmt):
     buf = BytesIO()
     with zipfile.ZipFile(buf, "w") as z:
         z.writestr("[Content_Types].xml", "<Types/>")
-        z.writestr("xl/workbook.xml", "<workbook/>")
-    with pytest.raises(ValueError, match="xlsx is not a format this corpus can read"):
-        ing.derive(dict(SRC, format="xlsx"), buf.getvalue())
+        z.writestr(part, "<x/>")
+    with pytest.raises(ValueError, match=f"{fmt} is not a format this corpus can read"):
+        ing.derive(dict(SRC, format="docx"), buf.getvalue())     # declared Word: the bytes decide
