@@ -6,6 +6,7 @@
 # The CTE terms 'occupational program' and 'technical program' were added to _meta/domain.yml cte_terms for Minn. Stat. 136F.37 and Board Policy 3.30.
 sources:
 - id: mn-perkins-plan-a
+  sha256: "310ae0ff1fb823b8a76edd8c1a9235a16e98b6a8568418e8240561a475d5704f"
   url: https://wioaplans.dol.gov/node/543786
   format: html
   citation: Minnesota PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, a. Plan Development
@@ -37,6 +38,7 @@ sources:
     apart; the answer is the state's text, the prompts are left out (spec, Perkins plans 2).
   jurisdiction: minnesota
 - id: mn-perkins-plan-b
+  sha256: "c3191dbf4f3b5751a221e5d46ed8b8205f9f51467a30a4464288acdb7099f5c9"
   url: https://wioaplans.dol.gov/node/544071
   format: html
   citation: Minnesota PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, b. Program
@@ -75,6 +77,7 @@ sources:
     apart; the answer is the state's text, the prompts are left out (spec, Perkins plans 2).
   jurisdiction: minnesota
 - id: mn-perkins-plan-c
+  sha256: "891bc45d4ed140663719899041dbbfb933657493a4a6d137b3e22ee5556b294c"
   url: https://wioaplans.dol.gov/node/544356
   format: html
   citation: Minnesota PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, c. Fiscal
@@ -105,6 +108,7 @@ sources:
     apart; the answer is the state's text, the prompts are left out (spec, Perkins plans 2).
   jurisdiction: minnesota
 - id: mn-perkins-plan-d
+  sha256: "ee61dda7df3252aa24808f7216304507c5b4641256c9f2d20aaad603981dda6f"
   url: https://wioaplans.dol.gov/node/544641
   format: html
   citation: Minnesota PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, d. Accountability
@@ -164,6 +168,7 @@ sources:
     Plan Guide) that Minnesota does not publish on the DOL portal.
   jurisdiction: minnesota
 - id: mn-stat-136f-79
+  sha256: "645935aa185033bb8cd1a52bedc88085bc6bf749be523cd08e71233bc19f3f85"
   url: https://www.revisor.mn.gov/statutes/cite/136F.79
   format: html
   citation: Minn. Stat. 136F.79
@@ -187,6 +192,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-136f-32
+  sha256: "5a59b68213bc4171daf8cc2074f080482c1e96beb749424ad40da16a518c1490"
   url: https://www.revisor.mn.gov/statutes/cite/136F.32
   format: html
   citation: Minn. Stat. 136F.32
@@ -208,6 +214,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-136f-361
+  sha256: "c90df02bdb00766e2f9a0e8fe05043dad6f2b65abe7e9e004fbf1d8f05060b28"
   url: https://www.revisor.mn.gov/statutes/cite/136F.361
   format: html
   citation: Minn. Stat. 136F.361
@@ -227,6 +234,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-136f-37
+  sha256: "4aa42b791e415d594feb90b20fba98b534ff67d98cd797775975cb643f5dba89"
   url: https://www.revisor.mn.gov/statutes/cite/136F.37
   format: html
   citation: Minn. Stat. 136F.37
@@ -247,6 +255,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-124d-4531
+  sha256: "d254cd5af7819023714b41cd5c1ca1a3533214fe820ef58d35e098aed6a0abf0"
   url: https://www.revisor.mn.gov/statutes/cite/124D.4531
   format: html
   citation: Minn. Stat. 124D.4531
@@ -269,6 +278,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-124d-4536
+  sha256: "aa085b151a88db7aa23bdd9935a6e61116f0f026e2a1a3c0715e59e8bfe568ac"
   url: https://www.revisor.mn.gov/statutes/cite/124D.4536
   format: html
   citation: Minn. Stat. 124D.4536
@@ -291,6 +301,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-124d-452
+  sha256: "f1ec4e1fde123ca54f3f8b5635738b7b71060960297e823eef8cd4e0d51af868"
   url: https://www.revisor.mn.gov/statutes/cite/124D.452
   format: html
   citation: Minn. Stat. 124D.452
@@ -308,6 +319,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-124d-454
+  sha256: "f3d845aed4815ff9e60092845c3599ba547541454b0995932972d732ae66d3f4"
   url: https://www.revisor.mn.gov/statutes/cite/124D.454
   format: html
   citation: Minn. Stat. 124D.454
@@ -329,6 +341,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-124d-355
+  sha256: "ab2d25f4debc925b9c0a0745676f46db122e3ad7e96e84ece7eb2821e08fb24a"
   url: https://www.revisor.mn.gov/statutes/cite/124D.355
   format: html
   citation: Minn. Stat. 124D.355
@@ -349,6 +362,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-124d-34
+  sha256: "b08f0b99c428291c5c6ef1402cb6e926d789e9e42b78dbec3ea5a6a7a8fc1be3"
   url: https://www.revisor.mn.gov/statutes/cite/124D.34
   format: html
   citation: Minn. Stat. 124D.34
@@ -368,6 +382,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-124d-475
+  sha256: "19c1f1ae586d558116d762904d2d2db02fa708a64a0e609aa60a01f1bc51eaf6"
   url: https://www.revisor.mn.gov/statutes/cite/124D.475
   format: html
   citation: Minn. Stat. 124D.475
@@ -386,6 +401,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-120b-022
+  sha256: "d5aa5af6b9d0e3c3d3e360b76723693aa31059c33b049415d6f8cbdcac2b4b98"
   url: https://www.revisor.mn.gov/statutes/cite/120B.022
   format: html
   citation: Minn. Stat. 120B.022
@@ -405,6 +421,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-120b-024
+  sha256: "ba6560d71911a9703df9f8d519dc09ae9503b0a11b75d372fa4cc98ec9948ffe"
   url: https://www.revisor.mn.gov/statutes/cite/120B.024
   format: html
   citation: Minn. Stat. 120B.024
@@ -424,6 +441,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-122a-09
+  sha256: "340547cca5bbe3969e7dff8882e9d5d01f1cfd3f95c4f712d8e81967d71cd5e9"
   url: https://www.revisor.mn.gov/statutes/cite/122A.09
   format: html
   citation: Minn. Stat. 122A.09
@@ -443,6 +461,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-122a-181
+  sha256: "2a3626578c6c795bc73fe04b8f630517c8269dfed3d272423262e9724556f692"
   url: https://www.revisor.mn.gov/statutes/cite/122A.181
   format: html
   citation: Minn. Stat. 122A.181
@@ -461,6 +480,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-122a-182
+  sha256: "a7a4a79c2bc802304ac332888c83819ed915d6c9fcc19224ce4124bdf94423cf"
   url: https://www.revisor.mn.gov/statutes/cite/122A.182
   format: html
   citation: Minn. Stat. 122A.182
@@ -479,6 +499,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-122a-183
+  sha256: "a28cb5058b9335fe1b04b2750eeed67a22ab2bdd0f7f4e33940dd3d45029371b"
   url: https://www.revisor.mn.gov/statutes/cite/122A.183
   format: html
   citation: Minn. Stat. 122A.183
@@ -497,6 +518,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-123a-22
+  sha256: "f251abcbdb89e294a824bbf1f8f17374f5e8468693ee8321cb880ffb84fac346"
   url: https://www.revisor.mn.gov/statutes/cite/123A.22
   format: html
   citation: Minn. Stat. 123A.22
@@ -516,6 +538,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-136d-73
+  sha256: "aea33542da824a6b61bc743426511a71c8c4d1f71d165b53a995167d84bc751e"
   url: https://www.revisor.mn.gov/statutes/cite/136D.73
   format: html
   citation: Minn. Stat. 136D.73
@@ -536,6 +559,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-stat-127a-70
+  sha256: "1c46b55bb4baa86223ee502cb74a767e60c3409a57e682cec23977bd03bc3d3b"
   url: https://www.revisor.mn.gov/statutes/cite/127A.70
   format: html
   citation: Minn. Stat. 127A.70
@@ -558,6 +582,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-3505
+  sha256: "b5c9b038822b0e919e869acc3f56711c43a744886a810543b1cf30c25a28ab86"
   url: https://www.revisor.mn.gov/rules/3505/full
   format: html
   citation: Minn. R. chapter 3505
@@ -585,6 +610,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-3517
+  sha256: "3c211307e93ce5f4b934610a6041165c0e9fa4befd1a2a1a1bb5ee5884b18476"
   url: https://www.revisor.mn.gov/rules/3517/full
   format: html
   citation: Minn. R. chapter 3517
@@ -605,6 +631,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-0311
+  sha256: "1fffcaa030d89773d4ea8e994b67dece8e6b9ecf1382cdff94940c601348c4b1"
   url: https://www.revisor.mn.gov/rules/8710.0311/
   format: html
   citation: Minn. R. 8710.0311
@@ -612,7 +639,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.0311 TIER 1 LICENSE
+  identity_text: 8710.0311 TIER 1 LICENSE.
   tags:
   - educators
   - level-secondary
@@ -624,6 +651,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-0312
+  sha256: "9e49c27c8bbfe14d4905c036a9eb282b312884a96d9af111690225093743614a"
   url: https://www.revisor.mn.gov/rules/8710.0312/
   format: html
   citation: Minn. R. 8710.0312
@@ -631,7 +659,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.0312 TIER 2 LICENSE
+  identity_text: 8710.0312 TIER 2 LICENSE.
   tags:
   - educators
   - level-secondary
@@ -643,6 +671,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-0313
+  sha256: "c96eb175211991af3ba8129751ba33ce5badc52feb1ec3e3cd92a9e798ed8cb2"
   url: https://www.revisor.mn.gov/rules/8710.0313/
   format: html
   citation: Minn. R. 8710.0313
@@ -650,7 +679,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.0313 TIER 3 LICENSE
+  identity_text: 8710.0313 TIER 3 LICENSE.
   tags:
   - educators
   - level-secondary
@@ -662,6 +691,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-0314
+  sha256: "3e91f17781cd5fb4331e45defedf6bb52f64415ff28274e68c8613bc9a2dc6cb"
   url: https://www.revisor.mn.gov/rules/8710.0314/
   format: html
   citation: Minn. R. 8710.0314
@@ -669,7 +699,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.0314 TIER 4 LICENSE
+  identity_text: 8710.0314 TIER 4 LICENSE.
   tags:
   - educators
   - level-secondary
@@ -681,6 +711,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-0320
+  sha256: "8d91c2c985a137e301cc68589e226d68d60a86999ef9d1f73727b9f993b56986"
   url: https://www.revisor.mn.gov/rules/8710.0320/
   format: html
   citation: Minn. R. 8710.0320
@@ -688,7 +719,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.0320 OUT-OF-FIELD PERMISSION
+  identity_text: 8710.0320 OUT-OF-FIELD PERMISSION.
   tags:
   - educators
   - level-secondary
@@ -700,6 +731,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-0325
+  sha256: "f90cf27961faac25a62eacecc8132926f97d8c3b39bc30416c89c6f135e50118"
   url: https://www.revisor.mn.gov/rules/8710.0325/
   format: html
   citation: Minn. R. 8710.0325
@@ -707,7 +739,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.0325 SHORT-CALL SUBSTITUTE LICENSE
+  identity_text: 8710.0325 SHORT-CALL SUBSTITUTE LICENSE.
   tags:
   - educators
   - level-secondary
@@ -719,6 +751,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-0330
+  sha256: "c3c65f9f47cb27d53b179b2169549c20951099a3dd838a1112b79bf6cfdb9b0a"
   url: https://www.revisor.mn.gov/rules/8710.0330/
   format: html
   citation: Minn. R. 8710.0330
@@ -726,7 +759,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.0330 TEACHER LICENSURE VIA PORTFOLIO APPLICATION
+  identity_text: 8710.0330 TEACHER LICENSURE VIA PORTFOLIO APPLICATION.
   tags:
   - educators
   - level-secondary
@@ -738,6 +771,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-5900
+  sha256: "d73803ab6541d766b06d43af42235a201fa06ddc07026fd64ad8e5f310f76c43"
   url: https://www.revisor.mn.gov/rules/8710.5900/
   format: html
   citation: Minn. R. 8710.5900
@@ -745,7 +779,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.5900 CAREER AND TECHNICAL EDUCATION ACCOMMODATION SPECIALIST FOR STUDENTS WITH DISABILITIES
+  identity_text: 8710.5900 CAREER AND TECHNICAL EDUCATION ACCOMMODATION SPECIALIST FOR STUDENTS WITH DISABILITIES.
   tags:
   - educators
   - level-secondary
@@ -756,6 +790,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-8000
+  sha256: "43d6b2c56a9726c283b3cab852edbd6bf5db9f7ab499eb29d14c4a3f182c29bb"
   url: https://www.revisor.mn.gov/rules/8710.8000/
   format: html
   citation: Minn. R. 8710.8000
@@ -763,7 +798,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.8000 CORE SKILLS FOR TEACHERS OF CAREER AND TECHNICAL EDUCATION
+  identity_text: 8710.8000 CORE SKILLS FOR TEACHERS OF CAREER AND TECHNICAL EDUCATION.
   tags:
   - educators
   - level-secondary
@@ -775,6 +810,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-8010
+  sha256: "bd2b20b68d2ad4ebba7dccee9bf97903b405d80dc2e47ef382d7fb42f3a0a07d"
   url: https://www.revisor.mn.gov/rules/8710.8010/
   format: html
   citation: Minn. R. 8710.8010
@@ -782,7 +818,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.8010 TEACHERS OF COMMUNICATIONS TECHNOLOGY CAREERS
+  identity_text: 8710.8010 TEACHERS OF COMMUNICATIONS TECHNOLOGY CAREERS.
   tags:
   - educators
   - level-secondary
@@ -793,6 +829,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-8020
+  sha256: "7b6c163de29c6a6d0ce632b35a368f492fb197dffb290ac4cceffacf58ae7e24"
   url: https://www.revisor.mn.gov/rules/8710.8020/
   format: html
   citation: Minn. R. 8710.8020
@@ -800,7 +837,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.8020 TEACHERS OF CONSTRUCTION CAREERS
+  identity_text: 8710.8020 TEACHERS OF CONSTRUCTION CAREERS.
   tags:
   - educators
   - level-secondary
@@ -811,6 +848,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-8030
+  sha256: "03c55994f104bcc9479e937076f4030cadde3b8971a02dde09a8b48fd3ebefeb"
   url: https://www.revisor.mn.gov/rules/8710.8030/
   format: html
   citation: Minn. R. 8710.8030
@@ -818,7 +856,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.8030 TEACHERS OF MANUFACTURING CAREERS
+  identity_text: 8710.8030 TEACHERS OF MANUFACTURING CAREERS.
   tags:
   - educators
   - level-secondary
@@ -829,6 +867,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-8040
+  sha256: "c9f207f3826c748b98a8d3ba9d23430a1576dd60bd30ee4ac6fd15f02e17014e"
   url: https://www.revisor.mn.gov/rules/8710.8040/
   format: html
   citation: Minn. R. 8710.8040
@@ -836,7 +875,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.8040 TEACHERS OF MEDICAL CAREERS
+  identity_text: 8710.8040 TEACHERS OF MEDICAL CAREERS.
   tags:
   - educators
   - level-secondary
@@ -847,6 +886,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-8050
+  sha256: "ee70587cee43082055bcd8104613a1586440bb632c7d63e77355f189a9903f4c"
   url: https://www.revisor.mn.gov/rules/8710.8050/
   format: html
   citation: Minn. R. 8710.8050
@@ -854,7 +894,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.8050 TEACHER OF CREATIVE DESIGN CAREERS
+  identity_text: 8710.8050 TEACHER OF CREATIVE DESIGN CAREERS.
   tags:
   - educators
   - level-secondary
@@ -865,6 +905,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-8060
+  sha256: "4f538d3015e959e021f56ad6307193ddbd1a26d3cacded39bb612a62bc584e48"
   url: https://www.revisor.mn.gov/rules/8710.8060/
   format: html
   citation: Minn. R. 8710.8060
@@ -872,7 +913,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.8060 TEACHER OF EARLY CHILDHOOD CAREERS
+  identity_text: 8710.8060 TEACHER OF EARLY CHILDHOOD CAREERS.
   tags:
   - educators
   - level-secondary
@@ -883,6 +924,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-8070
+  sha256: "6e1e8f5f2b209ab521ec2ce2e0fffa986556e017b5ef77319f561147c9daf2a6"
   url: https://www.revisor.mn.gov/rules/8710.8070/
   format: html
   citation: Minn. R. 8710.8070
@@ -890,7 +932,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.8070 TEACHER OF HOSPITALITY SERVICE CAREERS
+  identity_text: 8710.8070 TEACHER OF HOSPITALITY SERVICE CAREERS.
   tags:
   - educators
   - level-secondary
@@ -901,6 +943,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-8080
+  sha256: "c3d1ee86cb847227c556d61dc485c7a1786c4da078bf1a60629b826ec578d152"
   url: https://www.revisor.mn.gov/rules/8710.8080/
   format: html
   citation: Minn. R. 8710.8080
@@ -908,7 +951,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.8080 TEACHERS OF TRANSPORTATION CAREERS
+  identity_text: 8710.8080 TEACHERS OF TRANSPORTATION CAREERS.
   tags:
   - educators
   - level-secondary
@@ -919,6 +962,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-rule-8710-9010
+  sha256: "5bac97a15ea6a48865564d9e323fde9f3972e6e8f0b636b5a6c67b86131c90c9"
   url: https://www.revisor.mn.gov/rules/8710.9010/
   format: html
   citation: Minn. R. 8710.9010
@@ -926,7 +970,7 @@ sources:
   doc_type: rule
   issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
     of the Revisor of Statutes
-  identity_text: 8710.9010 CAREER PATHWAYS TEACHER
+  identity_text: 8710.9010 CAREER PATHWAYS TEACHER.
   tags:
   - educators
   - level-secondary
@@ -937,6 +981,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-policy-3-30
+  sha256: "57688574d478dd01e80f5be948688036e7152ca192bc9a1110d78985b7b815dd"
   url: https://www.minnstate.edu/board/policy/330.html
   format: html
   citation: Minnesota State Board Policy 3.30
@@ -957,6 +1002,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-procedure-3-30-1
+  sha256: "3b19a5ba114d09473dbba7145624ab18619474778ac028a41848958a00df2501"
   url: https://www.minnstate.edu/board/procedure/330p1.html
   format: html
   citation: Minnesota State System Procedure 3.30.1
@@ -974,10 +1020,12 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-procedure-3-36-1
+  sha256: "32cdf1a4fd4f8af048be80eab55d535a424e14971c85a53c2044c6c450a2b8ec"
   url: https://www.minnstate.edu/board/procedure/336p1.html
   format: html
   citation: Minnesota State System Procedure 3.36.1
   title: System Procedure 3.36.1 Academic Programs (Part 3, authorized academic awards, subparts A and B)
+  identity_text: System Procedure 3.36.1 Academic Programs
   doc_type: procedure
   issuing_body: Minnesota State Chancellor, under Board Policy 3.36
   slice:
@@ -997,6 +1045,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-procedure-3-36-1-4
+  sha256: "30577da66bf3a9fafd9f893d0f95cb383ba443b5772b5111a85ec91ca0727c48"
   url: https://www.minnstate.edu/board/procedure/336p1g4.html
   format: html
   citation: Minnesota State Operating Instruction 3.36.1.4
@@ -1016,10 +1065,12 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s1-administration
+  sha256: "e8bc5cb77ab36b9ffe5d918ef1415aa319e8a3720298901defe57a38b54d1557"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-1-administration.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 1 - Administration of the Perkins V Grant
   title: Section 1 - Administration of the Perkins V Grant
+  identity_text: Section 1 - Administration
   doc_type: procedure
   issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
   tags:
@@ -1037,11 +1088,13 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s2-the-perkins-v-act
+  sha256: "7231584b12952e92e5e928153a8a9f98654cc4e4cd8fe09d6f70f06acb1b1d11"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-2-the-perkins-v-act.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 2 - The Strengthening Career and Technical Education for the 21st
     Century Act
   title: Section 2 - The Strengthening Career and Technical Education for the 21st Century Act
+  identity_text: Section 2 - The Perkins V Act
   doc_type: procedure
   issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
   tags:
@@ -1059,10 +1112,12 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s3-program-planning-and-operation
+  sha256: "6b1fe73215e32091330e531f6dda1e0f8c09ccb3e8682affdd1d56218be5a837"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-3-program-planning-and-operation.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 3 - State Plan, Vision, Mission, Strategic Directions
   title: Section 3 - State Plan, Vision, Mission, Strategic Directions
+  identity_text: Section 3 - State Plan, Vision, Mission, and Strategic Directions
   doc_type: procedure
   issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
   tags:
@@ -1080,6 +1135,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s4-minnesota-perkins-model
+  sha256: "bafec734a8601eac5f997503071d8317570153501d6a993c01c75d84642e636a"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-4-minnesota-perkins-model.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 4 - Minnesota Perkins Model
@@ -1102,10 +1158,12 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s5-high-quality-cte-programming
+  sha256: "06dc6ff83b76f13509197c39154239a986b613f533eeb8798146b603cc92e2fb"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-5-high-quality-cte-programming.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 5 - High-Quality CTE Programming
   title: Section 5 - High-Quality CTE Programming
+  identity_text: Section 5 - High Quality CTE Programming
   doc_type: procedure
   issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
   tags:
@@ -1124,6 +1182,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s6-the-local-application
+  sha256: "f45dbe1249668e764c5f3d5182b6709559f65c47388e64d8205036751864fef3"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-6-the-local-application.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 6 - The Local Application
@@ -1147,6 +1206,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s7-performance-indicators
+  sha256: "d0c58105a9efa259c583588cfb9010e7204399142d55e871b9d06b333044a433"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-7-performance-indicators.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 7 - Performance Indicators
@@ -1168,6 +1228,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s7-accountability-reporting-and-cte-data
+  sha256: "0d191861614d4fa4dfc8872644347e3936a106fa4ea086491954415a19c07e55"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-7-accountability-reporting-and-cte-data.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 7 - CTE Accountability and Reporting Data
@@ -1190,10 +1251,12 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s8-distribution-of-perkins-and-financial-requirements
+  sha256: "d9f2e048a00396ba67540c29bf8b585ae114042f75ea8298d66f403ff4051fa7"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-8-distribution-of-perkins-and-financial-requirements.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 8 - Distribution of Perkins Funding & Financial Requirements
   title: Section 8 - Distribution of Perkins Funding & Financial Requirements
+  identity_text: Section 8 - Distribution of Perkins Funding and Financial Requirements
   doc_type: procedure
   issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
   tags:
@@ -1211,6 +1274,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s9-requirements-local-uses-of-funds
+  sha256: "82f1e3ba58753dbaecbb719768178144ebbb987794170067ec28a7755d733e66"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-9-requirements-local-uses-of-funds.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 9 Requirements for Local Uses of Funds
@@ -1231,6 +1295,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s9-fund-usage-guidelines
+  sha256: "0ca4408377a39345ea938a28b8d8b2c9097c3ae75f161548b9c69b50735a18fa"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-9-fund-usage-guidelines.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 9 Fund Usage Guidelines
@@ -1251,6 +1316,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s9-equipment-capital-assets
+  sha256: "8c8618f9eaa596dbbff31bb96eb1fa8c094720862285cc2d7902f420f4962e2f"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-9-equipment-capital-assets.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 9 - Equipment (Capital Assets)
@@ -1271,10 +1337,12 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s10-monitoring
+  sha256: "25dab38de29703d481001986a12d01c56235977b40631f198c042d87235e6d07"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-10-monitoring.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 10 - Monitoring
   title: Section 10 - Monitoring
+  identity_text: Section 10 - Risk Assessment and Monitoring
   doc_type: procedure
   issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
   tags:
@@ -1292,6 +1360,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s11-office-of-civil-rights-reviews
+  sha256: "5cf207e92d2d9063fff18b3e787423717cdabca64951773722cb8bf39569df3e"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-11-office-of-civil-rights-reviews.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 11 - Office of Civil Rights Compliance Reviews
@@ -1313,10 +1382,12 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s12-retention-of-perkins-v-grant-records
+  sha256: "0859b00b38ec8df4b0affb0a5b81fc72cb201cd3df4146d5806d2e3d01ff14ea"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-12-retention-of-perkins-v-grant-records.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 12 - Retention of Perkins V Grants
   title: Section 12 - Retention of Perkins V Grants
+  identity_text: Section 12 - Retention of Perkins V Grant Records
   doc_type: procedure
   issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
   tags:
@@ -1333,6 +1404,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s13-policies
+  sha256: "7c6831d048097f5d84637b4f93f99f5855156035fb99740912dab50bd396632b"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-13-policies.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 13 - Policies
@@ -1354,6 +1426,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-s14-glossary
+  sha256: "611f3b4fb951541e938eda6998e7f1da8596cf049a0ec12edb455abc5a236acf"
   url: https://www.minnstate.edu/system/cte/operational-guide/section-14-glossary.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Section 14 - Perkins Glossary
@@ -1374,6 +1447,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-annual-workflow-table
+  sha256: "7f92fc2e401e2b95488d9eac13f228c9398eda9c2784205a51075e1ebf56fc68"
   url: https://www.minnstate.edu/system/cte/operational-guide/annual-workflow-table.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Perkins Annual Workflow Table
@@ -1395,6 +1469,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-guide-annual-workflow-swim-lane
+  sha256: "2d4fc591235c2fdd1e6c68f771b312153ae50d95de79de927eebfbd3dc98c957"
   url: https://www.minnstate.edu/system/cte/operational-guide/annual-workflow-swim-lane.html
   format: html
   citation: Minnesota Perkins V Operational Guide, Perkins Annual Workflow Swimlane
@@ -1416,6 +1491,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-pos-guide
+  sha256: "c684c6d060bf45dd79b0208dcbd0a11cc2c404b7d00c7038fac0439ebea20e6a"
   url: https://www.minnstate.edu/system/cte/programs/programs-of-study.html
   format: html
   citation: Minnesota State and Minnesota Department of Education, State-Recognized Programs of Study User Guide
@@ -1438,6 +1514,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-consortia
+  sha256: "cf423d82a09447b81ed1e7eccc07acbf45279fb6eae8ffd21d58a2322314a6c9"
   url: https://www.minnstate.edu/system/cte/perkins-consortia.html
   format: html
   citation: Minnesota State, MN Perkins Consortia and Contacts
@@ -1457,6 +1534,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-accountability-resources
+  sha256: "ddd7bc2ccc8c559e134f5ae7ac32315ab35ce5f2312e3fe49f22ecdab4387b48"
   url: https://www.minnstate.edu/system/cte/consortium-resources/accountabilityresources.html
   format: html
   citation: Minnesota State, Perkins accountability resources
@@ -1475,6 +1553,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-improvement-plan-guide
+  sha256: "1ea36b7b2432da21fcd92a740b49c747752ffc4e6f214c62c2887469bc766351"
   url: https://www.minnstate.edu/system/cte/perkins-local-application/improvement-plan-guide.html
   format: html
   citation: Minnesota State, Perkins Improvement Plan Guide
