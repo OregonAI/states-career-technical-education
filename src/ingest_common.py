@@ -1,0 +1,113 @@
+"""Helpers every state's ingester shares: bytes to text for PDFs, the date patterns, and the paths and
+configuration. Nothing here is one state's: a state's cleanup (its HTML, its section cuts, its identity
+checks) lives in `src/states/<state>.py`. Adapted from OregonAI/states-government-it `src/ingest_common.py`
+with its Oregon and California page readers and its DAS policy-number pattern left out."""
+from __future__ import annotations
+
+import re
+import subprocess
+from pathlib import Path
+
+from corpus_toolkit import config as config_mod
+
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+CONFIG = config_mod.load(ROOT / "_meta" / "corpus.yml")
+
+
+MIN_PDF_WORDS = 30   # below this a PDF is a scan (or an image-only page), not a text document
+
+
+# ---- bytes to text: PDF here, Word in ingest_docx, HTML in each state --------------------
+
+# pdftotext emits a typographic ligature glyph where a PDF used one ("conﬁgured"). It is the
+# same letters, but keyword search cannot match "conﬁgured" against "configured".
+_LIGATURES = {"\ufb00": "ff", "\ufb01": "fi", "\ufb02": "fl", "\ufb03": "ffi",
+              "\ufb04": "ffl", "\ufb05": "st", "\ufb06": "st"}
+
+
+def pdf_to_text(raw: bytes, no_text_pages=()) -> str:
+    """`pdftotext -layout`, as the drift detector reads PDFs, with form feeds and trailing
+    space removed and ligature glyphs written as their letters. Page headers, footers and
+    column layout are kept: removing furniture per document would be editing the instrument.
+    A page with no words (a scanned page) makes the whole PDF a refusal, because the text
+    would silently lack that page; only pages the seed entry lists in `no_text_pages` (a
+    figure, a blank page or a scanned form it has looked at) are let through, and a listed page
+    that does have text is refused too, so the list stays true."""
+    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
+                          check=True).stdout.decode("utf-8", "replace")
+    pages = text.split("\f")
+    if len(pages) > 1 and not pages[-1].strip():
+        pages.pop()
+    empty = [n for n, page in enumerate(pages, 1) if not page.split()]
+    listed = sorted(set(no_text_pages))
+    if [n for n in empty if n not in listed]:
+        raise ValueError(f"PDF page(s) {', '.join(str(n) for n in empty if n not in listed)} "
+                         f"have no text layer (a scan): needs OCR, make the entry a stub, or list the "
+                         f"page as no_text_pages if it is a figure or blank")
+    if [n for n in listed if n not in empty]:
+        raise ValueError(f"seed entry lists page(s) {', '.join(str(n) for n in listed if n not in empty)} "
+                         f"as no_text_pages but the PDF has text there")
+    text = text.translate(str.maketrans(_LIGATURES))
+    text = "\n".join(line.rstrip() for line in text.replace("\f", "\n").split("\n"))
+    text = re.sub(r"\n{3,}", "\n\n", text).strip("\n") + "\n"
+    if len(text.split()) < MIN_PDF_WORDS:
+        raise ValueError("PDF has no text layer (a scan): needs OCR, make the entry a stub")
+    return text
+
+
+# ---- what the page itself states --------------------------------------------------------
+
+_MONTHS = ("January|February|March|April|May|June|July|August|September|October|November|"
+           "December")
+
+
+_LONG_DATE = re.compile(rf"\b({_MONTHS})\s+(\d{{1,2}}),\s+(\d{{4}})\b")
+
+
+_US_DATE = re.compile(r"\b(\d{1,2})[/-](\d{1,2})[/-](\d{4})\b")   # 1/1/2010 or 01-01-2010
+
+
+_EFFECTIVE_LABEL = re.compile(r"effective\s+date|\beffective\s*:", flags=re.I)
+
+
+_DATED = re.compile(rf"^Dated\s+((?:{_MONTHS})\s+\d{{1,2}},\s+\d{{4}})\s*$", flags=re.M)
+
+
+_LAST_REVIEW = re.compile(rf"^Last Review Date \| ((?:{_MONTHS})\s+\d{{4}})\s*$", flags=re.M)
+
+
+_REVISION_ROW = re.compile(rf"^([^|\n]+?) \| ((?:{_MONTHS})\s+(?:\d{{1,2}},\s+)?\d{{4}})(?: \|.*)?$")
+
+
+def _printed_version(text: str) -> str:
+    """The date a Word file prints about itself where it prints no effective date: a front-table
+    `Last Review Date | July 2024` row, a cover line `Dated April 1, 2025`, or the last row of a
+    `Revision History` table headed `Version | Date`. Transcribed as printed; empty when none is."""
+    if m := _LAST_REVIEW.search(text):
+        return f"Last Review Date: {m.group(1)}"
+    if m := _DATED.search(text):
+        return f"Dated {m.group(1)}"
+    lines = text.splitlines()
+    for i, line in enumerate(lines):
+        if line.strip().casefold() == "revision history":
+            head = next((n for n in range(i + 1, min(i + 4, len(lines))) if lines[n].strip()), None)
+            if head is None or not re.match(r"Version \| Date\b", lines[head]):
+                continue
+            rows = []
+            for row in lines[head + 1:]:
+                if not row.strip():
+                    break
+                if m := _REVISION_ROW.match(row):
+                    rows.append(m.groups())
+            if rows:
+                return f"Version {rows[-1][0].strip()}, {rows[-1][1]}"
+    return ""
+
+
+def _squash(s: str) -> str:
+    """Whitespace, case and typographic apostrophes/dashes normalised, for phrase matching."""
+    s = s.replace("\u2019", "'").replace("\u2018", "'").replace("\u2013", "-").replace("\u2014", "-")
+    return " ".join(s.split()).casefold()

@@ -1,0 +1,28 @@
+# State Career and Technical Education Policy
+
+> Non-authoritative, AI-friendly reference for how state governments govern career and technical education (CTE), including their Perkins V state plans (states: @@STATES@@).
+> Full verbatim text of each instrument is included in-repo. An instrument that is
+> not public, or whose official source refuses a fetch, is a stub with its citation and link.
+> Always verify against the authoritative source linked in each document.
+
+## Start here
+
+- [CLAUDE.md](CLAUDE.md): rules for AI agents working in this corpus
+- [_meta/domain.yml](_meta/domain.yml): scope, inclusion test, CTE term list and the tag vocabulary; [_meta/sources/](_meta/sources): one seed file per state
+- [STATUS.md](STATUS.md): freshness, coverage, and drift at a glance
+
+## Contents
+
+Documents live at `<type>/<state>/<id>.md` under these folders (a stub carries its citation and link only):
+
+- `statutes/`: state CTE statutes and CTE-specific statute sections
+- `rules/`: administrative rules on CTE
+- `executive-orders/`: executive orders in force on CTE
+- `policies/`: state or system board policies
+- `perkins-plans/`: each state's Perkins V plan, one document per Plan Guide block or published file
+- `procedures/`: handbooks, manuals and program-approval guides that an instrument makes binding
+
+## Background
+
+- [docs/spec.md](docs/spec.md): what is being built and what is out of scope (once its PR is merged)
+- [_meta/sources/](_meta/sources): one seed file per state, listing every instrument held or known, with its official source

@@ -1,0 +1,31 @@
+---
+paths:
+  - "statutes/**"
+  - "rules/**"
+  - "executive-orders/**"
+  - "policies/**"
+  - "perkins-plans/**"
+  - "procedures/**"
+---
+
+# Documents
+
+One instrument per file at `<type>/<state>/<id>.md`, written by the ingester from an approved seed entry
+(`_meta/sources/<state>.yml`). Start from `_meta/templates/document.md` (its `corpus:` is this corpus's id).
+
+- **`## Full text` is verbatim** from the committed snapshot, complete, in source order. The provenance gate
+  diffs it. Your own words go only in `## At a glance`, `## Curator notes` and `## Cross-references`.
+- **Regenerate, don't hand-edit.** To change a document's text, fix the ingester and run it again, so the text
+  and its hash stay tied to the snapshot.
+- **`jurisdiction` is the state**, the name of its file in `_meta/sources/`, and matches the folder. `tags` come
+  from the same file. `doc_type` matches the content folder.
+- **`source_url` is the official page** the text was fetched from. `source_sha256` comes from
+  `corpus_toolkit.repo.hash_snapshot`.
+- **Dates are transcribed** from the source. A date the source does not print stays empty.
+- **A stub has no document file.** It lives only in the seed list.
+- **Word files** (`.docx`) are read with pandoc 3.11 by `src/ingest_docx.py`. A form or blank template stays a stub.
+  A legacy `.doc` stays a stub. A scanned PDF (no text layer) is a stub until OCR is wired in (`src/ingest.py` has none yet).
+- **Perkins plans:** the federal Plan Guide's prompt wording is left out; an appendix that reproduces another
+  instrument points to that instrument's document.
+- The file name equals `id`: lowercase letters, digits and hyphens.
+- Only documents live in these folders: every `.md` here is validated as one.

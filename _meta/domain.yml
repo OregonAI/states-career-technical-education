@@ -1,0 +1,84 @@
+# The domain pack: what this corpus is about. A new policy domain is a new repo with a
+# different copy of this file, a different seed list, and no new shared code.
+# Decisions behind every line are in docs/spec.md (Scope). Where docs/research/03 section 8
+# differs, the spec wins.
+
+scope: >
+  Instruments that govern how a state organizes, funds, approves, staffs and holds accountable
+  career and technical education (CTE) at the secondary, postsecondary, adult and middle-grades
+  levels, including the state's Perkins V plan. CTE is as Perkins V section 3(5) defines it.
+
+# An instrument is in when BOTH hold.
+inclusion_test:
+  - >
+    Obligated party: a state-level body acting for CTE (including a licensing board issuing CTE
+    licences), or a provider bound by a state instrument.
+  - >
+    Subject: CTE as Perkins V section 3(5) defines it. A provision that applies to all programs
+    goes to the corpus that owns its subject. A provision counts as CTE when it uses one of the
+    terms in cte_terms below.
+
+# The maintained list of terms that make a provision CTE. Add a term as a state turns one up,
+# in the same PR as the seed entry that needs it.
+cte_terms:
+  - career and technical education
+  - technical education
+  - vocational
+  - tiered technical course
+
+# In a technical-college-only system (Wisconsin) the statute that sets the system's mission is
+# CTE law, except the provisions it names as exceptions.
+system_mission_rule: >
+  In a technical-college-only system (Wisconsin), the statute that sets the system's mission is
+  CTE law, except the provisions it names as exceptions.
+
+# `states` is not listed here. A state is a file in _meta/sources/ (<state>.yml): its name is the
+# value of `jurisdiction` in every document and seed entry of that state, and the folder name
+# under each content root. Adding a state adds a file; this file does not change.
+
+# doc_type values this corpus holds. Each has one content root in corpus.yml.
+# perkins_plan is declared in corpus.yml (schema: doc_types); procedure is the toolkit's own type.
+instrument_types:
+  statute: Enacted state law
+  rule: Administrative rule
+  executive_order: Governor's executive order in force
+  policy: State or system board policy
+  perkins_plan: A state's Perkins V plan, one document per Plan Guide block or per published file
+  procedure: >
+    Handbooks, manuals, program-approval guides, and CIP or course designation lists when an
+    instrument makes them binding
+
+# The only values allowed in `tags`. One or more per document, set in the seed list.
+tags:
+  governance: "Who runs CTE: eligible agency, boards, state director, advisory bodies"
+  funding: State CTE funding and the Perkins split, reserve and allocation
+  program-approval: Program approval and award standards
+  programs-of-study: Programs of study, career clusters and pathways under CTE authority
+  work-based-learning: Work-based learning, youth and pre-apprenticeship, related instruction
+  credentials: Industry-recognised credentials and credential lists
+  credit-transfer: CTE dual and articulated credit, credit for prior learning in CTE
+  accountability: Performance indicators, targets, needs assessments, reporting
+  educators: CTE teacher and faculty licensure and qualifications
+  special-populations: Perkins special populations and equity provisions
+  career-advising: Career exploration and advising under CTE authority
+  level-secondary: Applies to secondary CTE
+  level-postsecondary: Applies to postsecondary CTE
+  level-adult: Applies to adult CTE
+  level-middle-grades: Applies to middle-grades CTE
+  combined-plan: The document is part of a WIOA combined state plan
+
+# Not ingested.
+out_of_scope:
+  - "owned by sibling corpora: general dual credit, transfer and credit for prior learning (corpus 4)"
+  - "owned by sibling corpora: academic program approval and applied-baccalaureate authorization (corpus 3)"
+  - "owned by sibling corpora: student aid, including CTE scholarships paid to students (corpus 5)"
+  - "owned by sibling corpora: adult education under WIOA Title II, including its integrated education and training (corpus 2)"
+  - "in no corpus: apprenticeship law and registration (the college-side rules on related instruction and credit stay in)"
+  - "in no corpus: WIOA Title I and eligible training provider lists"
+  - "in no corpus: customized training for employers"
+  - "general education law: general K-12 finance, graduation requirements and teacher licensure, except their CTE-specific provisions, cut as section slices"
+  - "instruments of individual colleges and school districts"
+  - "federal requirements: Perkins V itself is in federal-reference"
+  - "self-reported CAR narrative reports"
+  - "bills not yet enacted"
+  - "kept as stubs, not documents: interagency agreements and memorandums, and forms and blank templates"
