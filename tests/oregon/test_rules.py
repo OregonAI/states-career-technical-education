@@ -67,6 +67,11 @@ def test_a_division_is_the_cited_division_when_its_header_and_title_print():
         states.check_identity({**DIVISION_SRC, "citation": "OAR chapter 581, division 17"}, oar(DIVISION), "html")
 
 
+def test_a_division_page_of_another_chapter_is_not_the_cited_division():
+    with pytest.raises(ValueError, match="not OAR chapter 580, division 44"):
+        states.check_identity({**DIVISION_SRC, "citation": "OAR chapter 580, division 44"}, oar(DIVISION), "html")
+
+
 def test_a_single_rule_prints_the_effective_date_of_its_latest_history_entry():
     assert states.effective_date(oar(RULE), "rule", "oregon") == "2016-11-01"
 

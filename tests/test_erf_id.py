@@ -32,3 +32,17 @@ def test_an_entry_with_no_erf_id_gets_no_field(tmp_path):
 
 def test_the_server_is_configured_to_serve_erf_id():
     assert "erf_id" in CONFIG.mcp_extra_document_fields
+
+
+def test_check_reports_an_erf_id_that_is_not_the_seed_entrys(tmp_path):
+    src = {**SRC_PDF, "erf_id": "ors-327.372"}
+    cfg = make_corpus(tmp_path, [src])
+    with make_fetcher(cfg, ROUTES) as f:
+        path = ing.ingest(src, f, False, cfg)
+    assert ing.check([src], cfg) == []
+    path.write_text(path.read_text().replace("erf_id: ors-327.372", "erf_id: ors-999.999"))     # hand edit
+    assert any("erf_id" in m and "ors-999.999" in m for m in ing.check([src], cfg))
+    path.write_text(path.read_text().replace("erf_id: ors-999.999", "erf_id: ors-327.372"))
+    assert ing.check([src], cfg) == []
+    assert any("erf_id" in m for m in ing.check([{**src, "erf_id": ["ors-1.1", "ors-1.2"]}], cfg))   # seed changed, no re-ingest
+    assert any("erf_id" in m for m in ing.check([{k: v for k, v in src.items() if k != "erf_id"}], cfg))

@@ -238,6 +238,12 @@ def _check_statute_chapter(src, text, what_is):
     if (not chapter or not re.match(rf"Chapter {chapter.group(1)} — ", first)
             or not _squash(src["title"]).startswith(_squash(first))):
         raise ValueError(f"{src['id']}: {what_is} is not {src['citation']}: its first line is {first[:60]!r}")
+    in_title = re.search(r"\((\d{4} Edition)\)\s*$", src["title"])
+    printed = _EDITION.search(text)
+    if not in_title or not printed or in_title.group(1).upper() != printed.group(1):
+        raise ValueError(f"{src['id']}: {what_is} is not {src['citation']} as titled: the seed title names edition "
+                         f"{in_title.group(1) if in_title else None!r}, the page prints "
+                         f"{printed.group(1) if printed else None!r} (edition mismatch)")
     return True
 
 

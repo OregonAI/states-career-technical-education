@@ -87,3 +87,36 @@ def test_a_whole_chapter_is_the_cited_chapter_when_its_heading_is_the_seed_title
 def test_a_statute_cited_another_way_is_left_to_the_shared_title_check():
     src = {"id": "x", "jurisdiction": "oregon", "doc_type": "statute", "citation": "Chapter 12", "title": "Some Act"}
     assert states.hook("oregon", "check_identity")(src, "Some Act\n", "page") is False
+
+
+def test_identity_refuses_text_that_prints_a_later_operative_date():
+    later = ors(SLICE) + ("Note: The amendments to 327.372 by section 5, chapter 1, Oregon Laws 2027, become "
+                          "operative July 1, 2999.\n")
+    with pytest.raises(ValueError, match="2999-07-01"):
+        states.check_identity(entry(), later, "html")
+    past = later.replace("2999", "2001")
+    states.check_identity(entry(), past, "html")
+
+
+def test_identity_for_a_range_requires_the_last_cited_section_to_be_the_last_body_heading():
+    text = ors({"section_start": "327.367", "section_end_before": "327.376"})
+    src = entry(citation="ORS 327.367 to 327.372", slice={"section_start": "327.367", "section_end_before": "327.376"})
+    states.check_identity(src, text, "html")
+    # the slice runs past the cited range: the same text is not "ORS 327.367 to 327.367"
+    with pytest.raises(ValueError, match="not ORS 327.367 to 327.367"):
+        states.check_identity({**src, "citation": "ORS 327.367 to 327.367"}, text, "html")
+    with pytest.raises(ValueError, match="not ORS 327.367"):
+        states.check_identity({**src, "citation": "ORS 327.367"}, text, "html")
+
+
+CHAPTER_SRC = {"id": "or-ors-327", "jurisdiction": "oregon", "doc_type": "statute", "citation": "ORS chapter 327",
+               "title": "Chapter 327 — State Financing of Early Learning and Elementary and Secondary Education (2025 Edition)"}
+
+
+def test_a_chapter_page_of_another_edition_is_not_the_edition_in_the_seed_title():
+    states.check_identity(CHAPTER_SRC, ors(), "html")
+    newer = ors().replace("2025 EDITION", "2027 EDITION")
+    with pytest.raises(ValueError, match="edition"):
+        states.check_identity(CHAPTER_SRC, newer, "html")
+    with pytest.raises(ValueError, match="edition"):
+        states.check_identity({**CHAPTER_SRC, "title": CHAPTER_SRC["title"].replace("(2025 Edition)", "")}, ors(), "html")

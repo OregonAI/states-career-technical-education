@@ -213,7 +213,8 @@ def check(sources, config=CONFIG) -> list[str]:
                             f"from the snapshot and seed entry")
         eff, version = doc_dates(src, text)
         for key, want in (("effective_date", eff), ("source_version", version),
-                          ("source_format", fmt), ("conversion_notes", notes)):
+                          ("source_format", fmt), ("conversion_notes", notes),
+                          ("erf_id", src.get("erf_id") or None)):
             if fm.get(key) != want:
                 problems.append(f"{sid}: document frontmatter {key} is {fm.get(key)!r}, "
                                 f"the ingester derives {want!r}")
