@@ -1,7 +1,8 @@
 """Seam: src.states (to_text, check_identity, source_version) for Oregon's ORS chapter pages. Fixture:
-tests/fixtures/oregon/ors-327-excerpt.html is real bytes from the Legislature's chapter 327 page (fetched
-2026-11-19): the page head, its first paragraphs, the contents entries, and the body from ORS 327.367 to
-the entry for 327.376."""
+tests/fixtures/oregon/ors-327-excerpt.html is cut, with unchanged bytes, from the committed snapshot
+_meta/snapshots/or-ors-327-372.html (the Legislature's chapter 327 page, fetched 2026-11-19): lines 1-1181 (page head,
+first paragraphs, contents list up to the entry for 327.372), lines 9928-10288 (the body from the heading of 327.367 to
+the end of the 327.376 entry), and the closing tags."""
 from pathlib import Path
 
 import pytest
@@ -35,10 +36,25 @@ def test_a_slice_is_the_provision_from_its_heading_to_the_line_before_the_next_h
     assert not any(l.startswith("327.376") for l in lines)
 
 
-def test_the_whole_chapter_page_keeps_the_edition_line_and_its_contents_list():
+def test_the_whole_chapter_page_keeps_the_edition_line_and_prints_the_contents_list_before_the_body():
     text = ors()
-    assert text.splitlines()[0] == "Chapter 327 — State Financing of Early Learning and Elementary and Secondary Education"
-    assert "2025 EDITION" in text.splitlines()
+    lines = text.splitlines()
+    assert lines[0] == "Chapter 327 — State Financing of Early Learning and Elementary and Secondary Education"
+    assert "2025 EDITION" in lines
+    heads = [i for i, l in enumerate(lines) if l.startswith("327.372 ")]
+    assert len(heads) == 2                      # the contents entry, then the heading of the body
+    assert lines[heads[1]].startswith(lines[heads[0]] + ".")   # the body repeats the contents title, then "."
+
+
+def test_the_fixture_is_unchanged_snapshot_bytes():
+    snap = (Path(__file__).resolve().parent.parent.parent / "_meta" / "snapshots" / "or-ors-327-372.html").read_bytes()
+    snap_lines = snap.splitlines(keepends=True)
+    fix_lines = PAGE.splitlines(keepends=True)
+    head = fix_lines[:1181]
+    assert head == snap_lines[:1181]
+    body_start = fix_lines.index(snap_lines[9927], 1181)
+    body = fix_lines[body_start:body_start + 361]
+    assert body == snap_lines[9927:10288]
 
 
 def test_a_slice_that_names_a_section_the_page_does_not_print_is_refused():
