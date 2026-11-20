@@ -246,11 +246,11 @@ def orphans(all_sources, config=CONFIG) -> list[str]:
 
 
 def make_fetcher(config, cls=Fetcher):
-    """The corpus's one Fetcher: the toolkit's honest User-Agent and per-host rate limit, as shipped.
-    The toolkit's curl transport (`curl_on_challenge`, ADR-0018, awaiting the owner's confirmation) is left
-    off: corpus rule 9 says a bot challenge is never worked around, so a challenged host stays a refusal
-    and its entry becomes a stub. Turning it on is an owner decision."""
-    return cls(config)
+    """The corpus's one Fetcher, built as states-government-it builds its own (owner decision 2026-11-19: the
+    same toolkit fetch rules): the toolkit's honest User-Agent and per-host rate limit, plus its curl transport
+    when a host challenges the Python client (`curl_on_challenge`, ADR-0018), which sends the same User-Agent.
+    The pinned toolkit (v1.37.1) has the flag, so it is passed directly. A host that still refuses is a stub."""
+    return cls(config, curl_on_challenge=True)
 
 
 def run(sources, fetcher, refetch, config=CONFIG):
