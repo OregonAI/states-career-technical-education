@@ -1,0 +1,1260 @@
+# Idaho seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-11-19; no drift run was made.
+# Idaho has two Perkins plan sources: the 2026 modification in the WIOA combined plan (DOL portal, four Plan Guide blocks) and the Division's own 2024 plan PDF.
+sources:
+- id: id-perkins-plan-a
+  sha256: "143ee40e7b44485997f82d0226b82690e0c61c23baee59755206201928742687"
+  url: https://wioaplans.dol.gov/node/688126
+  format: html
+  citation: Idaho PYs 2026-2027 (Mod), Perkins V State Plan, block a. Plan Development and Consultation
+  title: 'Perkins Career and Technical Education Program: Plan Development and Consultation'
+  identity_text: Perkins Career and Technical Education Program - Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: idaho
+  issuing_body: Idaho State Board for Career Technical Education (the State Board of Education), Idaho Division of Career
+    Technical Education; filed with the U.S. Department of Labor in the combined plan of the Idaho Workforce Development Council
+  tags:
+  - governance
+  - accountability
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'Block a of the Perkins V section of Idaho''s WIOA combined state plan, the 2026 modification ''Idaho PYs
+    2026-2027 (Mod)'' on the DOL WIOA State Plan Portal (the source of record for a combined plan, spec Perkins plans 4).
+    Plan Guide II.A: how the plan was developed with stakeholders, consultation with State agencies on reserved funds, and
+    public comment. One document per Plan Guide block (spec, Perkins plans 1); the portal''s federal prompts are left out
+    and the state''s answer is kept. The Title II, Title I and other partner-program sections of the same plan are not here
+    (spec, Boundaries).'
+  currency_note: 'Read through the Fetcher on 2026-11-19: the portal node''s title is ''Idaho PYs 2026-2027 (Mod) - Perkins
+    Career and Technical Education Program - Plan Development and Consultation'' and the page marks the plan ''2 Year Modification''.
+    The state''s answers restate the Division''s 2024 standalone plan PDF with edits (that PDF is not seeded; see left_out).'
+- id: id-perkins-plan-b
+  sha256: "e6fe2478db9334ba1f2d63fbdfe047680fb96eef46a39b42a26a62c5337af7a4"
+  url: https://wioaplans.dol.gov/node/688411
+  format: html
+  citation: Idaho PYs 2026-2027 (Mod), Perkins V State Plan, block b. Program Administration and Implementation
+  title: 'Perkins Career and Technical Education Program: Program Administration and Implementation'
+  identity_text: Perkins Career and Technical Education Program - Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: idaho
+  issuing_body: Idaho State Board for Career Technical Education (the State Board of Education), Idaho Division of Career
+    Technical Education; filed with the U.S. Department of Labor in the combined plan of the Idaho Workforce Development Council
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - credit-transfer
+  - special-populations
+  - educators
+  - work-based-learning
+  - career-advising
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'Block b of the Perkins V section of Idaho''s WIOA combined state plan, the 2026 modification ''Idaho PYs
+    2026-2027 (Mod)'' on the DOL WIOA State Plan Portal (the source of record for a combined plan, spec Perkins plans 4).
+    Plan Guide II.B: the State''s vision, how CTE programs and programs of study are approved and supported, special populations,
+    and teacher and faculty preparation. One document per Plan Guide block (spec, Perkins plans 1); the portal''s federal
+    prompts are left out and the state''s answer is kept. The Title II, Title I and other partner-program sections of the
+    same plan are not here (spec, Boundaries).'
+  currency_note: 'Read through the Fetcher on 2026-11-19: the portal node''s title is ''Idaho PYs 2026-2027 (Mod) - Perkins
+    Career and Technical Education Program - Program Administration and Implementation'' and the page marks the plan ''2 Year
+    Modification''. The state''s answers restate the Division''s 2024 standalone plan PDF with edits (that PDF is not seeded; see left_out).'
+- id: id-perkins-plan-c
+  sha256: "d0c7d62d1e0b4272862b810d8b8c60bf95739ac34880486a1fd28eebd921ae8e"
+  url: https://wioaplans.dol.gov/node/688696
+  format: html
+  citation: Idaho PYs 2026-2027 (Mod), Perkins V State Plan, block c. Fiscal Responsibility
+  title: 'Perkins Career and Technical Education Program: Fiscal Responsibility'
+  identity_text: Perkins Career and Technical Education Program - Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: idaho
+  issuing_body: Idaho State Board for Career Technical Education (the State Board of Education), Idaho Division of Career
+    Technical Education; filed with the U.S. Department of Labor in the combined plan of the Idaho Workforce Development Council
+  tags:
+  - funding
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'Block c of the Perkins V section of Idaho''s WIOA combined state plan, the 2026 modification ''Idaho PYs
+    2026-2027 (Mod)'' on the DOL WIOA State Plan Portal (the source of record for a combined plan, spec Perkins plans 4).
+    Plan Guide II.C: approval of eligible recipients, distribution of funds between secondary and postsecondary, formula waivers,
+    reserve funds and the fiscal-effort baseline. One document per Plan Guide block (spec, Perkins plans 1); the portal''s
+    federal prompts are left out and the state''s answer is kept. The Title II, Title I and other partner-program sections
+    of the same plan are not here (spec, Boundaries).'
+  currency_note: 'Read through the Fetcher on 2026-11-19: the portal node''s title is ''Idaho PYs 2026-2027 (Mod) - Perkins
+    Career and Technical Education Program - Fiscal Responsibility'' and the page marks the plan ''2 Year Modification''.
+    The state''s answers restate the Division''s 2024 standalone plan PDF with edits (that PDF is not seeded; see left_out).'
+- id: id-perkins-plan-d
+  sha256: "7f9ac0957f7008af506b947b56f6fb98ea1392026a06450b8574ce21b03c3e59"
+  url: https://wioaplans.dol.gov/node/688981
+  format: html
+  citation: Idaho PYs 2026-2027 (Mod), Perkins V State Plan, block d. Accountability for Results
+  title: 'Perkins Career and Technical Education Program: Accountability for Results'
+  identity_text: Perkins Career and Technical Education Program - Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: idaho
+  issuing_body: Idaho State Board for Career Technical Education (the State Board of Education), Idaho Division of Career
+    Technical Education; filed with the U.S. Department of Labor in the combined plan of the Idaho Workforce Development Council
+  tags:
+  - accountability
+  - special-populations
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'Block d of the Perkins V section of Idaho''s WIOA combined state plan, the 2026 modification ''Idaho PYs
+    2026-2027 (Mod)'' on the DOL WIOA State Plan Portal (the source of record for a combined plan, spec Perkins plans 4).
+    Plan Guide II.D: the program quality indicator, the procedure for setting State determined performance levels, the response
+    to comments and how gaps are addressed. One document per Plan Guide block (spec, Perkins plans 1); the portal''s federal
+    prompts are left out and the state''s answer is kept. The Title II, Title I and other partner-program sections of the
+    same plan are not here (spec, Boundaries).'
+  currency_note: 'Read through the Fetcher on 2026-11-19: the portal node''s title is ''Idaho PYs 2026-2027 (Mod) - Perkins
+    Career and Technical Education Program - Accountability for Results'' and the page marks the plan ''2 Year Modification''.
+    The state''s answers restate the Division''s 2024 standalone plan PDF with edits (that PDF is not seeded; see left_out). The State Performance Level table
+    by year is not in this block''s answer: it is printed only in the Division''s 2024 plan PDF (not seeded; see left_out).'
+- id: id-idc-33-22
+  sha256: "7d95a3e9318398f5e14352787139a3f28c4dff2a5c81c4c786ae2a1c5a063f08"
+  url: https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title33/T33CH22.pdf
+  format: pdf
+  citation: Idaho Code, Title 33, Chapter 22
+  title: 'Chapter 22: Vocational Education -- Federal Aid'
+  doc_type: statute
+  jurisdiction: idaho
+  issuing_body: Idaho Legislature; published by the Legislative Services Office
+  recheck: monthly
+  tags:
+  - governance
+  - funding
+  - educators
+  - credit-transfer
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'The CTE chapter, taken whole (spec, Corpus rules 4): 33-2201 (assent to the Smith-Hughes Act), 33-2202 (the
+    State Board of Education is the State Board for Career Technical Education; defines ''career technical education'' for
+    Title 33), 33-2203 (further powers, plans, teacher qualifications), 33-2204 (meetings), 33-2205 (administrator and the
+    Division of CTE; secondary pathways list and online funding methodology; postsecondary credit transfer; CTE teaching certificates),
+    33-2206 (annual report), 33-2207 (custody of moneys), 33-2211 (powers of the Board, including prescribing programs of
+    study for the technical college and associate of applied science degrees), 33-2214 (Idaho career ready students program
+    and council, run by the State Department of Education) and 33-2215 (added cost funding support program). Every section
+    uses a CTE term, so none is cut.'
+  currency_note: 'Read through the Fetcher on 2026-11-19: the chapter PDF (''Download Entire Chapter (PDF)'' on the Legislature''s
+    chapter page) prints no 33-2208 to 33-2210, 33-2212 or 33-2213. The history note of 33-2205 prints ''am. 2026, ch. 243,
+    sec. 1, p. 1034'', so the amendment of the 2026 session is in this text. The Legislature''s pages say Idaho Statutes are
+    updated to the website July 1 following the legislative session.'
+- id: id-idc-33-123
+  sha256: "74a799563481e1d7cbf0018111842290214749f626eb4e143a8757690439fb04"
+  url: https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH1/SECT33-123/
+  format: html
+  citation: Idaho Code section 33-123
+  title: '33-123: Education for inmates under jurisdiction of department of correction'
+  doc_type: statute
+  jurisdiction: idaho
+  issuing_body: Idaho Legislature; published by the Legislative Services Office
+  tags:
+  - governance
+  - special-populations
+  - level-adult
+  recheck: monthly
+  why_relevant: The State Board for Career Technical Education, with the State Board of Correction, has courses of study 'including
+    career technical training' prepared for prisoners. One short section, taken whole.
+  currency_note: Read through the Fetcher on 2026-11-19 (the Legislature's page for the section alone). History note prints
+    '[33-123, added 1963, ch. 13, sec. 23, p. 27; am. 1982, ch. 64, sec. 1, p. 127; am. 1999, ch. 329, sec. 1, p. 854; am.
+    2009, ch. 28, sec. 1, p. 80; am. 2016, ch. 25, sec. 6, p. 39.]'.
+- id: id-idc-33-124
+  sha256: "a8e2e0e73759a7037d90def66d51aac35f8765fada04ecbf781be4dd9da1a449"
+  url: https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH1/SECT33-124/
+  format: html
+  citation: Idaho Code section 33-124
+  title: '33-124: Special vocational education programs'
+  doc_type: statute
+  jurisdiction: idaho
+  issuing_body: Idaho Legislature; published by the Legislative Services Office
+  tags:
+  - program-approval
+  - special-populations
+  - level-secondary
+  recheck: monthly
+  why_relevant: School districts may submit to the State Board of Education a plan for 'instruction and training for students
+    with disabilities under the age of twenty-two (22) years in vocational education', which the Board may approve or disapprove.
+    Uses the CTE term 'vocational'.
+  currency_note: Read through the Fetcher on 2026-11-19 (the Legislature's page for the section alone). History note prints
+    '[33-124, added 1969, ch. 218, sec. 1, p. 713; am. 2010, ch. 235, sec. 11, p. 551.]'.
+- id: id-idc-33-526
+  sha256: "03c450bffffec0ae95a7c797acfb0e228e3798eb96189402bf1f8eadc4dd9e8a"
+  url: https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH5/SECT33-526/
+  format: html
+  citation: Idaho Code section 33-526
+  title: '33-526: Workforce readiness and career technical education diploma'
+  doc_type: statute
+  jurisdiction: idaho
+  issuing_body: Idaho Legislature; published by the Legislative Services Office
+  tags:
+  - credentials
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Sets the diploma designation for a student who has passed a technical skills assessment and the workplace readiness
+    assessment, and who has both demonstrated competency of CTE program standards (as identified within SkillStack) and
+    earned the workforce readiness badge or a relevant industry certification: the certification is one of two ways to
+    meet the last condition, not a substitute for the competency. The Division of CTE is to create the list of eligible
+    certificates (looked for and not found; see left_out).'
+  currency_note: Read through the Fetcher on 2026-11-19 (the Legislature's page for the section alone). History note prints
+    '[33-526, added 2021, ch. 287, sec. 1, p. 862.]'.
+- id: id-idc-33-1002g
+  sha256: "ccf23facc53f1bd13b199d84c07064a12ca6ae57da68190963eeb30cd92a09c6"
+  url: https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH10/SECT33-1002G/
+  format: html
+  citation: Idaho Code section 33-1002G
+  title: '33-1002G: Career technical center funding and eligibility'
+  doc_type: statute
+  jurisdiction: idaho
+  issuing_body: Idaho Legislature; published by the Legislative Services Office
+  tags:
+  - funding
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: State funding and eligibility criteria for career technical centers, applied for to the Division of CTE by
+    April 15; the rule that implements it is IDAPA 55.01.03.
+  currency_note: Read through the Fetcher on 2026-11-19 (the Legislature's page for the section alone). History note prints
+    'am. 2023, ch. 271, sec. 1, p. 814' as the last amendment.
+- id: id-idc-33-1004b
+  sha256: "9db50c39bacb7196994be3014d6318184570428cab8a790fe235acd6476bb22e"
+  url: https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH10/SECT33-1004B/
+  format: html
+  citation: Idaho Code section 33-1004B
+  title: '33-1004B: Career ladder'
+  doc_type: statute
+  jurisdiction: idaho
+  issuing_body: Idaho Legislature; published by the Legislative Services Office
+  tags:
+  - educators
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Teacher compensation allocation section. Only its subsections (6) and (7) are CTE law: they place career
+    technical education instructional staff holding an occupational specialist certificate on the career ladder by industry
+    experience. The rest is general K-12 compensation and rides along because the section is one unit (the same ground as
+    Oregon''s mixed sections).'
+  currency_note: Read through the Fetcher on 2026-11-19 (the Legislature's page for the section alone). The page prints a
+    long history note; the section was not compared with an earlier text.
+- id: id-idc-33-1614
+  sha256: "91eaccec01e7afa5134bd0178372e8b36b6e6b6eeee29652319e35f607325417"
+  url: https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH16/SECT33-1614/
+  format: html
+  citation: Idaho Code section 33-1614
+  title: '33-1614: Career exploration'
+  doc_type: statute
+  jurisdiction: idaho
+  issuing_body: Idaho Legislature; published by the Legislative Services Office
+  tags:
+  - career-advising
+  - programs-of-study
+  - level-middle-grades
+  - level-secondary
+  recheck: monthly
+  why_relevant: Grade 7 and 8 career exploration courses that 'should align to the "first step" standards set by the state
+    board of education for career technical education', and the parent-approved student career pathway plan. The Division's
+    Board Policy VII.C has the Division review and approve professional development courses under this section, and 'First
+    Steps' is a CTE program area in Board Policy VII.A.
+  currency_note: Read through the Fetcher on 2026-11-19 (the Legislature's page for the section alone). History note prints
+    '[33-1614, added 2023, ch. 243, sec. 1, p. 743.]'.
+- id: id-idc-33-1629
+  sha256: "e5a7a3694ed143152e0c3adb7ea934eaca5be3f18171d882f57f3a011825b893"
+  url: https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH16/SECT33-1629/
+  format: html
+  citation: Idaho Code section 33-1629
+  title: '33-1629: Agricultural and natural resource education programs'
+  doc_type: statute
+  jurisdiction: idaho
+  issuing_body: Idaho Legislature; published by the Legislative Services Office
+  tags:
+  - funding
+  - accountability
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: The Board for Career Technical Education adopts Idaho quality program standards for agricultural and natural
+    resource education in grades 9 to 12, with incentive grants and start-up grants; IDAPA 55.01.04 implements it.
+  currency_note: Read through the Fetcher on 2026-11-19 (the Legislature's page for the section alone). History note prints
+    '[33-1629, added 2014, ch. 124, sec. 1, p. 354; am. 2015, ch. 244, sec. 20, p. 1018; am. 2016, ch. 25, sec. 9, p. 41.]'.
+- id: id-idc-33-1635
+  sha256: "880c40baaa40b935bf9678e608e8f00a4081702089827d3e566b524cd19e3e78"
+  url: https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH16/SECT33-1635/
+  format: html
+  citation: Idaho Code section 33-1635
+  title: '33-1635: Career technical education program quality and workforce readiness incentive program'
+  doc_type: statute
+  jurisdiction: idaho
+  issuing_body: Idaho Legislature; published by the Legislative Services Office
+  tags:
+  - funding
+  - accountability
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: monthly
+  why_relevant: The quality program funding mechanism and the workforce readiness incentive for approved secondary CTE programs,
+    run by the State Board for CTE and the Division. The Division's State Grants Quick Sheet cites this section.
+  currency_note: Read through the Fetcher on 2026-11-19 (the Legislature's page for the section alone). History note prints
+    '[(33-1635) 33-1634; added 2018, ch. 16, sec. 3, p. 21; am. and redesig. 2019, ch. 161, sec. 3, p. 527.]'.
+- id: id-idapa-55-01-03
+  sha256: "5d6eea77b4f173531cce55a81e3c420e2cacfe2b414f49437511db51b5033342"
+  url: https://adminrules.idaho.gov/rules/current/55/550103.pdf
+  format: pdf
+  citation: IDAPA 55.01.03
+  title: 55.01.03 – Rules of Career Technical Centers
+  doc_type: rule
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education (Division of Career Technical Education); published by the Division of Financial
+    Management
+  tags:
+  - funding
+  - program-approval
+  - accountability
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The whole rule chapter (4 pages, every section CTE; spec, Corpus rules 4): how school districts and charter
+    schools establish career technical centers, the component criteria, the application process, added cost unit funding and
+    the accountability requirements. Implements Idaho Code 33-1002G and 33-2203, 33-2205 and 33-2211.'
+  currency_note: 'Read through the Fetcher on 2026-11-19: the file is the Division of Financial Management''s current rule
+    PDF for the chapter (PDF created 2026-06-16); its history notes print ''(7-1-24)''. The Board''s rule page lists 55.01.03
+    among the rules in the 2026-27 rulemaking cycle; the notice and the proposed text were not read.'
+- id: id-idapa-55-01-04
+  sha256: "bd974fb3ee57bc78d70750fbe034ce35926b9bab3a4ad19cdd9e3486ac07bede"
+  url: https://adminrules.idaho.gov/rules/current/55/550104.pdf
+  format: pdf
+  citation: IDAPA 55.01.04
+  title: 55.01.04 – Rules Governing Idaho Quality Program Standards Incentive Grants and Agricultural Education Program Start-Up
+    Grants
+  doc_type: rule
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education (Division of Career Technical Education); published by the Division of Financial
+    Management
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The whole rule chapter (5 pages, every section about agricultural education, a CTE program area): standards
+    and procedures for the Idaho Quality Program Standards Incentive Grants and the Agricultural Education Program Start-up
+    Grants run by the Division. Implements Idaho Code 33-1629.'
+  currency_note: 'Read through the Fetcher on 2026-11-19: current rule PDF for the chapter (PDF created 2026-06-16); its history
+    notes print ''(7-1-24)''. The Board''s rule page lists 55.01.04 among the rules in the 2026-27 rulemaking cycle; the notice
+    and the proposed text were not read.'
+- id: id-idapa-08-02-02-015-04
+  sha256: "e68f6b51f39e758ce7532efac754b93cf82bce2360c1abf7fed9318597ef6b50"
+  url: https://adminrules.idaho.gov/rules/current/08/080202.pdf
+  format: pdf
+  citation: IDAPA 08.02.02.015.04
+  title: 08.02.02.015.04 – Career Technical Certification Requirements (Rules Governing Uniformity)
+  doc_type: rule
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education (Office of the State Board of Education); published by the Division of Financial
+    Management
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 04. Career Technical Certification Requirements.
+    section_end_before: 05. Postsecondary Specialist Certificate.
+  why_relevant: 'Subsection 04 of the rule ''Idaho Educator Credential'': teachers of career technical courses in secondary
+    schools must hold an occupational specialist certificate and an endorsement; the degree-based, occupational specialist
+    and program administrator certificates and their experience requirements. The rest of the chapter is general educator
+    certification (corpus-wide) and is not taken; section 042 (alternative authorization) and 060 (applications) mention CTE
+    only in passing and are left out.'
+  currency_note: 'Read through the Fetcher on 2026-11-19: the compiled chapter PDF prints temporary-rule markers ''(11-4-26)T'' inside
+    this subsection (6 times; the Board''s temporary rule 08-0202-2604, ''Industry Hours for Certification''; the
+    Board''s rule page links its redline). Its other dates inside the subsection are ''(3-15-22)'' (14 times),
+    ''(4-6-23)'' (4 times) and ''(7-1-26)'' (once, after the program administrator certificate paragraph, a 2026
+    amendment). A permanent version of the temporary rule may follow.'
+- id: id-sboe-policy-vii-a
+  sha256: "135b938e3f979fafd3a34ac967dee53078c10731ad0f83809fc0b4198dc7d13c"
+  url: https://boardofed.idaho.gov/wp-content/uploads/2026/08/VIIA-CTE-General-Policies-and-Definitions-0826.pdf
+  format: pdf
+  citation: Idaho State Board of Education Governing Policies and Procedures, Section VII.A
+  title: Governing Policies and Procedures, Section VII.A. General Policies and Definitions
+  doc_type: policy
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education
+  tags:
+  - governance
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: 'The Board''s policy on the Division of CTE: purpose, delegation to the Administrator, definitions (concentrator,
+    technical advisory committee, technical skill assessment, workplace readiness assessment) and the Division''s functions
+    and program organization.'
+  currency_note: 'Read through the Fetcher on 2026-11-19: the policy PDF prints ''August 2026'' under its heading (SECTION:
+    VII. DIVISION OF CAREER TECHNCIAL EDUCATION, as spelled in the file) and is the file the Board''s policy page offers as
+    ''Download VII.A. General Policies and Definitions''.'
+- id: id-sboe-policy-vii-b
+  sha256: "b2e152d5058b3d476bafab0e369d32d1a008fd91a54eee8b7a050589fd8aa622"
+  url: https://boardofed.idaho.gov/wp-content/uploads/2026/08/VIIB-CTE-Program-Delivery-0826.pdf
+  format: pdf
+  citation: Idaho State Board of Education Governing Policies and Procedures, Section VII.B
+  title: Governing Policies and Procedures, Section VII.B. Program Delivery
+  doc_type: policy
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education
+  tags:
+  - program-approval
+  - programs-of-study
+  - funding
+  - work-based-learning
+  - credentials
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: 'The Board''s policy on how CTE programs are delivered and approved: cluster and pathway program requirements,
+    secondary program approval (applications to the Division by February 15), allowable use of program added-cost funds, postsecondary
+    programs at the six technical colleges, and pathway standards.'
+  currency_note: 'Read through the Fetcher on 2026-11-19: the policy PDF prints ''August 2026'' under its heading (SECTION:
+    VII. DIVISION OF CAREER TECHNCIAL EDUCATION, as spelled in the file) and is the file the Board''s policy page offers as
+    ''Download VII.B. Program Delivery''.'
+- id: id-sboe-policy-vii-c
+  sha256: "ff41a742bb4c861331495eaf36d3cfc97f40ebb7c9a1661c507a1bbf99026e76"
+  url: https://boardofed.idaho.gov/wp-content/uploads/2026/08/VIIC-CTE-Certification-0826.pdf
+  format: pdf
+  citation: Idaho State Board of Education Governing Policies and Procedures, Section VII.C
+  title: Governing Policies and Procedures, Section VII.C. Career Technical Educator Certification
+  doc_type: policy
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The Board''s policy on CTE educator certification: endorsements by program area, with the industry experience
+    required for each, and the Division''s review of professional development courses under Idaho Code 33-1614.'
+  currency_note: 'Read through the Fetcher on 2026-11-19: the policy PDF prints ''August 2026'' under its heading (SECTION:
+    VII. DIVISION OF CAREER TECHNCIAL EDUCATION, as spelled in the file) and is the file the Board''s policy page offers as
+    ''Download VII.C. Career Technical Educator Certification''. The Board''s policy page lists a redline of this policy (VII.C.
+    Career Technical Educator Certification - Redline, October 2026) among policies under review; it is a proposed change
+    and is not read here.'
+- id: id-sboe-policy-vii-d
+  sha256: "2b854de234c820b819ced5dc5a49d8b47982912f35cc372d99b7f34049570613"
+  url: https://boardofed.idaho.gov/wp-content/uploads/2026/05/VIID-Misc-Grant-Program-Standards-and-Requirements-1024.pdf
+  format: pdf
+  citation: Idaho State Board of Education Governing Policies and Procedures, Section VII.D
+  title: Governing Policies and Procedures, Section VII.D. Miscellaneous Grant Program Standards and Requirements
+  doc_type: policy
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The Board''s policy on the agricultural education grants under Idaho Code 33-1629: the Idaho Agricultural
+    Education Quality Program Standards, incentive grants and start-up grants (the rule is IDAPA 55.01.04).'
+  currency_note: 'Read through the Fetcher on 2026-11-19: the policy PDF prints ''October 2024'' under its heading (SECTION:
+    VII. DIVISION OF CAREER TECHNCIAL EDUCATION, as spelled in the file) and is the file the Board''s policy page offers as
+    ''Download VII.D. Miscellaneous Grant Program Standards and Requirements''.'
+- id: id-sboe-policy-iii-g-4
+  sha256: "e90a3e820eb5d3a9beff0ee2f003af914eccc972f426b7a7d94da1b9336196f9"
+  url: https://boardofed.idaho.gov/wp-content/uploads/2026/05/III.G.-Postsecondary-Program-Review-and-Approval-08-2025.pdf
+  format: pdf
+  citation: Idaho State Board of Education Governing Policies and Procedures, Section III.G, section 4
+  title: 'Governing Policies and Procedures, Section III.G. Postsecondary Program Review and Approval: Section 4, Career Technical
+    Program Proposal Submission and Approval'
+  doc_type: policy
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education
+  tags:
+  - program-approval
+  - governance
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 4. Career Technical Program Proposal Submission and Approval
+    section_end_before: 5. Sunset Clause for Academic and Career Technical Program Approval
+  why_relevant: The part of the Board's postsecondary program review and approval policy that sets which career technical
+    program actions need a Full Proposal (Board or State Administrator approval, $250,000 financial impact line), a Short
+    Proposal or a Letter of Notification, to the Division of CTE. This is where Idaho approves new postsecondary CTE programs
+    and certificates. III.G as a whole also covers academic programs, which corpus 3 owns, so only the career technical sections
+    are cut here.
+  currency_note: 'Read through the Fetcher on 2026-11-19: the policy PDF prints ''August 2025'' under its heading. The Board''s
+    policy page lists a redline of III.G (October 2026) among policies under review; it is a proposed change and is not read
+    here.'
+- id: id-sboe-policy-iii-g-8
+  sha256: "e90a3e820eb5d3a9beff0ee2f003af914eccc972f426b7a7d94da1b9336196f9"
+  url: https://boardofed.idaho.gov/wp-content/uploads/2026/05/III.G.-Postsecondary-Program-Review-and-Approval-08-2025.pdf
+  format: pdf
+  citation: Idaho State Board of Education Governing Policies and Procedures, Section III.G, section 8
+  title: 'Governing Policies and Procedures, Section III.G. Postsecondary Program Review and Approval: Section 8, Career Technical
+    Program Reduction, Termination, Prioritization, and Inactivation'
+  doc_type: policy
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education
+  tags:
+  - program-approval
+  - governance
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 8. Career Technical Program Reduction, Termination, Prioritization, and Inactivation
+    section_end_before: 9. Program Exemption Process
+  why_relevant: The part of the same policy on reducing, terminating, prioritizing and inactivating career technical programs.
+    III.G as a whole also covers academic programs, which corpus 3 owns, so only the career technical sections are cut here.
+  currency_note: 'Read through the Fetcher on 2026-11-19: the policy PDF prints ''August 2025'' under its heading. The Board''s
+    policy page lists a redline of III.G (October 2026) among policies under review; it is a proposed change and is not read
+    here.'
+- id: id-sboe-policy-iii-q-3
+  sha256: "a870d9b7f7a6f20d778867f529a2281a71bfa101fb5db4133e15140fc95ed279"
+  url: https://boardofed.idaho.gov/wp-content/uploads/2026/08/IIIQ-Admission-Standards-0626.pdf
+  format: pdf
+  citation: Idaho State Board of Education Governing Policies and Procedures, Section III.Q, section 3
+  title: 'Governing Policies and Procedures, Section III.Q. Admission Standards: Section 3, Career Technical Program Admission'
+  doc_type: policy
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education
+  tags:
+  - program-approval
+  - governance
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 3. Career Technical Program Admission
+    section_end_before: <end of the PDF>
+  why_relevant: 'The part of the Board''s admission standards policy that applies only to career technical programs: a technical
+    certificate or Associate of Applied Science program admits by the institution''s academic admission standards plus
+    program admission by the program''s capacity and its academic or physical requirements, and each institution sets
+    and publishes career technical program placement criteria. It binds the technical colleges. Sections 1 and 2
+    (institution policies and academic admission) are general admission standards for every postsecondary program and
+    are not taken (spec, Boundaries).'
+  currency_note: 'Read through the Fetcher on 2026-11-19: the policy PDF prints ''June 2026'' on its SUBSECTION line at its head. The
+    running header is not repeated on the pages after the first, so the slice prints no month and its source_version is
+    empty. Section 3 is the last section of the PDF, so the slice runs to its end.'
+- id: id-sboe-policy-iii-y-2c
+  sha256: "d60d64c7a53083c02af0bae81a209e90f6eb2af6036424c18b46bc4879844727"
+  url: https://boardofed.idaho.gov/wp-content/uploads/2026/05/IIIY-Advanced-Opportunities-0224.pdf
+  format: pdf
+  citation: Idaho State Board of Education Governing Policies and Procedures, Section III.Y, section 2(c)
+  title: 'Governing Policies and Procedures, Section III.Y. Advanced Opportunities: Section 2(c), Microcredentials'
+  doc_type: policy
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education
+  tags:
+  - credentials
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: c. Microcredentials
+    section_end_before: d. International Baccalaureate (IB)
+  why_relevant: 'The definition in the Advanced Opportunities policy that is career technical only: microcredentials (as defined in
+    Board Policy III.E) replace technical competency credits (TCC), and a student who completed a secondary program
+    previously approved for technical competency credits is awarded credit on matriculating to the participating
+    postsecondary institution under the TCC articulation agreement in place when the student entered the program. The
+    rest of the policy (Advanced Placement, dual credit, International Baccalaureate and their standards) is general
+    advanced-opportunities law that corpus 4 owns (spec, Boundaries).'
+  currency_note: 'Read through the Fetcher on 2026-11-19: the policy PDF prints ''February 2024'' on its SUBSECTION line and in its
+    page headers; no page header falls inside this slice, so its source_version is empty. The Board''s Section III page
+    lists the file under the Download link for III.Y.'
+- id: id-sboe-policy-iii-y-3d
+  sha256: "d60d64c7a53083c02af0bae81a209e90f6eb2af6036424c18b46bc4879844727"
+  url: https://boardofed.idaho.gov/wp-content/uploads/2026/05/IIIY-Advanced-Opportunities-0224.pdf
+  format: pdf
+  citation: Idaho State Board of Education Governing Policies and Procedures, Section III.Y, section 3(d)
+  title: 'Governing Policies and Procedures, Section III.Y. Advanced Opportunities: Section 3(d), Microcredential Standards'
+  doc_type: policy
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education
+  tags:
+  - credentials
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: d. Microcredential Standards
+    section_end_before: <end of the PDF>
+  why_relevant: 'The standards for microcredentials in the Advanced Opportunities policy, all career technical: CTE programs are
+    delivered through comprehensive high schools, career technical centers and the technical college system;
+    microcredentials are tracked as digital badges on a platform the Division of CTE approves and maintains; badges are
+    awarded on validated skills, with program standards built for each badge with industry, faculty and agency staff;
+    and microcredentials may be stacked toward credit for prior learning, a certificate or a degree. It is the last
+    paragraph of the policy.'
+  currency_note: 'Read through the Fetcher on 2026-11-19: same PDF as id-sboe-policy-iii-y-2c (''February 2024''); no page header
+    falls inside this slice, so its source_version is empty.'
+- id: id-eo-2026-05
+  sha256: "29cc841e6760f386841a1ea05e4bb255c83ab72ebb52972cd14a297048c5d95b"
+  url: https://gov.idaho.gov/wp-content/uploads/2026/06/eo-2026-05.pdf
+  format: pdf
+  citation: Executive Order No. 2026-05
+  title: 'Executive Order No. 2026-05: Creation of the State Workforce PELL Coordinating Council'
+  doc_type: executive_order
+  jurisdiction: idaho
+  issuing_body: Office of the Governor of Idaho
+  tags:
+  - program-approval
+  - governance
+  - credentials
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Creates the council that, for the Workforce Pell Grant program, recommends eligibility criteria, keeps the
+    Eligible Program Registry and recommends programs for approval or removal to the Governor; the Administrator of the Division
+    of CTE co-chairs it. Workforce Pell program approval belongs in this corpus (spec, Boundaries).
+  currency_note: 'Read through the Fetcher on 2026-11-19: the order prints ''this 10 day of June in the year of our Lord two
+    thousand and twenty-six''. The PDF''s text layer has recognition errors (for example ''HR. 1'', ''ofIdaho''), so the ingester''s
+    text will carry them; no later order amending or repealing it was seen on the Governor''s list.'
+- id: id-idcte-assignment-credential-manual
+  sha256: "626696efa993d44e58d23af2fe1e9059e315cb43c1bb0e991f6991214ef7f556"
+  url: https://cte.idaho.gov/wp-content/uploads/2026/08/20262027-Assignment-Manual.html
+  format: html
+  citation: Idaho CTE Assignment Credential Manual, school year 2026-2027
+  title: Idaho CTE Assignment Credential Manual
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: Lists each CTE course assignment by code, title and description with the endorsements qualified to teach it,
+    to 'align the endorsements listed on your educator credential with the course assignments you are legally authorized to
+    teach'. The Division's educator certification team oversees it.
+  currency_note: 'Read through the Fetcher on 2026-11-19: the file prints ''For school year 20262027'' and ''Updated: 2026-06-23'' (a
+    1.7 MB HTML file that its Smartsheet links point out of). No instrument that makes the manual binding was found:
+    IDAPA 08.02.02 section 004 (incorporation by reference), read in the committed snapshot of the chapter PDF,
+    incorporates two documents only (Standards for Idaho School Buses and Operations, and Operating Procedures for Idaho
+    Public Driver Education Programs), and no seeded snapshot names the manual. It is held because the Division
+    maintains it as the list that aligns a credential with the assignments it authorizes; how it binds is not confirmed.'
+- id: id-idcte-approved-industry-certifications
+  sha256: "f21e9bf7183cdc63986e8f7854976d888e9d40af6adaf673c1a3b8023f1eece8"
+  url: https://cte.idaho.gov/wp-content/uploads/2026/09/es-ec-approved-industry-certification-list.pdf
+  format: pdf
+  citation: Approved Industry Certifications (Idaho Division of Career Technical Education)
+  title: Approved Industry Certifications
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - credentials
+  - educators
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The industry certifications the Division approves, by program area, that qualify a person for a Limited Occupational
+    Specialist teaching certificate. Idaho Code 33-2205(6)(a)(i) and IDAPA 08.02.02.015.04 make 'an approved industry certification
+    ... as defined by (or approved by) the division of career technical education' a route to a CTE certificate, so the list
+    is a designation list made binding.
+  currency_note: 'Read through the Fetcher on 2026-11-19: a 10-page PDF titled ''Approved Industry Certifications'' with no date on
+    its first page; every running page header from page 2 prints ''Updated 10/22/2026'' (the upload path is 2026/09),
+    which is its source_version.'
+- id: id-idcte-tac-guidance
+  sha256: "54bd6770b19e915af95ae7f08d89a1b332706586bd4adbc2c6a7822b1798aaf1"
+  url: https://cte.idaho.gov/wp-content/uploads/2026/08/ps-pq-tac-guidance-document.pdf
+  format: pdf
+  citation: Idaho Division of Career Technical Education, Technical Advisory Committee Guidance Document, effective July 1,
+    2026
+  title: Technical Advisory Committee Guidance Document
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: How technical advisory committees are created, run and reported. Board Policy VII.B requires an active technical
+    advisory committee for cluster and pathway programs and makes its recommendations part of program approval, and the guidance
+    says all secondary and postsecondary CTE programs must have one (IDAPA 55.01.03.102.02(c) for career technical centers).
+  currency_note: 'Read through the Fetcher on 2026-11-19: the PDF prints ''Effective: July 1, 2026'' and ''Last updated: 1
+    July 2026'' (22 pages). Whether the Board or the rules adopt the guidance as such was not found; it states the requirement
+    itself and cites Board Policy VII and IDAPA 55.01.03.'
+- id: id-idcte-perkins-subrecipient-handbook
+  sha256: "c77c349cadc32e89d6991cb928fce4642ac5891433843f48c7e80669c3c888a3"
+  url: https://cte.idaho.gov/wp-content/uploads/2026/08/ps-frp-pm-subrecipient-handbook.pdf
+  format: pdf
+  citation: Perkins V Subrecipient Handbook, October 21, 2026
+  title: Perkins V Subrecipient Handbook
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - funding
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Division''s handbook for local Perkins V recipients: eligibility, award period, allocation, supplement-not-supplant,
+    consortia, the comprehensive local needs assessment, monitoring, performance improvement plans, allowable activities and
+    expenditure and reimbursement procedures. Linked from the Division''s Perkins V page as ''Perkins Subrecipient Handbook''.'
+  currency_note: 'Read through the Fetcher on 2026-11-19: the cover prints ''OCTOBER 21, 2026'' (30 pages). Appendix B names three
+    Excel applications (secondary, postsecondary and postsecondary nontraditional) and links each on page 17 at
+    portal.cte.idaho.gov; the host refuses an honest fetch (TLS chain incomplete), so they are stubs.'
+- id: id-idcte-state-grants-quick-sheet
+  sha256: "b0450791206e861e5419df0ad3e3f01a9e41cd89bbccc9ecb6c11a159cddf8b8"
+  url: https://cte.idaho.gov/wp-content/uploads/2026/07/ps-pq-gr-quick-sheet.pdf
+  format: pdf
+  citation: IDCTE State Grants Quick Sheet, January 2026
+  title: IDCTE State Grants - Quick Sheet
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  why_relevant: Eligibility metrics, uses of funds and timelines for the Program Quality Initiative (incentive awards, technical
+    assistance grants, establishment grants) and the Workforce Readiness Incentive, 'in accordance with Idaho Code 33-1635'.  The
+    thresholds include, for example, that at least 90 percent of eligible students completed the technical skills assessment
+    for an automatic $5,000 incentive award.
+  currency_note: 'Read through the Fetcher on 2026-11-19: the sheet prints ''January 2026'' on a line of its own (its source_version)
+    and says ''WRI is currently being revised for 26/27'', so its Workforce Readiness Incentive column may be behind the
+    Division''s current practice.'
+- id: id-idcte-secondary-occupational-specialist-application
+  url: https://cte.idaho.gov/wp-content/uploads/2026/07/es-ec-in-sec-occupational-specialist-application.pdf
+  format: pdf
+  citation: Secondary Occupational Specialist Application Packet
+  title: Application Packet for Idaho CTE Occupational Specialist Educator Certification
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - educators
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form: the spec keeps forms and blank templates as stubs (Out; Corpus rules 6). The 9-page PDF is headed
+    ''APPLICATION PACKET FOR Idaho CTE Occupational Specialist Educator Certification'' (initial, interim completer, revision,
+    reinstatement); the requirements it applies are in IDAPA 08.02.02.015.04 and Board Policy VII.C, which are seeded.'
+  why_relevant: The Division's application for the secondary occupational specialist certificate, linked on its 'Become a
+    CTE Teacher' page as 'Secondary Occupational Specialist Application'.
+- id: id-idcte-postsecondary-occupational-specialist-application
+  url: https://cte.idaho.gov/wp-content/uploads/2026/07/es-ec-in-ps-occupational-specialist-application.pdf
+  format: pdf
+  citation: Postsecondary Occupational Specialist Application
+  title: Application Packet for Idaho CTE Postsecondary Occupational Specialist Educator Certification
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - educators
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form: the spec keeps forms and blank templates as stubs (Out; Corpus rules 6). The 9-page PDF is headed
+    ''APPLICATION PACKET FOR Idaho CTE Postsecondary Occupational Specialist Educator Certification''; the Division''s ''Become
+    a CTE Teacher'' page links it as ''Postsecondary Occupational Specialist Application''.'
+  why_relevant: The Division's application for the postsecondary occupational specialist certificate.
+- id: id-idcte-secondary-degree-based-application
+  url: https://cte.idaho.gov/wp-content/uploads/2026/07/es-ec-in-sec-degree-based-application.pdf
+  format: pdf
+  citation: Secondary Degree-Based Application
+  title: Application Packet for Idaho CTE Secondary Degree Based Career Technical Application
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - educators
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form: the spec keeps forms and blank templates as stubs (Out; Corpus rules 6). The 6-page PDF is headed
+    ''APPLICATION PACKET FOR Idaho CTE Secondary Degree Based Career Technical Application''; the Division''s ''Become a CTE
+    Teacher'' page links it as ''Secondary Degree-Based Application''.'
+  why_relevant: The Division's application for the degree-based career technical certificate.
+- id: id-idcte-secondary-program-request-application
+  url: https://form.jotform.com/262365541396160
+  format: html
+  citation: 2027-2028 Secondary Program Request Application
+  title: 2027-2028 Secondary Program Request Application
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form: the spec keeps forms and blank templates as stubs (Out; Corpus rules 6). An online form (Jotform)
+    linked from the Division''s ''Middle School and Secondary Program Requests'' page as ''2027-28 Secondary Program Request
+    Application''; the form''s page title is ''2027-2028 Secondary Program Request Application''. The criteria it applies
+    are in Board Policy VII.B, which is seeded.'
+  why_relevant: The application a local education agency files to establish a new secondary CTE program, change a program
+    type or reactivate an inactive program (due February 15 per Board Policy VII.B).
+- id: id-idcte-middle-school-program-request-application
+  url: https://form.jotform.com/262364639755166
+  format: html
+  citation: 2027-2028 Middle School Program Request Application
+  title: '2027-2028 Program Request Application: Middle School (Grades 7-8)'
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - program-approval
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form: the spec keeps forms and blank templates as stubs (Out; Corpus rules 6). An online form (Jotform)
+    linked from the Division''s ''Middle School and Secondary Program Requests'' page as ''2027-28 Middle School Program Request
+    Application''; the form''s page title is ''2027-2028 Program Request Application: Middle School (Grades 7-8)''.'
+  why_relevant: The application for a middle school CTE program.
+- id: id-idcte-potential-pathway-application
+  url: https://form.jotform.com/262365968682171
+  format: html
+  citation: Potential IDCTE Pathway Application
+  title: Potential IDCTE Pathway Application
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form: the spec keeps forms and blank templates as stubs (Out; Corpus rules 6). An online form (Jotform) linked
+    from the Division''s ''Potential Secondary Pathway Program Request'' page as ''Open the Potential IDCTE Pathway
+    Application''; the form''s page title is ''Potential IDCTE Pathway Application''. The same page also links
+    ''Potential Pathway Application'' to https://idahocte.jotform.com/233315025305039, which returned 404 (Client error
+    ''404 Not Found'') through the Fetcher on 2026-11-19: a dead link, not seeded.'
+  why_relevant: The first step in the Division's review of a proposed new secondary pathway.
+- id: id-idcte-perkins-secondary-application
+  url: https://portal.cte.idaho.gov/Catalog?eventID=3505
+  format: html
+  citation: 'Secondary: Perkins Application (excel document)'
+  title: 'Secondary: Perkins Application'
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The first application in Appendix B of the handbook (secondary): the host portal.cte.idaho.gov refused an honest
+    fetch through the Fetcher on 2026-11-19 (''TLS chain incomplete (server omits its intermediate)''), so the
+    instrument cannot be read and is a stub (spec, Corpus rules 6). It is a blank application: the spec keeps forms and
+    templates as stubs. Page 17 of the Perkins V Subrecipient Handbook (Appendix B) lists three Excel applications and
+    links three portal.cte.idaho.gov Catalog events (eventID 3505, 3739 and 3508) in that order; this URL is read as the
+    one for this application by that order.'
+  why_relevant: 'The local application a secondary Perkins V subrecipient files with the Division (the plan''s local application,
+    Plan Guide II.B.2.f).'
+- id: id-idcte-perkins-postsecondary-application
+  url: https://portal.cte.idaho.gov/Catalog?eventID=3739
+  format: html
+  citation: 'Postsecondary: Perkins Application (excel document)'
+  title: 'Postsecondary: Perkins Application'
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - funding
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The second application in Appendix B of the handbook (postsecondary): the host portal.cte.idaho.gov refused an
+    honest fetch through the Fetcher on 2026-11-19 (''TLS chain incomplete (server omits its intermediate)''), so the
+    instrument cannot be read and is a stub (spec, Corpus rules 6). It is a blank application: the spec keeps forms and
+    templates as stubs. Page 17 of the Perkins V Subrecipient Handbook (Appendix B) lists three Excel applications and
+    links three portal.cte.idaho.gov Catalog events (eventID 3505, 3739 and 3508) in that order; this URL is read as the
+    one for this application by that order.'
+  why_relevant: 'The local application a postsecondary Perkins V subrecipient files with the Division.'
+- id: id-idcte-perkins-postsecondary-nontraditional-application
+  url: https://portal.cte.idaho.gov/Catalog?eventID=3508
+  format: html
+  citation: 'Postsecondary: Perkins Nontraditional Application (excel document)'
+  title: 'Postsecondary: Perkins Nontraditional Application'
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - funding
+  - special-populations
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The third application in Appendix B of the handbook (postsecondary nontraditional): the host portal.cte.idaho.gov
+    refused an honest fetch through the Fetcher on 2026-11-19 (''TLS chain incomplete (server omits its
+    intermediate)''), so the instrument cannot be read and is a stub (spec, Corpus rules 6). It is a blank application:
+    the spec keeps forms and templates as stubs. Page 17 of the Perkins V Subrecipient Handbook (Appendix B) lists three
+    Excel applications and links three portal.cte.idaho.gov Catalog events (eventID 3505, 3739 and 3508) in that order;
+    this URL is read as the one for this application by that order.'
+  why_relevant: 'The application for a postsecondary Perkins V nontraditional-field project.'
+- id: id-idcte-perkins-reimbursement-form
+  url: https://form.jotform.com/262375586876173
+  format: html
+  citation: 'Perkins Reimbursement'
+  title: 'Perkins Reimbursement Request FY27'
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form: the spec keeps forms and blank templates as stubs (Out; Corpus rules 6). An online form (Jotform) linked
+    from the Division''s Perkins V page as ''Perkins Reimbursement''; the form''s page title is ''Perkins Reimbursement
+    Request FY27''.'
+  why_relevant: 'The request a Perkins V subrecipient files for reimbursement of allowable costs (handbook, expenditure and
+    reimbursement procedures).'
+- id: watch-cte-perkins-v
+  url: https://cte.idaho.gov/find-funding/perkins-v/
+  format: html
+  citation: Perkins V (Idaho Division of Career Technical Education)
+  title: Perkins V (Idaho Division of Career Technical Education)
+  doc_type: perkins_plan
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The plan page of the eligible agency: it links the 2024 plan PDF, the Perkins Grant Award Notification letter,
+    the Perkins Subrecipient Handbook and the Perkins Reimbursement form. Watched for a new plan file or handbook.'
+- id: watch-dol-idaho-plan
+  url: https://wioaplans.dol.gov/node/585241
+  format: html
+  citation: Idaho PYs 2026-2027 (Mod) (WIOA State Plan Portal)
+  title: Idaho PYs 2026-2027 (Mod) (WIOA State Plan Portal)
+  doc_type: perkins_plan
+  jurisdiction: idaho
+  issuing_body: U.S. Department of Labor; Idaho Workforce Development Council
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The combined plan whose Perkins section is held as id-perkins-plan-a to -d. Its 'Combined Plan Partner Program(s)'
+    list names the Perkins CTE programs. Watched for a new plan cycle or a changed block.
+- id: watch-wdc-wioa-state-plan
+  url: https://wdc.idaho.gov/workforce-innovation-opportunity-act/
+  format: html
+  citation: WIOA State Plan (Idaho Workforce Development Council)
+  title: WIOA State Plan (Idaho Workforce Development Council)
+  doc_type: perkins_plan
+  jurisdiction: idaho
+  issuing_body: Idaho Workforce Development Council
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Council's page that links the Perkins V section of the 2026 plan and the full 2026 WIOA plan as PDFs.
+- id: watch-idaho-code-title-33
+  url: https://legislature.idaho.gov/statutesrules/idstat/Title33/
+  format: html
+  citation: Idaho Code Title 33 (Education)
+  title: Idaho Code Title 33 (Education)
+  doc_type: statute
+  jurisdiction: idaho
+  issuing_body: Idaho Legislature; published by the Legislative Services Office
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: Index of Title 33. The chapters read for the seed list are 1 to 18, 20, 21, 24, 28, 30, 31, 34 to 37, 40,
+    42 to 44, 46 to 48, 51, 52, 55, 56, 58, 61, 64, 65 and 70 and chapter 22; new CTE sections would appear here.
+- id: watch-idaho-code-33-22
+  url: https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH22/
+  format: html
+  citation: Idaho Code Title 33, Chapter 22 (section list)
+  title: Idaho Code Title 33, Chapter 22 (section list)
+  doc_type: statute
+  jurisdiction: idaho
+  issuing_body: Idaho Legislature; published by the Legislative Services Office
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The section list of the CTE chapter, held whole as id-idc-33-22; a new or repealed section shows here.
+- id: watch-sboe-idapa
+  url: https://boardofed.idaho.gov/board-of-education/policies-rules/idaho-education-rules-idapa/
+  format: html
+  citation: Idaho Education Rules (IDAPA)
+  title: Idaho Education Rules (IDAPA)
+  doc_type: rule
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Board's list of education rules and the current rulemaking cycle (2026-27), with proposed and temporary
+    rule texts. It lists 55.01.03 and 55.01.04, the only IDAPA 55 chapters it names. The Division of Financial Management's
+    rule search page (adminrules.idaho.gov/current-rules) draws its list by script, so it cannot be watched.
+- id: watch-sboe-policies-section-vii
+  url: https://boardofed.idaho.gov/board-of-education/policies-rules/board-policies/section-vii-division-of-career-technical-education/
+  format: html
+  citation: Board Policies, Section VII - Division of Career Technical Education
+  title: Board Policies, Section VII - Division of Career Technical Education
+  doc_type: policy
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The index of the Board's CTE policies (VII.A to VII.D); a new VII policy shows here.
+- id: watch-sboe-policies-section-iii
+  url: https://boardofed.idaho.gov/board-of-education/policies-rules/board-policies/section-iii-postsecondary-affairs/
+  format: html
+  citation: Board Policies, Section III - Postsecondary Affairs
+  title: Board Policies, Section III - Postsecondary Affairs
+  doc_type: policy
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The index of the Board's postsecondary policies; III.G, III.E and III.Z are the ones that touch CTE. Also
+    where the Board posts redlines of policies under review.
+- id: watch-sboe-board-policies
+  url: https://boardofed.idaho.gov/board-of-education/policies-rules/board-policies/
+  format: html
+  citation: Board Policies (Idaho State Board of Education)
+  title: Board Policies (Idaho State Board of Education)
+  doc_type: policy
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Board's policy library with its list of redlines under review (VII.C, III.G and others in October 2026).
+- id: watch-sboe-postsecondary-programs
+  url: https://boardofed.idaho.gov/office-of-state-board/public-institution-resources/postsecondary-programs/
+  format: html
+  citation: Postsecondary Programs (Office of the State Board of Education)
+  title: Postsecondary Programs (Office of the State Board of Education)
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho State Board of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The postsecondary program approval page: the flowchart, the proposal and budget forms, the Letter of Notification
+    guidelines and the three-year plans, shared by academic and career technical programs.'
+- id: watch-id-gov-executive-orders
+  url: https://gov.idaho.gov/executive-orders/
+  format: html
+  citation: Executive Orders (Governor of Idaho)
+  title: Executive Orders (Governor of Idaho)
+  doc_type: executive_order
+  jurisdiction: idaho
+  issuing_body: Office of the Governor of Idaho
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Governor's list of orders by year, in the page's HTML (85 orders were listed on 2026-11-19). The orders
+    with workforce, education or training in their titles were 2026-05 (seeded), 2024-02 and 2019-08 (workforce council, left
+    out) and 2024-11 (phone-free learning, left out).
+- id: watch-cte-find-funding
+  url: https://cte.idaho.gov/find-funding/
+  format: html
+  citation: Find Funding (Idaho Division of Career Technical Education)
+  title: Find Funding (Idaho Division of Career Technical Education)
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'Index of the Division''s funding programs: Idaho Quality Program Standards, Perkins V, Program Added-Cost
+    Funds, the Program Quality Initiative and the Workforce Readiness Incentive.'
+- id: watch-id-cte-programs
+  url: https://cte.idaho.gov/programs/
+  format: html
+  citation: Explore Programs (Idaho Division of Career Technical Education)
+  title: Explore Programs (Idaho Division of Career Technical Education)
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: Index of the Division's program areas and program-approval pages (program requests, technical advisory committees,
+    pathway standards, assignment manual).
+- id: watch-cte-curricular-materials
+  url: https://cte.idaho.gov/programs/curricular-materials-review-adoption/
+  format: html
+  citation: Curricular Materials Review and Adoption (Idaho Division of Career Technical Education)
+  title: Curricular Materials Review and Adoption (Idaho Division of Career Technical Education)
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The page that links the current program standards for the pathways under review (fy26 standards files) and
+    the State Department of Education's CTE adoption guide.
+- id: watch-cte-teach-cte
+  url: https://cte.idaho.gov/teach-cte/
+  format: html
+  citation: Teach CTE (Idaho Division of Career Technical Education)
+  title: Teach CTE (Idaho Division of Career Technical Education)
+  doc_type: procedure
+  jurisdiction: idaho
+  issuing_body: Idaho Division of Career Technical Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: Index of the educator certification pages (become a CTE teacher, renew, advance, hiring, apprenticeship) and
+    the approved industry certification list.
+left_out:
+- text: 'The WDC''s PDF print of the same Perkins section (wdc.idaho.gov/wp-content/uploads/2026/08/2026-Section-Perkins-V-ada-update.pdf:
+    title ''Idaho PYs 2026-2027 (Mod)'', ''2026 State Plan Modification 8-24-26, Pages: 373 - 405'', 34 pages): it is the
+    same Perkins V text as the four DOL portal nodes held as id-perkins-plan-a to -d (45 of 47, 208 of 214, 43 of 43 and 27
+    of 27 sentences of the portal answers for blocks a to d are found in it, checked by string match), with the federal prompts
+    printed in it. The portal is the source of record for a combined plan (spec, Perkins plans 4), and the prompts are left
+    out (Perkins plans 2). Not seeded. The WDC page also links the whole 2026 WIOA plan (PYs_2026-2027_IDAHO_WIOA_PLAN_APPROVED_MOD_by_Panel-ada-update.pdf),
+    which this list read only as a link: its Title I, Title II, Wagner-Peyser, vocational rehabilitation and other partner
+    sections are WIOA Title I and workforce (in no corpus) or adult education (corpus 2), not CTE.'
+- text: 'The Perkins Grant Award Notification letter linked from the Perkins V page (ps-frp-pm-perkins-gan.pdf, 21 pages):
+    a U.S. Department of Labor Notice of Award (award 26E55EP000153-01-00, federal award date 07/01/2026, ''State formula
+    grant funds under Title I (Perkins V)'', Assistance Listing 84.048) to the Idaho State Board of Education. It is a federal
+    grant document, not a state instrument. Not seeded; the award amount it prints is not in any seeded document.'
+- text: '''State Performance Data'' (octae.ed.gov/pcrn/explorer/performance/perkins-v), linked from the Perkins V page: federal
+    performance data hosted by the U.S. Department of Education, not a state instrument. Not seeded and not watched.'
+- text: 'The 56 program content standards PDFs linked from Board Policy VII.C (one per endorsement, for example Agribusiness,
+    Animal Science, Aircraft Maintenance, Medical Assisting, Precision Machining; the file names carry year codes from 2018
+    to 2026 and one is named ''...-2024-draft.pdf'') and the 2026 Workplace Skills for Career Readiness standards (2 pages,
+    linked from the Division''s workplace readiness assessment page): curriculum content standards, one per pathway. Board
+    Policy VII.B requires programs to ''meet approved pathway standards'' and VII.C names them for certification, so they
+    pass the ''made binding'' test and may belong here. They are not seeded because that would add about 57 documents of curriculum,
+    with several editions per pathway and at least one draft, which the owner should decide on. The Division''s curricular
+    materials page, which links the fy26 versions of some of them, is watched.'
+- text: 'The Division''s other explainer pages: Idaho Quality Program Standards, Program Added-Cost Funds, Program Quality
+    Initiative, Workforce Readiness Incentive, Technical Advisory Committees, Workplace Readiness Assessment, the CTE diploma
+    page, Postsecondary Program Approval, Middle School and Secondary Program Requests and Potential Secondary Pathway Program
+    Request (cte.idaho.gov, read 2026-11-19). They describe programs whose law is held in the seeded statutes, rules and policies
+    (33-1002G, 33-1629, 33-1635, 33-526, IDAPA 55.01.03 and 55.01.04, Board Policies VII.A to VII.D and III.G); the pages
+    themselves state no rule the seeded text lacks. The funding and program index pages are watched.'
+- text: 'The Workforce Readiness and CTE Diploma distribution packet (ad-pa-sk-workforce-readiness-cte-diploma-packet.pdf,
+    12 pages, ''Updated: July 2025''): an information sheet, poster, reporting instructions, a parent letter, a press release
+    template and sample certificates. The eligibility rule is Idaho Code 33-526, which is seeded; the packet is promotional
+    material and templates. The page''s Jotform link for reporting issued diplomas is a form.'
+- text: 'The Division''s other educator certification forms (renewal packets, the Professional Development Plan and Activity
+    forms, the Certificated Professional Experience Report, the lifetime certificate application, the mentoring recommendation
+    form): forms. Three initial application packets are held as stubs; the rest are left out. The requirements they apply
+    are in IDAPA 08.02.02.015.04 and Board Policy VII.C.'
+- text: 'The State Department of Education''s ''2025 Career Technical Education Adoption Guide'' (sde.idaho.gov, 8 pages)
+    and its curricular materials review application, linked from the Division''s curricular materials page: a department list
+    of curricular materials recommended after review under IDAPA 08.02.03.128, not a rule or policy that binds a provider.
+    Not seeded.'
+- text: 'Idaho Code Title 33 sections that print a CTE term and were left out: 33-107 (powers of the State Board; ''programs
+    of study'' for institutions: general higher education), 33-1001 (definitions in the school finance chapter; CTE
+    exams and credentials appear in a list of assessment measures), 33-1030 (definitions for the education expense
+    grants of 33-1030 to 33-1034, which list career technical education programs among providers: student aid, corpus
+    5), 33-1035 (earned autonomy of districts), 33-1201A (professional endorsement eligibility; its subsection (7) only
+    points to 33-1004B), 33-1252 (the professional standards commission includes a staff member of the Division of CTE:
+    general teacher licensure), 33-1612 (thorough system of schools; ''enable students to enter ... career technical
+    postsecondary educational programs'' is one goal among others), 33-1633 (computer science initiative), 33-2110
+    (community college tuition; ''career technical moneys'' appear once), 33-3002 and 33-3717A (Idaho State University
+    and state college fees mention professional-technical in one clause each), and 33-4001 (Boise State University; it
+    was seeded for the same kind of clause, ''professional-technical and terminal programs may be added'', and taken out
+    so that the three sections are treated alike; the term ''professional-technical'' is therefore not added to
+    cte_terms), 33-3727 (military credit policies, credit for prior learning: corpus 4), 33-3729 (transfer of credits:
+    corpus 4; its subsection (7)(c) points to 33-2205(4), which is in the seeded chapter 22), 33-4302, 33-4303 and
+    33-4403 (scholarships and educational need: student aid, corpus 5), 33-4602 and 33-4603 (Advanced Opportunities:
+    dual credit, exams and CTE workforce training courses as one use of student funds: corpus 4), 33-4803 and 33-4804
+    (digital content fund), 33-5104, 33-5109 (postsecondary enrollment options: dual credit, corpus 4), 33-5206 and
+    33-5207 (public charter schools: CTE qualifications and funding eligibility in general charter law, which point to
+    33-2205 and 33-2215 in the seeded chapter), 33-6102 and 33-6401 (flexible schedule, extended learning opportunities)
+    and 33-6501 (rural educator incentive program).'
+- text: 'Idaho Code 33-131 (''higher or vocational programs'' in the definition of a tribal education authority) and 33-107D
+    (campus access for religious students, which lists the State Board for Career Technical Education among governing bodies):
+    they use a CTE term only in a definition or list of bodies, general law. 33-2403 and 33-2404 (registration of proprietary
+    schools): the word read as ''vocational'' is ''avocational'' in 33-2403, and private school registration is not CTE law.'
+- text: 'Idaho Code Title 33 chapter 23 (Vocational Rehabilitation -- Federal Aid) and IDAPA 47.01.01 (Rules Governing
+    Vocational Rehabilitation Services): vocational rehabilitation is not CTE as Perkins V section 3(5) defines it.
+    Idaho Code Title 72 chapter 12 (Workforce Development Council): WIOA Title I and workforce, in no corpus; 72-1203(5)
+    says activities funded by the workforce development training fund ''will be coordinated with similar activities
+    funded by the state division of career technical education''. Only Title 33 (45 of the 67 chapters on its index,
+    listed in the watch entry for Title 33, and the section pages named above) and Title 72 chapter 12 were read in full
+    text; other titles of the Idaho Code were not searched, so a CTE provision elsewhere in the Code would not have been
+    found.'
+- text: 'IDAPA 08.02.03 (Rules Governing Thoroughness), read in full: no section is CTE law throughout. Sections that use
+    a CTE term and are left out as general K-12 rules: 104 (required instruction, which lists Career Technical Education among
+    required offerings for middle and high schools), 105 (high school graduation requirements), 110 (alternative secondary
+    programs, which need a CTE component ''approved by the state division of career technical education''), 112 (accountability),
+    128 (curricular materials and online course approval), 129.05.a (temporary rule text on supplemental learning fund expenses
+    for career-technical education) and 140 (workforce skills for all students, which says ''vocational-technical skills based
+    on the standards of the industry as approved by the State Board of Vocational Education'' and has work-based learning
+    credit rules). 007 (definitions) defines ''Career Technical Education'' and ''Career Pathway Plan'' among others. The
+    owner may add 104, 110 or 140 as section slices.'
+- text: 'IDAPA 08.02.02 (Rules Governing Uniformity), read in full: only 015.04 is seeded. Left out because CTE appears in
+    one clause of a general educator certification rule: 007 (the definition of practicum), 016 (interim certificate), 021
+    (endorsements), 042.02.c (the CTE industry-based route plan, one paragraph of the alternative authorization rule), 060
+    (applications go to the Division for occupational specialist certificates) and 240 (juvenile detention centers). 015.05
+    (Postsecondary Specialist Certificate) prints no CTE term; it is for academic faculty teaching in public schools. IDAPA
+    08.02.01 (Rules Governing Administration), section 650: the Division of Career Technical Education sets the GED test fee
+    and receives GED results: adult education under WIOA Title II, corpus 2. 08.04.01 (Idaho Digital Learning Academy) and
+    08.06.01 (K-12 and Postsecondary Education System) print no CTE term. 08.01.10 (work study) and 08.01.11 (registration
+    of proprietary schools) are on the Board''s list of rules in the current cycle: student aid and private school registration,
+    which are out. IDAPA 55: the Board''s rule page names only 55.01.03 and 55.01.04; requests for 550101, 550102, 550105,
+    550106, 550201 and 550301 under adminrules.idaho.gov/rules/current/55 returned 404.'
+- text: 'Board Policy III.E (Certificates and Degrees: defines technical certificates, specialized certificates and the
+    Associate of Applied Science degree as awarded for approved career technical programs, among academic credentials),
+    III.Z (Planning and Delivery of Postsecondary Programs and Courses: the six service regions and which institutions
+    deliver career technical programs in each, with the academic service regions) and III.I (Roles and Missions):
+    policies for all postsecondary credentials and programs, so the corpus for academic program approval (corpus 3) owns
+    them under the Boundaries; Board Policy VII.B and III.G point to III.E and III.Z. III.L (Prior Learning; it prints
+    ''career technical education programs'' once and says to collaborate with the Division of Career Technical Education
+    once) and III.V (Articulation and Transfer): corpus 4. III.Y (Advanced Opportunities) is seeded for its two career
+    technical paragraphs, 2(c) and 3(d); the rest of it (Advanced Placement, dual credit, International Baccalaureate)
+    is corpus 4. III.G is seeded only for its CTE sections 4 and 8. Section 1.d defines ''Career Technical Program''
+    (the term sections 4 and 8 use) in the policy''s list of definitions, and section 2.c has the State Administrator
+    approve academic microcredentials ''in addition to career technical microcredentials'': a definition and a clause
+    inside general sections, not cut as slices (a slice here is a numbered section or a lettered paragraph that is
+    career technical throughout); the owner may add them. The rest of sections 1 and 2, and sections 3, 5 to 7 and 9 to
+    10, are general or academic. IV.E (Division of Career Technical Education) is marked ''Repealed 08-2023'' in the
+    Board''s Section IV list; it is not in force.'
+- text: 'The postsecondary program proposal forms and the ''Program Review and Approval Procedures Flowchart'' on the Board''s
+    postsecondary programs page (the Full Proposal form, Program Profile, budget forms, Short Proposal form, Discontinuance
+    form, Instructional/Administrative Unit form, Notification Form and Letter of Notification guidelines): the forms are
+    shared by academic and career technical programs and are forms and templates, which the spec keeps as stubs (corpus 3
+    owns the shared process). The Three-Year Program Plans (2023, 2024) and Statewide Program Responsibilities on the same
+    page are institution planning documents. The Board''s resolutions and board guidance pages were not read.'
+- text: 'Governor''s executive orders other than 2026-05: 2024-02 (continuing the Workforce Development Council) prints no
+    CTE term and concerns the WIOA state board (workforce, in no corpus); 2019-08 (the Workforce Development Council) was
+    read as a title only; 2024-11 (Phone Free Learning Act) is school-wide, not CTE. The other 81 titles on the Governor''s
+    list did not name workforce, education, training, career or technical education. The orders'' text was read only for 2026-05
+    and 2024-02.'
+- text: 'The Idaho Workforce Development Council''s In-Demand Careers lists and the Infrastructure Funding Agreement Guidance
+    ''Perkins Update'' (wdc.idaho.gov, linked from its WIOA page): the in-demand list drives the Idaho LAUNCH grants (student
+    aid, corpus 5) and the cost-sharing guidance is one-stop (WIOA Title I) funding; neither was read in full.'
+- text: The Idaho Career Ready Students program (Idaho Code 33-2214) is run by the State Department of Education's council;
+    its grant guidance was not looked for, and the statute is in the seeded chapter 22.
+- text: 'SkillStack microcredentials and the technical skill and workplace readiness assessments named in Idaho Code 33-526
+    and Board Policy VII.B: the page for the workplace readiness assessment and the SkillStack page were not read as instruments
+    and are not seeded.'
