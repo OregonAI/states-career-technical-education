@@ -14,7 +14,7 @@ issuing_body: Minnesota State Colleges and Universities (Minnesota State), the e
 source_url: https://wioaplans.dol.gov/node/544071
 source_format: html
 retrieved: '2026-11-19'
-source_sha256: 71e23294b9a88125e86ad219a563ba44ec31b69e26458ca38dd88a455eff2a76
+source_sha256: c6dd7de3c24061adc58fb95a18785835f45b0d29bc7f6be64878f457f596fc85
 effective_date: null
 source_version: ''
 status: current
@@ -23,9 +23,9 @@ conversion_notes: 'Text taken from the portal node for the block: the plan and s
   heading the page prints, then the state''s narrative (the node''s current answer), one line per paragraph,
   list item (''- '' or ''n. '') and table row (cells joined by '' | ''). The federal Plan Guide''s prompt,
   which the portal prints apart from the answer, is left out, and so is each paragraph or list item of
-  the narrative that repeats it word for word (Minnesota pasted the prompts into its answer in bold italics),
-  as the spec requires. A pasted prompt whose wording differs from the portal''s prompt (the state used
-  another version of the Plan Guide) cannot be told from the state''s own text and stays.'
+  the narrative that repeats it word for word or with a word or two changed (Minnesota pasted the prompts
+  into its answer in bold italics), and so is each paragraph that is wholly bold italic, the state''s
+  mark for a pasted prompt, as the spec requires.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -133,8 +133,6 @@ Advancing Career and Technical Education
 - Outreach
 - Awareness and communication
 Career-Connected Learning
-- Career pathways
-  - Programs of study
 - Career preparation
   - Work-based learning (WBL)
 Integrated Network
@@ -204,7 +202,6 @@ The comprehensive local needs assessment assists the local consortium in the pri
 - has multiple entry and exit points that incorporate credentialing, and
 - culminates in the attainment of a recognized postsecondary credential.
 Support for the development and implementation of programs of study at the local consortium level is provided through state-approved frameworks, career and college readiness resources, work-based learning (WBL) guides, and intentional professional development with teachers, faculty, and Perkins leadership. In addition, individual technical assistance is provided by state staff of Minnesota State and Minnesota Department of Education. Teachers and faculty review programs to ensure industry-aligned competencies and certifications.
-b. Describe the process and criteria to be used for approving locally developed programs of study or career pathways (see Text Box 3 for the statutory definition of career pathways under section 3(8) of Perkins V), including how such programs address State workforce development and education needs and the criteria to assess the extent to which the local application under section 132 will—
 Minnesota’s school districts and the two-year colleges of Minnesota State were self-formed into Perkins consortia under Perkins IV to promote collaborative planning and implementation of Career and Technical Education programs within their regions. The consortium model supports broader engagement within a region as decisions are made to determine which programs of study would best address the workforce needs of the communities. In identifying initial membership in the state’s Perkins consortia, career and technical education leaders were asked to consider the following for their region of the state:
 - Career and Technical Education program improvement
 - Anticipated programs of study
@@ -251,7 +248,6 @@ The work-based learning (WBL) experience is connected to CTE coursework within a
 This array of opportunities provides Minnesota students with strategies to become career-ready. Students with disabilities have opportunities to participate in WBL, however, there may be times when students with disabilities will require specially designed instruction to meet their educational needs. If an Individualized Education Program (IEP) team determines that is an appropriate service, the district may access additional state funding to modify curriculum and purchase special equipment for students with disabilities enrolled in a WBL program. To be eligible for this funding a district must have an approved Access to Career and Technical Education-Special Education (ACTE-SPED) WBL program. WBL experiences provide students with opportunities to explore careers, build career awareness and employability skills, and develop critical thinking and problem-solving skills.
 Minnesota has codified employability skills within its definition of career and college readiness. Career and college readiness is defined by Minnesota Statutes, section 120B.30, as:
 For purposes of statewide accountability, ‘career and college ready’ means a high school graduate has the knowledge, skills, and competencies to successfully pursue a career pathway, including postsecondary credit leading to a degree, diploma, certificate, or industry-recognized credential and employment. Students who are career and college ready are able to successfully complete credit-bearing coursework at a two- or four-year college or university or other credit bearing postsecondary program without need for remediation.
-c. Describe how the eligible agency will—
 At the state level, career pathway inventories are available through MN Programs of Study website with information on college credit options, career exploration resources, and the full listing of programs of study by high school, college, career, or pathway. The pathways can be sorted by any of the listed fields. Consortia make more in-depth, local career pathway information available to students, parents, teachers, and faculty.
 The state is committed to providing support to local consortia and partners to build career pathways that demonstrate the opportunity for multiple entry and exit points. The availability of multiple entry and exit points provides the opportunity for students to enter a career pathway at various stages in their educational experience. The state does not have the authority to mandate to colleges or high schools the structure of the programs and the creation of degree options. However, the state does collectively encourage programs to structure credential attainment in a stackable format. This allows students to enter and stop-out at various life points without losing previously obtained experience and provides opportunities for students to gain both experience in the industry and educational experiences. This includes the ability of singular institutions to offer only portions of a program because of limited physical or human resources. The state encourages collaboration and partnerships between educational institutions to provide credential attainment in a variety of ways and encourages institutions to honor transfers, articulations, dual enrollment agreements, and award credits for prior learning experiences, or competency-based education.
 Some circumstances are beyond the control of the CTE units and are governed by other regulatory agencies such as regional accreditation (HLC), state statute, or board of trustee policy. Programs of study provide students with opportunities to stack their credentials and earn credits for prior educational or work experiences. This may be a degree completion or preparation for completion of an industry-recognized credential or re-certification. Institutions are developing programs that have smaller parsed courses that allow students to enroll in courses (or parts) that are needed to complete credentials without having to “re-enroll” and participate in programs that are not needed because of experience or educational completions.
@@ -408,7 +404,6 @@ Educator Expertise
 The Minnesota Department of Education (MDE) will provide direct technical assistance to teachers who work with students with disabilities to ensure that work-based learning (WBL) programs are well-designed to align with students’ interests and skills. Additionally, MDE will coordinate professional development for WBL coordinators with programming related to competitive, integrated work environments.
 Partnerships
 Minnesota Department of Education staff will continue to work closely with colleagues as part of the Employment First Minnesota (E1MN) partnership. E1MN is Minnesota's state agency partnership to advance Employment First outcomes for youth and adults with disabilities. E1MN is led by the State of Minnesota Departments of Education (Career and Technical Education and Special Education), Employment and Economic Development (Vocational Rehabilitation Services and State Services for the Blind), and Human Services (Disability Services Division) to ensure each agency, when possible, uses similar language and processes when working with school districts to provide high-quality work-based learning (WBL) experiences for students with disabilities and to eliminate barriers that prevent school districts from offering these programs.
-4. Preparing Teachers and Faculty
 Minnesota will continue to prioritize the recruitment, retention, and preparation of CTE educators and support them in their professional and educational development so they can teach, lead, support, and work with a diverse range of students, including special populations and communities of color, immigrant and refugee communities, Tribal Nations, and indigenous people.
 The 2023 Biennial Minnesota Teacher Supply and Demand Report prepared by the Minnesota Professional Educator Licensing Standards Board (PELSB) found that Minnesota school districts are facing a shortage of licensed teachers across grade levels and in most disciplines. Licensure areas with a high percentage of teachers on special permission (out of their licensure area or without a standard teaching license) include Career and Technical Education fields, world languages, special education, and STEM. The report also noted that the percentage of teachers of color remains stagnant while the percentage of students of color continues to grow. Particularly concerning is the teacher shortage in all CTE licensure areas.
 The continued focus that supports these efforts includes:
@@ -440,4 +435,4 @@ By addressing these challenges and supporting the work of local Perkins consorti
 
 ## Curator notes
 
-Text taken from the portal node for the block: the plan and section names and the node heading the page prints, then the state's narrative (the node's current answer), one line per paragraph, list item ('- ' or 'n. ') and table row (cells joined by ' | '). The federal Plan Guide's prompt, which the portal prints apart from the answer, is left out, and so is each paragraph or list item of the narrative that repeats it word for word (Minnesota pasted the prompts into its answer in bold italics), as the spec requires. A pasted prompt whose wording differs from the portal's prompt (the state used another version of the Plan Guide) cannot be told from the state's own text and stays.
+Text taken from the portal node for the block: the plan and section names and the node heading the page prints, then the state's narrative (the node's current answer), one line per paragraph, list item ('- ' or 'n. ') and table row (cells joined by ' | '). The federal Plan Guide's prompt, which the portal prints apart from the answer, is left out, and so is each paragraph or list item of the narrative that repeats it word for word or with a word or two changed (Minnesota pasted the prompts into its answer in bold italics), and so is each paragraph that is wholly bold italic, the state's mark for a pasted prompt, as the spec requires.

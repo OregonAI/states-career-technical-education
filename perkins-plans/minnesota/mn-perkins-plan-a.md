@@ -23,9 +23,9 @@ conversion_notes: 'Text taken from the portal node for the block: the plan and s
   heading the page prints, then the state''s narrative (the node''s current answer), one line per paragraph,
   list item (''- '' or ''n. '') and table row (cells joined by '' | ''). The federal Plan Guide''s prompt,
   which the portal prints apart from the answer, is left out, and so is each paragraph or list item of
-  the narrative that repeats it word for word (Minnesota pasted the prompts into its answer in bold italics),
-  as the spec requires. A pasted prompt whose wording differs from the portal''s prompt (the state used
-  another version of the Plan Guide) cannot be told from the state''s own text and stays.'
+  the narrative that repeats it word for word or with a word or two changed (Minnesota pasted the prompts
+  into its answer in bold italics), and so is each paragraph that is wholly bold italic, the state''s
+  mark for a pasted prompt, as the spec requires.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -228,4 +228,4 @@ Though multiple dates, times, and methodologies for input were presented, the St
 
 ## Curator notes
 
-Text taken from the portal node for the block: the plan and section names and the node heading the page prints, then the state's narrative (the node's current answer), one line per paragraph, list item ('- ' or 'n. ') and table row (cells joined by ' | '). The federal Plan Guide's prompt, which the portal prints apart from the answer, is left out, and so is each paragraph or list item of the narrative that repeats it word for word (Minnesota pasted the prompts into its answer in bold italics), as the spec requires. A pasted prompt whose wording differs from the portal's prompt (the state used another version of the Plan Guide) cannot be told from the state's own text and stays.
+Text taken from the portal node for the block: the plan and section names and the node heading the page prints, then the state's narrative (the node's current answer), one line per paragraph, list item ('- ' or 'n. ') and table row (cells joined by ' | '). The federal Plan Guide's prompt, which the portal prints apart from the answer, is left out, and so is each paragraph or list item of the narrative that repeats it word for word or with a word or two changed (Minnesota pasted the prompts into its answer in bold italics), and so is each paragraph that is wholly bold italic, the state's mark for a pasted prompt, as the spec requires.

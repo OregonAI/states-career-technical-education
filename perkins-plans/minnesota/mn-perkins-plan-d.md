@@ -14,7 +14,7 @@ issuing_body: Minnesota State Colleges and Universities (Minnesota State), the e
 source_url: https://wioaplans.dol.gov/node/544641
 source_format: html
 retrieved: '2026-11-19'
-source_sha256: d2d7b1f84b5df1f336a16cdc0d5efe85c5d5add64345652a42a6155dec22c8e7
+source_sha256: eba6059c9a52213d809ffb7bb6adb13434c406214b32a6bfa5caf17ccccad8ee
 effective_date: null
 source_version: ''
 status: current
@@ -23,9 +23,9 @@ conversion_notes: 'Text taken from the portal node for the block: the plan and s
   heading the page prints, then the state''s narrative (the node''s current answer), one line per paragraph,
   list item (''- '' or ''n. '') and table row (cells joined by '' | ''). The federal Plan Guide''s prompt,
   which the portal prints apart from the answer, is left out, and so is each paragraph or list item of
-  the narrative that repeats it word for word (Minnesota pasted the prompts into its answer in bold italics),
-  as the spec requires. A pasted prompt whose wording differs from the portal''s prompt (the state used
-  another version of the Plan Guide) cannot be told from the state''s own text and stays.'
+  the narrative that repeats it word for word or with a word or two changed (Minnesota pasted the prompts
+  into its answer in bold italics), and so is each paragraph that is wholly bold italic, the state''s
+  mark for a pasted prompt, as the spec requires.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -66,7 +66,6 @@ During May 2019, the Perkins V Secondary Accountability: Technical Advising Comm
 Once the full scope of the accountability system and methodology for determining levels of performance were finalized, the previous recommendations made by the advisory group were then further analyzed by state leadership. Based on data review, state-level priorities, and the additional feedback survey information collected from members of the original secondary advisory group as well as secondary consortium leaders, and in consultation with state leadership, it was determined that the optional other program quality indicator (5S4) identified as the technical skill attainment and/or industry-recognized credential should not be included in the secondary accountability system. The final decision was to include (5S3) Program Quality: Work-Based Learning, definition as follows:
 Numerator: Number of CTE Concentrators who successfully completed one or more work-based learning courses prior to graduation.
 Denominator: Number of CTE Concentrators who graduated high school.
-2. Provide on the form in Section V.B, for each year covered by the State plan beginning in program year (PY) 2020-21, State-determined performance levels or each of the secondary and postsecondary core indicators, with the levels of performance being the same for all CTE concentrators in the State. (Section 113(b)(3)(A)(i)(I) of Perkins V)
 State Determined Performance Levels (SDPL) Form
 State Name: Minnesota
 Performance Levels by Program Year
@@ -143,7 +142,6 @@ After exploring these methodologies, it was determined that a model with conserv
 - implementation of proactive advising solutions such as Starfish or Navigate.
 In June 2019, Minnesota State implemented Equity 2030 and set goals to reduce equity gaps in completion rates by 2030; the system and system institutions continue devoting resources to Equity 2030 work and improving completion rates for underrepresented students. More related to CTE programs, in the fall of 2018, the Minnesota State Legislature started funding Workforce Development Scholarships for students. This program provides scholarships to students in high-demand educational programs that lead to employment in industries that overlap significantly with CTE programs, and the funding is time-limited, which may help promote more timely program completion among recipients. Finally, the new North Star Promise program begins in the 2024-25 school year, which is a last-dollar scholarship that will be available to Minnesota residents who have a family adjusted gross income (AGI) below $80,000 and attend a Minnesota public higher education institution. At this time, it's unclear how this new scholarship program will specifically impact CTE program enrollment and completion rates.
 3P1 - In September 2023, Minnesota State applied the 2020 Nontraditional Occupations Crosswalk to state program data, with the impact being on grant year 4 forward. The update to the nontraditional designations resulted in an improvement in the state’s performance on this indicator by several percentage points for grant year 4/reporting year 2024 when performance rates were compared pre- and post-implementation. However, it’s also important to note that grant year 4 data are still in progress, so the final impact of this change remains to be seen. To account for improved performance observed so far, Minnesota added 2.5% to the 14.65% calculated minimum baseline (i.e., the average of the performance on 3p1 from grant years 2 and 3) to get a new baseline of 17.15%. This 2.5% increase was calculated by adjusting the average numerator from the two years used in establishing the baseline, along with the average denominator from the same period, to reflect the net change observed in both numerator and denominator for grant year 4/reporting year 2024, following the application of the 2020 Nontraditional Occupations Crosswalk. The new baseline was used as the starting point for establishing state SDPLs for grant years 5-8.
-c. A description of how the State determined levels of performance set by the eligible agency align with the levels, goals and objectives of other Federal and State laws, (Section 122(d)(10) of Perkins V).
 Comparing Minnesota’s SDPLs to Other States
 In establishing the secondary and postsecondary SDPLs for grant years 5 through 8, Minnesota took into account how its SDPLs and performance on the indicators compare to SDPLs of other states. More detailed explanations of this state-to-state comparison, as well as additional comparisons, are provided below, first for secondary SDPLs and then for postsecondary SDPLs.
 Secondary SDPL Comparisons
@@ -172,7 +170,6 @@ As one of the few states submitting a WIOA Combined State Plan, Minnesota has ta
 - Create a more inclusive, equitable, accessible, and proactive workforce system to serve all Minnesotans, preparing employers and the current and emerging workforce for the changing nature of work including new and emerging technology, changing labor market demand, and for the state’s shifting demographics, including our new Minnesotans.
 Perkins V goals include many of the same priorities, including interagency coordination and alignment around shared goals which is evident in our secondary/postsecondary partnerships throughout the state to promote CTE programs of study. Indeed, the partnership between Minnesota Department of Education and Minnesota State to bring secondary and postsecondary career and technical education programs and programs of study together is a perfect example of this.
 Perkins V is deeply rooted in partnerships between business/industry and education through work-based learning opportunities provided for students, which is so important that Minnesota has chosen work-based learning (5S3) as our Perkins quality indicator. As described earlier in this plan, Minnesota State has set a critical goal of eliminating the educational equity gaps at every Minnesota State college and university by 2030. This audacious goal requires systems and culture change, innovation, advocacy and leadership, and partners across the state to accomplish. All of this is supported by Perkins V, with its focus on reducing performance gaps for students, especially those who are members of special populations. Finally, through these various programs in the state, we are all working together for the same goal of meeting workforce needs of the present and the future.
-As part of the written response, include a description of any changes made to the State determined performance levels as a result of stakeholder feedback.
 The SDPL public comment process for the original Minnesota Perkins V Four-Year Plan was documented in the Minnesota Perkins V Public Comment Report, February 10, 2020. The public comment period for the program year 2025-2028 SDPLs was completed along with the 2024 Minnesota State Plan Annual Revision public comment held December 8, 2023, through January 7, 2024, for a period no less than 30 days in length. (Note: Following these comments, see the information on the separate public comment period for the 2S3 SDPL).
 18 total comments were received over the 30-day period for the three proposed questions. Details about each comment are displayed in the table below along with the response from MDE and/or Minnesota state staff.
 Do the proposed state performance levels meet the requirements of the law?
@@ -268,4 +265,4 @@ The reserve allocation distributed to local consortia at 15% is one opportunity 
 
 ## Curator notes
 
-Text taken from the portal node for the block: the plan and section names and the node heading the page prints, then the state's narrative (the node's current answer), one line per paragraph, list item ('- ' or 'n. ') and table row (cells joined by ' | '). The federal Plan Guide's prompt, which the portal prints apart from the answer, is left out, and so is each paragraph or list item of the narrative that repeats it word for word (Minnesota pasted the prompts into its answer in bold italics), as the spec requires. A pasted prompt whose wording differs from the portal's prompt (the state used another version of the Plan Guide) cannot be told from the state's own text and stays.
+Text taken from the portal node for the block: the plan and section names and the node heading the page prints, then the state's narrative (the node's current answer), one line per paragraph, list item ('- ' or 'n. ') and table row (cells joined by ' | '). The federal Plan Guide's prompt, which the portal prints apart from the answer, is left out, and so is each paragraph or list item of the narrative that repeats it word for word or with a word or two changed (Minnesota pasted the prompts into its answer in bold italics), and so is each paragraph that is wholly bold italic, the state's mark for a pasted prompt, as the spec requires.

@@ -33,6 +33,7 @@ tags:
 - funding
 - level-secondary
 - level-postsecondary
+- level-middle-grades
 ---
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.

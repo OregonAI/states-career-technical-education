@@ -14,7 +14,7 @@ issuing_body: Minnesota State Colleges and Universities (Minnesota State), the e
 source_url: https://wioaplans.dol.gov/node/544356
 source_format: html
 retrieved: '2026-11-19'
-source_sha256: 8dc9b28f33d792a9a0d4a6910f188444f68888b36785a3e6198aa6e77194f458
+source_sha256: 4a110ce28fa48900fe9c1d547433940673393fe7fe8081df5bfc10772b1d60c2
 effective_date: null
 source_version: ''
 status: current
@@ -23,9 +23,9 @@ conversion_notes: 'Text taken from the portal node for the block: the plan and s
   heading the page prints, then the state''s narrative (the node''s current answer), one line per paragraph,
   list item (''- '' or ''n. '') and table row (cells joined by '' | ''). The federal Plan Guide''s prompt,
   which the portal prints apart from the answer, is left out, and so is each paragraph or list item of
-  the narrative that repeats it word for word (Minnesota pasted the prompts into its answer in bold italics),
-  as the spec requires. A pasted prompt whose wording differs from the portal''s prompt (the state used
-  another version of the Plan Guide) cannot be told from the state''s own text and stays.'
+  the narrative that repeats it word for word or with a word or two changed (Minnesota pasted the prompts
+  into its answer in bold italics), and so is each paragraph that is wholly bold italic, the state''s
+  mark for a pasted prompt, as the spec requires.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -89,7 +89,6 @@ For all calculations, the year representing “most recent” is consistent acro
 When a school district changes boundaries, splits or merges, Minnesota revises formula populations as soon as the new population information is available. The process for a district or college changing to a new consortium is outlined in Section 4 of the Minnesota Perkins V Operational Guide. Minnesota State partners with MDE to obtain any population data changes if school district boundaries change. Charter schools with approved CTE programs or secondary schools funded by the Bureau of Indian Education are incorporated into consortia.
 Minnesota will not be submitting a waiver to the secondary allocation formula.
 Minnesota will not be submitting a waiver to the postsecondary allocation formula.
-6. If the eligible agency will award reserve funds to eligible recipients under section 112(c) of Perkins V, describe the process and criteria for awarding those funds.
 Fifteen percent of the 85% distributed to local education agencies (consortia) is allocated for reserve funds. Minnesota apportions reserve funding to the whole consortium based on: a) 50% on the sum of the area for member districts in the consortium/area for all districts in the state, b) 37.5% on the sum of secondary participants for member districts in the consortium/total secondary CTE participants in the state, and c) 12.5% on the sum of postsecondary participants for member districts in the consortium/total CTE postsecondary participants in the state based on the following data:
 - School district area to account for certain district consolidations
 - Most recent data for CTE secondary participants
@@ -99,4 +98,4 @@ Using aggregate numbers of state support for CTE, which is calculated by excludi
 
 ## Curator notes
 
-Text taken from the portal node for the block: the plan and section names and the node heading the page prints, then the state's narrative (the node's current answer), one line per paragraph, list item ('- ' or 'n. ') and table row (cells joined by ' | '). The federal Plan Guide's prompt, which the portal prints apart from the answer, is left out, and so is each paragraph or list item of the narrative that repeats it word for word (Minnesota pasted the prompts into its answer in bold italics), as the spec requires. A pasted prompt whose wording differs from the portal's prompt (the state used another version of the Plan Guide) cannot be told from the state's own text and stays.
+Text taken from the portal node for the block: the plan and section names and the node heading the page prints, then the state's narrative (the node's current answer), one line per paragraph, list item ('- ' or 'n. ') and table row (cells joined by ' | '). The federal Plan Guide's prompt, which the portal prints apart from the answer, is left out, and so is each paragraph or list item of the narrative that repeats it word for word or with a word or two changed (Minnesota pasted the prompts into its answer in bold italics), and so is each paragraph that is wholly bold italic, the state's mark for a pasted prompt, as the spec requires.

@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 154,
+ "n_nodes": 156,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -125,6 +125,12 @@
    "path": "statutes/minnesota/mn-stat-136f-79.md"
   },
   {
+   "id": "mn-stat-175-46",
+   "title": "YOUTH SKILLS TRAINING PROGRAM",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-175-46.md"
+  },
+  {
    "id": "or-ors-327-372",
    "title": "ORS 327.372: Funding for activities related to science, technology, engineering and mathematics education and to career and technical education; report",
    "doc_type": "statute",
@@ -231,6 +237,12 @@
    "title": "TEACHER LICENSURE VIA PORTFOLIO APPLICATION",
    "doc_type": "rule",
    "path": "rules/minnesota/mn-rule-8710-0330.md"
+  },
+  {
+   "id": "mn-rule-8710-4825",
+   "title": "TEACHER COORDINATORS OF WORK-BASED LEARNING",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-4825.md"
   },
   {
    "id": "mn-rule-8710-5900",
@@ -864,7 +876,7 @@
   },
   {
    "id": "mn-procedure-3-36-1",
-   "title": "System Procedure 3.36.1 Academic Programs (Part 3, authorized academic awards, subparts A and B)",
+   "title": "System Procedure 3.36.1 Academic Programs (Part 2 definitions from 'Occupational program' on, and Part 3 subparts A to C)",
    "doc_type": "procedure",
    "path": "procedures/minnesota/mn-procedure-3-36-1.md"
   },

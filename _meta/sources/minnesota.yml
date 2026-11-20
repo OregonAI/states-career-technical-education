@@ -4,6 +4,7 @@
 # Minnesota State is the eligible agency and files Perkins in the WIOA combined plan on the DOL portal; the Perkins blocks are cut from the portal nodes.
 # Statutes and rules are single section or part pages of the Revisor (a whole chapter only for rules chapters 3505 and 3517, every live part CTE).
 # The CTE terms 'occupational program' and 'technical program' were added to _meta/domain.yml cte_terms for Minn. Stat. 136F.37 and Board Policy 3.30.
+# The CTE terms 'career and technical pathways' (Minn. Stat. 124D.475), 'career pathways teacher' (Minn. R. 8710.9010) and 'teacher coordinator of work-based learning' (Minn. R. 8710.4825) were added on the revision pass, because those seeded texts print no term that was on the list.
 sources:
 - id: mn-perkins-plan-a
   sha256: "310ae0ff1fb823b8a76edd8c1a9235a16e98b6a8568418e8240561a475d5704f"
@@ -581,6 +582,29 @@ sources:
     the page prints the section with its history line.
   jurisdiction: minnesota
   recheck: monthly
+- id: mn-stat-175-46
+  sha256: "5d93364a4cdf4d69bfc25e87e42f1a1f4c17f3dc3001c2bc2e5e76368c17f90d"
+  url: https://www.revisor.mn.gov/statutes/cite/175.46
+  format: html
+  citation: Minn. Stat. 175.46
+  title: YOUTH SKILLS TRAINING PROGRAM
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - work-based-learning
+  - funding
+  - level-secondary
+  identity_text: 175.46 YOUTH SKILLS TRAINING PROGRAM.
+  why_relevant: 'The commissioner of labor and industry approves youth skills training programs and awards grants to local partnerships
+    (subdivisions 1 and 3); subdivision 7(b) puts the educational expenses of a student learner into the district''s career
+    and technical revenue under section 124D.4531, and subdivision 9 makes such a program a work-based learning program when
+    it meets the requirements for a career and technical education program and is supervised by a licensed work-based learning
+    teacher-coordinator (Minn. R. 8710.4825). It is not apprenticeship registration (chapter 178, left out): it is the student
+    learner, school-based route.'
+  currency_note: Read from the Revisor's section page ('2026 Minnesota Statutes' as its first line) fetched through the Fetcher
+    on 2026-11-19 (and again on the revision pass); the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
 - id: mn-rule-3505
   sha256: "b5c9b038822b0e919e869acc3f56711c43a744886a810543b1cf30c25a28ab86"
   url: https://www.revisor.mn.gov/rules/3505/full
@@ -599,6 +623,7 @@ sources:
   - special-populations
   - accountability
   - level-secondary
+  - level-postsecondary
   why_relevant: 'The whole chapter, taken whole because every live part is CTE law (spec, Corpus rules 4): definitions, standards
     for program approval and instructional program approval (3505.1100, 3505.2500-3505.2600), credits in science, mathematics
     or arts through CTE (3505.1150), local advisory committees (3505.1400), federal fund allotment between secondary and postsecondary
@@ -822,6 +847,7 @@ sources:
   tags:
   - educators
   - level-secondary
+  - level-middle-grades
   why_relevant: CTE licence standards for communications technology careers. Single part of chapter 8710 (teacher licensure);
     the chapter as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
   currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
@@ -841,6 +867,7 @@ sources:
   tags:
   - educators
   - level-secondary
+  - level-middle-grades
   why_relevant: CTE licence standards for construction careers. Single part of chapter 8710 (teacher licensure); the chapter
     as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
   currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
@@ -860,6 +887,7 @@ sources:
   tags:
   - educators
   - level-secondary
+  - level-middle-grades
   why_relevant: CTE licence standards for manufacturing careers. Single part of chapter 8710 (teacher licensure); the chapter
     as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
   currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
@@ -879,6 +907,7 @@ sources:
   tags:
   - educators
   - level-secondary
+  - level-middle-grades
   why_relevant: CTE licence standards for medical careers. Single part of chapter 8710 (teacher licensure); the chapter as
     a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
   currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
@@ -898,6 +927,7 @@ sources:
   tags:
   - educators
   - level-secondary
+  - level-middle-grades
   why_relevant: CTE licence standards for creative design careers. Single part of chapter 8710 (teacher licensure); the chapter
     as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
   currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
@@ -917,6 +947,7 @@ sources:
   tags:
   - educators
   - level-secondary
+  - level-middle-grades
   why_relevant: CTE licence standards for early childhood careers. Single part of chapter 8710 (teacher licensure); the chapter
     as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
   currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
@@ -936,6 +967,7 @@ sources:
   tags:
   - educators
   - level-secondary
+  - level-middle-grades
   why_relevant: CTE licence standards for hospitality service careers. Single part of chapter 8710 (teacher licensure); the
     chapter as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
   currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
@@ -955,6 +987,7 @@ sources:
   tags:
   - educators
   - level-secondary
+  - level-middle-grades
   why_relevant: CTE licence standards for transportation careers. Single part of chapter 8710 (teacher licensure); the chapter
     as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
   currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
@@ -978,6 +1011,29 @@ sources:
     as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
   currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
     with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-4825
+  sha256: "995f091e30c18581d346154785428ad486d3f21e706e62a52e7af69b14aac1ba"
+  url: https://www.revisor.mn.gov/rules/8710.4825/
+  format: html
+  citation: Minn. R. 8710.4825
+  title: TEACHER COORDINATORS OF WORK-BASED LEARNING
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.4825 TEACHER COORDINATORS OF WORK-BASED LEARNING.
+  tags:
+  - educators
+  - work-based-learning
+  - level-secondary
+  why_relevant: Licence standards for the teacher coordinator of work-based learning, the licence Minn. Stat. 175.46 subdivision
+    9 requires of the supervisor of a youth skills training program that qualifies as a work-based learning program. Single
+    part of chapter 8710 (teacher licensure); the chapter as a whole is general, so only its CTE parts are seeded (spec, Corpus
+    rules 4). The part prints the licence name 'teacher coordinator of work-based learning', which this pass added to the CTE
+    terms (see the owner question on the other licence parts in left_out).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19 (and again on the revision
+    pass); the page prints the part with its history and 'Published Electronically' date.
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-policy-3-30
@@ -1024,22 +1080,18 @@ sources:
   url: https://www.minnstate.edu/board/procedure/336p1.html
   format: html
   citation: Minnesota State System Procedure 3.36.1
-  title: System Procedure 3.36.1 Academic Programs (Part 3, authorized academic awards, subparts A and B)
+  title: System Procedure 3.36.1 Academic Programs (Part 2 definitions from 'Occupational program' on, and Part 3 subparts A to C)
   identity_text: System Procedure 3.36.1 Academic Programs
   doc_type: procedure
   issuing_body: Minnesota State Chancellor, under Board Policy 3.36
   slice:
-    section_start: Part 3. Authorized Academic Awards.
-    section_end_before: Subpart C. Program Credit Length Waivers for Associate and Baccalaureate Degrees
+    section_start: Occupational program
+    section_end_before: Subpart D. Clock hour to credit equivalence
   tags:
   - program-approval
   - credentials
   - level-postsecondary
-  why_relevant: 'Only Part 3, subparts A and B, are CTE: the award standards for diplomas (at least 24 occupational or technical
-    credits) and the associate of applied science (60 credits, at least 30 in the occupational or technical field), with certificates
-    and the other awards in the same subpart riding along. The rest of the procedure is general academic program approval
-    and goes to corpus 3; the definitions of ''occupational program'' and ''technical credits'' are in Part 2 and are not
-    seeded (see left_out).'
+  why_relevant: 'The CTE parts of the procedure: the Part 2 definitions of ''occupational program'' and ''technical credits'' (credits\n    in an approved CTE program), the award standards of Part 3 subpart B for diplomas (at least 24 occupational or technical\n    credits) and the associate of applied science (60 credits, at least 30 in the occupational or technical field), and subpart\n    C item 4, the waiver process for diplomas and associate of applied science degrees. The page is one document and the\n    slice is one run of lines, so the run from ''Occupational program'' (Part 2) to the line before subpart D also carries what\n    lies between: the other Part 2 definitions, subpart A (award authority), the academic awards of subpart B and the waivers\n    for the associate of science, associate of fine arts and baccalaureate degrees (subpart C items 1 to 3), which are general\n    academic program approval and belong to corpus 3 (see left_out); they stay here because the CTE text cannot be cut\n    out of the middle of the run.'
   currency_note: 'Page prints ''Date of Adoption: 8/01/07'' and ''Date of Last Review: 3/17/25''; fetched through the Fetcher
     on 2026-11-19.'
   jurisdiction: minnesota
@@ -1285,6 +1337,7 @@ sources:
   - funding
   - level-secondary
   - level-postsecondary
+  - level-middle-grades
   why_relevant: 'Required and permitted local uses of Perkins funds, size, scope and quality, supplement not supplant. The
     Guide''s index page calls it ''the main and trusted source of information'' for administering the Perkins V grant and
     says ''All grant recipients are expected to adhere to the policies and procedures for audit compliance and program quality
@@ -1306,6 +1359,7 @@ sources:
   - funding
   - level-secondary
   - level-postsecondary
+  - level-middle-grades
   why_relevant: 'Allowable cost guidance for Perkins funds, personnel time and effort reporting, consortium responsibilities.
     The Guide''s index page calls it ''the main and trusted source of information'' for administering the Perkins V grant
     and says ''All grant recipients are expected to adhere to the policies and procedures for audit compliance and program
@@ -1664,8 +1718,8 @@ sources:
 - id: mn-perkins-form-improvement-plan
   url: https://www.minnstate.edu/system/cte/perkins-local-application/improvement-plan-template-5-08-2026.docx
   format: docx
-  citation: 'Minnesota State, Perkins local application: Improvement Plan template, file dated 5-08-2026'
-  title: Improvement Plan template, file dated 5-08-2026
+  citation: 'Minnesota State, Perkins local application: Improvement Plan'
+  title: Improvement Plan
   doc_type: procedure
   issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
   tags:
@@ -1675,7 +1729,8 @@ sources:
   - level-postsecondary
   stub: true
   stub_reason: 'A blank form or template: out by type (spec, Out: kept as stubs). Linked from the Perkins Local Application
-    page under ''Required Local Application Documents and Templates''.'
+    page under ''Required Local Application Documents and Templates'' with the link text ''Improvement Plan''; the file (named
+    improvement-plan-template-5-08-2026.docx) prints ''Improvement Plan Template'' as its title.'
   why_relevant: A document each consortium must submit with its Perkins local application; listed on the page.
   jurisdiction: minnesota
   recheck: monthly
@@ -1821,6 +1876,34 @@ sources:
   watch_only: true
   why_relevant: Chapter page watched for new or amended CTE sections (2026 Statutes); seeded sections of chapter 124D are
     single section pages.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-stat-127a
+  url: https://www.revisor.mn.gov/statutes/cite/127A/full
+  format: html
+  citation: Minn. Stat. chapter 127A
+  title: Minnesota Statutes chapter 127A (Department of Education; general provisions)
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: Chapter page watched for new or amended CTE sections (2026 Statutes); the seeded section 127A.70 is a single
+    section page.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-stat-175
+  url: https://www.revisor.mn.gov/statutes/cite/175/full
+  format: html
+  citation: Minn. Stat. chapter 175
+  title: Minnesota Statutes chapter 175 (Department of Labor and Industry)
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - work-based-learning
+  watch_only: true
+  why_relevant: Chapter page watched for new or amended CTE sections (2026 Statutes); the seeded section 175.46 is a single section
+    page.
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-stat-122a
@@ -1978,8 +2061,14 @@ left_out:
 - text: 'Minnesota Rules: no rule chapter of the Minnesota State Colleges and Universities was found in the Revisor''s table
     of chapters (the old technical college board chapters 3515, 3700, 3709, 8480 and 8500 are wholly repealed or obsolete,
     and 8750, secondary vocational licensure, is repealed in full): Minnesota State governs through Board policy. In chapter
-    8710 the other licence parts (such as agriculture, business, family and consumer science and technology education fields)
-    print none of the CTE terms and the Tier parts that are seeded are the ones that name CTE; chapters 3500, 3501, 3512,
+    8710 the other licence parts (8710.4050 agriculture, 8710.4200 business, 8710.4450 family and consumer sciences and 8710.4850
+    technology) print none of the CTE terms and the Tier parts that are seeded are the ones that name CTE; 8710.4825 (teacher
+    coordinators of work-based learning, the licence Minn. Stat. 175.46 subdivision 9 requires) is seeded on the term ''teacher
+    coordinator of work-based learning'' and 8710.9010 (career pathways teacher) on ''career pathways teacher'', and Minn.
+    Stat. 124D.475 on ''career and technical pathways'': this pass added those three terms to cte_terms so that the term test
+    reads the same way for the seeded and the left-out parts. OWNER DECISION: the Operational Guide glossary says Table C
+    crosswalks all CTE program codes to teacher licensure, so the owner may prefer to seed the four left-out licence parts
+    as CTE licences as well; they were not, because the spec tests terms; chapters 3500, 3501, 3512,
     3525, 3530, 3535, 3545, 3550, 3560, 8700 and 8705 were swept for the term list: hits are single passing mentions (3500.1000,
     3525.0210, 3525.0755, 3525.1329, 3525.2900, 3545.0600, 8705.1010) and are left out.'
 - text: 'No CTE-specific state funding for colleges was found (the ticket asked to confirm or record this): Minn. Stat. chapter
@@ -1989,9 +2078,12 @@ left_out:
     was not found.'
 - text: 'Minnesota State Board Policy 3.36 (Academic Programs) and its Part 4 on award authority (technical colleges may confer
     certificates, diplomas, the associate of science and the associate of applied science), System Procedure 3.36.1 Parts
-    1, 2 and 4 to 7 (including the definitions of ''occupational program'' and ''technical credits'' in Part 2), System Procedure
-    3.36.2 (micro-credentials, one CTE mention): general academic program approval for all programs, corpus 3; only 3.36.1
-    Part 3 subparts A and B and Operating Instruction 3.36.1.4 are CTE and are seeded. The Academic Programs page (system/asa/academicaffairs/programs)
+    1, 4 to 7 and the Part 2 definitions before ''Occupational program'', and Part 3 subparts D and E, System Procedure
+    3.36.2 (micro-credentials, one CTE mention): general academic program approval for all programs, corpus 3; of 3.36.1 only
+    the run from ''Occupational program'' (Part 2) to the end of Part 3 subpart C is seeded, because it holds the CTE text (the
+    definitions of ''occupational program'' and ''technical credits'', the diploma and associate of applied science awards,
+    and the waiver process for them) and one run of lines cannot leave out the academic awards and waivers inside it; Operating
+    Instruction 3.36.1.4 is CTE and is seeded. The Academic Programs page (system/asa/academicaffairs/programs)
     links the official inventory of academic programs, which covers every program and is behind a StarID sign-in; no published
     list of Perkins-eligible CIP codes was found.'
 - text: 'Minnesota State Board Policies 3.32 and System Procedure 3.32.1 (faculty qualifications; subpart B sets minimum education
@@ -2010,8 +2102,12 @@ left_out:
 - text: 'Minnesota State''s 2025 plan update ''submitted 5-9-2025'': the file minnstate.edu/system/cte/2025-minnesota-state-plan-update-submitted-5-9-2025.pdf
     and a guessed page under the CTE path answered HTTP 200 through the Fetcher on 2026-11-19 with the Minnesota State ''Error
     404: Page Not Found'' page (17,248 bytes, the same as the soft 404 the research note recorded), so there is nothing to
-    seed; the plan on the DOL portal is the source of record. The minnstate.edu board procedure index and the 336p1g2 and
-    336p1g3 addresses are the same soft 404.'
+    seed; the plan on the DOL portal is the source of record. The Board''s policy index (the index of record) links Operating
+    Instruction 3.36.1.2 (''Delivery Methods'') and 3.36.1.3 (''Remote Proctoring of Course Assessments'') as PDFs (board/procedure/docs/3-36p1g2.pdf
+    and 3-36p1g3.pdf): course delivery and proctoring, not CTE, so left out; the 336p1g2.html and 336p1g3.html addresses
+    guessed for them are the soft 404. The research lead system/cte/strengthening-cte/index.html answers with a page that
+    explains Minnesota State as the sole state agency under Minn. Stat. 136F.79 (seeded) and the Perkins V Act, with a contact
+    and a link to the federal Act: explanatory, not a source of obligations, so left out.'
 - text: The state labour agency's WIOA page (mn.gov/deed/gwdb/priorities/wioa/, which the research note says links the combined
     plan PDF) and the governor's site answered the Fetcher with a Radware bot-challenge page on 2026-11-19 (HTTP 200, 'Radware
     Bot Manager Captcha'), so they are not read; the combined plan's Perkins blocks are taken from the DOL portal, the source
@@ -2024,7 +2120,28 @@ left_out:
     Office ''negotiates the level of responsibility'' with the Department; Minn. R. 3505.1700: ''a cooperative agreement between
     the commissioner of education and Minnesota State Colleges and Universities'') was found published; agreements are stubs
     by type and this one has no public address.'
-- text: 'Minn. Stat. 116J.4011 (labor market information; ''program of study'' in a data list) and 136A.822, 136A.827, 136A.645,
-    136A.8225 (private career school licensing and refunds, OHE; they use ''program of study'' and ''occupational training''):
+- text: 'Minn. Stat. 116J.4011 (labor market information; ''program of study'' in a data list) and 136A.822, 136A.827 (private career school licensing, OHE) and 136A.645 and 136A.8225 (both headed
+    SCHOOL CLOSURE: closure of a registered school under 136A.65, and of a licensed school under 136A.822; they use ''program
+    of study'' and ''occupational training''):
     labor market data and private school consumer protection, not state CTE governance; private career schools are not CTE
     as Perkins defines it for a state-level CTE body.'
+- text: 'Minn. Stat. 136F.06 (powers and duties of the Board; ''programs of study'' once), 123A.30 (agreements for secondary
+    education; ''vocational'' once), 135A.011 (state higher education objectives; ''technical education'' once), 124D.05 (attending
+    school in another state; lists ''a vocational center''), 124D.19 (community education programs; lists ''vocational education'')
+    and 124D.96 (welfare and correctional institutions'' education policies; ''vocational educational program''): read in the
+    Revisor chapter pages on 2026-11-19; each prints a listed term once in a list of programs or objectives that cover every
+    kind of education, so under the inclusion test they are general provisions with a passing mention, as 136F.05 and 123A.21
+    are. 124D.20 (community education revenue, ''nonvocational'') and 124D.57 (educational support services, ''adult technical
+    college programs'' and ''avocational'') only contain the letters of a term and are not uses of it.'
+- text: 'College-side related instruction and credit for apprenticeship (the spec keeps these in): searched in the Board policy
+    index (chapter 3 has no apprenticeship row; it lists no policy or procedure on related instruction) and in Minn. Stat. chapter
+    178 (read in the Revisor chapter page). Related instruction is set on the labour side: 178.036 subdivision 3 requires at least
+    144 hours of related instruction each training cycle and says that ''every apprenticeship instructor must meet the Department
+    of Education''s requirements for a career and technical education instructor or be a subject matter expert'', so no college-side
+    instrument was found to seed. 178.02 and 178.036 stay out as apprenticeship law (see the item on workforce and apprenticeship
+    provisions).'
+- text: 'Three rows of the ''Required Application Documents (FY27)'' list on the Perkins Local Application page (watch-cte-local-application)
+    link nothing: ''S-RPOS - Funding POS (FY28) spreadsheet (.xls) Coming Soon.'' (a spreadsheet form not yet published),
+    ''Consortium Consolidated Equipment Inventory'' and ''Position Descriptions for each position partially or fully funded
+    by Perkins'' (documents the consortium prepares and submits, with no file or template linked). Forms and unpublished files
+    are not texts; the six rows that do link a file are stubs, and the Improvement Plan Guide is seeded.'

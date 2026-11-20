@@ -6,21 +6,21 @@ Generated 2026-11-19. Non-authoritative; see DISCLAIMER.md.
 
 | doc_type | count |
 |---|---|
-| rule | 72 |
+| rule | 73 |
 | procedure | 36 |
-| statute | 29 |
+| statute | 30 |
 | perkins_plan | 15 |
 | policy | 2 |
 
-**Total: 154**
+**Total: 156**
 
 ## Source manifest
 
-209 declared source(s) across 2 group(s) in `sources`.
+213 declared source(s) across 2 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
-154 of 154 document(s) overdue for re-verification.
+156 of 156 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -44,6 +44,7 @@ Generated 2026-11-19. Non-authoritative; see DISCLAIMER.md.
 | mn-stat-136f-361 | statute | never |
 | mn-stat-136f-37 | statute | never |
 | mn-stat-136f-79 | statute | never |
+| mn-stat-175-46 | statute | never |
 | or-ors-327-372 | statute | never |
 | or-ors-327-820 | statute | never |
 | or-ors-327-865 | statute | never |
@@ -62,6 +63,7 @@ Generated 2026-11-19. Non-authoritative; see DISCLAIMER.md.
 | mn-rule-8710-0320 | rule | never |
 | mn-rule-8710-0325 | rule | never |
 | mn-rule-8710-0330 | rule | never |
+| mn-rule-8710-4825 | rule | never |
 | mn-rule-8710-5900 | rule | never |
 | mn-rule-8710-8000 | rule | never |
 | mn-rule-8710-8010 | rule | never |
@@ -72,7 +74,5 @@ Generated 2026-11-19. Non-authoritative; see DISCLAIMER.md.
 | mn-rule-8710-8060 | rule | never |
 | mn-rule-8710-8070 | rule | never |
 | mn-rule-8710-8080 | rule | never |
-| mn-rule-8710-9010 | rule | never |
-| or-oar-581-017-0287 | rule | never |
-| … | *104 more* | |
+| … | *106 more* | |
 
