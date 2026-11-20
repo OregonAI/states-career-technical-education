@@ -10,6 +10,7 @@ from src import states
 FIX = Path(__file__).resolve().parent.parent / "fixtures" / "minnesota"
 PART = (FIX / "rule-8710-0325.html").read_bytes()
 CHAPTER = (FIX / "rule-3505-excerpt.html").read_bytes()
+INDEX = (FIX / "rule-3505-index.html").read_bytes()   # https://www.revisor.mn.gov/rules/3505/, the table of parts only
 
 PART_SRC = {"id": "mn-rule-8710-0325", "jurisdiction": "minnesota", "doc_type": "rule", "citation": "Minn. R. 8710.0325",
             "title": "8710.0325 SHORT-CALL SUBSTITUTE LICENSE",
@@ -69,3 +70,31 @@ def test_a_statute_page_is_not_a_rule():
                              host="www.revisor.mn.gov")
     with pytest.raises(ValueError, match="not the cited instrument"):
         states.check_identity(PART_SRC, statute, "html")
+
+
+def test_the_chapters_table_of_parts_is_not_the_chapter():
+    """The Revisor's chapter index prints the same two heading lines as the whole chapter (/full) but holds no
+    part text: it must not be committed as Minn. R. chapter 3505 (a lost '/full' in the seed URL would do it)."""
+    index = rule(INDEX)
+    assert index.splitlines()[:2] == ["Minnesota Administrative Rules", "CHAPTER 3505, SECONDARY VOCATIONAL EDUCATION"]
+    assert "Published Electronically" not in index
+    with pytest.raises(ValueError, match="not the cited instrument"):
+        states.check_identity(CHAPTER_SRC, index, "html")
+
+
+def test_a_chapter_is_not_accepted_as_another_chapter():
+    other = {**CHAPTER_SRC, "citation": "Minn. R. chapter 3517"}
+    with pytest.raises(ValueError, match="not the cited instrument"):
+        states.check_identity(other, rule(CHAPTER), "html")
+
+
+def test_a_part_whose_citation_disagrees_with_its_heading_is_refused():
+    with pytest.raises(ValueError, match="not the cited instrument"):
+        states.check_identity({**PART_SRC, "citation": "Minn. R. 8710.0320"}, rule(PART), "html")
+
+
+@pytest.mark.parametrize("src, raw", [(PART_SRC, PART), (CHAPTER_SRC, CHAPTER)])
+def test_a_rule_page_whose_first_line_is_not_the_rule_heading_is_refused(src, raw):
+    _, _, rest = rule(raw).partition("\n")
+    with pytest.raises(ValueError, match="first line"):
+        states.check_identity(src, "2026 Minnesota Statutes\n" + rest, "html")

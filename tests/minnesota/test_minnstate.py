@@ -15,6 +15,7 @@ PROCEDURE = (FIX / "procedure-3-36-1-excerpt.html").read_bytes()
 GUIDE_S8 = (FIX / "guide-s8.html").read_bytes()
 POS_GUIDE = (FIX / "pos-guide-excerpt.html").read_bytes()
 ACCOUNTABILITY = (FIX / "accountability-excerpt.html").read_bytes()
+FULL_PAGE = (FIX / "guide-s4-full-page.html").read_bytes()   # the whole page: site header, menu, feedback panel, footer, scripts
 
 POLICY_SRC = {"id": "mn-policy-3-30", "jurisdiction": "minnesota", "doc_type": "policy",
               "citation": "Minnesota State Board Policy 3.30", "title": "3.30 Program Advisory Committees"}
@@ -112,3 +113,15 @@ def test_the_policy_and_the_procedure_are_accepted_as_themselves_and_not_as_each
         states.check_identity(POLICY_SRC, page(PROCEDURE, slice_=SLICE), "html")
     with pytest.raises(ValueError, match="not the cited instrument"):
         states.check_identity(PROCEDURE_SRC, page(POLICY, "policy"), "html")
+
+
+def test_a_whole_page_is_its_main_region_without_the_header_menu_feedback_panel_footer_and_scripts():
+    """The other fixtures are cut to `main#content`; this one is the whole of the Operational Guide section 4 page,
+    so the test fails if the reader renders the page instead of the region, or stops dropping the feedback panel."""
+    html = FULL_PAGE.decode("utf-8")
+    for furniture in ("Page Menu", "Apply Today", "Employee Resources", "jquery", "<script", "Submit Your Feedback"):
+        assert furniture in html
+    text = page(FULL_PAGE)
+    assert text.splitlines()[0] == "Section 4 - Minnesota Perkins Model"
+    for furniture in ("Page Menu", "Apply Today", "Employee Resources", "jquery", "Submit Your Feedback"):
+        assert furniture not in text

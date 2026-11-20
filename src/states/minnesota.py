@@ -9,6 +9,7 @@ the region each site's text sits in and the furniture around it."""
 from __future__ import annotations
 
 import datetime
+import difflib
 import re
 from html.parser import HTMLParser
 
@@ -306,7 +307,7 @@ def _segments(node) -> list[str]:
         for c in n.children:
             if isinstance(c, str):
                 out.append(c)
-            elif c.tag not in _SKIP:
+            elif c.tag not in _SKIP and c.tag != "sup":      # a footnote mark (`section 132 <sup>1</sup>`) is not words
                 gap = _GAP if c.tag in _BLOCK | _BREAKS else ""
                 out.append(gap + raw_text(c) + gap)
         return "".join(out)
@@ -319,25 +320,57 @@ def _segments(node) -> list[str]:
     return segs
 
 
+_MIN_WORDS = 5          # a shorter block ("Yes.", "Describe") could be the state's own words
+_NEAR = 0.95            # the state retyped a prompt and changed a word or two (observed: 0.97 to 0.99)
+
+
+def _in_prompt(seg: str, prompt_text: str, prompt_segs: list[str]) -> bool:
+    """A block's words are a run of the portal's prompt, or (for a block of 40 characters or more) all but a word
+    or two of one of the prompt's own blocks."""
+    if seg in prompt_text:
+        return True
+    return len(seg) >= 40 and any(abs(len(seg) - len(p)) <= len(seg) // 10 + 1 and difflib.SequenceMatcher(None, seg, p).ratio() >= _NEAR
+                                  for p in prompt_segs)
+
+
+def _all_bold_italic(node) -> bool:
+    """True when every word of `node` sits inside both <em> and <strong>: how Minnesota marks a Plan Guide prompt
+    it pasted into its answer (60 of the 61 such paragraphs in blocks a to d repeat the portal's prompt)."""
+    def covered(n, em, strong):
+        for c in n.children:
+            if isinstance(c, str):
+                if c.strip() and not (em and strong):
+                    return False
+            elif c.tag not in _SKIP and not covered(c, em or c.tag == "em", strong or c.tag == "strong"):
+                return False
+        return True
+    return bool(node.text().strip()) and covered(node, False, False)
+
+
 def dol_to_text(raw: bytes) -> str:
     """One node of a plan on the WIOA State Plan Portal: the plan and section names and the node's heading
     the page prints above it, then the state's own narrative (`div.plan-answer__value`). The federal Plan Guide's
     prompt (`div.plan-description`) is left out (docs/spec.md, Perkins plans 2), and so is any paragraph or
     list item of the narrative that repeats it, because Minnesota pasted the prompts into its answer in bold
-    italics; a paragraph is the prompt when its words are a run of the portal's prompt."""
+    italics; a paragraph is the prompt when its words are a run of the portal's prompt (or all but a word or two
+    of one of its blocks), or when the whole paragraph is bold italic, the state's mark for a pasted prompt (a
+    prompt the portal's own block does not print, from another part of the Plan Guide, is found that way)."""
     tree = _parse(raw)
     answer = _find(tree, lambda n: "plan-answer__value" in n.classes)
     if answer is None:
         raise ValueError("the page has no plan answer (div.plan-answer__value): not a portal plan node, or its layout changed")
     prompt = _find(tree, lambda n: "plan-description" in n.classes)
-    prompt_text = " ".join(_segments(prompt)) if prompt is not None else ""
+    prompt_segs = _segments(prompt) if prompt is not None else []
+    prompt_text = " ".join(prompt_segs)
     badge = lambda n: "plan-badge" in n.classes
 
     def is_prompt(n):
         if n.tag not in ("p", "li"):
             return False
         segs = _segments(n)
-        return len(" ".join(segs)) >= 40 and all(seg in prompt_text for seg in segs)
+        if n.tag == "p" and segs and _all_bold_italic(n):
+            return True
+        return len(" ".join(segs).split()) >= _MIN_WORDS and all(_in_prompt(seg, prompt_text, prompt_segs) for seg in segs)
 
     head = [t.text(badge) for t in _find_all(tree, lambda n: n.tag == "h4" and "plan-title" in n.classes)]
     title = _find(tree, lambda n: n.tag == "h1" and "page-title" in n.classes)
@@ -384,7 +417,7 @@ def source_version(text, doc_type, fmt):
     if doc_type == "rule":
         printed = _PUBLISHED.findall(text)
         return f"Published Electronically: {printed[0]}" if len(printed) == 1 else None
-    if doc_type in ("policy", "procedure") and (d := _printed_date(text, "Date of Last Review")):
+    if doc_type in ("policy", "procedure") and _printed_date(text, "Date of Last Review"):
         return f"Date of Last Review: {_printed_form(text, 'Date of Last Review')}"
     return None
 
@@ -411,6 +444,10 @@ def _printed_date(text, label):
 
 # ---- identity -------------------------------------------------------------------------------------
 
+# NOTE: _MONTHS, _OPERATIVE and _not_yet_operative are a verbatim state-local copy of the same block in
+# src/states/oregon.py (shared-code edits were out of bounds for this branch). src/CLAUDE.md says cleanup two
+# states need belongs in src/ingest_common.py: move all three there once the parallel state branches have merged,
+# and delete the copies.
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
            "November", "December"]
 _OPERATIVE = re.compile(r"\b(?:operative|effective|takes effect)\b[^.\[\]]{0,40}?\b(" + "|".join(_MONTHS)
@@ -458,6 +495,9 @@ def _check_heading(src, text, what_is, edition_ok, number):
 def _check_dol(src, text, what_is):
     """A portal node is the cited block when it prints the plan name the seed entry names, the Perkins section, a
     `Narrative: <letter>.` heading for the letter the title starts with, and the title as a line of the narrative."""
+    if not src.get("identity_text"):
+        raise ValueError(f"{src['id']}: a perkins_plan entry needs identity_text (the plan line the page prints, "
+                         "e.g. 'Plan: Minnesota PYs 2024-2027')")
     lines = [_squash(l) for l in text.splitlines()]
     letter = src["title"][:1]
     needs = [("plan", _squash(src["identity_text"])),
@@ -479,6 +519,11 @@ def check_identity(src, text, what_is):
         return True
     if kind == "rule" and (m := _RULE_CHAPTER.fullmatch(cite)):
         _check_heading(src, text, what_is, lambda l: l == "Minnesota Administrative Rules", f"CHAPTER {m.group(1)},")
+        if not _PUBLISHED.search(text):
+            # The Revisor's chapter index (/rules/<n>/) prints the same two heading lines but only the table of
+            # parts; the whole chapter (/full) prints a `Published Electronically:` line under every part.
+            _refuse(src, what_is, "it has no part text (no 'Published Electronically:' line): the chapter's table of "
+                                  "parts, not the whole chapter")
         return True
     if kind == "perkins_plan":
         _check_dol(src, text, what_is)
@@ -511,9 +556,8 @@ def notes(src, fmt, text):
                 "prints, then the state's narrative (the node's current answer), one line per paragraph, list item "
                 "('- ' or 'n. ') and table row (cells joined by ' | '). The federal Plan Guide's prompt, which the portal prints "
                 "apart from the answer, is left out, and so is each paragraph or list item of the narrative that repeats it "
-                "word for word (Minnesota pasted the prompts into its answer in bold italics), as the spec requires. A pasted "
-                "prompt whose wording differs from the portal's prompt (the state used another version of the Plan Guide) "
-                "cannot be told from the state's own text and stays.")
+                "word for word or with a word or two changed (Minnesota pasted the prompts into its answer in bold italics), "
+                "and so is each paragraph that is wholly bold italic, the state's mark for a pasted prompt, as the spec requires.")
     if host == "www.minnstate.edu":
         base = ("Text taken from the page's main content region: its heading and body, one line per paragraph, heading, "
                 "list item ('- ') and table row (cells joined by ' | '); an image that has alternative text is written "

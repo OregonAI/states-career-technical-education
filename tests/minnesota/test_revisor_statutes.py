@@ -35,7 +35,7 @@ def test_a_section_page_is_the_edition_line_and_the_statute_region_one_line_per_
 
 def test_the_resource_box_and_navigation_around_the_statute_are_not_text():
     text = statute(SECTION)
-    for furniture in ("Authenticate", "Recent History", "Version List", "Table of Sections", "Official Publication"):
+    for furniture in ("Authenticate", "Recent History", "Version List", "Table of Sections"):
         assert furniture not in text
 
 
@@ -73,3 +73,24 @@ def test_a_section_that_prints_a_future_effective_date_is_refused():
     text = statute(SECTION) + "EFFECTIVE DATE. This section is effective July 1, 2999.\n"
     with pytest.raises(ValueError, match="2999-07-01"):
         states.check_identity(SRC, text, "html")
+
+
+def test_the_whole_page_around_the_region_is_not_text():
+    """The fixture is the span from the header to the end of the region; wrap it in the footer and a script the
+    page really carries, so the test fails if the reader renders more than the header and the region."""
+    page = (b"<html><body>" + SECTION + b'<div class="row"><p>Official Publication of the State of Minnesota<br/>'
+            b"Revisor of Statutes</p></div><script>var tracking = 1;</script></body></html>")
+    text = statute(page)
+    assert "Official Publication" not in text and "tracking" not in text
+    assert text == statute(SECTION)
+
+
+def test_a_citation_that_disagrees_with_the_heading_copied_into_identity_text_is_refused():
+    with pytest.raises(ValueError, match="not the cited instrument"):
+        states.check_identity({**SRC, "citation": "Minn. Stat. 136F.38"}, statute(SECTION), "html")
+
+
+def test_a_page_whose_first_line_is_not_the_edition_heading_is_refused():
+    _, _, rest = statute(SECTION).partition("\n")
+    with pytest.raises(ValueError, match="first line"):
+        states.check_identity(SRC, "Minnesota Administrative Rules\n" + rest, "html")
