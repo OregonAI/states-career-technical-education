@@ -1,0 +1,1855 @@
+# Indiana seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-11-19; no drift run was made.
+# Statutes are sections of the Indiana Code title files at iga.in.gov/ic/2026 (Title_<n>.html), cut by slice; the slice values are printed section numbers (a chapter
+# is cut from its first section to the first section of what follows it). The Perkins plan is one file cut by its printed block headings.
+sources:
+- id: in-perkins-plan-a
+  sha256: "fdce35eae7f469820a165459a8bbaf91e875d127f1fe89231dbb799679083302"
+  url: https://www.in.gov/dA/cad9867cf1/Perkins-CTE-State-Plan_FY-24-27-.pdf
+  format: pdf
+  citation: Indiana Perkins State Plan FY 2024-2027, A. Plan Development and Consultation
+  title: 'Indiana Perkins State Plan FY 2024-2027: A. Plan Development and Consultation'
+  identity_text: A. Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: A. Plan Development and Consultation
+    section_end_before: B. Program Administration and Implementation
+  why_relevant: 'Block A (Plan Guide II.A) of Indiana''s Perkins V state plan for FY 2024-2027: how the plan was developed
+    with stakeholders after CTE moved to the Commission for Higher Education in July 2023 (HEA 1002-2023), the Advance CTE
+    review, the CTE Advisory Council and the public comment process. The plan file marks the blocks (A. to D.), so each block
+    is a document (spec, Perkins plans 1); the federal Plan Guide''s prompt wording is left out of the text by the ingester
+    (spec, Perkins plans 2). The cover page before block A is not part of the slice.'
+  currency_note: The CHE plan page (fetched 2026-11-19) says 'Indiana's Perkins State Plan was approved by the Indiana Commission
+    for Higher Education in May of 2024. The Plan covers the next four fiscal years, FY 2024-2027'. The PDF is 50 pages and
+    prints 'Indiana Perkins State Plan FY 2024-2027' on its cover and page headers; its file properties give a creation date
+    of 2024-07-26. A second copy at in.gov/che/cte/files/CTE-Perkins-State-Plan_FY-24-27.pdf (file date 2024-03-08, the public-comment
+    posting) answers 200 and is a different text (166 lines of diff against the July file, for example in the wording of the
+    size, scope and quality definition); the page links only the /dA/ file, which is the one held here. The plan's own text
+    says the Governor's Workforce Cabinet 'decided to submit a unified plan for the Workforce Innovation and Opportunity Act
+    (WIOA) rather than a combined plan', so Indiana's Perkins plan is Perkins-only and the DOL WIOA portal is not the source
+    of record (spec, Perkins plans 4). The plan file prints no ED approval date; the Commission's separate size, scope and
+    quality definition file (not seeded) says the plan was 'approved by the U.S. Department of Education in July 2024'.
+- id: in-perkins-plan-b
+  sha256: "fdce35eae7f469820a165459a8bbaf91e875d127f1fe89231dbb799679083302"
+  url: https://www.in.gov/dA/cad9867cf1/Perkins-CTE-State-Plan_FY-24-27-.pdf
+  format: pdf
+  citation: Indiana Perkins State Plan FY 2024-2027, B. Program Administration and Implementation
+  title: 'Indiana Perkins State Plan FY 2024-2027: B. Program Administration and Implementation'
+  identity_text: B. Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - educators
+  - special-populations
+  - career-advising
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: B. Program Administration and Implementation
+    section_end_before: C. Fiscal Responsibility
+  why_relevant: 'Block B (Plan Guide II.B) of the plan, its longest block (pages 4 to 47 of the PDF, about 1,600 lines of
+    extracted text): vision, the Next Level Programs of Study (NLPS), size, scope and quality definitions (secondary and postsecondary),
+    the program of study adoption process, monitoring, work-based learning, credentials of value, dual credit, teacher recruitment
+    and the special populations provisions. It cites IC 20-43-8 and the dual credit crosswalk, and describes the virtual and
+    online guidance memo, which are held as procedures here.'
+  currency_note: The CHE plan page (fetched 2026-11-19) says 'Indiana's Perkins State Plan was approved by the Indiana Commission
+    for Higher Education in May of 2024. The Plan covers the next four fiscal years, FY 2024-2027'. The PDF is 50 pages and
+    prints 'Indiana Perkins State Plan FY 2024-2027' on its cover and page headers; its file properties give a creation date
+    of 2024-07-26. A second copy at in.gov/che/cte/files/CTE-Perkins-State-Plan_FY-24-27.pdf (file date 2024-03-08, the public-comment
+    posting) answers 200 and is a different text (166 lines of diff against the July file, for example in the wording of the
+    size, scope and quality definition); the page links only the /dA/ file, which is the one held here. The plan's own text
+    says the Governor's Workforce Cabinet 'decided to submit a unified plan for the Workforce Innovation and Opportunity Act
+    (WIOA) rather than a combined plan', so Indiana's Perkins plan is Perkins-only and the DOL WIOA portal is not the source
+    of record (spec, Perkins plans 4). The plan file prints no ED approval date; the Commission's separate size, scope and
+    quality definition file (not seeded) says the plan was 'approved by the U.S. Department of Education in July 2024'.
+- id: in-perkins-plan-c
+  sha256: "fdce35eae7f469820a165459a8bbaf91e875d127f1fe89231dbb799679083302"
+  url: https://www.in.gov/dA/cad9867cf1/Perkins-CTE-State-Plan_FY-24-27-.pdf
+  format: pdf
+  citation: Indiana Perkins State Plan FY 2024-2027, C. Fiscal Responsibility
+  title: 'Indiana Perkins State Plan FY 2024-2027: C. Fiscal Responsibility'
+  identity_text: C. Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: C. Fiscal Responsibility
+    section_end_before: D. Accountability for Results
+  why_relevant: 'Block C (Plan Guide II.C) of the plan: criteria and process for approving eligible recipients, the allocation
+    formula, the reserve, the secondary and postsecondary split and fiscal effort. It cites IC 20-20-38-12 (the statute''s
+    pre-2026 number; now IC 20-20.5-10-12, seeded) for the 60 percent secondary floor.'
+  currency_note: The CHE plan page (fetched 2026-11-19) says 'Indiana's Perkins State Plan was approved by the Indiana Commission
+    for Higher Education in May of 2024. The Plan covers the next four fiscal years, FY 2024-2027'. The PDF is 50 pages and
+    prints 'Indiana Perkins State Plan FY 2024-2027' on its cover and page headers; its file properties give a creation date
+    of 2024-07-26. A second copy at in.gov/che/cte/files/CTE-Perkins-State-Plan_FY-24-27.pdf (file date 2024-03-08, the public-comment
+    posting) answers 200 and is a different text (166 lines of diff against the July file, for example in the wording of the
+    size, scope and quality definition); the page links only the /dA/ file, which is the one held here. The plan's own text
+    says the Governor's Workforce Cabinet 'decided to submit a unified plan for the Workforce Innovation and Opportunity Act
+    (WIOA) rather than a combined plan', so Indiana's Perkins plan is Perkins-only and the DOL WIOA portal is not the source
+    of record (spec, Perkins plans 4). The plan file prints no ED approval date; the Commission's separate size, scope and
+    quality definition file (not seeded) says the plan was 'approved by the U.S. Department of Education in July 2024'.
+- id: in-perkins-plan-d
+  sha256: "fdce35eae7f469820a165459a8bbaf91e875d127f1fe89231dbb799679083302"
+  url: https://www.in.gov/dA/cad9867cf1/Perkins-CTE-State-Plan_FY-24-27-.pdf
+  format: pdf
+  citation: Indiana Perkins State Plan FY 2024-2027, D. Accountability for Results
+  title: 'Indiana Perkins State Plan FY 2024-2027: D. Accountability for Results'
+  identity_text: D. Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: D. Accountability for Results
+    section_end_before: 'Fiscal Year (FY):'
+  why_relevant: 'Block D (Plan Guide II.D) of the plan: core indicators of performance, levels of performance, and the state''s
+    monitoring and improvement approach. The slice ends before the budget table, which is held as in-perkins-plan-budget.'
+  currency_note: The CHE plan page (fetched 2026-11-19) says 'Indiana's Perkins State Plan was approved by the Indiana Commission
+    for Higher Education in May of 2024. The Plan covers the next four fiscal years, FY 2024-2027'. The PDF is 50 pages and
+    prints 'Indiana Perkins State Plan FY 2024-2027' on its cover and page headers; its file properties give a creation date
+    of 2024-07-26. A second copy at in.gov/che/cte/files/CTE-Perkins-State-Plan_FY-24-27.pdf (file date 2024-03-08, the public-comment
+    posting) answers 200 and is a different text (166 lines of diff against the July file, for example in the wording of the
+    size, scope and quality definition); the page links only the /dA/ file, which is the one held here. The plan's own text
+    says the Governor's Workforce Cabinet 'decided to submit a unified plan for the Workforce Innovation and Opportunity Act
+    (WIOA) rather than a combined plan', so Indiana's Perkins plan is Perkins-only and the DOL WIOA portal is not the source
+    of record (spec, Perkins plans 4). The plan file prints no ED approval date; the Commission's separate size, scope and
+    quality definition file (not seeded) says the plan was 'approved by the U.S. Department of Education in July 2024'.
+- id: in-perkins-plan-budget
+  sha256: "fdce35eae7f469820a165459a8bbaf91e875d127f1fe89231dbb799679083302"
+  url: https://www.in.gov/dA/cad9867cf1/Perkins-CTE-State-Plan_FY-24-27-.pdf
+  format: pdf
+  citation: Indiana Perkins State Plan FY 2024-2027, budget table (FY2024 (2024-2025) line numbers 1 to 14)
+  title: 'Indiana Perkins State Plan FY 2024-2027: budget table'
+  identity_text: Total Perkins V Allocation
+  doc_type: perkins_plan
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Fiscal Year (FY):'
+    section_end_before: Indiana Career & Technical Education
+  why_relevant: 'The budget table printed after block D (page 49 of the PDF, no heading of its own): ''Fiscal Year (FY): FY2024
+    (2024-2025) Line Number'', total Perkins V allocation $32,438,160, state administration, state leadership, local formula
+    distribution, reserve and the secondary and postsecondary shares. It is the only budget the file posts; the budget as
+    filed in ED''s portal is the stub in-perkins-plan-portal. The slice ends at the back-cover line ''Indiana Career & Technical
+    Education''.'
+  currency_note: The CHE plan page (fetched 2026-11-19) says 'Indiana's Perkins State Plan was approved by the Indiana Commission
+    for Higher Education in May of 2024. The Plan covers the next four fiscal years, FY 2024-2027'. The PDF is 50 pages and
+    prints 'Indiana Perkins State Plan FY 2024-2027' on its cover and page headers; its file properties give a creation date
+    of 2024-07-26. A second copy at in.gov/che/cte/files/CTE-Perkins-State-Plan_FY-24-27.pdf (file date 2024-03-08, the public-comment
+    posting) answers 200 and is a different text (166 lines of diff against the July file, for example in the wording of the
+    size, scope and quality definition); the page links only the /dA/ file, which is the one held here. The plan's own text
+    says the Governor's Workforce Cabinet 'decided to submit a unified plan for the Workforce Innovation and Opportunity Act
+    (WIOA) rather than a combined plan', so Indiana's Perkins plan is Perkins-only and the DOL WIOA portal is not the source
+    of record (spec, Perkins plans 4). The plan file prints no ED approval date; the Commission's separate size, scope and
+    quality definition file (not seeded) says the plan was 'approved by the U.S. Department of Education in July 2024'.
+- id: in-perkins-plan-governor-letter
+  sha256: "79c1ed26ef611af4453283df4e2872ef5231b181f616f1779cf19b415daf7364"
+  url: https://www.in.gov/dA/58f7794b5d/Perkins-Plan_Governor-Support-Letter.pdf
+  format: pdf
+  citation: Governor of Indiana, letter to the Secretary of Education supporting Indiana's Perkins V State Plan, April 25,
+    2024
+  title: Perkins Plan Governor's Letter
+  identity_text: This letter is in support of Indiana’s Perkins V State Plan
+  doc_type: perkins_plan
+  jurisdiction: indiana
+  issuing_body: Office of the Governor of Indiana
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: The Governor's one-page letter of April 25, 2024 to the U.S. Secretary of Education supporting the plan, posted
+    on the CHE plan page as 'Perkins Plan Governor's Letter'. A published file of the plan package (spec, Perkins plans 1).
+    The letter is signed by the Governor who held office on that date, as printed.
+- id: in-perkins-plan-public-comment
+  sha256: "24149a413ad0b4d6cb900f1c09049e00b702eacd065e5640a2d79343310dd84c"
+  url: https://www.in.gov/dA/81d60cec94/State-Plan_Public-Comment-Responses_5.6.24.pdf
+  format: pdf
+  citation: Indiana's 2024-2027 Perkins State Plan, Response to Public Comment
+  title: Indiana’s 2024-2027 Perkins State Plan Response to Public Comment
+  identity_text: Response to Public Comment
+  doc_type: perkins_plan
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: The Commission's response to the public comments on the plan (comment period March 8 to April 12, 2024; five
+    pages), posted on the plan page as 'Response to Public Comment'. It records the consultation the plan's block A describes.
+    Comments are printed 'in their entirety and were not edited'.
+- id: in-perkins-plan-portal
+  url: https://perkins.ed.gov/
+  format: html
+  citation: Indiana Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the Perkins
+    Web Portal
+  title: 'Indiana Perkins V State Plan: cover page, assurances and certifications, and budget as filed in the Perkins Web
+    Portal'
+  doc_type: perkins_plan
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education; filed with the U.S. Department of Education, Office of Career, Technical,
+    and Adult Education
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan are filed in ED''s Perkins Web Portal. The portal''s public page, fetched through the Fetcher on 2026-11-19 at this address and at https://perkins.ed.gov/ (the two
+    answers differ only in a form token), is a log-in page (''Log On'') with
+    no plan content. The CHE plan page posts no cover page or assurances; the budget table inside the plan file is held as
+    in-perkins-plan-budget. Held as a stub until ED-portal exports are obtained (spec, Perkins plans 4; #11). OPEN ITEM: no page prints the address
+    ''https://perkins.ed.gov/?state=IN''. The query string was added only because src/check_seed_list.py refuses a url that two
+    states'' files share, and the portal''s one public page is every state''s stub url (Oregon''s is ''https://perkins.ed.gov/''). A
+    shared-code fix (let a portal stub share the federal address, or key the check on url plus jurisdiction) removes it.'
+  why_relevant: The portal-only parts of the plan (cover page, assurances, certifications, budget as filed). Listed so the
+    corpus shows that the plan is not complete without them.
+- id: in-ic-20-20-5-10
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-20.5-10
+  title: 'IC 20-20.5-10: Chapter 10. Career and Technical Education'
+  identity_text: Sec. 1. As used in this chapter, "career and technical education" means any secondary level vocational
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 20-20.5-10-1
+    section_end_before: 20-20.5-11-1
+  why_relevant: 'The CTE chapter of the education title, taken whole (spec, Corpus rules 4): definitions of ''career and technical
+    education'' (secondary level), ''commission'' and ''employment training'' (-1 to -3); the state board''s long range state
+    plan for secondary CTE (-4), responsibilities including rules for secondary cosmetology, electrology, esthetics, barbering
+    and manicuring CTE programs (-5), duties and powers (-6, -7), statewide systems and policies and the evaluation criteria
+    (-8, -9), the biennial attrition and persistence report (-10), legislative budget requests and the allocation of state
+    and federal funds with at least 60 percent of Perkins funds to secondary CTE (-11 to -13), staffing (-14), release of
+    an emancipated student''s enrollment information to employers (-15) and rules (-16).'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line. Added by P.L.74-2026 section 37, which repealed
+    IC 20-20 and relocated its chapters to IC 20-20.5 effective July 1, 2026 (the revisor''s note on the old chapter says
+    so, and each section here prints its ''Pre-2026 Revision Citation'', for example 20-20-38-4). The old chapter IC 20-20-38
+    is still printed in the same file with a revisor''s note and is not seeded (see left_out). The sections of this chapter
+    print no later version. The state plan still cites the old number IC 20-20-38-12.'
+- id: in-ic-20-19-2-17
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-19-2-17 to IC 20-19-2-19
+  title: 'IC 20-19-2-17 to IC 20-19-2-19: Federal aid concerning career and technical education'
+  identity_text: Sec. 17. The provisions of an act of Congress entitled
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 20-19-2-17
+    section_end_before: 20-19-2-20
+  why_relevant: 'Three contiguous sections of the State Board of Education chapter: acceptance of the federal vocational education
+    act (-17), the treasurer of state as custodian of CTE funds (-18), and (-19) the commission for higher education ''shall
+    receive, distribute, and account for all funds received for career and technical education under the Carl D. Perkins Vocational
+    and Applied Technology Act'', may enter agreements with the federal government, and may spend them only as the general
+    assembly allocates. -19 names the commission as the body that receives Perkins funds, which fits the plan''s statement
+    that the eligible agency changed to the Commission in July 2023 (HEA 1002-2023). The federal act''s title is the statute''s
+    own wording and is not updated.'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+- id: in-ic-20-37-1
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-37-1
+  title: 'IC 20-37-1: Chapter 1. Cooperative Career and Technical Education Departments'
+  identity_text: Sec. 1. (a) Two (2) or more school corporations may cooperate to
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-37-1-1
+    section_end_before: 20-37-2-1
+  why_relevant: 'Article 37 of the education title is titled CAREER AND TECHNICAL EDUCATION and is taken whole, one document
+    per chapter. Chapter 1 (one section): two or more school corporations may cooperate to establish and run CTE schools or
+    departments under a board of management, the state board''s approval of the plan and of withdrawal, and the board''s powers.'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+- id: in-ic-20-37-2
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-37-2
+  title: 'IC 20-37-2: Chapter 2. Career and Technical Education Centers, Schools, or Departments'
+  identity_text: 'Sec. 2. (a) A governing body may: (1) establish career and technical education centers'
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  - program-approval
+  - funding
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 20-37-2-1
+    section_end_before: 20-37-3-1
+  why_relevant: 'Chapter 2 of the CTE article: governing bodies may establish CTE centers, schools or departments ''in the
+    manner approved by the state board'' (-2); contracts with nonprofit corporations for building trades programs (-3); age
+    and attendance (-5, -6); cooperative programs with employers, student employees and worker''s compensation (-7, -8); the
+    CTE youth organization fund (-9); approval of new courses in joint programs (-11); compliance with building and fire rules
+    for schools whose students all take a work based learning course (-13); and a cap on tuition and fees charged career scholarship
+    students (-14). Sections -1, -4, -10 and -12 are printed as repealed.'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line. Two versions of -13 are printed (the second, the
+    department of homeland security wording, is ''effective 7-1-2027''); the one printed first is in force today. -14 is an
+    authorization to cap what a CTE provider charges a student who holds a career scholarship account; the accounts are student
+    aid and are not held.'
+- id: in-ic-20-37-3
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-37-3
+  title: 'IC 20-37-3: Chapter 3. Reporting of Students Enrolled in Work Based Learning Courses'
+  identity_text: Sec. 1. This chapter applies to a student enrolled in a work based learning course
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - work-based-learning
+  - accountability
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-37-3-1
+    section_end_before: 20-37-4-1
+  why_relevant: 'Chapter 3 of the CTE article: employers must report to the department of workforce development a student
+    employed in a work based learning course (as defined in IC 20-43-8-0.7), and the school must show completion of the course
+    on the transcript.'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+- id: in-ic-20-37-4
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-37-4
+  title: 'IC 20-37-4: Chapter 4. Virtual Career and Technical Education Courses'
+  identity_text: Sec. 1. (a) Any course that meets the requirements of a career and technical education program under
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - program-approval
+  - funding
+  - credentials
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-37-4-1
+    section_end_before: 20-38-1-1
+  why_relevant: 'Chapter 4 of the CTE article (one section): a CTE program approved under IC 20-43-8-7.5 may be taught virtually
+    by a virtual provider if it leads to an industry recognized credential, was approved by the state board and its required
+    in-person instruction is delivered through an employer work based learning program or a CTE center; such a course can
+    receive a CTE grant. The CHE guidance memo on online and virtual courses applies it.'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+- id: in-ic-20-43-8
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-43-8
+  title: 'IC 20-43-8: Chapter 8. Career and Technical Education Grants'
+  identity_text: Sec. 0.3. As used in this chapter, "apprenticeship" or "apprenticeship program" means an apprenticeship program
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - funding
+  - program-approval
+  - work-based-learning
+  - credentials
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-43-8-0.3
+    section_end_before: 20-43-10-0.5
+  why_relevant: 'The CTE funding chapter, taken whole: the per-credit and per-pupil career and technical education enrollment
+    grants by program category (-4, -13, -15), the credential completion grant (-15.5), the designation of every CTE program
+    as an apprenticeship, cooperative education, work based learning, high, moderate or less than moderate value, introductory
+    or foundational program and the review by the state board (-7.5), appeal of a regional classification (-10), wage threshold
+    updates (-14) and rules (-16). The designation list this chapter requires is held as the CTE funding memo.'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line. IC 20-43-8-7.5 is printed twice: the first version
+    (amended by P.L.74-2026, the department of workforce development designates) and the second (amended by P.L.159-2026 section
+    17, the commission for higher education designates). The 2026 Acts file (iga.in.gov/ic/2026/2026 Acts.pdf, fetched) prints
+    section 17 of P.L.159-2026 as ''[EFFECTIVE JULY 1, 2026]'', and prints section 153 of P.L.74-2026 (the first version, as
+    amended by the technical corrections bill) as ''[EFFECTIVE JULY 1, 2026]'' too; its table of sections affected dates all
+    three 2026 amendments of -7.5 to 07/01/26. The Code''s Note lines name neither version as controlling, so the bytes do
+    not say which of the two prevails: both take effect on the same day and both are kept as the Code prints them, each
+    with its reciprocal ''See also'' note. The second version is the later act (the one that gives the designation to the Commission). The printed -15(b) already carries the commission
+    and the 2026-27 amounts. The second version''s -7.5(e) still cites IC 20-20-38-4, the pre-2026 number of IC 20-20.5-10-4.'
+- id: in-ic-20-27-12-1
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-27-12.1
+  title: 'IC 20-27-12.1: Chapter 12.1. Transportation of Students for Career and Technical Education Training'
+  identity_text: Sec. 3. (a) A school corporation may use the following types of vehicles in transporting a student
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  - work-based-learning
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-27-12.1-1
+    section_end_before: 20-27-13-1
+  why_relevant: 'A school chapter taken whole because it is about CTE: it defines CTE for the chapter as an apprenticeship
+    program, a CTE program, a modern youth apprenticeship or a work based learning course (-2) and sets what vehicles may
+    take students to these programs and the driver qualifications (-3). Section -1 is printed as repealed.'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+- id: in-ic-20-28-5-22-1
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-28-5-22.1
+  title: 'IC 20-28-5-22.1: Employment of unlicensed vocational program instructor'
+  identity_text: Sec. 22.1 (a) After June 30, 2019, a school corporation, a school, or a secondary school vocational program
+    may employ
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-28-5-22.1
+    section_end_before: 20-28-5-22.4
+  why_relevant: 'Teacher licensing is general education law; this section is its CTE-specific provision, cut as a section
+    slice (domain pack, out_of_scope): a school corporation or secondary school vocational program may employ an unlicensed
+    instructor for up to 50 percent of its career and technical education courses on stated hours of work experience and an
+    expanded criminal history check. CHE''s guidance on non-traditional delivery applies it.'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+- id: in-ic-20-28-5-22-5
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-28-5-22.5
+  title: 'IC 20-28-5-22.5: Workplace specialist license; eligibility requirements'
+  identity_text: Sec. 22.5. To be eligible for a workplace specialist license, an applicant must meet the following criteria
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-28-5-22.5
+    section_end_before: 20-28-5-23
+  why_relevant: 'CTE-specific licensing provision, cut as a section slice: eligibility for a workplace specialist license,
+    tied to documented occupational experience ''in the specific career and technical occupational area'' the applicant will
+    teach and acceptance by a school corporation or a CTE cooperative under IC 20-37-1-1. The license itself is described
+    in 511 IAC 17-1-2 (named in IC 20-18-2-27), held as a stub.'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+- id: in-ic-20-32-4-1-5
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-32-4-1.5
+  title: 'IC 20-32-4-1.5: Graduation requirements; funding for Cambridge International exams and training'
+  identity_text: Sec. 1.5. (a) Except as provided in sections 4.1, 5, 6, 7, 8, 9, and 10 of this chapter, each student shall
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - programs-of-study
+  - credentials
+  - governance
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-32-4-1.5
+    section_end_before: 20-32-4-1.6
+  why_relevant: 'General K-12 graduation law (the domain pack puts it out except its CTE-specific provisions, cut as section
+    slices). Subsection (g) is the CTE provision: the state board, with the department of workforce development and the commission
+    for higher education, ''shall approve college and career pathways relating to career and technical education, including
+    sequences of courses leading to student concentrators'', and (c)(5) lists industry recognized certificates among graduation
+    pathway competencies. The rest of the section (graduation pathways, Cambridge exams) is general and rides along because
+    the section is one unit; IC 20-32-4-15 and -16 apply (g).'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line. The section prints subsection (a) as expiring October
+    1, 2028 and (b) as applying from the class expecting to graduate in 2028-2029; both are printed.'
+- id: in-ic-20-32-4-15
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-32-4-15 to IC 20-32-4-16
+  title: 'IC 20-32-4-15 to IC 20-32-4-16: Creation and approval of utility career cluster; creation of course sequences for employment in utility occupational field'
+  identity_text: Sec. 15. (a) The following definitions apply throughout this section
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - programs-of-study
+  - accountability
+  - governance
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-32-4-15
+    section_end_before: 20-32-4-17
+  why_relevant: 'Two contiguous sections that run IC 20-32-4-1.5(g): the state board approves a utility career cluster and
+    course sequences for the career and technical education pathways are created (-15, the commission for higher education
+    creates new sequences after the Governor''s Workforce Cabinet''s repeal), and the commission collects data each year on
+    approved career clusters and course sequences and reports to the legislative council by November 1 (-16).'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+- id: in-ic-20-34-3-19
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-34-3-19
+  title: 'IC 20-34-3-19: Eye protection devices'
+  identity_text: Sec. 19. (a) Each public school student and teacher shall wear industrial quality eye protective devices
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-34-3-19
+    section_end_before: 20-34-3-20
+  why_relevant: 'A health and safety section that is about CTE courses: each public school student and teacher must wear industrial
+    quality eye protection in career and technical education courses involving hot molten metals, milling, sawing, turning,
+    shaping, cutting or stamping, heat treatment or kiln firing, welding, vehicle repair or caustic or explosive materials
+    (and in certain chemical laboratories, which ride along). No tag fits safety in the domain pack; governance is used.'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+- id: in-ic-20-21-2-12
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-21-2-12
+  title: 'IC 20-21-2-12: Vocational work-study program'
+  identity_text: Sec. 12. The school may establish a vocational work-study program.
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - work-based-learning
+  - special-populations
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-21-2-12
+    section_end_before: 20-21-2-13
+  why_relevant: 'A one-sentence power of the Indiana School for the Blind and Visually Impaired, a state school: it ''may
+    establish a vocational work-study program''. A state body acting for vocational education, using the term ''vocational''. The school serves blind and visually impaired students (Perkins V section 3(48)(A), individuals with disabilities).'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+- id: in-ic-20-22-2-12
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-22-2-12
+  title: 'IC 20-22-2-12: Career and technical work-study program'
+  identity_text: Sec. 12. The school may establish a career and technical work-study program.
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - work-based-learning
+  - special-populations
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-22-2-12
+    section_end_before: 20-22-2-13
+  why_relevant: 'A one-sentence power of the Indiana School for the Deaf, a state school: it ''may establish a career and
+    technical work-study program''. The school serves deaf students (Perkins V section 3(48)(A), individuals with disabilities). The phrase ''career and technical work-study'' is a CTE term added to domain.yml for this section.'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+- id: in-ic-21-18-1-7
+  sha256: "06412be744ee5c4b3410b9fabbed6ad765f7306bf3a27643b0569be008b3080e"
+  url: https://iga.in.gov/ic/2026/Title_21.html
+  format: html
+  citation: IC 21-18-1-7 to IC 21-18-1-8
+  title: 'IC 21-18-1-7 to IC 21-18-1-8: Definitions of career and technical education and vocational education plan'
+  identity_text: Sec. 7. "Career and technical education" means any postsecondary vocational, agricultural, occupational,
+    manpower
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 21-18-1-7
+    section_end_before: 21-18-2-1
+  why_relevant: The postsecondary definition of 'career and technical education' for the commission for higher education chapter
+    ('any postsecondary vocational, agricultural, occupational, manpower, employment, or technical training or retraining
+    of less than a baccalaureate level' offered by a state educational institution) and of the 'vocational education plan'.
+    Together with IC 20-20.5-10-1 (secondary level) it fixes what the statutes mean by CTE at each level.
+  currency_note: 'Read from the Indiana Code Title 21 file for 2026 (iga.in.gov/ic/2026/Title_21.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line. Section -8 refers to the plan developed under IC
+    21-18-21, which P.L.159-2026 section 27 repealed effective July 1, 2026 (see left_out); the definition is still printed.'
+- id: in-ic-21-42-2-2
+  sha256: "06412be744ee5c4b3410b9fabbed6ad765f7306bf3a27643b0569be008b3080e"
+  url: https://iga.in.gov/ic/2026/Title_21.html
+  format: html
+  citation: IC 21-42-2-2 to IC 21-42-2-3
+  title: 'IC 21-42-2-2 to IC 21-42-2-3: Advanced standing for career and technical education courses'
+  identity_text: Sec. 2. A state educational institution may award advanced standing to a student who has successfully completed
+    career
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 21-42-2-2
+    section_end_before: 21-42-3-1
+  why_relevant: 'CTE-only credit provisions in the credit transfer article, cut as a section slice (spec, Boundaries: dual
+    and articulated credit, CTE-only rules here): a state educational institution may award advanced standing for career and
+    technical education courses completed at a secondary school or another postsecondary institution and may contract with
+    a school corporation on the terms. The chapter''s first section (home campus requirements) is general and is not in the
+    slice.'
+  currency_note: 'Read from the Indiana Code Title 21 file for 2026 (iga.in.gov/ic/2026/Title_21.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+- id: in-ic-22-4-1-4-16
+  sha256: "f09b26dc86492332c6abdef4a6667d27d2ebe79e4e2c41eba2cdeb65b020a2a7"
+  url: https://iga.in.gov/ic/2026/Title_22.html
+  format: html
+  citation: IC 22-4.1-4-16
+  title: 'IC 22-4.1-4-16: Eligible workforce training programs'
+  identity_text: Sec. 16. (a) As used in this section, "high skill, high wage, or in demand industry sectors or occupations"
+    means
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - program-approval
+  - accountability
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  slice:
+    section_start: 22-4.1-4-16
+    section_end_before: 22-4.1-6-1
+  why_relevant: 'The statute behind Workforce Pell program approval, which the spec''s Boundaries put in this corpus: the
+    governor and the department of workforce development, in consultation with the commission for higher education, establish
+    a process to identify eligible workforce training programs (those that prepare students for high skill, high wage or in
+    demand sectors identified under the Carl D. Perkins Career and Technical Education Act), a process to apply and appeal,
+    and the data programs must provide. The rest of the chapter (WIOA Title I and workforce programs) is not held.'
+  currency_note: 'Read from the Indiana Code Title 22 file for 2026 (iga.in.gov/ic/2026/Title_22.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line. Added by P.L.159-2026 section 30, ''[EFFECTIVE JULY
+    1, 2026]'' in the 2026 Acts file (fetched).'
+- id: in-ic-20-20-5-11
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-20.5-11
+  title: 'IC 20-20.5-11: Chapter 11. Insurance Coverage for Work Based Learning'
+  identity_text: Sec. 1. As used in this chapter, "work based learning course" has the meaning set forth in IC 20-43-8-0.7.
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - work-based-learning
+  - governance
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-20.5-11-1
+    section_end_before: 20-20.5-11.5-1
+  why_relevant: 'The chapter on insurance for work based learning courses (relocated from IC 20-20-38.5 by P.L.74-2026): the department maintains a contract or memorandum of understanding that provides employer liability and worker''s compensation coverage (-2), and an employer that employs a student in a work based learning course may buy it (-3). Added as a CTE chapter because its operative text uses ''work based learning course'', a term added to cte_terms in domain.yml for it and for IC 20-37-3.'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+
+- id: in-ic-20-20-5-11-5
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-20.5-11.5
+  title: 'IC 20-20.5-11.5: Chapter 11.5. Agreements with Work Based Learning Employers'
+  identity_text: 'Sec. 3. (a) As used in this chapter, "work based learning program" refers to:'
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - work-based-learning
+  - governance
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-20.5-11.5-1
+    section_end_before: 20-20.5-12-1
+  why_relevant: 'The chapter on agreements with work based learning employers (added by P.L.145-2026): defines ''intermediary'', ''school'' and ''work based learning program'' (an apprenticeship, a modern youth apprenticeship, a pre-apprenticeship, or a work based learning course as defined in IC 20-43-8-0.7) and sets what an agreement must provide when an intermediary, an industry talent association or a school connects a student with an employer (-4 on). Added because its text uses ''work based learning course'', a term added to cte_terms in domain.yml.'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+
+- id: in-ic-20-43-1-14-5
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-43-1-14.5 to IC 20-43-1-16.5
+  title: 'IC 20-43-1-14.5 to IC 20-43-1-16.5: "High value program"'
+  identity_text: Sec. 14.5. This section applies after June 30, 2018. "High value program" means a career and technical education program
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - funding
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-43-1-14.5
+    section_end_before: 20-43-1-17
+  why_relevant: 'The three definitions of the program value categories that the CTE grant uses, each ''a career and technical education program that the department of workforce development recognizes as'' high value (-14.5), less than moderate value (-15.5) or moderate value (-16.5) by employment demand and wage level. The seeded IC 20-43-8-7.5 and the CTE funding memo apply these categories; the sections between them (-15, -16) are printed as repealed.'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+
+- id: in-ic-20-43-1-30
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-43-1-30
+  title: 'IC 20-43-1-30: "Career and technical education grant"'
+  identity_text: Sec. 30. "Career and technical education grant" refers to the amount determined under IC 20-43-8-12
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-43-1-30
+    section_end_before: 20-43-1-31
+  why_relevant: 'The definition of the career and technical education grant in the school finance chapter: the amount determined under IC 20-43-8-12 as adjusted under IC 20-43-8-10. A CTE-specific provision of general K-12 finance law (domain.yml, out_of_scope: cut as a section slice).'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+
+- id: in-ic-20-43-4-4-6
+  sha256: "a782dba3de61a386f7208554c2c058af113b748f32271ed48638fd9c23cefff2"
+  url: https://iga.in.gov/ic/2026/Title_20.html
+  format: html
+  citation: IC 20-43-4-4.6
+  title: 'IC 20-43-4-4.6: Count for career and technical education grants'
+  identity_text: Sec. 4.6. IC 20-43-8-1 applies to a count of students for career and technical education grants.
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 20-43-4-4.6
+    section_end_before: 20-43-4-5
+  why_relevant: 'The one-sentence rule that the student count for career and technical education grants follows IC 20-43-8-1. A CTE-specific provision of the school finance count chapter, cut as a section slice.'
+  currency_note: 'Read from the Indiana Code Title 20 file for 2026 (iga.in.gov/ic/2026/Title_20.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+
+- id: in-ic-21-41-5-10
+  sha256: "06412be744ee5c4b3410b9fabbed6ad765f7306bf3a27643b0569be008b3080e"
+  url: https://iga.in.gov/ic/2026/Title_21.html
+  format: html
+  citation: IC 21-41-5-10
+  title: 'IC 21-41-5-10: Development of education programs and training services'
+  identity_text: 'Sec. 10. The board of trustees of Ivy Tech Community College may do the following:'
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  - program-approval
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 21-41-5-10
+    section_end_before: 21-41-5-11
+  why_relevant: 'The Ivy Tech board of trustees may ''initiate, promote, inaugurate, and develop occupational and technical education programs and appropriate workforce development, assessment, and training services'' (1), operate statewide occupational and technical education programs through committees or subordinate corporate entities (2) and contract with schools and agencies to carry them out (3). Uses the listed term ''technical education'' and binds a postsecondary provider, so it passes both prongs of the inclusion test.'
+  currency_note: 'Read from the Indiana Code Title 21 file for 2026 (iga.in.gov/ic/2026/Title_21.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+
+- id: in-ic-21-22-1-2
+  sha256: "06412be744ee5c4b3410b9fabbed6ad765f7306bf3a27643b0569be008b3080e"
+  url: https://iga.in.gov/ic/2026/Title_21.html
+  format: html
+  citation: IC 21-22-1-2
+  title: 'IC 21-22-1-2: "Occupational and technical education"'
+  identity_text: 'Sec. 2. "Occupational and technical education" means education that is:'
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 21-22-1-2
+    section_end_before: 21-22-1-3
+  why_relevant: 'The definition of ''occupational and technical education'' for the postsecondary Ivy Tech chapters: education that is job employment oriented and intended to deliver occupational specific skills necessary for employment. IC 21-7-13-25 only points to it (left_out).'
+  currency_note: 'Read from the Indiana Code Title 21 file for 2026 (iga.in.gov/ic/2026/Title_21.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+
+- id: in-ic-11-10-16
+  sha256: "dbbe3d81d12190369cb1d8dcbf8e367414f29f54b8587c030f2a215018661f69"
+  url: https://iga.in.gov/ic/2026/Title_11.html
+  format: html
+  citation: IC 11-10-16
+  title: 'IC 11-10-16: Chapter 16. Specialized Vocational Program'
+  identity_text: Sec. 1. (a) The department may provide a specialized vocational program to train minimum security risk inmates
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  - special-populations
+  - level-adult
+  recheck: monthly
+  slice:
+    section_start: 11-10-16-1
+    section_end_before: 11-11-1-1
+  why_relevant: 'A correctional services chapter taken whole because it is about vocational training: the department of correction
+    may provide a specialized vocational program (trades such as truck driving, plumbing, HVAC, construction and diesel technology)
+    to minimum security inmates, with admission criteria, program directors and applications. A state body acting for vocational
+    education; Perkins treats individuals in correctional institutions as a special population.'
+  currency_note: 'Read from the Indiana Code Title 11 file for 2026 (iga.in.gov/ic/2026/Title_11.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+- id: in-ic-11-10-5-1
+  sha256: "dbbe3d81d12190369cb1d8dcbf8e367414f29f54b8587c030f2a215018661f69"
+  url: https://iga.in.gov/ic/2026/Title_11.html
+  format: html
+  citation: IC 11-10-5-1
+  title: 'IC 11-10-5-1: Implementation of academic and vocational education curricula and programs; funding'
+  identity_text: Sec. 1. The department shall, after consulting with the secretary of education
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  - special-populations
+  - level-adult
+  recheck: monthly
+  slice:
+    section_start: 11-10-5-1
+    section_end_before: 11-10-5-2
+  why_relevant: The department of correction, after consulting the secretary of education and the vocational and technical
+    education commission, 'shall implement academic and vocational education curricula and programs for confined offenders',
+    and may accept gifts and grants to fund them. Cut as a single section of the chapter (the rest is general correctional
+    education).
+  currency_note: 'Read from the Indiana Code Title 11 file for 2026 (iga.in.gov/ic/2026/Title_11.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+- id: in-ic-11-10-5-3
+  sha256: "dbbe3d81d12190369cb1d8dcbf8e367414f29f54b8587c030f2a215018661f69"
+  url: https://iga.in.gov/ic/2026/Title_11.html
+  format: html
+  citation: IC 11-10-5-3
+  title: 'IC 11-10-5-3: Limited teaching and conditional vocational certificates; qualification of applicants'
+  identity_text: Sec. 3. Limited certificates valid for one (1) year may be granted
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - educators
+  - level-adult
+  recheck: monthly
+  slice:
+    section_start: 11-10-5-3
+    section_end_before: 11-10-5-4
+  why_relevant: Teachers of vocational education for the department of correction 'need not be graduates of an accredited
+    college or university but shall meet requirements for conditional vocational certificates as determined by the department
+    of education'; the section also covers limited one-year teaching certificates.
+  currency_note: 'Read from the Indiana Code Title 11 file for 2026 (iga.in.gov/ic/2026/Title_11.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+- id: in-ic-16-33-4-10
+  sha256: "404928746c2db5b190a84858c83ddbf57dc665d38dea0908a1f8029f4c61d905"
+  url: https://iga.in.gov/ic/2026/Title_16.html
+  format: html
+  citation: IC 16-33-4-10
+  title: 'IC 16-33-4-10: Vocational school; establishment and maintenance on grounds of home; financing'
+  identity_text: Sec. 10. (a) The superintendent shall establish and maintain a vocational school on the grounds of the home
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 16-33-4-10
+    section_end_before: 16-33-4-11
+  why_relevant: The superintendent of the Indiana Soldiers' and Sailors' Children's Home, a state institution, 'shall establish
+    and maintain a vocational school on the grounds of the home and maintain suitable facilities in which vocational trades
+    and arts are taught', and may finance vocational construction projects.
+  currency_note: 'Read from the Indiana Code Title 16 file for 2026 (iga.in.gov/ic/2026/Title_16.html), fetched through the
+    Fetcher on 2026-11-19. The file prints the 2026 session''s amendments, and prints a version that takes effect later next
+    to the one in force with a ''Note: This version ... effective'' line.'
+- id: in-workforce-pell-policy
+  sha256: "9e2e06f13b11c0617ad1c08653dcfbe1a663946d09ede967839214def9fee711"
+  url: https://www.in.gov/che/state-financial-aid/state-financial-aid-by-program/State-Financial-Aid-Assets/Indiana%20Workforce%20Pell%20Policy%20and%20Technical%20Appendices_072026.pdf
+  format: pdf
+  citation: 'Indiana Commission for Higher Education, Workforce Pell: Indiana Policy and Technical Appendices (file dated
+    072026)'
+  title: 'Workforce Pell: Indiana Policy and Technical Appendices'
+  doc_type: policy
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education, with the Indiana Department of Workforce Development
+  tags:
+  - program-approval
+  - accountability
+  - credentials
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  why_relevant: 'The policy by which Indiana approves Workforce Pell programs, which the spec''s Boundaries put in this corpus:
+    the eligibility criteria (150 to 599 clock hours or 4 to 15 credit hours, 8 to 14 weeks, a recognized occupation in a
+    high-growth sector, a stackable credential, 70 percent completion and placement, a value-added earnings test), special
+    considerations and the technical appendices (22 pages). The CHE page says the Commission ''in partnership with the Indiana
+    Department of Workforce Development and in consultation with the State Workforce Board have established policies and an
+    application process''. IC 22-4.1-4-16 is the statute. The student-aid parts of the page are general information and are
+    not held.'
+  currency_note: The CHE Workforce Pell page (fetched 2026-11-19) says Indiana limits 2026-27 applications to Ivy Tech Community
+    College and Vincennes University as a pilot, and lists one eligible program (Ivy Tech Clinical Medical Assistant). The
+    file name carries 072026; the file's 22 pages were read as fetched.
+- id: in-cte-funding-memo-2026-27
+  sha256: "7b047afa74d717e664087e734b1be5bc902c6fb11a9c50ca01fa58eeadbc016b"
+  url: https://www.in.gov/dA/6e4f00eacd/CTE-Funding-Memo_26-27-v2FINAL_.pdf
+  format: pdf
+  citation: Department of Workforce Development, in consultation with the Commission for Higher Education, SY 2026-2027 CTE
+    Program Categorizations and Funding Recommendations (December 10, 2025)
+  title: School Year (SY) 2026-2027 Career & Technical Education Program Categorizations and Funding Recommendations
+  identity_text: Pursuant to Indiana Code (IC) 20-43-8-7.5
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Department of Workforce Development, in consultation with the Indiana Commission for Higher Education
+  tags:
+  - funding
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The annual designation list that IC 20-43-8-7.5 requires and IC 20-43-8-15 turns into money: it sorts every
+    secondary CTE program into the statutory categories (high, moderate, less than moderate value, level 1 and 2, apprenticeship,
+    work based learning, cooperative education, introductory, foundational) and states the per credit hour and per pupil rates
+    for the 2026 fall semester ($712 for a high value level 1 program, and so on), with the CTE policies behind it. 28 pages,
+    held in full. The memo''s opening line cites ''Indiana Code (IC) 20-43-8-7.5''.'
+  currency_note: Addressed to the State Board of Education and dated December 10, 2025. IC 20-43-8-7.5(f) has the report published
+    on the website after the board approves it; CHE's overview file says the memo 'was approved by the State Board of Education
+    at the December Board meeting'. The SBOE's December 10, 2025 meeting page posts a differently laid out 25-page copy of
+    the same memo (see left_out); the file the CHE CTE resources page links as '2026-2027 CTE Funding Memo and Chart' is the
+    one held. The memo prints the Department of Workforce Development as the submitter ''in consultation with the Commission for
+    Higher Education'' and prints the Department''s name in every page footer, so it is held under the Department as issuer;
+    P.L.159-2026 later moved the designation to the Commission (see in-ic-20-43-8), and the CHE resources page posts the file.
+- id: in-cte-funding-memo-summary-2026-27
+  sha256: "1964f006349b73c3ca86e37c4f61ce68681677965b43c0591b0abad35cdca641"
+  url: https://www.in.gov/dA/8badbb9c5e/26-27_CTE-Funding-Memo-Overview_FINAL.pdf
+  format: pdf
+  citation: Commission for Higher Education, 2026-2027 CTE Funding Memo Summary (December 10, 2025)
+  title: 2026-2027 CTE Funding Memo Summary
+  identity_text: 2026-2027 CTE Funding Memo Summary
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - funding
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The three-page overview of the funding memo, linked as ''Summary of Changes'': the process used to determine
+    updated program categorizations (the first year of Indiana''s Top Jobs data) and the changes in course funding levels
+    from 2025-2026. It states that the memo ''was approved by the State Board of Education at the December Board meeting''.'
+- id: in-cte-course-titles-descriptions-2026-27
+  sha256: "183f54aa714c1f78a73a8e12a79289f4fa9b614387ba4fa47f38900fffc3c8f1"
+  url: https://www.in.gov/dA/3e69d70e52/CTE-Course-Titles-and-Descriptions_SY-26-27.pdf
+  format: pdf
+  citation: Commission for Higher Education, High School Career and Technical Education Course Titles and Descriptions 2026-2027
+  title: High School Career and Technical Education Course Titles and Descriptions 2026-2027
+  identity_text: COURSE TITLES AND DESCRIPTIONS 2026-2027
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - program-approval
+  - programs-of-study
+  - credentials
+  - work-based-learning
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The state''s list of CTE courses with titles, numbers and descriptions for 2026-2027: general CTE courses
+    (foundational, nonstandard, work based learning), the pathway courses by career cluster and the middle school CTE courses
+    (108 pages). The funding memo ties funding to it (''CTE courses designated as Foundational in the 2026-2027 Course Titles
+    and Descriptions are not funded''), and IC 20-37-2-11 and IC 20-43-8-7.5 make approved courses the units of CTE funding;
+    it is the course designation list.'
+  currency_note: 'The CHE programs-of-study page links this file as ''2026-2027 Course Titles and Descriptions'' and the earlier
+    2025-2026 edition beside it; the newest edition is held (spec: a list is held at the newest edition its issuer publishes).
+    The same page links the IDOE''s 2027-2028 High School and Elementary and Middle School Course Titles and Descriptions, which
+    plan the 2027-2028 school year and are not in force yet (see left_out); the IDOE''s high school list says that NLPS course
+    titles and descriptions are not included in it and are in this CHE list.'
+- id: in-cte-master-pathways-2026-27
+  sha256: "f0bce1ad804293707af6e0f0ef9c2c7c9bf0e1c309aa1dc1ca602b4a3e87171a"
+  url: https://www.in.gov/dA/210e776fa9/2026-2027-Master-Pathways-List.pdf
+  format: pdf
+  citation: Commission for Higher Education, 2026 - 2027 CTE Master Pathways
+  title: 2026 - 2027 CTE Master Pathways
+  identity_text: 2026 - 2027 CTE Master Pathways
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The list of state-approved programs of study (the Next Level Programs of Study) by career cluster and pathway,
+    with the principles, concentrator A and B and capstone course numbers and titles of each (5 pages, a wide table read as
+    extracted). The plan says Indiana 'relies on state developed and approved programs of study' and that CTE enrollment funding
+    follows them; this is the list.
+  currency_note: The CHE programs-of-study page links it as '2026-2027 Master Pathways List'. It is a table; the extracted
+    text keeps the table's columns as pdftotext lays them out.
+- id: in-cte-adoption-form-guidance
+  sha256: "c55b8367e016a3536b2573e946bb268e88503ab4b69a03019ee71d66faa78f65"
+  url: https://www.in.gov/che/cte/files/Adoption%20Form%20Guidance_UPDATE_08-19-2026.pdf
+  format: pdf
+  citation: Commission for Higher Education, Adoption Form Guidance & Directions (updated August 19, 2026)
+  title: Adoption Form Guidance & Directions
+  identity_text: Adoption Form Guidance & Directions
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - program-approval
+  - programs-of-study
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'How a school or CTE center adopts a state program of study, or proposes modifications that last a three-year
+    cycle, in InTERS: deadlines (May 31 preliminary, August 31 final), the course inventory and instructor information, and
+    the size, scope and quality appendix. The plan says Indiana ''has implemented a program of study adoption process'' and
+    ''any modification must be approved before being eligible for CTE enrollment funding''. 16 pages, held in full.'
+  currency_note: The file prints 'Updated August 19, 2026' on each page. The CHE programs-of-study page also links an older
+    'Adoption-Form-Guidance_01-22-2024.pdf' (see left_out).
+- id: in-cte-virtual-online-guidance
+  sha256: "7508a1778dd6d66f2cb5c2d82a44d9bb87d289dd186edd7f90ab5145d20d861b"
+  url: https://www.in.gov/dA/15566c5790/Virtual-and-Online-Courses-Guidance-Version_07.22.24.pdf
+  format: pdf
+  citation: Commission for Higher Education, memorandum, Guidance for Online and Virtual CTE Courses (July 22, 2024)
+  title: Guidance for Online and Virtual CTE Courses
+  identity_text: Guidance for Online and Virtual CTE Courses
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - program-approval
+  - funding
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: Which delivery methods (classroom, virtual synchronous, blended, online only) earn state CTE funding and count
+    toward concentrator status, and which programs of study are approved for virtual delivery (4 pages). It carries out IC
+    20-37-4-1 and IC 20-43-8; the plan describes the memo ('A guidance memo was released in fall 2023 providing schools options
+    to offer over a quarter of CTE programs in a virtual format').
+  currency_note: The memo says it updates the October 2023 version and adds programs of study approved for virtual delivery
+    'on page 3'. It is the version the CHE resources page links.
+- id: in-cte-non-traditional-delivery-guidance
+  sha256: "b14a5e227f7ea6422edb0e02982b13aec3fb2f01e8fc34c044f79d6e637f60c6"
+  url: https://www.in.gov/dA/88cd5de749/Guidance_Non-Traditional-Delivery-Models_FINAL.pdf
+  format: pdf
+  citation: Commission for Higher Education, Guidance on Offering CTE Courses through Non-Traditional Delivery Methods (February
+    28, 2025)
+  title: Guidance on Offering CTE Courses through Non-Traditional Delivery Methods
+  identity_text: Guidance on Offering CTE Courses through Non-Traditional Delivery Methods
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - programs-of-study
+  - educators
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'How schools offer CTE courses through dual enrollment, employer-led youth apprenticeship or third-party training
+    providers, and who may be the qualified instructor: licensed teacher of record, the Workplace Specialist Training Program,
+    the unlicensed vocational program instructor under IC 20-28-5-22.1 and the adjunct teacher permit under IC 20-28-5-27
+    (4 pages).'
+- id: in-cte-dual-credit-guidance
+  sha256: "e88fa241f6162bed19ed38d986fe73b893f7e1bb3ff66f18d6ac84e409d84ce7"
+  url: https://www.in.gov/dA/529602349b/Guidance_Dual-Credit-Attainment_8.30.23.pdf
+  format: pdf
+  citation: Commission for Higher Education, memorandum, Guidance for Offering CTE Courses for College Credit (August 30,
+    2023)
+  title: Guidance for Offering CTE Courses for College Credit
+  identity_text: Guidance for Offering CTE Courses for College Credit
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - credit-transfer
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'CTE-only dual credit rules (spec, Boundaries: CTE-only rules here): the difference between dual credit and
+    dual enrollment for CTE courses, the CTE Dual Credit Crosswalk, the maximum tuition ($25 per credit hour and $0 for eligible
+    students for a crosswalk course) and how college credit relates to concentrator status (2 pages). The plan says Indiana
+    ''provides generous dual credit funding to postsecondary institutions who place postsecondary courses on the CTE dual
+    credit crosswalk''.'
+  currency_note: Dated August 30, 2023; it is the file the CHE resources page links as 'Dual Credit Guidance'. Its figures
+    ($25 per credit hour) were not checked against the 2026-27 crosswalk, which is a stub.
+- id: in-cte-clna-guidebook
+  sha256: "80196ad23daa31c4364c94004f3e4b39cf128445c34825ba17b906d55d0bc763"
+  url: https://www.in.gov/dA/6a5797f7d7/250729_CTE_CLNA_V2.pdf
+  format: pdf
+  citation: Commission for Higher Education, 2025-2026 Comprehensive Local Needs Assessment Guidebook
+  title: 2025-2026 Comprehensive Local Needs Assessment Guidebook
+  identity_text: COMPREHENSIVE LOCAL NEEDS ASSESSMENT GUIDEBOOK
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - accountability
+  - programs-of-study
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The state''s guidebook for the comprehensive local needs assessment Perkins V requires of every eligible
+    recipient: the leadership team, the required stakeholders and the five activities (regional collaboration, programs of
+    study size, scope and quality, program outcome analysis, performance data lab, recruitment, retention and training). 27
+    pages. The plan describes the CLNA process and says guidance steps are in the following section.'
+  currency_note: The file prints '2025-2026' on its cover and lists 'Notable Updates to the CLNA for the 2025-2026 Cycle';
+    the CHE grants page links it as 'CLNA Guidebook'. No 2026-27 edition was linked.
+- id: in-cte-local-application-guide
+  sha256: "e2f6d6283174ec08b8dee9afecd125258845c1f6d84dc7bbb4ab8a8671152e8b"
+  url: https://www.in.gov/dA/63adf46f6e/Local-Application-Memo_3.1.24.pdf
+  format: pdf
+  citation: Commission for Higher Education, Local Application Guide (file dated 3.1.24)
+  title: Local Application Guide
+  identity_text: Local Application Guide
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - funding
+  - accountability
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'How an eligible recipient completes the Perkins local application: its purpose, what must be complete before
+    submission, and the six required uses of Perkins funds under section 135(a)(b), which it lists, beginning with career
+    exploration and career development activities and professional development (3 pages). The plan says review and approval
+    of local applications is central to monitoring.'
+  currency_note: The file name carries 3.1.24 and the CHE grants page links it as 'Local Application Guidance Memo'; no later
+    edition was linked.
+- id: in-cte-annual-review-guide
+  sha256: "33742aea70e20babf23cc684fdd8f02d86632f597aae114a7d93a92f094b596d"
+  url: https://www.in.gov/che/cte/files/Indiana%20CTE%20Monitoring%20Checklist_updated_10.02.26.pdf
+  format: pdf
+  citation: Commission for Higher Education, 2026-2027 Annual Review Guide (monitoring risk scoring, file updated 10.02.26)
+  title: 2026-2027 Annual Review Guide
+  identity_text: 2026-2027 Annual Review Guide
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - accountability
+  - funding
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The scoring guide for the first phase of CTE district monitoring (total maximum 450 points): leadership,
+    programming (size and scope met as determined by adoption forms, adoption forms complete, programs of study performance),
+    fiscal practices and other criteria, with the points for each. The plan describes the risk assessment this implements
+    (a preliminary risk assessment of all CTE districts, a second round audit of ten secondary districts and three postsecondary
+    campuses, then site visits). Two pages, a table.'
+  currency_note: The CHE grants page links it as '2026-2027 CTE District Monitoring Phase I Checklist'; the file prints '2026-2027
+    Annual Review Guide'. A 2025-2026 version is linked beside it and is superseded (see left_out).
+- id: in-cte-wbl-reporting-guidance
+  sha256: "6009920527077be7aa8f4b4e7f111b73889597b60a93f9b8563f1766d33763c8"
+  url: https://www.in.gov/che/cte/intersperformance-and-accountability/Reporting%20WBL%20Experience%20Guidance_09-01-2026.pdf
+  format: pdf
+  citation: Commission for Higher Education, InTERS WBL Reporting (Reporting WBL Experience Guidance, file dated 09-01-2026)
+  title: InTERS WBL Reporting
+  identity_text: InTERS WBL Reporting
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - work-based-learning
+  - accountability
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The fields a school must report in InTERS for every work based learning experience (employer partner, dates,
+    placement site, employment type, expected and actual on-the-job hours with a 75-hour minimum, supervisor, intermediary,
+    SOC code) and how they feed the diploma seal, personalized elective credit, CTE funding and the Perkins core indicator
+    5S3 (3 pages). IC 20-37-3 and IC 20-43-8-0.7 define the courses reported.
+  currency_note: The CHE InTERS page links it as 'WBL Reporting Guidance 2026'; two older WBL reporting files are linked on
+    the resources page and are superseded (see left_out).
+- id: in-cte-dual-credit-crosswalk-2026-27
+  url: https://www.in.gov/che/cte/cte-resources/26-27%20CTE%20Dual%20Credit%20Crosswalk%20-%20Final%20Copy%207.28.26.xlsx
+  format: xlsx
+  citation: Commission for Higher Education, 2026-2027 CTE Dual Credit Crosswalk
+  title: 2026-2027 CTE Dual Credit Crosswalk
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - credit-transfer
+  - funding
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: A spreadsheet. The Fetcher returned it (HTTP 200, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,
+    104,059 bytes) and the toolkit (v1.38.0) sniffs the bytes as xlsx, which this corpus has no reader for, so the ingester
+    would refuse it ('xlsx is not a format this corpus can read'). Held as a stub.
+  why_relevant: 'The list of postsecondary courses that count as CTE dual credit for the year: the plan says Indiana funds
+    postsecondary institutions for courses ''on the CTE dual credit crosswalk'', and the dual credit guidance caps tuition
+    for a crosswalk course. A designation list made binding by that funding rule.'
+- id: in-credentials-of-value-2026-27
+  url: https://docs.google.com/spreadsheets/d/1etdJzhDjpyURB0x5GbcQ9AG77O0_q-vUuCnwoxCXkrE/edit?gid=1598172342
+  format: html
+  citation: Commission for Higher Education, 2026-2027 Credentials of Value List
+  title: 2026-2027 Credentials of Value List
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - credentials
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'The CHE resources page links the list as a Google Sheet. The Fetcher returned HTTP 200 text/html (345,628 bytes,
+    page title ''2026-2027 Credentials of Value List - Google Sheets'') whose bytes hold a rendered HTML table of one sheet
+    (gid 1598172342: the column headers ''Credential Name'', ''Issuing Organization'' and ''Final Credential Score'', section headings
+    such as ''AGRICULTURE INDUSTRY-RECOGNIZED CREDENTIALS'' and 45 numbered rows), a partial rendering of a spreadsheet that has
+    other sheets, served by docs.google.com, which is not an official state host. The page cannot be shown to be the whole list,
+    and no copy from a non-state host is held in place of the agency''s own file (spec, Corpus rules 6). Held as a stub; whether
+    a Google Sheet the Commission publishes counts as its own posted file is the owner''s call.'
+  why_relevant: 'The list of credentials of value that the plan and the course designations rely on (the plan: ''to help identify
+    credentials of value''; programs must offer a graduation pathways eligible credential of value to meet the quality definition).'
+- id: in-cte-waiver-guidance
+  sha256: "d4e9d0e6b625e8c90f54880f9359d414ac4eb83b3726590de30d6cabc6440a6c"
+  url: https://www.in.gov/dA/424c19f95f/InTERS-Waiver-Guidance_08-18-25.pdf
+  format: pdf
+  citation: Commission for Higher Education, CTE Waiver Guidance (08/18/2025)
+  title: CTE Waiver Guidance
+  identity_text: CTE Waiver Guidance
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - program-approval
+  - funding
+  - educators
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The CTE course-approval procedure for courses outside the standard list: ''Schools must have a CTE approved
+    nonstandard course waiver prior to offering a CTE Pilot, CTE Special Topics, Advanced CTE: College Credit course, or offering
+    a course led by a teacher who is not currently licensed per IDOE assignment code language in order to receive funding for
+    the course offering'', and the waiver must be approved before 30A funds are requested or the credits count toward concentrator
+    status. It sets the waiver types (pilot, special topics, advanced CTE college credit, licensure, course requirement), the
+    deadlines (May 1, August 31, August 1), the 45-day decision and the approval criteria (4 pages, held in full). It is the
+    waiver side of the seeded Adoption Form Guidance and the CTE funding memo.'
+  currency_note: The file prints '08/18/2025' on each page. The CHE resources page links it as 'InTERS Waiver Guidance' with the
+    older 'InTERS Waiver Directions' (January 2024, the screen-by-screen InTERS directions, see left_out) beside it.
+
+- id: in-cte-student-release-form
+  url: https://www.in.gov/dA/d270af442f/CTE-Student-Release-Form_7.28.21.pdf
+  format: pdf
+  citation: Career and Technical Education Student Information Release Form, a Governor's Workforce Cabinet form posted by the Commission for Higher Education (file dated 7.28.21; prints IC 20-20-38-14.5)
+  title: Career and Technical Education Student Information Release Form
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - career-advising
+  - level-secondary
+  stub: true
+  stub_reason: A blank form (a PDF form for a parent or emancipated student to release enrollment information to employers);
+    forms and blank templates are kept as stubs (spec, Out). A Spanish version is linked beside it. The 2021 form prints the pre-2026
+    citation IC 20-20-38-14.5 and tells a signer to send a revocation to the Governor's Workforce Cabinet's Office of Career and
+    Technical Education, so its bytes do not name the Commission; the Commission posts it on its InTERS page.
+  why_relevant: 'The form IC 20-20.5-10-15 contemplates (the form prints that section''s pre-2026 number, IC 20-20-38-14.5): a release of CTE course enrollment information ''on a form prescribed
+    by the department'' that must comply with FERPA.'
+- id: in-workforce-pell-application
+  url: https://www.in.gov/che/state-financial-aid/state-financial-aid-by-program/State-Financial-Aid-Assets/Indiana%20Workforce%20Pell%20Application_PDF_063026.pdf
+  format: pdf
+  citation: Indiana Commission for Higher Education, Indiana Workforce Pell Application (file dated 063026)
+  title: Indiana Workforce Pell Application
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - program-approval
+  - level-postsecondary
+  - level-adult
+  stub: true
+  stub_reason: An application form (7 pages of fields an institution completes for each program); forms and blank templates
+    are kept as stubs (spec, Out). The online form is submitted through a Jotform link the page gives.
+  why_relevant: The form Indiana Workforce Pell policy requires an institution to complete for each program it seeks to have
+    approved.
+- id: in-workforce-pell-flowchart
+  url: https://www.in.gov/che/state-financial-aid/state-financial-aid-by-program/State-Financial-Aid-Assets/Workforce%20Pell%20Flowchart.pdf
+  format: pdf
+  citation: Indiana Commission for Higher Education, Workforce Pell Program Eligibility Flowchart
+  title: Program Eligibility Flowchart
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - program-approval
+  - level-postsecondary
+  - level-adult
+  stub: true
+  stub_reason: 'A one-page PDF whose text layer is empty (pdftotext returns no characters, 1,395,027 bytes): a flowchart drawn
+    as a picture. There is no OCR in this corpus yet, so a PDF with no text layer is a stub (src/CLAUDE.md).'
+  why_relevant: The eligibility flowchart the Workforce Pell policy and the CHE page tell applicants to review before applying.
+- id: in-iac-511-17-1-2
+  url: https://iar.iga.in.gov/code/2026/511/17
+  format: html
+  citation: 511 IAC 17-1-2 (workplace specialist license), named in IC 20-18-2-27 'or its successor rule'
+  title: '511 IAC 17-1-2: workplace specialist license'
+  doc_type: rule
+  jurisdiction: indiana
+  issuing_body: Indiana State Board of Education (rules published in the Indiana Administrative Code by the Legislative Services
+    Agency)
+  tags:
+  - educators
+  - level-secondary
+  stub: true
+  stub_reason: 'The Indiana Administrative Code is served as a JavaScript application: every article, rule and PDF address
+    tried (iar.iga.in.gov/code/2026/511/17, iar.iga.in.gov/iac/T05110/A00060.pdf, in.gov/legislative/iac and its old iac.iga.in.gov
+    addresses) returned HTTP 200 with the same 735-byte application shell and no rule text. The address itself is constructed from the host''s article path pattern, not copied from a page that
+    prints it. The rule number comes from the
+    printed text of IC 20-18-2-27 (the statute says ''or its successor rule''), so the rule was not read and its current number
+    is unconfirmed. Held as a stub.'
+  why_relevant: The rule that describes the workplace specialist license, the CTE licence route IC 20-28-5-22.5 sets eligibility
+    for.
+- id: watch-che-about-cte
+  url: https://www.in.gov/che/cte/about-cte/
+  format: html
+  citation: 'CHE, Career and Technical Education: About CTE (state plan page)'
+  title: 'Indiana Commission for Higher Education : Career and Technical Education: About CTE'
+  doc_type: perkins_plan
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The plan page: the vision, the approved plan, the executive summary, the Governor''s letter and the response
+    to public comment, and the awards. A change here (a revised plan, an approval date, a CTE Strategic Plan) raises ''review
+    the seed list''.'
+- id: watch-che-cte-resources
+  url: https://www.in.gov/che/cte/cte-resources
+  format: html
+  citation: CHE, CTE Resources
+  title: 'Indiana Commission for Higher Education : CTE Resources'
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The library of CTE guidance, funding memos, course lists and the credential and dual credit lists; the source
+    of the procedures and designation lists seeded or stubbed here and of the files left out.
+- id: watch-che-cte-programs-of-study
+  url: https://www.in.gov/che/cte/career-pathways-programs-of-study
+  format: html
+  citation: CHE, Career Pathways / Programs of Study
+  title: 'Indiana Commission for Higher Education : Career Pathways / Programs of Study'
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - programs-of-study
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The programs of study page: course titles and descriptions, the master pathways list, assignment codes, the
+    adoption instructions and the NLPS review document.'
+- id: watch-che-cte-grants
+  url: https://www.in.gov/che/cte/grants-administration-and-compliance
+  format: html
+  citation: CHE, Grants Administration and Compliance
+  title: 'Indiana Commission for Higher Education : Grants Administration and Compliance'
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - funding
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The Perkins grants page: the CLNA guidebook, local application guidance, monitoring, size, scope and quality
+    definition and rubric, allocations, forms and templates.'
+- id: watch-che-cte-inters
+  url: https://www.in.gov/che/cte/intersperformance-and-accountability
+  format: html
+  citation: CHE, InTERS/Performance and Accountability
+  title: 'Indiana Commission for Higher Education : InTERS/Performance and Accountability'
+  doc_type: procedure
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - accountability
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The CTE data and accountability page: InTERS guides, the work based learning reporting guidance and template,
+    certification reimbursement reports and the release forms.'
+- id: watch-che-workforce-pell
+  url: https://www.in.gov/che/state-financial-aid/state-financial-aid-by-program/workforce-pell
+  format: html
+  citation: CHE, Workforce Pell
+  title: 'Indiana Commission for Higher Education : Workforce Pell'
+  doc_type: policy
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - program-approval
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The Workforce Pell page: the policy, flowchart and application, and the list of approved programs (one at
+    2026-11-19).'
+- id: watch-che-commission-policies
+  url: https://www.in.gov/che/policy-and-legislation/commission-policies
+  format: html
+  citation: CHE, Commission Policies
+  title: 'Indiana Commission for Higher Education : Commission Policies'
+  doc_type: policy
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Commission's policy library. It was read for CTE policy on 2026-11-19; the policies on dual credit, associate
+    degree programs and regional campuses belong to sibling corpora and a 1999 apprenticeship technology decision item is
+    left out (see left_out). A new CTE policy would appear here.
+- id: watch-iac-index
+  url: http://www.in.gov/legislative/iac/
+  format: html
+  citation: Indiana Administrative Code (the index address the CHE CTE pages link in their footers)
+  title: Indiana Administrative Code
+  doc_type: rule
+  jurisdiction: indiana
+  issuing_body: Indiana Legislative Services Agency
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The rule index, the address the CHE pages print as ''Indiana Administrative Code'' in their footers. Through make_fetcher
+    it answers the same 735-byte JavaScript application shell as every other IAC address (see left_out), so no rule text can be
+    read from it; it is watched so that a change of host, or a plain-HTML code, raises ''review the seed list''. A rule exists for the CTE
+    course list (511 IAC 6.1-5-4.5, cited by the IDOE 2027-2028 course list) and IC 20-43-8-7.5(c) speaks of a CTE program created by rule.'
+
+- id: watch-gwc-wioa-plan
+  url: https://www.in.gov/gwc/about-the-cabinet/wioa-state-plan/
+  format: html
+  citation: Governor's Workforce Cabinet, WIOA State Plan
+  title: 'Governor''s Workforce Cabinet : WIOA State Plan'
+  doc_type: perkins_plan
+  jurisdiction: indiana
+  issuing_body: Governor's Workforce Cabinet
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The page for Indiana''s WIOA plan: it lists ''2024-2027 Unified State WIOA Plan'', not a combined plan. If
+    the state returns to a combined plan with a Perkins section, the plan source of record moves to the DOL WIOA portal (spec,
+    Perkins plans 4).'
+- id: watch-in-gov-executive-orders
+  url: https://www.in.gov/gov/newsroom/executive-orders/
+  format: html
+  citation: Governor of Indiana, Executive Orders and Reports
+  title: 'Governor of Indiana : Executive Orders and Reports'
+  doc_type: executive_order
+  jurisdiction: indiana
+  issuing_body: Office of the Governor of Indiana
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The index of executive orders. Every title was read on 2026-11-19 and none is on CTE (see left_out); a new
+    order on education or workforce would appear here.
+- id: watch-sboe-meetings
+  url: https://www.in.gov/sboe/board-meetings-and-materials/board-meetings-and-materials
+  format: html
+  citation: Indiana State Board of Education, Board Meetings and Materials
+  title: 'Indiana State Board of Education : Board Meetings and Materials'
+  doc_type: policy
+  jurisdiction: indiana
+  issuing_body: Indiana State Board of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Board's meeting pages. IC 20-43-8-7.5 has the Board review and approve the CTE funding memo each December
+    (the December 10, 2025 page posts it), and IC 20-20.5-10 gives it CTE duties.
+- id: watch-ic-title-20
+  url: https://iga.in.gov/ic/2026/Title_20.json
+  format: json
+  citation: Indiana Code Title 20 (Education), 2026 table of contents
+  title: 'Indiana Code Title 20 (Education): 2026 contents file'
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The 2026 contents file for Title 20 (Education) (JSON: every article, chapter and section number and caption).
+    It is the index that was reconciled row by row for this seed list; a new or renumbered section shows here. The text itself
+    is read from the Title_20.html file the statute entries use. The 2027 edition is a new address.'
+- id: watch-ic-title-21
+  url: https://iga.in.gov/ic/2026/Title_21.json
+  format: json
+  citation: Indiana Code Title 21 (Higher Education), 2026 table of contents
+  title: 'Indiana Code Title 21 (Higher Education): 2026 contents file'
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The 2026 contents file for Title 21 (Higher Education) (JSON: every article, chapter and section number and
+    caption). It is the index that was reconciled row by row for this seed list; a new or renumbered section shows here. The
+    text itself is read from the Title_21.html file the statute entries use. The 2027 edition is a new address.'
+- id: watch-ic-title-22
+  url: https://iga.in.gov/ic/2026/Title_22.json
+  format: json
+  citation: Indiana Code Title 22 (Labor and Safety), 2026 table of contents
+  title: 'Indiana Code Title 22 (Labor and Safety): 2026 contents file'
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The 2026 contents file for Title 22 (Labor and Safety) (JSON: every article, chapter and section number and
+    caption). It is the index that was reconciled row by row for this seed list; a new or renumbered section shows here. The
+    text itself is read from the Title_22.html file the statute entries use. The 2027 edition is a new address.'
+- id: watch-ic-title-11
+  url: https://iga.in.gov/ic/2026/Title_11.json
+  format: json
+  citation: Indiana Code Title 11 (Corrections), 2026 table of contents
+  title: 'Indiana Code Title 11 (Corrections): 2026 contents file'
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The 2026 contents file for Title 11 (Corrections) (JSON: every article, chapter and section number and caption).
+    It is the index that was reconciled row by row for this seed list; a new or renumbered section shows here. The text itself
+    is read from the Title_11.html file the statute entries use. The 2027 edition is a new address.'
+- id: watch-ic-title-16
+  url: https://iga.in.gov/ic/2026/Title_16.json
+  format: json
+  citation: Indiana Code Title 16 (Health), 2026 table of contents
+  title: 'Indiana Code Title 16 (Health): 2026 contents file'
+  doc_type: statute
+  jurisdiction: indiana
+  issuing_body: Indiana General Assembly (Indiana Code, as published at iga.in.gov)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The 2026 contents file for Title 16 (Health) (JSON: every article, chapter and section number and caption).
+    It is the index that was reconciled row by row for this seed list; a new or renumbered section shows here. The text itself
+    is read from the Title_16.html file the statute entries use. The 2027 edition is a new address.'
+left_out:
+- text: 'IC 20-20-38 (the former Chapter 38, Career and Technical Education) and IC 20-20 generally: repealed by P.L.74-2026
+    and relocated to IC 20-20.5 effective July 1, 2026 (the revisor''s note on each old section says so). The 2026 Title 20
+    file still prints the old sections with that note, and notes that P.L.152-2026 amends them effective 7-1-2027; they are
+    not in force, and the chapter''s current text is seeded as IC 20-20.5-10. The work based learning chapters IC 20-20.5-11
+    (relocated from IC 20-20-38.5) and 20-20.5-11.5 are seeded under their new numbers.'
+- text: 'IC 21-18-21 (Chapter 21, Postsecondary Career and Technical Education: the commission''s biennial plan for postsecondary
+    CTE and its recommendations on budget requests): repealed by P.L.159-2026 section 27, ''[EFFECTIVE JULY 1, 2026]'' in
+    the 2026 Acts file (fetched). The Code prints the pre-repeal version (sections 3 and 5, amended by P.L.74-2026) and then
+    ''Chapter 21. Repealed''; it is not in force, so it is not seeded (spec: in force only). The postsecondary side of IC
+    20-20.5-10 (budget requests, funding) is seeded.'
+- text: 'Sections that mention a CTE term only in passing, found by the term search of Titles 20, 21 and 22 and read: IC 20-18-2-22
+    and 20-18-2-26 (definitions), 20-19-3-4, 20-19-3-22.3 and 20-19-3-34 (department reporting duties that list CTE among
+    many programs), 20-19-12-10 (career coaching report), 20-24-7-13, 20-24-8-5 and 20-24.2-4-3 (charter school and qualified
+    district cross-references), 20-25-4-17 (Indianapolis school city trade school property), 20-26-10-1 and 20-26-11-13 (joint
+    programs and transfer tuition list CTE as an example), 20-28-5-27 (adjunct permit; CTE is one content area), 20-28-9-27,
+    20-29-2-12, 20-28-11.5-3, 20-33-8-29 (special schools), 20-43-2-3, 20-43-3-4, 20-43-4-1 and 20-43-16-9
+    (general finance and stipend cross-references to the CTE grant; IC 20-43-1-30 and 20-43-4-4.6, which exist only for the
+    CTE grant, and the program value definitions IC 20-43-1-14.5 to 16.5 are seeded), 20-49-3-8 and 20-49-4 (school construction loans for
+    CTE schools), 20-51-4-5, 20-20.5-1-3 and 20-20.5-6-3. The obligated party or the subject is general (K-12 finance, school
+    operations), so the provision goes to the corpus that owns its subject.'
+- text: 'IC 20-27-9-5 and IC 20-40-18-8 (student transportation lists that include CTE programs): general transportation law;
+    the CTE-specific transportation chapter IC 20-27-12.1 is seeded.'
+- text: 'IC 20-30-10-5 (replacement of high school courses by dual credit, Cambridge, AP and approved work based learning,
+    CTE or STEM courses) and IC 20-32-3 (Secondary Certificates of Achievement, whose section 7(b) requires a technical certificate
+    assessment where one exists): general diploma and assessment law in which CTE is one item; dual credit is for corpus 4.
+    IC 20-32-3-13 names the ''Indiana commission for career and technical education within the department of workforce development'',
+    a body that no longer exists.'
+- text: 'IC 20-30-5.6 (Connecting Students With Careers: career fairs and meetings), IC 20-20.5-18 (Connecting Students With
+    Careers Fund), IC 20-19-12 (Career Navigation and Coaching) and IC 20-30-5-14 and 20-30-5-24 (career awareness curriculum):
+    career exploration for all students, not under CTE authority; no CTE term in their operative text. IC 20-30-8.5-8 (high
+    school equivalency pilot): adult education.'
+- text: 'IC 20-51.4 (Indiana Education Scholarship Account Program and Career Scholarship Account Program), including 20-51.4-4.5-6
+    (approval of sequences, courses, modern youth apprenticeships and programs of study for career scholarship accounts) and
+    20-51.4-3-1.5: student aid, owned by the student aid corpus (5) (spec, Out). IC 20-37-2-14, which limits what a CTE provider
+    may charge a career scholarship student, is held inside IC 20-37-2.'
+- text: 'IC 20-28-5-21 (career specialist permit), IC 20-18-2-27 (workplace specialist license definition, which only names
+    511 IAC 17-1-2) and IC 20-28-5-29 (licensure pathway): general teacher licensing; 21 prints no CTE term and 27 is the
+    pointer to the stubbed rule. IC 20-28-5-22.5 and 22.1 are seeded.'
+- text: 'IC 21-18-9-5 (the commission''s approval of degrees and programs) and IC 21-18-9 generally, IC 21-41-10 and 21-43-4-19.2
+    (postsecondary credit and concurrent enrollment) and IC 21-43-9-4 (work based learning model guidance within postsecondary
+    enrollment): academic program approval and dual credit, for corpora 3 and 4. IC 21-41-5-10 (the Ivy Tech board''s power to
+    develop occupational and technical education programs) and IC 21-22-1-2 (the definition of ''occupational and technical
+    education'') are seeded, as each uses the listed term ''technical education'' and binds a postsecondary provider. IC 21-7-13-25
+    only points to IC 21-22-1-2 (''has the meaning set forth in IC 21-22-1-2''), so it is not held. The rest of IC 21-41-5 and
+    21-22 (Ivy Tech''s other board powers and its regional boards, which list ''occupational and technical education'' beside
+    general and liberal arts education) are general college governance in which CTE is one item among many. IC 21-12-8 (workforce ready grants) and IC 21-13-4-2 (National Guard tuition scholarships):
+    student aid (corpus 5). IC 21-17 and IC 21-18.5 (registration and accreditation of private technical, vocational, correspondence
+    and trade schools and postsecondary credit bearing proprietary educational institutions) and IC 22-4.1-21 (the office
+    for career and technical schools): licensing of private career schools, which is not CTE as Perkins V section 3(5) defines
+    it for eligible recipients.'
+- text: 'IC 22-4.1 other than 22-4.1-4-16 (the department of workforce development: WIOA and Wagner-Peyser programs, 22-4.1-4-1.5,
+    the workforce diploma reimbursement 22-4.1-27, the high school equivalency 22-4.1-18, the training fund 22-4.1-6 and the
+    funding provision 22-4.1-3-4): WIOA Title I and workforce programs and adult education are in no corpus or corpus 2. IC
+    22-4.1-4-14 prints no CTE term, and 22-4.1-4-14.2 (occupational value methodology) expires July 1, 2026. IC 22-3, 12 (workers''
+    compensation, vocational rehabilitation) and IC 4, 5, 6, 9, 10, 25, 27, 31, 33, 34, 35 and 36 hits are rehabilitation,
+    tax credit, licensing, criminal law and general-provision mentions.'
+- text: 'IC 11-10-1-2, 11-10-2-4, 11-10-6-2, 11-10-8, 11-10-9, 11-10-10, 11-12 and 11-13 (offender evaluation, industry programs,
+    work release, community corrections and parole): ''vocational'' appears in a list of things an evaluation or release may
+    include, in provisions about corrections rather than vocational education. IC 11-10-5-2, 5-5 and 5-6 (teacher licensing
+    rules, wage payment and educational assistance in the same chapter as the seeded 5-1 and 5-3) are general correctional
+    education.'
+- text: 'Governor''s executive orders: the titles on the index page (EO 04-0846 to EO 26-24) were screened on 2026-11-19 for
+    education, workforce, career, technical, school, apprenticeship, training, college, student, talent, higher and learning
+    words, and none names CTE, career and technical education, vocational or Perkins. The orders with education or workforce
+    titles were fetched: EO 25-45 (workforce and economic development regions), EO 25-11 and EO 25-39 have a text layer and
+    print no CTE term; EO 25-07 (Creation of the Office of Education) has a scanned, garbled text layer and EO 25-77 (State
+    Workforce Development Board under WIOA) has none, so those two could not be read as text (no OCR in this corpus yet).
+    The order files are scans, so a CTE term in an unfetched order could be missed by a title screen; the index page is watched.'
+- text: 'Indiana Administrative Code (Title 511, State Board of Education; Title 560 and others): no CTE rule was read or seeded,
+    because the rule host cannot be read here, not because there are none: CTE rules exist. IC 20-43-8-7.5(c) speaks of ''a new career and technical education
+    program ... created by rule'', IC 20-20.5-10-5(a)(5) and (6) and 20-20.5-10-16 authorize state board CTE rules, IC 20-43-8-16
+    authorizes commission rules, and the IDOE 2027-2028 course list says its courses are offered ''Pursuant to 511 Indiana
+    Administrative Code (IAC) 6.1-5-4.5''. The IAC''s official host (iar.iga.in.gov and the old in.gov/legislative/iac addresses,
+    the last one printed in the footer of every CHE CTE page and watched as watch-iac-index) answers every page, rule and PDF
+    address with a 735-byte JavaScript application shell and no rule text (the same bytes for /code/2026/511/17 and /code/2026/511),
+    and the application''s own data service was not queried (it is not a published document address). The only rule number
+    the seed list''s own bytes tie to CTE is 511 IAC 17-1-2 (stubbed); the Title 20 file prints other rule numbers (for example
+    511 IAC 7-34 and 6.2-3.1) that are not CTE rules, and 511 IAC 6.1-5-4.5 is named by the IDOE list. NOT DECIDED HERE: a rules
+    pass needs another route to the code text, or the owner''s decision to accept the application''s data service (see the
+    open question in the build report).'
+- text: 'The WIOA plan: Indiana''s plan is the ''2024-2027 Unified State WIOA Plan'' (the GWC page, watched), not a combined
+    plan, and the Perkins plan''s own text and executive summary say Perkins was submitted independently, so there is no Perkins
+    section on the DOL WIOA portal to cut. The portal host (wioaplans.ed.gov) did not resolve from this build, so the portal
+    itself was not read; the lead''s note that the portal''s 2024 and 2026 entries carry no Perkins plan type is unconfirmed
+    here.'
+- text: 'The Perkins plan''s earlier editions, linked on the CHE resources archive page: ''Perkins V State Plan'' (FY 2020-2023,
+    Perkins-V-Program-Requirements_FY-2020-2023.pdf) and ''Perkins V Modified State Plan (2023)'' (Perkins-V-Program-Requirements-Revised_2023.pdf):
+    replaced by the FY 2024-2027 plan (spec: in force only). The second copy of the current plan (in.gov/che/cte/files/CTE-Perkins-State-Plan_FY-24-27.pdf,
+    dated 2024-03-08) is the public-comment draft, which differs from the July 2024 file; not held.'
+- text: 'Superseded versions of seeded documents, linked from the CHE pages: the older Adoption Form Guidance ''Adoption-Form-Guidance_01-22-2024.pdf'',
+    the 2025-2026 monitoring checklist (''2025-2026-Annual-Review-Guide_Monitoring.pdf'') and Monitoring Risk Score How-To,
+    the WBL Reporting Guidance of August 2025 and WBL Reporting Options of April 2025, the funding memos and charts for 2025-2026
+    and earlier, the 2025-2026 and earlier course titles and descriptions and dual credit crosswalks, and the 2025-2026 and
+    earlier Perkins reserve grant proposals and allocations: each is replaced by the newest edition (spec: held at the newest
+    edition).'
+- text: 'The State Board of Education''s December 10, 2025 copy of the CTE funding memo (sboe/files/CTE-Funding-Memo_SY-26-27.pdf,
+    25 pages) and its one-page-and-a-half ''Funding Memo Summary'' addressed to the Board: the board-packet copies of the
+    memo and overview held from the CHE site; the text differs in layout. The CHE copies are the ones IC 20-43-8-7.5(f) has
+    published on the commission''s website.'
+- text: 'CHE guidance that is informational or restates another instrument and is not made binding by one: ''Perkins Policy
+    Guidance'' for secondary CTE directors (August 2026; its introduction says it is for ''informational purposes only''),
+    the Perkins Allowable and Unallowable Expenditures chart, the Size, Scope, and Quality Definition PDF (it reproduces plan
+    page 33; spec Perkins plans 6, no duplicates) and the SSQ Evaluation Rubric (PDF and spreadsheet versions), the New CTE
+    District Memo, the Civil Rights Administrative Requirements Memo and example notices, the Local Negotiations Quick Start
+    Guide, NLPS Planning Guide and FAQ, Principles and middle school course standards and guidance, the CTE Postsecondary
+    Credential CoV scores, the 2026-2027 Assignment Codes (course to license table), the 600-page 2026-2027 NLPS Review Document
+    and the Data Explorer, Program Quality Report and Data Hub guides. The owner may add any of them as procedures.'
+- text: 'Forms, templates and data tables on the CHE pages: the Intent to Apply form, Designee Authorization form, Perkins
+    6 Month Certification form template, sample personnel activity log and equipment record templates, the IndyGrants guides,
+    WBL Import Template, Universal Import template, industry certification reimbursement amounts and reports, FY25 Perkins
+    allocations, Directors Calendars, state non-traditional code lists and the CTE Data Snapshot: forms and data-collection
+    documents are not instruments (the student release form and the Workforce Pell application and flowchart are stubs because
+    a statute or policy names them).'
+- text: 'The Commission''s 1999 decision item ''Ivy Tech State College Industrial Apprenticeship Technology Programs: Key Academic
+    Understandings'' (August 13, 1999), on the Commission Policies page: it sets how Ivy Tech builds credit-bearing Technical
+    Certificate and Associate in Applied Science programs on apprenticeships approved by the U.S. Bureau of Apprenticeship and
+    Training (a model curriculum, a specialty core, ''4.4. On-the-Job Training (2 credits)'' and ''3.4. On-the-Job Training
+    (12 credits)'', and the Commission''s pledge to act on a conforming program proposal within 60 days). It prints none of the
+    CTE terms, so it fails the term test as written, but the spec''s Out list keeps ''the college-side rules on related instruction
+    and credit'' of apprenticeship law in, and this item is such a rule. NOT DECIDED HERE: it is an owner decision whether to
+    seed it as a policy (program-approval, work-based-learning, level-postsecondary) with a new CTE term such as ''apprenticeship
+    programs''. The Commission''s dual credit, associate degree, regional campus, distance education and authorizing new campuses
+    policies on the same page belong to corpus 3 and 4. The Career Coaching Framework and Career Discovery Meetings pages are
+    career exploration for all students, not under CTE authority.'
+- text: 'Items that exist or are named but were not found as a document: the CTE Advisory Council''s charter or minutes (named
+    in plan block A; no page found), the CTE Strategic Plan (the plan page and executive summary say it will be released;
+    none is linked), the State Board of Education''s ''long range state plan'' for secondary CTE required by IC 20-20.5-10-4
+    (no page or file found on the SBOE or CHE sites), the memorandum of agreement between the agencies named in IC 20-20.5-10-6,
+    and the federal plan approval letter. Interagency agreements are stubs when a URL is known, and none is.'
+- text: 'Awards and communications on the CHE CTE pages: the CTE Awards for Excellence nomination information and recipient
+    releases, the CTE newsletters and updates (2020 to 2025), press releases, the Employer Connector page and the Education
+    Readiness Grant releases: announcements, not instruments. The Perkins Reserve Grant request for proposals (2026-27) is
+    a grant solicitation.'
+- text: Federal requirements the plan and the guidance rest on (Perkins V, the Plan Guide, 2 CFR 200, the Federal Register
+    notice on Workforce Pell) are owned by federal-reference, not this corpus.
+- text: 'The Perkins State Plan Executive Summary (CTE-Perkins-State-Plan-Executive-Summary_3.8.24.pdf, linked on the CHE plan
+    page as ''Perkins State Plan Executive Summary'', and the same bytes at in.gov/che/cte/files/ under that name, which were
+    compared byte for byte): not held. The file is dated 3.8.24, the public-comment posting date, and describes ''Key Proposed
+    Changes in the State Plan'', a summary of the draft rather than of the July 2024 plan this corpus holds in full (spec, Scope:
+    in force only, full text not summaries; Perkins plans 6: no duplicates). The Governor''s letter and the response to public
+    comment are plan-package files and stay.'
+- text: 'Rows of the CHE CTE Resources, Career Pathways / Programs of Study and Grants pages that were not seeded, read on 2026-11-19
+    (each fetched through the Fetcher): InTERS Waiver Directions (January 2024, 5 pages: the screen-by-screen directions for
+    entering a waiver in the InTERS software; the waiver rules are in the seeded CTE Waiver Guidance). NLPS Capstone Course Guidance
+    (July 2024, 3 pages) and Capstone Examples (26 slides): described as ''a general framework'' and examples that the Commission
+    ''continue[s] to adjust''; neither cites a statute or rule as making it binding (the owner may add it as a procedure).
+    The Graduation Pathways Industry Certifications Eligibility file (one page): a supplement that explains, with 2023 and 2024
+    cohort examples, how the eligible certification lists apply; the lists are on the Department of Workforce Development''s site,
+    not on the watched pages. The WBL Menu of Experiences (a Google Doc at docs.google.com, ''UPDATED_WBL Menu of Experiences
+    _9/01/2026''): the Fetcher returned HTTP 200 text/html whose text is ''JavaScript isn''t enabled in your browser, so this file
+    can''t be opened'', on a non-state host; no copy is held. The CoV Curriculum Series lesson, slides (pptx) and instructor guide
+    (16, 7 pages and a slide deck): classroom teaching materials for students, not instruments. The CSA School FAQ (3 pages, version
+    2025.04.27): questions and answers about the Career Scholarship Account, which is student aid (corpus 5, as for IC 20-51.4
+    above). Perkins V to NLPS - Co-Seating Options (a May 2022 spreadsheet), Ed Professions/Cadet Teaching (January 2022, one
+    page), Computer Science for AP Credit (one page) and NLPS Computer Science/Software Development (February 2022, two pages):
+    course-offering guidance from the 2022 transition to Next Level Programs of Study; the PDFs cite no statute or rule that makes
+    them binding (the one citation, IC 20-30-5-23 in the computer science file, is the school curriculum law, not the guidance
+    itself). The ACTE Quality CTE Program of Study Framework and its Self-Evaluation Instrument (2018, acteonline.org): a national
+    association''s voluntary tool (''This voluntary tool can be used for program self-evaluation''), not a state instrument. The CLNA
+    Activity Summary Workbook (2025-2026, 28 pages): a worksheet that recipients complete with the seeded CLNA Guidebook.'
+- text: 'IDOE course lists and memos linked on the CHE pages: the IDOE 2027-2028 High School Course Titles and Descriptions (210
+    pages; it says that ''Pursuant to 511 Indiana Administrative Code (IAC) 6.1-5-4.5'' its courses are the only ones that may be
+    offered for high school credit) and the 2027-2028 and 2025-2026 Elementary and Middle School Course Titles and Descriptions,
+    the Indiana Department of Education''s all-subject lists: general education law (domain.yml, out_of_scope: graduation
+    requirements and general K-12 education). The 2027-2028 editions plan a school year that has not begun, so they are not in
+    force; the high school list says NLPS course titles and descriptions are not in it and are in the Commission''s list that is
+    seeded. The IDOE''s 2026-2027 high school list, the edition in force, is not linked on the CHE pages and so was not read; the
+    IDOE site is not a watched page. The New Indiana Diploma Final Course Eligibility memo (February 13, 2026, from the IDOE and
+    the Commission) and the IDOE Financial Literacy Requirement Memo (February 5, 2024, citing IC 20-30-5-19) are graduation-requirement
+    guidance of the same kind (diploma law, out of scope except its CTE-specific provisions).'
+- text: 'The six rows of the Commission Policies page that bear on CTE only through Ivy Tech: the Ivy Tech report under HEA
+    1001-2015 (''Strengthening Indiana''s Community College System'', December 10, 2015, 64 pages), its ''What They''re Saying''
+    companion (one page of quotations), the 2016 Ivy Tech Program Review report (19 pages), the Statewide and Regional Scorecard
+    (AY2014-2015 data, 51 pages), the Program Review Appendices (59 pages) and Indiana''s Framework for Policy and Planning
+    Development in Higher Education (November 14, 2003, 34 pages): reports, data and a planning framework on academic programs
+    that print a CTE term only in passing (zero to three mentions each) and set no duty on a CTE provider; academic program
+    review is for corpus 3.'

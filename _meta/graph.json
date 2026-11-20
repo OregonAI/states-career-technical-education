@@ -1,9 +1,237 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 156,
+ "n_nodes": 359,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
+  {
+   "id": "id-idc-33-1002g",
+   "title": "33-1002G: Career technical center funding and eligibility",
+   "doc_type": "statute",
+   "path": "statutes/idaho/id-idc-33-1002g.md"
+  },
+  {
+   "id": "id-idc-33-1004b",
+   "title": "33-1004B: Career ladder",
+   "doc_type": "statute",
+   "path": "statutes/idaho/id-idc-33-1004b.md"
+  },
+  {
+   "id": "id-idc-33-123",
+   "title": "33-123: Education for inmates under jurisdiction of department of correction",
+   "doc_type": "statute",
+   "path": "statutes/idaho/id-idc-33-123.md"
+  },
+  {
+   "id": "id-idc-33-124",
+   "title": "33-124: Special vocational education programs",
+   "doc_type": "statute",
+   "path": "statutes/idaho/id-idc-33-124.md"
+  },
+  {
+   "id": "id-idc-33-1614",
+   "title": "33-1614: Career exploration",
+   "doc_type": "statute",
+   "path": "statutes/idaho/id-idc-33-1614.md"
+  },
+  {
+   "id": "id-idc-33-1629",
+   "title": "33-1629: Agricultural and natural resource education programs",
+   "doc_type": "statute",
+   "path": "statutes/idaho/id-idc-33-1629.md"
+  },
+  {
+   "id": "id-idc-33-1635",
+   "title": "33-1635: Career technical education program quality and workforce readiness incentive program",
+   "doc_type": "statute",
+   "path": "statutes/idaho/id-idc-33-1635.md"
+  },
+  {
+   "id": "id-idc-33-22",
+   "title": "Chapter 22: Vocational Education -- Federal Aid",
+   "doc_type": "statute",
+   "path": "statutes/idaho/id-idc-33-22.md"
+  },
+  {
+   "id": "id-idc-33-526",
+   "title": "33-526: Workforce readiness and career technical education diploma",
+   "doc_type": "statute",
+   "path": "statutes/idaho/id-idc-33-526.md"
+  },
+  {
+   "id": "in-ic-11-10-16",
+   "title": "IC 11-10-16: Chapter 16. Specialized Vocational Program",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-11-10-16.md"
+  },
+  {
+   "id": "in-ic-11-10-5-1",
+   "title": "IC 11-10-5-1: Implementation of academic and vocational education curricula and programs; funding",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-11-10-5-1.md"
+  },
+  {
+   "id": "in-ic-11-10-5-3",
+   "title": "IC 11-10-5-3: Limited teaching and conditional vocational certificates; qualification of applicants",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-11-10-5-3.md"
+  },
+  {
+   "id": "in-ic-16-33-4-10",
+   "title": "IC 16-33-4-10: Vocational school; establishment and maintenance on grounds of home; financing",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-16-33-4-10.md"
+  },
+  {
+   "id": "in-ic-20-19-2-17",
+   "title": "IC 20-19-2-17 to IC 20-19-2-19: Federal aid concerning career and technical education",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-19-2-17.md"
+  },
+  {
+   "id": "in-ic-20-20-5-10",
+   "title": "IC 20-20.5-10: Chapter 10. Career and Technical Education",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-20-5-10.md"
+  },
+  {
+   "id": "in-ic-20-20-5-11-5",
+   "title": "IC 20-20.5-11.5: Chapter 11.5. Agreements with Work Based Learning Employers",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-20-5-11-5.md"
+  },
+  {
+   "id": "in-ic-20-20-5-11",
+   "title": "IC 20-20.5-11: Chapter 11. Insurance Coverage for Work Based Learning",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-20-5-11.md"
+  },
+  {
+   "id": "in-ic-20-21-2-12",
+   "title": "IC 20-21-2-12: Vocational work-study program",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-21-2-12.md"
+  },
+  {
+   "id": "in-ic-20-22-2-12",
+   "title": "IC 20-22-2-12: Career and technical work-study program",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-22-2-12.md"
+  },
+  {
+   "id": "in-ic-20-27-12-1",
+   "title": "IC 20-27-12.1: Chapter 12.1. Transportation of Students for Career and Technical Education Training",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-27-12-1.md"
+  },
+  {
+   "id": "in-ic-20-28-5-22-1",
+   "title": "IC 20-28-5-22.1: Employment of unlicensed vocational program instructor",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-28-5-22-1.md"
+  },
+  {
+   "id": "in-ic-20-28-5-22-5",
+   "title": "IC 20-28-5-22.5: Workplace specialist license; eligibility requirements",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-28-5-22-5.md"
+  },
+  {
+   "id": "in-ic-20-32-4-1-5",
+   "title": "IC 20-32-4-1.5: Graduation requirements; funding for Cambridge International exams and training",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-32-4-1-5.md"
+  },
+  {
+   "id": "in-ic-20-32-4-15",
+   "title": "IC 20-32-4-15 to IC 20-32-4-16: Creation and approval of utility career cluster; creation of course sequences for employment in utility occupational field",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-32-4-15.md"
+  },
+  {
+   "id": "in-ic-20-34-3-19",
+   "title": "IC 20-34-3-19: Eye protection devices",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-34-3-19.md"
+  },
+  {
+   "id": "in-ic-20-37-1",
+   "title": "IC 20-37-1: Chapter 1. Cooperative Career and Technical Education Departments",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-37-1.md"
+  },
+  {
+   "id": "in-ic-20-37-2",
+   "title": "IC 20-37-2: Chapter 2. Career and Technical Education Centers, Schools, or Departments",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-37-2.md"
+  },
+  {
+   "id": "in-ic-20-37-3",
+   "title": "IC 20-37-3: Chapter 3. Reporting of Students Enrolled in Work Based Learning Courses",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-37-3.md"
+  },
+  {
+   "id": "in-ic-20-37-4",
+   "title": "IC 20-37-4: Chapter 4. Virtual Career and Technical Education Courses",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-37-4.md"
+  },
+  {
+   "id": "in-ic-20-43-1-14-5",
+   "title": "IC 20-43-1-14.5 to IC 20-43-1-16.5: \"High value program\"",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-43-1-14-5.md"
+  },
+  {
+   "id": "in-ic-20-43-1-30",
+   "title": "IC 20-43-1-30: \"Career and technical education grant\"",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-43-1-30.md"
+  },
+  {
+   "id": "in-ic-20-43-4-4-6",
+   "title": "IC 20-43-4-4.6: Count for career and technical education grants",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-43-4-4-6.md"
+  },
+  {
+   "id": "in-ic-20-43-8",
+   "title": "IC 20-43-8: Chapter 8. Career and Technical Education Grants",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-20-43-8.md"
+  },
+  {
+   "id": "in-ic-21-18-1-7",
+   "title": "IC 21-18-1-7 to IC 21-18-1-8: Definitions of career and technical education and vocational education plan",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-21-18-1-7.md"
+  },
+  {
+   "id": "in-ic-21-22-1-2",
+   "title": "IC 21-22-1-2: \"Occupational and technical education\"",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-21-22-1-2.md"
+  },
+  {
+   "id": "in-ic-21-41-5-10",
+   "title": "IC 21-41-5-10: Development of education programs and training services",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-21-41-5-10.md"
+  },
+  {
+   "id": "in-ic-21-42-2-2",
+   "title": "IC 21-42-2-2 to IC 21-42-2-3: Advanced standing for career and technical education courses",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-21-42-2-2.md"
+  },
+  {
+   "id": "in-ic-22-4-1-4-16",
+   "title": "IC 22-4.1-4-16: Eligible workforce training programs",
+   "doc_type": "statute",
+   "path": "statutes/indiana/in-ic-22-4-1-4-16.md"
+  },
   {
    "id": "mn-stat-120b-022",
    "title": "ELECTIVE STANDARDS",
@@ -183,6 +411,258 @@
    "title": "ORS 660.390: Grant program for development of post-secondary career pathway programs; rules",
    "doc_type": "statute",
    "path": "statutes/oregon/or-ors-660-390.md"
+  },
+  {
+   "id": "wa-rcw-28a-150-265",
+   "title": "RCW 28A.150.265: Career and technical education funding allocations.",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28a-150-265.md"
+  },
+  {
+   "id": "wa-rcw-28a-150-275",
+   "title": "RCW 28A.150.275: Annual basic education allocation for students in technical colleges.",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28a-150-275.md"
+  },
+  {
+   "id": "wa-rcw-28a-150-500",
+   "title": "RCW 28A.150.500: Educational agencies offering vocational education programs—Local advisory committees—Advice on current job needs.",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28a-150-500.md"
+  },
+  {
+   "id": "wa-rcw-28a-230-010",
+   "title": "RCW 28A.230.010 to 28A.230.015: Course content requirements—Access to career and technical statewide equivalency courses—Duties of school district boards of directors—Waivers. (and 1 following sections)",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28a-230-010.md"
+  },
+  {
+   "id": "wa-rcw-28a-230-097",
+   "title": "RCW 28A.230.097: Career and technical high school course equivalencies.",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28a-230-097.md"
+  },
+  {
+   "id": "wa-rcw-28a-245",
+   "title": "Chapter 28A.245 RCW — Skill Centers",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28a-245.md"
+  },
+  {
+   "id": "wa-rcw-28a-300-080",
+   "title": "RCW 28A.300.080 to 28A.300.100: Vocational agriculture education—Intent.; Vocational agriculture education—Service area established—Duties.; Vocational agriculture education—Superintendent to adopt rules.",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28a-300-080.md"
+  },
+  {
+   "id": "wa-rcw-28a-300-230",
+   "title": "RCW 28A.300.230 to 28A.300.238: Findings—Integration of vocational and academic education. (and 3 following sections)",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28a-300-230.md"
+  },
+  {
+   "id": "wa-rcw-28a-300-380",
+   "title": "RCW 28A.300.380: Career and technical student organizations—Support services.",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28a-300-380.md"
+  },
+  {
+   "id": "wa-rcw-28a-410-050",
+   "title": "RCW 28A.410.050: Baccalaureate and master's degree equivalency requirements for vocational instructors—Rules.",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28a-410-050.md"
+  },
+  {
+   "id": "wa-rcw-28a-700",
+   "title": "Chapter 28A.700 RCW — Secondary Career and Technical Education",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28a-700.md"
+  },
+  {
+   "id": "wa-rcw-28b-50-252",
+   "title": "RCW 28B.50.252: Districts offering vocational educational programs—Local advisory committees—Advice on current job needs.",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28b-50-252.md"
+  },
+  {
+   "id": "wa-rcw-28b-50-531",
+   "title": "RCW 28B.50.531 to 28B.50.533: Dual high school and college credit for secondary career and technical courses—Agreements. (and 2 following sections)",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28b-50-531.md"
+  },
+  {
+   "id": "wa-rcw-28b-50-880",
+   "title": "RCW 28B.50.880 to 28B.50.895: Apprentices—Recommendations of the state board for community and technical colleges. (and 3 following sections)",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28b-50-880.md"
+  },
+  {
+   "id": "wa-rcw-28b-50-945",
+   "title": "RCW 28B.50.945 to 28B.50.947: Career and technical education dual credit pilot program. (Expires July 1, 2030.); Career and technical education dual credit pilot program—Reports. (Expires July 1, 2030.)",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28b-50-945.md"
+  },
+  {
+   "id": "wa-rcw-28c-04-520",
+   "title": "RCW 28C.04.520 to 28C.04.540: Washington award for vocational excellence—Intent. (and 4 following sections)",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28c-04-520.md"
+  },
+  {
+   "id": "wa-rcw-28c-18-020",
+   "title": "RCW 28C.18.020 to 28C.18.060: Workforce training and education coordinating board. (and 4 following sections)",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28c-18-020.md"
+  },
+  {
+   "id": "wi-stat-106-01-6",
+   "title": "106.01 Apprentice contracts. (6) RELATED INSTRUCTION.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-106-01-6.md"
+  },
+  {
+   "id": "wi-stat-106-12",
+   "title": "106.12 Employment and education program administration.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-106-12.md"
+  },
+  {
+   "id": "wi-stat-106-13",
+   "title": "106.13 Youth apprenticeship program.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-106-13.md"
+  },
+  {
+   "id": "wi-stat-106-273",
+   "title": "106.273 Career and technical education incentive grants and completion awards.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-106-273.md"
+  },
+  {
+   "id": "wi-stat-106-275",
+   "title": "106.275 Technical education equipment grants.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-106-275.md"
+  },
+  {
+   "id": "wi-stat-115-28-30",
+   "title": "115.28 General duties. (30) CAREER AND TECHNICAL STUDENT ORGANIZATIONS.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-115-28-30.md"
+  },
+  {
+   "id": "wi-stat-118-191",
+   "title": "118.191 Experience-based licensure for technical and vocational education subjects.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-118-191.md"
+  },
+  {
+   "id": "wi-stat-118-33-credit",
+   "title": "118.33 High school graduation standards; criteria for promotion. (1) (a) 1. c. and d.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-118-33-credit.md"
+  },
+  {
+   "id": "wi-stat-118-33-g",
+   "title": "118.33 High school graduation standards; criteria for promotion. (1) (g) technical education high school diploma",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-118-33-g.md"
+  },
+  {
+   "id": "wi-stat-118-34",
+   "title": "118.34 Technical preparation programs.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-118-34.md"
+  },
+  {
+   "id": "wi-stat-121-02-1-m",
+   "title": "121.02 School district standards. (1) (m) Provide access to an education for employment program",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-121-02-1-m.md"
+  },
+  {
+   "id": "wi-stat-38-001",
+   "title": "38.001 Mission and purpose.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-38-001.md"
+  },
+  {
+   "id": "wi-stat-38-01",
+   "title": "38.01 Definitions. and 38.02 Establishment.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-38-01.md"
+  },
+  {
+   "id": "wi-stat-38-04",
+   "title": "38.04 Technical college system board; powers and duties.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-38-04.md"
+  },
+  {
+   "id": "wi-stat-38-12",
+   "title": "38.12 District board duties.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-38-12.md"
+  },
+  {
+   "id": "wi-stat-38-14",
+   "title": "38.14 District board powers.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-38-14.md"
+  },
+  {
+   "id": "wi-stat-38-24",
+   "title": "38.24 Fees and tuition.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-38-24.md"
+  },
+  {
+   "id": "wi-stat-38-27",
+   "title": "38.27 Incentive grants.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-38-27.md"
+  },
+  {
+   "id": "wi-stat-38-28",
+   "title": "38.28 State aid.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-38-28.md"
+  },
+  {
+   "id": "wi-stat-38-32",
+   "title": "38.32 Technical college instructor occupational competency program.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-38-32.md"
+  },
+  {
+   "id": "wi-stat-38-33",
+   "title": "38.33 Professional development grants.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-38-33.md"
+  },
+  {
+   "id": "wi-stat-38-40",
+   "title": "38.40 Technical preparation, school-to-work, and work-based learning programs.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-38-40.md"
+  },
+  {
+   "id": "id-idapa-08-02-02-015-04",
+   "title": "08.02.02.015.04 – Career Technical Certification Requirements (Rules Governing Uniformity)",
+   "doc_type": "rule",
+   "path": "rules/idaho/id-idapa-08-02-02-015-04.md"
+  },
+  {
+   "id": "id-idapa-55-01-03",
+   "title": "55.01.03 – Rules of Career Technical Centers",
+   "doc_type": "rule",
+   "path": "rules/idaho/id-idapa-55-01-03.md"
+  },
+  {
+   "id": "id-idapa-55-01-04",
+   "title": "55.01.04 – Rules Governing Idaho Quality Program Standards Incentive Grants and Agricultural Education Program Start-Up Grants",
+   "doc_type": "rule",
+   "path": "rules/idaho/id-idapa-55-01-04.md"
   },
   {
    "id": "mn-rule-3505",
@@ -623,6 +1103,186 @@
    "path": "rules/oregon/or-oar-589-007-0180.md"
   },
   {
+   "id": "wa-wac-131-16-091",
+   "title": "WAC 131-16-091 to 131-16-095: Additional qualifications in areas of specialization. (and 4 following sections)",
+   "doc_type": "rule",
+   "path": "rules/washington/wa-wac-131-16-091.md"
+  },
+  {
+   "id": "wa-wac-180-18-100",
+   "title": "WAC 180-18-100: District waiver from requirement for student access to career and technical education course equivalencies.",
+   "doc_type": "rule",
+   "path": "rules/washington/wa-wac-180-18-100.md"
+  },
+  {
+   "id": "wa-wac-181-77",
+   "title": "Chapter 181-77 WAC — Standards for Career and Technical Education Certification",
+   "doc_type": "rule",
+   "path": "rules/washington/wa-wac-181-77.md"
+  },
+  {
+   "id": "wa-wac-181-77a",
+   "title": "Chapter 181-77A WAC — Approval Standards for Career and Technical Education Teacher Preparation Programs Based on Business and Industry Work Experience",
+   "doc_type": "rule",
+   "path": "rules/washington/wa-wac-181-77a.md"
+  },
+  {
+   "id": "wa-wac-392-121-138",
+   "title": "WAC 392-121-138: Full-time equivalent enrollment of vocational education students.",
+   "doc_type": "rule",
+   "path": "rules/washington/wa-wac-392-121-138.md"
+  },
+  {
+   "id": "wa-wac-392-121-187",
+   "title": "WAC 392-121-187: Technical college direct-funded enrollment.",
+   "doc_type": "rule",
+   "path": "rules/washington/wa-wac-392-121-187.md"
+  },
+  {
+   "id": "wa-wac-392-121-465",
+   "title": "WAC 392-121-465: Formula for and distribution of state moneys for the state incentive grants for increased enrollment in vocational skills centers program.",
+   "doc_type": "rule",
+   "path": "rules/washington/wa-wac-392-121-465.md"
+  },
+  {
+   "id": "wa-wac-392-121-570",
+   "title": "WAC 392-121-570 to 392-121-578: Vocational indirect cost limit—Applicable code provisions—Purpose—Effective date. (and 5 following sections)",
+   "doc_type": "rule",
+   "path": "rules/washington/wa-wac-392-121-570.md"
+  },
+  {
+   "id": "wa-wac-392-600",
+   "title": "Chapter 392-600 WAC — Washington State Skill Center Rules",
+   "doc_type": "rule",
+   "path": "rules/washington/wa-wac-392-600.md"
+  },
+  {
+   "id": "wi-pi-20",
+   "title": "Chapter PI 20 DISPOSITION OF FUNDS",
+   "doc_type": "rule",
+   "path": "rules/wisconsin/wi-pi-20.md"
+  },
+  {
+   "id": "wi-pi-26",
+   "title": "Chapter PI 26 EDUCATION FOR EMPLOYMENT PLANS AND PROGRAM",
+   "doc_type": "rule",
+   "path": "rules/wisconsin/wi-pi-26.md"
+  },
+  {
+   "id": "wi-pi-34-037",
+   "title": "PI 34.037 Tier I, experience-based license for technical and vocational education subjects.",
+   "doc_type": "rule",
+   "path": "rules/wisconsin/wi-pi-34-037.md"
+  },
+  {
+   "id": "wi-pi-34-072",
+   "title": "PI 34.072 Career and technical education program coordinator.",
+   "doc_type": "rule",
+   "path": "rules/wisconsin/wi-pi-34-072.md"
+  },
+  {
+   "id": "wi-pi-34-084",
+   "title": "PI 34.084 Vocational education.",
+   "doc_type": "rule",
+   "path": "rules/wisconsin/wi-pi-34-084.md"
+  },
+  {
+   "id": "wi-pi-8-01-k",
+   "title": "PI 8.01 School district standards. (2) (k) Curriculum plan.",
+   "doc_type": "rule",
+   "path": "rules/wisconsin/wi-pi-8-01-k.md"
+  },
+  {
+   "id": "wi-pi-8-01-m",
+   "title": "PI 8.01 School district standards. (2) (m) Education for employment.",
+   "doc_type": "rule",
+   "path": "rules/wisconsin/wi-pi-8-01-m.md"
+  },
+  {
+   "id": "wi-tcs-3",
+   "title": "Chapter TCS 3 CERTIFICATION OF PERSONNEL REQUIREMENTS AND PROCEDURES",
+   "doc_type": "rule",
+   "path": "rules/wisconsin/wi-tcs-3.md"
+  },
+  {
+   "id": "wi-tcs-9",
+   "title": "Chapter TCS 9 DISTRICT REPORTING OF STUDENTS PARTICIPATING IN COMPULSORY SCHOOL ATTENDANCE, ATTENDANCE AT TECHNICAL COLLEGE AND TECHNICAL PREPARATION PROGRAMS",
+   "doc_type": "rule",
+   "path": "rules/wisconsin/wi-tcs-9.md"
+  },
+  {
+   "id": "id-eo-2026-05",
+   "title": "Executive Order No. 2026-05: Creation of the State Workforce PELL Coordinating Council",
+   "doc_type": "executive_order",
+   "path": "executive-orders/idaho/id-eo-2026-05.md"
+  },
+  {
+   "id": "wa-eo-99-02",
+   "title": "Executive Order 99-02: Workforce Development",
+   "doc_type": "executive_order",
+   "path": "executive-orders/washington/wa-eo-99-02.md"
+  },
+  {
+   "id": "id-sboe-policy-iii-g-4",
+   "title": "Governing Policies and Procedures, Section III.G. Postsecondary Program Review and Approval: Section 4, Career Technical Program Proposal Submission and Approval",
+   "doc_type": "policy",
+   "path": "policies/idaho/id-sboe-policy-iii-g-4.md"
+  },
+  {
+   "id": "id-sboe-policy-iii-g-8",
+   "title": "Governing Policies and Procedures, Section III.G. Postsecondary Program Review and Approval: Section 8, Career Technical Program Reduction, Termination, Prioritization, and Inactivation",
+   "doc_type": "policy",
+   "path": "policies/idaho/id-sboe-policy-iii-g-8.md"
+  },
+  {
+   "id": "id-sboe-policy-iii-q-3",
+   "title": "Governing Policies and Procedures, Section III.Q. Admission Standards: Section 3, Career Technical Program Admission",
+   "doc_type": "policy",
+   "path": "policies/idaho/id-sboe-policy-iii-q-3.md"
+  },
+  {
+   "id": "id-sboe-policy-iii-y-2c",
+   "title": "Governing Policies and Procedures, Section III.Y. Advanced Opportunities: Section 2(c), Microcredentials",
+   "doc_type": "policy",
+   "path": "policies/idaho/id-sboe-policy-iii-y-2c.md"
+  },
+  {
+   "id": "id-sboe-policy-iii-y-3d",
+   "title": "Governing Policies and Procedures, Section III.Y. Advanced Opportunities: Section 3(d), Microcredential Standards",
+   "doc_type": "policy",
+   "path": "policies/idaho/id-sboe-policy-iii-y-3d.md"
+  },
+  {
+   "id": "id-sboe-policy-vii-a",
+   "title": "Governing Policies and Procedures, Section VII.A. General Policies and Definitions",
+   "doc_type": "policy",
+   "path": "policies/idaho/id-sboe-policy-vii-a.md"
+  },
+  {
+   "id": "id-sboe-policy-vii-b",
+   "title": "Governing Policies and Procedures, Section VII.B. Program Delivery",
+   "doc_type": "policy",
+   "path": "policies/idaho/id-sboe-policy-vii-b.md"
+  },
+  {
+   "id": "id-sboe-policy-vii-c",
+   "title": "Governing Policies and Procedures, Section VII.C. Career Technical Educator Certification",
+   "doc_type": "policy",
+   "path": "policies/idaho/id-sboe-policy-vii-c.md"
+  },
+  {
+   "id": "id-sboe-policy-vii-d",
+   "title": "Governing Policies and Procedures, Section VII.D. Miscellaneous Grant Program Standards and Requirements",
+   "doc_type": "policy",
+   "path": "policies/idaho/id-sboe-policy-vii-d.md"
+  },
+  {
+   "id": "in-workforce-pell-policy",
+   "title": "Workforce Pell: Indiana Policy and Technical Appendices",
+   "doc_type": "policy",
+   "path": "policies/indiana/in-workforce-pell-policy.md"
+  },
+  {
    "id": "mn-policy-3-30",
    "title": "3.30 Program Advisory Committees",
    "doc_type": "policy",
@@ -633,6 +1293,156 @@
    "title": "Statewide CTE Advisory Council: 2023 Charter",
    "doc_type": "policy",
    "path": "policies/oregon/or-statewide-cte-advisory-council-charter.md"
+  },
+  {
+   "id": "wa-sbctc-policy-2-20-30",
+   "title": "SBCTC Policy Manual: 2.20.30 Certification of professional-technical personnel; 2.20.35 Professional-technical or vocational teaching certification reciprocity",
+   "doc_type": "policy",
+   "path": "policies/washington/wa-sbctc-policy-2-20-30.md"
+  },
+  {
+   "id": "wa-sbctc-policy-4-20-10",
+   "title": "SBCTC Policy Manual: 4.20.10 Professional-technical certificates and degrees; 4.20.15 Professional-technical transfer degrees",
+   "doc_type": "policy",
+   "path": "policies/washington/wa-sbctc-policy-4-20-10.md"
+  },
+  {
+   "id": "wa-sbctc-policy-4-40",
+   "title": "SBCTC Policy Manual: 4.40 Professional-Technical Programs (4.40.10 Centers of Excellence; 4.40.20 Advisory Committees for Professional-Technical programs; 4.40.30 Apprenticeship Programs)",
+   "doc_type": "policy",
+   "path": "policies/washington/wa-sbctc-policy-4-40.md"
+  },
+  {
+   "id": "wa-sbctc-policy-4-60-30",
+   "title": "SBCTC Policy Manual: 4.60.30 Career and Technical Education Dual Credit",
+   "doc_type": "policy",
+   "path": "policies/washington/wa-sbctc-policy-4-60-30.md"
+  },
+  {
+   "id": "wi-wtcs-policy-300",
+   "title": "Policy #300 – Apprentice-Related Technical Instruction",
+   "doc_type": "policy",
+   "path": "policies/wisconsin/wi-wtcs-policy-300.md"
+  },
+  {
+   "id": "wi-wtcs-policy-309",
+   "title": "Policy #309 – Advisory Committee for WTCS Degree Programs",
+   "doc_type": "policy",
+   "path": "policies/wisconsin/wi-wtcs-policy-309.md"
+  },
+  {
+   "id": "wi-wtcs-policy-310",
+   "title": "Policy #310 – Program Approval, Suspension and Discontinuance",
+   "doc_type": "policy",
+   "path": "policies/wisconsin/wi-wtcs-policy-310.md"
+  },
+  {
+   "id": "wi-wtcs-policy-312",
+   "title": "Policy #312 – Recognition of Student Organizations",
+   "doc_type": "policy",
+   "path": "policies/wisconsin/wi-wtcs-policy-312.md"
+  },
+  {
+   "id": "wi-wtcs-policy-317",
+   "title": "Policy #317 – High School-Age Youth Services",
+   "doc_type": "policy",
+   "path": "policies/wisconsin/wi-wtcs-policy-317.md"
+  },
+  {
+   "id": "wi-wtcs-policy-322",
+   "title": "Policy #322 – Faculty and Staff Development",
+   "doc_type": "policy",
+   "path": "policies/wisconsin/wi-wtcs-policy-322.md"
+  },
+  {
+   "id": "wi-wtcs-policy-323",
+   "title": "Policy #323 – Credit for Prior Learning",
+   "doc_type": "policy",
+   "path": "policies/wisconsin/wi-wtcs-policy-323.md"
+  },
+  {
+   "id": "wi-wtcs-policy-404",
+   "title": "Policy #404 – Funding of the Wisconsin Technical College System",
+   "doc_type": "policy",
+   "path": "policies/wisconsin/wi-wtcs-policy-404.md"
+  },
+  {
+   "id": "wi-wtcs-policy-407",
+   "title": "Policy #407 – Federal Funds Distribution",
+   "doc_type": "policy",
+   "path": "policies/wisconsin/wi-wtcs-policy-407.md"
+  },
+  {
+   "id": "wi-wtcs-policy-601",
+   "title": "Policy #601 – WTCS Commitment to Diversity",
+   "doc_type": "policy",
+   "path": "policies/wisconsin/wi-wtcs-policy-601.md"
+  },
+  {
+   "id": "id-perkins-plan-a",
+   "title": "Perkins Career and Technical Education Program: Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/idaho/id-perkins-plan-a.md"
+  },
+  {
+   "id": "id-perkins-plan-b",
+   "title": "Perkins Career and Technical Education Program: Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/idaho/id-perkins-plan-b.md"
+  },
+  {
+   "id": "id-perkins-plan-c",
+   "title": "Perkins Career and Technical Education Program: Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/idaho/id-perkins-plan-c.md"
+  },
+  {
+   "id": "id-perkins-plan-d",
+   "title": "Perkins Career and Technical Education Program: Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/idaho/id-perkins-plan-d.md"
+  },
+  {
+   "id": "in-perkins-plan-a",
+   "title": "Indiana Perkins State Plan FY 2024-2027: A. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/indiana/in-perkins-plan-a.md"
+  },
+  {
+   "id": "in-perkins-plan-b",
+   "title": "Indiana Perkins State Plan FY 2024-2027: B. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/indiana/in-perkins-plan-b.md"
+  },
+  {
+   "id": "in-perkins-plan-budget",
+   "title": "Indiana Perkins State Plan FY 2024-2027: budget table",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/indiana/in-perkins-plan-budget.md"
+  },
+  {
+   "id": "in-perkins-plan-c",
+   "title": "Indiana Perkins State Plan FY 2024-2027: C. Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/indiana/in-perkins-plan-c.md"
+  },
+  {
+   "id": "in-perkins-plan-d",
+   "title": "Indiana Perkins State Plan FY 2024-2027: D. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/indiana/in-perkins-plan-d.md"
+  },
+  {
+   "id": "in-perkins-plan-governor-letter",
+   "title": "Perkins Plan Governor's Letter",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/indiana/in-perkins-plan-governor-letter.md"
+  },
+  {
+   "id": "in-perkins-plan-public-comment",
+   "title": "Indiana’s 2024-2027 Perkins State Plan Response to Public Comment",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/indiana/in-perkins-plan-public-comment.md"
   },
   {
    "id": "mn-perkins-plan-a",
@@ -723,6 +1533,186 @@
    "title": "Oregon’s CTE State Plan, 2024 – 2028",
    "doc_type": "perkins_plan",
    "path": "perkins-plans/oregon/or-perkins-plan.md"
+  },
+  {
+   "id": "wa-perkins-plan-ii-a",
+   "title": "Washington PYs 2026-2027 (Mod): Perkins Career and Technical Education Program, a. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/washington/wa-perkins-plan-ii-a.md"
+  },
+  {
+   "id": "wa-perkins-plan-ii-b",
+   "title": "Washington PYs 2026-2027 (Mod): Perkins Career and Technical Education Program, b. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/washington/wa-perkins-plan-ii-b.md"
+  },
+  {
+   "id": "wa-perkins-plan-ii-c",
+   "title": "Washington PYs 2026-2027 (Mod): Perkins Career and Technical Education Program, c. Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/washington/wa-perkins-plan-ii-c.md"
+  },
+  {
+   "id": "wa-perkins-plan-ii-d",
+   "title": "Washington PYs 2026-2027 (Mod): Perkins Career and Technical Education Program, d. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/washington/wa-perkins-plan-ii-d.md"
+  },
+  {
+   "id": "wi-perkins-plan-a",
+   "title": "A. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/wisconsin/wi-perkins-plan-a.md"
+  },
+  {
+   "id": "wi-perkins-plan-app-a",
+   "title": "Appendix A: Summary of Public Comments and the State Board’s Response",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/wisconsin/wi-perkins-plan-app-a.md"
+  },
+  {
+   "id": "wi-perkins-plan-app-b",
+   "title": "Appendix B: FY 2019-20 Secondary Allocation Amounts",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/wisconsin/wi-perkins-plan-app-b.md"
+  },
+  {
+   "id": "wi-perkins-plan-app-c",
+   "title": "Appendix C: FY 2023-24 Postsecondary Basic Grant Planning Amounts",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/wisconsin/wi-perkins-plan-app-c.md"
+  },
+  {
+   "id": "wi-perkins-plan-b",
+   "title": "B. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/wisconsin/wi-perkins-plan-b.md"
+  },
+  {
+   "id": "wi-perkins-plan-c",
+   "title": "C. Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/wisconsin/wi-perkins-plan-c.md"
+  },
+  {
+   "id": "wi-perkins-plan-cover",
+   "title": "Strengthening Career and Technical Education for the 21st Century Act (Perkins) State Plan: I. COVER PAGE",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/wisconsin/wi-perkins-plan-cover.md"
+  },
+  {
+   "id": "wi-perkins-plan-d",
+   "title": "D. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/wisconsin/wi-perkins-plan-d.md"
+  },
+  {
+   "id": "id-idcte-approved-industry-certifications",
+   "title": "Approved Industry Certifications",
+   "doc_type": "procedure",
+   "path": "procedures/idaho/id-idcte-approved-industry-certifications.md"
+  },
+  {
+   "id": "id-idcte-assignment-credential-manual",
+   "title": "Idaho CTE Assignment Credential Manual",
+   "doc_type": "procedure",
+   "path": "procedures/idaho/id-idcte-assignment-credential-manual.md"
+  },
+  {
+   "id": "id-idcte-perkins-subrecipient-handbook",
+   "title": "Perkins V Subrecipient Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/idaho/id-idcte-perkins-subrecipient-handbook.md"
+  },
+  {
+   "id": "id-idcte-state-grants-quick-sheet",
+   "title": "IDCTE State Grants - Quick Sheet",
+   "doc_type": "procedure",
+   "path": "procedures/idaho/id-idcte-state-grants-quick-sheet.md"
+  },
+  {
+   "id": "id-idcte-tac-guidance",
+   "title": "Technical Advisory Committee Guidance Document",
+   "doc_type": "procedure",
+   "path": "procedures/idaho/id-idcte-tac-guidance.md"
+  },
+  {
+   "id": "in-cte-adoption-form-guidance",
+   "title": "Adoption Form Guidance & Directions",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-cte-adoption-form-guidance.md"
+  },
+  {
+   "id": "in-cte-annual-review-guide",
+   "title": "2026-2027 Annual Review Guide",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-cte-annual-review-guide.md"
+  },
+  {
+   "id": "in-cte-clna-guidebook",
+   "title": "2025-2026 Comprehensive Local Needs Assessment Guidebook",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-cte-clna-guidebook.md"
+  },
+  {
+   "id": "in-cte-course-titles-descriptions-2026-27",
+   "title": "High School Career and Technical Education Course Titles and Descriptions 2026-2027",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-cte-course-titles-descriptions-2026-27.md"
+  },
+  {
+   "id": "in-cte-dual-credit-guidance",
+   "title": "Guidance for Offering CTE Courses for College Credit",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-cte-dual-credit-guidance.md"
+  },
+  {
+   "id": "in-cte-funding-memo-2026-27",
+   "title": "School Year (SY) 2026-2027 Career & Technical Education Program Categorizations and Funding Recommendations",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-cte-funding-memo-2026-27.md"
+  },
+  {
+   "id": "in-cte-funding-memo-summary-2026-27",
+   "title": "2026-2027 CTE Funding Memo Summary",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-cte-funding-memo-summary-2026-27.md"
+  },
+  {
+   "id": "in-cte-local-application-guide",
+   "title": "Local Application Guide",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-cte-local-application-guide.md"
+  },
+  {
+   "id": "in-cte-master-pathways-2026-27",
+   "title": "2026 - 2027 CTE Master Pathways",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-cte-master-pathways-2026-27.md"
+  },
+  {
+   "id": "in-cte-non-traditional-delivery-guidance",
+   "title": "Guidance on Offering CTE Courses through Non-Traditional Delivery Methods",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-cte-non-traditional-delivery-guidance.md"
+  },
+  {
+   "id": "in-cte-virtual-online-guidance",
+   "title": "Guidance for Online and Virtual CTE Courses",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-cte-virtual-online-guidance.md"
+  },
+  {
+   "id": "in-cte-waiver-guidance",
+   "title": "CTE Waiver Guidance",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-cte-waiver-guidance.md"
+  },
+  {
+   "id": "in-cte-wbl-reporting-guidance",
+   "title": "InTERS WBL Reporting",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-cte-wbl-reporting-guidance.md"
   },
   {
    "id": "mn-perkins-accountability-resources",
@@ -939,6 +1929,234 @@
    "title": "Work-Based Learning Handbook",
    "doc_type": "procedure",
    "path": "procedures/oregon/or-wbl-handbook.md"
+  },
+  {
+   "id": "wa-ospi-cte-approval",
+   "title": "CTE Course and Program Approval",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-ospi-cte-approval.md"
+  },
+  {
+   "id": "wa-ospi-statewide-course-equivalencies",
+   "title": "Statewide Course Equivalencies",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-ospi-statewide-course-equivalencies.md"
+  },
+  {
+   "id": "wa-sbctc-advisory-committee-procedures",
+   "title": "Professional-Technical College Advisory Committee Procedures",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-sbctc-advisory-committee-procedures.md"
+  },
+  {
+   "id": "wa-sbctc-centers-of-excellence-procedures",
+   "title": "Centers of Excellence",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-sbctc-centers-of-excellence-procedures.md"
+  },
+  {
+   "id": "wa-sbctc-direct-transcription-guidelines",
+   "title": "Guidelines for Articulation Using the Direct Transcription Method",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-sbctc-direct-transcription-guidelines.md"
+  },
+  {
+   "id": "wa-sbctc-par-guidelines",
+   "title": "PAR Guidelines (Program Approval Guidelines)",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-sbctc-par-guidelines.md"
+  },
+  {
+   "id": "wa-sbctc-perkins-grant-guidelines",
+   "title": "Perkins Plan 2026-27 Grant Guidelines",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-sbctc-perkins-grant-guidelines.md"
+  },
+  {
+   "id": "wa-sbctc-wbl-programs",
+   "title": "Work Based Learning Programs",
+   "doc_type": "procedure",
+   "path": "procedures/washington/wa-sbctc-wbl-programs.md"
+  },
+  {
+   "id": "wi-dpi-cte-equivalency",
+   "title": "Career and Technical Education Equivalency Credit",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-dpi-cte-equivalency.md"
+  },
+  {
+   "id": "wi-dpi-perkins-activities",
+   "title": "Activities to Reach Goals",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-dpi-perkins-activities.md"
+  },
+  {
+   "id": "wi-dpi-perkins-budgeting",
+   "title": "Perkins V Budgeting with Crosswalk",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-dpi-perkins-budgeting.md"
+  },
+  {
+   "id": "wi-dpi-perkins-clna-guide",
+   "title": "Wisconsin Guide for Conducting the Comprehensive Local Needs Assessment",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-dpi-perkins-clna-guide.md"
+  },
+  {
+   "id": "wi-dpi-perkins-grant-instructions",
+   "title": "Grant Information and Application Instructions",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-dpi-perkins-grant-instructions.md"
+  },
+  {
+   "id": "wi-dpi-perkins-grant-terms",
+   "title": "CTE and Perkins Grant Terms",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-dpi-perkins-grant-terms.md"
+  },
+  {
+   "id": "wi-dpi-perkins-ssq",
+   "title": "Career Pathway Size, Scope and Quality Requirement",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-dpi-perkins-ssq.md"
+  },
+  {
+   "id": "wi-dpi-wbl-criteria",
+   "title": "Work-Based Learning",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-dpi-wbl-criteria.md"
+  },
+  {
+   "id": "wi-dwd-cte-certification-list",
+   "title": "Career and Technical Education Incentive Grants: 2026-2027 Approved Certifications List",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-dwd-cte-certification-list.md"
+  },
+  {
+   "id": "wi-dwd-cte-claims-howto",
+   "title": "How to Submit Career & Technical Education (CTE) Incentive Grant Claims",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-dwd-cte-claims-howto.md"
+  },
+  {
+   "id": "wi-dwd-cte-shortage-list",
+   "title": "Industry and Occupation Shortages, CTE Incentive Grant Program (Updated 10/15/2026)",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-dwd-cte-shortage-list.md"
+  },
+  {
+   "id": "wi-wtcs-aid-code-definitions",
+   "title": "Aid Code Definitions",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-aid-code-definitions.md"
+  },
+  {
+   "id": "wi-wtcs-apply-portal-guide",
+   "title": "WTCS Apply Portal Guide",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-apply-portal-guide.md"
+  },
+  {
+   "id": "wi-wtcs-cip-soc-protocol",
+   "title": "Protocol for Submitting New Programs: SOC and CIP Code Identification",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-cip-soc-protocol.md"
+  },
+  {
+   "id": "wi-wtcs-credential-credit-range-rules",
+   "title": "WTCS Credential Credit Range Rules",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-credential-credit-range-rules.md"
+  },
+  {
+   "id": "wi-wtcs-esm",
+   "title": "2026 WTCS Educational Services Manual",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-esm.md"
+  },
+  {
+   "id": "wi-wtcs-focus-areas",
+   "title": "WTCS Program Focus Areas Requirements and Guidance",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-focus-areas.md"
+  },
+  {
+   "id": "wi-wtcs-grant-rubric-career-pathways",
+   "title": "WTCS Grant Application Rubric (FY 27-28 Career Pathways)",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-grant-rubric-career-pathways.md"
+  },
+  {
+   "id": "wi-wtcs-grant-rubric-completion",
+   "title": "WTCS Grant Application Rubric (FY 27-28 Completion)",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-grant-rubric-completion.md"
+  },
+  {
+   "id": "wi-wtcs-grant-rubric-core-industries",
+   "title": "WTCS Grant Application Rubric (FY 27-28 Core Industries)",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-grant-rubric-core-industries.md"
+  },
+  {
+   "id": "wi-wtcs-grant-rubric-developing-markets",
+   "title": "WTCS Grant Application Rubric (FY 27-28 Developing Markets)",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-grant-rubric-developing-markets.md"
+  },
+  {
+   "id": "wi-wtcs-grant-rubric-prof-growth",
+   "title": "WTCS Grant Application Rubric (FY 27-28 Professional Growth)",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-grant-rubric-prof-growth.md"
+  },
+  {
+   "id": "wi-wtcs-grant-rubric-wbl",
+   "title": "WTCS Grant Application Rubric (FY 27-28 Work-Based Learning Grants to Tribal Colleges)",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-grant-rubric-wbl.md"
+  },
+  {
+   "id": "wi-wtcs-perkins-accountability-guide",
+   "title": "Perkins V Accountability Guide",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-perkins-accountability-guide.md"
+  },
+  {
+   "id": "wi-wtcs-perkins-clna-data-guide",
+   "title": "Data Guide for the Perkins Comprehensive Local Needs Assessment",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-perkins-clna-data-guide.md"
+  },
+  {
+   "id": "wi-wtcs-perkins-grant-guidelines",
+   "title": "FY 2027-2028 Perkins Grant Guidelines",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-perkins-grant-guidelines.md"
+  },
+  {
+   "id": "wi-wtcs-perkins-monitoring",
+   "title": "Perkins Monitoring Procedure",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-perkins-monitoring.md"
+  },
+  {
+   "id": "wi-wtcs-perkins-special-populations",
+   "title": "Collecting Perkins Special Populations Guidance",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-perkins-special-populations.md"
+  },
+  {
+   "id": "wi-wtcs-state-grant-guidelines",
+   "title": "FY 2027-2028 State Grant Guidelines",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-state-grant-guidelines.md"
+  },
+  {
+   "id": "wi-wtcs-third-party-engagement",
+   "title": "Third Party Engagement – Instruction & Curriculum",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-wtcs-third-party-engagement.md"
   }
  ],
  "edges": []

@@ -1,0 +1,1577 @@
+# Washington seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-11-19; no drift run was made.
+# The Perkins plan is the Perkins section of Washington's WIOA combined plan on the DOL portal (spec, Perkins plans 4); the Workforce Board's own file is a watch page.
+# A slice's section_start and section_end_before are the section numbers the Legislature's chapter page prints (the end is the first section after the range);
+# for the last section of a chapter page, section_end_before is the text the page prints after the chapter ("Legislative questions or comments").
+sources:
+- id: wa-perkins-plan-ii-a
+  sha256: "e8c45180d3ba7849af644ab7d4623f02f032a5143e4ffc5ef4f42fb8e7780aa1"
+  url: https://wioaplans.dol.gov/node/688321
+  format: html
+  citation: Washington WIOA Combined State Plan, PYs 2026-2027 (Mod), Perkins Career and Technical Education Program, narrative
+    a.
+  title: 'Washington PYs 2026-2027 (Mod): Perkins Career and Technical Education Program, a. Plan Development and Consultation'
+  doc_type: perkins_plan
+  jurisdiction: washington
+  issuing_body: Washington Workforce Training and Education Coordinating Board (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'Guide block II.A of Washington''s current Perkins V plan: how the plan was developed in consultation with
+    stakeholders and the opportunities for public comment. Taken from the DOL portal''s Perkins section of the combined plan
+    (spec, Perkins plans 1 and 4); the federal Plan Guide prompt wording is left out of the text.'
+  currency_note: Read from the WIOA State Plan Portal node fetched through the Fetcher on 2026-11-19. The node is titled "Washington
+    PYs 2026-2027 (Mod)", marked "2 Year Modification", plan type "Combined Plan", status Published; the plan node (https://wioaplans.dol.gov/node/585436)
+    lists "Career and technical education programs authorized under the Carl D. Perkins ... (Perkins V)" among its combined
+    plan partner programs. The Workforce Board's own file (a 76-page PDF dated August 2026) restates the same plan; it is
+    left out (see left_out) because the combined plan is filed on the DOL portal, the source of record (spec, Perkins plans
+    4).
+- id: wa-perkins-plan-ii-b
+  sha256: "937efe7be23f5c23c1e5bb267ab98e4626cad8783e5e949d3f4d04613b45c7d9"
+  url: https://wioaplans.dol.gov/node/688606
+  format: html
+  citation: Washington WIOA Combined State Plan, PYs 2026-2027 (Mod), Perkins Career and Technical Education Program, narrative
+    b.
+  title: 'Washington PYs 2026-2027 (Mod): Perkins Career and Technical Education Program, b. Program Administration and Implementation'
+  doc_type: perkins_plan
+  jurisdiction: washington
+  issuing_body: Washington Workforce Training and Education Coordinating Board (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - special-populations
+  - educators
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'Guide block II.B: the state''s vision for education and workforce development, implementing CTE programs
+    and programs of study, meeting the needs of special populations and preparing teachers and faculty, as the Workforce Board
+    filed them. About 21,000 words by the portal page''s text.'
+  currency_note: Read from the WIOA State Plan Portal node fetched through the Fetcher on 2026-11-19. The node is titled "Washington
+    PYs 2026-2027 (Mod)", marked "2 Year Modification", plan type "Combined Plan", status Published; the plan node (https://wioaplans.dol.gov/node/585436)
+    lists "Career and technical education programs authorized under the Carl D. Perkins ... (Perkins V)" among its combined
+    plan partner programs. The Workforce Board's own file (a 76-page PDF dated August 2026) restates the same plan; it is
+    left out (see left_out) because the combined plan is filed on the DOL portal, the source of record (spec, Perkins plans
+    4).
+- id: wa-perkins-plan-ii-c
+  sha256: "9c56a675eb0191f3264003e442179461faedcaedadfe302e38476adf7be0fafd"
+  url: https://wioaplans.dol.gov/node/688891
+  format: html
+  citation: Washington WIOA Combined State Plan, PYs 2026-2027 (Mod), Perkins Career and Technical Education Program, narrative
+    c.
+  title: 'Washington PYs 2026-2027 (Mod): Perkins Career and Technical Education Program, c. Fiscal Responsibility'
+  doc_type: perkins_plan
+  jurisdiction: washington
+  issuing_body: Washington Workforce Training and Education Coordinating Board (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'Guide block II.C: fiscal responsibility, the allocation of Perkins funds to secondary and postsecondary recipients
+    (the "FY 26" allocation tables by recipient are in this block), data adjustment, waivers, reserve funds and fiscal effort.'
+  currency_note: Read from the WIOA State Plan Portal node fetched through the Fetcher on 2026-11-19. The node is titled "Washington
+    PYs 2026-2027 (Mod)", marked "2 Year Modification", plan type "Combined Plan", status Published; the plan node (https://wioaplans.dol.gov/node/585436)
+    lists "Career and technical education programs authorized under the Carl D. Perkins ... (Perkins V)" among its combined
+    plan partner programs. The Workforce Board's own file (a 76-page PDF dated August 2026) restates the same plan; it is
+    left out (see left_out) because the combined plan is filed on the DOL portal, the source of record (spec, Perkins plans
+    4).
+- id: wa-perkins-plan-ii-d
+  sha256: "b55a9fbe8b62c6d619b4ccb16046ccd828e8bd9d057bd562297dc0b79eac5887"
+  url: https://wioaplans.dol.gov/node/689176
+  format: html
+  citation: Washington WIOA Combined State Plan, PYs 2026-2027 (Mod), Perkins Career and Technical Education Program, narrative
+    d.
+  title: 'Washington PYs 2026-2027 (Mod): Perkins Career and Technical Education Program, d. Accountability for Results'
+  doc_type: perkins_plan
+  jurisdiction: washington
+  issuing_body: Washington Workforce Training and Education Coordinating Board (the eligible agency); published on the U.S.
+    Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  - combined-plan
+  recheck: quarterly
+  why_relevant: 'Guide block II.D: accountability for results, the performance indicators and state determined performance
+    levels, the procedure for local adjustments, and how the state will address disparities in performance.'
+  currency_note: Read from the WIOA State Plan Portal node fetched through the Fetcher on 2026-11-19. The node is titled "Washington
+    PYs 2026-2027 (Mod)", marked "2 Year Modification", plan type "Combined Plan", status Published; the plan node (https://wioaplans.dol.gov/node/585436)
+    lists "Career and technical education programs authorized under the Carl D. Perkins ... (Perkins V)" among its combined
+    plan partner programs. The Workforce Board's own file (a 76-page PDF dated August 2026) restates the same plan; it is
+    left out (see left_out) because the combined plan is filed on the DOL portal, the source of record (spec, Perkins plans
+    4).
+- id: wa-perkins-plan-portal
+  url: https://perkins.ed.gov/
+  format: html
+  citation: Washington Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the
+    Perkins Web Portal
+  title: 'Washington Perkins V State Plan: cover page, assurances and certifications, and budget as filed in the Perkins Web
+    Portal'
+  doc_type: perkins_plan
+  jurisdiction: washington
+  issuing_body: Washington Workforce Training and Education Coordinating Board; filed with the U.S. Department of Education,
+    Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  - combined-plan
+  recheck: quarterly
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan are filed in ED''s Perkins Web Portal. The portal''s public page, fetched
+    through the Fetcher on 2026-11-19, is a log-in page ("Log On") with no plan content, and the page it links as "Perkins
+    Web Portal" (/StaticPages/Home, this entry''s url) is a JavaScript sign-in shell ("We can''t sign you in") with no plan
+    content. The DOL portal blocks (seeded) hold the narrative only. The Workforce Board posts the FY 2025 portal export (a
+    41-page PDF, "PERKINS V STATE PLAN FOR YEAR 1 FY 2025 ... REVIEW FORM", printed 07/25/2025), which carries the cover items,
+    assurances and budget of the previous year; it is not the current plan''s filing and is left out (see left_out). A stub
+    until the portal exports are obtained (spec, Perkins plans 4; #11).'
+  why_relevant: Cover page, assurances and certifications and the budget are required parts of the plan submission (federal
+    Plan Guide) that the DOL portal does not carry.
+- id: wa-rcw-28a-700
+  sha256: "f6680e1c0766f242ba8ea6118446231d281a329e0aed4f0ebcdc2cc3d790c0eb"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.700&full=true
+  format: html
+  citation: RCW chapter 28A.700
+  title: Chapter 28A.700 RCW — Secondary Career and Technical Education
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - accountability
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: 'The secondary CTE chapter, taken whole (spec, Corpus rules 4): every section is CTE law. Sections: 28A.700.005
+    (Findings—Intent—2008 c 170); 28A.700.010 (Career and technical education—Plans—Standards—Technical assistance—Leadership
+    development); 28A.700.020 (List of statewide high-demand programs—Definitions); 28A.700.030 (Preparatory secondary career
+    and technical education programs—Criteria); 28A.700.040 (Performance measures and targets—Improvement plans—Denial of
+    approval or reapproval of program); 28A.700.050 (Grants to develop or upgrade high-demand career and technical education
+    programs); 28A.700.060 (Model career and technical education programs); 28A.700.070 (Course equivalencies for career and
+    technical courses—Curriculum frameworks and course lists—Grants to increase academic rigor—Technical working group); 28A.700.080
+    (Awareness campaign for career and technical education); 28A.700.090 (Grants for state or industry certification testing
+    fees); 28A.700.100 (Entry-level aerospace assembler training program—Grants to high schools—Selection criteria—Data collection
+    by education data center—Reports); 28A.700.110 (Enhanced manufacturing skills programs—Grants to skill centers—Selection
+    criteria—Data collection by education data center—Reports); 28A.700.130 (Career launch program funding); 28A.700.140 (Grants
+    to initiate or improve health science programs); 28A.700.150 (Allied health professions career and technical education
+    program—Advisory committee); 28A.700.160 (Courses for sixth grade students permitted—Funding limited); 28A.700.900 (Short
+    title). 28A.700.010 has OSPI approve district CTE plans and set standards; 28A.700.160 permits sixth grade CTE courses
+    (middle grades).'
+- id: wa-rcw-28a-245
+  sha256: "c96e8c36bd040817335f20aeb563ae3f87dda72c24621927ed58c36453309b74"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.245&full=true
+  format: html
+  citation: RCW chapter 28A.245
+  title: Chapter 28A.245 RCW — Skill Centers
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - programs-of-study
+  - credentials
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'The skill center chapter, taken whole: skill centers are regional secondary CTE schools (28A.245.010 prints
+    "career and technical education"). Sections: 28A.245.005 (Findings); 28A.245.010 (Skill centers—Purpose—Operation); 28A.245.020
+    (Funding—Equivalency and apportionment); 28A.245.030 (Revised guidelines for skill centers—Satellite and branch campus
+    programs—Capital plan—Studies—Master plan—Rules); 28A.245.040 (Expanded access—Targeted populations—Evaluation); 28A.245.050
+    (Skill centers of excellence—Running start for career and technical education grant program—Career and technical programs
+    of study); 28A.245.060 (Director of skill centers); 28A.245.070 (High school diplomas—Agreements with cooperating school
+    districts—High school completion programs); 28A.245.080 (Contracts with community or technical colleges—Courses leading
+    to industry certificates or credentials for high school graduates); 28A.245.090 (Contracts with community colleges—Enrollment
+    lid—Fees); 28A.245.100 (Minor repair and maintenance capital accounts); 28A.245.110 (Equivalency courses recognition,
+    distribution, and access). The rules under it are WAC chapter 392-600.'
+- id: wa-rcw-28a-150-265
+  sha256: "5025fdb3e400ae743d321dc6f4c6221bf35c065eb2d79b2c167886b2d963c9b0"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.150&full=true
+  format: html
+  citation: RCW 28A.150.265
+  title: 'RCW 28A.150.265: Career and technical education funding allocations.'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - funding
+  - work-based-learning
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  slice:
+    section_start: 28A.150.265
+    section_end_before: 28A.150.270
+  why_relevant: 'The CTE funding allocation section: districts may spend the amount by which CTE allocations under RCW 28A.150.260
+    exceed general education allocations only for the CTE purposes it lists. RCW 28A.150.260 itself, the general basic education
+    allocation formula, is left out (see left_out).'
+- id: wa-rcw-28a-150-275
+  sha256: "5025fdb3e400ae743d321dc6f4c6221bf35c065eb2d79b2c167886b2d963c9b0"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.150&full=true
+  format: html
+  citation: RCW 28A.150.275
+  title: 'RCW 28A.150.275: Annual basic education allocation for students in technical colleges.'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 28A.150.275
+    section_end_before: 28A.150.276
+  why_relevant: Directs the basic education allocation, "including applicable vocational entitlements", for students in a
+    technical college program established by an interlocal agreement under RCW 28B.50.533 to the serving college.
+- id: wa-rcw-28a-150-500
+  sha256: "5025fdb3e400ae743d321dc6f4c6221bf35c065eb2d79b2c167886b2d963c9b0"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.150&full=true
+  format: html
+  citation: RCW 28A.150.500
+  title: 'RCW 28A.150.500: Educational agencies offering vocational education programs—Local advisory committees—Advice on
+    current job needs.'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 28A.150.500
+    section_end_before: 28A.150.510
+  why_relevant: Requires each local education agency or college district that offers vocational educational programs to keep
+    local advisory committees; the same text is RCW 28B.50.252 (seeded), which sits in the college chapter.
+- id: wa-rcw-28a-230-010
+  sha256: "605c8d17241170dceea465d28f9cf7be5af119c5fe6edb34c14fd22dde761075"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.230&full=true
+  format: html
+  citation: RCW 28A.230.010 to 28A.230.015
+  title: 'RCW 28A.230.010 to 28A.230.015: Course content requirements—Access to career and technical statewide equivalency
+    courses—Duties of school district boards of directors—Waivers. (and 1 following sections)'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 28A.230.010
+    section_end_before: 28A.230.020
+  why_relevant: 'Access to CTE statewide equivalency courses and the waiver of the access requirement: 28A.230.010 (Course
+    content requirements—Access to career and technical statewide equivalency courses—Duties of school district boards of
+    directors—Waivers); 28A.230.015 (Access to career and technical course waiver).'
+- id: wa-rcw-28a-230-097
+  sha256: "605c8d17241170dceea465d28f9cf7be5af119c5fe6edb34c14fd22dde761075"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.230&full=true
+  format: html
+  citation: RCW 28A.230.097
+  title: 'RCW 28A.230.097: Career and technical high school course equivalencies.'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 28A.230.097
+    section_end_before: 28A.230.100
+  why_relevant: District adoption of course equivalencies for CTE high school courses in high schools and skill centers; RCW
+    28A.700.070 (seeded) is the OSPI side.
+- id: wa-rcw-28a-300-080
+  sha256: "c91a8b51bfd3c0e9e0b61a33b68bfa488c84607f73558046b3676fd4bf6ac8c8"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.300&full=true
+  format: html
+  citation: RCW 28A.300.080 to 28A.300.100
+  title: 'RCW 28A.300.080 to 28A.300.100: Vocational agriculture education—Intent.; Vocational agriculture education—Service
+    area established—Duties.; Vocational agriculture education—Superintendent to adopt rules.'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 28A.300.080
+    section_end_before: 28A.300.105
+  why_relevant: 'Vocational agriculture education in the Office of Superintendent of Public Instruction: 28A.300.080 (Vocational
+    agriculture education—Intent); 28A.300.090 (Vocational agriculture education—Service area established—Duties); 28A.300.100
+    (Vocational agriculture education—Superintendent to adopt rules).'
+- id: wa-rcw-28a-300-230
+  sha256: "c91a8b51bfd3c0e9e0b61a33b68bfa488c84607f73558046b3676fd4bf6ac8c8"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.300&full=true
+  format: html
+  citation: RCW 28A.300.230 to 28A.300.238
+  title: 'RCW 28A.300.230 to 28A.300.238: Findings—Integration of vocational and academic education. (and 3 following sections)'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - programs-of-study
+  - funding
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 28A.300.230
+    section_end_before: 28A.300.240
+  why_relevant: 'OSPI duties on integrating vocational and academic education, CTE equivalency crediting and CTE equipment
+    grants: 28A.300.230 (Findings—Integration of vocational and academic education); 28A.300.235 (Development of model curriculum
+    integrating vocational and academic education); 28A.300.236 (Career and technical education courses—Methodologies for
+    implementing equivalency crediting—Report to the office of the superintendent of public instruction, the governor, the
+    state board of education, and the legislature); 28A.300.238 (Career and technical education equipment—Competitive grant
+    process—Rules).'
+- id: wa-rcw-28a-300-380
+  sha256: "c91a8b51bfd3c0e9e0b61a33b68bfa488c84607f73558046b3676fd4bf6ac8c8"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.300&full=true
+  format: html
+  citation: RCW 28A.300.380
+  title: 'RCW 28A.300.380: Career and technical student organizations—Support services.'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 28A.300.380
+    section_end_before: 28A.300.390
+  why_relevant: OSPI support services for career and technical student organizations.
+- id: wa-rcw-28a-410-050
+  sha256: "205ac71b87bea6f3fc19674316c281b476079f25eab09c47abb746550745c784"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.410&full=true
+  format: html
+  citation: RCW 28A.410.050
+  title: 'RCW 28A.410.050: Baccalaureate and master''s degree equivalency requirements for vocational instructors—Rules.'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 28A.410.050
+    section_end_before: 28A.410.060
+  why_relevant: The Professional Educator Standards Board adopts degree equivalency standards for vocational instructors;
+    the rules under it are WAC chapter 181-77.
+- id: wa-rcw-28b-50-252
+  sha256: "bd29bced293b0c49f7c3533df32169a971abd896641a618ec9dd8fc9b81b4f3c"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true
+  format: html
+  citation: RCW 28B.50.252
+  title: 'RCW 28B.50.252: Districts offering vocational educational programs—Local advisory committees—Advice on current job
+    needs.'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 28B.50.252
+    section_end_before: 28B.50.254
+  why_relevant: The college-chapter copy of the vocational program advisory committee requirement (same text as RCW 28A.150.500),
+    which SBCTC Policy 4.40.20 and its Professional-Technical College Advisory Committee Procedures cite.
+- id: wa-rcw-28b-50-531
+  sha256: "bd29bced293b0c49f7c3533df32169a971abd896641a618ec9dd8fc9b81b4f3c"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true
+  format: html
+  citation: RCW 28B.50.531 to 28B.50.533
+  title: 'RCW 28B.50.531 to 28B.50.533: Dual high school and college credit for secondary career and technical courses—Agreements.
+    (and 2 following sections)'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - credit-transfer
+  - programs-of-study
+  - credentials
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 28B.50.531
+    section_end_before: 28B.50.535
+  why_relevant: 'CTE-only dual credit and related college agreements (spec, Boundaries: CTE-only dual credit rules are here,
+    general dual credit goes to corpus 4): 28B.50.531 (Dual high school and college credit for secondary career and technical
+    courses—Agreements); 28B.50.532 (Completion of industry certificate or credential—Agreements with skill centers); 28B.50.533
+    (Contracts with common school districts for occupational and academic programs for high school students—Enrollment opportunities—Interlocal
+    agreements).'
+- id: wa-rcw-28b-50-880
+  sha256: bd29bced293b0c49f7c3533df32169a971abd896641a618ec9dd8fc9b81b4f3c
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true
+  format: html
+  citation: RCW 28B.50.880 to 28B.50.895
+  title: 'RCW 28B.50.880 to 28B.50.895: Apprentices—Recommendations of the state board for community and technical colleges.
+    (and 3 following sections)'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  - work-based-learning
+  - credit-transfer
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 28B.50.880
+    section_end_before: 28B.50.902
+  why_relevant: 'The college-side rules on apprentices'' related and supplemental instruction, which the spec keeps in although
+    apprenticeship law and registration are out (spec, Out): 28B.50.880 (Apprentices—Recommendations of the state board for
+    community and technical colleges: SBCTC recommends to the apprenticeship council on related and supplemental instruction);
+    28B.50.890 (Apprentices—Associate degree pathway: colleges that provide the instruction build a degree pathway that credits
+    it); 28B.50.891 (Apprenticeship programs or certificate programs—Transferable course credits: paraeducator programs at
+    colleges); 28B.50.895 (Apprentice education waivers: colleges may deduct tuition owed from training contracts for courses
+    that satisfy related or supplemental educational requirements). Only 28B.50.880 and .890 print the term "related and supplemental
+    instruction", added to cte_terms with this entry; .891 and .895 are the college-side credit and related-instruction rules
+    of the same group.'
+- id: wa-rcw-28b-50-945
+  sha256: "bd29bced293b0c49f7c3533df32169a971abd896641a618ec9dd8fc9b81b4f3c"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true
+  format: html
+  citation: RCW 28B.50.945 to 28B.50.947
+  title: 'RCW 28B.50.945 to 28B.50.947: Career and technical education dual credit pilot program. (Expires July 1, 2030.);
+    Career and technical education dual credit pilot program—Reports. (Expires July 1, 2030.)'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - credit-transfer
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 28B.50.945
+    section_end_before: 28B.50.980
+  why_relevant: 'The college board''s CTE dual credit pilot program and its reports: 28B.50.945 (Career and technical education
+    dual credit pilot program. (Expires July 1, 2030.)); 28B.50.947 (Career and technical education dual credit pilot program—Reports.
+    (Expires July 1, 2030.)). Both sections carry an "(Expires July 1, 2030.)" caption.'
+- id: wa-rcw-28c-18-020
+  sha256: "6c0746d69249740dcdf0c4014cd91b547617d9a926db19afaaf0cdac11d1145b"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28C.18&full=true
+  format: html
+  citation: RCW 28C.18.020 to 28C.18.060
+  title: 'RCW 28C.18.020 to 28C.18.060: Workforce training and education coordinating board. (and 4 following sections)'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  slice:
+    section_start: 28C.18.020
+    section_end_before: 28C.18.068
+  why_relevant: 'Creates the Workforce Training and Education Coordinating Board as "the successor agency to the state board
+    for vocational education" (28C.18.020), designates it "the state board of vocational education as provided for in P.L.
+    98-524, as amended" (28C.18.050; P.L. 98-524 is the 1984 federal vocational education act) and lists its duties (28C.18.060,
+    which names the Perkins career and technical education act): 28C.18.020 (Workforce training and education coordinating
+    board); 28C.18.030 (Purpose of the board); 28C.18.040 (Director''s duties); 28C.18.050 (Board designation and functions
+    for federal purposes—Monitoring state plans for consistency); 28C.18.060 (Board''s duties). The Board is the Perkins V
+    eligible agency in the state plan. The rest of chapter 28C.18 (workforce planning and evaluation, industry skill panels,
+    opportunity internships, clean energy and nursing workforce) is workforce policy and is left out (see left_out).'
+  currency_note: The section texts still cite the federal acts of their time (P.L. 98-524, the job training partnership act);
+    the page prints no later amendment of those references.
+- id: wa-rcw-28c-04-520
+  sha256: "6d4352562078e43d7890b8c0ba6e23692edc08bda4593c70f9e2e7617aad829e"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28C.04&full=true
+  format: html
+  citation: RCW 28C.04.520 to 28C.04.540
+  title: 'RCW 28C.04.520 to 28C.04.540: Washington award for vocational excellence—Intent. (and 4 following sections)'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  - credentials
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 28C.04.520
+    section_end_before: 28C.04.545
+  why_relevant: 'The Washington award for vocational excellence run by the Workforce Board (it names outstanding vocational
+    and technical students): 28C.04.520 (Washington award for vocational excellence—Intent); 28C.04.525 (Washington award for
+    vocational excellence—Establishment—Purposes); 28C.04.530 (Washington award for vocational excellence—Board''s duties);
+    28C.04.535 (Washington award for vocational excellence—Granted annually—Notice—Presentation); 28C.04.540 (Washington award
+    for vocational excellence—Contributions). The slice ends before 28C.04.545 (Fee waivers—Grants): the fee waivers and the
+    student grants paid under the award (that section, RCW 28B.76.670, WAC chapter 250-85) are student aid and left out (see
+    left_out).'
+- id: wa-wac-392-600
+  sha256: "7f195fb482540c560e53a2fba5be72946d9e55a2ef89375f79bcbebb75906f79"
+  url: https://app.leg.wa.gov/WAC/default.aspx?cite=392-600&full=true
+  format: html
+  citation: WAC chapter 392-600
+  title: Chapter 392-600 WAC — Washington State Skill Center Rules
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: Office of Superintendent of Public Instruction; published by the Statute Law Committee (Office of the Code
+    Reviser)
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The whole chapter on skill centers (every rule is CTE law, 392-600-010 printing "regional career and technical
+    education partnership"): 392-600-010 (Definitions); 392-600-020 (Skill center interdistrict cooperative agreements); 392-600-030
+    (Administrative councils); 392-600-040 (Skill center facilities and capital funding); 392-600-050 (Enrollment); 392-600-060
+    (Enrollment apportionment); 392-600-070 (Single school district skill centers); 392-600-080 (Skill center feasibility
+    study procedures); 392-600-090 (Emerging skill centers); 392-600-100 (Branch campuses); 392-600-110 (Satellite programs);
+    392-600-120 (Dissolution of skill centers). Implements RCW chapter 28A.245.'
+- id: wa-wac-181-77
+  sha256: "acb328d5b2c31ed62ce781aca8d7de50a6369a4127f790aacbb0591cc3448af5"
+  url: https://app.leg.wa.gov/WAC/default.aspx?cite=181-77&full=true
+  format: html
+  citation: WAC chapter 181-77
+  title: Chapter 181-77 WAC — Standards for Career and Technical Education Certification
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: Washington Professional Educator Standards Board; published by the Statute Law Committee (Office of the Code
+    Reviser)
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The whole chapter, standards for career and technical education certification (every rule is CTE): 181-77-001
+    (Authority); 181-77-002 (Purpose); 181-77-003 (Definitions); 181-77-005 (Types of career and technical education certificates);
+    181-77-010 (Mathematics applied and science applied areas); 181-77-012 (Levels of career and technical education instructional
+    certificates); 181-77-014 (Requirements for limited certification); 181-77-015 (Certificate validity and renewal); 181-77-020
+    (Certificate required); 181-77-025 (Personnel assignment); 181-77-031 (Requirements for candidates seeking career and
+    technical education certification who have completed approved teacher preparation programs in a career and technical education
+    endorsement area); 181-77-041 (Requirements for candidates seeking career and technical education certification on the
+    basis of business and industry work experience); 181-77-050 (Requirements for candidates seeking certification in the
+    area of American sign language (ASL) interpreter); 181-77-068 (Requirements for coordinator of worksite learning initial
+    or continuing certificates); 181-77-071 (Initial certification of career and technical education administrative personnel);
+    181-77-081 (Requirements for certification of career guidance specialist); 181-77-110 (Career and technical education
+    instructor certification reciprocity with community and technical colleges); 181-77-120 (Out-of-state candidates); 181-77-122
+    (Appeal procedures). Implements RCW 28A.410.050; 181-77-110 covers reciprocity with community and technical college certificates.'
+- id: wa-wac-181-77a
+  sha256: "2b472268a4ba5bfc6e8b7e7babc5f9a6f6e6026e077d4cdbbddaba6dd1f568e3"
+  url: https://app.leg.wa.gov/WAC/default.aspx?cite=181-77A&full=true
+  format: html
+  citation: WAC chapter 181-77A
+  title: Chapter 181-77A WAC — Approval Standards for Career and Technical Education Teacher Preparation Programs Based on
+    Business and Industry Work Experience
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: Washington Professional Educator Standards Board; published by the Statute Law Committee (Office of the Code
+    Reviser)
+  tags:
+  - educators
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The whole chapter, approval standards for career and technical education teacher preparation programs based
+    on business and industry work experience (every rule is CTE): 181-77A-003 (Authority); 181-77A-004 (Overview); 181-77A-006
+    (Purpose); 181-77A-025 (Program approval); 181-77A-029 (Procedures for approval and review of a career and technical education
+    teacher preparation program for candidates applying under WAC  181-77-041); 181-77A-165 (General standards for all career
+    and technical education teacher certification based on business and industry work experience); 181-77A-175 (Work experience
+    program standards); 181-77A-180 (Career and technical education teacher preparation specialty standards).'
+- id: wa-wac-131-16-091
+  sha256: "7e35c52cbad30ba0c5599efb766c1847c9b434713d890424ad902ef71790384c"
+  url: https://app.leg.wa.gov/WAC/default.aspx?cite=131-16&full=true
+  format: html
+  citation: WAC 131-16-091 to 131-16-095
+  title: 'WAC 131-16-091 to 131-16-095: Additional qualifications in areas of specialization. (and 4 following sections)'
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: State Board for Community and Technical Colleges; published by the Statute Law Committee (Office of the Code
+    Reviser)
+  tags:
+  - educators
+  - credentials
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 131-16-091
+    section_end_before: 131-16-400
+  why_relevant: 'SBCTC rules on professional-technical faculty qualifications and certification at the colleges: 131-16-091
+    (Additional qualifications in areas of specialization); 131-16-092 (Maintaining and improving certification competencies
+    for professional-technical administrators and instructors); 131-16-093 (Types of professional-technical education certificates);
+    131-16-094 (Certification process for professional-technical instructors); 131-16-095 (Defining reciprocity). SBCTC Policy
+    2.20.30 and 4.40 cite them. Chapter 131-16 otherwise covers faculty and staff personnel generally.'
+- id: wa-wac-180-18-100
+  sha256: "7fcca9f2b1938c8946f21bd83354bae1f7b12b1753b5b6d2520e7bcc747c0a9b"
+  url: https://app.leg.wa.gov/WAC/default.aspx?cite=180-18&full=true
+  format: html
+  citation: WAC 180-18-100
+  title: 'WAC 180-18-100: District waiver from requirement for student access to career and technical education course equivalencies.'
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: State Board of Education; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 180-18-100
+    section_end_before: Legislative questions or comments
+  why_relevant: The State Board of Education rule on a small district's waiver from the requirement of student access to a
+    statewide CTE course equivalency (RCW 28A.230.010(2)).
+  currency_note: 180-18-100 is the last section on the chapter page, so the slice ends at the text the page prints after the
+    chapter ("Legislative questions or comments"). RCW 28A.230.010(2), the requirement it waives, opens "Until September 1,
+    2021" on the page read (see wa-rcw-28a-230-010).
+- id: wa-wac-392-121-138
+  sha256: "e80ddd2bc478f5b9f92235c48e8e256bb9f7110282106836ef47b51d113137d0"
+  url: https://app.leg.wa.gov/WAC/default.aspx?cite=392-121&full=true
+  format: html
+  citation: WAC 392-121-138
+  title: 'WAC 392-121-138: Full-time equivalent enrollment of vocational education students.'
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: Office of Superintendent of Public Instruction; published by the Statute Law Committee (Office of the Code
+    Reviser)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 392-121-138
+    section_end_before: 392-121-139
+  why_relevant: How full-time equivalent enrollment of vocational education students in vocational and skills center programs
+    is counted for enhanced funding.
+- id: wa-wac-392-121-187
+  sha256: "e80ddd2bc478f5b9f92235c48e8e256bb9f7110282106836ef47b51d113137d0"
+  url: https://app.leg.wa.gov/WAC/default.aspx?cite=392-121&full=true
+  format: html
+  citation: WAC 392-121-187
+  title: 'WAC 392-121-187: Technical college direct-funded enrollment.'
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: Office of Superintendent of Public Instruction; published by the Statute Law Committee (Office of the Code
+    Reviser)
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 392-121-187
+    section_end_before: 392-121-188
+  why_relevant: Technical college direct-funded enrollment of high school students under an interlocal agreement (RCW 28B.50.533),
+    the funding rule for that CTE option.
+- id: wa-wac-392-121-465
+  sha256: "e80ddd2bc478f5b9f92235c48e8e256bb9f7110282106836ef47b51d113137d0"
+  url: https://app.leg.wa.gov/WAC/default.aspx?cite=392-121&full=true
+  format: html
+  citation: WAC 392-121-465
+  title: 'WAC 392-121-465: Formula for and distribution of state moneys for the state incentive grants for increased enrollment
+    in vocational skills centers program.'
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: Office of Superintendent of Public Instruction; published by the Statute Law Committee (Office of the Code
+    Reviser)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 392-121-465
+    section_end_before: 392-121-500
+  why_relevant: State incentive grants to districts that increase enrollment in vocational skills center programs.
+- id: wa-wac-392-121-570
+  sha256: "e80ddd2bc478f5b9f92235c48e8e256bb9f7110282106836ef47b51d113137d0"
+  url: https://app.leg.wa.gov/WAC/default.aspx?cite=392-121&full=true
+  format: html
+  citation: WAC 392-121-570 to 392-121-578
+  title: 'WAC 392-121-570 to 392-121-578: Vocational indirect cost limit—Applicable code provisions—Purpose—Effective date.
+    (and 5 following sections)'
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: Office of Superintendent of Public Instruction; published by the Statute Law Committee (Office of the Code
+    Reviser)
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  slice:
+    section_start: 392-121-570
+    section_end_before: Legislative questions or comments
+  why_relevant: 'The five percent limit on indirect charges to state-funded vocational-secondary programs: 392-121-570 (Vocational
+    indirect cost limit—Applicable code provisions—Purpose—Effective date); 392-121-571 (Vocational indirect cost limit—Definitions);
+    392-121-573 (Vocational indirect cost limit—Calculation of minimum program 31 expenditures); 392-121-574 (Vocational indirect
+    cost limit—Preliminary notice to school districts and charter schools below the minimum expenditure level); 392-121-576
+    (Vocational indirect cost limit—School district requests for review and adjustment); 392-121-578 (Vocational indirect
+    cost limit—Recovery of state allocations).'
+  currency_note: 392-121-578 is the last section on the chapter page, so the slice ends at the text the page prints after
+    the chapter ("Legislative questions or comments"), not at a following section.
+- id: wa-eo-99-02
+  sha256: "0d78a0380dcf60b393181fe7b5bc198685cdc2a27d8bde514348dc2ef3a8afaf"
+  url: https://governor.wa.gov/sites/default/files/exe_order/eo_99-02.pdf
+  format: pdf
+  citation: Washington Executive Order 99-02
+  title: 'Executive Order 99-02: Workforce Development'
+  identity_text: EXECUTIVE ORDER 99-02 WORKFORCE DEVELOPMENT
+  doc_type: executive_order
+  jurisdiction: washington
+  issuing_body: Office of the Governor of Washington
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The only Active executive order found that names career and technical education governance. Most of it is workforce
+    development (the Workforce Board as the Workforce Investment Board, the state unified plan, local workforce development
+    councils), which is out of the corpus, but paragraph 10 designates the Workforce Training and Education Coordinating Board
+    "as the state board of vocational education as provided for in P.L. 105-332" and gives the Superintendent of Public Instruction
+    "operating responsibility for secondary education" and the State Board for Community and Technical Colleges "operating responsibility
+    for postsecondary vocational and technical education". Held whole: an order is one instrument. Its federal references are
+    to P.L. 105-220 (the Workforce Investment Act of 1998) and P.L. 105-332, not to Perkins V.'
+  currency_note: Read from the PDF fetched through the Fetcher on 2026-11-19. The Governor's order list prints "99-02 | 02/01/1999
+    | Workforce Development | Active | Gary Locke"; the order itself prints that it was signed "17th day of September A.D.,
+    Nineteen hundred and ninety-nine" and takes effect immediately, so no effective date is recorded.
+- id: wa-sbctc-policy-2-20-30
+  sha256: "789cd21ec3c16a3024e42d148b78834c986cebdfba14406c6663c16e4d368818"
+  url: https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/chapter-2.aspx
+  format: html
+  citation: SBCTC Policy Manual 2.20.30 to 2.20.35
+  title: 'SBCTC Policy Manual: 2.20.30 Certification of professional-technical personnel; 2.20.35 Professional-technical or
+    vocational teaching certification reciprocity'
+  doc_type: policy
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges
+  tags:
+  - educators
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 2.20.30 Certification of professional-technical personnel
+    section_end_before: 2.30 Board Classification and Compensation of Employees
+  why_relevant: 'The State Board''s policy that colleges certify professional-technical personnel to its standards (citing WAC
+    131-16-092 to -094) and recognise certificates by reciprocity (WAC 131-16-095). The policy history table that ends the slice
+    is the page''s table for all of section 2.20: its two "Passage of E2SSB 5194" rows (07/25/2021, "Faculty diversity program"
+    and "Faculty counselors minimum standards") concern other policies of 2.20, and only the two SBCTC Resolution 04-03-04 rows
+    (03/10/2005) are the rows for 2.20.30 and 2.20.35.'
+- id: wa-sbctc-policy-4-20-10
+  sha256: "1f5e8f6d86253de6bc56783a8025a48e5a5f4a26718d148142f0b53a95b8b7b2"
+  url: https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/chapter-4.aspx
+  format: html
+  citation: SBCTC Policy Manual 4.20.10 to 4.20.15
+  title: 'SBCTC Policy Manual: 4.20.10 Professional-technical certificates and degrees; 4.20.15 Professional-technical transfer
+    degrees'
+  doc_type: policy
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 4.20.10 Professional-technical certificates and degrees
+    section_end_before: 4.20.20 Direct transfer agreement degrees
+  why_relevant: Makes the SBCTC's "Professional-Technical Program Approval Process" the binding route for professional-technical
+    degrees and certificates, and sets what a college must submit for a professional-technical transfer degree. The approval
+    guidelines are the PAR Guidelines (seeded).
+- id: wa-sbctc-policy-4-40
+  sha256: "1f5e8f6d86253de6bc56783a8025a48e5a5f4a26718d148142f0b53a95b8b7b2"
+  url: https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/chapter-4.aspx
+  format: html
+  citation: SBCTC Policy Manual 4.40 to 4.40.30
+  title: 'SBCTC Policy Manual: 4.40 Professional-Technical Programs (4.40.10 Centers of Excellence; 4.40.20 Advisory Committees
+    for Professional-Technical programs; 4.40.30 Apprenticeship Programs)'
+  doc_type: policy
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges
+  tags:
+  - program-approval
+  - governance
+  - educators
+  - work-based-learning
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 4.40 Professional-Technical Programs
+    section_end_before: 4.50 Basic Education for Adults
+  why_relevant: Requires SBCTC approval of all professional-technical degree and certificate programs before implementation
+    (RCW 28B.50.090(7)(c)), and makes binding the Centers of Excellence, College Advisory Committee and Work Based Learning
+    Programs documents (seeded). 4.40.30 on apprenticeship programs (college-side) comes with the section.
+- id: wa-sbctc-policy-4-60-30
+  sha256: "1f5e8f6d86253de6bc56783a8025a48e5a5f4a26718d148142f0b53a95b8b7b2"
+  url: https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/chapter-4.aspx
+  format: html
+  citation: SBCTC Policy Manual 4.60.30
+  title: 'SBCTC Policy Manual: 4.60.30 Career and Technical Education Dual Credit'
+  doc_type: policy
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges
+  tags:
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 4.60.30 Career and Technical Education Dual Credit
+    section_end_before: 4.60.40 College in the High School
+  why_relevant: The system policy on CTE Dual Credit (formerly Tech Prep), citing RCW 28B.50.531 and the Guidelines for Statewide
+    Articulation Using the Direct Transcription Method (seeded). General dual credit (Running Start, College in the High School)
+    goes to corpus 4.
+- id: wa-sbctc-par-guidelines
+  sha256: "414eb27184c7ea498a1d0c9ceb26d527ecbf51fec7dc26352963fd50610ca9a0"
+  url: https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/professional-technical/par-guidelines-2026.pdf
+  format: pdf
+  citation: SBCTC Workforce Department, PAR Guidelines (effective February 2012, last revision September 2026)
+  title: PAR Guidelines (Program Approval Guidelines)
+  identity_text: PAR GUIDELINES
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Workforce Department
+  tags:
+  - program-approval
+  - credentials
+  - governance
+  - work-based-learning
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The guidelines and procedures for approving professional-technical programs, which SBCTC Policy 4.20.10 and
+    4.40 make the required route: distribution of responsibilities, credential approval criteria (certificates C00 to C90,
+    applied associate transfer degrees), apprenticeship, IEP and nursing program types, the certificate registration procedure
+    and the Program Approval Request procedure, with the objection process. Held in full (spec, Corpus rules: procedures are
+    mirrored in full); its apprenticeship parts come with it.'
+  currency_note: Each page footer prints "Effective February 2012 Last revision September 2026"; the PDF was modified 2026-09-24.
+    The SBCTC page lists it as "Professional-Technical PAR Guidelines".
+- id: wa-sbctc-centers-of-excellence-procedures
+  sha256: "3bd39d388de7e32deeb69823c4bb0560f0722618846decebcc6d89254f7e41b0"
+  url: https://www.sbctc.edu/resources/documents/colleges-staff/policies-rules/policy-manual/centers-of-excellence-procedures.pdf
+  format: pdf
+  citation: 'SBCTC Policy Manual resource: Centers of Excellence procedures'
+  title: Centers of Excellence
+  identity_text: CENTERS OF EXCELLENCE Personnel Director compensation
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges
+  tags:
+  - governance
+  - funding
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The procedures SBCTC Policy 4.40.10 points to for the Centers of Excellence (personnel, travel, contracting,
+    reporting relationships and host college support) that link industry and the college system for professional-technical programs.
+    4 pages. The procedures print no term of cte_terms (they cover host-college personnel, travel, contracting and support);
+    they are held because SBCTC Policy 4.40, which is titled "Professional-Technical Programs", names them and makes them binding
+    (4.40.10). The statute behind the centers, RCW 28B.50.902, prints no term either and is left out (see left_out). The owner
+    may move this document to left_out.
+  currency_note: PDF created 2022-03-24 (document properties).
+- id: wa-sbctc-advisory-committee-procedures
+  sha256: "59260cc2b0e79d26eaefe12600ad23ca136f35ab3024a554e10d6fcd33afe2a9"
+  url: https://www.sbctc.edu/resources/documents/colleges-staff/policies-rules/policy-manual/college-advisory-committee-procedures.pdf
+  format: pdf
+  citation: 'SBCTC Policy Manual resource: Professional-Technical College Advisory Committee Procedures'
+  title: Professional-Technical College Advisory Committee Procedures
+  identity_text: PROFESSIONAL-TECHNICAL COLLEGE ADVISORY COMMITTEE PROCEDURES
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges
+  tags:
+  - governance
+  - program-approval
+  - accountability
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The procedures SBCTC Policy 4.40.20 requires colleges to follow for the industry advisory committee of each
+    program, implementing RCW 28B.50.252: committee structure and management, membership, training, suggested duties (curriculum,
+    facilities and equipment budget, instructional delivery, student employment), program approval and the realistic enterprise.'
+  currency_note: The file linked from the Policy Manual (modified 2025-02-13, last printed date 10/18/2024). The SBCTC professional-technical
+    page also links a Word file named advisory-procedures-2024.docx; it is left out as the other copy of the same procedures.
+- id: wa-sbctc-wbl-programs
+  sha256: "0d50297ce2b154a3200e7ff94656d4eb7e42518af10c9ccda6653a9ebb518b3c"
+  url: https://www.sbctc.edu/resources/documents/colleges-staff/policies-rules/policy-manual/work-based-learning-programs.pdf
+  format: pdf
+  citation: 'SBCTC Policy Manual resource: Work Based Learning Programs'
+  title: Work Based Learning Programs
+  identity_text: WORK BASED LEARNING PROGRAMS The State Board encourages the use of instructional modes
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges
+  tags:
+  - work-based-learning
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The guidelines named in SBCTC Policy 4.40 for cooperative education, clinical experience and internships (apprenticeship
+    excluded, covered by the State Apprenticeship and Training Council standards): definitions (work-based learning agreement,
+    instructor coordinator, work site supervisor) and the conditions of the agreements, such as wages and industrial insurance.
+    The guidelines print no term of cte_terms (they cover cooperative education, clinical experience and internships at any
+    college); they are held because SBCTC Policy 4.40, which is titled "Professional-Technical Programs", names them and makes
+    them binding. RCW 28A.300.196 (work-based learning generally) is left out as general law (see left_out). The owner may move
+    this document to left_out.'
+  currency_note: PDF created 2021-07-22 (document properties).
+- id: wa-sbctc-direct-transcription-guidelines
+  sha256: "de2218c3d5809bd1b6121279790205c02e50d80235f51811a6983f4e9e4a919c"
+  url: https://www.sbctc.edu/resources/documents/colleges-staff/policies-rules/policy-manual/guidelines-for-articulation-using-the-direct-transcription-method.pdf
+  format: pdf
+  citation: 'SBCTC Policy Manual resource: Guidelines for Articulation Using the Direct Transcription Method'
+  title: Guidelines for Articulation Using the Direct Transcription Method
+  identity_text: GUIDELINES FOR ARTICULATION USING THE DIRECT TRANSCRIPTION METHOD
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges
+  tags:
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The statewide articulation method SBCTC Policy 4.60.30 names for CTE Dual Credit (competency-based articulation
+    between high schools and professional-technical programs under RCW 28B.50.530). The preamble also mentions Running Start
+    and College in the High School, which the policy does not govern; the guidelines are held whole.
+  currency_note: PDF created 2021-07-22 (document properties).
+- id: wa-sbctc-perkins-grant-guidelines
+  sha256: "ca7c6b059960d21f5213cf1c7133263c93d978b40bcc58a236085fc127427e01"
+  url: https://www.sbctc.edu/resources/documents/colleges-staff/grants/perkins/perkins-plan/fy27-perkins-plan-grant-guidelines.pdf
+  format: pdf
+  citation: SBCTC Workforce Education Development, Perkins Plan 2026-27 Grant Guidelines
+  title: Perkins Plan 2026-27 Grant Guidelines
+  identity_text: PERKINS PLAN 2026-27 GRANT GUIDELINES
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges, Workforce Education Development
+  tags:
+  - funding
+  - accountability
+  - program-approval
+  - special-populations
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The conditions and procedures for the postsecondary Perkins V grants SBCTC awards to colleges under the state
+    plan: deadlines, who may apply, funding, how a provider applies, review, accountability, terms and special conditions,
+    budget and invoicing guidance, and the grant terms (allowable and unallowable costs, programs of study, size, scope and
+    quality). A new edition replaces it each year; the 2025-26 edition the page also links is superseded.'
+  currency_note: PDF modified 2026-01-28. SBCTC's Perkins page (https://www.sbctc.edu/colleges-staff/grants/perkins-grant.aspx)
+    lists the 2026-2027 and 2025-26 guidelines.
+- id: wa-ospi-cte-approval
+  sha256: "9e14d60ee959c1679dcc4f8392c7fed67d004e84ff1286ef8f92d4e34c3353df"
+  url: https://ospi.k12.wa.us/student-success/career-technical-education-cte/cte-course-and-program-approval
+  format: html
+  citation: OSPI, CTE Course and Program Approval
+  title: CTE Course and Program Approval
+  identity_text: CTE Course and Program Approval
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Office of Superintendent of Public Instruction
+  tags:
+  - program-approval
+  - accountability
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: OSPI's published process for approving every CTE course and program under RCW 28A.700.010 (course applications
+    with curriculum frameworks, approval status as the condition for enhanced CTE funding, the yearly Verification Reports
+    and the 2026-27 change that no program-approval application will launch). The page is a state web page, held in full for
+    the approval process it prints.
+  currency_note: Read from the page fetched through the Fetcher on 2026-11-19. The page prints "OSPI will not launch the Educational
+    Data System (EDS) based application for program approval for 2026-27". The CTE Curriculum Framework file and the Preparatory
+    Course Criteria Form it links are Word templates (stubs).
+- id: wa-ospi-statewide-course-equivalencies
+  sha256: "df4d44e3d061b17ea31cc8e7067821e09d22cb6dc8034aa8224b021c9d2e09f1"
+  url: https://ospi.k12.wa.us/student-success/career-technical-education-cte/cte-resources-essentials/statewide-course-equivalencies
+  format: html
+  citation: OSPI, Statewide Course Equivalencies (CTE)
+  title: Statewide Course Equivalencies
+  identity_text: Statewide Course Equivalencies
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Office of Superintendent of Public Instruction
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-secondary
+  recheck: monthly
+  why_relevant: The list of OSPI-approved CTE course frameworks and the academic credit each is equivalent to (CIP code, course,
+    equivalency, program area), the list RCW 28A.700.070(3) has the superintendent approve and districts use under RCW 28A.230.097.
+    A designation list made binding by statute.
+  currency_note: Read from the page fetched through the Fetcher on 2026-11-19; the list is an HTML table.
+- id: wa-ospi-cte-curriculum-framework
+  url: https://ospi.k12.wa.us/sites/default/files/2023-10/cte_curriculum_framework.docx
+  format: docx
+  citation: 'OSPI, Course Approvals: CTE Curriculum Framework (template)'
+  title: 'Course Approvals: CTE Curriculum Framework'
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Office of Superintendent of Public Instruction
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A blank template (the form a district fills in for each CTE course application), linked from OSPI's CTE Course
+    and Program Approval page; forms and blank templates are stubs (spec, Out).
+  why_relevant: The framework template that CTE course applications (the approval process in wa-ospi-cte-approval) are written
+    on.
+- id: wa-ospi-preparatory-course-criteria-form
+  url: https://ospi.k12.wa.us/sites/default/files/2023-08/preparatory-course-criteria-form_0.docx
+  format: docx
+  citation: OSPI, Preparatory Course Criteria Form
+  title: Preparatory Course Criteria Form
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Office of Superintendent of Public Instruction
+  tags:
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A form, linked as "Preparatory Course Criteria Form" from OSPI's CTE Course and Program Approval page; forms
+    are stubs (spec, Out).
+  why_relevant: The form a district uses to show that a preparatory CTE course meets the criteria of RCW 28A.700.030.
+- id: watch-wa-rcw-title-28a
+  url: https://app.leg.wa.gov/RCW/default.aspx?Cite=28A
+  format: html
+  citation: RCW Title 28A
+  title: 'Title 28A RCW: Common School Provisions (chapter index)'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The chapter list of Title 28A, read row by row for this seed list: chapters 28A.700 and 28A.245 are seeded
+    whole, sections of 28A.150, 28A.230, 28A.300 and 28A.410 are seeded, and the other rows are in left_out. A new CTE chapter
+    would show here.'
+- id: watch-wa-rcw-title-28b
+  url: https://app.leg.wa.gov/RCW/default.aspx?Cite=28B
+  format: html
+  citation: RCW Title 28B
+  title: 'Title 28B RCW: Higher Education (chapter index)'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The chapter list of Title 28B (community and technical colleges are chapter 28B.50): sections of 28B.50 are
+    seeded, the other rows are in left_out.'
+- id: watch-wa-rcw-title-28c
+  url: https://app.leg.wa.gov/RCW/default.aspx?Cite=28C
+  format: html
+  citation: RCW Title 28C
+  title: 'Title 28C RCW: Vocational Education (chapter index)'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The chapter list of Title 28C, whose four rows are 28C.04 (Vocational education), 28C.10 (Private vocational
+    schools), 28C.18 (Workforce training and education) and 28C.30 (Career connected learning): sections of 28C.04 and 28C.18
+    are seeded, the other rows are in left_out.'
+- id: watch-wa-wac-title-392
+  url: https://app.leg.wa.gov/WAC/default.aspx?Cite=392
+  format: html
+  citation: WAC Title 392
+  title: 'Title 392 WAC: Education, Superintendent of Public Instruction (chapter index)'
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The chapter list of OSPI''s rules: chapter 392-600 (skill centers) is seeded whole and sections of 392-121
+    are seeded; the other rows are in left_out.'
+- id: watch-wa-wac-title-180
+  url: https://app.leg.wa.gov/WAC/default.aspx?Cite=180
+  format: html
+  citation: WAC Title 180
+  title: 'Title 180 WAC: Education, State Board of (chapter index)'
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The chapter list of the State Board of Education''s rules: WAC 180-18-100 is seeded; the other rows are in
+    left_out.'
+- id: watch-wa-wac-title-181
+  url: https://app.leg.wa.gov/WAC/default.aspx?Cite=181
+  format: html
+  citation: WAC Title 181
+  title: 'Title 181 WAC: Professional Educator Standards Board (chapter index)'
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The chapter list of the Professional Educator Standards Board''s rules: chapters 181-77 and 181-77A (CTE
+    certification) are seeded whole; the other rows are in left_out.'
+- id: watch-wa-wac-title-131
+  url: https://app.leg.wa.gov/WAC/default.aspx?Cite=131
+  format: html
+  citation: WAC Title 131
+  title: 'Title 131 WAC: Community and Technical College System, State Board (chapter index)'
+  doc_type: rule
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The chapter list of SBCTC''s rules: sections of 131-16 are seeded; the other rows are in left_out.'
+- id: watch-wa-wtb-perkins
+  url: https://wtb.wa.gov/about-us/carl-perkins-cte/
+  format: html
+  citation: 'Workforce Board: Carl Perkins & CTE'
+  title: Carl Perkins & CTE | Washington Workforce Training & Education Coordinating Board
+  doc_type: perkins_plan
+  jurisdiction: washington
+  issuing_body: Washington Workforce Training and Education Coordinating Board
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The eligible agency''s Perkins page: links the 2026 and 2025 Perkins State Plans and the Consolidated Annual
+    Reports. A new plan file or a new plan year shows here.'
+- id: watch-wa-dol-wa-plan
+  url: https://wioaplans.dol.gov/node/585436
+  format: html
+  citation: 'DOL WIOA State Plan Portal: Washington PYs 2026-2027 (Mod)'
+  title: Washington PYs 2026-2027 (Mod) | WIOA State Plan Portal
+  doc_type: perkins_plan
+  jurisdiction: washington
+  issuing_body: Washington Workforce Training and Education Coordinating Board; published on the U.S. Department of Labor
+    WIOA State Plan Portal
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The combined plan''s node: lists its partner programs and the child nodes for the Perkins blocks (seeded);
+    a new plan year or modification shows here.'
+- id: watch-wa-sbctc-policy-manual
+  url: https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/default.aspx
+  format: html
+  citation: SBCTC Policy Manual table of contents
+  title: SBCTC Policy Manual Table of Contents
+  doc_type: policy
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: Index to the Policy Manual chapters (policies 2.20.30, 4.20.10, 4.40 and 4.60.30 are seeded as slices of chapters
+    2 and 4; other chapters were read and are in left_out).
+- id: watch-wa-sbctc-professional-technical
+  url: https://www.sbctc.edu/colleges-staff/programs-services/professional-technical/default.aspx
+  format: html
+  citation: 'SBCTC: Professional-Technical Programs'
+  title: Professional-Technical Programs | SBCTC
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges
+  tags:
+  - program-approval
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The page of the professional-technical program approval process: PAR Guidelines (seeded), advisory committee
+    materials and the task force papers (left out).'
+- id: watch-wa-sbctc-cte-dual-credit
+  url: https://www.sbctc.edu/colleges-staff/programs-services/cte-dual-credit/default.aspx
+  format: html
+  citation: 'SBCTC: Career and Technical Education (CTE) Dual Credit'
+  title: Career and Technical Education (CTE) Dual Credit | SBCTC
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges
+  tags:
+  - credit-transfer
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The CTE Dual Credit page: consortium agreements, articulation forms, the WA CTE Dual Credit Guidebook (left
+    out) and training materials.'
+- id: watch-wa-sbctc-career-launch
+  url: https://www.sbctc.edu/career-launch/career-launch-endorsement-review.aspx
+  format: html
+  citation: 'SBCTC: Career Launch Endorsement Review (CLER)'
+  title: Career Launch Endorsement Review (CLER) | SBCTC
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges
+  tags:
+  - work-based-learning
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The page of the Career Launch endorsement review that SBCTC Policy 4.70 describes: overview, the tracking
+    list of endorsed programs and the program applications (left out).'
+- id: watch-wa-sbctc-perkins-grant
+  url: https://www.sbctc.edu/colleges-staff/grants/perkins-grant.aspx
+  format: html
+  citation: 'SBCTC: Perkins Plan (grants)'
+  title: Perkins Plan | SBCTC
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Washington State Board for Community and Technical Colleges
+  tags:
+  - funding
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'SBCTC''s postsecondary Perkins grant page: the yearly Grant Guidelines (the 2026-27 edition is seeded), the
+    performance level files and training material (left out).'
+- id: watch-wa-ospi-cte
+  url: https://ospi.k12.wa.us/student-success/career-technical-education-cte
+  format: html
+  citation: 'OSPI: Career & Technical Education (CTE)'
+  title: Career & Technical Education (CTE) | OSPI
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Office of Superintendent of Public Instruction
+  tags:
+  - program-approval
+  recheck: monthly
+  watch_only: true
+  why_relevant: The CTE section's index (approval, Perkins, programs of study, resources, skill centers); a new approval or
+    guidance page shows here.
+- id: watch-wa-ospi-skill-centers
+  url: https://ospi.k12.wa.us/student-success/career-technical-education-cte/cte-skills-centers
+  format: html
+  citation: 'OSPI: CTE Skills Centers'
+  title: CTE Skills Centers | OSPI
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Office of Superintendent of Public Instruction
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The list of the skill centers and the OSPI skill center rules copy, the new campus request form and summer
+    school guidance (left out).
+- id: watch-wa-ospi-perkins
+  url: https://ospi.k12.wa.us/student-success/career-technical-education-cte/carl-d-perkins-act
+  format: html
+  citation: 'OSPI: Carl D. Perkins Act'
+  title: Carl D. Perkins Act | OSPI
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Office of Superintendent of Public Instruction
+  tags:
+  - funding
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The secondary Perkins page: the application user guide, CLNA template, allowable costs and the state targets
+    file (left out).'
+- id: watch-wa-ospi-cip-codes
+  url: https://ospi.k12.wa.us/student-success/career-technical-education-cte/cte-resources-essentials/cip-codes
+  format: html
+  citation: 'OSPI: CTE CIP Codes'
+  title: CIP Codes | OSPI
+  doc_type: procedure
+  jurisdiction: washington
+  issuing_body: Office of Superintendent of Public Instruction
+  tags:
+  - programs-of-study
+  recheck: monthly
+  watch_only: true
+  why_relevant: The CTE CIP code and V-code lists (the charts are Excel files, left out).
+- id: watch-wa-governor-executive-orders
+  url: https://governor.wa.gov/office-governor/official-actions/executive-orders
+  format: html
+  citation: 'Governor of Washington: Executive Orders'
+  title: Executive Orders | Office of the Governor of Washington
+  doc_type: executive_order
+  jurisdiction: washington
+  issuing_body: Office of the Governor of Washington
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The Governor''s order list (filtered to the current governor by default; it has a Governor filter and a Status
+    column): the way a new CTE order would be found. EO 99-02 is the one order in force found that names CTE governance (seeded
+    as wa-eo-99-02); see left_out for the others read.'
+left_out:
+- text: 'Reconciliation of the nine official title lists read row by row (the Code Reviser''s chapter lists for RCW Titles
+    28A, 28B and 28C and WAC Titles 131, 180, 181, 250, 392 and 490, fetched through the Fetcher on 2026-11-19, and every
+    chapter of them fetched in full and searched for the CTE terms of _meta/domain.yml and the words "skill center" and "career
+    pathway"): every chapter row not seeded is below, either by name with the reason or in a list of chapters whose text prints
+    none of the terms. The title pages of 28A, 28B, 28C, 392, 180, 181 and 131 are watch entries; Titles 250 and 490 have
+    no document and no watch entry, their chapters being reconciled in the items below.'
+- text: 'RCW Title 28A, chapters whose text prints no CTE term (read in full): 28A.160, 28A.165, 28A.170, 28A.180, 28A.183,
+    28A.185, 28A.194, 28A.195, 28A.200, 28A.210, 28A.215, 28A.232, 28A.250, 28A.255, 28A.315, 28A.323, 28A.325, 28A.343, 28A.345,
+    28A.405, 28A.413, 28A.415, 28A.500, 28A.505, 28A.510, 28A.515, 28A.520, 28A.525, 28A.530, 28A.535, 28A.540, 28A.545, 28A.604,
+    28A.605, 28A.620, 28A.623, 28A.625, 28A.635, 28A.642, 28A.645, 28A.650, 28A.657, 28A.660, 28A.690, 28A.710, 28A.715, 28A.900.
+    Out by the inclusion test.'
+- text: 'RCW Title 28A, general K-12 finance and organization: RCW 28A.150.260 (allocation of state funding for the basic
+    education instructional program) prints CTE terms 12 times because it sets the CTE and skill center weights inside the
+    general formula; it is the formula for all of basic education, so the CTE section 28A.150.265 is seeded and this one is
+    left out, the place where the CTE weights live (research note 03, section 8). Also 28A.150.020, 28A.150.100, 28A.150.203,
+    28A.150.210, 28A.150.310 and 28A.150.350 (one passing mention each of "vocational" or "career and technical"), 28A.500
+    to 28A.545 (local effort, budgets, bonds; 28A.527 prints the skill centers in a general school construction bond issue
+    and its account, 28A.527.005 and .090: capital funding, not CTE law) and 28A.310.235 (educator recruitment that lists
+    a CTE careers in education course as one of several programs).'
+- text: 'RCW 28A.230.090 (high school graduation requirements), 28A.230.100, 28A.230.212 (high school and beyond plans), 28A.230.710
+    (graduation pathway options, one of which is a CTE sequence) and 28A.230.130 (program to help students meet minimum entrance
+    requirements at baccalaureate-granting institutions "or to pursue career or other opportunities"; its subsection (4) gives
+    career and technical education funding to a middle school that includes a career and technical education exploratory component,
+    one CTE-specific subsection in a section that is otherwise the entrance requirements program; sections are cut whole or
+    not at all, so it stays out, and the owner may seed it) : general K-12 graduation and course law that mentions CTE as
+    one option, out except as CTE-specific section slices (spec, Scope). RCW 28A.655 and 28A.600 (students; Running Start,
+    College in the High School and dual credit sections 28A.600.280 to 28A.600.287, 28A.600.310, 28A.600.370 and 28A.600.405,
+    guidance 28A.600.045, educational pathways 28A.600.160) and 28A.320.196 (academic acceleration incentive): dual credit
+    and guidance not specific to CTE (corpus 4).'
+- text: 'RCW 28A.300 sections that mention CTE and were not seeded: 28A.300.118 (college credit program information), 28A.300.196
+    (work-integrated learning advisory committee, "Expires June 30, 2027": work-based learning generally, CTE one policy area),
+    28A.300.468 (financial education standards), 28A.300.550 (innovation schools), 28A.300.560 (data on dual credit) and 28A.300.900
+    (registered preapprenticeship and youth apprenticeship recommendations: apprenticeship, in no corpus, though it names
+    CTE course equivalencies). RCW 28A.305.130, 28A.305.215 and 28A.305.905 (State Board of Education powers, learning standards,
+    transfer of duties): the Board''s general powers, which name CTE and the Perkins act among many subjects. RCW 28A.320.173,
+    .185 and .190, 28A.335.220, 28A.340.010, 28A.400.007 and 28A.640.020: one passing mention each in a general provision.'
+- text: 'RCW chapters 28A.330 (Provisions applicable to school districts) and 28B.137 (Religious reasonable accommodation),
+    rows of the official title lists that no other item names: each prints "vocational" once in a provision that is not about
+    CTE (28A.330.100(6) lists "vocational training" among the grades and departments a district may maintain, 28B.137.010(6)
+    names "a private vocational school as defined in RCW 28C.10.020" in a definition). Out by the inclusion test.'
+- text: 'RCW chapters 28A.175 (dropout prevention and Building Bridges grants, whose eligibility and definitions list CTE
+    programs and skill centers), 28A.188 (STEM, including the Lighthouse programs 28A.188.090), 28A.190 (residential and institutional
+    education, 28A.190.090 lists CTE among opportunities), 28A.155.220, 28A.193.050, 28A.205.010, 28A.220.020, 28A.225 (attendance),
+    28A.235.180 (farm to school), 28A.420 (the interstate teacher mobility compact, whose licensure sections 28A.420.010 and
+    .020 treat CTE licenses; general teacher licensure), 28A.630.145 and .155 (regional apprenticeship preparation pilot program,
+    apprenticeship), 28A.705 and 28A.707 (military children, homeless children: CTE named as a service the child must be able
+    to reach): the subject of each is not CTE.'
+- text: 'RCW Title 28B, chapters whose text prints none of the terms: 28B.07, 28B.14H, 28B.45, 28B.52, 28B.70, 28B.93, 28B.94,
+    28B.95, 28B.96, 28B.99, 28B.103, 28B.105, 28B.108, 28B.109, 28B.115, 28B.116, 28B.117, 28B.120, 28B.121, 28B.123, 28B.124,
+    28B.126, 28B.130, 28B.133, 28B.135, 28B.140, 28B.142, 28B.155, 28B.156, 28B.160, 28B.170, 28B.900. Out by the inclusion
+    test.'
+- text: 'RCW chapter 28B.50 sections not seeded that print CTE terms (and 28B.50.282 and .902, which print none): 28B.50.020
+    (the purposes of the community and technical college system, whose subsection (4) names related and supplemental instruction
+    for apprentices among its general purposes), 28B.50.030 (definitions, including "adult education" naming vocational education),
+    28B.50.090 (college board powers: the general grant of authority, from which SBCTC takes its approval authority, corpus
+    3), 28B.50.271 to .273 (opportunity grant program: tuition and support grants for students, corpus 5), 28B.50.278 and
+    .281 (opportunity center, curriculum funding from federal stimulus funds), 28B.50.305 to .307 (Seattle Vocational Institute,
+    one college''s mission, with adult basic skills), 28B.50.328, .484, .551, .874, .875, .877 and .913 (tuition waivers,
+    leave, 1991 transfers of vocational-technical institutes and similar transitional provisions, one passing mention of "vocational"
+    each), 28B.50.535 (college-issued high school diplomas), 28B.50.805 (programs that support STEM or CTE programs in K-12
+    through applied baccalaureate courses: applied baccalaureate authorization, corpus 3) and 28B.50.810 (applied baccalaureate
+    degree programs, corpus 3). 28B.50.282 (Evergreen jobs training account) prints none of the terms. 28B.50.902 (centers
+    of excellence: the college board designates centers of excellence for targeted industries and allocates funds to them)
+    prints none of the terms either; the Centers of Excellence procedures that SBCTC Policy 4.40.10 makes binding are held
+    (see their entry), the statute is left out as college workforce law. RCW 28B.50.140(12) and 28B.50.215, which the SBCTC
+    PAR Guidelines cite as authority for certificates and degrees, print none of the terms and are general college powers.'
+- text: 'RCW Title 28B, other chapters with CTE terms: 28B.102.140 (CTE conditional scholarship program), 28B.76.525, .526
+    and .670 (financial aid accounts and the Washington award for vocational excellence grants), 28B.15 (tuition and fee waivers),
+    28B.12, 28B.92, 28B.118, 28B.122 and 28B.145 (work study, financial aid, scholarships, including the Opportunity scholarship
+    program, whose text names professional-technical programs): student aid (corpus 5). 28B.10 (general college provisions:
+    28B.10.053 is a master list of credit for high school coursework, general dual credit, corpus 4), 28B.77 and 28B.85 (Student
+    Achievement Council, degree-granting institutions: academic approval, corpus 3), 28B.67.010 (customized employment training,
+    out), 28B.20, .30, .35 and .40 (universities), 28B.63, 28B.90 and 28B.110 to 28B.112: one passing mention each.'
+- text: 'Search for the CTE term "related and supplemental instruction", added to cte_terms with the entry for RCW 28B.50.880
+    to .895: every chapter of RCW Titles 28A, 28B and 28C and WAC Titles 131, 180, 181, 250, 392 and 490 was fetched in full
+    through the Fetcher on 2026-11-19 and searched for it (chapter 392-172A returned HTTP 500 again and was not read). It
+    occurs in RCW 28B.50.020 (the college system''s purposes, listed above), 28B.50.880 and .890 (seeded) and in RCW 28B.92.110
+    (an opportunity internship graduate who enters an apprenticeship program may use the Washington College Grant award for
+    the costs of related and supplemental instruction: student aid, corpus 5), and in no other RCW or WAC chapter of those
+    titles. RCW 28B.50.891 and .895, seeded with them as the college-side credit and related-instruction rules, print related
+    instruction in other words ("apprenticeship program", "related or supplemental educational requirements"). Apprenticeship
+    law and registration outside the colleges (RCW chapter 49.04, in no title read here) is out (spec, Out).'
+- text: 'RCW chapter 28C.04 sections other than 28C.04.520 to 28C.04.540: 28C.04.545 (Washington award for vocational excellence—Fee
+    waivers—Grants: the fee waivers for award recipients and the grant under RCW 28B.76.670 are student aid, corpus 5), 28C.04.550
+    (Washington award for vocational excellence—When effective: the award took effect with the 1984-85 academic year; it follows
+    the student aid section and is left out with it), 28C.04.390 (worker retraining funds for dislocated workers), 28C.04.400
+    to 28C.04.420 (job skills program: customized training for employers, out by the spec) and 28C.04.600 (AIDS information
+    at publicly operated vocational schools: a general health notice). RCW chapter 28C.10 and WAC chapters 490-105 and 490-800
+    (licensing of private vocational schools by the Workforce Board; 490-800 is a single readoption section): consumer protection
+    licensing of private career schools, not state-level CTE under Perkins V section 3(5) and not a provider bound by a CTE
+    instrument; the owner may add it. RCW chapter 28C.30 (career connected learning: its definitions of career launch and
+    career prepare programs include a state-approved CTE sequence, 28C.30.020, but the chapter is a cross-agency work-based
+    learning and grant program).'
+- text: 'RCW chapter 28C.18 sections other than 28C.18.020 to 28C.18.060: 28C.18.005 to .010 (findings and definitions), 28C.18.068
+    to .190 (the comprehensive workforce plan, evaluation, industry skill panels, opportunity internships, lifelong learning),
+    28C.18.210 to .216 (clean energy workforce) and 28C.18.220 (nursing): workforce development, in no corpus except where
+    it prints a CTE term in passing.'
+- text: 'WAC Title 392 (OSPI), chapters whose text prints none of the terms: 392-101, 392-105, 392-115, 392-117, 392-120,
+    392-123, 392-125, 392-126, 392-127, 392-129, 392-132, 392-136, 392-136A, 392-137, 392-138, 392-139, 392-140, 392-141,
+    392-142, 392-143, 392-144, 392-145, 392-151, 392-153, 392-157, 392-160, 392-162, 392-168, 392-170, 392-182, 392-183A,
+    392-184, 392-187, 392-191, 392-191A, 392-192, 392-194, 392-195, 392-198, 392-202, 392-204, 392-210, 392-300, 392-320,
+    392-335, 392-340, 392-341, 392-342, 392-344, 392-346, 392-347, 392-348, 392-349, 392-380, 392-401, 392-405, 392-415, 392-425,
+    392-500, 392-501, 392-503, 392-550, 392-800, 392-900, 392-902. Chapter 392-172A (provision of special education services)
+    returned HTTP 500 on the 2026-11-19 fetch and was not read; it is special education and out by subject.'
+- text: 'WAC chapter 392-121 sections other than the four seeded slices: 392-121-124 (FTE for worksite learning), 392-121-136
+    (limits on enrollment counts), 392-121-210 (definition of basic education certificated instructional employee), and the
+    rest of general apportionment. WAC 392-122-435, 392-124, 392-134, 392-135, 392-100-060 (general apportionment definitions,
+    one mention of "vocational"), 392-169 and WAC 131-46-100 (Running Start funding rates, which use "nonvocational and vocational"
+    rates: dual credit, corpus 4), 392-185, 392-190, 392-343 (school plant funding, skill centers among the spaces: capital),
+    392-345, 392-400, 392-502-030 (approval of online providers), 392-700 (dropout reengagement) and 392-725 (College in the
+    High School): general finance, facilities, discrimination, online learning, reengagement or dual credit rules that mention
+    CTE in passing. WAC 392-410-315 (credit for worksite learning, whose subsection on coordinator certification and the definition
+    of "qualifying classes" use CTE terms) and 392-410-316: equivalency credit for work experience, general course credit.'
+- text: 'WAC Titles 131, 180, 181, 250 and 490, chapters whose text prints none of the terms: Title 131: 131-08, 131-24, 131-28,
+    131-32, 131-36, 131-40, 131-48, 131-276; Title 180: 180-08, 180-17, 180-19, 180-38, 180-52, 180-55, 180-96, 180-105; Title
+    181: 181-01, 181-02, 181-82, 181-83, 181-87, 181-88, 181-90; Title 250: 250-14, 250-18, 250-24, 250-25, 250-28, 250-32,
+    250-50, 250-66, 250-69, 250-70, 250-72, 250-73, 250-76, 250-77, 250-78, 250-79, 250-81, 250-82, 250-84, 250-100, 250-110;
+    Title 490: 490-04B, 490-08B, 490-10, 490-13, 490-276, 490-325A, 490-800.'
+- text: 'WAC chapter 180-51 (high school graduation requirements, including 180-51-210 credit requirements, 180-51-220 high
+    school and beyond plan, 180-51-230 graduation pathway options, which lists CTE sequences, and 180-51-056, -067 and -068
+    earlier requirements) and WAC 180-16-191, 180-72-050, 180-90-112 and -160, 180-111-020 (emergency waivers; definitions):
+    general K-12 law that names CTE as an option. WAC 180-18-100 is seeded.'
+- text: 'WAC Title 181, general educator certification and preparation: 181-78A (preparation program approval, including the
+    standards for a "Teacher, principal, career and technical education administrator, superintendent" in 181-78A-231 to -237
+    and 181-78A-209, whose subsections (2) and (4) set the membership of the advisory boards for career and technical education
+    programs (business and industry route teachers, administrators) inside a section on the advisory boards of every preparation
+    program), 181-79A (certification, including 181-79A-140 certificate roles and 181-79A-244 renewal requirements, which
+    has a CTE teacher and a CTE director subsection of its own inside a section on the renewal of every certificate), 181-80,
+    181-82A-202, 181-85 and 181-86: general teacher licensure and preparation, which the spec puts out except CTE-specific
+    provisions; 181-77 and 181-77A are seeded whole. 181-78A-209 and 181-79A-244 each hold CTE-specific subsections but are
+    cut whole or not at all and are otherwise general licensure, so they stay out; the owner may seed them as section slices
+    (spec, Scope).'
+- text: 'WAC Title 250 (Student Achievement Council): 250-85 (Washington award for vocational excellence scholarship), 250-21,
+    -40, -60, -61 (degree-granting institutions and private vocational school exemptions), -63, -65, -71 and -80 (financial
+    aid and scholarship programs): student aid and degree authorization (corpora 5 and 3); one passing mention of CTE terms
+    each.'
+- text: 'Executive orders: one order naming CTE governance is in force, EO 99-02, and it is seeded. The Governor''s list (https://governor.wa.gov/office-governor/official-actions/executive-orders),
+    searched on 2026-11-19 across all governors for "career", "technical", "vocational", "workforce", "apprentice" and "Perkins",
+    returned: EO 88-07 (State Board for Vocational Education), 87-07 (Council on Vocational Education) and 90-02 (Workforce
+    2000), all printed in the Status column as "Rescinded by 97-04", and 87-05 and 87-06 ("Superseded by 88-07"): replaced
+    instruments. EO 99-02 (Workforce Development, "Active") is the seeded order: its paragraph 10 designates the Workforce
+    Board as the state board of vocational education. EO 12-02 (Workforce Diversity and Inclusion, "Active") is diversity
+    policy for the state''s own workforce, under the State HR Director: not CTE. EO 00-01 (Promoting the Use of Apprentices
+    in Public Works Projects) and 08-03 (returned by the "apprentice" search, its title not printed in the list row): apprenticeship,
+    in no corpus. The 18 orders of the current governor on the default list (25-01 to 26-06) have titles on other subjects.'
+- text: 'The Workforce Board''s own file of the 2026-27 Perkins State Plan (https://wtb.wa.gov/wp-content/uploads/2026/08/26.27-State-Plan-formatted-8.25.26.pdf,
+    76 pages, headed "2026-27 Perkins State Plan submitted under the federal WIOA Combined State Plan"): the same plan as
+    the DOL portal blocks, which are the source of record for a combined plan (spec, Perkins plans 4); it is a watch page
+    through the Workforce Board''s Perkins page. Its text also has a Perkins mission statement and a second copy of one Guide
+    item (Section 122 (d)(12)) that note 07 lists as not in the Guide; the portal blocks carry both: wa-perkins-plan-ii-b
+    prints "Washington’s Perkins Mission – Vision – Values" and wa-perkins-plan-ii-d prints the label "Section 122 (d)(12)"
+    (the Guide prompt wording under it is left out, spec, Perkins plans 2).'
+- text: 'The FY 2025 Perkins State Plan (https://wtb.wa.gov/wp-content/uploads/2025/10/StatePlan_WA_2025-7.25.25-download.pdf,
+    a 41-page ED portal export, "PERKINS V STATE PLAN FOR YEAR 1 FY 2025", with OCTAE''s review form): the previous year''s
+    submission, replaced by the 2026-27 plan (spec, Perkins plans 3). The combined plan on the DOL portal whose nodes are
+    titled "Washington PYs 2024-2027" (the original of the 2026-2027 modification, with its Perkins blocks at nodes such as
+    543926 and 544211) and the 2020 combined plan: replaced instruments. The 2024-25 Consolidated Annual Report (WA2025Full.pdf,
+    48 pages, and the SBCTC copies for 2022-23 and 2023-24): self-reported CAR narratives (spec, Out).'
+- text: 'SBCTC Policy Manual sections read and not seeded: chapters 1, 3, 5, 6 and 7 (only 1.40.20 delegation of authority,
+    one unnumbered passage of chapter 1, 3.40.10 and 3.40.30 financial aid, and 5.20.18 ungraded courses print a CTE term,
+    in passing), chapter 2 other than 2.20.30 and 2.20.35, and in chapter 4 the policies on course requirements, modalities,
+    prior learning, guided pathways (4.10), direct transfer and baccalaureate degrees (4.20.20 to 4.20.50: academic program
+    approval, corpus 3), transfer (4.30), basic education for adults (4.50), Running Start, College in the High School and
+    exams (4.60.10, .20, .40 to .53: dual credit, corpus 4), 4.70 (Career Launch Endorsement Review: a mixed endorsement of
+    registered apprenticeships, college aid programs and secondary CTE programs, held as a watch page), 4.80 (contracting,
+    including 4.80.20 with joint apprenticeship training councils: apprenticeship) and 4.90 (continuing education). Documents
+    linked from chapter 4 that are about other subjects: the baccalaureate approval process, common course numbering, transfer
+    lists, the open licensing policy, prior learning and seal of biliteracy files.'
+- text: 'SBCTC professional-technical page and Perkins page, files not seeded: the System ctcLink Program Inventory (xlsx),
+    the WEC program closure communication, the IEP approval form, the task force papers (1aboutthetaskforce.pdf and the Word
+    files of the "Program Approval Draft Recommendations" and program form parts), Program Viability Analysis (viability-analysis-8-18-23.pdf,
+    dated 2023 by its file name; not opened), the advisory committee rosters, self-assessments, handbook (Advisory Handbook
+    2022), best practices and training presentations, and the Word copy advisory-procedures-2024.docx of the seeded advisory
+    committee procedures: forms, rosters, guidance and training. The 2025-26 Perkins Plan Grant Guidelines (fy26): replaced
+    by the 2026-27 edition. The 2015 postsecondary performance levels file (FAUPL, Perkins IV, modified 2016), the 2017-18
+    targets, Perkins webinar slides, risk assessment and self-assessment workbooks, the Programs of Study framework, template
+    and checklist files (statewide-pos-update-spring-2012.pdf, program-of-study-template-compat.doc, programstudyassuranceschecklist.pdf,
+    pos-framework-ten-elements.pdf) and the CLNA 2023 conference slides: expired performance levels, training material, forms
+    and 2012 guidance that no instrument makes binding.'
+- text: 'The SBCTC Apprenticeship Programs page (https://www.sbctc.edu/colleges-staff/programs-services/apprenticeship/default.aspx),
+    the resource that Policy 4.40.30 links: a page of staff contacts, one paragraph on apprenticeship and links to a ctcLink
+    business process, a quick reference guide, apprenticeship RSI review dates, apprenticeship fee guidance and the college
+    apprenticeship registration form (read through the Fetcher on 2026-11-19; the files behind the links were not opened).
+    It holds no instrument text: apprenticeship administration, forms and guidance. The college-side statutes on related and
+    supplemental instruction are seeded (wa-rcw-28b-50-880).'
+- text: 'SBCTC CTE dual credit page (https://www.sbctc.edu/colleges-staff/programs-services/cte-dual-credit/default.aspx),
+    files not seeded: the WA CTE Dual Credit Guidebook (wa-cte-dual-credit-guidebook-updated2022.pdf), the 2022 research report,
+    the workshop presentations, the SERS user manuals, the accommodations guidance and the college and school district agreements,
+    forms and flyers (for example the Columbia Basin, Grays Harbor, Spokane, Walla Walla and Elma High School documents):
+    guidance and reports that Policy 4.60.30 does not name, and interagency agreements and forms, which are stubs when a url
+    is known; they are college and district instruments (individual colleges and districts are out) and are not seeded one
+    by one. The Career Launch Endorsement Review page''s endorsed-program tracking sheet (xlsx) and its program application
+    PDFs: applications and tracking lists.'
+- text: 'OSPI CTE pages, files not seeded: the CIP Code Chart (appendix-s_cip-codes_2025-26_final-november-2025_2.xlsx), the
+    CTE V-Codes chart (2025-26-v-code-chart_final-february-2026.xlsx) and the SBCTC workforce CIP list for graduation pathways
+    (xlsx), and the industry recognized credentials list (CEDARS Appendix AK, appendix-ak_irc-codes-2025-26-final.xlsx, linked
+    from the Workforce Board''s Perkins page): reporting and certification code lists in Excel files, which the shared ingester
+    does not read, and for which no rule or statute fetched here makes the list binding (searched WAC 181-77 and 392-410 and
+    the RCW chapters above for "CIP code", "V-code" and "industry recognized"); the page text of the CIP codes is a watch
+    entry. The OSPI copy of the skill center rules (skillcenterrulesots-2757.pdf, 9 pages, the OTS-2757.1 drafting copy of
+    the original NEW SECTIONs of chapter 392-600: its PDF was created in 2009 and its text looks ahead to the 2010-11 school
+    year; only its modification date is 2020) and the OSPI new skills center campus request form and summer school CTE guidance
+    (guideance-operatingsummerschool-cte-programs.pdf): a copy of a seeded rule, a form, and guidance.'
+- text: 'OSPI Perkins and program pages, files not seeded: the 2026-27 Perkins Application User Guide (10 pages), the Comprehensive
+    Local Needs Assessment template, 2022 Perkins Allowable and Unallowable Costs, the Four-Year Planning Requirement template
+    and the Annual Program Evaluation (CTE End-of-Year Compliance Report) Word files, the articulation agreements workbook
+    (477-articulation-agreements.xlsx): application how-to guides, templates and workbooks. "Perkins Indicators of Performance,
+    State Targets & State Performance (2024-2027)" (5 pages): the state determined performance levels are carried by the plan''s
+    block II.D; the file is a copy of them with performance data. The Program of Study examples and fillable forms, the career
+    cluster sheets, the CTSO program-of-work templates, the curriculum framework technical assistance files and the leadership
+    skills documents, the Career Connect Washington one-pager and the CLE funding guidance, the CEDARS appendices and the
+    data reporting guidance, and the Methods of Administration civil rights notices and guidance (a federal civil rights compliance
+    program, 34 CFR 100, 104 and 106): forms, examples, reporting guidance and federal civil rights compliance. The OSPI pages''
+    staff and contact lists are not instruments.'
+- text: 'The statewide list of high-demand programs for secondary career and technical education that RCW 28A.700.020 has
+    the Office of the Superintendent of Public Instruction develop (and that sections 28A.700.040 to .060 use for approval
+    and grants): not found, so neither seeded nor stubbed. Searched for "demand" through the Fetcher on 2026-11-19 on OSPI''s
+    CTE page, its Program of Study and Career Clusters, Course and Program Approval, Perkins, CTE resources and essentials,
+    CIP codes and skill centers pages, on the Workforce Board''s Perkins page and on SBCTC''s professional-technical page:
+    none posts a list of high-demand programs (the words occur only in passing). If OSPI publishes the list elsewhere it is
+    a designation list made binding by statute and the owner may add it.'
+- text: 'Two OSPI guidance PDFs that no instrument makes binding: "High Quality Career and Technical Education" (https://ospi.k12.wa.us/sites/default/files/2025-03/high-quality-cte-pathways.pdf,
+    6 pages, printing "Updated 10/2020", linked from OSPI''s Program of Study page as "High-Quality CTE Programs") and "Preparatory
+    Courses Update: Guidance Related to Hours and Criteria" (https://ospi.k12.wa.us/sites/default/files/2025-03/preparatory-course-clarity-2025.pdf,
+    March 2025, 2 pages, which restates the criteria of RCW 28A.700.030). Neither names an instrument that binds it and none
+    of the seeded RCW and WAC texts or OSPI pages read names either; the criteria they restate are in RCW chapter 28A.700,
+    which is seeded. They are left out on the same test as SBCTC''s 2012 programs-of-study guidance (guidance that no instrument
+    makes binding); the owner may add them.'
+- text: 'Workforce Board policy: no board policy on CTE was found. The Workforce Board''s Perkins page links no policy, and
+    WAC chapters 490-04B (one section, time and place of board meetings), 490-08B and 490-10 (practice, procedure, organization)
+    print no CTE term. The Board''s State Workforce Plan and regional workforce plans (linked from its Perkins page): WIOA
+    Title I and workforce planning, out (spec, Out). Washington has no state CTE advisory council instrument found on the
+    official sites read; WA-ACTE and WACTA (linked from the Workforce Board''s Perkins page) are associations, not state bodies.'
+- text: 'The files the Workforce Board''s Perkins page links under "A Skilled And Educated Workforce" (a 2017 PDF) and "Learn
+    about the changes here" (Perkins_forweb.pdf, 2019), neither opened, and its Career Bridge and Youth Employment Outlook
+    items: research, reports and consumer tools by their link labels, not instruments. The CTE grants, courses and approvals
+    of individual school districts, skill centers and colleges: instruments of individual colleges and districts are out (spec,
+    Out).'
