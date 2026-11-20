@@ -149,6 +149,8 @@ def frontmatter_for(src: dict, fmt: str, text: str, snap, path: Path, config=CON
                           "references_external": [], "related": [], "supersedes": []},
         "tags": list(src["tags"]),
     }
+    if src.get("erf_id"):          # the matching executive-regulatory-frameworks record(s): one id or a list
+        fm["erf_id"] = src["erf_id"]
     return fm
 
 
@@ -211,7 +213,8 @@ def check(sources, config=CONFIG) -> list[str]:
                             f"from the snapshot and seed entry")
         eff, version = doc_dates(src, text)
         for key, want in (("effective_date", eff), ("source_version", version),
-                          ("source_format", fmt), ("conversion_notes", notes)):
+                          ("source_format", fmt), ("conversion_notes", notes),
+                          ("erf_id", src.get("erf_id") or None)):
             if fm.get(key) != want:
                 problems.append(f"{sid}: document frontmatter {key} is {fm.get(key)!r}, "
                                 f"the ingester derives {want!r}")

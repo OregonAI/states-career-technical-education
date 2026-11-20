@@ -40,11 +40,9 @@ plugins:
 
 disclaimer_marker: "NON-AUTHORITATIVE"
 graph_path: "_meta/graph.json"
-# NULL while _meta/sources/ holds no <state>.yml (this scaffold has zero documents): the toolkit refuses an
-# empty manifest directory, which stops corpus-generate-status. The first state's PR sets it to
-# "_meta/sources" in the same commit as its seed file; tests/test_corpus_config.py fails if it does not.
-# Written `null`, not left out: an absent key defaults to _meta/source-manifest.yml and fails the same way.
-source_manifest_path: null
+# The directory of per-state seed files (_meta/sources/<state>.yml), set by the first state's PR (Oregon). It was null
+# while the directory held no state file: the toolkit refuses an empty manifest directory.
+source_manifest_path: "_meta/sources"
 snapshot_dir: "_meta/snapshots"
 
 provenance:
@@ -55,7 +53,10 @@ mcp:
   server_name: "states-career-technical-education"
   transports: [stdio, http]
   # Fields to serve beyond the toolkit's own go HERE, not under plugins: (states-government-it#68).
-  # None yet: every attribute that is filtered or counted is a tag (docs/spec.md, Architecture).
+  # Every attribute that is filtered or counted is a tag (docs/spec.md, Architecture); erf_id is neither: it is the
+  # id of the matching record in executive-regulatory-frameworks (spec, Corpus rules 3), one id or a list.
+  extra_document_fields:
+    - erf_id
 
 status:
   reverify_days: 90                  # quarterly re-verification SLA
