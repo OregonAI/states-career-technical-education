@@ -1,0 +1,1951 @@
+# Minnesota seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-11-19; no drift run was made.
+# Minnesota State is the eligible agency and files Perkins in the WIOA combined plan on the DOL portal; the Perkins blocks are cut from the portal nodes.
+# Statutes and rules are single section or part pages of the Revisor (a whole chapter only for rules chapters 3505 and 3517, every live part CTE).
+# The CTE terms 'occupational program' and 'technical program' were added to _meta/domain.yml cte_terms for Minn. Stat. 136F.37 and Board Policy 3.30.
+sources:
+- id: mn-perkins-plan-a
+  url: https://wioaplans.dol.gov/node/543786
+  format: html
+  citation: Minnesota PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, a. Plan Development
+    and Consultation
+  title: a. Plan Development and Consultation
+  doc_type: perkins_plan
+  issuing_body: Minnesota State Colleges and Universities (Minnesota State), the eligible agency; filed in the WIOA Combined
+    State Plan 'Minnesota PYs 2024-2027' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - accountability
+  - special-populations
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  identity_text: 'Plan: Minnesota PYs 2024-2027'
+  why_relevant: 'Block II.A of the Perkins V plan: how Minnesota State, with the Minnesota Department of Education and local
+    consortia, consulted stakeholders and took public comment in developing the plan, including the comprehensive local needs
+    assessment (CLNA) framework. Minnesota files Perkins in a WIOA combined plan (the Perkins partner program is named in
+    its plan type list), one document per Plan Guide block as the portal publishes them (spec, Perkins plans 1). The same
+    plan''s Title II (adult education) sections go to corpus 2.'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Minnesota PYs 2024-2027', section 'Perkins
+    Career and Technical Education Program') fetched through the Fetcher on 2026-11-19. The portal's download map lists Minnesota
+    plans for 2016, 2018, 2020, 2022 and 2024 and none for 2026, so this is the latest filed; the block's narrative speaks
+    of the 2024 Perkins V State Plan Annual Revision. The portal prints the federal Plan Guide prompts and the state's answer
+    apart; the answer is the state's text, the prompts are left out (spec, Perkins plans 2).
+  jurisdiction: minnesota
+- id: mn-perkins-plan-b
+  url: https://wioaplans.dol.gov/node/544071
+  format: html
+  citation: Minnesota PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, b. Program
+    Administration and Implementation
+  title: b. Program Administration and Implementation
+  doc_type: perkins_plan
+  issuing_body: Minnesota State Colleges and Universities (Minnesota State), the eligible agency; filed in the WIOA Combined
+    State Plan 'Minnesota PYs 2024-2027' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  identity_text: 'Plan: Minnesota PYs 2024-2027'
+  why_relevant: 'Block II.B: the state''s vision, use of State leadership funds, the career and technical education programs
+    and programs of study supported, the process and criteria for approving programs of study, dual enrollment, the local
+    application and CLNA templates, size, scope and quality, special populations strategies, and the preparation of teachers
+    and faculty (the largest block, about 15,000 words). Minnesota files Perkins in a WIOA combined plan (the Perkins partner
+    program is named in its plan type list), one document per Plan Guide block as the portal publishes them (spec, Perkins
+    plans 1). The same plan''s Title II (adult education) sections go to corpus 2.'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Minnesota PYs 2024-2027', section 'Perkins
+    Career and Technical Education Program') fetched through the Fetcher on 2026-11-19. The portal's download map lists Minnesota
+    plans for 2016, 2018, 2020, 2022 and 2024 and none for 2026, so this is the latest filed; the block's narrative speaks
+    of the 2024 Perkins V State Plan Annual Revision. The portal prints the federal Plan Guide prompts and the state's answer
+    apart; the answer is the state's text, the prompts are left out (spec, Perkins plans 2).
+  jurisdiction: minnesota
+- id: mn-perkins-plan-c
+  url: https://wioaplans.dol.gov/node/544356
+  format: html
+  citation: Minnesota PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, c. Fiscal
+    Responsibility
+  title: c. Fiscal Responsibility
+  doc_type: perkins_plan
+  issuing_body: Minnesota State Colleges and Universities (Minnesota State), the eligible agency; filed in the WIOA Combined
+    State Plan 'Minnesota PYs 2024-2027' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - accountability
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  identity_text: 'Plan: Minnesota PYs 2024-2027'
+  why_relevant: 'Block II.C: the criteria and process for approving eligible recipients, how Perkins funds are distributed
+    between secondary and postsecondary and among consortia, the dollar allocations, waivers and fiscal effort. Minnesota
+    files Perkins in a WIOA combined plan (the Perkins partner program is named in its plan type list), one document per Plan
+    Guide block as the portal publishes them (spec, Perkins plans 1). The same plan''s Title II (adult education) sections
+    go to corpus 2.'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Minnesota PYs 2024-2027', section 'Perkins
+    Career and Technical Education Program') fetched through the Fetcher on 2026-11-19. The portal's download map lists Minnesota
+    plans for 2016, 2018, 2020, 2022 and 2024 and none for 2026, so this is the latest filed; the block's narrative speaks
+    of the 2024 Perkins V State Plan Annual Revision. The portal prints the federal Plan Guide prompts and the state's answer
+    apart; the answer is the state's text, the prompts are left out (spec, Perkins plans 2).
+  jurisdiction: minnesota
+- id: mn-perkins-plan-d
+  url: https://wioaplans.dol.gov/node/544641
+  format: html
+  citation: Minnesota PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, d. Accountability
+    for Results
+  title: d. Accountability for Results
+  doc_type: perkins_plan
+  issuing_body: Minnesota State Colleges and Universities (Minnesota State), the eligible agency; filed in the WIOA Combined
+    State Plan 'Minnesota PYs 2024-2027' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - special-populations
+  - credentials
+  - work-based-learning
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  identity_text: 'Plan: Minnesota PYs 2024-2027'
+  why_relevant: 'Block II.D: the program quality indicators, definitions, the procedure for setting State determined performance
+    levels (the 2024 annual revision and program years 2025-2028), public comment on them, and how performance gaps are addressed.
+    Minnesota files Perkins in a WIOA combined plan (the Perkins partner program is named in its plan type list), one document
+    per Plan Guide block as the portal publishes them (spec, Perkins plans 1). The same plan''s Title II (adult education)
+    sections go to corpus 2.'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Minnesota PYs 2024-2027', section 'Perkins
+    Career and Technical Education Program') fetched through the Fetcher on 2026-11-19. The portal's download map lists Minnesota
+    plans for 2016, 2018, 2020, 2022 and 2024 and none for 2026, so this is the latest filed; the block's narrative speaks
+    of the 2024 Perkins V State Plan Annual Revision. The portal prints the federal Plan Guide prompts and the state's answer
+    apart; the answer is the state's text, the prompts are left out (spec, Perkins plans 2).
+  jurisdiction: minnesota
+- id: mn-perkins-plan-portal
+  url: https://perkins.ed.gov/StaticPages/Home
+  format: html
+  citation: Minnesota Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the
+    Perkins Web Portal
+  title: 'Minnesota Perkins V State Plan: cover page, assurances and certifications, and budget as filed in the Perkins Web
+    Portal'
+  doc_type: perkins_plan
+  issuing_body: Minnesota State Colleges and Universities; filed with the U.S. Department of Education, Office of Career,
+    Technical, and Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan are filed in ED''s Perkins Web Portal and are not on the DOL WIOA portal.
+    The portal''s pages, fetched through the Fetcher on 2026-11-19 (https://perkins.ed.gov/ and its StaticPages/Home link),
+    are sign-in pages (''CLICK HERE TO LOG IN'', multi-factor authentication; ''We can''t sign you in'') with no plan content.
+    Minnesota State''s CTE page links no plan. A stub until the portal exports are obtained (spec, Perkins plans 4; #11).'
+  why_relevant: Cover page, assurances and certifications and the budget are required parts of the plan submission (federal
+    Plan Guide) that Minnesota does not publish on the DOL portal.
+  jurisdiction: minnesota
+- id: mn-stat-136f-79
+  url: https://www.revisor.mn.gov/statutes/cite/136F.79
+  format: html
+  citation: Minn. Stat. 136F.79
+  title: SOLE STATE AGENCY
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  identity_text: 136F.79 SOLE STATE AGENCY.
+  why_relevant: Makes the Board of Trustees the sole state agency to receive and disburse federal funds under the Vocational
+    Education Act and to develop and submit 'the state plan for vocational technical education', according to terms of agreement
+    with 'the state Board of Education'. It uses the term 'vocational'. It is the statutory basis of Minnesota State as eligible
+    agency.
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line. The section still names the Vocational Education Act of 1963, Public
+    Law 94-482, 34 CFR part 400 and a 'state Board of Education'; the Operational Guide (section 1) cites it together with
+    Public Law 115-224. It is printed as the Revisor serves it.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-136f-32
+  url: https://www.revisor.mn.gov/statutes/cite/136F.32
+  format: html
+  citation: Minn. Stat. 136F.32
+  title: DEGREES; DIPLOMAS; CERTIFICATES
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - program-approval
+  - credentials
+  - credit-transfer
+  - level-postsecondary
+  identity_text: 136F.32 DEGREES; DIPLOMAS; CERTIFICATES.
+  why_relevant: Technical and consolidated technical colleges must offer diplomas or certificates in each 'technical education
+    program' unless the board decides a degree is the only credential for career entry; vocational and technical credits for
+    a diploma or certificate apply toward any degree in the same program (subdivision 2); skills assessment (subdivision 3).
+    Subdivision 1, board approval of awards, rides along.
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-136f-361
+  url: https://www.revisor.mn.gov/statutes/cite/136F.361
+  format: html
+  citation: Minn. Stat. 136F.361
+  title: CAREER AND TECHNICAL EDUCATION CERTIFICATION AND LICENSURE
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - educators
+  - level-secondary
+  identity_text: 136F.361 CAREER AND TECHNICAL EDUCATION CERTIFICATION AND LICENSURE.
+  why_relevant: Directs the Board of Trustees to provide an alternative preparation program for career and technical education
+    instructors who teach CTE courses in school districts and charter schools, with standards set in consultation with the
+    Professional Educator Licensing and Standards Board. The issuer is the postsecondary system; the licence is a secondary
+    one.
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-136f-37
+  url: https://www.revisor.mn.gov/statutes/cite/136F.37
+  format: html
+  citation: Minn. Stat. 136F.37
+  title: JOB PLACEMENT IMPACT ON PROGRAM REVIEW; INFORMATION TO STUDENTS
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - accountability
+  - program-approval
+  - level-postsecondary
+  identity_text: 136F.37 JOB PLACEMENT IMPACT ON PROGRAM REVIEW; INFORMATION TO STUDENTS.
+  why_relevant: The board must assess labor market data in college program reviews and colleges must give prospective students
+    job placement rates for graduates of 'technical and occupational programs'. It counts through the term 'occupational program'
+    added to _meta/domain.yml cte_terms with this seed list. The first sentence of subdivision 1 applies to all college program
+    reviews and rides along.
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-124d-4531
+  url: https://www.revisor.mn.gov/statutes/cite/124D.4531
+  format: html
+  citation: Minn. Stat. 124D.4531
+  title: CAREER AND TECHNICAL REVENUE
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - funding
+  - program-approval
+  - accountability
+  - educators
+  - level-secondary
+  identity_text: 124D.4531 CAREER AND TECHNICAL REVENUE.
+  why_relevant: 'The secondary CTE funding formula: a district with an approved career and technical program gets career and
+    technical revenue equal to 35 percent of approved expenditures on listed items (licensed CTE instructors'' salaries, student
+    organization travel, curriculum development, vocational supplies), split into levy and aid, with revenue guarantee and
+    reporting. Rules under it are Minn. R. chapter 3505.'
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-124d-4536
+  url: https://www.revisor.mn.gov/statutes/cite/124D.4536
+  format: html
+  citation: Minn. Stat. 124D.4536
+  title: CAREER AND TECHNICAL EDUCATION CONSORTIUM GRANTS
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - funding
+  - governance
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-postsecondary
+  identity_text: 124D.4536 CAREER AND TECHNICAL EDUCATION CONSORTIUM GRANTS.
+  why_relevant: 'Grants to CTE consortia of Minnesota Service Cooperatives, school districts, vocational cooperatives and
+    higher education institutions: duties (career pathways, new programs, access, equipment), optional teacher-shortage and
+    transportation uses, advisory committee, annual report (2023 c 55).'
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-124d-452
+  url: https://www.revisor.mn.gov/statutes/cite/124D.452
+  format: html
+  citation: Minn. Stat. 124D.452
+  title: DISTRICT REPORT; CAREER AND TECHNICAL EDUCATION
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - accountability
+  - level-secondary
+  identity_text: 124D.452 DISTRICT REPORT; CAREER AND TECHNICAL EDUCATION.
+  why_relevant: Each district and cooperative center must report data for all career and technical education programs as the
+    Department of Education requires.
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-124d-454
+  url: https://www.revisor.mn.gov/statutes/cite/124D.454
+  format: html
+  citation: Minn. Stat. 124D.454
+  title: ACCESS TO MINNESOTA'S TRANSITION SYSTEM FOR CHILDREN WITH A DISABILITY
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - funding
+  - special-populations
+  - program-approval
+  - educators
+  - level-secondary
+  identity_text: 124D.454 ACCESS TO MINNESOTA'S TRANSITION SYSTEM FOR CHILDREN WITH A DISABILITY.
+  why_relevant: Funds career and technical education programs for children with a disability that are part of the student's
+    transition plan; aid only for programs approved by the commissioner and run under the commissioner's rules by licensed
+    CTE personnel (subdivisions 8 and 12). Repealed subdivisions are printed as repealed.
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-124d-355
+  url: https://www.revisor.mn.gov/statutes/cite/124D.355
+  format: html
+  citation: Minn. Stat. 124D.355
+  title: VOCATIONAL EDUCATION STUDENT ORGANIZATIONS
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  identity_text: 124D.355 VOCATIONAL EDUCATION STUDENT ORGANIZATIONS.
+  why_relevant: Students in a vocational technical education program approved by the commissioner of education or the Board
+    of Trustees may belong to a vocational student organization run as part of the program; the two bodies may give state-level
+    support and keep dues in separate accounts.
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-124d-34
+  url: https://www.revisor.mn.gov/statutes/cite/124D.34
+  format: html
+  citation: Minn. Stat. 124D.34
+  title: MINNESOTA FOUNDATION FOR STUDENT ORGANIZATIONS
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  identity_text: 124D.34 MINNESOTA FOUNDATION FOR STUDENT ORGANIZATIONS.
+  why_relevant: 'Creates the nonprofit Minnesota Foundation for Student Organizations to promote career and technical student
+    organizations, under the direction of the commissioner of education: board, programs, powers, reports.'
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-124d-475
+  url: https://www.revisor.mn.gov/statutes/cite/124D.475
+  format: html
+  citation: Minn. Stat. 124D.475
+  title: CREDIT FOR EMPLOYMENT WITH HEALTH CARE PROVIDERS
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - work-based-learning
+  - credit-transfer
+  - level-secondary
+  identity_text: 124D.475 CREDIT FOR EMPLOYMENT WITH HEALTH CARE PROVIDERS.
+  why_relevant: '''Consistent with the career and technical pathways program'', a grade 11 or 12 student employed by a listed
+    health care or child care employer may earn up to two elective credits a year (one per 350 hours worked).'
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-120b-022
+  url: https://www.revisor.mn.gov/statutes/cite/120B.022
+  format: html
+  citation: Minn. Stat. 120B.022
+  title: ELECTIVE STANDARDS
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  identity_text: 120B.022 ELECTIVE STANDARDS.
+  why_relevant: 'Subdivision 1: a district must set and regularly review its own standards for career and technical education
+    (CTE) programs, aligned with Department of Education CTE frameworks, national CTE organization standards or recognized
+    industry standards. The rest of the section is world languages (proficiency certificates, bilingual seals) and rides along.'
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-120b-024
+  url: https://www.revisor.mn.gov/statutes/cite/120B.024
+  format: html
+  citation: Minn. Stat. 120B.024
+  title: CREDITS
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-secondary
+  identity_text: 120B.024 CREDITS.
+  why_relevant: High school graduation credits. Paragraphs (b) and (c) of subdivision 1 let a career and technical education
+    credit fill the elective science credit (if it meets the state standards) or a mathematics or arts credit. The rest of
+    the section is general graduation requirements and rides along.
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-122a-09
+  url: https://www.revisor.mn.gov/statutes/cite/122A.09
+  format: html
+  citation: Minn. Stat. 122A.09
+  title: DUTIES
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - educators
+  - level-secondary
+  identity_text: 122A.09 DUTIES.
+  why_relevant: Duties of the Professional Educator Licensing and Standards Board. Subdivision 10(d) lets a person with career
+    and technical education certification apply for a Tier 1 licence and directs the board, consistent with Minn. Stat. 136F.361,
+    to encourage alternative pathways for certifying and licensing high school CTE instructors. The rest of the section is
+    general board duties and rides along.
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-122a-181
+  url: https://www.revisor.mn.gov/statutes/cite/122A.181
+  format: html
+  citation: Minn. Stat. 122A.181
+  title: TIER 1 LICENSE
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - educators
+  - level-secondary
+  identity_text: 122A.181 TIER 1 LICENSE.
+  why_relevant: Teaching licence section whose clause (1) is for applicants to teach career and technical education or career
+    pathways courses of study (experience routes in place of a degree), and CTE or career pathway Tier 1 licences may be renewed
+    without limit. The rest of the section is general licensure and rides along.
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-122a-182
+  url: https://www.revisor.mn.gov/statutes/cite/122A.182
+  format: html
+  citation: Minn. Stat. 122A.182
+  title: TIER 2 LICENSE
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - educators
+  - level-secondary
+  identity_text: 122A.182 TIER 2 LICENSE.
+  why_relevant: Teaching licence section whose clause (1) is for applicants to teach career and technical education or career
+    pathways courses of study (experience routes in place of a degree). The rest of the section is general licensure and rides
+    along.
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-122a-183
+  url: https://www.revisor.mn.gov/statutes/cite/122A.183
+  format: html
+  citation: Minn. Stat. 122A.183
+  title: TIER 3 LICENSE
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - educators
+  - level-secondary
+  identity_text: 122A.183 TIER 3 LICENSE.
+  why_relevant: Teaching licence section whose clause (1) is for applicants to teach career and technical education or career
+    pathways courses of study (experience routes in place of a degree). The rest of the section is general licensure and rides
+    along.
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-123a-22
+  url: https://www.revisor.mn.gov/statutes/cite/123A.22
+  format: html
+  citation: Minn. Stat. 123A.22
+  title: COOPERATIVE CENTERS FOR VOCATIONAL EDUCATION
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-adult
+  identity_text: 123A.22 COOPERATIVE CENTERS FOR VOCATIONAL EDUCATION.
+  why_relevant: 'Lets two or more districts form a cooperative center to provide vocational education (secondary and adult
+    vocational phases of instruction): board, powers, financing, commissioner approval.'
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-136d-73
+  url: https://www.revisor.mn.gov/statutes/cite/136D.73
+  format: html
+  citation: Minn. Stat. 136D.73
+  title: POWERS AND DUTIES
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  identity_text: 136D.73 POWERS AND DUTIES.
+  why_relevant: 'Powers and duties of the intermediate school board: subdivision 2 gives ''technical college facilities and
+    instruction in vocational technical education'' and subdivision 4a ''an educational program for high school, post high
+    school, and adult vocational phases of instruction''. Special education and tuition provisions ride along.'
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-stat-127a-70
+  url: https://www.revisor.mn.gov/statutes/cite/127A.70
+  format: html
+  citation: Minn. Stat. 127A.70
+  title: MINNESOTA P-20 EDUCATION PARTNERSHIP
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - governance
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-postsecondary
+  identity_text: 127A.70 MINNESOTA P-20 EDUCATION PARTNERSHIP.
+  why_relevant: 'Subdivision 2a, ''Career pathways and technical education; key elements; stakeholder collaboration'': the
+    partnership recommends the key elements of programs of study (competency-based curricula, sequential courses, portability)
+    and licensure changes for CTE. The partnership advises, it does not bind; the rest of the section (membership, SLEDS data,
+    reports) rides along.'
+  currency_note: Read from the Revisor's section page ('2026 Statutes' in its navigation) fetched through the Fetcher on 2026-11-19;
+    the page prints the section with its history line.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-3505
+  url: https://www.revisor.mn.gov/rules/3505/full
+  format: html
+  citation: Minn. R. chapter 3505
+  title: CHAPTER 3505, SECONDARY VOCATIONAL EDUCATION
+  doc_type: rule
+  issuing_body: Minnesota Department of Education; Minnesota Administrative Rules; published by the Office of the Revisor
+    of Statutes
+  identity_text: CHAPTER 3505, SECONDARY VOCATIONAL EDUCATION
+  tags:
+  - program-approval
+  - funding
+  - educators
+  - work-based-learning
+  - special-populations
+  - accountability
+  - level-secondary
+  why_relevant: 'The whole chapter, taken whole because every live part is CTE law (spec, Corpus rules 4): definitions, standards
+    for program approval and instructional program approval (3505.1100, 3505.2500-3505.2600), credits in science, mathematics
+    or arts through CTE (3505.1150), local advisory committees (3505.1400), federal fund allotment between secondary and postsecondary
+    (3505.1700), community-based education, career and technical revenue and levy application (3505.5200-3505.5900). Repealed
+    parts print as repealed.'
+  currency_note: Read from the Revisor's full-chapter page fetched through the Fetcher on 2026-11-19. Its parts carry 'Published
+    Electronically' dates from 2009 on; the page links a chapter PDF dated 2017-08-21. Rule 3505.1000 refers to a 'Table of
+    Career and Technical Education Programs and Licenses' kept by the Department of Education (stubbed below).
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-3517
+  url: https://www.revisor.mn.gov/rules/3517/full
+  format: html
+  citation: Minn. R. chapter 3517
+  title: CHAPTER 3517, SECONDARY VOCATIONAL LICENSES
+  doc_type: rule
+  issuing_body: Minnesota Department of Education; Minnesota Administrative Rules; published by the Office of the Revisor
+    of Statutes
+  identity_text: CHAPTER 3517, SECONDARY VOCATIONAL LICENSES
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: 'The whole chapter, taken whole because its live parts are all licensure of secondary vocational instructional,
+    supportive and administrative personnel (3517.0020): definitions, vocational administrator and director licences, qualification,
+    occupational experience requirements (3517.4000-3517.4200). Most other parts are renumbered or repealed.'
+  currency_note: Read from the Revisor's full-chapter page fetched through the Fetcher on 2026-11-19. Its parts were published
+    electronically in 2007; licensing of these personnel has since passed to the Professional Educator Licensing and Standards
+    Board (chapter 8710), and whether this chapter's parts are still applied in practice was not determined.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-0311
+  url: https://www.revisor.mn.gov/rules/8710.0311/
+  format: html
+  citation: Minn. R. 8710.0311
+  title: TIER 1 LICENSE
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.0311 TIER 1 LICENSE
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: Tier 1 licence part with conditions for applicants in career and technical education fields and career pathway
+    courses of study; the rest of the part is general and rides along. Single part of chapter 8710 (teacher licensure); the
+    chapter as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-0312
+  url: https://www.revisor.mn.gov/rules/8710.0312/
+  format: html
+  citation: Minn. R. 8710.0312
+  title: TIER 2 LICENSE
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.0312 TIER 2 LICENSE
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: Tier 2 licence part with a route for applicants in CTE fields and career pathway courses of study; the rest
+    is general and rides along. Single part of chapter 8710 (teacher licensure); the chapter as a whole is general, so only
+    its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-0313
+  url: https://www.revisor.mn.gov/rules/8710.0313/
+  format: html
+  citation: Minn. R. 8710.0313
+  title: TIER 3 LICENSE
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.0313 TIER 3 LICENSE
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: Tier 3 licence part with a route for applicants in CTE fields and career pathway courses of study; the rest
+    is general and rides along. Single part of chapter 8710 (teacher licensure); the chapter as a whole is general, so only
+    its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-0314
+  url: https://www.revisor.mn.gov/rules/8710.0314/
+  format: html
+  citation: Minn. R. 8710.0314
+  title: TIER 4 LICENSE
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.0314 TIER 4 LICENSE
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: Tier 4 licence part with a route for applicants in CTE fields and career pathway courses of study; the rest
+    is general and rides along. Single part of chapter 8710 (teacher licensure); the chapter as a whole is general, so only
+    its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-0320
+  url: https://www.revisor.mn.gov/rules/8710.0320/
+  format: html
+  citation: Minn. R. 8710.0320
+  title: OUT-OF-FIELD PERMISSION
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.0320 OUT-OF-FIELD PERMISSION
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: Out-of-field permission for Tier 2, 3 or 4 holders in CTE or career pathways fields without a baccalaureate
+    degree. Single part of chapter 8710 (teacher licensure); the chapter as a whole is general, so only its CTE parts are
+    seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-0325
+  url: https://www.revisor.mn.gov/rules/8710.0325/
+  format: html
+  citation: Minn. R. 8710.0325
+  title: SHORT-CALL SUBSTITUTE LICENSE
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.0325 SHORT-CALL SUBSTITUTE LICENSE
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: Requirements for a CTE short-call substitute licence to substitute teach in career and technical education
+    and career pathway courses. Single part of chapter 8710 (teacher licensure); the chapter as a whole is general, so only
+    its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-0330
+  url: https://www.revisor.mn.gov/rules/8710.0330/
+  format: html
+  citation: Minn. R. 8710.0330
+  title: TEACHER LICENSURE VIA PORTFOLIO APPLICATION
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.0330 TEACHER LICENSURE VIA PORTFOLIO APPLICATION
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: Portfolio route to licensure, including the core skills in career and technical education portfolio for licences
+    under 8710.8010 to 8710.8080; the rest is general and rides along. Single part of chapter 8710 (teacher licensure); the
+    chapter as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-5900
+  url: https://www.revisor.mn.gov/rules/8710.5900/
+  format: html
+  citation: Minn. R. 8710.5900
+  title: CAREER AND TECHNICAL EDUCATION ACCOMMODATION SPECIALIST FOR STUDENTS WITH DISABILITIES
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.5900 CAREER AND TECHNICAL EDUCATION ACCOMMODATION SPECIALIST FOR STUDENTS WITH DISABILITIES
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: Licence standards for the CTE accommodation specialist for students with disabilities. Single part of chapter
+    8710 (teacher licensure); the chapter as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-8000
+  url: https://www.revisor.mn.gov/rules/8710.8000/
+  format: html
+  citation: Minn. R. 8710.8000
+  title: CORE SKILLS FOR TEACHERS OF CAREER AND TECHNICAL EDUCATION
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.8000 CORE SKILLS FOR TEACHERS OF CAREER AND TECHNICAL EDUCATION
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: Core skill areas every CTE teacher candidate must complete in an approved preparation program (advisory committees,
+    curriculum, instruction). Single part of chapter 8710 (teacher licensure); the chapter as a whole is general, so only
+    its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-8010
+  url: https://www.revisor.mn.gov/rules/8710.8010/
+  format: html
+  citation: Minn. R. 8710.8010
+  title: TEACHERS OF COMMUNICATIONS TECHNOLOGY CAREERS
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.8010 TEACHERS OF COMMUNICATIONS TECHNOLOGY CAREERS
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: CTE licence standards for communications technology careers. Single part of chapter 8710 (teacher licensure);
+    the chapter as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-8020
+  url: https://www.revisor.mn.gov/rules/8710.8020/
+  format: html
+  citation: Minn. R. 8710.8020
+  title: TEACHERS OF CONSTRUCTION CAREERS
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.8020 TEACHERS OF CONSTRUCTION CAREERS
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: CTE licence standards for construction careers. Single part of chapter 8710 (teacher licensure); the chapter
+    as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-8030
+  url: https://www.revisor.mn.gov/rules/8710.8030/
+  format: html
+  citation: Minn. R. 8710.8030
+  title: TEACHERS OF MANUFACTURING CAREERS
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.8030 TEACHERS OF MANUFACTURING CAREERS
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: CTE licence standards for manufacturing careers. Single part of chapter 8710 (teacher licensure); the chapter
+    as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-8040
+  url: https://www.revisor.mn.gov/rules/8710.8040/
+  format: html
+  citation: Minn. R. 8710.8040
+  title: TEACHERS OF MEDICAL CAREERS
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.8040 TEACHERS OF MEDICAL CAREERS
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: CTE licence standards for medical careers. Single part of chapter 8710 (teacher licensure); the chapter as
+    a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-8050
+  url: https://www.revisor.mn.gov/rules/8710.8050/
+  format: html
+  citation: Minn. R. 8710.8050
+  title: TEACHER OF CREATIVE DESIGN CAREERS
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.8050 TEACHER OF CREATIVE DESIGN CAREERS
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: CTE licence standards for creative design careers. Single part of chapter 8710 (teacher licensure); the chapter
+    as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-8060
+  url: https://www.revisor.mn.gov/rules/8710.8060/
+  format: html
+  citation: Minn. R. 8710.8060
+  title: TEACHER OF EARLY CHILDHOOD CAREERS
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.8060 TEACHER OF EARLY CHILDHOOD CAREERS
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: CTE licence standards for early childhood careers. Single part of chapter 8710 (teacher licensure); the chapter
+    as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-8070
+  url: https://www.revisor.mn.gov/rules/8710.8070/
+  format: html
+  citation: Minn. R. 8710.8070
+  title: TEACHER OF HOSPITALITY SERVICE CAREERS
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.8070 TEACHER OF HOSPITALITY SERVICE CAREERS
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: CTE licence standards for hospitality service careers. Single part of chapter 8710 (teacher licensure); the
+    chapter as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-8080
+  url: https://www.revisor.mn.gov/rules/8710.8080/
+  format: html
+  citation: Minn. R. 8710.8080
+  title: TEACHERS OF TRANSPORTATION CAREERS
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.8080 TEACHERS OF TRANSPORTATION CAREERS
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: CTE licence standards for transportation careers. Single part of chapter 8710 (teacher licensure); the chapter
+    as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-rule-8710-9010
+  url: https://www.revisor.mn.gov/rules/8710.9010/
+  format: html
+  citation: Minn. R. 8710.9010
+  title: CAREER PATHWAYS TEACHER
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  identity_text: 8710.9010 CAREER PATHWAYS TEACHER
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: Licence standards for the career pathways teacher. Single part of chapter 8710 (teacher licensure); the chapter
+    as a whole is general, so only its CTE parts are seeded (spec, Corpus rules 4).
+  currency_note: Read from the Revisor's single-part page fetched through the Fetcher on 2026-11-19; the page prints the part
+    with its history and 'Published Electronically' date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-policy-3-30
+  url: https://www.minnstate.edu/board/policy/330.html
+  format: html
+  citation: Minnesota State Board Policy 3.30
+  title: 3.30 Program Advisory Committees
+  doc_type: policy
+  issuing_body: Minnesota State Board of Trustees
+  tags:
+  - governance
+  - program-approval
+  - work-based-learning
+  - level-postsecondary
+  why_relevant: 'Each college must establish program advisory committees for technical and career programs (programs that
+    prepare students for a specific occupation): industry, employer, student and faculty members, and a role in program development,
+    closure, pathways and work-based learning. It counts through the term ''technical program'' added to _meta/domain.yml
+    cte_terms with this seed list.'
+  currency_note: 'Page prints ''Date of Adoption: 06/14/05'' and ''Date of Last Review: 06/22/22''; fetched through the Fetcher
+    on 2026-11-19.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-procedure-3-30-1
+  url: https://www.minnstate.edu/board/procedure/330p1.html
+  format: html
+  citation: Minnesota State System Procedure 3.30.1
+  title: System Procedure 3.30.1 Program Advisory Committees
+  doc_type: procedure
+  issuing_body: Minnesota State Chancellor, under Board Policy 3.30
+  tags:
+  - governance
+  - program-approval
+  - level-postsecondary
+  why_relevant: Standards each college and university's program advisory committee procedure for technical and career programs
+    must meet, and public accountability and evaluation. Made binding by Board Policy 3.30.
+  currency_note: 'Page prints ''Date of Adoption: 03/25/10'' and ''Date of Last Review: 05/09/22''; fetched through the Fetcher
+    on 2026-11-19.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-procedure-3-36-1
+  url: https://www.minnstate.edu/board/procedure/336p1.html
+  format: html
+  citation: Minnesota State System Procedure 3.36.1
+  title: System Procedure 3.36.1 Academic Programs (Part 3, authorized academic awards, subparts A and B)
+  doc_type: procedure
+  issuing_body: Minnesota State Chancellor, under Board Policy 3.36
+  slice:
+    section_start: Part 3. Authorized Academic Awards.
+    section_end_before: Subpart C. Program Credit Length Waivers for Associate and Baccalaureate Degrees
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'Only Part 3, subparts A and B, are CTE: the award standards for diplomas (at least 24 occupational or technical
+    credits) and the associate of applied science (60 credits, at least 30 in the occupational or technical field), with certificates
+    and the other awards in the same subpart riding along. The rest of the procedure is general academic program approval
+    and goes to corpus 3; the definitions of ''occupational program'' and ''technical credits'' are in Part 2 and are not
+    seeded (see left_out).'
+  currency_note: 'Page prints ''Date of Adoption: 8/01/07'' and ''Date of Last Review: 3/17/25''; fetched through the Fetcher
+    on 2026-11-19.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-procedure-3-36-1-4
+  url: https://www.minnstate.edu/board/procedure/336p1g4.html
+  format: html
+  citation: Minnesota State Operating Instruction 3.36.1.4
+  title: Operating Instruction 3.36.1.4 Stackable Credentials for Career and Technical Education Degrees, Diplomas, and Certificates
+  doc_type: procedure
+  issuing_body: Minnesota State Chancellor, under Board Policy 3.36 and System Procedure 3.36.1
+  tags:
+  - program-approval
+  - credentials
+  - credit-transfer
+  - level-postsecondary
+  why_relevant: Practices for applying all earned vocational and technical certificate and diploma credits toward the associate
+    degree in the same field (Minn. Stat. 136F.32), and requirements for designing and reviewing CTE degrees, diplomas and
+    certificates. Procedure 3.36.1 points to it for stackable credentials.
+  currency_note: 'Page prints ''Date of Adoption: 09/27/24'' and ''Date of Last Review:n/a''; fetched through the Fetcher
+    on 2026-11-19.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s1-administration
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-1-administration.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 1 - Administration of the Perkins V Grant
+  title: Section 1 - Administration of the Perkins V Grant
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'Minnesota State''s role as eligible agency, administration through the System Office with the Department
+    of Education''s Career and College Success Division, the formula grant to consortia. The Guide''s index page calls it
+    ''the main and trusted source of information'' for administering the Perkins V grant and says ''All grant recipients are
+    expected to adhere to the policies and procedures for audit compliance and program quality purposes''; that is the instrument
+    making it binding on consortia. Page ''Date of Implementation: 07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s2-the-perkins-v-act
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-2-the-perkins-v-act.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 2 - The Strengthening Career and Technical Education for the 21st
+    Century Act
+  title: Section 2 - The Strengthening Career and Technical Education for the 21st Century Act
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'The Guide''s account of Perkins V and its purposes. It paraphrases a federal instrument and is held because
+    it is a section of the Guide. The Guide''s index page calls it ''the main and trusted source of information'' for administering
+    the Perkins V grant and says ''All grant recipients are expected to adhere to the policies and procedures for audit compliance
+    and program quality purposes''; that is the instrument making it binding on consortia. Page ''Date of Implementation:
+    07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s3-program-planning-and-operation
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-3-program-planning-and-operation.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 3 - State Plan, Vision, Mission, Strategic Directions
+  title: Section 3 - State Plan, Vision, Mission, Strategic Directions
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'The state plan, the CTE vision and mission and five strategic directions. The Guide''s index page calls it
+    ''the main and trusted source of information'' for administering the Perkins V grant and says ''All grant recipients are
+    expected to adhere to the policies and procedures for audit compliance and program quality purposes''; that is the instrument
+    making it binding on consortia. Page ''Date of Implementation: 07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s4-minnesota-perkins-model
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-4-minnesota-perkins-model.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 4 - Minnesota Perkins Model
+  title: Section 4 - Minnesota Perkins Model
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'The 23-consortium model, state governance, state leadership responsibilities, consortium membership changes
+    and the annual application. The Guide''s index page calls it ''the main and trusted source of information'' for administering
+    the Perkins V grant and says ''All grant recipients are expected to adhere to the policies and procedures for audit compliance
+    and program quality purposes''; that is the instrument making it binding on consortia. Page ''Date of Implementation:
+    07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s5-high-quality-cte-programming
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-5-high-quality-cte-programming.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 5 - High-Quality CTE Programming
+  title: Section 5 - High-Quality CTE Programming
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'Programs of study criteria; secondary programs need Department of Education approval and postsecondary programs
+    Minnesota State approval under Policy 3.36 and Procedure 3.36.1; Perkins eligibility follows the CIP code assigned. The
+    Guide''s index page calls it ''the main and trusted source of information'' for administering the Perkins V grant and
+    says ''All grant recipients are expected to adhere to the policies and procedures for audit compliance and program quality
+    purposes''; that is the instrument making it binding on consortia. Page ''Date of Implementation: 07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s6-the-local-application
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-6-the-local-application.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 6 - The Local Application
+  title: Section 6 - The Local Application
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - funding
+  - accountability
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'What a consortium''s single annual local application, budget, equipment inventory and annual performance
+    report must contain. The Guide''s index page calls it ''the main and trusted source of information'' for administering
+    the Perkins V grant and says ''All grant recipients are expected to adhere to the policies and procedures for audit compliance
+    and program quality purposes''; that is the instrument making it binding on consortia. Page ''Date of Implementation:
+    07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s7-performance-indicators
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-7-performance-indicators.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 7 - Performance Indicators
+  title: Section 7 - Performance Indicators
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'Operational definitions of secondary and postsecondary participants and concentrators and of the core indicators,
+    state determined levels and improvement plans. The Guide''s index page calls it ''the main and trusted source of information''
+    for administering the Perkins V grant and says ''All grant recipients are expected to adhere to the policies and procedures
+    for audit compliance and program quality purposes''; that is the instrument making it binding on consortia. Page ''Date
+    of Implementation: 07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s7-accountability-reporting-and-cte-data
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-7-accountability-reporting-and-cte-data.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 7 - CTE Accountability and Reporting Data
+  title: Section 7 - CTE Accountability and Reporting Data
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'Secondary and postsecondary accountability reporting and data sources; state-approved secondary programs
+    and Minn. R. 3505.2550. The Guide''s index page calls it ''the main and trusted source of information'' for administering
+    the Perkins V grant and says ''All grant recipients are expected to adhere to the policies and procedures for audit compliance
+    and program quality purposes''; that is the instrument making it binding on consortia. Page ''Date of Implementation:
+    07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s8-distribution-of-perkins-and-financial-requirements
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-8-distribution-of-perkins-and-financial-requirements.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 8 - Distribution of Perkins Funding & Financial Requirements
+  title: Section 8 - Distribution of Perkins Funding & Financial Requirements
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'Perkins distribution: 85 percent to consortia by formula, leadership and administration shares, the 50/50
+    secondary and postsecondary split in consortia, the reserve. The Guide''s index page calls it ''the main and trusted source
+    of information'' for administering the Perkins V grant and says ''All grant recipients are expected to adhere to the policies
+    and procedures for audit compliance and program quality purposes''; that is the instrument making it binding on consortia.
+    Page ''Date of Implementation: 07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s9-requirements-local-uses-of-funds
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-9-requirements-local-uses-of-funds.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 9 Requirements for Local Uses of Funds
+  title: Section 9 Requirements for Local Uses of Funds
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'Required and permitted local uses of Perkins funds, size, scope and quality, supplement not supplant. The
+    Guide''s index page calls it ''the main and trusted source of information'' for administering the Perkins V grant and
+    says ''All grant recipients are expected to adhere to the policies and procedures for audit compliance and program quality
+    purposes''; that is the instrument making it binding on consortia. Page ''Date of Implementation: 07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s9-fund-usage-guidelines
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-9-fund-usage-guidelines.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 9 Fund Usage Guidelines
+  title: Section 9 Fund Usage Guidelines
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'Allowable cost guidance for Perkins funds, personnel time and effort reporting, consortium responsibilities.
+    The Guide''s index page calls it ''the main and trusted source of information'' for administering the Perkins V grant
+    and says ''All grant recipients are expected to adhere to the policies and procedures for audit compliance and program
+    quality purposes''; that is the instrument making it binding on consortia. Page ''Date of Implementation: 07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s9-equipment-capital-assets
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-9-equipment-capital-assets.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 9 - Equipment (Capital Assets)
+  title: Section 9 - Equipment (Capital Assets)
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'Equipment purchased with Perkins funds: inventory, use, disposition. The Guide''s index page calls it ''the
+    main and trusted source of information'' for administering the Perkins V grant and says ''All grant recipients are expected
+    to adhere to the policies and procedures for audit compliance and program quality purposes''; that is the instrument making
+    it binding on consortia. Page ''Date of Implementation: 07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s10-monitoring
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-10-monitoring.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 10 - Monitoring
+  title: Section 10 - Monitoring
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'State monitoring of consortia: risk assessment, fiscal and program reviews. The Guide''s index page calls
+    it ''the main and trusted source of information'' for administering the Perkins V grant and says ''All grant recipients
+    are expected to adhere to the policies and procedures for audit compliance and program quality purposes''; that is the
+    instrument making it binding on consortia. Page ''Date of Implementation: 07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s11-office-of-civil-rights-reviews
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-11-office-of-civil-rights-reviews.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 11 - Office of Civil Rights Compliance Reviews
+  title: Section 11 - Office of Civil Rights Compliance Reviews
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - special-populations
+  - governance
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'Civil rights compliance reviews of Perkins-funded programs. The Guide''s index page calls it ''the main and
+    trusted source of information'' for administering the Perkins V grant and says ''All grant recipients are expected to
+    adhere to the policies and procedures for audit compliance and program quality purposes''; that is the instrument making
+    it binding on consortia. Page ''Date of Implementation: 07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s12-retention-of-perkins-v-grant-records
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-12-retention-of-perkins-v-grant-records.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 12 - Retention of Perkins V Grants
+  title: Section 12 - Retention of Perkins V Grants
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'Retention of Perkins grant records. The Guide''s index page calls it ''the main and trusted source of information''
+    for administering the Perkins V grant and says ''All grant recipients are expected to adhere to the policies and procedures
+    for audit compliance and program quality purposes''; that is the instrument making it binding on consortia. Page ''Date
+    of Implementation: 07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s13-policies
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-13-policies.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 13 - Policies
+  title: Section 13 - Policies
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'Grant policies: withholding, termination, hearings and appeals. The Guide''s index page calls it ''the main
+    and trusted source of information'' for administering the Perkins V grant and says ''All grant recipients are expected
+    to adhere to the policies and procedures for audit compliance and program quality purposes''; that is the instrument making
+    it binding on consortia. Page ''Date of Implementation: 07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-s14-glossary
+  url: https://www.minnstate.edu/system/cte/operational-guide/section-14-glossary.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Section 14 - Perkins Glossary
+  title: Section 14 - Perkins Glossary
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'The Guide''s glossary of Perkins terms. The Guide''s index page calls it ''the main and trusted source of
+    information'' for administering the Perkins V grant and says ''All grant recipients are expected to adhere to the policies
+    and procedures for audit compliance and program quality purposes''; that is the instrument making it binding on consortia.
+    Page ''Date of Implementation: 07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-annual-workflow-table
+  url: https://www.minnstate.edu/system/cte/operational-guide/annual-workflow-table.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Perkins Annual Workflow Table
+  title: Perkins Annual Workflow Table
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'The annual Perkins workflow, described in a table. The Guide''s index page calls it ''the main and trusted
+    source of information'' for administering the Perkins V grant and says ''All grant recipients are expected to adhere to
+    the policies and procedures for audit compliance and program quality purposes''; that is the instrument making it binding
+    on consortia. Page ''Date of Implementation: 07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-guide-annual-workflow-swim-lane
+  url: https://www.minnstate.edu/system/cte/operational-guide/annual-workflow-swim-lane.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide, Perkins Annual Workflow Swimlane
+  title: Perkins Annual Workflow Swimlane
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'The annual Perkins workflow as a swim lane. The Guide''s index page calls it ''the main and trusted source
+    of information'' for administering the Perkins V grant and says ''All grant recipients are expected to adhere to the policies
+    and procedures for audit compliance and program quality purposes''; that is the instrument making it binding on consortia.
+    Page ''Date of Implementation: 07/01/2026''.'
+  currency_note: 'Fetched through the Fetcher on 2026-11-19; the page prints ''Date of Implementation: 07/01/2026'' and a
+    ''Date of Last Review'' that is 0/0/0 or a 2026 date. The older Operational Guide pages that the research note read were
+    at the same addresses.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-pos-guide
+  url: https://www.minnstate.edu/system/cte/programs/programs-of-study.html
+  format: html
+  citation: Minnesota State and Minnesota Department of Education, State-Recognized Programs of Study User Guide
+  title: State-Recognized Programs of Study User Guide
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education), with the Minnesota
+    Department of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - level-secondary
+  - level-postsecondary
+  why_relevant: Part A secondary and postsecondary requirements for approved CTE programs (the five Department of Education
+    required components, citing Minn. R. 3505.1100 and 3505.2550, and the Minnesota State approval process), Part B the checklist
+    of minimum requirements to be a state-recognized program of study ('All components listed below are required'), and the
+    rubrics. Operational Guide section 5 links it.
+  currency_note: Fetched through the Fetcher on 2026-11-19; the page prints no date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-consortia
+  url: https://www.minnstate.edu/system/cte/perkins-consortia.html
+  format: html
+  citation: Minnesota State, MN Perkins Consortia and Contacts
+  title: MN Perkins Consortia and Contacts
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: The designated list of the 23 Perkins/CTE consortia and their college and school district members, and the
+    procedure for appointing consortium coordinators and fiscal agents (written notice to the state director). The state plan
+    established the consortium structure and the Operational Guide (section 4) makes membership changes subject to state approval,
+    which makes the list binding. Per-consortium reports and applications are linked files, not seeded.
+  currency_note: Fetched through the Fetcher on 2026-11-19; the page prints no date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-accountability-resources
+  url: https://www.minnstate.edu/system/cte/consortium-resources/accountabilityresources.html
+  format: html
+  citation: Minnesota State, Perkins accountability resources
+  title: Accountability Resources
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  why_relevant: Postsecondary accountability definitions and cohort reporting structure (System Research, 'February 12, 2021'),
+    CTE student population definitions, data sources for special populations and the rules for requesting a change to a consortium
+    performance level. Section 7 of the Operational Guide sends consortia to it for reporting.
+  currency_note: Fetched through the Fetcher on 2026-11-19; the embedded definitions document is dated February 12, 2021.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-improvement-plan-guide
+  url: https://www.minnstate.edu/system/cte/perkins-local-application/improvement-plan-guide.html
+  format: html
+  citation: Minnesota State, Perkins Improvement Plan Guide
+  title: Improvement Plan Guide
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  why_relevant: A consortium that fails to meet 90 percent of a local state determined performance level must complete an
+    improvement plan and file it with the local application due May 1; SDPL revision requests and the state's annual review.
+  currency_note: Fetched through the Fetcher on 2026-11-19; the page prints no date.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-form-assurances
+  url: https://www.minnstate.edu/system/cte/perkins-local-application/documents/statement-of-assurance-fy27-template.docx
+  format: docx
+  citation: 'Minnesota State, Perkins local application: Statements of Assurance (FY27)'
+  title: Statements of Assurance (FY27)
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A blank form or template: out by type (spec, Out: kept as stubs). Linked from the Perkins Local Application
+    page under ''Required Local Application Documents and Templates''.'
+  why_relevant: A document each consortium must submit with its Perkins local application; listed on the page.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-form-local-application
+  url: https://www.minnstate.edu/system/cte/perkins-local-application/documents/perkins-v-local-application-narrative-fy27-template.docx
+  format: docx
+  citation: 'Minnesota State, Perkins local application: Perkins V Local Application (FY27)'
+  title: Perkins V Local Application (FY27)
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A blank form or template: out by type (spec, Out: kept as stubs). Linked from the Perkins Local Application
+    page under ''Required Local Application Documents and Templates''.'
+  why_relevant: A document each consortium must submit with its Perkins local application; listed on the page.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-form-clna-results
+  url: https://www.minnstate.edu/system/cte/perkins-local-application/documents/clna-results-priorities-template.docx
+  format: docx
+  citation: 'Minnesota State, Perkins local application: CLNA Results & Priorities (FY27)'
+  title: CLNA Results & Priorities (FY27)
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A blank form or template: out by type (spec, Out: kept as stubs). Linked from the Perkins Local Application
+    page under ''Required Local Application Documents and Templates''.'
+  why_relevant: A document each consortium must submit with its Perkins local application; listed on the page.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-form-budget
+  url: https://www.minnstate.edu/system/cte/perkins-local-application/combined-secondary-postsecondary-budget-fy27-template.xlsx
+  format: xlsx
+  citation: 'Minnesota State, Perkins local application: Combined Secondary Postsecondary Budget (FY27)'
+  title: Combined Secondary Postsecondary Budget (FY27)
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A blank form or template: out by type (spec, Out: kept as stubs). Linked from the Perkins Local Application
+    page under ''Required Local Application Documents and Templates''. A spreadsheet; the corpus has no xlsx reader.'
+  why_relevant: A document each consortium must submit with its Perkins local application; listed on the page.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-form-budget-revised
+  url: https://www.minnstate.edu/system/cte/perkins-local-application/revised-combined-secondary-postsecondary-budget-fy27-5-4-2026.xlsx
+  format: xlsx
+  citation: 'Minnesota State, Perkins local application: Revised combined secondary postsecondary budget (FY27), file dated
+    5-4-2026'
+  title: Revised combined secondary postsecondary budget (FY27), file dated 5-4-2026
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A blank form or template: out by type (spec, Out: kept as stubs). Linked from the Perkins Local Application
+    page under ''Required Local Application Documents and Templates''. The page links it with no link text. A spreadsheet;
+    the corpus has no xlsx reader.'
+  why_relevant: A document each consortium must submit with its Perkins local application; listed on the page.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-perkins-form-improvement-plan
+  url: https://www.minnstate.edu/system/cte/perkins-local-application/improvement-plan-template-5-08-2026.docx
+  format: docx
+  citation: 'Minnesota State, Perkins local application: Improvement Plan template, file dated 5-08-2026'
+  title: Improvement Plan template, file dated 5-08-2026
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A blank form or template: out by type (spec, Out: kept as stubs). Linked from the Perkins Local Application
+    page under ''Required Local Application Documents and Templates''.'
+  why_relevant: A document each consortium must submit with its Perkins local application; listed on the page.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: mn-mde-cte-program-approval
+  url: https://education.mn.gov/MDE/dse/cte/progApp/index.htm
+  format: html
+  citation: Minnesota Department of Education, secondary CTE program approval, and the Table of Career and Technical Education
+    Programs and Licenses (Minn. R. 3505.1000)
+  title: MDE Program Approval web page (secondary career and technical education program approval)
+  doc_type: procedure
+  issuing_body: Minnesota Department of Education
+  tags:
+  - program-approval
+  - educators
+  - programs-of-study
+  - level-secondary
+  stub: true
+  stub_reason: The host refuses an honest fetch. Through the Fetcher (curl on challenge) on 2026-11-19, education.mn.gov/MDE/dse/cte/progApp/index.htm,
+    /MDE/dse/cte/ and /MDE/index.htm each answered HTTP 200 with a Radware bot-challenge page ('Radware Page, Verifying your
+    browser before proceeding...'), not the instrument. The page is linked as 'MDE Program Approval web page' by Operational
+    Guide section 7. Minn. R. 3505.1000 makes the 'Table of Career and Technical Education Programs and Licenses' kept by
+    the Department's secondary CTE division the list of programs and licences for 'appropriately licensed staff'; its own
+    address was not found.
+  why_relevant: The secondary program approval process and the designation list that Minn. R. 3505.1000 makes binding.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-dol-plan
+  url: https://wioaplans.dol.gov/node/452011
+  format: html
+  citation: Minnesota PYs 2024-2027
+  title: Minnesota PYs 2024-2027 (WIOA Combined State Plan), plan page on the DOL WIOA State Plan Portal
+  doc_type: perkins_plan
+  issuing_body: U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  watch_only: true
+  why_relevant: The plan page watched for a new or modified plan; the four Perkins blocks are nodes 543786, 544071, 544356
+    and 544641. The portal's download map lists no 2026 entry for Minnesota.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-guide-index
+  url: https://www.minnstate.edu/system/cte/operational-guide/index.html
+  format: html
+  citation: Minnesota Perkins V Operational Guide
+  title: Operational Guide (index)
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: 'Table of contents of the Operational Guide: a new or retired section shows here.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-cte-resources
+  url: https://www.minnstate.edu/system/cte/consortium-resources/index.html
+  format: html
+  citation: Operational Guide and Resources
+  title: Operational Guide and Resources
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: Index of the Guide, accountability resources and the advisory committee handbook.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-cte-home
+  url: https://www.minnstate.edu/system/cte/index.html
+  format: html
+  citation: Minnesota Career and Technical Education
+  title: Minnesota Career and Technical Education (CTE and Perkins V home)
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: 'The CTE site''s menu: a new page shows here.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-cte-programs
+  url: https://www.minnstate.edu/system/cte/programs/index.html
+  format: html
+  citation: Minnesota Programs of Study
+  title: Minnesota Programs of Study
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - programs-of-study
+  watch_only: true
+  why_relevant: Overview of programs of study, the seven criteria and the Minnesota career fields and clusters list.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-cte-local-application
+  url: https://www.minnstate.edu/system/cte/perkins-local-application/index.html
+  format: html
+  citation: Perkins Local Application
+  title: Perkins Local Application
+  doc_type: procedure
+  issuing_body: Minnesota State System Office, Academic Affairs Division (Career and Technical Education)
+  tags:
+  - funding
+  watch_only: true
+  why_relevant: Dates, required documents and guidance for the local application; the forms are stubs.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-board-policy-index
+  url: https://www.minnstate.edu/board/policy/index.html
+  format: html
+  citation: Minnesota State Board policies and procedures
+  title: Board Policies and System Procedures (index)
+  doc_type: policy
+  issuing_body: Minnesota State Board of Trustees
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: 'The Board policy library: new CTE policies or procedures show here.'
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-stat-136f
+  url: https://www.revisor.mn.gov/statutes/cite/136F/full
+  format: html
+  citation: Minn. Stat. chapter 136F
+  title: Minnesota Statutes chapter 136F (Minnesota State Colleges and Universities)
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: Chapter page watched for new or amended CTE sections (2026 Statutes); seeded sections of chapter 136F are
+    single section pages.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-stat-124d
+  url: https://www.revisor.mn.gov/statutes/cite/124D/full
+  format: html
+  citation: Minn. Stat. chapter 124D
+  title: Minnesota Statutes chapter 124D (Education Programs)
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: Chapter page watched for new or amended CTE sections (2026 Statutes); seeded sections of chapter 124D are
+    single section pages.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-stat-122a
+  url: https://www.revisor.mn.gov/statutes/cite/122A/full
+  format: html
+  citation: Minn. Stat. chapter 122A
+  title: Minnesota Statutes chapter 122A (Teachers and other education professionals)
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: Chapter page watched for new or amended CTE sections (2026 Statutes); seeded sections of chapter 122A are
+    single section pages.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-stat-120b
+  url: https://www.revisor.mn.gov/statutes/cite/120B/full
+  format: html
+  citation: Minn. Stat. chapter 120B
+  title: Minnesota Statutes chapter 120B (Curriculum and assessment)
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: Chapter page watched for new or amended CTE sections (2026 Statutes); seeded sections of chapter 120B are
+    single section pages.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-stat-123a
+  url: https://www.revisor.mn.gov/statutes/cite/123A/full
+  format: html
+  citation: Minn. Stat. chapter 123A
+  title: Minnesota Statutes chapter 123A (School district cooperation)
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: Chapter page watched for new or amended CTE sections (2026 Statutes); seeded sections of chapter 123A are
+    single section pages.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-stat-136d
+  url: https://www.revisor.mn.gov/statutes/cite/136D/full
+  format: html
+  citation: Minn. Stat. chapter 136D
+  title: Minnesota Statutes chapter 136D (Intermediate and technical college districts)
+  doc_type: statute
+  issuing_body: Minnesota Legislature; published by the Office of the Revisor of Statutes
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: Chapter page watched for new or amended CTE sections (2026 Statutes); seeded sections of chapter 136D are
+    single section pages.
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-rule-3505
+  url: https://www.revisor.mn.gov/rules/3505/
+  format: html
+  citation: Minn. R. chapter 3505
+  title: 'Minnesota Rules chapter 3505: Secondary Vocational Education (table of parts)'
+  doc_type: rule
+  issuing_body: Minnesota Department of Education; Minnesota Administrative Rules; published by the Office of the Revisor
+    of Statutes
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: Table of parts watched for new or changed parts (the table of parts is not the seeded text).
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-rule-3517
+  url: https://www.revisor.mn.gov/rules/3517/
+  format: html
+  citation: Minn. R. chapter 3517
+  title: 'Minnesota Rules chapter 3517: Secondary Vocational Licenses (table of parts)'
+  doc_type: rule
+  issuing_body: Minnesota Department of Education; Minnesota Administrative Rules; published by the Office of the Revisor
+    of Statutes
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: Table of parts watched for new or changed parts (the table of parts is not the seeded text).
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-rule-8710
+  url: https://www.revisor.mn.gov/rules/8710/
+  format: html
+  citation: Minn. R. chapter 8710
+  title: 'Minnesota Rules chapter 8710: Teacher and Other School Professional Licenses (table of parts)'
+  doc_type: rule
+  issuing_body: Professional Educator Licensing and Standards Board; Minnesota Administrative Rules; published by the Office
+    of the Revisor of Statutes
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: Table of parts watched for new or changed parts (the table of parts is not the seeded text).
+  jurisdiction: minnesota
+  recheck: monthly
+- id: watch-eo-walz
+  url: https://www.lrl.mn.gov/execorders/eoresults.aspx?gov=44
+  format: html
+  citation: Minnesota executive orders, Governor Walz
+  title: Executive orders of Governor Tim Walz (Legislative Reference Library list)
+  doc_type: executive_order
+  issuing_body: Minnesota Legislative Reference Library (compiled list)
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: A compiled list of the current governor's orders, watched for a CTE order. The governor's own site refuses
+    the Fetcher (see left_out).
+  jurisdiction: minnesota
+  recheck: monthly
+left_out:
+- text: 'Minn. Stat. 136F.05 (missions), 136F.30 (courses and programs), 136F.31 (centers of excellence), 136F.52 (local advisory
+    committees), 135A.052 (postsecondary missions), 135A.08 (credit transfer) and 124D.09 and 124D.091 (postsecondary enrollment
+    and concurrent enrollment aid): read in the Revisor pages. They apply to every program of the system or of every postsecondary
+    segment, or to dual credit, so under the inclusion test they go to corpus 3 (academic program approval and governance)
+    or corpus 4 (dual credit). 136F.05 and 136F.30 use ''programs of study'' for all programs, including graduate. 135A.052(1)
+    prints ''the technical colleges shall offer vocational training and education''. 124D.09 subdivision 5a (CTE courses at
+    Minnesota State for grade 10 pupils) and 124D.091 subdivision 2 (technical courses in an approved CTE program of study)
+    are the CTE-specific parts; the sections are mostly general dual credit, so they stay with corpus 4 and the owner may
+    add them as slices.'
+- text: 'Minn. Stat. 136F.38 (workforce development scholarships) and 136A.1275 (student teacher grants in shortage areas,
+    one listed area is CTE): student aid paid to students, corpus 5.'
+- text: 'Minn. Stat. 136F.36 (technical college carpentry program construction authority) and Minnesota State System Procedure
+    6.7.4 (Carpentry Program Administration): real property sale and construction rules for the technical colleges'' instructional
+    building programs; the texts print none of the CTE terms. 136F.59 (technical equipment): its subdivisions are repealed,
+    only a cooperation clause remains. 136F.28 (Southwest Asia veterans; technical colleges): veterans'' benefits.'
+- text: 'Minn. Stat. 120B.018, 120B.021, 120B.13, 120B.115, 120B.241 and 120B.307 (definitions, required standards, advanced
+    placement reports, regional centers, computer science, college and career readiness): general K-12 provisions that mention
+    career and technical education or career pathways once or twice (read in the chapter 120B page), which the domain pack
+    puts out except as CTE-specific slices. 122A.60 (staff development, clause 9), 122A.092 and 122A.15: the same.'
+- text: 'Minn. Stat. 123A.21, 123A.24, 123A.27, 123A.33, 123A.36 and 123A.443 (service cooperatives, withdrawal, reserved
+    revenue, employees and consolidation plans) and 123A.06 (state-approved alternative programs): general school district
+    cooperation rules that name vocational centers or secondary vocational programs among others; 123A.22 is the CTE section
+    and is seeded. 123B.36, 123B.39, 123B.76 (fees, postsecondary programs, expenditure reporting), 136D.01, 136D.21, 136D.41
+    and 136D.81 (intermediate and joint technical college district formation) and 123B.045 (site-governed schools, lists the
+    Carl Perkins Act among federal revenues): general finance or district structure with a passing mention. 136D.73 is seeded.'
+- text: 'Minn. Stat. 124D.52 (adult basic education; ''occupational education providers'' and career pathways): adult education
+    under WIOA Title II, corpus 2. 116L.43 (transformative career pathways workforce grants), 116L.665 and 116L.666 (workforce
+    development board and areas), 116L.364 and 116L.62 (youth and job training programs), 116J.545 and 116J.9921, 116L.03:
+    workforce and WIOA Title I provisions that use ''career pathway'' or ''vocational'' in passing, in no corpus. 178.02 and
+    178.036 (apprenticeship advisory board and standards, which name career and technical education): apprenticeship law,
+    in no corpus. 124D.505 (Minnesota career information system): career information for all students, not under CTE authority.'
+- text: 'Minn. Stat. 4.035 subdivision 3 (read in the Revisor page): a governor''s executive order ''shall expire 90 days
+    after the date that the governor who issued the order leaves office'' unless it says otherwise. No executive order in
+    force on CTE was found. The Legislative Reference Library list (a compiled copy, not the issuer; the governor''s site
+    mn.gov/governor answered the Fetcher with a Radware bot-challenge page on 2026-11-19, so it is not a source we can use)
+    was scanned by title for every order: the only vocational one is Executive Order 56 of 1973 (state advisory council for
+    vocational education, Governor Anderson), which expired under that rule; titles about workforce councils (95-13, 92-3,
+    83-12) and the career information service (86-9, 79-35) are not CTE; Walz-era titles are education emergency orders (2020)
+    and health professions education (23-09). A full-text search of the orders was not run; the Walz list is watched.'
+- text: 'Minnesota Rules: no rule chapter of the Minnesota State Colleges and Universities was found in the Revisor''s table
+    of chapters (the old technical college board chapters 3515, 3700, 3709, 8480 and 8500 are wholly repealed or obsolete,
+    and 8750, secondary vocational licensure, is repealed in full): Minnesota State governs through Board policy. In chapter
+    8710 the other licence parts (such as agriculture, business, family and consumer science and technology education fields)
+    print none of the CTE terms and the Tier parts that are seeded are the ones that name CTE; chapters 3500, 3501, 3512,
+    3525, 3530, 3535, 3545, 3550, 3560, 8700 and 8705 were swept for the term list: hits are single passing mentions (3500.1000,
+    3525.0210, 3525.0755, 3525.1329, 3525.2900, 3545.0600, 8705.1010) and are left out.'
+- text: 'No CTE-specific state funding for colleges was found (the ticket asked to confirm or record this): Minn. Stat. chapter
+    136F, the Board policy index (5.9 covers budget planning) and chapters 135A and 136A hold none. The CTE funding in statute
+    is secondary (124D.4531, 124D.454) and the consortium grants of 124D.4536 (service cooperatives, with higher education
+    institutions as partners). Appropriations in session laws were not searched. Minnesota State''s internal allocation framework
+    was not found.'
+- text: 'Minnesota State Board Policy 3.36 (Academic Programs) and its Part 4 on award authority (technical colleges may confer
+    certificates, diplomas, the associate of science and the associate of applied science), System Procedure 3.36.1 Parts
+    1, 2 and 4 to 7 (including the definitions of ''occupational program'' and ''technical credits'' in Part 2), System Procedure
+    3.36.2 (micro-credentials, one CTE mention): general academic program approval for all programs, corpus 3; only 3.36.1
+    Part 3 subparts A and B and Operating Instruction 3.36.1.4 are CTE and are seeded. The Academic Programs page (system/asa/academicaffairs/programs)
+    links the official inventory of academic programs, which covers every program and is behind a StarID sign-in; no published
+    list of Perkins-eligible CIP codes was found.'
+- text: 'Minnesota State Board Policies 3.32 and System Procedure 3.32.1 (faculty qualifications; subpart B sets minimum education
+    and occupational experience for ''career, technical, and professional credential fields''), 3.38 and 3.38.1 (career information
+    for all students), 3.31 (graduate follow-up), 3.24 and 3.24.1 (college type and mission), 3.35 (credit for prior learning,
+    corpus 4), 3.5 (PSEO, corpus 4), 3.21 (transfer, corpus 4), 8.5 (local advisory committees of campuses): general policies;
+    the CTE-specific text of 3.32.1 subpart B uses ''career, technical, and professional'' rather than a term on the list,
+    so the owner may add it with a term.'
+- text: 'Minnesota State CTE site pages not seeded: Advisory Committee Handbook (a how-to handbook, ''developed to help you'',
+    not made binding; the binding requirements are Board Policy 3.30, System Procedure 3.30.1 and Minn. R. 3505.1400), Comprehensive
+    Local Needs Assessment Guide (guidance that translates the federal requirement; the Operational Guide section 6 and the
+    plan are the binding texts), Special Populations page (explanatory), Public Comment page (proposed state determined performance
+    levels for grant year 7 with no comment open; proposed, not adopted, and the plan''s levels are in plan block d), FY27
+    Application Presentation (webinar content), Program of Study Search (a search tool), Professional Development, CTE Events,
+    Leadership Grants (two grant notices, ''Open: TBD'') and Staff Directory (a directory).'
+- text: 'Minnesota State''s 2025 plan update ''submitted 5-9-2025'': the file minnstate.edu/system/cte/2025-minnesota-state-plan-update-submitted-5-9-2025.pdf
+    and a guessed page under the CTE path answered HTTP 200 through the Fetcher on 2026-11-19 with the Minnesota State ''Error
+    404: Page Not Found'' page (17,248 bytes, the same as the soft 404 the research note recorded), so there is nothing to
+    seed; the plan on the DOL portal is the source of record. The minnstate.edu board procedure index and the 336p1g2 and
+    336p1g3 addresses are the same soft 404.'
+- text: The state labour agency's WIOA page (mn.gov/deed/gwdb/priorities/wioa/, which the research note says links the combined
+    plan PDF) and the governor's site answered the Fetcher with a Radware bot-challenge page on 2026-11-19 (HTTP 200, 'Radware
+    Bot Manager Captcha'), so they are not read; the combined plan's Perkins blocks are taken from the DOL portal, the source
+    of record (spec, Perkins plans 4). The Perkins sections of the 2020-2023 and 2022-2023 (Mod) plans on the portal are earlier
+    plans, replaced by the 2024-2027 plan under the same ids (spec, Perkins plans 3). The rest of the combined plan (Title
+    I, Title II adult education, Wagner-Peyser, vocational rehabilitation, TANF and the other partner programs) is not CTE;
+    Title II goes to corpus 2.
+- text: 'Minn. Stat. 124D.4536 and the Operational Guide name the Minnesota Service Cooperatives and consortia as bodies;
+    no interagency agreement between Minnesota State and the Department of Education (Operational Guide section 1: the System
+    Office ''negotiates the level of responsibility'' with the Department; Minn. R. 3505.1700: ''a cooperative agreement between
+    the commissioner of education and Minnesota State Colleges and Universities'') was found published; agreements are stubs
+    by type and this one has no public address.'
+- text: 'Minn. Stat. 116J.4011 (labor market information; ''program of study'' in a data list) and 136A.822, 136A.827, 136A.645,
+    136A.8225 (private career school licensing and refunds, OHE; they use ''program of study'' and ''occupational training''):
+    labor market data and private school consumer protection, not state CTE governance; private career schools are not CTE
+    as Perkins defines it for a state-level CTE body.'

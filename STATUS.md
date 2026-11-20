@@ -16,7 +16,7 @@ Generated 2026-11-19. Non-authoritative; see DISCLAIMER.md.
 
 ## Source manifest
 
-113 declared source(s) across 1 group(s) in `sources`.
+209 declared source(s) across 2 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
