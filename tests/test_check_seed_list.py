@@ -147,6 +147,21 @@ def test_duplicate_id_and_duplicate_url_fail():
     assert any("duplicate url" in m for m in errs(entry(), other))
 
 
+def test_stubs_may_share_a_url_that_holds_every_states_record():
+    """ED's Perkins Web Portal is one log-in page for every state's cover page, assurances and budget,
+    so each state stubs the same url. A stub has no document, so two stubs cannot put one instrument in
+    the corpus twice, which is what the duplicate-url rule prevents."""
+    portal = dict(url="https://perkins.ed.gov/", stub=True, stub_reason="log-in portal",
+                  issuing_body="U.S. Department of Education")
+    assert errs(entry(id="or-portal", **portal), entry(id="mn-portal", **portal)) == []
+
+
+def test_a_url_shared_by_a_stub_and_a_document_is_still_a_duplicate():
+    stub = entry(id="or-stub", stub=True, stub_reason="refused", issuing_body="State Board")
+    assert any("duplicate url" in m for m in errs(stub, entry(id="or-doc")))
+    assert any("duplicate url" in m for m in errs(entry(id="or-doc"), stub))
+
+
 # ---- the one slice shape the shared check knows: a section range ----
 
 RNG = {"section_start": "12", "section_end_before": "13"}

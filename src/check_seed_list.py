@@ -14,7 +14,7 @@ edits those lines by regex when it records a baseline).
 Rules: a key written twice anywhere in the file (e.g. two `sources:` blocks) fails; every entry has the required fields, non-empty; `doc_type` and
 `tags` take only values from domain.yml, and a document (not a watched index page) carries at least one
 `level-*` tag (docs/spec.md, Corpus rules 1), a perkins_plan all of them (spec, Levels); `format` is declared from a known set; ids and
-urls are unique; a stub carries `stub_reason` and `issuing_body`; `stub` and `watch_only` are true booleans
+urls are unique, except that stubs may share one (ED's Perkins portal); a stub carries `stub_reason` and `issuing_body`; `stub` and `watch_only` are true booleans
 and never both. A state file with no entries fails.
 """
 from __future__ import annotations
@@ -65,6 +65,8 @@ def check(manifest: dict, domain: dict) -> list[str]:
     errors: list[str] = []
     ids: set = set()
     urls: set = set()   # (url, slice) pairs
+    stub_urls: set = set()  # urls held only by unsliced stubs so far
+    doc_urls: set = set()   # urls held by any other entry
     for i, e in enumerate(sources):
         if not isinstance(e, dict):
             errors.append(f"entry #{i}: not a mapping")
@@ -80,12 +82,18 @@ def check(manifest: dict, domain: dict) -> list[str]:
         # Several documents may be slices of one source file (a Colorado title file): the unit
         # that must be unique is the url plus the slice, and a url shared with an unsliced entry
         # is still a duplicate.
+        # Stubs may share a url with each other and nothing else: a stub has no document, so two
+        # stubs cannot put one instrument in the corpus twice. Every state stubs ED's Perkins Web
+        # Portal (one log-in page for every state's cover page, assurances and budget) at one url.
         sl = e.get("slice")
         key = (e.get("url"), tuple(sorted(sl.items())) if isinstance(sl, dict) else None)
-        if key in urls or (e.get("url"), None) in urls or (key[1] is None and any(
-                u == e.get("url") for u, _ in urls)):
+        is_stub = e.get("stub") is True and key[1] is None
+        if not (is_stub and e.get("url") in stub_urls and e.get("url") not in doc_urls) and (
+                key in urls or (e.get("url"), None) in urls or (key[1] is None and any(
+                    u == e.get("url") for u, _ in urls))):
             bad("duplicate url")
         urls.add(key)
+        (stub_urls if is_stub else doc_urls).add(e.get("url"))
         if "slice" in e and e["slice"] is not None:
             # a section range of one file (a title PDF, a chapter page): the printed number of the first
             # section and of the section whose heading ends the slice (that section is not in it); a state's
