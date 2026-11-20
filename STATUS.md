@@ -6,25 +6,30 @@ Generated 2026-11-20. Non-authoritative; see DISCLAIMER.md.
 
 | doc_type | count |
 |---|---|
-| statute | 107 |
-| rule | 94 |
-| procedure | 92 |
-| perkins_plan | 38 |
-| policy | 26 |
-| executive_order | 2 |
+| procedure | 174 |
+| statute | 112 |
+| rule | 99 |
+| policy | 62 |
+| perkins_plan | 53 |
+| executive_order | 3 |
 
-**Total: 359**
+**Total: 503**
 
 ## Source manifest
 
-554 declared source(s) across 6 group(s) in `sources`.
+750 declared source(s) across 8 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
-359 of 359 document(s) overdue for re-verification.
+503 of 503 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
+| ak-as-14-17-420 | statute | never |
+| ak-as-14-20-025 | statute | never |
+| ak-as-14-35 | statute | never |
+| ak-as-23-15-820 | statute | never |
+| ak-as-37-10-200 | statute | never |
 | id-idc-33-1002g | statute | never |
 | id-idc-33-1004b | statute | never |
 | id-idc-33-123 | statute | never |
@@ -70,10 +75,5 @@ Generated 2026-11-20. Non-authoritative; see DISCLAIMER.md.
 | mn-stat-122a-182 | statute | never |
 | mn-stat-122a-183 | statute | never |
 | mn-stat-123a-22 | statute | never |
-| mn-stat-124d-34 | statute | never |
-| mn-stat-124d-355 | statute | never |
-| mn-stat-124d-452 | statute | never |
-| mn-stat-124d-4531 | statute | never |
-| mn-stat-124d-4536 | statute | never |
-| … | *309 more* | |
+| … | *453 more* | |
 
