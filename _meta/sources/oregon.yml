@@ -212,7 +212,7 @@ sources:
   why_relevant: 'ODE grant program funding summer extended-duty contracts to manage ''approved programs of study in agricultural
     science and technology''; the teacher must hold an agriculture endorsement and the district''s calendar is reviewed
     by a department specialist for ''career and technical agricultural education''. Implemented by OAR 581-017-0601 to -0616
-    (history note of the rules: 2019 OL Ch. 588, Sec. 3, as this section''s note [2019 c.588 §3]).'
+    (the rules print "Statutory/Other Authority: 2019 OL Ch. 588, Sec. 3", the act of this section''s history note [2019 c.588 §3]).'
   currency_note: Read from the Legislature's page for ORS chapter 327 (2025 Edition) fetched through the Fetcher on 2026-11-19;
     the section is printed with its history note and no repeal, renumbering or later-operative note, and it is not in the
     2026 A&R table.
@@ -1810,7 +1810,7 @@ sources:
   recheck: quarterly
   why_relevant: 'Process documents for Secondary Career Pathway funding, the money OAR 581-017-0287 to -0297 and ORS 327.372
     set up: how districts read the milestones report that shows qualifying students and points (the data OAR 581-017-0294(2)
-    has ODE determine and verify). PDF modified 2026-10-20.'
+    has ODE determine and report to the CTE Regional Coordinators for verification of accuracy). PDF modified 2026-10-20.'
 - id: or-postsecondary-clna-guide
   sha256: "e393962ec2ac1f02f83ea9432d4e019825a4551bd0b609f682795f5501fa3728"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/Postsecondary%20CTE%20CLNA%20Guide%20%283%29.docx
@@ -2264,9 +2264,15 @@ left_out:
     approval and governance (corpus 3), and OAR 589-006-0300 cites them.'
 - text: 'ORS 341.455 (credit for career school courses; transcripting fee, no CTE term in the text): out. ORS 341.665 is
     seeded (college-side apprenticeship funding, kept under the spec''s exception).'
-- text: 'ORS 327.856, 327.868 and 327.874 (Measure 98 fund, college-level use, requirements for use): only 327.865 is the
-    CTE use and is seeded. 327.868 is dual credit (corpus 4); 327.856 and 327.874 prints the fund amounts and the three
-    uses together.'
+- text: 'ORS 327.856, 327.868, 327.874 and 327.883 (Measure 98 fund, college-level use, requirements for use, rules for
+    eligibility and biennial plans), read in the chapter 327 page: only 327.865 is the CTE use and is seeded (the research
+    note''s default, 04 section 7). 327.868 is dual credit (corpus 4). 327.856 prints the fund amounts and no CTE term.
+    327.874 and 327.883 do print the CTE term ''career and technical education'' (327.874(2) to (4): the portions a district
+    must use for the CTE, college-level and dropout-prevention purposes together, the up-to-15-percent shift between
+    them, and a preference for STEM in CTE programs and college-level opportunities; 327.883(2)(a) to (c): what a biennial
+    plan must show for the three uses together), so they pass the term test; they are left out because each applies to
+    the whole three-use fund, which no sibling corpus owns but which is not CTE alone, the same ground on which OAR chapter
+    581, division 13, the rules implementing them, are left out. The owner may add either as a funding section.'
 - text: 'ORS 327.180 (allowed uses of Student Investment Account grants; CTE is one use among many) and 329.451 (high school
     diploma requirements): general K-12 provisions that mention CTE, which the domain pack puts out except as CTE-specific
     slices.'
@@ -2298,7 +2304,7 @@ left_out:
     services a reengagement program offers, and 581-017-0660 (Early Indicator and Intervention System: Definitions), which
     lists ''career and technical education (CTE)'' among accelerated learning programs in a definition of student success
     measures: each mentions CTE in passing inside a list in a definition for a program whose subject is not CTE (reengagement,
-    early warning), so the provision goes to the corpus that owns its subject. The rest of the division (0005-0220, 0321-0333,
+    early warning), so the provision goes to the corpus that owns its subject. The rest of the division (0005-0220, 0312 and 0318 (Regional STEM Hubs: criteria, reporting), 0321-0333,
     0337-0430, 0432-0447, 0550-0565, 0620-3035: equity, farm-to-school, early literacy, reengagement, student success plans,
     accelerated college credit grants and others): not CTE. Note 04''s group 581-017-0301 and -0302 are seeded.'
 - text: 'OAR 581-022-2000 (Diploma Requirements) and 581-022-2055 (Career Education): K-12 standards that mention CTE only
@@ -2320,6 +2326,14 @@ left_out:
     ODE''s plan page); and, from note 04 only (not fetched here), the 2019 transition plan, the 2020 plan and its federal
     approval letter on the PCRN file store, and the January 2024 draft of the current plan: replaced instruments (spec,
     Corpus rules 8, in force only; Perkins plans 3). Git history is the record.'
+- text: 'Two leads of note 04 section 4 that were not opened: a ''2024-2027 CTE State Plan.docx'' under oregon.gov/workforceboard/about/Documents/
+    (found by search, no full url recorded, so nothing to confirm at the official site; the current plan is seeded from
+    ODE''s file) and the State Library record at digitalcollections.library.oregon.gov/nodes/view/188915 (a ''2019 Oregon
+    state plan for career and technical education'' under the Perkins Act of 2006, that is a Perkins IV plan: a replaced
+    instrument, only historical).'
+- text: 'Older copies of the Oregon Community College Policy and Process Book (a ''2023_...'' path and an ''Academic-Approval/...''
+    path, seen in note 04 section 5 from searches only): replaced copies of the book seeded at HECC''s current path (July
+    2026 edition).'
 - text: 'ODE''s yearly CTE State Plan accomplishment reports and reflections (2021-22, 2022-23, 2023-24, 2020-2024 summaries
     and combined highlights, link labels read on ODE''s plan page): self-reported reports on the plan, not the plan.'
 - text: 'Appendix K of the 2024-2028 plan (CTE Policy Guidebook): not a document of its own, the plan''s text and ODE''s

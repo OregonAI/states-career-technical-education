@@ -40,7 +40,7 @@ tags:
 
 ## At a glance
 
-Process documents for Secondary Career Pathway funding, the money OAR 581-017-0287 to -0297 and ORS 327.372 set up: how districts read the milestones report that shows qualifying students and points (the data OAR 581-017-0294(2) has ODE determine and verify). PDF modified 2026-10-20.
+Process documents for Secondary Career Pathway funding, the money OAR 581-017-0287 to -0297 and ORS 327.372 set up: how districts read the milestones report that shows qualifying students and points (the data OAR 581-017-0294(2) has ODE determine and report to the CTE Regional Coordinators for verification of accuracy). PDF modified 2026-10-20.
 
 ## Full text
 
