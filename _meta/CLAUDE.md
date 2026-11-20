@@ -7,20 +7,28 @@ instrument that state holds or is known to have. `corpus.yml` is toolkit configu
 
 - **One file per state; the file name is the `jurisdiction`.** A new state is a new file: `domain.yml`
   (apart from added CTE terms), `corpus.yml` (apart from the first state's `source_manifest_path`) and the
-  other states' files do not change; see `../CLAUDE.md`.
-  Key reference: `sources/README.md`.
+  other states' files do not change; see `../CLAUDE.md`. The toolkit reads the directory as one group per
+  file (`source_manifest_path: _meta/sources`), so drift runs and `--group <state>` work per state, and a
+  baseline goes into the file that declares the id. Key reference: `sources/README.md`.
 - **A file has `sources:` (the entries) and `left_out:`** (a list of `text:` items: what was seen on an
   official page and not seeded, with the reason). `src/check_seed_list.py` requires the record, refuses a
   url that is both seeded and left out, and refuses a left-out line beginning `id:` or `sha256:` (the
   toolkit edits those lines by regex).
 - **An entry exists before its document does.** Propose entries in a PR; the owner's merge is the approval
   to fetch.
+- **Find every instrument, then list it.** For each state, in this order: the current Perkins plan (a
+  combined plan's Perkins sections from the DOL WIOA portal, a Perkins-only plan from the eligible agency's
+  own file); CTE statutes, secondary and postsecondary; CTE rules; executive orders in force on CTE; state
+  and system board CTE policy; program-approval and other CTE procedures that an instrument makes binding;
+  designation lists made binding; and the index page for each of these. Reconcile each official index row
+  by row: every row ends as an entry, a stub or a `left_out:` item with the reason.
 - **Each entry carries:** `id`, `url` (the official source), `format` (declared, never inferred),
   `citation`, `title`, `doc_type`, `jurisdiction`, `tags`, `why_relevant`. A document carries at least one
   `level-*` tag; a perkins_plan carries all four (`check_seed_list.py` enforces it).
 - **`doc_type` and `tags` take only the values in `domain.yml`.** Apply the inclusion test there, and the
   CTE term list, before adding an entry. A new CTE term goes into `cte_terms` in the same PR.
-- **Citations and URLs are copied from the source page you fetched.**
+- **Citations and URLs are copied from the source page you fetched.** A candidate from a research note,
+  a tracker or a search is a lead to confirm at the official site.
 - **Stub** an instrument that is not public, is out by type (agreement, form) or whose host refuses an
   honest fetch: `stub: true` and `stub_reason`. A stub is a seed entry with no document file.
 - **Index pages** (a plan page, a policy or handbook library, a rule index) are `watch_only: true` entries.
