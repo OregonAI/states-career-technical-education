@@ -1,9 +1,135 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 83,
+ "n_nodes": 156,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
+  {
+   "id": "mn-stat-120b-022",
+   "title": "ELECTIVE STANDARDS",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-120b-022.md"
+  },
+  {
+   "id": "mn-stat-120b-024",
+   "title": "CREDITS",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-120b-024.md"
+  },
+  {
+   "id": "mn-stat-122a-09",
+   "title": "DUTIES",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-122a-09.md"
+  },
+  {
+   "id": "mn-stat-122a-181",
+   "title": "TIER 1 LICENSE",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-122a-181.md"
+  },
+  {
+   "id": "mn-stat-122a-182",
+   "title": "TIER 2 LICENSE",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-122a-182.md"
+  },
+  {
+   "id": "mn-stat-122a-183",
+   "title": "TIER 3 LICENSE",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-122a-183.md"
+  },
+  {
+   "id": "mn-stat-123a-22",
+   "title": "COOPERATIVE CENTERS FOR VOCATIONAL EDUCATION",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-123a-22.md"
+  },
+  {
+   "id": "mn-stat-124d-34",
+   "title": "MINNESOTA FOUNDATION FOR STUDENT ORGANIZATIONS",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-124d-34.md"
+  },
+  {
+   "id": "mn-stat-124d-355",
+   "title": "VOCATIONAL EDUCATION STUDENT ORGANIZATIONS",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-124d-355.md"
+  },
+  {
+   "id": "mn-stat-124d-452",
+   "title": "DISTRICT REPORT; CAREER AND TECHNICAL EDUCATION",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-124d-452.md"
+  },
+  {
+   "id": "mn-stat-124d-4531",
+   "title": "CAREER AND TECHNICAL REVENUE",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-124d-4531.md"
+  },
+  {
+   "id": "mn-stat-124d-4536",
+   "title": "CAREER AND TECHNICAL EDUCATION CONSORTIUM GRANTS",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-124d-4536.md"
+  },
+  {
+   "id": "mn-stat-124d-454",
+   "title": "ACCESS TO MINNESOTA'S TRANSITION SYSTEM FOR CHILDREN WITH A DISABILITY",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-124d-454.md"
+  },
+  {
+   "id": "mn-stat-124d-475",
+   "title": "CREDIT FOR EMPLOYMENT WITH HEALTH CARE PROVIDERS",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-124d-475.md"
+  },
+  {
+   "id": "mn-stat-127a-70",
+   "title": "MINNESOTA P-20 EDUCATION PARTNERSHIP",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-127a-70.md"
+  },
+  {
+   "id": "mn-stat-136d-73",
+   "title": "POWERS AND DUTIES",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-136d-73.md"
+  },
+  {
+   "id": "mn-stat-136f-32",
+   "title": "DEGREES; DIPLOMAS; CERTIFICATES",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-136f-32.md"
+  },
+  {
+   "id": "mn-stat-136f-361",
+   "title": "CAREER AND TECHNICAL EDUCATION CERTIFICATION AND LICENSURE",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-136f-361.md"
+  },
+  {
+   "id": "mn-stat-136f-37",
+   "title": "JOB PLACEMENT IMPACT ON PROGRAM REVIEW; INFORMATION TO STUDENTS",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-136f-37.md"
+  },
+  {
+   "id": "mn-stat-136f-79",
+   "title": "SOLE STATE AGENCY",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-136f-79.md"
+  },
+  {
+   "id": "mn-stat-175-46",
+   "title": "YOUTH SKILLS TRAINING PROGRAM",
+   "doc_type": "statute",
+   "path": "statutes/minnesota/mn-stat-175-46.md"
+  },
   {
    "id": "or-ors-327-372",
    "title": "ORS 327.372: Funding for activities related to science, technology, engineering and mathematics education and to career and technical education; report",
@@ -57,6 +183,132 @@
    "title": "ORS 660.390: Grant program for development of post-secondary career pathway programs; rules",
    "doc_type": "statute",
    "path": "statutes/oregon/or-ors-660-390.md"
+  },
+  {
+   "id": "mn-rule-3505",
+   "title": "CHAPTER 3505, SECONDARY VOCATIONAL EDUCATION",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-3505.md"
+  },
+  {
+   "id": "mn-rule-3517",
+   "title": "CHAPTER 3517, SECONDARY VOCATIONAL LICENSES",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-3517.md"
+  },
+  {
+   "id": "mn-rule-8710-0311",
+   "title": "TIER 1 LICENSE",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-0311.md"
+  },
+  {
+   "id": "mn-rule-8710-0312",
+   "title": "TIER 2 LICENSE",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-0312.md"
+  },
+  {
+   "id": "mn-rule-8710-0313",
+   "title": "TIER 3 LICENSE",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-0313.md"
+  },
+  {
+   "id": "mn-rule-8710-0314",
+   "title": "TIER 4 LICENSE",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-0314.md"
+  },
+  {
+   "id": "mn-rule-8710-0320",
+   "title": "OUT-OF-FIELD PERMISSION",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-0320.md"
+  },
+  {
+   "id": "mn-rule-8710-0325",
+   "title": "SHORT-CALL SUBSTITUTE LICENSE",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-0325.md"
+  },
+  {
+   "id": "mn-rule-8710-0330",
+   "title": "TEACHER LICENSURE VIA PORTFOLIO APPLICATION",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-0330.md"
+  },
+  {
+   "id": "mn-rule-8710-4825",
+   "title": "TEACHER COORDINATORS OF WORK-BASED LEARNING",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-4825.md"
+  },
+  {
+   "id": "mn-rule-8710-5900",
+   "title": "CAREER AND TECHNICAL EDUCATION ACCOMMODATION SPECIALIST FOR STUDENTS WITH DISABILITIES",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-5900.md"
+  },
+  {
+   "id": "mn-rule-8710-8000",
+   "title": "CORE SKILLS FOR TEACHERS OF CAREER AND TECHNICAL EDUCATION",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-8000.md"
+  },
+  {
+   "id": "mn-rule-8710-8010",
+   "title": "TEACHERS OF COMMUNICATIONS TECHNOLOGY CAREERS",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-8010.md"
+  },
+  {
+   "id": "mn-rule-8710-8020",
+   "title": "TEACHERS OF CONSTRUCTION CAREERS",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-8020.md"
+  },
+  {
+   "id": "mn-rule-8710-8030",
+   "title": "TEACHERS OF MANUFACTURING CAREERS",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-8030.md"
+  },
+  {
+   "id": "mn-rule-8710-8040",
+   "title": "TEACHERS OF MEDICAL CAREERS",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-8040.md"
+  },
+  {
+   "id": "mn-rule-8710-8050",
+   "title": "TEACHER OF CREATIVE DESIGN CAREERS",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-8050.md"
+  },
+  {
+   "id": "mn-rule-8710-8060",
+   "title": "TEACHER OF EARLY CHILDHOOD CAREERS",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-8060.md"
+  },
+  {
+   "id": "mn-rule-8710-8070",
+   "title": "TEACHER OF HOSPITALITY SERVICE CAREERS",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-8070.md"
+  },
+  {
+   "id": "mn-rule-8710-8080",
+   "title": "TEACHERS OF TRANSPORTATION CAREERS",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-8080.md"
+  },
+  {
+   "id": "mn-rule-8710-9010",
+   "title": "CAREER PATHWAYS TEACHER",
+   "doc_type": "rule",
+   "path": "rules/minnesota/mn-rule-8710-9010.md"
   },
   {
    "id": "or-oar-581-017-0287",
@@ -371,10 +623,40 @@
    "path": "rules/oregon/or-oar-589-007-0180.md"
   },
   {
+   "id": "mn-policy-3-30",
+   "title": "3.30 Program Advisory Committees",
+   "doc_type": "policy",
+   "path": "policies/minnesota/mn-policy-3-30.md"
+  },
+  {
    "id": "or-statewide-cte-advisory-council-charter",
    "title": "Statewide CTE Advisory Council: 2023 Charter",
    "doc_type": "policy",
    "path": "policies/oregon/or-statewide-cte-advisory-council-charter.md"
+  },
+  {
+   "id": "mn-perkins-plan-a",
+   "title": "a. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/minnesota/mn-perkins-plan-a.md"
+  },
+  {
+   "id": "mn-perkins-plan-b",
+   "title": "b. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/minnesota/mn-perkins-plan-b.md"
+  },
+  {
+   "id": "mn-perkins-plan-c",
+   "title": "c. Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/minnesota/mn-perkins-plan-c.md"
+  },
+  {
+   "id": "mn-perkins-plan-d",
+   "title": "d. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/minnesota/mn-perkins-plan-d.md"
   },
   {
    "id": "or-perkins-plan-app-a",
@@ -441,6 +723,162 @@
    "title": "Oregon’s CTE State Plan, 2024 – 2028",
    "doc_type": "perkins_plan",
    "path": "perkins-plans/oregon/or-perkins-plan.md"
+  },
+  {
+   "id": "mn-perkins-accountability-resources",
+   "title": "Accountability Resources",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-accountability-resources.md"
+  },
+  {
+   "id": "mn-perkins-consortia",
+   "title": "MN Perkins Consortia and Contacts",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-consortia.md"
+  },
+  {
+   "id": "mn-perkins-guide-annual-workflow-swim-lane",
+   "title": "Perkins Annual Workflow Swimlane",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-annual-workflow-swim-lane.md"
+  },
+  {
+   "id": "mn-perkins-guide-annual-workflow-table",
+   "title": "Perkins Annual Workflow Table",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-annual-workflow-table.md"
+  },
+  {
+   "id": "mn-perkins-guide-s1-administration",
+   "title": "Section 1 - Administration of the Perkins V Grant",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s1-administration.md"
+  },
+  {
+   "id": "mn-perkins-guide-s10-monitoring",
+   "title": "Section 10 - Monitoring",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s10-monitoring.md"
+  },
+  {
+   "id": "mn-perkins-guide-s11-office-of-civil-rights-reviews",
+   "title": "Section 11 - Office of Civil Rights Compliance Reviews",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s11-office-of-civil-rights-reviews.md"
+  },
+  {
+   "id": "mn-perkins-guide-s12-retention-of-perkins-v-grant-records",
+   "title": "Section 12 - Retention of Perkins V Grants",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s12-retention-of-perkins-v-grant-records.md"
+  },
+  {
+   "id": "mn-perkins-guide-s13-policies",
+   "title": "Section 13 - Policies",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s13-policies.md"
+  },
+  {
+   "id": "mn-perkins-guide-s14-glossary",
+   "title": "Section 14 - Perkins Glossary",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s14-glossary.md"
+  },
+  {
+   "id": "mn-perkins-guide-s2-the-perkins-v-act",
+   "title": "Section 2 - The Strengthening Career and Technical Education for the 21st Century Act",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s2-the-perkins-v-act.md"
+  },
+  {
+   "id": "mn-perkins-guide-s3-program-planning-and-operation",
+   "title": "Section 3 - State Plan, Vision, Mission, Strategic Directions",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s3-program-planning-and-operation.md"
+  },
+  {
+   "id": "mn-perkins-guide-s4-minnesota-perkins-model",
+   "title": "Section 4 - Minnesota Perkins Model",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s4-minnesota-perkins-model.md"
+  },
+  {
+   "id": "mn-perkins-guide-s5-high-quality-cte-programming",
+   "title": "Section 5 - High-Quality CTE Programming",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s5-high-quality-cte-programming.md"
+  },
+  {
+   "id": "mn-perkins-guide-s6-the-local-application",
+   "title": "Section 6 - The Local Application",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s6-the-local-application.md"
+  },
+  {
+   "id": "mn-perkins-guide-s7-accountability-reporting-and-cte-data",
+   "title": "Section 7 - CTE Accountability and Reporting Data",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s7-accountability-reporting-and-cte-data.md"
+  },
+  {
+   "id": "mn-perkins-guide-s7-performance-indicators",
+   "title": "Section 7 - Performance Indicators",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s7-performance-indicators.md"
+  },
+  {
+   "id": "mn-perkins-guide-s8-distribution-of-perkins-and-financial-requirements",
+   "title": "Section 8 - Distribution of Perkins Funding & Financial Requirements",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s8-distribution-of-perkins-and-financial-requirements.md"
+  },
+  {
+   "id": "mn-perkins-guide-s9-equipment-capital-assets",
+   "title": "Section 9 - Equipment (Capital Assets)",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s9-equipment-capital-assets.md"
+  },
+  {
+   "id": "mn-perkins-guide-s9-fund-usage-guidelines",
+   "title": "Section 9 Fund Usage Guidelines",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s9-fund-usage-guidelines.md"
+  },
+  {
+   "id": "mn-perkins-guide-s9-requirements-local-uses-of-funds",
+   "title": "Section 9 Requirements for Local Uses of Funds",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-guide-s9-requirements-local-uses-of-funds.md"
+  },
+  {
+   "id": "mn-perkins-improvement-plan-guide",
+   "title": "Improvement Plan Guide",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-improvement-plan-guide.md"
+  },
+  {
+   "id": "mn-perkins-pos-guide",
+   "title": "State-Recognized Programs of Study User Guide",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-perkins-pos-guide.md"
+  },
+  {
+   "id": "mn-procedure-3-30-1",
+   "title": "System Procedure 3.30.1 Program Advisory Committees",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-procedure-3-30-1.md"
+  },
+  {
+   "id": "mn-procedure-3-36-1-4",
+   "title": "Operating Instruction 3.36.1.4 Stackable Credentials for Career and Technical Education Degrees, Diplomas, and Certificates",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-procedure-3-36-1-4.md"
+  },
+  {
+   "id": "mn-procedure-3-36-1",
+   "title": "System Procedure 3.36.1 Academic Programs (Part 2 definitions from 'Occupational program' on, and Part 3 subparts A to C)",
+   "doc_type": "procedure",
+   "path": "procedures/minnesota/mn-procedure-3-36-1.md"
   },
   {
    "id": "or-cc-policy-process-book",
