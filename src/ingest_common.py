@@ -20,7 +20,7 @@ CONFIG = config_mod.load(ROOT / "_meta" / "corpus.yml")
 MIN_PDF_WORDS = 30   # below this a PDF is a scan (or an image-only page), not a text document
 
 
-# ---- bytes to text: PDF here, Word in ingest_docx, HTML in each state --------------------
+# ---- bytes to text: PDF here, Word in the toolkit, HTML in each state --------------------
 
 # pdftotext emits a typographic ligature glyph where a PDF used one ("conﬁgured"). It is the
 # same letters, but keyword search cannot match "conﬁgured" against "configured".

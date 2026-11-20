@@ -1,6 +1,6 @@
 """Oregon: ORS chapter pages (a whole chapter, or one section of it), OAR rule and division pages, and the
-identity checks and printed dates for both. PDFs and Word files are the shared readers' (`ingest_common`,
-`ingest_docx`). Hooks are described in src/states/__init__.py. The ORS paragraph reader and the OAR page
+identity checks and printed dates for both. PDFs are the shared reader's (`ingest_common`), Word files the toolkit's
+(`corpus_toolkit.docx_to_text`). Hooks are described in src/states/__init__.py. The ORS paragraph reader and the OAR page
 reader are adapted from OregonAI/states-government-it `src/ingest_common.py` and `src/states/oregon.py`."""
 from __future__ import annotations
 

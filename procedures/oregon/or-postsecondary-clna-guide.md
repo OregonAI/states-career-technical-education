@@ -20,8 +20,9 @@ content_mode: verbatim
 conversion_notes: Text extracted from the Word file (.docx) with pandoc's docx reader, tracked changes
   accepted and the result rendered one line per paragraph, heading, list item and table row (a table row's
   cells are joined by ' | '; list markers are written out as the file numbers them, bullets as a bullet
-  character; footnotes follow the text as [n]). Running headers and footers, pictures and the text inside
-  text boxes (such as a cover-page title) are not read. Headings carry no markup.
+  character; footnotes follow the text as [n]). Text boxes (such as a cover-page title) are read once,
+  after the paragraph that holds them, and a title in the file's Title style is read as a line. Running
+  headers and footers and pictures are not read. Headings carry no markup.
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -425,4 +426,4 @@ For every discussion above: • Evaluate where the program is now • Determine 
 
 ## Curator notes
 
-Text extracted from the Word file (.docx) with pandoc's docx reader, tracked changes accepted and the result rendered one line per paragraph, heading, list item and table row (a table row's cells are joined by ' | '; list markers are written out as the file numbers them, bullets as a bullet character; footnotes follow the text as [n]). Running headers and footers, pictures and the text inside text boxes (such as a cover-page title) are not read. Headings carry no markup.
+Text extracted from the Word file (.docx) with pandoc's docx reader, tracked changes accepted and the result rendered one line per paragraph, heading, list item and table row (a table row's cells are joined by ' | '; list markers are written out as the file numbers them, bullets as a bullet character; footnotes follow the text as [n]). Text boxes (such as a cover-page title) are read once, after the paragraph that holds them, and a title in the file's Title style is read as a line. Running headers and footers and pictures are not read. Headings carry no markup.
