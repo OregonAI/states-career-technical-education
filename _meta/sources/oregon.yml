@@ -4,6 +4,7 @@
 # erf_id: the matching document in executive-regulatory-frameworks (note 04; resolve_citation spot-checked).
 sources:
 - id: or-ors-344
+  sha256: "7043002116104ba70a07602bfec6945cb8e503c9241ed1d2b61ba2773aef53b6"
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors344.html
   format: html
   citation: ORS chapter 344
@@ -67,6 +68,7 @@ sources:
     text of 344.755, so this document''s text for 344.755 is behind the law in force; no other section of this chapter is
     in the 2026 A&R table.'
 - id: or-ors-327-372
+  sha256: "481135b63559eb0d3a52738d062bd937bf9de20230fe5f3a1d26a92a1854b16c"
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors327.html
   format: html
   citation: ORS 327.372
@@ -105,6 +107,7 @@ sources:
     page for ORS chapter 327 (2025 Edition) fetched through the Fetcher on 2026-11-19; the section is printed with its history
     note and no repeal, renumbering or later-operative note, and it is not in the 2026 A&R table.'
 - id: or-ors-327-820
+  sha256: "481135b63559eb0d3a52738d062bd937bf9de20230fe5f3a1d26a92a1854b16c"
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors327.html
   format: html
   citation: ORS 327.820
@@ -133,6 +136,7 @@ sources:
     the section is printed with its history note and no repeal, renumbering or later-operative note, and it is not in the
     2026 A&R table.
 - id: or-ors-327-865
+  sha256: "481135b63559eb0d3a52738d062bd937bf9de20230fe5f3a1d26a92a1854b16c"
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors327.html
   format: html
   citation: ORS 327.865
@@ -155,6 +159,7 @@ sources:
     the section is printed with its history note and no repeal, renumbering or later-operative note, and it is not in the
     2026 A&R table.
 - id: or-ors-327-910
+  sha256: "481135b63559eb0d3a52738d062bd937bf9de20230fe5f3a1d26a92a1854b16c"
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors327.html
   format: html
   citation: ORS 327.910
@@ -181,6 +186,7 @@ sources:
     the section is printed with its history note and no repeal, renumbering or later-operative note, and it is not in the
     2026 A&R table.
 - id: or-ors-327-915
+  sha256: "481135b63559eb0d3a52738d062bd937bf9de20230fe5f3a1d26a92a1854b16c"
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors327.html
   format: html
   citation: ORS 327.915
@@ -206,6 +212,7 @@ sources:
     the section is printed with its history note and no repeal, renumbering or later-operative note, and it is not in the
     2026 A&R table.
 - id: or-ors-341-655
+  sha256: "a351e628c3848d80e43ec22b43d553a51d729925f490f9560c3322727e9f1b2e"
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors341.html
   format: html
   citation: ORS 341.655
@@ -227,6 +234,7 @@ sources:
     the section is printed with its history note and no repeal, renumbering or later-operative note, and it is not in the
     2026 A&R table.
 - id: or-ors-660-390
+  sha256: "d0cccd84405831dc0d32ec510c7006350c24284fb06f6f56e97f252e9c3c9b05"
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors660.html
   format: html
   citation: ORS 660.390
@@ -254,6 +262,7 @@ sources:
     the section is printed with its history note and no repeal, renumbering or later-operative note, and it is not in the
     2026 A&R table.
 - id: or-oar-581-044
+  sha256: "2100ff5f904f6ee04360becf650fb9cea266583909acad43db6e8fade2e92016"
   url: https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2581
   format: html
   citation: OAR chapter 581, division 44
@@ -283,6 +292,7 @@ sources:
     OL Ch. 683 Sec. 7'', while the history note of ORS 344.075 reads ''[2011 c.682 §7; ...]'': one of the two chapter numbers
     is wrong; which is UNVERIFIED.'
 - id: or-oar-589-006-0050
+  sha256: "bcca5956bd1ffe08356b69044c58bdbe06f50f499dc2220599e085bbc8943644"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-006-0050
   format: html
   citation: OAR 589-006-0050
@@ -302,6 +312,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=589-006-0050) fetched through the Fetcher
     on 2026-11-19; latest history line: CCWD 5-2024, amend filed 11/14/2024, effective 11/14/2024.'
 - id: or-oar-589-006-0300
+  sha256: "10e4de37a7c4a22faf0185fb0685f4c1845de26d5618a8fe638cd92cb7f54474"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-006-0300
   format: html
   citation: OAR 589-006-0300
@@ -324,6 +335,7 @@ sources:
     copy (oar-589-006-0300, retrieved 2026-08-28 per note 04) predates that filing: its title lacks ''Non-credit Training
     Certificate''.'
 - id: or-oar-589-006-0350
+  sha256: "ee196c302535697c8250439f18bc46590f026aa1bb0808c3270e51a1421b09a8"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-006-0350
   format: html
   citation: OAR 589-006-0350
@@ -342,6 +354,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=589-006-0350) fetched through the Fetcher
     on 2026-11-19; latest history line: CCWD 1-2024, amend filed 02/08/2024, effective 02/08/2024.'
 - id: or-oar-581-017-0287
+  sha256: "a0d8bbc4d8fd84427112ffff231c8eac727912e147b3be51ee7dddeafe57195d"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0287
   format: html
   citation: OAR 581-017-0287
@@ -369,6 +382,7 @@ sources:
     is (9). Read from the OARD single-rule page (view.action?ruleNumber=581-017-0287) fetched through the Fetcher on 2026-11-19;
     latest history line: ODE 25-2015, f. & cert. ef. 12-18-15.'
 - id: or-oar-581-017-0291
+  sha256: "8119e93f4f9d41ac1f00254a08fd03953b218b312cce2ccd3275d53425f866c6"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0291
   format: html
   citation: OAR 581-017-0291
@@ -392,6 +406,7 @@ sources:
     caused any difference was not determined: UNVERIFIED. Read from the OARD single-rule page (view.action?ruleNumber=581-017-0291)
     fetched through the Fetcher on 2026-11-19; latest history line: ODE 25-2015, f. & cert. ef. 12-18-15.'
 - id: or-oar-581-017-0294
+  sha256: "c5456838ff80f73241e75327916bcfb5f795f36c463ac69617085b4e662d2779"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0294
   format: html
   citation: OAR 581-017-0294
@@ -418,6 +433,7 @@ sources:
     the qualifications, which are in 581-017-0287(9). Read from the OARD single-rule page (view.action?ruleNumber=581-017-0294)
     fetched through the Fetcher on 2026-11-19; latest history line: ODE 25-2015, f. & cert. ef. 12-18-15.'
 - id: or-oar-581-017-0297
+  sha256: "8d02d8fa04ddeb77cdf10f628c783361c003f9338d13cf0d62f0aed4404cb68b"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0297
   format: html
   citation: OAR 581-017-0297
@@ -442,6 +458,7 @@ sources:
     caused any difference was not determined: UNVERIFIED. Read from the OARD single-rule page (view.action?ruleNumber=581-017-0297)
     fetched through the Fetcher on 2026-11-19; latest history line: ODE 25-2015, f. & cert. ef. 12-18-15.'
 - id: or-oar-581-017-0301
+  sha256: "d8b57f356ec7d718a08fa3cd83767eb6a7363f5c3da0720f61bd3d9fc3e19a11"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0301
   format: html
   citation: OAR 581-017-0301
@@ -462,6 +479,7 @@ sources:
     on 2026-11-19; latest history line: ODE 140-2019, amend filed 09/23/2019, effective 09/23/2019. Its authority line reads
     ''ORS 327.820; 2015 OL Ch. 763 & Sec. 1 (Enrolled HB 3072)''.'
 - id: or-oar-581-017-0302
+  sha256: "82e33a61e64547cca8a2c9edcd095d9851626d7ec09e98138a4a7a859b20f14a"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0302
   format: html
   citation: OAR 581-017-0302
@@ -483,6 +501,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0302) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 50-2016, f. & cert. ef. 11-1-16.'
 - id: or-oar-581-017-0450
+  sha256: "70843bf2a3b69b71c07229fe291365fc6083788417cba932b602fa5a61622ef5"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0450
   format: html
   citation: OAR 581-017-0450
@@ -502,6 +521,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0450) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 12-2016, f. & cert. ef. 2-5-16.'
 - id: or-oar-581-017-0453
+  sha256: "c254041e0932577581fb9e1e6eec56ec3aed4844155b2ba06a4b66e8ed5f54c8"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0453
   format: html
   citation: OAR 581-017-0453
@@ -521,6 +541,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0453) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 12-2016, f. & cert. ef. 2-5-16.'
 - id: or-oar-581-017-0456
+  sha256: "8ee707b7f7d2e42920adb3b5236bfbd537cd15c895c35a6de1e24a460b6a8d6b"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0456
   format: html
   citation: OAR 581-017-0456
@@ -540,6 +561,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0456) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 12-2016, f. & cert. ef. 2-5-16.'
 - id: or-oar-581-017-0459
+  sha256: "122451ae36950359d4728d2ba137ec6baebff0ec874f2ae72c98fb45ce54fed6"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0459
   format: html
   citation: OAR 581-017-0459
@@ -559,6 +581,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0459) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 12-2016, f. & cert. ef. 2-5-16.'
 - id: or-oar-581-017-0462
+  sha256: "8d918d3d40b079714b0362e4dc870cbdbd752ad893456525c72259ddce4153a7"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0462
   format: html
   citation: OAR 581-017-0462
@@ -579,6 +602,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0462) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 12-2016, f. & cert. ef. 2-5-16.'
 - id: or-oar-581-017-0466
+  sha256: "dcbab75000b26c7ad45f110a25c6c2ce68f93b427fcdfbcd7e853cade7f4a849"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0466
   format: html
   citation: OAR 581-017-0466
@@ -601,6 +625,7 @@ sources:
     581-017-0465, 581-017-0469, 581-017-0473, 581-017-0477, 581-017-0481, 581-017-0485'', numbers that are not those of
     the group (-0470, -0474, -0478, -0482, -0486).'
 - id: or-oar-581-017-0470
+  sha256: "8f5f0e7bc962e15a71f7e160f5521120af2b0a5a2cf2824fed765b82dc5357bb"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0470
   format: html
   citation: OAR 581-017-0470
@@ -621,6 +646,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0470) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 21-2016, f. & cert. ef. 3-22-16.'
 - id: or-oar-581-017-0474
+  sha256: "cab0a654bf12bcc0e5132d6b8c82d2ddf6b7d812ad292146ad067ecddecabdd7"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0474
   format: html
   citation: OAR 581-017-0474
@@ -641,6 +667,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0474) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 21-2016, f. & cert. ef. 3-22-16.'
 - id: or-oar-581-017-0478
+  sha256: "d1189125149add1a5c2b4335e020c750b54728e1132bd0728d1b2e15adfdff23"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0478
   format: html
   citation: OAR 581-017-0478
@@ -661,6 +688,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0478) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 21-2016, f. & cert. ef. 3-22-16.'
 - id: or-oar-581-017-0482
+  sha256: "a130851fce9349f33c47bcb57d983fe71bf072217477b484173cb53cca38948f"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0482
   format: html
   citation: OAR 581-017-0482
@@ -681,6 +709,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0482) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 21-2016, f. & cert. ef. 3-22-16.'
 - id: or-oar-581-017-0486
+  sha256: "2a71c22d741cb40711164e7d587f99f5a997d6f0618107a09c62d2a2b8631bdd"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0486
   format: html
   citation: OAR 581-017-0486
@@ -701,6 +730,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0486) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 21-2016, f. & cert. ef. 3-22-16.'
 - id: or-oar-581-017-0601
+  sha256: "feca6afe9da6ce9871866360d01f2785d6983278959db71db53fa17c67e6169a"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0601
   format: html
   citation: OAR 581-017-0601
@@ -723,6 +753,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0601) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 155-2019, adopt filed 12/16/2019, effective 12/16/2019.'
 - id: or-oar-581-017-0604
+  sha256: "beb9df99a0b15cfabd7056ce69a1a3d7a55dbb2e8eb162038d41e2629d1fde85"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0604
   format: html
   citation: OAR 581-017-0604
@@ -745,6 +776,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0604) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 155-2019, adopt filed 12/16/2019, effective 12/16/2019.'
 - id: or-oar-581-017-0607
+  sha256: "59b5601e7540726d890126ba506ef42dfaace419315bf87d366f1d145f6f981f"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0607
   format: html
   citation: OAR 581-017-0607
@@ -767,6 +799,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0607) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 155-2019, adopt filed 12/16/2019, effective 12/16/2019.'
 - id: or-oar-581-017-0610
+  sha256: "33eb61452942880b2a6a24b2dff8e5547682f1e75d6379e5a1519b0b5e1ae4fa"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0610
   format: html
   citation: OAR 581-017-0610
@@ -789,6 +822,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0610) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 155-2019, adopt filed 12/16/2019, effective 12/16/2019.'
 - id: or-oar-581-017-0613
+  sha256: "d4cf8b49216b2879c13e35248f3292e420284fcfc95257d564d323152b8c7f3b"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0613
   format: html
   citation: OAR 581-017-0613
@@ -811,6 +845,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0613) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 155-2019, adopt filed 12/16/2019, effective 12/16/2019.'
 - id: or-oar-581-017-0616
+  sha256: "7cf1bcd0432ab61392838b35e0506f6fc4dfe1beb013f6e3c4fd90e910ccddf2"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0616
   format: html
   citation: OAR 581-017-0616
@@ -833,6 +868,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0616) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 155-2019, adopt filed 12/16/2019, effective 12/16/2019.'
 - id: or-oar-584-230-0010
+  sha256: "85b649852f969141491c9f5353e9b4d819196bf223a75c3cd4e24fbae544baf7"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0010
   format: html
   citation: OAR 584-230-0010
@@ -853,6 +889,7 @@ sources:
     on 2026-11-19; latest history line: TSPC 4-2017, f. 6-27-17, cert. ef. 7-1-17. Executive-regulatory-frameworks reports
     no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
 - id: or-oar-584-230-0020
+  sha256: "0dff2a8205163d770c14c5a1c64e816cc3a90ca8158eb853db63549db4e99e10"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0020
   format: html
   citation: OAR 584-230-0020
@@ -873,6 +910,7 @@ sources:
     on 2026-11-19; latest history line: TSPC 4-2017, f. 6-27-17, cert. ef. 7-1-17. Executive-regulatory-frameworks reports
     no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
 - id: or-oar-584-230-0030
+  sha256: "958fe32ee6ac1fec16b25875666dd45d2976d2efb5f139ce1febbf4018161413"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0030
   format: html
   citation: OAR 584-230-0030
@@ -893,6 +931,7 @@ sources:
     on 2026-11-19; latest history line: TSPC 19-2023, amend filed 10/23/2023, effective 11/01/2023. Executive-regulatory-frameworks
     reports no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
 - id: or-oar-584-230-0040
+  sha256: "2e6529a7de5683c8415c82aade74ed0f7b82084a8990cc2286fef451bb39881e"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0040
   format: html
   citation: OAR 584-230-0040
@@ -913,6 +952,7 @@ sources:
     on 2026-11-19; latest history line: TSPC 19-2023, amend filed 10/23/2023, effective 11/01/2023. Executive-regulatory-frameworks
     reports no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
 - id: or-oar-584-230-0045
+  sha256: "ff7fcea7fbcc12ba526676b895b63193dbfa4239babb3ec9486d36fe5ead7515"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0045
   format: html
   citation: OAR 584-230-0045
@@ -933,6 +973,7 @@ sources:
     on 2026-11-19; latest history line: TSPC 1-2018, adopt filed 01/26/2018, effective 01/26/2018. Executive-regulatory-frameworks
     reports no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
 - id: or-oar-584-230-0050
+  sha256: "a2ceb60c9978ccd8e7aa660f26c1cb20bd391b58b7ece7a59b3dac75bf209443"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0050
   format: html
   citation: OAR 584-230-0050
@@ -953,6 +994,7 @@ sources:
     on 2026-11-19; latest history line: TSPC 4-2017, f. 6-27-17, cert. ef. 7-1-17. Executive-regulatory-frameworks reports
     no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
 - id: or-oar-584-230-0060
+  sha256: "db93c2a67649070f93a98ec475cf8b9cc4690c91a052469b4145bec84560a202"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0060
   format: html
   citation: OAR 584-230-0060
@@ -973,6 +1015,7 @@ sources:
     on 2026-11-19; latest history line: TSPC 4-2017, f. 6-27-17, cert. ef. 7-1-17. Executive-regulatory-frameworks reports
     no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
 - id: or-oar-584-230-0070
+  sha256: "5aa76cc6e9b7796de7a22daaa332d248a4bca0aaa08a98efb36604c337f35d7a"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0070
   format: html
   citation: OAR 584-230-0070
@@ -993,6 +1036,7 @@ sources:
     on 2026-11-19; latest history line: TSPC 4-2017, f. 6-27-17, cert. ef. 7-1-17. Executive-regulatory-frameworks reports
     no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
 - id: or-oar-584-230-0080
+  sha256: "c9c1d418803c00a96773f81b2544972bd63cdfdb027b8b0126df7c1d0fbedcbd"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0080
   format: html
   citation: OAR 584-230-0080
@@ -1013,6 +1057,7 @@ sources:
     on 2026-11-19; latest history line: TSPC 4-2017, f. 6-27-17, cert. ef. 7-1-17. Executive-regulatory-frameworks reports
     no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
 - id: or-oar-584-230-0100
+  sha256: "51ac318527db9ab74842ff66f66dc4b5c941e5b5e33197fd638afb143e911986"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0100
   format: html
   citation: OAR 584-230-0100
@@ -1033,6 +1078,7 @@ sources:
     on 2026-11-19; latest history line: TSPC 4-2017, f. 6-27-17, cert. ef. 7-1-17. Executive-regulatory-frameworks reports
     no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
 - id: or-oar-584-230-0110
+  sha256: "4884e4b8b8212264eec6addfccfc2141b03f045493361743c38aca32fe0435b8"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0110
   format: html
   citation: OAR 584-230-0110
@@ -1053,6 +1099,7 @@ sources:
     on 2026-11-19; latest history line: TSPC 1-2018, adopt filed 01/26/2018, effective 01/26/2018. Executive-regulatory-frameworks
     reports no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
 - id: or-oar-584-420-0050
+  sha256: "21760ac0106ac468bd3b5b92c97bfe7b1b947a398ecfc22528ed1529cfdb6d01"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-420-0050
   format: html
   citation: OAR 584-420-0050
@@ -1072,6 +1119,7 @@ sources:
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=584-420-0050) fetched through the Fetcher
     on 2026-11-19; latest history line: TSPC 5-2017, adopt filed 11/14/2017, effective 11/15/2017.'
 - id: or-perkins-plan
+  sha256: "0b06239ee466035bfaed53fdb935d710d7201b17db59f29af4786aaf0a8308d6"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%202024-28.docx
   format: docx
   citation: Oregon CTE State Plan 2024-2028 (Perkins V)
@@ -1104,6 +1152,7 @@ sources:
   issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
   recheck: quarterly
 - id: or-perkins-plan-app-a
+  sha256: "a6b81b8b3ab82af319a9eca029fd89798bc6bf7085b4f0d083000eba5f920069"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20A_2024%20Community%20Partner%20Engagement.docx
   format: docx
   citation: Oregon CTE State Plan 2024-2028, Appendix A
@@ -1122,6 +1171,7 @@ sources:
   issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
   recheck: quarterly
 - id: or-perkins-plan-app-b
+  sha256: "474637892e3101a135d16490d5a7e32f341428d8166f726d1bd2237ea150ba22"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20B_CTE%20Needs%20Assessment.docx
   format: docx
   citation: Oregon CTE State Plan 2024-2028, Appendix B
@@ -1139,6 +1189,7 @@ sources:
   issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
   recheck: quarterly
 - id: or-perkins-plan-app-c
+  sha256: "38981a4c744baa757fdc9bc06247ba57d1a26b00140c20a7e8bd5f6dbe7bce20"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20C_Implementing%20the%20Plan%e2%80%93Proposed%20Partner%20Actions.docx
   format: docx
   citation: Oregon CTE State Plan 2024-2028, Appendix C
@@ -1156,6 +1207,7 @@ sources:
   issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
   recheck: quarterly
 - id: or-perkins-plan-app-d
+  sha256: "36b968bc5601172b76e6b78509e5f3e9c9c95ab8a97801e162507a14a520a8c4"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-28_Appendix%20D_CTE%20Without%20Limits%20Action%20Plan%202024-2028.docx
   format: docx
   citation: Oregon CTE State Plan 2024-2028, Appendix D
@@ -1175,6 +1227,7 @@ sources:
   issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
   recheck: quarterly
 - id: or-perkins-plan-app-e
+  sha256: "37ac4dda09f7b91661bb4a144afa36a6bfcdf30a0a35377f1d29ccb487627ea7"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20E_CTE%20Program%20Approval%20Process%20%281%29.docx
   format: docx
   citation: Oregon CTE State Plan 2024-2028, Appendix E
@@ -1193,6 +1246,7 @@ sources:
   issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
   recheck: quarterly
 - id: or-perkins-plan-app-f
+  sha256: "66a64088a0239f3d2234920f08651fa71f3b7f59ae42a7c3e357aeef9d32adb1"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20F_CTE%20Program%20Size%2c%20Scope%2c%20and%20Quality.docx
   format: docx
   citation: Oregon CTE State Plan 2024-2028, Appendix F
@@ -1211,6 +1265,7 @@ sources:
   issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
   recheck: quarterly
 - id: or-perkins-plan-app-h
+  sha256: "a8e92e7000e4996fb95a6fff8905bee977e42a7aa66081ecaba3e867fbc00b5b"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20H_Perkins%20Budget%202023-2024.docx
   format: docx
   citation: Oregon CTE State Plan 2024-2028, Appendix H
@@ -1229,6 +1284,7 @@ sources:
   issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
   recheck: quarterly
 - id: or-perkins-plan-app-i
+  sha256: "e28e64aea981aca7c4676d848794faf102e236a18f242483b2806ad0906f0c5e"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20I_Performance%20Targets.docx
   format: docx
   citation: Oregon CTE State Plan 2024-2028, Appendix I
@@ -1246,6 +1302,7 @@ sources:
   issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
   recheck: quarterly
 - id: or-perkins-plan-app-j
+  sha256: "3f6eb88a7b4e3d4261450bcf1f0d3d751b4feb0027f6ef55e3aa9b959b967cf9"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20J_CTE%20State%20Plan%20Glossary%20%281%29.docx
   format: docx
   citation: Oregon CTE State Plan 2024-2028, Appendix J
@@ -1263,6 +1320,7 @@ sources:
   issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
   recheck: quarterly
 - id: or-perkins-plan-app-g
+  sha256: "b802a237476ea9c06405ac60d218f801a2b07529d279bc629fdaa7ecf24c7dd3"
   url: https://www.oregon.gov/ode/learning-options/CTE/resources/Documents/High%20Quality%20Programs%20of%20Study%20Rubric.pdf
   format: pdf
   citation: Oregon CTE State Plan 2024-2028, Appendix G
@@ -1333,6 +1391,7 @@ sources:
     annually and that 'new recommendations and evaluations for IRCs for next school year are currently paused'. The file
     name carries 2026-27.
 - id: or-cte-policy-guidebook
+  sha256: "ccf4576c4c7823036daa0aa1d9829685a7214f3380f3d811e2ab0707dc5e6d3d"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20Policy%20Guidebook.pdf
   format: pdf
   citation: ODE and HECC, CTE Policy Guidebook 2025-2026 (August 2025)
@@ -1366,6 +1425,7 @@ sources:
     ''Oregon CTE Policy Guidebook 2024-2025'', modified 2024-08-07), which is left out as superseded. The foreword names
     a Memorandum of Understanding between ODE and HECC; no copy was found on an official page.'
 - id: or-cc-policy-process-book
+  sha256: "27c80004c7a7ebd7820d3ee27cf1ea30e4aa856b605991570c917cf8dd36df2c"
   url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/Documents/community-college-program-approval/Oregon_Community_College_Policy_and_Process_Book.pdf
   format: pdf
   citation: HECC CCWD, Oregon Community College Policy and Process Book (July 2026)
@@ -1389,6 +1449,7 @@ sources:
     the Book is the ''CTE Approval Procedures'' that 589-006-0300 relies on is UNVERIFIED: the rule uses that phrase and
     the Book does not.'
 - id: or-secondary-cte-application-guide
+  sha256: "11dd1b502473228d0dfbb11de55864c074e002b30cb071f33e0b476ba69fd390"
   url: https://www.oregon.gov/ode/learning-options/CTE/resources/Documents/Application%20Guide%20for%20Secondary%20CTE%20Programs.2026.docx
   format: docx
   citation: ODE, Application Guide for Secondary CTE Programs 2025-2026
@@ -1408,6 +1469,7 @@ sources:
     ''Application Guide for Secondary CTE Programs'' and ''2025-2026''.'
   currency_note: The file name says 2026; the cover says 2025-2026; the file's modified date is 2026-02-18.
 - id: or-wbl-handbook
+  sha256: "37da2f4028e0828b8a0851554792b3e06224ca0bb7e92e7ddc4b7876ba11d57d"
   url: https://www.oregon.gov/ode/learning-options/CTE/careerareas/Documents/Work-Based%20Learning%20Handbook.docx
   format: docx
   citation: ODE, Work-Based Learning Handbook (Updated 2025)
@@ -1425,6 +1487,7 @@ sources:
     Guide says each state-approved program of study must incorporate work-based learning. ODE's Perkins V page links it
     as 'Perkins V Work-Based Learning Handbook'. The file prints 'Updated 2025'.
 - id: or-scp-overview
+  sha256: "ec4aeaad38f5a1c52c7e8284a95e4f1e3975e6e42787f4116e7337ecddd2c4ea"
   url: https://www.oregon.gov/ode/learning-options/CTE/careerareas/Documents/CTE%20Secondary%20Career%20Pathways%20Overview.pdf
   format: pdf
   citation: 'ODE, Secondary Career Pathways Funding: Overview'
@@ -1442,6 +1505,7 @@ sources:
   why_relevant: 'Process documents for Secondary Career Pathway funding, the money OAR 581-017-0287 to -0297 and ORS 327.372
     set up: this one states the purpose, the legislative appropriation and who earns points. PDF modified 2026-07-24.'
 - id: or-scp-faq
+  sha256: "6a70fc175df3c2281d778a1caef7ea8373ecf4530a18bb7f4ad2c33003ea91b6"
   url: https://www.oregon.gov/ode/learning-options/CTE/careerareas/Documents/CTE%20Secondary%20Career%20Pathways%20FAQ.pdf
   format: pdf
   citation: 'ODE, Secondary Career Pathways Funding: FAQs'
@@ -1458,6 +1522,7 @@ sources:
     set up: questions and answers on the annual grants, applications and reports (it cites OAR 581-017-0287 to 581-017-0297).
     PDF modified 2026-07-24.'
 - id: or-scp-roles
+  sha256: "e20c098da53785f19a6fe3126e2987ad37f9d77983914919b00283eeadc0198b"
   url: https://www.oregon.gov/ode/learning-options/CTE/careerareas/Documents/CTE%20Secondary%20Career%20Pathways%20Roles%20and%20Responsibilities.pdf
   format: pdf
   citation: 'ODE, Secondary Career Pathways Funding: Roles and Responsibilities'
@@ -1474,6 +1539,7 @@ sources:
   why_relevant: 'Process documents for Secondary Career Pathway funding, the money OAR 581-017-0287 to -0297 and ORS 327.372
     set up: the roles of the ODE grant manager and others. PDF modified 2026-07-24.'
 - id: or-scp-milestones-guide
+  sha256: "857ba3beeeb76252aed80d35cbf6ce5734f13d0fede0037367c9c1f747c67b8f"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/SCPReportGuide25-26.pdf
   format: pdf
   citation: ODE, Secondary Career Pathways (SCP) Milestones Report 25-26 Guide
@@ -1490,6 +1556,7 @@ sources:
     set up: how districts read the milestones report that shows qualifying students and points (the data OAR 581-017-0294(2)
     has ODE determine and verify). PDF modified 2026-10-20.'
 - id: or-postsecondary-clna-guide
+  sha256: "e393962ec2ac1f02f83ea9432d4e019825a4551bd0b609f682795f5501fa3728"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/Postsecondary%20CTE%20CLNA%20Guide%20%283%29.docx
   format: docx
   citation: ODE and HECC, Oregon CTE Comprehensive Local Needs Assessment Guide, Community College Recipient Version (revised
@@ -1509,6 +1576,7 @@ sources:
     application. Page header: ''OREGON CTE COMPREHENSIVE LOCAL NEEDS ASSESSMENT GUIDE Community College Recipient Version'';
     footer ''REVISED: Oct 7, 2024''.'
 - id: or-cte-needs-assessment-guide
+  sha256: "a8494fb940266323f2257752e4227061600e73aef48dd59c6feb5ba94a1970e5"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/Appendix%20M%20-%20CTE%20Needs%20Assessment.pdf
   format: pdf
   citation: ODE and HECC, Oregon CTE Local and Regional Needs Assessment Guide (Updated August 2021)
@@ -1528,6 +1596,7 @@ sources:
   currency_note: Dated August 2021; still linked from the current ODE page, so kept; the plan's Appendix B links the Integrated
     Needs Assessment instead.
 - id: or-statewide-cte-advisory-council-charter
+  sha256: "47e62473aa156c2120814416c2f8cd044ac44b83c5354a686ddae3f1788807b0"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/2023%20Charter_Statewide%20CTE%20Advisory%20Council.docx
   format: docx
   citation: Statewide CTE Advisory Council, 2023 Charter
