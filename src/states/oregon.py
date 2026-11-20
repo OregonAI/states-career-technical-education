@@ -131,7 +131,8 @@ def _check_rule(src, text, what_is):
     raise AssertionError(src["citation"])         # unreachable: check_identity routes only these two forms
 
 
-_ENTRY_DATE = re.compile(r"\bef\. (\d{1,2})-(\d{1,2})-(\d{2})\b")
+_ENTRY_DATE = re.compile(r"\bef\. (\d{1,2})-(\d{1,2})-(\d{2})\b")                 # ODE 50-2016, f. & cert. ef. 11-1-16
+_ENTRY_DATE_LONG = re.compile(r"\beffective (\d{1,2})/(\d{1,2})/(\d{4})\b")        # TSPC 19-2023, amend filed 10/23/2023, effective 11/01/2023
 
 
 def _rule_effective_date(text):
@@ -141,11 +142,14 @@ def _rule_effective_date(text):
     marks = [i for i, l in enumerate(lines) if l == "History:"]
     if len(marks) != 1 or marks[0] + 1 >= len(lines):
         return None
-    m = _ENTRY_DATE.search(lines[marks[0] + 1])
-    if not m:
+    entry = lines[marks[0] + 1]
+    if m := _ENTRY_DATE_LONG.search(entry):
+        month, day, year = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    elif m := _ENTRY_DATE.search(entry):
+        month, day, yy = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        year = 2000 + yy if yy < 70 else 1900 + yy
+    else:
         return None
-    month, day, yy = int(m.group(1)), int(m.group(2)), int(m.group(3))
-    year = 2000 + yy if yy < 70 else 1900 + yy
     try:
         return datetime.date(year, month, day).isoformat()
     except ValueError:

@@ -87,3 +87,12 @@ def test_a_history_entry_with_no_effective_date_prints_none():
 def test_the_rule_notes_say_what_was_removed():
     assert "bookmark" not in oar(RULE)
     assert "site navigation" in states.hook("oregon", "notes")(RULE_SRC, "html", oar(RULE))
+
+
+@pytest.mark.parametrize("entry, want", [
+    ("TSPC 19-2023, amend filed 10/23/2023, effective 11/01/2023", "2023-11-01"),    # 584-230-0030, as printed 2026-11-19
+    ("ODE 155-2019, adopt filed 12/16/2019, effective 12/16/2019", "2019-12-16"),    # 581-017-0601
+    ("CCWD 1-2026, minor correction filed 10/21/2026, effective 10/21/2026", "2026-10-21"),   # 589-006-0300
+])
+def test_a_history_entry_printed_with_four_digit_years_is_read_the_same_way(entry, want):
+    assert states.effective_date(f"581-017-0001\nX\nHistory:\n{entry}\nPlease use this link\n", "rule", "oregon") == want
