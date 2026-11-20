@@ -53,7 +53,10 @@ mcp:
   server_name: "states-career-technical-education"
   transports: [stdio, http]
   # Fields to serve beyond the toolkit's own go HERE, not under plugins: (states-government-it#68).
-  # None yet: every attribute that is filtered or counted is a tag (docs/spec.md, Architecture).
+  # Every attribute that is filtered or counted is a tag (docs/spec.md, Architecture); erf_id is neither: it is the
+  # id of the matching record in executive-regulatory-frameworks (spec, Corpus rules 3), one id or a list.
+  extra_document_fields:
+    - erf_id
 
 status:
   reverify_days: 90                  # quarterly re-verification SLA

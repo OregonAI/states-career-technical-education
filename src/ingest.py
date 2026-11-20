@@ -149,6 +149,8 @@ def frontmatter_for(src: dict, fmt: str, text: str, snap, path: Path, config=CON
                           "references_external": [], "related": [], "supersedes": []},
         "tags": list(src["tags"]),
     }
+    if src.get("erf_id"):          # the matching executive-regulatory-frameworks record(s): one id or a list
+        fm["erf_id"] = src["erf_id"]
     return fm
 
 

@@ -42,7 +42,7 @@ def test_the_server_is_configured_under_mcp_and_no_field_is_hidden_under_plugins
     # states-government-it#68: the toolkit reads extra_document_fields only from `mcp:`.
     assert RAW["mcp"]["server_name"] == "states-career-technical-education"
     assert "extra_document_fields" not in (RAW.get("plugins") or {})
-    assert CFG.mcp_extra_document_fields == []
+    assert CFG.mcp_extra_document_fields == ["erf_id"]      # set by Oregon's PR: its records' ERF ids
 
 
 def test_the_toolkit_would_serve_an_extra_field_declared_under_mcp(tmp_path):
