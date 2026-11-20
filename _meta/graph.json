@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 69,
+ "n_nodes": 83,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -39,6 +39,12 @@
    "title": "ORS 341.655: Distribution of federal funds for career and technical education",
    "doc_type": "statute",
    "path": "statutes/oregon/or-ors-341-655.md"
+  },
+  {
+   "id": "or-ors-341-665",
+   "title": "ORS 341.665: Receipt of funds for apprenticeship programs",
+   "doc_type": "statute",
+   "path": "statutes/oregon/or-ors-341-665.md"
   },
   {
    "id": "or-ors-344",
@@ -87,6 +93,30 @@
    "title": "OAR 581-017-0302: Fiscal Agent for CTE and STEM Grants",
    "doc_type": "rule",
    "path": "rules/oregon/or-oar-581-017-0302.md"
+  },
+  {
+   "id": "or-oar-581-017-0306",
+   "title": "OAR 581-017-0306: Establishment of Regional STEM Hubs",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0306.md"
+  },
+  {
+   "id": "or-oar-581-017-0309",
+   "title": "OAR 581-017-0309: Eligibility of Regional STEM Hubs",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0309.md"
+  },
+  {
+   "id": "or-oar-581-017-0315",
+   "title": "OAR 581-017-0315: Implementation of Grant Funding of Regional STEM Hubs",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0315.md"
+  },
+  {
+   "id": "or-oar-581-017-0335",
+   "title": "OAR 581-017-0335: Definitions and Establishment of STEM Lab Schools",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-581-017-0335.md"
   },
   {
    "id": "or-oar-581-017-0450",
@@ -287,6 +317,60 @@
    "path": "rules/oregon/or-oar-589-006-0350.md"
   },
   {
+   "id": "or-oar-589-007-0100",
+   "title": "OAR 589-007-0100: Apprenticeship Definitions",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-007-0100.md"
+  },
+  {
+   "id": "or-oar-589-007-0110",
+   "title": "OAR 589-007-0110: Apprenticeship Related Training Courses, Work-Based Learning and Academic Credit",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-007-0110.md"
+  },
+  {
+   "id": "or-oar-589-007-0120",
+   "title": "OAR 589-007-0120: Apprenticeship Related Training Instruction",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-007-0120.md"
+  },
+  {
+   "id": "or-oar-589-007-0130",
+   "title": "OAR 589-007-0130: Apprenticeship Instructors",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-007-0130.md"
+  },
+  {
+   "id": "or-oar-589-007-0140",
+   "title": "OAR 589-007-0140: Certificates of Completion and Associate Degrees for Apprentices and Journey Persons",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-007-0140.md"
+  },
+  {
+   "id": "or-oar-589-007-0150",
+   "title": "OAR 589-007-0150: Granting Academic Credit for Certificates of Completion and Associate Degrees for Apprentices and Journey Persons",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-007-0150.md"
+  },
+  {
+   "id": "or-oar-589-007-0160",
+   "title": "OAR 589-007-0160: Menu of Core Apprenticeship Services and Supplemental Apprenticeship Services",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-007-0160.md"
+  },
+  {
+   "id": "or-oar-589-007-0170",
+   "title": "OAR 589-007-0170: Community College Apprenticeship Related Training Providers and Notification",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-007-0170.md"
+  },
+  {
+   "id": "or-oar-589-007-0180",
+   "title": "OAR 589-007-0180: Contracts for Educational Services Between Community Colleges and Local Joint Committees",
+   "doc_type": "rule",
+   "path": "rules/oregon/or-oar-589-007-0180.md"
+  },
+  {
    "id": "or-statewide-cte-advisory-council-charter",
    "title": "Statewide CTE Advisory Council: 2023 Charter",
    "doc_type": "policy",
@@ -365,16 +449,16 @@
    "path": "procedures/oregon/or-cc-policy-process-book.md"
   },
   {
-   "id": "or-cte-needs-assessment-guide",
-   "title": "Oregon CTE Local and Regional Needs Assessment Guide",
-   "doc_type": "procedure",
-   "path": "procedures/oregon/or-cte-needs-assessment-guide.md"
-  },
-  {
    "id": "or-cte-policy-guidebook",
    "title": "Oregon CTE Policy Guidebook 2025-2026",
    "doc_type": "procedure",
    "path": "procedures/oregon/or-cte-policy-guidebook.md"
+  },
+  {
+   "id": "or-integrated-needs-assessment",
+   "title": "Appendix E: Integrated Needs Assessment Tool",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-integrated-needs-assessment.md"
   },
   {
    "id": "or-postsecondary-clna-guide",

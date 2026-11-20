@@ -51,7 +51,7 @@ tags:
 
 ## At a glance
 
-Oregon's Perkins V state plan, the main file: 'a high level, four-year strategic plan' by three outcomes, with the Statewide Advisory Council, Oregon CTE Today, Achieving Equity and Fiscal Guidance sections. ODE is the eligible agency. Oregon's plan is not written to the Plan Guide's blocks, so it is one document per published file (spec, Perkins plans 1).
+Oregon's Perkins V state plan, the main file: 'a high level, four-year strategic plan' by three outcomes, with the Statewide Advisory Council, Oregon CTE Today, Achieving Equity and Fiscal Guidance sections. ODE is the eligible agency. Oregon's plan is not written to the Plan Guide's blocks, so it is one document per published file (spec, Perkins plans 1). Its Appendix K, the CTE Policy Guidebook, is not copied here: it is held as or-cte-policy-guidebook (spec, Perkins plans 6). Its Appendix G, the High Quality Program of Study Rubric, is held as or-perkins-plan-app-g.
 
 ## Full text
 

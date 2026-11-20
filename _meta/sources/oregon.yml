@@ -57,7 +57,11 @@ sources:
     OF WORKERS: 344.840 has school districts give career and technical instruction to persons the Director of the Department
     of Consumer and Business Services designates, so it uses a CTE term but is workers'' rehabilitation), besides the repealed
     and renumbered entries the page prints between sections. erf_id lists the 21 sections of this chapter that note 04 resolved
-    in executive-regulatory-frameworks.'
+    in executive-regulatory-frameworks. NOT CURRENT FOR 344.755: this document prints the 2025 Edition text, and ORS 344.755
+    was amended by 2026 c.42 section 15 (HB 4066), effective on passage. In the amended law the rules it names are those
+    adopted ''by the State Apprenticeship and Training Council or the State Board of Education'' (printed here: ''or the
+    Department of Education'') and ''rules adopted pursuant to ORS 344.745 or 344.750'' (printed here: ''rules adopted pursuant
+    thereto'').'
   currency_note: 'Read from the Legislature''s page for ORS chapter 344 (2025 Edition) fetched through the Fetcher on 2026-11-19.
     The page says ''ORS sections in this chapter were amended or repealed by the Legislative Assembly during its 2026 regular
     session'', and the 2026 A&R table (2026OrLawAR.pdf, fetched) lists ''344.755 A c.42 §15 (HB 4066) E''. The enrolled
@@ -83,6 +87,7 @@ sources:
   - credentials
   - accountability
   - level-secondary
+  - level-postsecondary
   recheck: monthly
   slice:
     section_start: '327.372'
@@ -233,6 +238,26 @@ sources:
   currency_note: Read from the Legislature's page for ORS chapter 341 (2025 Edition) fetched through the Fetcher on 2026-11-19;
     the section is printed with its history note and no repeal, renumbering or later-operative note, and it is not in the
     2026 A&R table.
+- id: or-ors-341-665
+  sha256: "a351e628c3848d80e43ec22b43d553a51d729925f490f9560c3322727e9f1b2e"
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors341.html
+  format: html
+  citation: "ORS 341.665"
+  title: "ORS 341.665: Receipt of funds for apprenticeship programs"
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: "Oregon Legislative Assembly; published by the Legislative Counsel Committee"
+  tags:
+  - funding
+  - work-based-learning
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: '341.665'
+    section_end_before: '341.670'
+  erf_id: ors-341.665
+  why_relevant: "Funds a community college receives for apprenticeship programs it runs under a contract with an apprenticeship training committee approved by the Office of Community Colleges and Workforce Development, and how those full-time equivalencies are reported. Cited as implemented by OAR 589-007-0110 and its neighbours (seeded); kept with them under the spec's exception for the college-side rules on related instruction. The text prints no CTE term."
+  currency_note: "Read from the Legislature's page for ORS chapter 341 (2025 Edition) fetched through the Fetcher on 2026-11-19; the section is printed with its history note [1979 c.311 §1; 1995 c.67 §30; 2015 c.366 §26]. The slice ends at the heading of 341.670 and so includes the page's two caption lines (FINANCE, (Finance System)) printed between them."
 - id: or-ors-660-390
   sha256: "d0cccd84405831dc0d32ec510c7006350c24284fb06f6f56e97f252e9c3c9b05"
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors660.html
@@ -353,6 +378,158 @@ sources:
     is amended, suspended (three years) or deleted, and when course changes need prior approval.
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=589-006-0350) fetched through the Fetcher
     on 2026-11-19; latest history line: CCWD 1-2024, amend filed 02/08/2024, effective 02/08/2024.'
+- id: or-oar-589-007-0100
+  sha256: "a01d267b8975d8493c0d74395c4dedb6452b0ab4c5d157ff6882267be43aa664"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0100
+  format: html
+  citation: "OAR 589-007-0100"
+  title: "OAR 589-007-0100: Apprenticeship Definitions"
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: "Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development"
+  tags:
+  - work-based-learning
+  - credit-transfer
+  - level-postsecondary
+  recheck: monthly
+  erf_id: oar-589-007-0100
+  why_relevant: "The definitions for division 7 of the community college rules on apprenticeship related training (academic credit, academic credit course, apprenticeable occupation and others)."
+  currency_note: "Read from the OARD single-rule page (view.action?ruleNumber=589-007-0100) fetched through the Fetcher on 2026-11-19; latest history line: DCCWD 5-2015, f. & cert. ef. 10-30-15."
+- id: or-oar-589-007-0110
+  sha256: "99663a06aae5ea188db08850773eb3b46558973d3dde1d323155bc2930b8104f"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0110
+  format: html
+  citation: "OAR 589-007-0110"
+  title: "OAR 589-007-0110: Apprenticeship Related Training Courses, Work-Based Learning and Academic Credit"
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: "Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development"
+  tags:
+  - work-based-learning
+  - credit-transfer
+  - level-postsecondary
+  recheck: monthly
+  erf_id: oar-589-007-0110
+  why_relevant: "The college-side core: community colleges provide related training courses to registered apprentices, have sole responsibility for determining and providing academic credit for them (subsection 8), transcript the credit (14), and treat apprentices' on-the-job training as credit for prior learning, not cooperative work experience (15 to 18). Kept under the spec's exception for the college-side rules on related instruction and credit."
+  currency_note: "Read from the OARD single-rule page (view.action?ruleNumber=589-007-0110) fetched through the Fetcher on 2026-11-19; latest history line: DCCWD 5-2015, f. & cert. ef. 10-30-15."
+- id: or-oar-589-007-0120
+  sha256: "ef34c07fc3b16bed721157942713a35df8697844025d8e9ee3012f76b8e60dcd"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0120
+  format: html
+  citation: "OAR 589-007-0120"
+  title: "OAR 589-007-0120: Apprenticeship Related Training Instruction"
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: "Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development"
+  tags:
+  - work-based-learning
+  - level-postsecondary
+  recheck: monthly
+  erf_id: oar-589-007-0120
+  why_relevant: "How a community college enrolls, serves and sets tuition for apprentices in apprenticeship related training courses, and what records it provides the local joint committee."
+  currency_note: "Read from the OARD single-rule page (view.action?ruleNumber=589-007-0120) fetched through the Fetcher on 2026-11-19; latest history line: DCCWD 5-2015, f. & cert. ef. 10-30-15."
+- id: or-oar-589-007-0130
+  sha256: "9005df2cd88f60022ad756d0e8be050a2c6b03351eaeb34836afa294b677b186"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0130
+  format: html
+  citation: "OAR 589-007-0130"
+  title: "OAR 589-007-0130: Apprenticeship Instructors"
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: "Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development"
+  tags:
+  - work-based-learning
+  - educators
+  - level-postsecondary
+  recheck: monthly
+  erf_id: oar-589-007-0130
+  why_relevant: "The community college's control of selection, supervision and evaluation of apprenticeship related training instructors, and the qualifications they must meet."
+  currency_note: "Read from the OARD single-rule page (view.action?ruleNumber=589-007-0130) fetched through the Fetcher on 2026-11-19; latest history line: DCCWD 5-2015, f. & cert. ef. 10-30-15."
+- id: or-oar-589-007-0140
+  sha256: "d24a8b81b62c46e0fa8bfe23da526981f71c2b8d47b92487b85dbb2fd9a46140"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0140
+  format: html
+  citation: "OAR 589-007-0140"
+  title: "OAR 589-007-0140: Certificates of Completion and Associate Degrees for Apprentices and Journey Persons"
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: "Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development"
+  tags:
+  - work-based-learning
+  - credit-transfer
+  - program-approval
+  - level-postsecondary
+  recheck: monthly
+  erf_id: oar-589-007-0140
+  why_relevant: "Certificate and associate degree programs for registered apprentices and journey persons follow the same Commission standards and approval procedures as other programs, and the opportunity to earn an Associate of Applied Science. The text prints no CTE term; it is kept under the spec's exception for college-side rules on related instruction and credit."
+  currency_note: "Read from the OARD single-rule page (view.action?ruleNumber=589-007-0140) fetched through the Fetcher on 2026-11-19; latest history line: DCCWD 5-2015, f. & cert. ef. 10-30-15."
+- id: or-oar-589-007-0150
+  sha256: "8cf9d201d3fc1a8fa61b74b4364075ab45b77bd3c3f68493b2dd2141ac63f90c"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0150
+  format: html
+  citation: "OAR 589-007-0150"
+  title: "OAR 589-007-0150: Granting Academic Credit for Certificates of Completion and Associate Degrees for Apprentices and Journey Persons"
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: "Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development"
+  tags:
+  - work-based-learning
+  - credit-transfer
+  - level-postsecondary
+  recheck: monthly
+  erf_id: oar-589-007-0150
+  why_relevant: "Academic credit for prior learning or certification for apprentices and journey persons, and the transfer of apprenticeship related training credit between Oregon community colleges. The text prints no CTE term; it is kept under the spec's exception for college-side rules on related instruction and credit."
+  currency_note: "Read from the OARD single-rule page (view.action?ruleNumber=589-007-0150) fetched through the Fetcher on 2026-11-19; latest history line: DCCWD 5-2015, f. & cert. ef. 10-30-15."
+- id: or-oar-589-007-0160
+  sha256: "7bd6c31c614346f8903e3138585dca883ae72cf5692fd7dad6173abf7e5d75c2"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0160
+  format: html
+  citation: "OAR 589-007-0160"
+  title: "OAR 589-007-0160: Menu of Core Apprenticeship Services and Supplemental Apprenticeship Services"
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: "Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development"
+  tags:
+  - work-based-learning
+  - level-postsecondary
+  recheck: monthly
+  erf_id: oar-589-007-0160
+  why_relevant: "The core apprenticeship services community colleges provide to registered apprentices (registration, academic credit, degree opportunities, access to college services) and the supplemental services they may offer for a fee."
+  currency_note: "Read from the OARD single-rule page (view.action?ruleNumber=589-007-0160) fetched through the Fetcher on 2026-11-19; latest history line: DCCWD 5-2015, f. & cert. ef. 10-30-15."
+- id: or-oar-589-007-0170
+  sha256: "5d664af06728c79211a293028d2037cfb1d9dd9c9eafd6c008561a7203bd69e5"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0170
+  format: html
+  citation: "OAR 589-007-0170"
+  title: "OAR 589-007-0170: Community College Apprenticeship Related Training Providers and Notification"
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: "Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development"
+  tags:
+  - work-based-learning
+  - governance
+  - level-postsecondary
+  recheck: monthly
+  erf_id: oar-589-007-0170
+  why_relevant: "Colleges notify the Office each February of their intent to offer apprenticeship related training; the Office publishes the Annual List of Community College Related Training Providers each March; how local joint committees contract and resolve disputes."
+  currency_note: "Read from the OARD single-rule page (view.action?ruleNumber=589-007-0170) fetched through the Fetcher on 2026-11-19; latest history line: DCCWD 5-2015, f. & cert. ef. 10-30-15."
+- id: or-oar-589-007-0180
+  sha256: "bb6b44f6c85dd72bedb61d90c768695d67ca6f5914338358fcfcae8e7987d762"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0180
+  format: html
+  citation: "OAR 589-007-0180"
+  title: "OAR 589-007-0180: Contracts for Educational Services Between Community Colleges and Local Joint Committees"
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: "Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development"
+  tags:
+  - work-based-learning
+  - funding
+  - level-postsecondary
+  recheck: monthly
+  erf_id: oar-589-007-0180
+  why_relevant: "The requirements for a community college's contract with a local joint committee for educational services to apprentices (Commission approval, accreditation, instructor and course standards)."
+  currency_note: "Read from the OARD single-rule page (view.action?ruleNumber=589-007-0180) fetched through the Fetcher on 2026-11-19; latest history line: DCCWD 5-2015, f. & cert. ef. 10-30-15."
 - id: or-oar-581-017-0287
   sha256: "a0d8bbc4d8fd84427112ffff231c8eac727912e147b3be51ee7dddeafe57195d"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0287
@@ -500,6 +677,74 @@ sources:
     list.
   currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0302) fetched through the Fetcher
     on 2026-11-19; latest history line: ODE 50-2016, f. & cert. ef. 11-1-16.'
+- id: or-oar-581-017-0306
+  sha256: "fe159bdec40beff50e8094ba5722cd61a7dfbab8a42795a50d8027d75f6ea016"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0306
+  format: html
+  citation: "OAR 581-017-0306"
+  title: "OAR 581-017-0306: Establishment of Regional STEM Hubs"
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: "Oregon Department of Education"
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  erf_id: oar-581-017-0306
+  why_relevant: "Establishes the Regional STEM Hub Grant under ORS 327.820 (seeded here); its purposes include engaging districts, postsecondary institutions and industry around outcomes in science, technology, engineering and mathematics 'along with career and technical education'. Mixed STEM and CTE text: it prints a CTE term, so it is in under the inclusion test, and the STEM text rides along because the rule is one unit."
+  currency_note: "Read from the OARD single-rule page (view.action?ruleNumber=581-017-0306) fetched through the Fetcher on 2026-11-19; latest history line: ODE 140-2019, amend filed 09/23/2019, effective 09/23/2019."
+- id: or-oar-581-017-0309
+  sha256: "f4fa036d93f30651f069bf96bf7429bd63862d4a019fdf29abfe69f93e5fd8a9"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0309
+  format: html
+  citation: "OAR 581-017-0309"
+  title: "OAR 581-017-0309: Eligibility of Regional STEM Hubs"
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: "Oregon Department of Education"
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  erf_id: oar-581-017-0309
+  why_relevant: "Who may receive the Regional STEM Hub Grant, including postsecondary institutions 'for the purpose of supporting STEM & CTE education'. Mixed STEM and CTE text under ORS 327.820, in under the inclusion test because it prints a CTE term."
+  currency_note: "Read from the OARD single-rule page (view.action?ruleNumber=581-017-0309) fetched through the Fetcher on 2026-11-19; latest history line: Reverted to ODE 30-2014, f. & cert. ef. 6-24-14."
+- id: or-oar-581-017-0315
+  sha256: "bd9ba9f6eecc9eb1eaff45251853f9b53c4467431d62a357a6245c16f6619afa"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0315
+  format: html
+  citation: "OAR 581-017-0315"
+  title: "OAR 581-017-0315: Implementation of Grant Funding of Regional STEM Hubs"
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: "Oregon Department of Education"
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  erf_id: oar-581-017-0315
+  why_relevant: "How ODE allocates Regional STEM Hub funds and what grantees must do, including activities 'for improving STEM/CTE education'. Mixed STEM and CTE text under ORS 327.820, in under the inclusion test because it prints a CTE term."
+  currency_note: "Read from the OARD single-rule page (view.action?ruleNumber=581-017-0315) fetched through the Fetcher on 2026-11-19; latest history line: ODE 140-2019, amend filed 09/23/2019, effective 09/23/2019."
+- id: or-oar-581-017-0335
+  sha256: "2b97c36cb95619d31f86d43dbc18c18cad0d695228acd13fa98dc36c99032a35"
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0335
+  format: html
+  citation: "OAR 581-017-0335"
+  title: "OAR 581-017-0335: Definitions and Establishment of STEM Lab Schools"
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: "Oregon Department of Education"
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0335
+  why_relevant: "Definitions and establishment of STEM Lab Schools, which define 'Career and Technical Education (CTE)' in subsection (1)(c). Implements ORS 327.820 (seeded here). Mixed STEM and CTE text, in under the inclusion test because it prints CTE terms; this rule opens the STEM Lab School rules (581-017-0335 to -0347), of which only this one prints a term."
+  currency_note: "Read from the OARD single-rule page (view.action?ruleNumber=581-017-0335) fetched through the Fetcher on 2026-11-19; latest history line: ODE 140-2019, amend filed 09/23/2019, effective 09/23/2019."
 - id: or-oar-581-017-0450
   sha256: "70843bf2a3b69b71c07229fe291365fc6083788417cba932b602fa5a61622ef5"
   url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0450
@@ -1141,7 +1386,8 @@ sources:
   why_relevant: 'Oregon''s Perkins V state plan, the main file: ''a high level, four-year strategic plan'' by three outcomes,
     with the Statewide Advisory Council, Oregon CTE Today, Achieving Equity and Fiscal Guidance sections. ODE is the eligible
     agency. Oregon''s plan is not written to the Plan Guide''s blocks, so it is one document per published file (spec, Perkins
-    plans 1).'
+    plans 1). Its Appendix K, the CTE Policy Guidebook, is not copied here: it is held as or-cte-policy-guidebook (spec,
+    Perkins plans 6). Its Appendix G, the High Quality Program of Study Rubric, is held as or-perkins-plan-app-g.'
   currency_note: ODE's plan page (fetched 2026-11-19) says the plan 'was adopted by the State Board of Education at their
     meeting on April 18, 2024, and was adopted by the U.S. Department of Education's Office of Career Technical and Adult
     Education (OCTAE) on July 1, 2024'. The cover prints '2024 – 2028' (split across a text box in the file); the page header
@@ -1391,8 +1637,9 @@ sources:
   recheck: quarterly
   stub: true
   stub_reason: 'A spreadsheet (xlsx, 3 sheets: ''Start Here!'', ''Approved CTE IRC List'', ''Removed or Denied IRCs'').
-    src/ingest.py refuses xlsx (''is not a format this corpus can read''), and no reader for it exists yet. Kept as a stub
-    rather than converted by hand.'
+    No xlsx reader exists. The toolkit''s sniff() labels any OOXML zip that has [Content_Types] as docx, so these bytes
+    reach the Word reader, which cannot parse them (''not readable as a Word file''). Kept as a stub rather than converted
+    by hand.'
   why_relevant: The list of industry-recognized credentials ODE approves, which ORS 327.372(4)(d)(B) and OAR 581-017-0287(6)
     make binding ('industry credential ... approved by the Department of Education'). ODE's IRC page says the list is updated
     annually and that 'new recommendations and evaluations for IRCs for next school year are currently paused'. The file
@@ -1419,6 +1666,7 @@ sources:
   - career-advising
   - level-secondary
   - level-postsecondary
+  - level-adult
   - level-middle-grades
   recheck: quarterly
   why_relevant: 'The state''s CTE policy and procedures guide for secondary and postsecondary CTE and Perkins V: Methods
@@ -1583,12 +1831,12 @@ sources:
     V requires and that Appendix B of the plan requires of every recipient; the results are reported with the Perkins grant
     application. Page header: ''OREGON CTE COMPREHENSIVE LOCAL NEEDS ASSESSMENT GUIDE Community College Recipient Version'';
     footer ''REVISED: Oct 7, 2024''.'
-- id: or-cte-needs-assessment-guide
-  sha256: "a8494fb940266323f2257752e4227061600e73aef48dd59c6feb5ba94a1970e5"
-  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/Appendix%20M%20-%20CTE%20Needs%20Assessment.pdf
+- id: or-integrated-needs-assessment
+  sha256: "0a86428ec423ab9979db8a1147266474bde84a3cc2ade96bdd2042d7db5a7c0b"
+  url: https://www.oregon.gov/ode/StudentSuccess/Documents/AppendixE_IntegratedNeedsAssessmentTool.pdf
   format: pdf
-  citation: ODE and HECC, Oregon CTE Local and Regional Needs Assessment Guide (Updated August 2021)
-  title: Oregon CTE Local and Regional Needs Assessment Guide
+  citation: "ODE, Aligning for Student Success: Integrated Guidance 2025-27, Appendix E: Integrated Needs Assessment Tool (PDF modified 2024-05-08)"
+  title: "Appendix E: Integrated Needs Assessment Tool"
   doc_type: procedure
   jurisdiction: oregon
   issuing_body: Oregon Department of Education
@@ -1596,13 +1844,9 @@ sources:
   - accountability
   - funding
   - level-secondary
-  - level-postsecondary
   recheck: quarterly
-  why_relevant: ODE's guide to the local and regional CTE needs assessment, linked as 'Statewide Needs Assessment Guide'
-    on ODE's Perkins Grant Application Resources 2025-2027 page. Cover prints 'Updated August 2021', so it is older than
-    the 2024 postsecondary guide.
-  currency_note: Dated August 2021; still linked from the current ODE page, so kept; the plan's Appendix B links the Integrated
-    Needs Assessment instead.
+  why_relevant: "The needs assessment for secondary Perkins recipients. Appendix B of the 2024-2028 plan names an 'Integrated Needs Assessment' as the guide for secondary recipients (the postsecondary guide is or-postsecondary-clna-guide), and ODE's Perkins Grant Application Resources 2025-2027 page links this file under that label. It is an appendix of the Integrated Guidance for several programs (its footer reads 'Aligning for Student Success: Integrated Guidance 2025-27'); the Perkins and CTE questions are CTE, the rest rides along. 7 pages, held in full."
+  currency_note: "The plan's Appendix B links a different, older file for the same label (IntegratedNeedsAssessment.pdf, titled 'Integrated Needs Assessment', modified 2022-08-01, 9 pages), left out as replaced. This file is the one ODE's current application page links."
 - id: or-statewide-cte-advisory-council-charter
   sha256: "47e62473aa156c2120814416c2f8cd044ac44b83c5354a686ddae3f1788807b0"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/2023%20Charter_Statewide%20CTE%20Advisory%20Council.docx
@@ -2018,8 +2262,8 @@ left_out:
     baccalaureate degrees) and 341.009 (community college policy, whose text names CTE as part of the comprehensive mission):
     they apply to every community college program, so under the inclusion test they go to the corpus for academic program
     approval and governance (corpus 3), and OAR 589-006-0300 cites them.'
-- text: 'ORS 341.455 (credit for career school courses; transcripting fee, no CTE term in the text) and 341.665 (receipt
-    of funds for apprenticeship programs; apprenticeship is in no corpus): out.'
+- text: 'ORS 341.455 (credit for career school courses; transcripting fee, no CTE term in the text): out. ORS 341.665 is
+    seeded (college-side apprenticeship funding, kept under the spec''s exception).'
 - text: 'ORS 327.856, 327.868 and 327.874 (Measure 98 fund, college-level use, requirements for use): only 327.865 is the
     CTE use and is seeded. 327.868 is dual credit (corpus 4); 327.856 and 327.874 prints the fund amounts and the three
     uses together.'
@@ -2040,23 +2284,37 @@ left_out:
     589-006-0300(15) name the Policy and Process Book, which is seeded.'
 - text: 'OAR 589-006-0200 (Approval of Collegiate Courses) and 589-006-0400 (Approval of Other Education Courses: ABE, GED,
     AHS, ESL): academic approval (corpus 3) and adult education (corpus 2) inside the CTE approval division.'
-- text: 'OAR chapter 589, division 7 (589-007-0100 to -0180 apprenticeship related training, and 589-007-0300 to -0800 veterans
-    programs, GED, adult high school diploma, National Career Readiness Certificate, On-the-Job Training): apprenticeship
-    law is in no corpus, WIOA and adult education belong elsewhere.'
+- text: 'OAR 589-007-0300 to -0800 (veterans programs, GED, adult high school diploma, National Career Readiness Certificate,
+    On-the-Job Training): WIOA and adult education belong elsewhere. The college-side apprenticeship rules of the same division,
+    589-007-0100 to -0180, are seeded (spec, Scope: the college-side rules on related instruction and credit stay in).'
 - text: 'OAR 589-008-0200 (Use of Community College Instructors in High Schools): dual credit staffing (corpus 4). OAR 589-002-0110
     and 589-002-0120 (community college funding definitions and distribution, which count CTE students as a prioritized
     population): a general funding formula for corpus 3.'
 - text: 'OAR chapter 581, division 13 (581-013-0005 to -0035, rules implementing Ballot Measure 98): covers CTE, college-level
     and dropout-prevention uses together, so no rule is CTE alone; the CTE use is seeded as ORS 327.865.'
-- text: 'OAR 581-017-0306 to -0333 (Regional STEM Hubs, STEM Innovation Grants) and the other grant programs of division
-    17 (0005-0220, 0335-0430, 0432-0447, 0550-0565, 0620-3035: equity, farm-to-school, early literacy, reengagement, student
-    success plans, accelerated college credit grants and others): not CTE. Note 04''s group 581-017-0301 and -0302 are seeded.'
+- text: 'OAR 581-017-0306, -0309, -0315 and -0335 (Regional STEM Hubs, STEM Lab Schools) are seeded: they print CTE terms
+    and implement ORS 327.820. The other rules of division 17 not seeded print none of the terms, except 581-017-0651 (Reengagement
+    Grants: Definitions), whose definition of workforce development services lists ''career technical education'' among
+    services a reengagement program offers, and 581-017-0660 (Early Indicator and Intervention System: Definitions), which
+    lists ''career and technical education (CTE)'' among accelerated learning programs in a definition of student success
+    measures: each mentions CTE in passing inside a list in a definition for a program whose subject is not CTE (reengagement,
+    early warning), so the provision goes to the corpus that owns its subject. The rest of the division (0005-0220, 0321-0333,
+    0337-0430, 0432-0447, 0550-0565, 0620-3035: equity, farm-to-school, early literacy, reengagement, student success plans,
+    accelerated college credit grants and others): not CTE. Note 04''s group 581-017-0301 and -0302 are seeded.'
 - text: 'OAR 581-022-2000 (Diploma Requirements) and 581-022-2055 (Career Education): K-12 standards that mention CTE only
     as an option (581-022-2000 lists ''Career education as outlined in OAR 581-022-2055, which may include career and technical
     education''). OAR 715-017-0005 (accelerated learning definitions, including Assessment Based Learning Credit that may
     include CTE courses): dual credit and credit for prior learning (corpus 4).'
 - text: 'OAR 584-420 other than -0050, and the rest of chapter 584: general educator licensure and preparation (corpus:
     general teacher licensure is out except CTE-specific provisions).'
+- text: 'The needs assessment files that the 2024-2028 plan''s Appendix B and ODE''s application page link: the Integrated
+    Needs Assessment is seeded (the 2025-27 Appendix E file); the older IntegratedNeedsAssessment.pdf the plan links (modified
+    2022-08-01) and ''Appendix M - CTE Needs Assessment.pdf'' (''Oregon CTE Local and Regional Needs Assessment Guide'', Updated
+    August 2021, whose text says the next full needs assessment will be reported with the 2023-2024 Perkins applications;
+    it is the 2022 plan''s Appendix M, and Appendix B of the current plan names the Integrated Needs Assessment and the Postsecondary
+    CTE CLNA Guide instead, though ODE''s application page still links it as ''Statewide Needs Assessment Guide''): replaced
+    instruments (spec, Corpus rules 8). The crosswalk between Perkins law and the Integrated Needs Assessment (a Word file
+    linked from Appendix B) was not opened.'
 - text: 'Earlier Oregon CTE state plans: the Revised August 2022 plan with its Appendices A to O, the July 2021 plan, the
     March 2020 plan with its Executive Summary, and the Archive A to C files of the 2020-2024 plan (link labels read on
     ODE''s plan page); and, from note 04 only (not fetched here), the 2019 transition plan, the 2020 plan and its federal
@@ -2078,7 +2336,7 @@ left_out:
 - text: 'ODE ''Career Pathway Funding - Final OARs'' (a Word copy of OAR 581-017-0287 to -0297, document dated 2015-08-14):
     a copy of rules that are seeded from OARD.'
 - text: 'Items on ODE''s Perkins Grant Application Resources page not opened in this pass (link labels only): Appendices
-    L and M supporting recipients and consortia, the Integrated Needs Assessment, the community engagement survey bank and
+    L and M supporting recipients and consortia, the community engagement survey bank and
     resource guide, and the Parts A to E application narratives (Evaluation of Student Performance, Evaluation and Implementation
     of High Quality CTE Programs, Recruitment, Retention and Training of CTE Educators, Career Guidance and Exploration,
     Progress Toward Improving Equity and Access): application forms and survey tools, out by type.'

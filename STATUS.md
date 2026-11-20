@@ -6,21 +6,21 @@ Generated 2026-11-19. Non-authoritative; see DISCLAIMER.md.
 
 | doc_type | count |
 |---|---|
-| rule | 39 |
+| rule | 52 |
 | perkins_plan | 11 |
 | procedure | 10 |
-| statute | 8 |
+| statute | 9 |
 | policy | 1 |
 
-**Total: 69**
+**Total: 83**
 
 ## Source manifest
 
-99 declared source(s) across 1 group(s) in `sources`.
+113 declared source(s) across 1 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
-69 of 69 document(s) overdue for re-verification.
+83 of 83 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -30,6 +30,7 @@ Generated 2026-11-19. Non-authoritative; see DISCLAIMER.md.
 | or-ors-327-910 | statute | never |
 | or-ors-327-915 | statute | never |
 | or-ors-341-655 | statute | never |
+| or-ors-341-665 | statute | never |
 | or-ors-344 | statute | never |
 | or-ors-660-390 | statute | never |
 | or-oar-581-017-0287 | rule | never |
@@ -38,6 +39,10 @@ Generated 2026-11-19. Non-authoritative; see DISCLAIMER.md.
 | or-oar-581-017-0297 | rule | never |
 | or-oar-581-017-0301 | rule | never |
 | or-oar-581-017-0302 | rule | never |
+| or-oar-581-017-0306 | rule | never |
+| or-oar-581-017-0309 | rule | never |
+| or-oar-581-017-0315 | rule | never |
+| or-oar-581-017-0335 | rule | never |
 | or-oar-581-017-0450 | rule | never |
 | or-oar-581-017-0453 | rule | never |
 | or-oar-581-017-0456 | rule | never |
@@ -69,10 +74,5 @@ Generated 2026-11-19. Non-authoritative; see DISCLAIMER.md.
 | or-oar-584-230-0110 | rule | never |
 | or-oar-584-420-0050 | rule | never |
 | or-oar-589-006-0050 | rule | never |
-| or-oar-589-006-0300 | rule | never |
-| or-oar-589-006-0350 | rule | never |
-| or-statewide-cte-advisory-council-charter | policy | never |
-| or-perkins-plan-app-a | perkins_plan | never |
-| or-perkins-plan-app-b | perkins_plan | never |
-| … | *19 more* | |
+| … | *33 more* | |
 
