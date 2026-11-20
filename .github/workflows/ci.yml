@@ -109,7 +109,7 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils
       # pandoc 3.11 from its own release, checksum-pinned, not Ubuntu's 3.1.3: 3.1.3 drops the cover
       # page of a Word file (states-government-it measured it 2026-11-11). The checksum is the one that
-      # repo pins for the same .deb.
+      # repo pins for the same .deb. The toolkit's shared Word reader needs pandoc >= 3.11 (ADR-0020).
       - run: |
           curl -sSL -o /tmp/pandoc.deb https://github.com/jgm/pandoc/releases/download/3.11/pandoc-3.11-1-amd64.deb
           echo "89d4c9d97818c62a97157f0072844e4602c6cee795bf84abd1aee7273abcda99  /tmp/pandoc.deb" | sha256sum -c -
@@ -128,7 +128,7 @@ jobs:
       - run: pip install -r requirements.txt
       # tests/test_ingest.py runs the system binary `pdftotext` (poppler-utils) on real PDFs;
       # install it explicitly rather than rely on what the runner image happens to ship. The Word
-      # file tests (tests/test_ingest_docx.py) need pandoc and skip without it, so CI installs it:
+      # file tests (tests/test_word_files.py) need pandoc and skip without it, so CI installs it:
       # a skipped test here would be a gate that cannot fail.
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils
       # pandoc 3.11 from its own release, checksum-pinned, not Ubuntu's 3.1.3: 3.1.3 drops the cover

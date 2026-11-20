@@ -178,7 +178,7 @@ says so. It returns text and the agent reasons; there are no coded per-state ans
 
 ## Architecture
 
-- **This repo.** A corpus-toolkit corpus created from corpus-template and pinned to toolkit v1.37.1. It holds the
+- **This repo.** A corpus-toolkit corpus created from corpus-template and pinned to toolkit v1.38.0. It holds the
   domain pack and the documents, and no search code.
 - **Domain pack:**
   - `_meta/domain.yml`: scope, inclusion test, term list, tags;
@@ -192,8 +192,8 @@ says so. It returns text and the agent reasons; there are no coded per-state ans
   - `scripts/gates.sh` runs every gate.
 - **No toolkit change.** Every attribute that is filtered or counted is a tag (09), and `perkins_plan` is declared in
   corpus config.
-- **Word files.** `src/ingest_docx.py` is copied from states-government-it, with a header naming where it came from.
-  A corpus-toolkit issue proposes a shared Word reader that both corpora move to after a release.
+- **Word files.** Read by the toolkit's shared reader, `corpus_toolkit.docx_to_text` (pandoc 3.11), since toolkit v1.38.0.
+  Owner decision recorded in OregonAI/corpus-toolkit#219 and ADR-0020.
 - **Hosting.** One service on the deploy box at `oregonai.morficflux.com/states-career-technical-education/mcp`,
   added to corpus-gateway only after the pilot passes its test.
 - **Licence.** CC0-1.0 for the content; MIT for the tooling, structure and metadata.
@@ -243,4 +243,3 @@ No outside baseline is run: note 01 found no comparable tool, and Vaquill covers
   - access for Florida, Oklahoma, Kansas, Texas and Colorado;
   - Florida's copyright statute;
   - whether robots handling changes after the pilot.
-- **Shared Word reader.** Until the toolkit ships one, `src/ingest_docx.py` is kept in two repos.

@@ -6,7 +6,7 @@
   `write_document` for documents. `ingest.py` shows the shared flow.
 - **One module per state: `src/states/<state>.py`**, found by name (no registry to edit). It defines only the
   hooks the state needs (the contract is in `src/states/__init__.py`). It imports from `ingest_common` and
-  `ingest_docx`, never from another state or `ingest.py`; cleanup two states need moves to
+  the toolkit (`corpus_toolkit.docx_to_text` for Word), never from another state or `ingest.py`; cleanup two states need moves to
   `ingest_common.py`. PDFs and Word files are shared; there is no OCR yet, so a scanned PDF is a stub.
 - **Fetch honestly, with states-government-it's toolkit rules:** the toolkit's User-Agent and per-host rate
   limit, as shipped, plus its curl transport on a challenge (ADR-0018), all through `ingest.make_fetcher`.

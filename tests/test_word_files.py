@@ -1,20 +1,22 @@
-"""Seams: src.ingest.derive / docx_to_text / check for the instruments an agency publishes only as a
-Word file (.docx). The reader is a copy of states-government-it's src/ingest_docx.py (see its header), and
-these are the tests of it that need no state: its other fixtures belonged to Washington and California. The text is read with pandoc (JSON syntax tree, rendered here), one line per
-paragraph, heading, list item and table row, cells joined by ` | `, the same shape as the Department of
-Technology pages.
+"""Seams: src.ingest.derive / check for the instruments an agency publishes only as a Word file (.docx).
+The reader is the toolkit's (corpus_toolkit.docx_to_text, ADR-0020); its own behaviour is tested there. These
+are the tests of this repo's use of it: the Word path goes through it, an Excel or PowerPoint file is
+refused with a clear error, and ingest and --check work for a Word file. Text is one line per paragraph,
+heading, list item and table row, cells joined by ` | `.
 
 The fixture is real bytes fetched 2026-11-11 through the toolkit Fetcher: WaTech's Metadata Standard 187.10
 (a standard with four tables, a revision history and a footnote part)."""
 import os
 import shutil
+import zipfile
+from io import BytesIO
 from pathlib import Path
 
 import pytest
+from corpus_toolkit import docx_to_text as toolkit_docx
 
 from seedutil import write_seed
 from src import ingest as ing
-from src import ingest_docx as docx
 from src import states
 
 FIX = Path(__file__).resolve().parent / "fixtures" / "shared"
@@ -56,39 +58,6 @@ def test_a_word_file_that_is_not_the_cited_instrument_is_refused():
         ing.derive(dict(SRC, identity_text="Standard 162.00"), METADATA)
 
 
-def test_bytes_that_are_not_a_word_file_are_refused_not_guessed():
-    with pytest.raises(ValueError):
-        docx.docx_to_text(b"PK\x03\x04 not really a word file")
-
-
-def test_an_unknown_construct_in_the_syntax_tree_is_refused(monkeypatch):
-    tree = {"pandoc-api-version": [1, 23], "meta": {}, "blocks": [{"t": "Mystery", "c": []}]}
-    with pytest.raises(ValueError, match="Mystery"):
-        docx.render_pandoc_ast(tree)
-
-
-def test_the_rendering_of_lists_notes_and_inlines():
-    s = lambda w: {"t": "Str", "c": w}
-    sp = {"t": "Space"}
-    para = lambda *w: {"t": "Para", "c": list(w)}
-    tree = {"blocks": [
-        para(s("Intro"), sp, {"t": "Note", "c": [para(s("A"), sp, s("note"))]}),
-        {"t": "OrderedList", "c": [[3, {"t": "LowerAlpha"}, {"t": "OneParen"}],
-                                   [[para(s("first"))], [para(s("second")), {"t": "BulletList", "c": [[para(s("inner"))]]}]]]},
-        {"t": "HorizontalRule"},
-        para(s("Link:"), sp, {"t": "Link", "c": [["", [], []], [s("text")], ["https://x", ""]]},
-             {"t": "LineBreak"}, {"t": "Image", "c": [["", [], []], [s("logo")], ["a.png", ""]]}, s("end")),
-    ]}
-    assert docx.render_pandoc_ast(tree) == (
-        "Intro [1]\n\nc) first\nd) second\n   • inner\n\nLink: text\nend\n\n[1] A note\n")
-
-
-def test_same_words_in_a_different_layout_are_the_same_text():
-    assert docx.same_words("a | b\n\nc d\n", "a  |  b c\nd")
-    assert not docx.same_words("a | b c", "a | b d")
-    assert not docx.same_words("a b", "a b c")
-
-
 # ---- ingest and --check for a Word file ---------------------------------------------------
 import httpx
 import yaml
@@ -118,6 +87,8 @@ def test_a_word_file_is_ingested_with_the_word_file_as_snapshot_and_says_how_it_
     assert fm["source_format"] == "docx" and fm["content_mode"] == "verbatim"
     assert fm["effective_date"] is None
     assert "pandoc" in fm["conversion_notes"] and "headers and footers" in fm["conversion_notes"]
+    assert "Text boxes" in fm["conversion_notes"] and "are read once" in fm["conversion_notes"]
+    assert "text inside text boxes" not in fm["conversion_notes"]       # the old, false claim
     assert (cfg.snapshot_dir / "wa-data-01-02-s.docx").read_bytes() == METADATA
     assert "OCR" not in fm["conversion_notes"]
 
@@ -127,7 +98,7 @@ def test_check_passes_when_another_pandoc_lays_the_same_words_out_differently(tm
     cfg = _ingested(tmp_path)
     src = dict(SRC, tags=["program-approval", "level-postsecondary"], why_relevant="Metadata for open data.", issuing_body="WaTech")
     assert ing.check([src], cfg) == []
-    real = docx.docx_to_text
+    real = toolkit_docx.docx_to_text
     monkeypatch.setattr(states, "docx_to_text", lambda raw: " ".join(real(raw).split("\n")) + "\n")
     assert ing.check([src], cfg) == []
 
@@ -139,12 +110,6 @@ def test_check_fails_when_one_word_of_the_committed_text_differs(tmp_path):
     txt = cfg.snapshot_dir / "wa-data-01-02-s.txt"
     txt.write_text(txt.read_text().replace("Approved by Technology", "Rejected by Technology", 1))
     assert any("wa-data-01-02-s" in m and ".txt" in m for m in ing.check([src], cfg))
-
-
-def test_without_pandoc_the_word_file_is_refused_with_the_remedy(monkeypatch):
-    monkeypatch.setenv("PATH", "")
-    with pytest.raises(ValueError, match="pandoc is not installed"):
-        docx.docx_to_text(METADATA)
 
 
 # ---- the date a Word file prints, when it prints no effective date ------------------------------------
@@ -172,3 +137,25 @@ def test_a_revision_table_on_a_web_page_or_pdf_is_not_read_as_its_version():
     text = "Revision History\n\nVersion | Date | Change Log\n1.0 | June 12, 2026 | Initial version\n"
     assert ing.source_version(text, "policy", "california", "html") == ""
     assert ing.source_version(text, "policy", "oregon", "pdf") == ""
+
+
+# ---- the Word path is the toolkit's reader, and only Word ----------------------------------------------
+
+@needs_pandoc
+def test_the_word_path_reads_through_the_toolkit_reader(monkeypatch):
+    assert states.docx_to_text is toolkit_docx.docx_to_text         # not a copy kept here
+    seen = []
+    real = toolkit_docx.docx_to_text
+    monkeypatch.setattr(states, "docx_to_text", lambda raw: seen.append(raw) or real(raw))
+    ing.derive(SRC, METADATA)
+    assert seen == [METADATA]
+
+
+@pytest.mark.parametrize("part,fmt", [("xl/workbook.xml", "xlsx"), ("ppt/presentation.xml", "pptx")])
+def test_an_excel_or_powerpoint_file_is_refused_whatever_the_manifest_declares(part, fmt):
+    buf = BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
+        z.writestr("[Content_Types].xml", "<Types/>")
+        z.writestr(part, "<x/>")
+    with pytest.raises(ValueError, match=f"{fmt} is not a format this corpus can read"):
+        ing.derive(dict(SRC, format="docx"), buf.getvalue())     # declared Word: the bytes decide

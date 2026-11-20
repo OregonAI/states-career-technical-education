@@ -42,8 +42,8 @@ every rebase run it again: it is the whole resolution of a conflict in any of th
 7. **Fetch only through `src/ingest.py` `make_fetcher`.** It follows states-government-it's toolkit
    fetch rules (spec, Corpus rules 9). Nothing else is done to get past a refusal.
 8. **No drift runs** from a build or review task (`corpus-detect-changes` writes `DRIFT.md` and state files).
-9. **`src/ingest_docx.py` is a copy** of the one in states-government-it (its header names the commit).
-   Change it there first; OregonAI/corpus-toolkit#219 replaces both.
+9. **Word files are read by the toolkit** (`corpus_toolkit.docx_to_text`, ADR-0020). A change to how
+   they are read is a toolkit change; nothing here copies the reader.
 10. **Extra document fields go under `mcp:` in `corpus.yml`, never `plugins:`** (states-government-it#68).
 
 ## Found a defect? Fix it in the change you are making.

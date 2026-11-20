@@ -1637,9 +1637,9 @@ sources:
   recheck: quarterly
   stub: true
   stub_reason: 'A spreadsheet (xlsx, 3 sheets: ''Start Here!'', ''Approved CTE IRC List'', ''Removed or Denied IRCs'').
-    No xlsx reader exists. The toolkit''s sniff() labels any OOXML zip that has [Content_Types] as docx, so these bytes
-    reach the Word reader, which cannot parse them (''not readable as a Word file''). Kept as a stub rather than converted
-    by hand.'
+    No xlsx reader exists. The toolkit (v1.38.0) sniffs these bytes as xlsx, and the ingester refuses them with
+    ''xlsx is not a format this corpus can read'' (checked 2026-11-19 against the file served at the url: 50145 bytes, sha256 5f4995c78cb8f8fec6bc5b98b084991dfabf473bdfef4ae593a0364409deca45). Kept as a stub
+    rather than converted by hand.'
   why_relevant: The list of industry-recognized credentials ODE approves, which ORS 327.372(4)(d)(B) and OAR 581-017-0287(6)
     make binding ('industry credential ... approved by the Department of Education'). ODE's IRC page says the list is updated
     annually and that 'new recommendations and evaluations for IRCs for next school year are currently paused'. The file

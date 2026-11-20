@@ -24,7 +24,7 @@ hooks it needs. Every hook is optional; a state whose sources are all PDFs and W
     snapshot(src, fetcher, dest, refetch) -> (bytes, fresh)
         Fetching that is not one GET of the entry's url (California's bulk download slices).
 
-A state module imports from `src.ingest_common` and `src.ingest_docx`, never from another state and
+A state module imports from `src.ingest_common` and the toolkit (`corpus_toolkit.docx_to_text` for Word), never from another state and
 never from `src.ingest`. There is no OCR module yet: it is added test-first when a scanned source is
 seeded, as `src/ingest.py` says. Cleanup two states need goes into `src.ingest_common`.
 Tests for a state live in `tests/<state>/`, its fixtures in `tests/fixtures/<state>/`.
@@ -36,7 +36,7 @@ import pkgutil
 
 from src.ingest_common import (_EFFECTIVE_LABEL, _LONG_DATE, _MONTHS, _US_DATE,
                                _printed_version, _squash, pdf_to_text)
-from src.ingest_docx import docx_to_text
+from corpus_toolkit.docx_to_text import docx_to_text
 
 UNHANDLED = object()      # an `effective_date` hook's answer for "not mine: read the label"
 

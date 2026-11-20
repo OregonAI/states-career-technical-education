@@ -14,8 +14,8 @@ the toolkit's honest User-Agent and per-host rate limit, `record_snapshot` write
 snapshot, both hashes and the drift baseline, `write_document` validates before it writes.
 This file is the shared flow: which entries (the seed list), the document and its notes, `--check`.
 How bytes become text, and what a state's pages print, is each state's module in `src/states/`
-(discovered by name, see its `__init__`); PDFs and Word files are shared (`ingest_common`,
-`ingest_docx`).
+(discovered by name, see its `__init__`); PDFs are shared (`ingest_common`), Word files are the toolkit's
+(`corpus_toolkit.docx_to_text`).
 
 A refusal, a scan with no text layer, or a page that is not the cited instrument is reported
 and the entry is skipped: the seed entry is then marked a stub by hand, with the reason.
@@ -38,7 +38,7 @@ from corpus_toolkit.sources.snapshots import record_snapshot, retrieved_date
 
 from src import states
 from src.ingest_common import CONFIG, ROOT, _printed_version
-from src.ingest_docx import same_words
+from corpus_toolkit.docx_to_text import same_words
 from src.states import check_identity, effective_date, source_version, to_text
 
 # ---- the document -----------------------------------------------------------------------
@@ -67,8 +67,9 @@ def _conversion_notes(src: dict, fmt: str, text: str) -> str:
         return ("Text extracted from the Word file (.docx) with pandoc's docx reader, tracked changes accepted "
                 "and the result rendered one line per paragraph, heading, list item and table row (a table "
                 "row's cells are joined by ' | '; list markers are written out as the file numbers them, bullets "
-                "as a bullet character; footnotes follow the text as [n]). Running headers and footers, "
-                "pictures and the text inside text boxes (such as a cover-page title) are not read. Headings "
+                "as a bullet character; footnotes follow the text as [n]). Text boxes (such as a cover-page "
+                "title) are read once, after the paragraph that holds them, and a title in the file's Title "
+                "style is read as a line. Running headers and footers and pictures are not read. Headings "
                 "carry no markup.")
     if fmt == "pdf":
         pages = sorted(set(src.get("no_text_pages") or ()))
@@ -252,7 +253,7 @@ def make_fetcher(config, cls=Fetcher):
     """The corpus's one Fetcher, built as states-government-it builds its own (owner decision 2026-11-19: the
     same toolkit fetch rules): the toolkit's honest User-Agent and per-host rate limit, plus its curl transport
     when a host challenges the Python client (`curl_on_challenge`, ADR-0018), which sends the same User-Agent.
-    The pinned toolkit (v1.37.1) has the flag, so it is passed directly. A host that still refuses is a stub."""
+    The pinned toolkit (v1.38.0) has the flag, so it is passed directly. A host that still refuses is a stub."""
     return cls(config, curl_on_challenge=True)
 
 
