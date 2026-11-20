@@ -1,0 +1,2019 @@
+# Oregon seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-11-19; no drift run was made.
+# erf_id: the matching document in executive-regulatory-frameworks (note 04; resolve_citation spot-checked).
+sources:
+- id: or-ors-344
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors344.html
+  format: html
+  citation: ORS chapter 344
+  title: Chapter 344 — Career and Technical Education; Education Related to Employment (2025 Edition)
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - governance
+  - funding
+  - educators
+  - work-based-learning
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  erf_id:
+  - ors-344.055
+  - ors-344.059
+  - ors-344.062
+  - ors-344.070
+  - ors-344.075
+  - ors-344.077
+  - ors-344.080
+  - ors-344.090
+  - ors-344.095
+  - ors-344.100
+  - ors-344.120
+  - ors-344.125
+  - ors-344.130
+  - ors-344.141
+  - ors-344.742
+  - ors-344.745
+  - ors-344.750
+  - ors-344.753
+  - ors-344.755
+  - ors-344.757
+  - ors-344.840
+  why_relevant: 'The CTE chapter, taken whole (spec, Corpus rules 4). Its CTE part, under the page''s caption CAREER AND
+    TECHNICAL EDUCATION, is 344.055 (state policy), 344.059 (Department of Education), 344.062 (Teacher Standards and Practices
+    Commission), 344.070-344.090 (revolving accounts, vouchers, wind-down for federally sponsored programs), 344.075 (Career
+    and Technical Education Revitalization Grant Program), 344.077 (Career and Technical Student Organization Grant Program),
+    344.095 (Frontier Learning Network), 344.100-344.130 (federal Act, claims, collaboration of ODE, CCWD and BOLI with
+    a joint report, district boards) and 344.141 (CTE website); and, under YOUTH APPRENTICESHIP, TRAINING AND WORK BASED
+    LEARNING PROGRAMS, 344.742-344.757, whose participants must be enrolled in a high school career and technical education
+    program (344.745), so they ride in as work-based learning. The source serves the whole chapter as one page, so these
+    out-of-scope sections come with it: 344.257-344.259 (coordination of continuing education), 344.415-344.425 (youth job
+    training opportunities), 344.511-344.735 (vocational rehabilitation and rehabilitation programs, run by the Department
+    of Human Services), 344.760-344.770 (adult literacy; corpus 2) and 344.840-344.850 (under the caption REHABILITATION
+    OF WORKERS: 344.840 has school districts give career and technical instruction to persons the Director of the Department
+    of Consumer and Business Services designates, so it uses a CTE term but is workers'' rehabilitation), besides the repealed
+    and renumbered entries the page prints between sections. erf_id lists the 21 sections of this chapter that note 04 resolved
+    in executive-regulatory-frameworks.'
+  currency_note: 'Read from the Legislature''s page for ORS chapter 344 (2025 Edition) fetched through the Fetcher on 2026-11-19.
+    The page says ''ORS sections in this chapter were amended or repealed by the Legislative Assembly during its 2026 regular
+    session'', and the 2026 A&R table (2026OrLawAR.pdf, fetched) lists ''344.755 A c.42 §15 (HB 4066) E''. The enrolled
+    HB 4066 (OLIS, fetched) amends ORS 344.755 in section 15 so that the rules it names are those ''by the State Apprenticeship
+    and Training Council or the State Board of Education'' (the printed 2025 Edition text says ''or the Department of Education'')
+    and ''rules adopted pursuant to ORS 344.745 or 344.750'' (printed: ''rules adopted pursuant thereto''); section 26 declares
+    an emergency and the Act ''takes effect on its passage''. The Legislature''s chapter page still prints the 2025 Edition
+    text of 344.755, so this document''s text for 344.755 is behind the law in force; no other section of this chapter is
+    in the 2026 A&R table.'
+- id: or-ors-327-372
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors327.html
+  format: html
+  citation: ORS 327.372
+  title: 'ORS 327.372: Funding for activities related to science, technology, engineering and mathematics education and
+    to career and technical education; report'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - funding
+  - programs-of-study
+  - credentials
+  - accountability
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: '327.372'
+    section_end_before: '327.376'
+  erf_id: ors-327.372
+  why_relevant: 'Core CTE funding statute (the ''Secondary Career Pathway'' money). Sixty percent of the moneys the Department
+    of Education distributes under it go to activities related to career and technical education on the recommendation of
+    the committee established under ORS 344.075 (subsection (2)(b)); subsection (4) lists the uses, including Revitalization
+    grants, student leadership organizations, distribution to districts for programs the Department approves as high quality,
+    counted by students with three or more CTE credits or an approved industry credential (4)(d), and teacher training;
+    subsection (7) is a biennial report. The other forty percent is STEM education funding on the STEM Investment Council''s
+    recommendation (subsections (2)(a), (3)), which rides along because it is the same section. Printed as a note: it ''was
+    not added to or made a part of ORS chapter 327''. The ODE rules under it are OAR 581-017-0287 to 581-017-0297.'
+  currency_note: 'History note prints ''[2015 c.763 §1; 2015 c.763 §2; 2017 c.184 §§1,2; 2025 c.386 §1]'', so the 2025 Edition
+    text already includes the 2025 amendment. Checked against OAR 581-017-0287 to -0297 (ODE 25-2015, filed 12-18-15): the
+    rules cite the statute only by session law (''section 1, chapter 763, Oregon Laws 2015''), do not mention the 40/60
+    split or the STEM Investment Council, and define ''Qualifying student'' as the statute''s (4)(d)(A) to (C) do. One difference
+    in wording: (4)(d) as printed says moneys ''must be distributed to each school and public charter school in the school
+    district based on the number of students enrolled at the school'' with those characteristics, while rule 581-017-0294(2)(e)
+    allocates to each school district by points. Whether 2025 c.386 §1 made that change, or any other, was not determined
+    (the enrolled bill was not found and the pre-amendment text was not read): UNVERIFIED. Read from the Legislature''s
+    page for ORS chapter 327 (2025 Edition) fetched through the Fetcher on 2026-11-19; the section is printed with its history
+    note and no repeal, renumbering or later-operative note, and it is not in the 2026 A&R table.'
+- id: or-ors-327-820
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors327.html
+  format: html
+  citation: ORS 327.820
+  title: 'ORS 327.820: Connecting to the World of Work Program; strategic investments for program'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - funding
+  - programs-of-study
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-middle-grades
+  recheck: monthly
+  slice:
+    section_start: '327.820'
+    section_end_before: '327.825'
+  erf_id: ors-327.820
+  why_relevant: State Board of Education program to increase student proficiency in science, technology, engineering and
+    mathematics and connect students to the world of work. It uses the CTE term in (2)(b) 'investments in programs that
+    engage underserved students in science, technology, engineering or mathematics or in career and technical education'
+    and (3)(a) and (b); (2)(c) concerns pathways 'for students in grades 6 through 12 and in community colleges'. Mixed
+    STEM and CTE text, which rides along because the section is one unit.
+  currency_note: Read from the Legislature's page for ORS chapter 327 (2025 Edition) fetched through the Fetcher on 2026-11-19;
+    the section is printed with its history note and no repeal, renumbering or later-operative note, and it is not in the
+    2026 A&R table.
+- id: or-ors-327-865
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors327.html
+  format: html
+  citation: ORS 327.865
+  title: 'ORS 327.865: Portion of funds for career and technical education'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: '327.865'
+    section_end_before: '327.868'
+  erf_id: ors-327.865
+  why_relevant: Measure 98 (High School Graduation and College and Career Readiness Fund) use for 'career and technical
+    education programs in high schools'; the portion is set under ORS 327.874. The sibling sections 327.856 and 327.868
+    are not seeded (see left_out).
+  currency_note: Read from the Legislature's page for ORS chapter 327 (2025 Edition) fetched through the Fetcher on 2026-11-19;
+    the section is printed with its history note and no repeal, renumbering or later-operative note, and it is not in the
+    2026 A&R table.
+- id: or-ors-327-910
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors327.html
+  format: html
+  citation: ORS 327.910
+  title: 'ORS 327.910: Coordination between Department of Education and Oregon FFA Association for agricultural education
+    courses'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - governance
+  - funding
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: '327.910'
+    section_end_before: '327.915'
+  erf_id: ors-327.910
+  why_relevant: ODE coordination with the Oregon FFA Association (a student leadership organization) for students in 'an
+    approved agriculture, science and technology program of study'. It does not print the phrase 'career and technical education';
+    it counts as CTE through the term 'program of study' added to _meta/domain.yml cte_terms with this seed list. The page
+    notes 327.910 and 327.915 were not added to ORS chapter 327.
+  currency_note: Read from the Legislature's page for ORS chapter 327 (2025 Edition) fetched through the Fetcher on 2026-11-19;
+    the section is printed with its history note and no repeal, renumbering or later-operative note, and it is not in the
+    2026 A&R table.
+- id: or-ors-327-915
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors327.html
+  format: html
+  citation: ORS 327.915
+  title: 'ORS 327.915: Grants to manage programs of study in agricultural science and technology'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - funding
+  - programs-of-study
+  - educators
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: '327.915'
+    section_end_before: '327.990'
+  erf_id: ors-327.915
+  why_relevant: 'ODE grant program funding summer extended-duty contracts to manage ''approved programs of study in agricultural
+    science and technology''; the teacher must hold an agriculture endorsement and the district''s calendar is reviewed
+    by a department specialist for ''career and technical agricultural education''. Implemented by OAR 581-017-0601 to -0616
+    (history note of the rules: 2019 OL Ch. 588, Sec. 3, as this section''s note [2019 c.588 §3]).'
+  currency_note: Read from the Legislature's page for ORS chapter 327 (2025 Edition) fetched through the Fetcher on 2026-11-19;
+    the section is printed with its history note and no repeal, renumbering or later-operative note, and it is not in the
+    2026 A&R table.
+- id: or-ors-341-655
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors341.html
+  format: html
+  citation: ORS 341.655
+  title: 'ORS 341.655: Distribution of federal funds for career and technical education'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - funding
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: '341.655'
+    section_end_before: '341.660'
+  erf_id: ors-341.655
+  why_relevant: 'Community college side of the federal CTE money: the CCWD Director approves the programs that receive distributions
+    of federal funds for career and technical education.'
+  currency_note: Read from the Legislature's page for ORS chapter 341 (2025 Edition) fetched through the Fetcher on 2026-11-19;
+    the section is printed with its history note and no repeal, renumbering or later-operative note, and it is not in the
+    2026 A&R table.
+- id: or-ors-660-390
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors660.html
+  format: html
+  citation: ORS 660.390
+  title: 'ORS 660.390: Grant program for development of post-secondary career pathway programs; rules'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - funding
+  - programs-of-study
+  - credentials
+  - special-populations
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: '660.390'
+    section_end_before: '660.400'
+  erf_id: ors-660.390
+  why_relevant: HECC grants to community colleges for post-secondary career pathway training programs for priority populations
+    (certificate, credential or degree recognized by a targeted industry sector). The text does not print any term of the
+    CTE list; it counts through the term 'career pathway programs' added to _meta/domain.yml cte_terms with this seed list.
+    It sits among the WIOA workforce sections (ORS 660.300 to 660.440), whose other sections are left out; the page notes
+    660.390 'was not added to or made a part of ORS chapter 660'. No HECC rule under it was found (note 04).
+  currency_note: Read from the Legislature's page for ORS chapter 660 (2025 Edition) fetched through the Fetcher on 2026-11-19;
+    the section is printed with its history note and no repeal, renumbering or later-operative note, and it is not in the
+    2026 A&R table.
+- id: or-oar-581-044
+  url: https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2581
+  format: html
+  citation: OAR chapter 581, division 44
+  title: Workforce 2000 Vocational Technical Education Program
+  identity_text: WORKFORCE 2000 VOCATIONAL TECHNICAL EDUCATION PROGRAM
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  erf_id:
+  - oar-581-044-0210
+  - oar-581-044-0220
+  - oar-581-044-0230
+  - oar-581-044-0240
+  - oar-581-044-0250
+  - oar-581-044-0260
+  why_relevant: 'The whole division (every rule in it is CTE): the Career and Technical Education Revitalization Grant Program
+    rules under ORS 344.075 (581-044-0210 Definitions, -0220 Policy, -0230 Eligibility, -0240 Criteria for Grant Awards,
+    -0250 Grant Advisory Committee, -0260 Method of Awarding Competitive Grants).'
+  currency_note: 'Read from the OARD division page fetched through the Fetcher on 2026-11-19; latest history lines ODE 21-2013
+    (9-27-13), ODE 11-2012 and ODE 22-2015 (12-18-15). The division name no longer describes its content. 581-044-0210(6)
+    defines ''The Act'' as ''section 7, chapter 683, Oregon Laws 2011 (Enrolled House Bill 3362)'' and -0230 cites ''2011
+    OL Ch. 683 Sec. 7'', while the history note of ORS 344.075 reads ''[2011 c.682 §7; ...]'': one of the two chapter numbers
+    is wrong; which is UNVERIFIED.'
+- id: or-oar-589-006-0050
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-006-0050
+  format: html
+  citation: OAR 589-006-0050
+  title: 'OAR 589-006-0050: Definitions'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  recheck: monthly
+  erf_id: oar-589-006-0050
+  why_relevant: Definitions for the community college course and program approval division (589-006), including the Career
+    and Technical Education course and program awards that 589-006-0300 approves; it also defines awards and terms shared
+    with the academic approval rules in the same division (corpus 3).
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=589-006-0050) fetched through the Fetcher
+    on 2026-11-19; latest history line: CCWD 5-2024, amend filed 11/14/2024, effective 11/14/2024.'
+- id: or-oar-589-006-0300
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-006-0300
+  format: html
+  citation: OAR 589-006-0300
+  title: 'OAR 589-006-0300: Approval of Career and Technical Education Courses, Certificate of Completion, Non-credit Training
+    Certificate, Associate of Applied Science Degree, Bachelor of Applied Science Degree, and Bachelor of Science: Nursing
+    Degree Programs'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - program-approval
+  - level-postsecondary
+  recheck: monthly
+  erf_id: oar-589-006-0300
+  why_relevant: 'The core postsecondary CTE approval rule: the Commission delegates approval of Career and Technical Education
+    courses to the Office and sets the approval of the CTE awards named in its title. Subsection (15) names the Policy and
+    Process Book as the process.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=589-006-0300) fetched through the Fetcher
+    on 2026-11-19; latest history line: CCWD 1-2026, minor correction filed 10/21/2026, effective 10/21/2026. Executive-regulatory-frameworks''
+    copy (oar-589-006-0300, retrieved 2026-08-28 per note 04) predates that filing: its title lacks ''Non-credit Training
+    Certificate''.'
+- id: or-oar-589-006-0350
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-006-0350
+  format: html
+  citation: OAR 589-006-0350
+  title: 'OAR 589-006-0350: Maintaining Approval of Certificate of Completion, Associate of Applied Science Degree, Bachelor
+    of Applied Science Degree, and Bachelor of Science: Nursing Degree Programs'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - program-approval
+  - level-postsecondary
+  recheck: monthly
+  erf_id: oar-589-006-0350
+  why_relevant: How the Commission's approval of a community college 'Career and Technical Education program' continues,
+    is amended, suspended (three years) or deleted, and when course changes need prior approval.
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=589-006-0350) fetched through the Fetcher
+    on 2026-11-19; latest history line: CCWD 1-2024, amend filed 02/08/2024, effective 02/08/2024.'
+- id: or-oar-581-017-0287
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0287
+  format: html
+  citation: OAR 581-017-0287
+  title: 'OAR 581-017-0287: Definitions'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - programs-of-study
+  - credentials
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0287
+  why_relevant: 'Definitions for the Career Pathway Grant (Career Pathway Funding, which ODE calls Secondary Career Pathway),
+    established by section 1, chapter 763, Oregon Laws 2015, which is ORS 327.372: program of study, industry credential,
+    high wage and high demand, historically underserved student and ''Qualifying student'' (three high school credits in
+    a CTE program of study, or an industry credential).'
+  currency_note: 'Compared with ORS 327.372 as printed in the 2025 Edition (2025 c.386 §1 in its history): the rules were
+    last filed 12-18-15, cite the statute only by session law, and do not mention the 40/60 split or the STEM Investment
+    Council. Wording differs on who receives the money: statute (4)(d) distributes to each school and public charter school
+    by qualifying students enrolled, this rule''s formula allocates to each school district. Whether the 2025 amendment
+    caused any difference was not determined: UNVERIFIED. Internal cross-reference: subsection (9)(c) refers to ''subsection
+    (8)(a) or (b)'' and rule -0294(2)(d) to ''581-017-0287(8)'', but (8) is ''Program of Study'' and ''Qualifying student''
+    is (9). Read from the OARD single-rule page (view.action?ruleNumber=581-017-0287) fetched through the Fetcher on 2026-11-19;
+    latest history line: ODE 25-2015, f. & cert. ef. 12-18-15.'
+- id: or-oar-581-017-0291
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0291
+  format: html
+  citation: OAR 581-017-0291
+  title: 'OAR 581-017-0291: Purpose'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0291
+  why_relevant: 'Purpose of the Career Pathway Grant (Career Pathway Funding, which ODE calls Secondary Career Pathway),
+    established by section 1, chapter 763, Oregon Laws 2015, which is ORS 327.372: ''to fund activities related to career
+    and technical education programs of study that are pathways to high wage high demand jobs''.'
+  currency_note: 'Compared with ORS 327.372 as printed in the 2025 Edition (2025 c.386 §1 in its history): the rules were
+    last filed 12-18-15, cite the statute only by session law, and do not mention the 40/60 split or the STEM Investment
+    Council. Wording differs on who receives the money: statute (4)(d) distributes to each school and public charter school
+    by qualifying students enrolled, this rule''s formula allocates to each school district. Whether the 2025 amendment
+    caused any difference was not determined: UNVERIFIED. Read from the OARD single-rule page (view.action?ruleNumber=581-017-0291)
+    fetched through the Fetcher on 2026-11-19; latest history line: ODE 25-2015, f. & cert. ef. 12-18-15.'
+- id: or-oar-581-017-0294
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0294
+  format: html
+  citation: OAR 581-017-0294
+  title: 'OAR 581-017-0294: Funding'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - programs-of-study
+  - special-populations
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0294
+  why_relevant: 'How ODE allocates the Career Pathway Grant (Career Pathway Funding, which ODE calls Secondary Career Pathway),
+    established by section 1, chapter 763, Oregon Laws 2015, which is ORS 327.372: determine pathway programs of study,
+    identify qualifying students, one point per qualifying student (up to three), allocation formula, and separate accounting
+    by program of study.'
+  currency_note: 'Compared with ORS 327.372 as printed in the 2025 Edition (2025 c.386 §1 in its history): the rules were
+    last filed 12-18-15, cite the statute only by session law, and do not mention the 40/60 split or the STEM Investment
+    Council. Wording differs on who receives the money: statute (4)(d) distributes to each school and public charter school
+    by qualifying students enrolled, this rule''s formula allocates to each school district. Whether the 2025 amendment
+    caused any difference was not determined: UNVERIFIED. Cross-reference: subsection (2)(d) cites ''581-017-0287(8)'' for
+    the qualifications, which are in 581-017-0287(9). Read from the OARD single-rule page (view.action?ruleNumber=581-017-0294)
+    fetched through the Fetcher on 2026-11-19; latest history line: ODE 25-2015, f. & cert. ef. 12-18-15.'
+- id: or-oar-581-017-0297
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0297
+  format: html
+  citation: OAR 581-017-0297
+  title: 'OAR 581-017-0297: Reporting'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0297
+  why_relevant: 'Reporting duties of districts receiving the Career Pathway Grant (Career Pathway Funding, which ODE calls
+    Secondary Career Pathway), established by section 1, chapter 763, Oregon Laws 2015, which is ORS 327.372: written assurances
+    of no supplanting of CTE funding, involvement of the CTE teacher and regional coordinator, an expenditure report and
+    verification.'
+  currency_note: 'Compared with ORS 327.372 as printed in the 2025 Edition (2025 c.386 §1 in its history): the rules were
+    last filed 12-18-15, cite the statute only by session law, and do not mention the 40/60 split or the STEM Investment
+    Council. Wording differs on who receives the money: statute (4)(d) distributes to each school and public charter school
+    by qualifying students enrolled, this rule''s formula allocates to each school district. Whether the 2025 amendment
+    caused any difference was not determined: UNVERIFIED. Read from the OARD single-rule page (view.action?ruleNumber=581-017-0297)
+    fetched through the Fetcher on 2026-11-19; latest history line: ODE 25-2015, f. & cert. ef. 12-18-15.'
+- id: or-oar-581-017-0301
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0301
+  format: html
+  citation: OAR 581-017-0301
+  title: 'OAR 581-017-0301: Definitions'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0301
+  why_relevant: Rules for the CTE and STEM grants funded under section 1, chapter 763, Oregon Laws 2015 (ORS 327.372); the
+    remainder of this group (581-017-0306 to -0333) is STEM and is left out. This rule defines terms for the STEM grants
+    and also defines 'Career and Technical Education (CTE)' in subsection (3); its STEM definitions ride along.
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0301) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 140-2019, amend filed 09/23/2019, effective 09/23/2019. Its authority line reads
+    ''ORS 327.820; 2015 OL Ch. 763 & Sec. 1 (Enrolled HB 3072)''.'
+- id: or-oar-581-017-0302
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0302
+  format: html
+  citation: OAR 581-017-0302
+  title: 'OAR 581-017-0302: Fiscal Agent for CTE and STEM Grants'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  erf_id: oar-581-017-0302
+  why_relevant: Rules for the CTE and STEM grants funded under section 1, chapter 763, Oregon Laws 2015 (ORS 327.372); the
+    remainder of this group (581-017-0306 to -0333) is STEM and is left out. Entities eligible to be fiscal agent (school
+    districts, ESDs, public schools, charter schools, community colleges, public universities). The only CTE wording is
+    the abbreviation in its title, which counts through the term 'CTE' added to _meta/domain.yml cte_terms with this seed
+    list.
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0302) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 50-2016, f. & cert. ef. 11-1-16.'
+- id: or-oar-581-017-0450
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0450
+  format: html
+  citation: OAR 581-017-0450
+  title: 'OAR 581-017-0450: Establishment'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - educators
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0450
+  why_relevant: 'The Oregon CTE Teacher Preparation Program grant (581-017-0450 to -0462), established under sections 1
+    and 11, chapter 763, Oregon Laws 2015: it recruits industry professionals as career and technical education classroom
+    teachers through a TSPC-approved educator program (ORS 327.372(4)(e)). This rule establishes the grant.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0450) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 12-2016, f. & cert. ef. 2-5-16.'
+- id: or-oar-581-017-0453
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0453
+  format: html
+  citation: OAR 581-017-0453
+  title: 'OAR 581-017-0453: Eligibility'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - educators
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0453
+  why_relevant: 'The Oregon CTE Teacher Preparation Program grant (581-017-0450 to -0462), established under sections 1
+    and 11, chapter 763, Oregon Laws 2015: it recruits industry professionals as career and technical education classroom
+    teachers through a TSPC-approved educator program (ORS 327.372(4)(e)). This rule sets who may receive it.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0453) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 12-2016, f. & cert. ef. 2-5-16.'
+- id: or-oar-581-017-0456
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0456
+  format: html
+  citation: OAR 581-017-0456
+  title: 'OAR 581-017-0456: Criteria'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - educators
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0456
+  why_relevant: 'The Oregon CTE Teacher Preparation Program grant (581-017-0450 to -0462), established under sections 1
+    and 11, chapter 763, Oregon Laws 2015: it recruits industry professionals as career and technical education classroom
+    teachers through a TSPC-approved educator program (ORS 327.372(4)(e)). This rule sets the criteria for awards.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0456) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 12-2016, f. & cert. ef. 2-5-16.'
+- id: or-oar-581-017-0459
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0459
+  format: html
+  citation: OAR 581-017-0459
+  title: 'OAR 581-017-0459: Funding'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - educators
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0459
+  why_relevant: 'The Oregon CTE Teacher Preparation Program grant (581-017-0450 to -0462), established under sections 1
+    and 11, chapter 763, Oregon Laws 2015: it recruits industry professionals as career and technical education classroom
+    teachers through a TSPC-approved educator program (ORS 327.372(4)(e)). This rule sets how it is funded.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0459) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 12-2016, f. & cert. ef. 2-5-16.'
+- id: or-oar-581-017-0462
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0462
+  format: html
+  citation: OAR 581-017-0462
+  title: 'OAR 581-017-0462: Reporting'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - educators
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0462
+  why_relevant: 'The Oregon CTE Teacher Preparation Program grant (581-017-0450 to -0462), established under sections 1
+    and 11, chapter 763, Oregon Laws 2015: it recruits industry professionals as career and technical education classroom
+    teachers through a TSPC-approved educator program (ORS 327.372(4)(e)). This rule requires recipients to report to the
+    Department of Education.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0462) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 12-2016, f. & cert. ef. 2-5-16.'
+- id: or-oar-581-017-0466
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0466
+  format: html
+  citation: OAR 581-017-0466
+  title: 'OAR 581-017-0466: Definitions'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - credentials
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-581-017-0466
+  why_relevant: 'CTE Summer Youth Engagement Program Grant (581-017-0466 to -0486), funded under section 1, chapter 763,
+    Oregon Laws 2015: access for middle and high school students to facilities, training and mentoring and to pursue industry
+    credentials. This rule defines terms for the grant.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0466) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 21-2016, f. & cert. ef. 3-22-16. The rule says its definitions apply to ''OAR
+    581-017-0465, 581-017-0469, 581-017-0473, 581-017-0477, 581-017-0481, 581-017-0485'', numbers that are not those of
+    the group (-0470, -0474, -0478, -0482, -0486).'
+- id: or-oar-581-017-0470
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0470
+  format: html
+  citation: OAR 581-017-0470
+  title: 'OAR 581-017-0470: Establishment'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - credentials
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-581-017-0470
+  why_relevant: 'CTE Summer Youth Engagement Program Grant (581-017-0466 to -0486), funded under section 1, chapter 763,
+    Oregon Laws 2015: access for middle and high school students to facilities, training and mentoring and to pursue industry
+    credentials. This rule states the purpose of the grant.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0470) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 21-2016, f. & cert. ef. 3-22-16.'
+- id: or-oar-581-017-0474
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0474
+  format: html
+  citation: OAR 581-017-0474
+  title: 'OAR 581-017-0474: Eligibility'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - credentials
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-581-017-0474
+  why_relevant: 'CTE Summer Youth Engagement Program Grant (581-017-0466 to -0486), funded under section 1, chapter 763,
+    Oregon Laws 2015: access for middle and high school students to facilities, training and mentoring and to pursue industry
+    credentials. This rule sets who may receive it.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0474) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 21-2016, f. & cert. ef. 3-22-16.'
+- id: or-oar-581-017-0478
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0478
+  format: html
+  citation: OAR 581-017-0478
+  title: 'OAR 581-017-0478: Criteria'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - credentials
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-581-017-0478
+  why_relevant: 'CTE Summer Youth Engagement Program Grant (581-017-0466 to -0486), funded under section 1, chapter 763,
+    Oregon Laws 2015: access for middle and high school students to facilities, training and mentoring and to pursue industry
+    credentials. This rule sets the criteria for awards.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0478) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 21-2016, f. & cert. ef. 3-22-16.'
+- id: or-oar-581-017-0482
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0482
+  format: html
+  citation: OAR 581-017-0482
+  title: 'OAR 581-017-0482: Funding'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - credentials
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-581-017-0482
+  why_relevant: 'CTE Summer Youth Engagement Program Grant (581-017-0466 to -0486), funded under section 1, chapter 763,
+    Oregon Laws 2015: access for middle and high school students to facilities, training and mentoring and to pursue industry
+    credentials. This rule sets how it is funded.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0482) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 21-2016, f. & cert. ef. 3-22-16.'
+- id: or-oar-581-017-0486
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0486
+  format: html
+  citation: OAR 581-017-0486
+  title: 'OAR 581-017-0486: Reporting'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - credentials
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-581-017-0486
+  why_relevant: 'CTE Summer Youth Engagement Program Grant (581-017-0466 to -0486), funded under section 1, chapter 763,
+    Oregon Laws 2015: access for middle and high school students to facilities, training and mentoring and to pursue industry
+    credentials. This rule requires recipient reports.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0486) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 21-2016, f. & cert. ef. 3-22-16.'
+- id: or-oar-581-017-0601
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0601
+  format: html
+  citation: OAR 581-017-0601
+  title: 'OAR 581-017-0601: Definitions: FFA Summer Duty Extended Contract Grant'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - programs-of-study
+  - educators
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0601
+  why_relevant: 'FFA Summer Duty Extended Contract Grant (581-017-0601 to -0616), authority 2019 OL Ch. 588, Sec. 3 (Enrolled
+    HB 2444), which is ORS 327.915: funds extended duty contracts so school district personnel manage approved Agriculture
+    Science and Technology Programs of Study in summer. No rule of this group prints a term of the original CTE list; they
+    count through the terms ''program of study'' and ''programs of study'' added to _meta/domain.yml cte_terms with this
+    seed list. This rule defines terms.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0601) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 155-2019, adopt filed 12/16/2019, effective 12/16/2019.'
+- id: or-oar-581-017-0604
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0604
+  format: html
+  citation: OAR 581-017-0604
+  title: 'OAR 581-017-0604: Purpose: FFA Summer Duty Extended Contract Grant'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - programs-of-study
+  - educators
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0604
+  why_relevant: 'FFA Summer Duty Extended Contract Grant (581-017-0601 to -0616), authority 2019 OL Ch. 588, Sec. 3 (Enrolled
+    HB 2444), which is ORS 327.915: funds extended duty contracts so school district personnel manage approved Agriculture
+    Science and Technology Programs of Study in summer. No rule of this group prints a term of the original CTE list; they
+    count through the terms ''program of study'' and ''programs of study'' added to _meta/domain.yml cte_terms with this
+    seed list. This rule states the purpose.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0604) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 155-2019, adopt filed 12/16/2019, effective 12/16/2019.'
+- id: or-oar-581-017-0607
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0607
+  format: html
+  citation: OAR 581-017-0607
+  title: 'OAR 581-017-0607: Funding: FFA Summer Duty Extended Contract Grant'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - programs-of-study
+  - educators
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0607
+  why_relevant: 'FFA Summer Duty Extended Contract Grant (581-017-0601 to -0616), authority 2019 OL Ch. 588, Sec. 3 (Enrolled
+    HB 2444), which is ORS 327.915: funds extended duty contracts so school district personnel manage approved Agriculture
+    Science and Technology Programs of Study in summer. No rule of this group prints a term of the original CTE list; they
+    count through the terms ''program of study'' and ''programs of study'' added to _meta/domain.yml cte_terms with this
+    seed list. This rule sets the funding.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0607) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 155-2019, adopt filed 12/16/2019, effective 12/16/2019.'
+- id: or-oar-581-017-0610
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0610
+  format: html
+  citation: OAR 581-017-0610
+  title: 'OAR 581-017-0610: Eligibility: FFA Summer Duty Extended Contract Grant'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - programs-of-study
+  - educators
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0610
+  why_relevant: 'FFA Summer Duty Extended Contract Grant (581-017-0601 to -0616), authority 2019 OL Ch. 588, Sec. 3 (Enrolled
+    HB 2444), which is ORS 327.915: funds extended duty contracts so school district personnel manage approved Agriculture
+    Science and Technology Programs of Study in summer. No rule of this group prints a term of the original CTE list; they
+    count through the terms ''program of study'' and ''programs of study'' added to _meta/domain.yml cte_terms with this
+    seed list. This rule sets eligibility.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0610) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 155-2019, adopt filed 12/16/2019, effective 12/16/2019.'
+- id: or-oar-581-017-0613
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0613
+  format: html
+  citation: OAR 581-017-0613
+  title: 'OAR 581-017-0613: Criteria: FFA Summer Duty Extended Contract Grant'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - programs-of-study
+  - educators
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0613
+  why_relevant: 'FFA Summer Duty Extended Contract Grant (581-017-0601 to -0616), authority 2019 OL Ch. 588, Sec. 3 (Enrolled
+    HB 2444), which is ORS 327.915: funds extended duty contracts so school district personnel manage approved Agriculture
+    Science and Technology Programs of Study in summer. No rule of this group prints a term of the original CTE list; they
+    count through the terms ''program of study'' and ''programs of study'' added to _meta/domain.yml cte_terms with this
+    seed list. This rule sets the criteria.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0613) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 155-2019, adopt filed 12/16/2019, effective 12/16/2019.'
+- id: or-oar-581-017-0616
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0616
+  format: html
+  citation: OAR 581-017-0616
+  title: 'OAR 581-017-0616: Annual Report: FFA Summer Duty Extended Contract Grant'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - programs-of-study
+  - educators
+  - level-secondary
+  recheck: monthly
+  erf_id: oar-581-017-0616
+  why_relevant: 'FFA Summer Duty Extended Contract Grant (581-017-0601 to -0616), authority 2019 OL Ch. 588, Sec. 3 (Enrolled
+    HB 2444), which is ORS 327.915: funds extended duty contracts so school district personnel manage approved Agriculture
+    Science and Technology Programs of Study in summer. No rule of this group prints a term of the original CTE list; they
+    count through the terms ''program of study'' and ''programs of study'' added to _meta/domain.yml cte_terms with this
+    seed list. This rule requires the annual report.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=581-017-0616) fetched through the Fetcher
+    on 2026-11-19; latest history line: ODE 155-2019, adopt filed 12/16/2019, effective 12/16/2019.'
+- id: or-oar-584-230-0010
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0010
+  format: html
+  citation: OAR 584-230-0010
+  title: 'OAR 584-230-0010: Definitions'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Teacher Standards and Practices Commission
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-584-230-0010
+  why_relevant: 'TSPC rules for Career and Technical Education teaching licenses (division 230), licences issued by a state
+    board for CTE; the license covers an instructional assignment from prekindergarten through grade 12 in an ODE-approved
+    CTE program (584-230-0030). This rule: Definitions.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=584-230-0010) fetched through the Fetcher
+    on 2026-11-19; latest history line: TSPC 4-2017, f. 6-27-17, cert. ef. 7-1-17. Executive-regulatory-frameworks reports
+    no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
+- id: or-oar-584-230-0020
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0020
+  format: html
+  citation: OAR 584-230-0020
+  title: 'OAR 584-230-0020: Preliminary CTE Teaching License'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Teacher Standards and Practices Commission
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-584-230-0020
+  why_relevant: 'TSPC rules for Career and Technical Education teaching licenses (division 230), licences issued by a state
+    board for CTE; the license covers an instructional assignment from prekindergarten through grade 12 in an ODE-approved
+    CTE program (584-230-0030). This rule: Preliminary CTE Teaching License.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=584-230-0020) fetched through the Fetcher
+    on 2026-11-19; latest history line: TSPC 4-2017, f. 6-27-17, cert. ef. 7-1-17. Executive-regulatory-frameworks reports
+    no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
+- id: or-oar-584-230-0030
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0030
+  format: html
+  citation: OAR 584-230-0030
+  title: 'OAR 584-230-0030: Professional CTE Teaching License'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Teacher Standards and Practices Commission
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-584-230-0030
+  why_relevant: 'TSPC rules for Career and Technical Education teaching licenses (division 230), licences issued by a state
+    board for CTE; the license covers an instructional assignment from prekindergarten through grade 12 in an ODE-approved
+    CTE program (584-230-0030). This rule: Professional CTE Teaching License.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=584-230-0030) fetched through the Fetcher
+    on 2026-11-19; latest history line: TSPC 19-2023, amend filed 10/23/2023, effective 11/01/2023. Executive-regulatory-frameworks
+    reports no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
+- id: or-oar-584-230-0040
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0040
+  format: html
+  citation: OAR 584-230-0040
+  title: 'OAR 584-230-0040: Restricted CTE Teaching License'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Teacher Standards and Practices Commission
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-584-230-0040
+  why_relevant: 'TSPC rules for Career and Technical Education teaching licenses (division 230), licences issued by a state
+    board for CTE; the license covers an instructional assignment from prekindergarten through grade 12 in an ODE-approved
+    CTE program (584-230-0030). This rule: Restricted CTE Teaching License.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=584-230-0040) fetched through the Fetcher
+    on 2026-11-19; latest history line: TSPC 19-2023, amend filed 10/23/2023, effective 11/01/2023. Executive-regulatory-frameworks
+    reports no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
+- id: or-oar-584-230-0045
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0045
+  format: html
+  citation: OAR 584-230-0045
+  title: 'OAR 584-230-0045: Five-Year CTE Teaching License'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Teacher Standards and Practices Commission
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-584-230-0045
+  why_relevant: 'TSPC rules for Career and Technical Education teaching licenses (division 230), licences issued by a state
+    board for CTE; the license covers an instructional assignment from prekindergarten through grade 12 in an ODE-approved
+    CTE program (584-230-0030). This rule: Five-Year CTE Teaching License.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=584-230-0045) fetched through the Fetcher
+    on 2026-11-19; latest history line: TSPC 1-2018, adopt filed 01/26/2018, effective 01/26/2018. Executive-regulatory-frameworks
+    reports no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
+- id: or-oar-584-230-0050
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0050
+  format: html
+  citation: OAR 584-230-0050
+  title: 'OAR 584-230-0050: CTE Endorsements'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Teacher Standards and Practices Commission
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-584-230-0050
+  why_relevant: 'TSPC rules for Career and Technical Education teaching licenses (division 230), licences issued by a state
+    board for CTE; the license covers an instructional assignment from prekindergarten through grade 12 in an ODE-approved
+    CTE program (584-230-0030). This rule: CTE Endorsements.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=584-230-0050) fetched through the Fetcher
+    on 2026-11-19; latest history line: TSPC 4-2017, f. 6-27-17, cert. ef. 7-1-17. Executive-regulatory-frameworks reports
+    no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
+- id: or-oar-584-230-0060
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0060
+  format: html
+  citation: OAR 584-230-0060
+  title: 'OAR 584-230-0060: CTE Instructor Appraisal Committees'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Teacher Standards and Practices Commission
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-584-230-0060
+  why_relevant: 'TSPC rules for Career and Technical Education teaching licenses (division 230), licences issued by a state
+    board for CTE; the license covers an instructional assignment from prekindergarten through grade 12 in an ODE-approved
+    CTE program (584-230-0030). This rule: CTE Instructor Appraisal Committees.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=584-230-0060) fetched through the Fetcher
+    on 2026-11-19; latest history line: TSPC 4-2017, f. 6-27-17, cert. ef. 7-1-17. Executive-regulatory-frameworks reports
+    no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
+- id: or-oar-584-230-0070
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0070
+  format: html
+  citation: OAR 584-230-0070
+  title: 'OAR 584-230-0070: CTE Professional Development Plan'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Teacher Standards and Practices Commission
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-584-230-0070
+  why_relevant: 'TSPC rules for Career and Technical Education teaching licenses (division 230), licences issued by a state
+    board for CTE; the license covers an instructional assignment from prekindergarten through grade 12 in an ODE-approved
+    CTE program (584-230-0030). This rule: CTE Professional Development Plan.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=584-230-0070) fetched through the Fetcher
+    on 2026-11-19; latest history line: TSPC 4-2017, f. 6-27-17, cert. ef. 7-1-17. Executive-regulatory-frameworks reports
+    no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
+- id: or-oar-584-230-0080
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0080
+  format: html
+  citation: OAR 584-230-0080
+  title: 'OAR 584-230-0080: CTE Industry Work Experience'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Teacher Standards and Practices Commission
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-584-230-0080
+  why_relevant: 'TSPC rules for Career and Technical Education teaching licenses (division 230), licences issued by a state
+    board for CTE; the license covers an instructional assignment from prekindergarten through grade 12 in an ODE-approved
+    CTE program (584-230-0030). This rule: CTE Industry Work Experience.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=584-230-0080) fetched through the Fetcher
+    on 2026-11-19; latest history line: TSPC 4-2017, f. 6-27-17, cert. ef. 7-1-17. Executive-regulatory-frameworks reports
+    no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
+- id: or-oar-584-230-0100
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0100
+  format: html
+  citation: OAR 584-230-0100
+  title: 'OAR 584-230-0100: Waivers'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Teacher Standards and Practices Commission
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-584-230-0100
+  why_relevant: 'TSPC rules for Career and Technical Education teaching licenses (division 230), licences issued by a state
+    board for CTE; the license covers an instructional assignment from prekindergarten through grade 12 in an ODE-approved
+    CTE program (584-230-0030). This rule: Waivers.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=584-230-0100) fetched through the Fetcher
+    on 2026-11-19; latest history line: TSPC 4-2017, f. 6-27-17, cert. ef. 7-1-17. Executive-regulatory-frameworks reports
+    no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
+- id: or-oar-584-230-0110
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0110
+  format: html
+  citation: OAR 584-230-0110
+  title: 'OAR 584-230-0110: Reinstatement of CTE Teaching Licenses'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Teacher Standards and Practices Commission
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-584-230-0110
+  why_relevant: 'TSPC rules for Career and Technical Education teaching licenses (division 230), licences issued by a state
+    board for CTE; the license covers an instructional assignment from prekindergarten through grade 12 in an ODE-approved
+    CTE program (584-230-0030). This rule: Reinstatement of CTE Teaching Licenses.'
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=584-230-0110) fetched through the Fetcher
+    on 2026-11-19; latest history line: TSPC 1-2018, adopt filed 01/26/2018, effective 01/26/2018. Executive-regulatory-frameworks
+    reports no upstream change tracking for the TSPC rules it was asked about (note 04, 584-230-0020).'
+- id: or-oar-584-420-0050
+  url: https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-420-0050
+  format: html
+  citation: OAR 584-420-0050
+  title: 'OAR 584-420-0050: Preliminary CTE License: Program Standards'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Teacher Standards and Practices Commission
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  erf_id: oar-584-420-0050
+  why_relevant: TSPC standards for preparation programs for the Preliminary Career and Technical Education Teaching License,
+    and the providers eligible to offer them (educator preparation providers, ESDs, school districts, community colleges,
+    technical colleges). The rest of division 420 is general teacher preparation and is not seeded.
+  currency_note: 'Read from the OARD single-rule page (view.action?ruleNumber=584-420-0050) fetched through the Fetcher
+    on 2026-11-19; latest history line: TSPC 5-2017, adopt filed 11/14/2017, effective 11/15/2017.'
+- id: or-perkins-plan
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%202024-28.docx
+  format: docx
+  citation: Oregon CTE State Plan 2024-2028 (Perkins V)
+  title: Oregon’s CTE State Plan, 2024 – 2028
+  identity_text: Oregon’s CTE State Plan
+  tags:
+  - governance
+  - funding
+  - programs-of-study
+  - accountability
+  - special-populations
+  - career-advising
+  - educators
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'Oregon''s Perkins V state plan, the main file: ''a high level, four-year strategic plan'' by three outcomes,
+    with the Statewide Advisory Council, Oregon CTE Today, Achieving Equity and Fiscal Guidance sections. ODE is the eligible
+    agency. Oregon''s plan is not written to the Plan Guide''s blocks, so it is one document per published file (spec, Perkins
+    plans 1).'
+  currency_note: ODE's plan page (fetched 2026-11-19) says the plan 'was adopted by the State Board of Education at their
+    meeting on April 18, 2024, and was adopted by the U.S. Department of Education's Office of Career Technical and Adult
+    Education (OCTAE) on July 1, 2024'. The cover prints '2024 – 2028' (split across a text box in the file); the page header
+    prints 'May 2025'; the file's modified date is 2026-01-08. The plan body, the appendix file names and the draft use
+    '2024-27' in places; the citation field follows the ODE page and file name, 2024-2028.
+  doc_type: perkins_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
+  recheck: quarterly
+- id: or-perkins-plan-app-a
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20A_2024%20Community%20Partner%20Engagement.docx
+  format: docx
+  citation: Oregon CTE State Plan 2024-2028, Appendix A
+  title: 'Appendix A: Community Partner Engagement'
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: Appendix A to Oregon's 2024-2028 Perkins V state plan, one document per published file. Community partner
+    engagement process and public comment overview behind the plan (Plan Guide II.D material).
+  doc_type: perkins_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
+  recheck: quarterly
+- id: or-perkins-plan-app-b
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20B_CTE%20Needs%20Assessment.docx
+  format: docx
+  citation: Oregon CTE State Plan 2024-2028, Appendix B
+  title: 'Appendix B: CTE Needs Assessment Templates'
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: Appendix B to Oregon's 2024-2028 Perkins V state plan, one document per published file. Requires all Perkins
+    recipients to run a comprehensive local needs assessment on the six required elements, with the templates linked.
+  doc_type: perkins_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
+  recheck: quarterly
+- id: or-perkins-plan-app-c
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20C_Implementing%20the%20Plan%e2%80%93Proposed%20Partner%20Actions.docx
+  format: docx
+  citation: Oregon CTE State Plan 2024-2028, Appendix C
+  title: 'Appendix C: Implementing the Plan – Proposed Partner Actions'
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: Appendix C to Oregon's 2024-2028 Perkins V state plan, one document per published file. Recommended actions
+    by partner group for achieving the plan's vision.
+  doc_type: perkins_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
+  recheck: quarterly
+- id: or-perkins-plan-app-d
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-28_Appendix%20D_CTE%20Without%20Limits%20Action%20Plan%202024-2028.docx
+  format: docx
+  citation: Oregon CTE State Plan 2024-2028, Appendix D
+  title: 'Appendix D: Oregon CTE without Limits Action Plan 2024 - 2028'
+  tags:
+  - governance
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: Appendix D to Oregon's 2024-2028 Perkins V state plan, one document per published file. The action plan
+    for Oregon's three outcomes and vision.
+  doc_type: perkins_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
+  recheck: quarterly
+- id: or-perkins-plan-app-e
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20E_CTE%20Program%20Approval%20Process%20%281%29.docx
+  format: docx
+  citation: Oregon CTE State Plan 2024-2028, Appendix E
+  title: 'Appendix E: Career and Technical Education (CTE) Program Approval Process for a CTE Program of Study'
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: Appendix E to Oregon's 2024-2028 Perkins V state plan, one document per published file. The approval process
+    for a CTE program of study (a secondary and a postsecondary component, approved separately or jointly).
+  doc_type: perkins_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
+  recheck: quarterly
+- id: or-perkins-plan-app-f
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20F_CTE%20Program%20Size%2c%20Scope%2c%20and%20Quality.docx
+  format: docx
+  citation: Oregon CTE State Plan 2024-2028, Appendix F
+  title: 'Appendix F: CTE Program Size, Scope, and Quality'
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: Appendix F to Oregon's 2024-2028 Perkins V state plan, one document per published file. Expectations for
+    CTE program size, scope and quality used jointly by secondary and postsecondary (Plan Guide II.B.2.h material).
+  doc_type: perkins_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
+  recheck: quarterly
+- id: or-perkins-plan-app-h
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20H_Perkins%20Budget%202023-2024.docx
+  format: docx
+  citation: Oregon CTE State Plan 2024-2028, Appendix H
+  title: 'Appendix H: Perkins Budget'
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'Appendix H to Oregon''s 2024-2028 Perkins V state plan, one document per published file. The posted Perkins
+    budget form, headed ''State Name: OREGON'' and ''Fiscal Year (FY): 2023''. It is the budget ODE publishes; the current
+    budget is held in ED''s portal (see the stub).'
+  doc_type: perkins_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
+  recheck: quarterly
+- id: or-perkins-plan-app-i
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20I_Performance%20Targets.docx
+  format: docx
+  citation: Oregon CTE State Plan 2024-2028, Appendix I
+  title: 'Appendix I: Performance Targets'
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: Appendix I to Oregon's 2024-2028 Perkins V state plan, one document per published file. Perkins performance
+    indicators, CTE enrollment status and targets (Plan Guide V material).
+  doc_type: perkins_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
+  recheck: quarterly
+- id: or-perkins-plan-app-j
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20J_CTE%20State%20Plan%20Glossary%20%281%29.docx
+  format: docx
+  citation: Oregon CTE State Plan 2024-2028, Appendix J
+  title: 'Appendix J: CTE State Plan Glossary'
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: Appendix J to Oregon's 2024-2028 Perkins V state plan, one document per published file. Glossary of terms
+    used in the plan.
+  doc_type: perkins_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
+  recheck: quarterly
+- id: or-perkins-plan-app-g
+  url: https://www.oregon.gov/ode/learning-options/CTE/resources/Documents/High%20Quality%20Programs%20of%20Study%20Rubric.pdf
+  format: pdf
+  citation: Oregon CTE State Plan 2024-2028, Appendix G
+  title: Oregon CTE Program of Study Quality Rubric
+  tags:
+  - program-approval
+  - programs-of-study
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'Appendix G (High Quality Program of Study Rubric) to Oregon''s 2024-2028 Perkins V state plan. ODE''s plan
+    page links the standing rubric file under the CTE resources path (PDF title ''High-Quality Programs of Study Rubric'',
+    last modified 2024-05-01): the tool for CTE Program of Study renewal and the program-quality part of the local needs
+    assessment.'
+  currency_note: The file is not under the plan's own folder; ODE's plan page links it as Appendix G.
+  doc_type: perkins_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
+  recheck: quarterly
+- id: or-perkins-plan-portal
+  url: https://perkins.ed.gov/
+  format: html
+  citation: Oregon Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the
+    Perkins Web Portal
+  title: 'Oregon Perkins V State Plan: cover page, assurances and certifications, and budget as filed in the Perkins Web
+    Portal'
+  doc_type: perkins_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education; filed with the U.S. Department of Education, Office of Career, Technical,
+    and Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan are filed in ED''s Perkins Web Portal. The portal''s public page, fetched
+    through the Fetcher on 2026-11-19, is a log-in page (''CLICK HERE TO LOG IN'', multi-factor authentication required)
+    with no plan content. ODE posts no cover page or assurances, and its Appendix H is the FY 2023 budget form, so the current
+    budget is not public either. A stub until the portal exports are obtained (spec, Perkins plans 4; #11).'
+  why_relevant: Cover page, assurances and certifications and the budget are required parts of the plan submission (federal
+    Plan Guide) that ODE does not publish.
+- id: or-ode-irc-list
+  url: https://www.oregon.gov/ode/learning-options/CTE/resources/Documents/Oregon%20Secondary%20CTE%20IRC%20Approved%20List%202026-27.xlsx
+  format: xlsx
+  citation: Oregon Secondary CTE IRC Approved List 2026-27
+  title: Oregon Secondary CTE IRC Approved List
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - credentials
+  - funding
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A spreadsheet (xlsx, 3 sheets: ''Start Here!'', ''Approved CTE IRC List'', ''Removed or Denied IRCs'').
+    src/ingest.py refuses xlsx (''is not a format this corpus can read''), and no reader for it exists yet. Kept as a stub
+    rather than converted by hand.'
+  why_relevant: The list of industry-recognized credentials ODE approves, which ORS 327.372(4)(d)(B) and OAR 581-017-0287(6)
+    make binding ('industry credential ... approved by the Department of Education'). ODE's IRC page says the list is updated
+    annually and that 'new recommendations and evaluations for IRCs for next school year are currently paused'. The file
+    name carries 2026-27.
+- id: or-cte-policy-guidebook
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20Policy%20Guidebook.pdf
+  format: pdf
+  citation: ODE and HECC, CTE Policy Guidebook 2025-2026 (August 2025)
+  title: Oregon CTE Policy Guidebook 2025-2026
+  identity_text: CTE Policy Guidebook
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - accountability
+  - educators
+  - special-populations
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The state''s CTE policy and procedures guide for secondary and postsecondary CTE and Perkins V: Methods
+    of Administration (monitoring), High Quality Programs of Study and program approval and closure, work-based learning,
+    advisory committees, CTE teacher licensure, Perkins grant funding distribution, and Perkins funds in the middle grades.
+    It is Appendix K of the 2024-2028 plan (''Oregon will monitor local recipients based on the process outlined in our
+    CTE Policy Guidebook (Appendix K)''), so Appendix K is not a separate document: this one is the document it points to
+    (spec, Perkins plans 6). 136 pages, held in full.'
+  currency_note: 'Newest edition its issuer publishes: ODE''s file is the 2025 - 2026 edition (cover ''2025 - 2026''; footer
+    ''August 2025''; PDF modified 2025-08-08). HECC''s postsecondary CTE page links a different, older edition (PDF titled
+    ''Oregon CTE Policy Guidebook 2024-2025'', modified 2024-08-07), which is left out as superseded. The foreword names
+    a Memorandum of Understanding between ODE and HECC; no copy was found on an official page.'
+- id: or-cc-policy-process-book
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/Documents/community-college-program-approval/Oregon_Community_College_Policy_and_Process_Book.pdf
+  format: pdf
+  citation: HECC CCWD, Oregon Community College Policy and Process Book (July 2026)
+  title: Oregon Community College Policy and Process Book
+  identity_text: Policy and Process Book
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - program-approval
+  - governance
+  - credentials
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The process community colleges follow to submit and maintain courses and programs, named in OAR 589-006-0150(4)
+    and 589-006-0300(15). Held in full, 273 pages (owner decision: a summary or a CTE-only cut would make the document worthless):
+    its sections on credit and noncredit Career and Technical Education courses are CTE; the sections on lower division
+    collegiate, Adult Basic Skills, remedial and upper division courses are corpus 3 and 2 material that rides along.'
+  currency_note: 'The PDF is titled ''Oregon Community College Policy and Process Book July 2026'' (modified 2026-06-29);
+    its revision table lists 7/1/26 changes, including ''Added new Amendment Policy'' and ''Updated OAR References''. Whether
+    the Book is the ''CTE Approval Procedures'' that 589-006-0300 relies on is UNVERIFIED: the rule uses that phrase and
+    the Book does not.'
+- id: or-secondary-cte-application-guide
+  url: https://www.oregon.gov/ode/learning-options/CTE/resources/Documents/Application%20Guide%20for%20Secondary%20CTE%20Programs.2026.docx
+  format: docx
+  citation: ODE, Application Guide for Secondary CTE Programs 2025-2026
+  title: Application Guide for Secondary CTE Programs
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The process by which a secondary CTE program of study applies for ODE approval and renewal: the Department''s
+    approval is what ORS 327.372(4)(d) and OAR 581-017-0287(8) make a condition of Career Pathway funding. The cover prints
+    ''Application Guide for Secondary CTE Programs'' and ''2025-2026''.'
+  currency_note: The file name says 2026; the cover says 2025-2026; the file's modified date is 2026-02-18.
+- id: or-wbl-handbook
+  url: https://www.oregon.gov/ode/learning-options/CTE/careerareas/Documents/Work-Based%20Learning%20Handbook.docx
+  format: docx
+  citation: ODE, Work-Based Learning Handbook (Updated 2025)
+  title: Work-Based Learning Handbook
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - work-based-learning
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: ODE's handbook on work-based learning for secondary CTE programs of study. The CTE Policy Guidebook tells
+    readers to reference the Perkins V Work-Based Learning Handbook (its work-based learning section), and the Application
+    Guide says each state-approved program of study must incorporate work-based learning. ODE's Perkins V page links it
+    as 'Perkins V Work-Based Learning Handbook'. The file prints 'Updated 2025'.
+- id: or-scp-overview
+  url: https://www.oregon.gov/ode/learning-options/CTE/careerareas/Documents/CTE%20Secondary%20Career%20Pathways%20Overview.pdf
+  format: pdf
+  citation: 'ODE, Secondary Career Pathways Funding: Overview'
+  title: 'Secondary Career Pathways Funding: Overview'
+  identity_text: Secondary Career Pathways Funding
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - programs-of-study
+  - special-populations
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'Process documents for Secondary Career Pathway funding, the money OAR 581-017-0287 to -0297 and ORS 327.372
+    set up: this one states the purpose, the legislative appropriation and who earns points. PDF modified 2026-07-24.'
+- id: or-scp-faq
+  url: https://www.oregon.gov/ode/learning-options/CTE/careerareas/Documents/CTE%20Secondary%20Career%20Pathways%20FAQ.pdf
+  format: pdf
+  citation: 'ODE, Secondary Career Pathways Funding: FAQs'
+  title: 'Secondary Career Pathways Funding: FAQs'
+  identity_text: Secondary Career Pathways Funding
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'Process documents for Secondary Career Pathway funding, the money OAR 581-017-0287 to -0297 and ORS 327.372
+    set up: questions and answers on the annual grants, applications and reports (it cites OAR 581-017-0287 to 581-017-0297).
+    PDF modified 2026-07-24.'
+- id: or-scp-roles
+  url: https://www.oregon.gov/ode/learning-options/CTE/careerareas/Documents/CTE%20Secondary%20Career%20Pathways%20Roles%20and%20Responsibilities.pdf
+  format: pdf
+  citation: 'ODE, Secondary Career Pathways Funding: Roles and Responsibilities'
+  title: 'Secondary Career Pathways Funding: Roles and Responsibilities'
+  identity_text: Secondary Career Pathways Funding
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'Process documents for Secondary Career Pathway funding, the money OAR 581-017-0287 to -0297 and ORS 327.372
+    set up: the roles of the ODE grant manager and others. PDF modified 2026-07-24.'
+- id: or-scp-milestones-guide
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/SCPReportGuide25-26.pdf
+  format: pdf
+  citation: ODE, Secondary Career Pathways (SCP) Milestones Report 25-26 Guide
+  title: Secondary Career Pathways (SCP) Milestones Report 25-26 Guide
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'Process documents for Secondary Career Pathway funding, the money OAR 581-017-0287 to -0297 and ORS 327.372
+    set up: how districts read the milestones report that shows qualifying students and points (the data OAR 581-017-0294(2)
+    has ODE determine and verify). PDF modified 2026-10-20.'
+- id: or-postsecondary-clna-guide
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/Postsecondary%20CTE%20CLNA%20Guide%20%283%29.docx
+  format: docx
+  citation: ODE and HECC, Oregon CTE Comprehensive Local Needs Assessment Guide, Community College Recipient Version (revised
+    Oct 7, 2024)
+  title: 'Oregon CTE Comprehensive Local Needs Assessment Guide: Community College Recipient Version'
+  identity_text: COMPREHENSIVE LOCAL NEEDS ASSESSMENT GUIDE
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - accountability
+  - funding
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'How community college Perkins recipients carry out the Comprehensive Local Needs Assessment that Perkins
+    V requires and that Appendix B of the plan requires of every recipient; the results are reported with the Perkins grant
+    application. Page header: ''OREGON CTE COMPREHENSIVE LOCAL NEEDS ASSESSMENT GUIDE Community College Recipient Version'';
+    footer ''REVISED: Oct 7, 2024''.'
+- id: or-cte-needs-assessment-guide
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/Appendix%20M%20-%20CTE%20Needs%20Assessment.pdf
+  format: pdf
+  citation: ODE and HECC, Oregon CTE Local and Regional Needs Assessment Guide (Updated August 2021)
+  title: Oregon CTE Local and Regional Needs Assessment Guide
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: ODE's guide to the local and regional CTE needs assessment, linked as 'Statewide Needs Assessment Guide'
+    on ODE's Perkins Grant Application Resources 2025-2027 page. Cover prints 'Updated August 2021', so it is older than
+    the 2024 postsecondary guide.
+  currency_note: Dated August 2021; still linked from the current ODE page, so kept; the plan's Appendix B links the Integrated
+    Needs Assessment instead.
+- id: or-statewide-cte-advisory-council-charter
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/2023%20Charter_Statewide%20CTE%20Advisory%20Council.docx
+  format: docx
+  citation: Statewide CTE Advisory Council, 2023 Charter
+  title: 'Statewide CTE Advisory Council: 2023 Charter'
+  identity_text: Statewide CTE Advisory Council
+  doc_type: policy
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education, Office of Secondary Post Secondary Transitions, and Higher Education Coordinating
+    Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The charter of the council the plan calls for (''a Statewide Advisory Council to provide ongoing advice,
+    guidance, and feedback''): sponsors, purpose, scope (it advises ODE and HECC on the CTE State Plan components) and membership
+    rules. Found on ODE''s Statewide CTE Advisory Council page, not in note 04''s inventory.'
+  currency_note: 'File modified 2023-12-27. Doc type ''policy'' is the closest fit: it is a charter jointly sponsored by
+    two offices, not a board policy (open question for the owner).'
+- id: watch-2026-orlaw-ar
+  url: https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026OrLawAR.pdf
+  format: pdf
+  citation: 2026 Oregon Laws A&R table
+  title: '2026 Oregon Laws: sections of ORS amended or repealed (A&R table)'
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: Lists the ORS sections amended or repealed in the 2026 session; the way a change to a seeded ORS section
+    after the 2025 Edition shows up (it lists 344.755, c.42 §15, HB 4066).
+- id: watch-ors-329
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors329.html
+  format: html
+  citation: ORS chapter 329
+  title: Chapter 329 (Oregon Educational Act for the 21st Century; Educational Improvement)
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: Chapter page watched for edition or session amendments; ORS 329.885 (school-to-work, left out) and 329.451
+    (diploma, left out) are in it.
+- id: watch-ors-350
+  url: https://www.oregonlegislature.gov/bills_laws/ors/ors350.html
+  format: html
+  citation: ORS chapter 350
+  title: Chapter 350 (Statewide Coordination of Higher Education)
+  doc_type: statute
+  jurisdiction: oregon
+  issuing_body: Oregon Legislative Assembly; published by the Legislative Counsel Committee
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: Chapter page watched for edition or session amendments; ORS 350.075 and 350.170 (left out) are in it.
+- id: watch-oard-2685
+  url: https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2685
+  format: html
+  citation: OAR chapter 589, division 6
+  title: 'OAR chapter 589, division 6: Community College Course and Program Approval'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'OARD division page watched for new filings (history lines show date and type). New filings to 589-006:
+    the three seeded rules, and 589-006-0100, -0150, -0200 and -0400 left out.'
+- id: watch-oard-2558
+  url: https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2558
+  format: html
+  citation: OAR chapter 581, division 17
+  title: 'OAR chapter 581, division 17: Strategic Investments'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'OARD division page watched for new filings (history lines show date and type). New filings to 581-017:
+    the seeded CTE grant rules, among many grant programs that are not CTE.'
+- id: watch-oard-2665
+  url: https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2665
+  format: html
+  citation: OAR chapter 584, division 230
+  title: 'OAR chapter 584, division 230: Career and Technical Education (CTE) Teaching Licenses'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Teacher Standards and Practices Commission
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: OARD division page watched for new filings (history lines show date and type). New filings to 584-230, seeded
+    as single rules.
+- id: watch-oard-2668
+  url: https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2668
+  format: html
+  citation: OAR chapter 584, division 420
+  title: 'OAR chapter 584, division 420: State Standards for Teacher Preparation Programs'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Teacher Standards and Practices Commission
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: OARD division page watched for new filings (history lines show date and type). New filings to 584-420, where
+    584-420-0050 is seeded.
+- id: watch-oard-2686
+  url: https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2686
+  format: html
+  citation: OAR chapter 589, division 7
+  title: 'OAR chapter 589, division 7: Programs'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: OARD division page watched for new filings (history lines show date and type). Apprenticeship related training
+    rules (left out) and other CCWD program rules.
+- id: watch-oard-2687
+  url: https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2687
+  format: html
+  citation: OAR chapter 589, division 8
+  title: 'OAR chapter 589, division 8: Division 8'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: OARD division page watched for new filings (history lines show date and type). 589-008-0200, use of community
+    college instructors in high schools (left out).
+- id: watch-oard-2681
+  url: https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2681
+  format: html
+  citation: OAR chapter 589, division 2
+  title: 'OAR chapter 589, division 2: Community College Funding'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: OARD division page watched for new filings (history lines show date and type). 589-002-0110 and -0120, the
+    funding formula that counts CTE students (left out).
+- id: watch-oard-2555
+  url: https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2555
+  format: html
+  citation: OAR chapter 581, division 13
+  title: 'OAR chapter 581, division 13: Rules Implementing Ballot Measure 98 (2016)'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: OARD division page watched for new filings (history lines show date and type). The Measure 98 rules covering
+    CTE, college-level and dropout-prevention uses together (left out).
+- id: watch-oard-2563
+  url: https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2563
+  format: html
+  citation: OAR chapter 581, division 22
+  title: 'OAR chapter 581, division 22: Division 22 (K-12 standards)'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: OARD division page watched for new filings (history lines show date and type). 581-022-2000 and -2055 (left
+    out).
+- id: watch-oard-4666
+  url: https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=4666
+  format: html
+  citation: OAR chapter 715, division 17
+  title: 'OAR chapter 715, division 17: Academic Policy'
+  doc_type: rule
+  jurisdiction: oregon
+  issuing_body: Higher Education Coordinating Commission
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: OARD division page watched for new filings (history lines show date and type). 715-017-0005, accelerated
+    learning definitions (left out).
+- id: watch-hecc-rules-statutes
+  url: https://www.oregon.gov/highered/about/Pages/rules-statutes.aspx
+  format: html
+  citation: 'Higher Education Coordinating Commission : Oregon Administrative Rules and Statutes'
+  title: 'Higher Education Coordinating Commission : Oregon Administrative Rules and Statutes'
+  doc_type: policy
+  jurisdiction: oregon
+  issuing_body: Higher Education Coordinating Commission
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: Which ORS and OAR chapters HECC administers.
+- id: watch-hecc-hearings
+  url: https://www.oregon.gov/highered/public-engagement/Pages/oar-hearings.aspx
+  format: html
+  citation: 'Higher Education Coordinating Commission : Rulemaking Processes and Hearings'
+  title: 'Higher Education Coordinating Commission : Rulemaking Processes and Hearings'
+  doc_type: policy
+  jurisdiction: oregon
+  issuing_body: Higher Education Coordinating Commission
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: Proposed CCWD and HECC rules before filing.
+- id: watch-hecc-program-approval
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/pages/community-college-program-approval.aspx
+  format: html
+  citation: 'Higher Education Coordinating Commission : Community College Program Approval'
+  title: 'Higher Education Coordinating Commission : Community College Program Approval'
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - program-approval
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Policy and Process Book edition, forms (left out) and approval process.
+- id: watch-hecc-postsecondary-cte
+  url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/Pages/career-technical-education.aspx
+  format: html
+  citation: 'Higher Education Coordinating Commission : Postsecondary Career and Technical Education Administration'
+  title: 'Higher Education Coordinating Commission : Postsecondary Career and Technical Education Administration'
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Higher Education Coordinating Commission, Office of Community Colleges and Workforce Development
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: Which guidebook edition HECC points to (its 2024-25 link is left out as older than ODE's) and the plan link.
+- id: watch-ode-state-plan
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/Oregon-CTE-State-Plan.aspx
+  format: html
+  citation: 'Oregon Department of Education : Oregon CTE State Plan'
+  title: 'Oregon Department of Education : Oregon CTE State Plan'
+  doc_type: perkins_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: A new plan, revisions, appendices and adoption dates; also lists the earlier plans and accomplishment reports
+    (left out).
+- id: watch-ode-perkins-v
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/Perkins-V.aspx
+  format: html
+  citation: 'Oregon Department of Education : Perkins V'
+  title: 'Oregon Department of Education : Perkins V'
+  doc_type: perkins_plan
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: Plan link and Perkins resources (the Work-Based Learning Handbook link; the performance indicators file,
+    left out).
+- id: watch-ode-perkins-application
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/Perkins-Implementation-2023-2025.aspx
+  format: html
+  citation: 'Oregon Department of Education : Perkins Grant Application Resources 2025-2027'
+  title: 'Oregon Department of Education : Perkins Grant Application Resources 2025-2027'
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - accountability
+  recheck: monthly
+  watch_only: true
+  why_relevant: Local application and needs-assessment guidance; page says 2027-29 application updates are coming soon.
+- id: watch-ode-pos-application
+  url: https://www.oregon.gov/ode/learning-options/CTE/resources/Pages/CTEPOS_Application_Resources.aspx
+  format: html
+  citation: 'Oregon Department of Education : CTE Programs of Study Application Resources'
+  title: 'Oregon Department of Education : CTE Programs of Study Application Resources'
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - program-approval
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Application Guide for Secondary CTE Programs and its renewal cycle.
+- id: watch-ode-irc
+  url: https://www.oregon.gov/ode/learning-options/CTE/resources/Pages/Industry-Recognized-Credentials.aspx
+  format: html
+  citation: 'Oregon Department of Education : CTE Industry Recognized Credentials'
+  title: 'Oregon Department of Education : CTE Industry Recognized Credentials'
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - credentials
+  recheck: monthly
+  watch_only: true
+  why_relevant: A new year's approved credential list (the stubbed spreadsheet).
+- id: watch-ode-scp
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/Secondary-Career-Pathway.aspx
+  format: html
+  citation: 'Oregon Department of Education : Secondary Career Pathway'
+  title: 'Oregon Department of Education : Secondary Career Pathway'
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  recheck: monthly
+  watch_only: true
+  why_relevant: Funding guidance and the posted rules for Secondary Career Pathway.
+- id: watch-ode-revitalization
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/CTE-Revitalization-Grant.aspx
+  format: html
+  citation: 'Oregon Department of Education : CTE Revitalization Grant'
+  title: 'Oregon Department of Education : CTE Revitalization Grant'
+  doc_type: procedure
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - funding
+  recheck: monthly
+  watch_only: true
+  why_relevant: The grant cycle (the page carries 'Update 10/6/2026'); a request for application for 2025-2027 is not posted,
+    only the notice of intent to award.
+- id: watch-ode-advisory-council
+  url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/Statewide-CTE-Advisory-Council.aspx
+  format: html
+  citation: 'Oregon Department of Education : Statewide CTE Advisory Council'
+  title: 'Oregon Department of Education : Statewide CTE Advisory Council'
+  doc_type: policy
+  jurisdiction: oregon
+  issuing_body: Oregon Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: A new charter or membership document for the council (minutes are not instruments and are left out).
+- id: watch-octae-state-plans
+  url: https://octae.ed.gov/cte/grants/state-formula-grants/state-plan
+  format: html
+  citation: State Plans | Office of Career, Technical, and Adult Education
+  title: State Plans | Office of Career, Technical, and Adult Education
+  doc_type: perkins_plan
+  jurisdiction: oregon
+  issuing_body: U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: Federal plan requirements, memoranda and the Plan Guide.
+- id: watch-pcrn-explorer
+  url: https://octae.ed.gov/pcrn/explorer
+  format: html
+  citation: PCRN
+  title: PCRN
+  doc_type: perkins_plan
+  jurisdiction: oregon
+  issuing_body: U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'Federal copies of state plans. Through the Fetcher on 2026-11-19 the page returned 200 with ''Please enable
+    JavaScript to continue using this application'': a JavaScript shell with no text to compare, so a drift run reads nothing
+    here.'
+- id: watch-governor-executive-orders
+  url: https://www.oregon.gov/gov/Pages/executive-orders.aspx
+  format: html
+  citation: 'Governor of Oregon : Executive Orders'
+  title: 'Governor of Oregon : Executive Orders'
+  doc_type: executive_order
+  jurisdiction: oregon
+  issuing_body: Office of the Governor
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: Any executive order on CTE. Through the Fetcher on 2026-11-19 the page returned only navigation, with no
+    list of orders in the HTML (the list is drawn by script), so a drift run cannot see a new order here; no CTE order was
+    found in ERF's 526 (note 04).
+left_out:
+- text: 'ORS 329.885 (School-to-work transitions and work experience programs; funding; eligibility for grants), read in
+    the chapter 329 page: its text prints none of the CTE terms (it speaks of ''school-to-work transitions and work experience
+    internships''), so it fails the inclusion test. Note 04 called it a candidate; the owner may add it as a work-based
+    learning section.'
+- text: 'ORS 350.170 (Advanced technology education and training grants and loans; public-private partnerships), read in
+    the chapter 350 page: workforce training grants, no CTE term in the text. Note 04 called it a candidate.'
+- text: 'ORS 350.075 (HECC powers, duties and functions), 341.465 (certificates and associate degrees), 341.013 (applied
+    baccalaureate degrees) and 341.009 (community college policy, whose text names CTE as part of the comprehensive mission):
+    they apply to every community college program, so under the inclusion test they go to the corpus for academic program
+    approval and governance (corpus 3), and OAR 589-006-0300 cites them.'
+- text: 'ORS 341.455 (credit for career school courses; transcripting fee, no CTE term in the text) and 341.665 (receipt
+    of funds for apprenticeship programs; apprenticeship is in no corpus): out.'
+- text: 'ORS 327.856, 327.868 and 327.874 (Measure 98 fund, college-level use, requirements for use): only 327.865 is the
+    CTE use and is seeded. 327.868 is dual credit (corpus 4); 327.856 and 327.874 prints the fund amounts and the three
+    uses together.'
+- text: 'ORS 327.180 (allowed uses of Student Investment Account grants; CTE is one use among many) and 329.451 (high school
+    diploma requirements): general K-12 provisions that mention CTE, which the domain pack puts out except as CTE-specific
+    slices.'
+- text: 'ORS 344.840 to 344.850: not left out of the corpus, they come with the whole-chapter document for ORS chapter 344
+    (see its why_relevant), as do 344.257-344.259, 344.415-344.425, 344.511-344.735 and 344.760-344.770.'
+- text: 'ORS 342.208 (model career pathways for instructional assistants to become licensed teachers): read in the chapter
+    342 page; a teacher workforce provision that shares only the words ''career pathways'', no CTE term.'
+- text: 'ORS 660.300 to 660.440 other than 660.390 (WIOA, Prosperity 10,000 and other workforce grants): WIOA Title I and
+    workforce are in no corpus. ORS 657.335 to 657.360 (unemployment training benefits for dislocated workers, whose 657.340
+    says ''career and technical training''): out, unemployment insurance. ORS 327.013 (State School Fund distribution):
+    no CTE wording in note 04''s reading, general K-12 finance.'
+- text: 'OAR 589-006-0100 (General Community College Course and Program Approval Requirements) and 589-006-0150 (Local Community
+    College Responsibilities for Course and Program Approval): shared approval rules whose text prints none of the CTE terms;
+    they apply to all programs, so corpus 3 owns them. Note 04 called them core, shared with corpus 3. 589-006-0150(4) and
+    589-006-0300(15) name the Policy and Process Book, which is seeded.'
+- text: 'OAR 589-006-0200 (Approval of Collegiate Courses) and 589-006-0400 (Approval of Other Education Courses: ABE, GED,
+    AHS, ESL): academic approval (corpus 3) and adult education (corpus 2) inside the CTE approval division.'
+- text: 'OAR chapter 589, division 7 (589-007-0100 to -0180 apprenticeship related training, and 589-007-0300 to -0800 veterans
+    programs, GED, adult high school diploma, National Career Readiness Certificate, On-the-Job Training): apprenticeship
+    law is in no corpus, WIOA and adult education belong elsewhere.'
+- text: 'OAR 589-008-0200 (Use of Community College Instructors in High Schools): dual credit staffing (corpus 4). OAR 589-002-0110
+    and 589-002-0120 (community college funding definitions and distribution, which count CTE students as a prioritized
+    population): a general funding formula for corpus 3.'
+- text: 'OAR chapter 581, division 13 (581-013-0005 to -0035, rules implementing Ballot Measure 98): covers CTE, college-level
+    and dropout-prevention uses together, so no rule is CTE alone; the CTE use is seeded as ORS 327.865.'
+- text: 'OAR 581-017-0306 to -0333 (Regional STEM Hubs, STEM Innovation Grants) and the other grant programs of division
+    17 (0005-0220, 0335-0430, 0432-0447, 0550-0565, 0620-3035: equity, farm-to-school, early literacy, reengagement, student
+    success plans, accelerated college credit grants and others): not CTE. Note 04''s group 581-017-0301 and -0302 are seeded.'
+- text: 'OAR 581-022-2000 (Diploma Requirements) and 581-022-2055 (Career Education): K-12 standards that mention CTE only
+    as an option (581-022-2000 lists ''Career education as outlined in OAR 581-022-2055, which may include career and technical
+    education''). OAR 715-017-0005 (accelerated learning definitions, including Assessment Based Learning Credit that may
+    include CTE courses): dual credit and credit for prior learning (corpus 4).'
+- text: 'OAR 584-420 other than -0050, and the rest of chapter 584: general educator licensure and preparation (corpus:
+    general teacher licensure is out except CTE-specific provisions).'
+- text: 'Earlier Oregon CTE state plans: the Revised August 2022 plan with its Appendices A to O, the July 2021 plan, the
+    March 2020 plan with its Executive Summary, and the Archive A to C files of the 2020-2024 plan (link labels read on
+    ODE''s plan page); and, from note 04 only (not fetched here), the 2019 transition plan, the 2020 plan and its federal
+    approval letter on the PCRN file store, and the January 2024 draft of the current plan: replaced instruments (spec,
+    Corpus rules 8, in force only; Perkins plans 3). Git history is the record.'
+- text: 'ODE''s yearly CTE State Plan accomplishment reports and reflections (2021-22, 2022-23, 2023-24, 2020-2024 summaries
+    and combined highlights, link labels read on ODE''s plan page): self-reported reports on the plan, not the plan.'
+- text: 'Appendix K of the 2024-2028 plan (CTE Policy Guidebook): not a document of its own, the plan''s text and ODE''s
+    page point to the CTE Policy Guidebook document (spec, Perkins plans 6).'
+- text: 'HECC''s link to the CTE Policy Guidebook 2024-2025 (PDF titled ''Oregon CTE Policy Guidebook 2024-2025'', modified
+    2024-08-07, a different file from ODE''s): the older edition of the guidebook seeded at ODE''s 2025-2026 edition; superseded.'
+- text: 'ODE-HECC Memorandum of Understanding for Perkins (named in the guidebook foreword): no copy found on an official
+    page; interagency agreements are stubs when a url is known, and none is.'
+- text: 'The federal 2024 plan approval letter and a federal copy of the 2024 plan: not found; the PCRN explorer is a script
+    shell and the 2024 Oregon file name returned 404 in note 04. Federal instruments the plan rests on (Perkins V, the Plan
+    Guide OMB 1830-0029, OCTAE Program Memorandum 26-2, 34 CFR 76, 2 CFR 200) are owned by federal-reference, not this corpus.'
+- text: 'ODE Perkins V Performance Indicators (one-page PDF, modified 2020-02-07, performance levels for FY 2020 to FY 2023):
+    expired targets; the current targets are the plan''s Appendix I.'
+- text: 'ODE ''Career Pathway Funding - Final OARs'' (a Word copy of OAR 581-017-0287 to -0297, document dated 2015-08-14):
+    a copy of rules that are seeded from OARD.'
+- text: 'Items on ODE''s Perkins Grant Application Resources page not opened in this pass (link labels only): Appendices
+    L and M supporting recipients and consortia, the Integrated Needs Assessment, the community engagement survey bank and
+    resource guide, and the Parts A to E application narratives (Evaluation of Student Performance, Evaluation and Implementation
+    of High Quality CTE Programs, Recruitment, Retention and Training of CTE Educators, Career Guidance and Exploration,
+    Progress Toward Improving Equity and Access): application forms and survey tools, out by type.'
+- text: 'CTE Revitalization Grant notice of intent to award, project abstracts and award lists for 2017-2027, and the 2017-19,
+    2021-23 and 2023-25 requests for application: award records and expired solicitations, not instruments (note: no 2025-27
+    request for application is linked).'
+- text: 'Other files linked from the pages fetched: the Oregon CTE Organization Chart, High Wage High Demand labor market
+    resources, Essential Skills Definitions, the CTE Data Submitter Guide, the Statewide CTE Advisory Council minutes, presentations
+    and 2023-25 membership list, and HECC''s FTE Guidelines Spring 2019, Supplemental Occupation Profiles Form and suspension
+    forms: minutes, lists, forms and data-collection documents, which are not instruments.'
+- text: 'HECC''s program submission system (Webforms) and the HECC rulemaking email list: a submission tool and a sign-up
+    page, not instruments.'
+- text: 'Executive orders: no CTE order found; the Governor''s list is script-drawn (see the watch entry), and executive-regulatory-frameworks''
+    searches returned orders on developmental disabilities employment services and workforce that do not govern CTE (note
+    04).'

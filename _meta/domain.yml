@@ -25,6 +25,11 @@ cte_terms:
   - technical education
   - vocational
   - tiered technical course
+  # Added with the Oregon seed list (each is printed by a provision the list relies on):
+  - CTE                        # the abbreviation: OAR 584-230, 581-017-0302, 581-017-0450 to -0486
+  - program of study           # ORS 327.910, 327.915; OAR 581-017-0601 to -0616 ("Agriculture Science and Technology Programs of Study")
+  - programs of study
+  - career pathway programs    # ORS 660.390 ("post-secondary career pathway programs")
 
 # In a technical-college-only system (Wisconsin) the statute that sets the system's mission is
 # CTE law, except the provisions it names as exceptions.

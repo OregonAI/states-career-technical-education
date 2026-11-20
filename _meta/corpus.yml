@@ -40,11 +40,9 @@ plugins:
 
 disclaimer_marker: "NON-AUTHORITATIVE"
 graph_path: "_meta/graph.json"
-# NULL while _meta/sources/ holds no <state>.yml (this scaffold has zero documents): the toolkit refuses an
-# empty manifest directory, which stops corpus-generate-status. The first state's PR sets it to
-# "_meta/sources" in the same commit as its seed file; tests/test_corpus_config.py fails if it does not.
-# Written `null`, not left out: an absent key defaults to _meta/source-manifest.yml and fails the same way.
-source_manifest_path: null
+# The directory of per-state seed files (_meta/sources/<state>.yml), set by the first state's PR (Oregon). It was null
+# while the directory held no state file: the toolkit refuses an empty manifest directory.
+source_manifest_path: "_meta/sources"
 snapshot_dir: "_meta/snapshots"
 
 provenance:
