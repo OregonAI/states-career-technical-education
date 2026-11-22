@@ -1,0 +1,1498 @@
+# Alaska seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-11-20; no drift run was made.
+# Alaska files Perkins alone (Perkins-only plan), so its plan is cut from DEED's own PDF, not from the DOL WIOA portal.
+# The Alaska Statutes and Administrative Code urls are the Legislature's print endpoint (media=print) for a section range: the
+# pages at statutes.asp / aac.asp are script-loaded shells. A section is one entry; a whole chapter or division is one only where
+# every section is CTE (AS 14.35, 4 AAC 51, 8 AAC 86).
+# Plan slices (slice: section_start, section_end_before) are strings printed in `pdftotext -layout` output of the file at `url`;
+# a marker ending in a newline is the whole printed line, and a multi-line marker is two printed lines. The state's to_text
+# hook cuts at the first occurrence of section_start and stops before the next section_end_before.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
+sources:
+- id: ak-perkins-plan-cover
+  sha256: "b5be6be160d845c2c24df27bfe6eda62e5c6893293516245f43ee221ef96ea4a"
+  url: https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Alaska Perkins V State Plan, FY 2020-23 (approved July 1, 2020), title page, table of contents and I. Cover Page
+  title: I. COVER PAGE
+  identity_text: Alaska Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development, the eligible agency; filed with the U.S. Department of
+    Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  no_text_pages:
+  - 57
+  - 58
+  slice:
+    section_start: "Strengthening Career and Technical Education\n"
+    section_end_before: "II. Narrative Descriptions\nIn January 2018"
+  why_relevant: 'Alaska files Perkins as a Perkins-only plan (the 2024-2027 WIOA combined plan on the DOL portal lists no
+    Perkins partner program), so the source of record is DEED''s own file, one PDF, cut at the Plan Guide''s own blocks (spec,
+    Perkins plans 1, 4). The title page (approved July 1, 2020; July 1, 2020 - June 30, 2023; Division of Innovation and Education
+    Excellence, CTE Standards and Support), the table of contents and the cover page: eligible agency (the Department of Education
+    & Early Development, not a state board), the person responsible for the plan, the plan type and WIOA combined-plan questions
+    (check boxes that do not survive as text) and the date the Governor was sent the plan (April 13, 2020). The federal Plan
+    Guide''s Table 1 checklist printed inside it is guide wording and is left out of the text (spec, Perkins plans 2) by the
+    ingester''s hook.'
+  currency_note: 'PDF pages 57 and 58 have no text layer: they print the blank CTEPS form (#05-20-035) as a picture (Appendix
+    A; page images viewed 2026-11-20), listed in no_text_pages; the form is the stub ak-deed-form-05-20-035. Read from the
+    2020 approved plan PDF that DEED''s Perkins state plan page links as ''Alaska CTE Perkins Plan (pdf)'' under ''2020 Approved
+    Plan'', fetched through the Fetcher on 2026-11-20 (133 pages; title page ''Approved July 1, 2020; July 1, 2020 - June
+    30, 2023''). The plan''s four years ended 2023-06-30. The page''s only newer item is a 4-page notice of proposed revisions
+    for submission May 2024, held as ak-perkins-plan-revisions. Whether ED approved those revisions, and whether any later
+    plan or revision exists, is UNVERIFIED: the page and ED''s log-in portal are the only places it could be shown. Where
+    the revisions notice proposes to replace a part of this text (minimum subgrantee award, combined CLNA and four-year plan form, budget,
+    state-determined performance levels), this document still prints the 2020 text.'
+- id: ak-perkins-plan-a
+  sha256: "b5be6be160d845c2c24df27bfe6eda62e5c6893293516245f43ee221ef96ea4a"
+  url: https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Alaska Perkins V State Plan, FY 2020-23 (approved July 1, 2020), II.A Plan Development and Consultation
+  title: A. Plan Development and Consultation
+  identity_text: Alaska Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development, the eligible agency; filed with the U.S. Department of
+    Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  no_text_pages:
+  - 57
+  - 58
+  slice:
+    section_start: "II. Narrative Descriptions\nIn January 2018"
+    section_end_before: "B. Program Administration and Implementation\n"
+  why_relevant: 'Alaska files Perkins as a Perkins-only plan (the 2024-2027 WIOA combined plan on the DOL portal lists no
+    Perkins partner program), so the source of record is DEED''s own file, one PDF, cut at the Plan Guide''s own blocks (spec,
+    Perkins plans 1, 4). Block II.A with the section II introduction: the State Board''s 2018 strategic plan and Alaska''s
+    Education Challenge, how the plan was developed with school district and postsecondary administrators, teachers, students,
+    employers and the public (statewide survey, March 27 to May 10, 2019; working group meetings), the Alaska State Advisory
+    Committee and Working Group, and the opportunities for public comment.'
+  currency_note: 'PDF pages 57 and 58 have no text layer: they print the blank CTEPS form (#05-20-035) as a picture (Appendix
+    A; page images viewed 2026-11-20), listed in no_text_pages; the form is the stub ak-deed-form-05-20-035. Read from the
+    2020 approved plan PDF that DEED''s Perkins state plan page links as ''Alaska CTE Perkins Plan (pdf)'' under ''2020 Approved
+    Plan'', fetched through the Fetcher on 2026-11-20 (133 pages; title page ''Approved July 1, 2020; July 1, 2020 - June
+    30, 2023''). The plan''s four years ended 2023-06-30. The page''s only newer item is a 4-page notice of proposed revisions
+    for submission May 2024, held as ak-perkins-plan-revisions. Whether ED approved those revisions, and whether any later
+    plan or revision exists, is UNVERIFIED: the page and ED''s log-in portal are the only places it could be shown. Where
+    the revisions notice proposes to replace a part of this text (minimum subgrantee award, combined CLNA and four-year plan form, budget,
+    state-determined performance levels), this document still prints the 2020 text.'
+- id: ak-perkins-plan-b
+  sha256: "b5be6be160d845c2c24df27bfe6eda62e5c6893293516245f43ee221ef96ea4a"
+  url: https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Alaska Perkins V State Plan, FY 2020-23 (approved July 1, 2020), II.B Program Administration and Implementation
+  title: B. Program Administration and Implementation
+  identity_text: Alaska Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development, the eligible agency; filed with the U.S. Department of
+    Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  no_text_pages:
+  - 57
+  - 58
+  slice:
+    section_start: "B. Program Administration and Implementation\n"
+    section_end_before: "C. Fiscal Responsibility\n"
+  why_relevant: 'Alaska files Perkins as a Perkins-only plan (the 2024-2027 WIOA combined plan on the DOL portal lists no
+    Perkins partner program), so the source of record is DEED''s own file, one PDF, cut at the Plan Guide''s own blocks (spec,
+    Perkins plans 1, 4). Block II.B, the largest: the state''s vision for education and workforce development, use of State
+    leadership funds, the CTE programs and programs of study (CTEPS) supported, the process and criteria for approving locally
+    developed CTEPS, dual and concurrent enrollment, the local application and Comprehensive Local Needs Assessment (CLNA)
+    cycle, strategies for special populations, and the preparation of CTE teachers and faculty.'
+  currency_note: 'PDF pages 57 and 58 have no text layer: they print the blank CTEPS form (#05-20-035) as a picture (Appendix
+    A; page images viewed 2026-11-20), listed in no_text_pages; the form is the stub ak-deed-form-05-20-035. Read from the
+    2020 approved plan PDF that DEED''s Perkins state plan page links as ''Alaska CTE Perkins Plan (pdf)'' under ''2020 Approved
+    Plan'', fetched through the Fetcher on 2026-11-20 (133 pages; title page ''Approved July 1, 2020; July 1, 2020 - June
+    30, 2023''). The plan''s four years ended 2023-06-30. The page''s only newer item is a 4-page notice of proposed revisions
+    for submission May 2024, held as ak-perkins-plan-revisions. Whether ED approved those revisions, and whether any later
+    plan or revision exists, is UNVERIFIED: the page and ED''s log-in portal are the only places it could be shown. Where
+    the revisions notice proposes to replace a part of this text (minimum subgrantee award, combined CLNA and four-year plan form, budget,
+    state-determined performance levels), this document still prints the 2020 text.'
+- id: ak-perkins-plan-c
+  sha256: "b5be6be160d845c2c24df27bfe6eda62e5c6893293516245f43ee221ef96ea4a"
+  url: https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Alaska Perkins V State Plan, FY 2020-23 (approved July 1, 2020), II.C Fiscal Responsibility
+  title: C. Fiscal Responsibility
+  identity_text: Alaska Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development, the eligible agency; filed with the U.S. Department of
+    Education, Office of Career, Technical, and Adult Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  no_text_pages:
+  - 57
+  - 58
+  slice:
+    section_start: "C. Fiscal Responsibility\n"
+    section_end_before: "D. Accountability for Results\n"
+  why_relevant: 'Alaska files Perkins as a Perkins-only plan (the 2024-2027 WIOA combined plan on the DOL portal lists no
+    Perkins partner program), so the source of record is DEED''s own file, one PDF, cut at the Plan Guide''s own blocks (spec,
+    Perkins plans 1, 4). Block II.C: criteria and process for approving eligible recipients, how Perkins funds are distributed
+    between secondary and postsecondary and among districts (the 85 percent local share, the reserve, rural districts), allocations,
+    waivers, the reserve and the state''s fiscal effort.'
+  currency_note: 'PDF pages 57 and 58 have no text layer: they print the blank CTEPS form (#05-20-035) as a picture (Appendix
+    A; page images viewed 2026-11-20), listed in no_text_pages; the form is the stub ak-deed-form-05-20-035. Read from the
+    2020 approved plan PDF that DEED''s Perkins state plan page links as ''Alaska CTE Perkins Plan (pdf)'' under ''2020 Approved
+    Plan'', fetched through the Fetcher on 2026-11-20 (133 pages; title page ''Approved July 1, 2020; July 1, 2020 - June
+    30, 2023''). The plan''s four years ended 2023-06-30. The page''s only newer item is a 4-page notice of proposed revisions
+    for submission May 2024, held as ak-perkins-plan-revisions. Whether ED approved those revisions, and whether any later
+    plan or revision exists, is UNVERIFIED: the page and ED''s log-in portal are the only places it could be shown. Where
+    the revisions notice proposes to replace a part of this text (minimum subgrantee award, combined CLNA and four-year plan form, budget,
+    state-determined performance levels), this document still prints the 2020 text.'
+- id: ak-perkins-plan-d
+  sha256: "b5be6be160d845c2c24df27bfe6eda62e5c6893293516245f43ee221ef96ea4a"
+  url: https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Alaska Perkins V State Plan, FY 2020-23 (approved July 1, 2020), II.D Accountability for Results
+  title: D. Accountability for Results
+  identity_text: Alaska Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development, the eligible agency; filed with the U.S. Department of
+    Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - special-populations
+  - credentials
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  no_text_pages:
+  - 57
+  - 58
+  slice:
+    section_start: "D. Accountability for Results\n"
+    section_end_before: "III. Assurances, Certifications, and Other Forms\n"
+  why_relevant: 'Alaska files Perkins as a Perkins-only plan (the 2024-2027 WIOA combined plan on the DOL portal lists no
+    Perkins partner program), so the source of record is DEED''s own file, one PDF, cut at the Plan Guide''s own blocks (spec,
+    Perkins plans 1, 4). Block II.D: the core indicators of performance, the procedure for setting state-determined performance
+    levels, the written response to public comment on them and how the state will address gaps in performance. Its baseline
+    and target figures are the 2020 plan''s; the 2024 revisions notice resets them (see currency_note).'
+  currency_note: 'PDF pages 57 and 58 have no text layer: they print the blank CTEPS form (#05-20-035) as a picture (Appendix
+    A; page images viewed 2026-11-20), listed in no_text_pages; the form is the stub ak-deed-form-05-20-035. Read from the
+    2020 approved plan PDF that DEED''s Perkins state plan page links as ''Alaska CTE Perkins Plan (pdf)'' under ''2020 Approved
+    Plan'', fetched through the Fetcher on 2026-11-20 (133 pages; title page ''Approved July 1, 2020; July 1, 2020 - June
+    30, 2023''). The plan''s four years ended 2023-06-30. The page''s only newer item is a 4-page notice of proposed revisions
+    for submission May 2024, held as ak-perkins-plan-revisions. Whether ED approved those revisions, and whether any later
+    plan or revision exists, is UNVERIFIED: the page and ED''s log-in portal are the only places it could be shown. Where
+    the revisions notice proposes to replace a part of this text (minimum subgrantee award, combined CLNA and four-year plan form, budget,
+    state-determined performance levels), this document still prints the 2020 text.'
+- id: ak-perkins-plan-sdpl
+  sha256: "b5be6be160d845c2c24df27bfe6eda62e5c6893293516245f43ee221ef96ea4a"
+  url: https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Alaska Perkins V State Plan, FY 2020-23 (approved July 1, 2020), V State-Determined Performance Levels
+  title: V. State-Determined Performance Levels
+  identity_text: Alaska Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development, the eligible agency; filed with the U.S. Department of
+    Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - special-populations
+  - credentials
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  no_text_pages:
+  - 57
+  - 58
+  slice:
+    section_start: "V. State-Determined Performance Levels\n"
+    section_end_before: 'Appendix A - Alaska Perkins V:'
+  why_relevant: 'Alaska files Perkins as a Perkins-only plan (the 2024-2027 WIOA combined plan on the DOL portal lists no
+    Perkins partner program), so the source of record is DEED''s own file, one PDF, cut at the Plan Guide''s own blocks (spec,
+    Perkins plans 1, 4). Section V: Alaska''s data definitions for the secondary and postsecondary core indicators (numerators,
+    denominators, who counts as a participant or concentrator) and Form V.B, the state-determined levels of performance by
+    reporting year.'
+  currency_note: 'PDF pages 57 and 58 have no text layer: they print the blank CTEPS form (#05-20-035) as a picture (Appendix
+    A; page images viewed 2026-11-20), listed in no_text_pages; the form is the stub ak-deed-form-05-20-035. Read from the
+    2020 approved plan PDF that DEED''s Perkins state plan page links as ''Alaska CTE Perkins Plan (pdf)'' under ''2020 Approved
+    Plan'', fetched through the Fetcher on 2026-11-20 (133 pages; title page ''Approved July 1, 2020; July 1, 2020 - June
+    30, 2023''). The plan''s four years ended 2023-06-30. The page''s only newer item is a 4-page notice of proposed revisions
+    for submission May 2024, held as ak-perkins-plan-revisions. Whether ED approved those revisions, and whether any later
+    plan or revision exists, is UNVERIFIED: the page and ED''s log-in portal are the only places it could be shown. Where
+    the revisions notice proposes to replace a part of this text (minimum subgrantee award, combined CLNA and four-year plan form, budget,
+    state-determined performance levels), this document still prints the 2020 text. Form V.B''s targets are the 2020 plan''s
+    for program years 2020-23; the revisions notice (ak-perkins-plan-revisions, section 4) proposes updated levels for school
+    year 2024-2025. The data definitions are not part of the notice''s revisions.'
+- id: ak-perkins-plan-app-a
+  sha256: "b5be6be160d845c2c24df27bfe6eda62e5c6893293516245f43ee221ef96ea4a"
+  url: https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Alaska Perkins V State Plan, FY 2020-23 (approved July 1, 2020), Appendix A (CTE Program of Study form and guidance)
+  title: 'Appendix A - Alaska Perkins V: CTE Program of Study: Guidance - CTEPS Form'
+  identity_text: Alaska Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development, the eligible agency; filed with the U.S. Department of
+    Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - credit-transfer
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  no_text_pages:
+  - 57
+  - 58
+  slice:
+    section_start: 'Appendix A - Alaska Perkins V:'
+    section_end_before: 'Appendix B - Alaska Perkins V:'
+  why_relevant: 'Alaska files Perkins as a Perkins-only plan (the 2024-2027 WIOA combined plan on the DOL portal lists no
+    Perkins partner program), so the source of record is DEED''s own file, one PDF, cut at the Plan Guide''s own blocks (spec,
+    Perkins plans 1, 4). Appendix A: DEED/CTE''s guidance for the CTE Program of Study (CTEPS) form, form #05-20-035 (6 pages,
+    January 2020): what a CTEPS must show (career cluster and pathway, strategic entry and exit points, dual credit, recognized
+    postsecondary credential, standards) for DEED''s CTEPS approval process, which the guidance calls ''an external measurement
+    of a CTE program''s readiness and sustainability, quality and continuous improvement''. The form itself is the stub ak-deed-form-05-20-035.
+    Held because it is printed in the plan file as an appendix, as Oregon''s plan appendices are.'
+  currency_note: 'PDF pages 57 and 58 have no text layer: they print the blank CTEPS form (#05-20-035) as a picture (Appendix
+    A; page images viewed 2026-11-20), listed in no_text_pages; the form is the stub ak-deed-form-05-20-035. Read from the
+    2020 approved plan PDF that DEED''s Perkins state plan page links as ''Alaska CTE Perkins Plan (pdf)'' under ''2020 Approved
+    Plan'', fetched through the Fetcher on 2026-11-20 (133 pages; title page ''Approved July 1, 2020; July 1, 2020 - June
+    30, 2023''). The plan''s four years ended 2023-06-30. The page''s only newer item is a 4-page notice of proposed revisions
+    for submission May 2024, held as ak-perkins-plan-revisions. Whether ED approved those revisions, and whether any later
+    plan or revision exists, is UNVERIFIED: the page and ED''s log-in portal are the only places it could be shown. Where
+    the revisions notice proposes to replace a part of this text (minimum subgrantee award, combined CLNA and four-year plan form, budget,
+    state-determined performance levels), this document still prints the 2020 text.'
+- id: ak-perkins-plan-app-b
+  sha256: "b5be6be160d845c2c24df27bfe6eda62e5c6893293516245f43ee221ef96ea4a"
+  url: https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Alaska Perkins V State Plan, FY 2020-23 (approved July 1, 2020), Appendix B (Four-Year Plan and Local Application)
+  title: 'Appendix B - Alaska Perkins V: Four-Year Plan and Local Application'
+  identity_text: Alaska Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development, the eligible agency; filed with the U.S. Department of
+    Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  - special-populations
+  - educators
+  - career-advising
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  no_text_pages:
+  - 57
+  - 58
+  slice:
+    section_start: 'Appendix B - Alaska Perkins V:'
+    section_end_before: 'Appendix C - Alaska Perkins V:'
+  why_relevant: 'Alaska files Perkins as a Perkins-only plan (the 2024-2027 WIOA combined plan on the DOL portal lists no
+    Perkins partner program), so the source of record is DEED''s own file, one PDF, cut at the Plan Guide''s own blocks (spec,
+    Perkins plans 1, 4). Appendix B: the Four-Year Plan and Local Application template and guidance for school districts and
+    postsecondary recipients, with its sub-appendices (crosswalk of the CLNA to the local application, required uses of funds
+    under Perkins V section 135, common definitions). The 2024 revisions notice proposes to replace this template with a combined CLNA and four-year plan form (DEED form 05-24-016, a stub here; approval UNVERIFIED). DEED''s separately posted guidance for the same application (ak-deed-four-year-plan-guidance) is a later edition: about 40% of the sentences of eight words or more are the same in the two files and the rest differ, so this part of the approved plan is held as the plan''s own text and the owner may decide to hold only the newer edition (spec, Perkins plans 6; Scope, Editions).'
+  currency_note: 'PDF pages 57 and 58 have no text layer: they print the blank CTEPS form (#05-20-035) as a picture (Appendix
+    A; page images viewed 2026-11-20), listed in no_text_pages; the form is the stub ak-deed-form-05-20-035. Read from the
+    2020 approved plan PDF that DEED''s Perkins state plan page links as ''Alaska CTE Perkins Plan (pdf)'' under ''2020 Approved
+    Plan'', fetched through the Fetcher on 2026-11-20 (133 pages; title page ''Approved July 1, 2020; July 1, 2020 - June
+    30, 2023''). The plan''s four years ended 2023-06-30. The page''s only newer item is a 4-page notice of proposed revisions
+    for submission May 2024, held as ak-perkins-plan-revisions. Whether ED approved those revisions, and whether any later
+    plan or revision exists, is UNVERIFIED: the page and ED''s log-in portal are the only places it could be shown. Where
+    the revisions notice proposes to replace a part of this text (minimum subgrantee award, combined CLNA and four-year plan form, budget,
+    state-determined performance levels), this document still prints the 2020 text. Form 05-24-016, the combined form the
+    revisions notice proposes, would replace the template printed here if the revisions were approved (UNVERIFIED).'
+- id: ak-perkins-plan-app-c
+  sha256: "b5be6be160d845c2c24df27bfe6eda62e5c6893293516245f43ee221ef96ea4a"
+  url: https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Alaska Perkins V State Plan, FY 2020-23 (approved July 1, 2020), Appendix C (Comprehensive Local Needs Assessment)
+  title: 'Appendix C - Alaska Perkins V: Comprehensive Local Needs Assessment'
+  identity_text: Alaska Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development, the eligible agency; filed with the U.S. Department of
+    Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - programs-of-study
+  - educators
+  - special-populations
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  no_text_pages:
+  - 57
+  - 58
+  slice:
+    section_start: 'Appendix C - Alaska Perkins V:'
+    section_end_before: 'Appendix D - Alaska Perkins V:'
+  why_relevant: 'Alaska files Perkins as a Perkins-only plan (the 2024-2027 WIOA combined plan on the DOL portal lists no
+    Perkins partner program), so the source of record is DEED''s own file, one PDF, cut at the Plan Guide''s own blocks (spec,
+    Perkins plans 1, 4). Appendix C: the Comprehensive Local Needs Assessment template and its sub-appendices (reference documents,
+    public participation guide, potential partner worksheet, program quality evaluation tools) that each recipient completes
+    every two years.'
+  currency_note: 'PDF pages 57 and 58 have no text layer: they print the blank CTEPS form (#05-20-035) as a picture (Appendix
+    A; page images viewed 2026-11-20), listed in no_text_pages; the form is the stub ak-deed-form-05-20-035. Read from the
+    2020 approved plan PDF that DEED''s Perkins state plan page links as ''Alaska CTE Perkins Plan (pdf)'' under ''2020 Approved
+    Plan'', fetched through the Fetcher on 2026-11-20 (133 pages; title page ''Approved July 1, 2020; July 1, 2020 - June
+    30, 2023''). The plan''s four years ended 2023-06-30. The page''s only newer item is a 4-page notice of proposed revisions
+    for submission May 2024, held as ak-perkins-plan-revisions. Whether ED approved those revisions, and whether any later
+    plan or revision exists, is UNVERIFIED: the page and ED''s log-in portal are the only places it could be shown. Where
+    the revisions notice proposes to replace a part of this text (minimum subgrantee award, combined CLNA and four-year plan form, budget,
+    state-determined performance levels), this document still prints the 2020 text.'
+- id: ak-perkins-plan-revisions
+  sha256: "988f5d348fe994bb459e670fbbd39a9d700ae1659b8ff1a25c5e66f9e18ffb80"
+  url: https://education.alaska.gov/Media/Default/akreads/2025%20Perkins%20CTE%20Plan%20REVISIONS%20Call%20For%20Public%20Comment.pdf
+  format: pdf
+  citation: Proposed Revisions to Alaska's Perkins V State Plan for submission May 2024 (public comment April 9 to May 9,
+    2024)
+  title: Proposed Revisions to Alaska’s Perkins V State Plan for submission May 2024
+  identity_text: Proposed Revisions to Alaska’s Perkins V State Plan
+  doc_type: perkins_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development, the eligible agency
+  tags:
+  - funding
+  - accountability
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The newest Perkins document on DEED''s state plan page: four proposed revisions to the 2020 four-year plan
+    (raising the minimum annual school district award from $15,000 to $20,000 with the Reserve option, a combined CLNA and
+    four-year plan reporting form, an updated budget for state fiscal year 2025 with the Perkins V allocation, and updated
+    state-determined performance levels). It proposes to replace the 2020 text on those four points; whether ED approved the revisions is UNVERIFIED, so the 2020 text is not shown to be out of force.'
+  currency_note: 'The page labels this file ''2025 State 4-year Perkins Plan (public comment requested)''; the bytes (4 pages,
+    fetched through the Fetcher on 2026-11-20) are the public-comment notice: heading ''Proposed Revisions to Alaska''s Perkins
+    V State Plan for submission May 2024'', comment window April 9th to May 9th, 2024. The file name says 2025 and the page
+    says 2025; the text says ''for submission May 2024'' and ''during the 2024-25 school year''. The notice is a proposal:
+    whether ED approved the revisions as proposed is UNVERIFIED. It is a notice of four changes, not a restatement of the
+    plan.'
+- id: ak-perkins-plan-approval-letter
+  sha256: "9daf382a315deaf67de7aeebef4abdada9bb500af856663e2fc264ee04cae5d2"
+  url: https://education.alaska.gov/tls/CTE/docs/cteplan/Alaska%20Perkins%20State%20Plan%20Approval%20Ltr%20-%206-30-2020.pdf
+  format: pdf
+  citation: U.S. Secretary of Education, letter approving the Alaska 4-year Perkins V State Plan (FY 2020-23), July 1, 2020
+  title: US Department of Education Approval Letter
+  identity_text: I am pleased to approve the Alaska 4-year State Plan
+  doc_type: perkins_plan
+  jurisdiction: alaska
+  issuing_body: U.S. Department of Education (Secretary of Education), addressed to the Commissioner of Education & Early
+    Development; posted by DEED
+  tags:
+  - governance
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: One page, posted by DEED on its state plan page as 'US Department of Education Approval Letter' under '2020
+    Approved Plan'. It records that the plan covers FY 2020-23 and that Alaska 'must periodically review and revise the plan
+    throughout the 4-year period', and reminds the state of its civil rights duties, including the Methods of Administration
+    (34 C.F.R. Part 100, Appendix B). It is ED's letter, not a DEED instrument; it is held because the plan page presents
+    it as part of the approved plan.
+  currency_note: The page and the file name date the letter 6-30-2020; the letter prints 'July 1, 2020'. Read through the
+    Fetcher on 2026-11-20.
+- id: ak-perkins-plan-portal
+  url: https://perkins.ed.gov/
+  format: html
+  citation: Alaska Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the Perkins
+    Web Portal
+  title: 'Alaska Perkins V State Plan: cover page, assurances and certifications, and budget as filed in the Perkins Web Portal'
+  doc_type: perkins_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development; filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan submission are filed in ED''s Perkins Web Portal. The portal''s public address,
+    fetched through the Fetcher on 2026-11-20, redirected to ED''s sign-in service (login.ed.gov) and returned a sign-in page
+    (''We can''t sign you in'', a notice that JavaScript and cookies are blocked) with no plan content. DEED publishes the 2020 cover page inside the approved plan PDF (held as ak-perkins-plan-cover; the PDF''s section III assurances are the federal Plan Guide''s own text and are left out, see left_out) and the SFY2025 budget inside the revisions notice, but not the cover page and assurances as re-filed with the 2024 revisions.
+    A stub until the portal exports are obtained (spec, Perkins plans 4; #11).'
+  why_relevant: The current cover page, assurances and certifications and the budget as filed are required parts of the plan
+    submission (federal Plan Guide) that DEED does not publish in current form.
+- id: ak-as-14-35
+  sha256: "274265411ec25489d5f47350628092138f760fbacecfde51463a1573aad486f2"
+  url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14.35.010&secEnd=14.35.999
+  format: html
+  citation: AS 14.35
+  title: Chapter 35. Vocational Education (AS 14.35.010 - 14.35.040)
+  identity_text: Acceptance of Act of Congress for vocational education
+  doc_type: statute
+  jurisdiction: alaska
+  issuing_body: Alaska State Legislature (Alaska Statutes, as published on the Legislature's website)
+  tags:
+  - governance
+  - educators
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'The state''s CTE chapter, taken whole (spec, Corpus rules 4): every section is CTE law. It accepts the federal
+    vocational education Acts (14.35.010), makes the State Board of Education and Early Development the state board that prepares,
+    submits and supervises the plans for vocational education, selects the state director of vocational education and sets
+    the minimum qualifications for teachers, supervisors and directors, and has it consider the Alaska Workforce Investment
+    Board''s advice on employment training needs (14.35.020); and sets the Department''s duties to cooperate with the federal
+    agency, represent the state and designate the participating districts, schools and classes (14.35.025) and the custodian
+    of federal funds (14.35.030). 14.35.040 is printed as repealed. The url is the Legislature''s own print endpoint for the
+    section range: the page at the addressable anchor (statutes.asp#<section>) is a script-loaded shell with no statute text
+    in its bytes.'
+  currency_note: Read from the Legislature's print output for the section range, fetched through the Fetcher on 2026-11-20.
+    The print output carries no edition or effective date and no history note; it prints a bracketed repeal note or a conditional
+    effective date note where one applies. The chapter is requested as 14.35.010 to 14.35.999 and the print returns 14.35.010
+    to 14.35.040.
+- id: ak-as-14-17-420
+  sha256: "72e47253c74bd5e53fe40512b29b243c5e7ee9e5b8a44e66d8609a04cfa74717"
+  url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14.17.420&secEnd=14.17.420
+  format: html
+  citation: AS 14.17.420
+  title: 'AS 14.17.420: Funding for special needs, secondary school vocational and technical instruction, and intensive services'
+  identity_text: Funding for special needs, secondary school vocational and technical instruction
+  doc_type: statute
+  jurisdiction: alaska
+  issuing_body: Alaska State Legislature (Alaska Statutes, as published on the Legislature's website)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The CTE part of the foundation formula: secondary school vocational and technical instruction funding, a
+    factor of 1.015 applied as set out in AS 14.17.410(b)(1) (subsection (a)(3)), which excludes administrative expenses and
+    instruction in general literacy, mathematics and job readiness skills; a district that offers vocational education to
+    receive the special needs factor must file a plan with the Department (b); and if the legislature raises the factor a
+    district must budget and spend the increase on that instruction (d, printed with a conditional effective date note). Mixed
+    text: special education, gifted and talented, bilingual and intensive services funding are in the same section and ride
+    along as one unit. The url is the Legislature''s own print endpoint for the section range: the page at the addressable
+    anchor (statutes.asp#<section>) is a script-loaded shell with no statute text in its bytes.'
+  currency_note: Read from the Legislature's print output for the section range, fetched through the Fetcher on 2026-11-20.
+    The print output carries no edition or effective date and no history note; it prints a bracketed repeal note or a conditional
+    effective date note where one applies.
+- id: ak-as-14-20-025
+  sha256: "6b9404d26e3b7ae6c510d16ad91dcb5621e9f10ce7e2a0ddafa14b36e4185adf"
+  url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14.20.025&secEnd=14.20.025
+  format: html
+  citation: AS 14.20.025
+  title: 'AS 14.20.025: Limited teacher certificates'
+  identity_text: Limited teacher certificates
+  doc_type: statute
+  jurisdiction: alaska
+  issuing_body: Alaska State Legislature (Alaska Statutes, as published on the Legislature's website)
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Statutory base for the limited certificate for a ''vocational or technical course for which the board determines
+    by regulation that baccalaureate degree training is not sufficiently available'', issued only on the school board''s request
+    on proof of instructional skills and subject matter expertise. It shares the section with Alaska Native language or culture
+    and military science certificates. The rule under it is 4 AAC 12.372 (ak-aac-4-12-372). The url is the Legislature''s
+    own print endpoint for the section range: the page at the addressable anchor (statutes.asp#<section>) is a script-loaded
+    shell with no statute text in its bytes.'
+  currency_note: Read from the Legislature's print output for the section range, fetched through the Fetcher on 2026-11-20.
+    The print output carries no edition or effective date and no history note; it prints a bracketed repeal note or a conditional
+    effective date note where one applies.
+- id: ak-as-37-10-200
+  sha256: "4ad2d0f41e35f6bfe3d279f467f20a61c0d4b8b0c81641d7fd054766f4f07e0e"
+  url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=37.10.200&secEnd=37.10.200
+  format: html
+  citation: AS 37.10.200
+  title: 'AS 37.10.200: Vocational education account'
+  identity_text: Vocational education account
+  doc_type: statute
+  jurisdiction: alaska
+  issuing_body: Alaska State Legislature (Alaska Statutes, as published on the Legislature's website)
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: 'A general fund account whose money the legislature may appropriate to the state and political subdivisions,
+    including regional educational attendance areas and municipal school districts, ''for vocational education programs and
+    courses approved by the commissioner of labor and workforce development in consultation with the commissioner of education
+    and early development''. Subsection (e) defines vocational education as ''vocational training programs and courses taught
+    at the secondary and postsecondary level of education''. The url is the Legislature''s own print endpoint for the section
+    range: the page at the addressable anchor (statutes.asp#<section>) is a script-loaded shell with no statute text in its
+    bytes.'
+  currency_note: Read from the Legislature's print output for the section range, fetched through the Fetcher on 2026-11-20.
+    The print output carries no edition or effective date and no history note; it prints a bracketed repeal note or a conditional
+    effective date note where one applies.
+- id: ak-as-23-15-820
+  sha256: "f097bec9917273a06033d5f3816cc5fcc4309c01480b9156bd9a4a5d854d32ae"
+  url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=23.15.820&secEnd=23.15.850
+  format: html
+  citation: AS 23.15.820 - 23.15.850
+  title: 'Alaska technical and vocational education program: Sec. 23.15.820 Powers and duties of the Alaska Workforce Investment
+    Board; 23.15.830 Alaska technical and vocational education program account; 23.15.835 Special employee unemployment contributions
+    for program; 23.15.840 Grants for technical and vocational education; 23.15.850 Definitions'
+  identity_text: Alaska technical and vocational education program
+  doc_type: statute
+  jurisdiction: alaska
+  issuing_body: Alaska State Legislature (Alaska Statutes, as published on the Legislature's website)
+  tags:
+  - governance
+  - funding
+  - credit-transfer
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'The state''s technical and vocational education program, administered by the Alaska Workforce Investment
+    Board (AWIB; an executive-branch workforce board in the Department of Labor and Workforce Development, not DEED): the
+    Board facilitates a statewide policy for a coordinated technical and vocational education training system and a policy
+    that accepts credit toward a degree or technical program for relevant military training (23.15.820); an account funded
+    by a 0.25 percent special employee unemployment contribution (23.15.830, 23.15.835(a) to (c)); fixed percentage allocations
+    to named institutions (the University of Alaska, regional and school-district training centers and others, 23.15.835(d));
+    their annual expenditure and performance report, including dual credit courses and articulation agreements with school
+    districts, and a 20 percent penalty for non-compliance (23.15.835(e) to (h)); and the definitions of articulation agreement
+    and dual credit (23.15.850). Under the inclusion test: state-level body acting for CTE (''technical and vocational education'');
+    the funding is workforce money, but the program''s institutions and the dual credit duty are CTE provision. The rules
+    under it are 8 AAC 86 (ak-aac-8-86). The url is the Legislature''s own print endpoint for the section range: the page
+    at the addressable anchor (statutes.asp#<section>) is a script-loaded shell with no statute text in its bytes.'
+  currency_note: Read from the Legislature's print output for the section range, fetched through the Fetcher on 2026-11-20.
+    The print output carries no edition or effective date and no history note; it prints a bracketed repeal note or a conditional
+    effective date note where one applies. Sec. 23.15.840 prints its heading ('Grants for technical and vocational education')
+    and no text in the print output, although 8 AAC 86 cites its subsections (a), (c), (d) and (f); whether the Legislature's
+    page omits the text or the section has none was not determined.
+- id: ak-aac-4-51
+  sha256: "fe868a44bfe9e3513751f9cd10c823688806de8cbd3728535413aec4efa20c91"
+  url: https://www.akleg.gov/basis/aac.asp?media=print&secStart=4.51.200&secEnd=4.51.390
+  format: html
+  citation: 4 AAC 51.200 - 4 AAC 51.390
+  title: Chapter 51. Vocational Education (4 AAC 51.200 - 4 AAC 51.390)
+  identity_text: establish minimum requirements for secondary vocational education programs
+  doc_type: rule
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development (4 AAC) as codified and published on the Legislature's
+    website
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - accountability
+  - career-advising
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: 'The Department''s rules for secondary vocational education, a whole rule division in which every rule is
+    CTE (spec, Corpus rules 4): the purpose (minimum requirements for secondary vocational education programs, 51.200); the
+    local vocational education plan each district that offers a program must submit (competencies to get and keep a job, integrated
+    academic and vocational courses, assessment, 51.220); facilities and equipment (51.300); evaluation with input from students,
+    teachers and the business community (51.310); vocational guidance and placement (51.330); the rule that the plan is submitted
+    on DEED forms and ''to be approved, the local vocational education plan must meet the requirements'' (51.340); and definitions,
+    including ''vocational education'' as ''organized programs, approved by the department, for grades seven through twelve''
+    (51.390). Most of the older rules (51.210, .230 to .290, .320, .350, .360) print as repealed. The url is the Legislature''s
+    own print endpoint for the section range: the page at the addressable anchor (aac.asp#<section>) is a script-loaded shell
+    with no rule text in its bytes.'
+  currency_note: Read from the Legislature's print output of the Alaska Administrative Code, fetched through the Fetcher on
+    2026-11-20. It prints each rule with its number and heading and no effective date; repealed rules print 'Repealed' and
+    a date.
+- id: ak-aac-4-12-372
+  sha256: "768ed24152db5a3dba9d4e0df83cbd3dc4dd86c000249bff41946c7592c584ef"
+  url: https://www.akleg.gov/basis/aac.asp?media=print&secStart=4.12.372&secEnd=4.12.372
+  format: html
+  citation: 4 AAC 12.372
+  title: '4 AAC 12.372: Limited career or technical education certificate (Type M)'
+  identity_text: Limited career or technical education certificate
+  doc_type: rule
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development (4 AAC) as codified and published on the Legislature's
+    website
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: 'The Commissioner''s limited career or technical education certificate (Type M), valid five years, for a specialty
+    area when baccalaureate teacher training is not sufficiently available: the district''s request, verified subject matter
+    expertise (two letters of recommendation; an industry certification or four or more years of full-time work experience,
+    with up to two years of formal training substitutable), and a criminal history background check. The rule under AS 14.20.025.
+    The url is the Legislature''s own print endpoint for the section range: the page at the addressable anchor (aac.asp#<section>)
+    is a script-loaded shell with no rule text in its bytes.'
+  currency_note: Read from the Legislature's print output of the Alaska Administrative Code, fetched through the Fetcher on
+    2026-11-20. It prints each rule with its number and heading and no effective date; repealed rules print 'Repealed' and
+    a date.
+- id: ak-aac-4-12-385
+  sha256: "91dfde30821444c39dbda0ea8f5cf11207075edf6314b68076e325ee43d82c92"
+  url: https://www.akleg.gov/basis/aac.asp?media=print&secStart=4.12.385&secEnd=4.12.385
+  format: html
+  citation: 4 AAC 12.385
+  title: '4 AAC 12.385: Career and technical education personnel qualifications'
+  identity_text: Career and technical education personnel qualifications
+  doc_type: rule
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development (4 AAC) as codified and published on the Legislature's
+    website
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: 'Each person employed as a CTE instructor must hold a teacher certificate with a career and technical education
+    subject matter endorsement, or a limited certificate under 4 AAC 12.372; a waiver for holders of a Type A or B certificate
+    on December 23, 1988; and an exemption for a school site with grade 9-12 average daily membership under 100. The url is
+    the Legislature''s own print endpoint for the section range: the page at the addressable anchor (aac.asp#<section>) is
+    a script-loaded shell with no rule text in its bytes.'
+  currency_note: Read from the Legislature's print output of the Alaska Administrative Code, fetched through the Fetcher on
+    2026-11-20. It prints each rule with its number and heading and no effective date; repealed rules print 'Repealed' and
+    a date.
+- id: ak-aac-8-82-100
+  sha256: "81b194768ae61cf8123d5d29831f0fa7deed8f5146580b0ce2dc80870ecb4a74"
+  url: https://www.akleg.gov/basis/aac.asp?media=print&secStart=8.82.100&secEnd=8.82.100
+  format: html
+  citation: 8 AAC 82.100
+  title: '8 AAC 82.100: Tuition rates and fees for training at Alaska Vocational Technical Center'
+  identity_text: Tuition rates and fees for training at Alaska Vocational Technical Center
+  doc_type: rule
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, as codified and published on the Legislature's website
+  tags:
+  - funding
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'Tuition, application and program fees and room and board for long-term workforce training at the Alaska Vocational
+    Technical Center (AVTEC), the Department of Labor and Workforce Development''s postsecondary vocational center in Seward,
+    which the rule defines as ''a division of the Department of Labor and Workforce Development''; the rule defines long-term
+    workforce training as training ''nationally recognized as accredited through the Council on Occupational Education''.
+    The whole rule is about one state technical center, so it is held whole. The url is the Legislature''s own print endpoint
+    for the section range: the page at the addressable anchor (aac.asp#<section>) is a script-loaded shell with no rule text
+    in its bytes.'
+  currency_note: Read from the Legislature's print output of the Alaska Administrative Code, fetched through the Fetcher on
+    2026-11-20. It prints each rule with its number and heading and no effective date; repealed rules print 'Repealed' and
+    a date. The rates printed are for programs 'offered from July 1, 2024 to June 30, 2025'; no later year is printed.
+- id: ak-aac-8-86
+  sha256: "efb3bc4d56c45a6ebb7939aefb20791f02fee8cfc7a2d5608d76bce2afab4259"
+  url: https://www.akleg.gov/basis/aac.asp?media=print&secStart=8.86.100&secEnd=8.86.900
+  format: html
+  citation: 8 AAC 86.100 - 8 AAC 86.900
+  title: 8 AAC chapter 86 (8 AAC 86.100 - 8 AAC 86.900)
+  identity_text: technical and vocational education entity seeking a grant
+  doc_type: rule
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Labor and Workforce Development, for the Alaska Workforce Investment Board, as codified
+    and published on the Legislature's website
+  tags:
+  - funding
+  - accountability
+  - governance
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'The rules for grants under the technical and vocational education program of AS 23.15.820 - 23.15.850, a
+    whole rule division in which every rule is about that program: the application deadline (July 30, 86.100), grant agreements
+    and memoranda of understanding with the department (86.105), the Board''s priority list (86.110), reporting requirements
+    (86.115), the one-to-one match, with state funds excluded (86.120), general requirements and administrative cost standards
+    (86.130), and definitions, including ''training'' (86.900). The url is the Legislature''s own print endpoint for the section
+    range: the page at the addressable anchor (aac.asp#<section>) is a script-loaded shell with no rule text in its bytes.'
+  currency_note: Read from the Legislature's print output of the Alaska Administrative Code, fetched through the Fetcher on
+    2026-11-20. It prints each rule with its number and heading and no effective date; repealed rules print 'Repealed' and
+    a date. The print gives no chapter caption, so the title is the printed range; the description in why_relevant is the
+    seeder's, from the rules' own text ('In AS 23.15.820 - 23.15.850 and this chapter'). 8 AAC 86.110 cites 'AS 15.83 5(d)'
+    as printed.
+- id: ak-cte-plan-2010
+  sha256: "a53c1b477884a9866ba43f4b60422e2b9919cd7c467afc686ee84a8eef107635"
+  url: https://awib.alaska.gov/AK_CTE_Plan_AUG2010.pdf
+  format: pdf
+  citation: 'Alaska Career and Technical Education Plan: A Call to Action (August 2010)'
+  title: 'Alaska Career and Technical Education Plan: A Call to Action'
+  identity_text: A C A L L T O A C T I O N
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development, Alaska Department of Labor and Workforce Development and
+    University of Alaska; supported by the Alaska Workforce Investment Board
+  tags:
+  - governance
+  - programs-of-study
+  - credit-transfer
+  - educators
+  - funding
+  - accountability
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  - career-advising
+  recheck: quarterly
+  why_relevant: 'The state''s own (non-Perkins) CTE plan, issued jointly by the two commissioners and the University of Alaska
+    president: six strategies (planned and accountable transitions, curricula aligned to industry standards from elementary
+    through postsecondary, delivery models, recruiting and retaining CTE teachers and faculty, use of public facilities, sustainable
+    funding). Its appendix A includes the Commissioners'' letter of coordination, the Alaska Workforce Investment Board''s
+    resolution of support and DEED''s motion to approve. Listed by AWIB on its Reports & Initiatives page and by DEED as ''State
+    CTE Plan''. A joint strategic plan, so `policy` is the closest doc_type (open question for the owner).'
+  currency_note: 44 pages. The 2018 addendum (ak-cte-plan-2018-addendum) adds to it and says the strategies continue to be
+    implemented; no later replacement was found on AWIB's or DEED's pages (fetched through the Fetcher on 2026-11-20). The
+    plan contains no operative date or sunset. DEED's page links a 'State CTE Plan' site at a non-.gov host that the Fetcher
+    could not reach (see left_out).
+- id: ak-cte-plan-2018-addendum
+  sha256: "b0cf2efa3133b1b2496e5e70e0d874207c9cee2a19710279d3ece33e0881e3a6"
+  url: https://awib.alaska.gov/CTE_Addendum_10-2018.pdf
+  format: pdf
+  citation: 2018 Addendum to the Alaska Career and Technical Education (CTE) Plan (October 2018)
+  title: 2018 Addendum to the Alaska Career and Technical Education (CTE) Plan
+  identity_text: ADDENDUM to the Alaska Career and Technical Education (CTE) Plan
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development, Alaska Department of Labor and Workforce Development and
+    University of Alaska; supported by the Alaska Workforce Investment Board
+  tags:
+  - governance
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - educators
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  - career-advising
+  recheck: quarterly
+  why_relevant: 'The October 2018 update to the 2010 CTE plan, from the same three entities with an AWIB workgroup: what has
+    changed since 2010, CTE accomplishments, the plan''s strategies, and guidance for implementing them by audience (industry
+    and employers, policy makers, secondary administrators and school boards, secondary educators and counselors, postsecondary
+    administrators and faculty, parents and students). Listed by AWIB as ''2018 Addendum to the Career and Technical Education
+    Plan''.'
+  no_text_pages:
+  - 25
+  currency_note: 26 pages; page 25 is a blank colour page with no text layer (viewed as an image 2026-11-20), listed in no_text_pages.
+    Read through the Fetcher on 2026-11-20. It is an addendum to, not a replacement of, the 2010 plan.
+- id: ak-awib-policy-100-2014
+  url: https://awib.alaska.gov/forms/AWIB_Policy_100-2014.pdf
+  format: pdf
+  citation: AWIB Policy 100-2014 (effective January 1, 2014; revised May 24, 2016)
+  title: Alaska Technical and Vocational Education Program Assessment and Transcription of Credit for Military Training and
+    Experience
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Workforce Investment Board, Department of Labor and Workforce Development
+  tags:
+  - credit-transfer
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A scanned PDF (3 pages, produced by a Xerox WorkCentre scanner) with no text layer: pdftotext returns no text
+    and pdfimages lists page images only (checked through the Fetcher on 2026-11-20; the first page, read as an image, prints
+    the title above, ''Policy: 100-2014'', ''Effective: January 1, 2014'', ''Revised: May 24, 2016'' and a reference line
+    citing ''AS23.15. 820-850''). This corpus has no OCR yet (src/CLAUDE.md), so a scanned PDF is a stub.'
+  why_relevant: AWIB's board policy that makes the technical and vocational education program's recipients, including the
+    University of Alaska system, assess and transcribe credit for military training and experience under the ACE standards;
+    it implements AS 23.15.820(a)(4) (ak-as-23-15-820), so it is CTE-specific credit for prior learning and stays here rather
+    than in the general credit corpus.
+- id: ak-deed-four-year-plan-guidance
+  sha256: "d11b2e92960948f34d14c59e419e15e5051544dc1e9608ba15a9d9b115bb6953"
+  url: https://education.alaska.gov/forms/05-24-016b.docx
+  format: docx
+  citation: 'DEED Form 05-24-016b, Alaska Perkins V: Four-Year Plan and Local Application Guidance'
+  title: 'Alaska Perkins V: Four-Year Plan and Local Application Guidance'
+  identity_text: 'Alaska Perkins V: Four-Year Plan and Local Application Guidance Career and Technical Education Programs Contents'
+  doc_type: procedure
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development
+  tags:
+  - governance
+  - accountability
+  - program-approval
+  - special-populations
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'DEED''s instructions to Perkins recipients for the Four-Year Plan and Local Application that Perkins V section
+    134 and the approved state plan require (the combined CLNA and Four-Year Plan form, 05-24-016, a stub here, says to read
+    it first). DEED''s CTE page lists a ''Four Year Plan and Local Application Guidance'' under ''Required Perkins Forms and
+    Guidance''; its forms index lists this file in the Career & Technical Education section. It is the newer guidance for the same application: the 2020 plan''s Appendix B (ak-perkins-plan-app-b) prints the 2020 template and guidance, and about 40% of the sentences of eight words or more are the same in the two files (the rest differ), so both are held and the owner may decide to hold only this newer edition (spec, Perkins plans 6; Scope, Editions).'
+  currency_note: Read from DEED's published file, fetched through the Fetcher on 2026-11-20. The CTE page links this guidance
+    as 'Four Year Plan and Local Application Guidance' at /forms/05-20-037a.pdf, which the Fetcher got a 500 error for on
+    2026-11-20 (three tries); the forms index lists '05-24-016b, Four Year Plan and Application Guidance' at the .docx above,
+    which is the file held. Whether 05-24-016b replaced 05-20-037a is the page's implication, not a statement in either file.
+- id: ak-deed-tsa-list
+  sha256: "53a54f180554a8165a029ab951f033a6d5bdc6b90b3687e1595869af4d8914cd"
+  url: https://education.alaska.gov/tls/cte/perkins/Public/TsaList
+  format: html
+  citation: DEED CTE Portal, Complete TSAs List (Technical Skill Assessments, recognized credentials)
+  title: Complete TSAs List
+  identity_text: Complete TSAs List
+  doc_type: procedure
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development
+  tags:
+  - credentials
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: DEED's list of approved industry-recognized certifications (technical skill assessments), by career cluster,
+    certification code, title and organization. The approved state plan says 'Alaska used industry-recognized certifications
+    for Perkins IV Technical Skill Assessments and will continue to use a similar list as a Recognized Postsecondary Credentials
+    (RPC) for approved courses' (II.C), which is what makes it a designation list in use; it is the counterpart of Oregon's
+    IRC approved list.
+  currency_note: A page of DEED's CTE Portal (a table of about 59,000 characters). DEED's Curriculum Development Resources
+    page says 'We are in the process of updating the Technical Skill Assessments List to RPCs.' The plan's text says the list
+    is 'similar', not the same; whether the plan makes this list binding on districts is the owner's call (open question).
+    Fetched through the Fetcher on 2026-11-20.
+- id: ak-deed-form-05-24-016
+  url: https://education.alaska.gov/forms/05-24-016.docx
+  format: docx
+  citation: DEED Form 05-24-016
+  title: Combined CLNA / Four-Year Plan and Local Application
+  doc_type: procedure
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development
+  tags:
+  - accountability
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template for a district or institution to fill in (spec, Out: forms and blank templates are
+    kept as stubs; Corpus rules 6). The Word file was fetched through the Fetcher on 2026-11-20 and its first page read (it
+    prints the form''s title); no document is written from it.'
+  why_relevant: The combined CLNA and Four-Year Plan reporting form that the 2024 revisions notice describes as combining
+    two documents 'into one template'; the form recipients file in DEED's Grants Management System.
+- id: ak-deed-form-05-20-036a
+  url: https://education.alaska.gov/forms/05-20-036a.docx
+  format: docx
+  citation: DEED Form 05-20-036a
+  title: Comprehensive Local Needs Assessment Workbook
+  doc_type: procedure
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development
+  tags:
+  - accountability
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A workbook for a district or institution to fill in (spec, Out: forms and blank templates are kept as stubs; Corpus rules 6). The Word file was fetched through the Fetcher on 2026-11-20 and read with the toolkit''s Word reader (6,159 words): it prints ''Alaska Perkins V: Comprehensive Local Needs Assessment Guidance and Workbook'', and about its first 280 lines are DEED''s guidance (it says, for example, that ''The CLNA must be completed on a biennial basis''), followed by the workbook tables. The guidance text is held in its 2020 edition as ak-perkins-plan-app-c; of the workbook''s longer lines only about 20 table rows are not in Appendix C. No document is written from the Word file; the owner may add it as a procedure.'
+  why_relevant: 'DEED''s Comprehensive Local Needs Assessment workbook (Parts A to E: student performance, program quality,
+    CTE programs of study, recruitment, retention and training of CTE educators, equity and access) that recipients complete.
+    Its guidance text overlaps the 2020 plan''s Appendix C (ak-perkins-plan-app-c).'
+- id: ak-deed-form-05-20-035
+  url: https://education.alaska.gov/forms/05-20-035.docx
+  format: docx
+  citation: DEED Form 05-20-035
+  title: CTE Program of Study (CTEPS) Template
+  doc_type: procedure
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development
+  tags:
+  - programs-of-study
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template for a district or institution to fill in (spec, Out: forms and blank templates are
+    kept as stubs; Corpus rules 6). The Word file was fetched through the Fetcher on 2026-11-20 and its first page read (it
+    prints the form''s title); no document is written from it.'
+  why_relevant: The template a district fills in to have a CTE program of study approved by DEED; its guidance is the 2020
+    plan's Appendix A (ak-perkins-plan-app-a).
+- id: ak-deed-form-05-20-038
+  url: https://education.alaska.gov/forms/05-20-038.docx
+  format: docx
+  citation: DEED Form 05-20-038
+  title: Course Description and Standards Crosswalk
+  doc_type: procedure
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development
+  tags:
+  - programs-of-study
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template for a district or institution to fill in (spec, Out: forms and blank templates are
+    kept as stubs; Corpus rules 6). The Word file was fetched through the Fetcher on 2026-11-20 and its first page read (it
+    prints the form''s title); no document is written from it.'
+  why_relevant: The course crosswalk form DEED requires for each CTE course ('DEED/CTE requires a course crosswalk form for
+    each course', plan II.B), showing the standards each topic addresses.
+- id: ak-deed-form-05-21-021
+  url: https://education.alaska.gov/forms/05-21-021.docx
+  format: docx
+  citation: DEED Form 05-21-021
+  title: Report of Monitoring - Perkins V
+  doc_type: procedure
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template for a district or institution to fill in (spec, Out: forms and blank templates are
+    kept as stubs; Corpus rules 6). The Word file was fetched through the Fetcher on 2026-11-20 and its first page read (it
+    prints the form''s title); no document is written from it.'
+  why_relevant: DEED's monitoring report form for Perkins V recipients (district or institution, DEED reviewer, findings).
+- id: ak-ao-96
+  sha256: "17f5c3ec8f0586edb7c30774dbe86adb19895920269c9da6117798629a26a003"
+  url: https://gov.alaska.gov/admin-orders/administrative-order-no-96/
+  format: html
+  citation: Administrative Order No. 96 (Governor Steve Cowper, May 13, 1987)
+  title: Administrative Order No. 96
+  identity_text: Administrative Order No. 96
+  doc_type: executive_order
+  jurisdiction: alaska
+  issuing_body: Governor of Alaska
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'Alaska''s governor issues administrative orders (AOs) in the place of executive orders. This is one of two
+    of the 374 order pages on the Governor''s site whose text is about CTE (the other is AO 84): it designates the Department
+    of Labor as the agency responsible for an occupational information system for ''programs authorized by the Carl D. Perkins
+    Vocational Education Act ... as it may be amended from time to time'', and the Alaska Occupational Information Coordinating
+    Committee as the body that improves coordination among Perkins and Job Training Partnership Act program administrators.
+    Takes effect May 13, 1987.'
+  currency_note: 'Read through the Fetcher on 2026-11-20 together with the other 373 orders on the Governor''s page. No order
+    among them revokes or amends it, and the page states no status for any order. AO 84 (October 14, 1985) makes the same
+    designation in nearly the same words; neither order says it replaces the other (see left_out). Whether the designation
+    still operates under the current federal law it cites by its 1987 name is not stated: UNVERIFIED.'
+- id: watch-deed-perkins-plan-page
+  url: https://education.alaska.gov/cte/perkins-state-plan
+  format: html
+  citation: DEED, Alaska Career and Technical Education Perkins State Plan page
+  title: Alaska Career and Technical Education Perkins State Plan
+  doc_type: perkins_plan
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The plan page of record: lists the 2020 approved plan, the ED approval letter and the newest item, the proposed
+    revisions. A new plan, a restated plan or an approved revision shows up here first.'
+- id: watch-deed-cte
+  url: https://education.alaska.gov/cte
+  format: html
+  citation: DEED, Career & Technical Education (CareerTech) page
+  title: Career & Technical Education
+  doc_type: procedure
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'DEED''s CTE home page: Perkins tools, informational documents, required Perkins forms and guidance, and resources
+    (every link reconciled in left_out or seeded).'
+- id: watch-deed-forms
+  url: https://education.alaska.gov/forms
+  format: html
+  citation: DEED, Forms index (Career & Technical Education section)
+  title: Forms
+  doc_type: procedure
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: DEED's forms index, with a Career & Technical Education section (05-20-035, 05-20-036a, 05-20-038, 05-21-021,
+    05-24-016, 05-24-016b and the FY27 Perkins professional development RFA 05-26-015).
+- id: watch-deed-state-board
+  url: https://education.alaska.gov/State_Board
+  format: html
+  citation: State Board of Education and Early Development page
+  title: State Board of Education & Early Development
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The State Board''s page: bylaws, resolutions (2023 to 2026 listed on the page, none about CTE), annual reports
+    to the Legislature and meeting packets. A CTE resolution would appear here.'
+- id: watch-deed-regs
+  url: https://education.alaska.gov/regs
+  format: html
+  citation: DEED, Regulations (notices of proposed changes)
+  title: Regulations - Education and Early Development
+  doc_type: rule
+  jurisdiction: alaska
+  issuing_body: Alaska Department of Education & Early Development
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: DEED's page for proposed changes to its regulations (on 2026-11-20 it carries a notice on local contributions,
+    not CTE). A proposed CTE rule would appear here.
+- id: watch-as-title-14-toc
+  url: https://www.akleg.gov/basis/statutes.asp?media=js&type=TOC&title=14
+  format: html
+  citation: Alaska Statutes, Title 14 chapter list
+  title: Title 14. Education, Libraries, and Museums (chapter list)
+  doc_type: statute
+  jurisdiction: alaska
+  issuing_body: Alaska State Legislature, Legislative website (akleg.gov)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The chapter index of Title 14 as the Legislature serves it; a new or renamed chapter shows here. Chapter 35
+    (Vocational Education) is the whole-chapter entry.
+- id: watch-as-14-17
+  url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14.17.001&secEnd=14.17.999
+  format: html
+  citation: AS chapter 14.17 (Financing of Public Schools)
+  title: Chapter 17. Financing of Public Schools
+  doc_type: statute
+  jurisdiction: alaska
+  issuing_body: Alaska State Legislature, Legislative website (akleg.gov)
+  tags:
+  - funding
+  recheck: monthly
+  watch_only: true
+  why_relevant: Chapter page watched for amendments to AS 14.17.420 and to the foundation formula it feeds (14.17.410).
+- id: watch-as-14-20
+  url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14.20.001&secEnd=14.20.999
+  format: html
+  citation: AS chapter 14.20 (Teachers and School Personnel)
+  title: Chapter 20. Teachers and School Personnel
+  doc_type: statute
+  jurisdiction: alaska
+  issuing_body: Alaska State Legislature, Legislative website (akleg.gov)
+  tags:
+  - educators
+  recheck: monthly
+  watch_only: true
+  why_relevant: Chapter page watched for amendments to AS 14.20.025 and for new CTE certificate provisions.
+- id: watch-as-23-15
+  url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=23.15.001&secEnd=23.15.999
+  format: html
+  citation: AS chapter 23.15 (Employment Services)
+  title: Chapter 15. Employment Services
+  doc_type: statute
+  jurisdiction: alaska
+  issuing_body: Alaska State Legislature, Legislative website (akleg.gov)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: Chapter page watched for amendments to AS 23.15.820 - 23.15.850 and for new technical and vocational education
+    provisions (the vocational rehabilitation and workforce board sections in it are left out).
+- id: watch-as-37-10
+  url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=37.10.001&secEnd=37.10.999
+  format: html
+  citation: AS chapter 37.10 (Public Finance)
+  title: Chapter 10. Public Funds
+  doc_type: statute
+  jurisdiction: alaska
+  issuing_body: Alaska State Legislature, Legislative website (akleg.gov)
+  tags:
+  - funding
+  recheck: monthly
+  watch_only: true
+  why_relevant: Chapter page watched for amendments to AS 37.10.200 (vocational education account).
+- id: watch-aac-title-4-toc
+  url: https://www.akleg.gov/basis/aac.asp?media=js&type=TOC&title=4
+  format: html
+  citation: Alaska Administrative Code, Title 4 chapter list
+  title: Title 4 Education and Early Development (chapter list)
+  doc_type: rule
+  jurisdiction: alaska
+  issuing_body: Alaska State Legislature, Legislative website (akleg.gov)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The chapter index of 4 AAC as the Legislature serves it; a new or renamed chapter shows here. Chapter 51 (Vocational
+    Education) is the whole-division entry.
+- id: watch-aac-4-12
+  url: https://www.akleg.gov/basis/aac.asp?media=print&secStart=4.12.001&secEnd=4.12.999
+  format: html
+  citation: 4 AAC chapter 12 (Certification of Professional Teachers)
+  title: Chapter 12. Certification of Professional Teachers
+  doc_type: rule
+  jurisdiction: alaska
+  issuing_body: Alaska State Legislature, Legislative website (akleg.gov)
+  tags:
+  - educators
+  recheck: monthly
+  watch_only: true
+  why_relevant: Chapter page watched for amendments to 4 AAC 12.372 and 12.385 and any new CTE certificate or endorsement
+    rule (4 AAC 12.396, which mentions CTE experience as one route to an endorsement, is left out).
+- id: watch-aac-title-8-toc
+  url: https://www.akleg.gov/basis/aac.asp?media=js&type=TOC&title=8
+  format: html
+  citation: Alaska Administrative Code, Title 8 part list
+  title: Title 8 Labor and Workforce Development (part list)
+  doc_type: rule
+  jurisdiction: alaska
+  issuing_body: Alaska State Legislature, Legislative website (akleg.gov)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The part index of 8 AAC; Part 6 is 'Alaska Technical and Vocational Education Program (8 AAC 82.100)'. 8 AAC
+    86, the grant rules, is the whole-division entry.
+- id: watch-awib-tvep
+  url: https://awib.alaska.gov/training-programs/tvep.htm
+  format: html
+  citation: AWIB, Alaska Technical Vocational Education Program (TVEP) page
+  title: Alaska Technical Vocational Education Program (TVEP)
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Workforce Investment Board, Department of Labor and Workforce Development
+  tags:
+  - funding
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'AWIB''s TVEP page: the grant recipients and award amounts, and the Board''s policy on vocational and technical
+    education that it names (''Alaska''s Future Workforce Strategic Policies and Investment Blueprint'', not found as a file
+    on the page).'
+- id: watch-awib-resolutions
+  url: https://awib.alaska.gov/resolutions.htm
+  format: html
+  citation: AWIB, Board Resolutions page
+  title: Board Resolutions
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Workforce Investment Board, Department of Labor and Workforce Development
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: AWIB's list of Board resolutions, newest first (2025 to 2000). A new resolution about CTE would appear here;
+    10-01, 10-03, 17-04 and 18-05 are seeded from it.
+- id: watch-awib-plans-policies
+  url: https://awib.alaska.gov/ppi.htm
+  format: html
+  citation: AWIB, Plans, Policies and Initiatives page
+  title: Plans, Policies and Initiatives
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Workforce Investment Board, Department of Labor and Workforce Development
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: AWIB's list of plans, TVEP and training program reports and board policies (the 2010 CTE plan, the 2018 addendum
+    and AWIB policy 100-2014 are seeded from it; the other rows are reconciled in left_out).
+- id: watch-governor-admin-orders
+  url: https://gov.alaska.gov/administrative-orders/
+  format: html
+  citation: Office of the Governor, Administrative Orders index
+  title: Administrative Orders
+  doc_type: executive_order
+  jurisdiction: alaska
+  issuing_body: Governor of Alaska
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The Governor's list of administrative orders, newest first (374 orders reached through its pages on 2026-11-20,
+    No. 1 to No. 364 with amended and repeated numbers); a new order about CTE would appear here.
+- id: ak-awib-resolution-10-03
+  sha256: "8ae066ece398820ec0e9a63a7f3c1c2915849d176bbcdd24a923266514fb5f56"
+  url: https://awib.alaska.gov/forms/res-10-03.pdf
+  format: pdf
+  citation: Alaska Workforce Investment Board, Resolution 10-03 (May 3, 2010)
+  title: RESOLUTION IN SUPPORT OF THE ALASKA CAREER AND TECHNICAL EDUCATION (CTE) PLAN
+  identity_text: RESOLUTION NUMBER 10-03
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Workforce Investment Board, Department of Labor and Workforce Development
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  why_relevant: 'The Board''s adoption of the Alaska CTE Plan (ak-cte-plan-2010): it supports the Plan and the cooperative
+    efforts of DEED and the Department of Labor and Workforce Development to implement its strategies, and its recitals say
+    the Board and the Alaska Board of Education and Early Development ''will oversee this plan''. AWIB''s later Resolution
+    14-10 says ''the AWIB adopted the CTE Plan by Resolution 10-03 on May 3, 2010''.'
+  currency_note: Read through the Fetcher on 2026-11-20 from AWIB's Board Resolutions page, which lists it. A board resolution
+    is a statement of the Board's position; it is held as a `policy` because it is the Board's own act on CTE, and whether
+    a resolution of support is binding on anyone is the owner's call (open question).
+- id: ak-awib-resolution-18-05
+  sha256: "9cff24ead28aa14e46631586996b9e6ca91c22679bf28cfb131e3686654aedd2"
+  url: https://awib.alaska.gov/forms/res-18-05.pdf
+  format: pdf
+  citation: Alaska Workforce Investment Board, Resolution 18-05 (October 25, 2018)
+  title: RESOLUTION IN SUPPORT OF THE 2018 ADDENDUM TO THE ALASKA CAREER AND TECHNICAL EDUCATION PLAN
+  identity_text: RESOLUTION NUMBER 18-05
+  doc_type: policy
+  jurisdiction: alaska
+  issuing_body: Alaska Workforce Investment Board, Department of Labor and Workforce Development
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  why_relevant: The Board's adoption of the 2018 Addendum (ak-cte-plan-2018-addendum), which it describes as 'an advocacy
+    tool to promote CTE' containing 'guidance on how best to implement the strategies outlined in the 2010 plan'.
+  currency_note: Read through the Fetcher on 2026-11-20 from AWIB's Board Resolutions page, which lists it. A board resolution
+    is a statement of the Board's position; it is held as a `policy` because it is the Board's own act on CTE, and whether
+    a resolution of support is binding on anyone is the owner's call (open question).
+left_out:
+- text: 'Perkins plan file, parts of the 2020 approved plan PDF not seeded: section IV Budget (the FY2020 budget form), Appendix
+    D (FY20 Local Education Agency Allocations) and Appendix E (FY20 Determination of Rural Districts). Each is a one-year figure set: the 2024 revisions notice proposes an SFY2025 budget in its place (approval UNVERIFIED) and says ''each year, the award amount for each secondary subrecipient is determined according to distribution rules'', so the FY2020 tables are figures for a year that has ended, not text in force (spec, Corpus rules 8). The owner may add them as plan appendices. Section III (Assurances, Certifications, and Other Forms) is left out too: its text is the federal Plan Guide''s section III (the statutory assurances, the certifications and the list of other forms), with no wording Alaska wrote, which spec, Perkins plans 2 leaves out and federal-reference owns; the signed assurances are the stub ak-perkins-plan-portal (spec, Perkins plans 4). Everything else in the file is seeded: the title page and cover (I), II.A to II.D, V and Appendices A, B and C.'
+- text: 'WIOA: the DOL WIOA State Plan Portal''s Alaska PYs 2024-2027 combined plan (portal node 451891, fetched through the
+    Fetcher on 2026-11-20) names one combined plan partner program, the Senior Community Service Employment Program, and its
+    text (about 54,000 characters of the published view) prints neither ''Perkins'' nor ''Career and Technical''. So Alaska
+    files Perkins alone and there are no Perkins sections to cut from the portal. The portal''s earlier Alaska plans (2016,
+    2018, 2020, 2022) were not read; the Perkins plan file DEED posts is the source of record (spec, Perkins plans 4). The
+    plan''s Title I and II sections are out of this corpus (WIOA Title I in no corpus; Title II to corpus 2).'
+- text: 'The 2020 plan''s four years ended 2023-06-30 and the only later Perkins document on DEED''s page is the proposed
+    revisions notice (seeded). A restated 2024-2028 plan or ED''s approval of the revisions was not found on DEED''s page,
+    in the forms index or in ED''s log-in portal (which returns a sign-in page): UNVERIFIED, and recorded as a question for
+    the owner (issue #25''s lead said the same).'
+- text: 'DEED CTE page (education.alaska.gov/cte), rows reconciled one by one. Seeded: ''Alaska Career and Technical Education
+    Perkins State Plan'' (watched; its rows are the plan, the revisions and the approval letter), ''Combined CLNA / Four-Year
+    Plan and Local Application Form'' (stub), ''Comprehensive Local Needs Assessment Workbook'' (stub), ''Four Year Plan and
+    Local Application Guidance'' (seeded as a procedure), ''CTE Program of Study (CTEPS) Template'' (stub), ''Course Description
+    and Standards Crosswalk'' (stub), ''Report of Monitoring - Perkins V'' (stub). The Curriculum Development Resources page''s
+    ''Technical Skill Assessments List'' is seeded as ak-deed-tsa-list.'
+- text: 'DEED CTE page rows left out as links to something that is not a DEED instrument: ''Career Technical Education (CTE)''
+    (careertech.org, a national association), ''CTE Related Organizations'' and ''CTE : What is it?'' (pages of third-party
+    sites), ''Strive for 5 Addressing Chronic Absenteeism'' (attendance, not CTE), ''Civil Rights Compliance'' (a DEED page
+    that links ED''s Office for Civil Rights overviews; no DEED instrument on it), ''Perkins V Overview'' (a DEED page of
+    general text and links about the federal Act; Perkins V itself is in federal-reference), ''Career Clusters'' and ''Visual
+    of Cluster to Course'' (an explanation of the 16 federal clusters, 79 pathways and the DEED course-code scheme, as a page
+    and a 2-page graphic), ''Safety'' (links to third-party safety training), ''CTE Promotional Flyers in Alaska Native Languages
+    and English'' (promotion), and the ''livebinders'' link (a third-party collection).'
+- text: 'DEED CTE page, ''State CTE Plan'' and ''CTE Related Organizations'' point to a site at a non-.gov host (alaskacteplan.org).
+    Through the Fetcher the host failed the TLS handshake (''sslv3 alert handshake failure'') on 2026-11-20, so nothing was
+    read and nothing is stubbed from it (spec, Corpus rules 2: text comes from the official state host). The state''s CTE
+    plan is held from AWIB''s site (ak-cte-plan-2010 and ak-cte-plan-2018-addendum).'
+- text: 'DEED CTE page rows that are log-in tools or data: ''CTE Portal'' (a log-on page), ''All-In-One'' (a template download
+    inside that portal; the Fetcher was redirected to its log-on page), ''Grant Management System (GMS)'' (a log-in system)
+    and ''Carl Perkins V CTE Public Reports'' (a page that generates district performance reports for school years 2019-20
+    to 2024-25 from a form; self-reported performance data, which spec, Out, leaves out with the CAR narrative reports).'
+- text: 'DEED CTE page rows listed under ''DEED/CTE Informational Documents'' and ''Perkins V Tools'', which DEED itself labels
+    informational or as a resource, not required: ''Work Based Learning Guide'' (a 38-page guide dated May 2020, ''A Resource
+    for School Districts and Employers'' that ''is intended to be a resource''; no instrument found makes it binding. The
+    owner may add it as a procedure for work-based learning), ''Advisory Committee Minutes Template'' (an optional template),
+    ''CLNA to Budget Sample'' (a sample, ''only a sample''), ''Data Over Time Analysis Template'' (a spreadsheet template),
+    ''Frequently Asked Questions - March 2020'' (3 pages), ''Parts A-E Definitions'' (a one-page chart, August 2023) and ''Perkins
+    Timeline Checklist'' (one page, September 25, 2023: annual tasks and due dates for recipients; informational, though it
+    states deadlines that the Grants Management System applies, so the owner may add it as a procedure).'
+- text: 'DEED CTE page row ''RFA Alaska State CTEPS Grant'' (Request for Applications, applications due January 12, 2024,
+    grants for January 30 to June 30, 2024), and forms index row 05-26-015, ''FY27 Perkins Professional Development Grant
+    RFP'' (Perkins V section 124 teacher professional development, applications due November 30, 2026, 14 pages): each is
+    a request for applications for one grant round, not a standing procedure. The 2024 request is closed and its period ended;
+    the FY27 one closes ten days after this run. The owner may add the FY27 request as a procedure.'
+- text: 'Alaska Employability Standards (a one-page document, ''Adopted by Alaska State Board of Education September 29, 1998'',
+    linked on DEED''s Curriculum Development Resources page; the plan says CTE courses must incorporate ''cultural and employability
+    standards''): a student standard for all students ''to be used in conjunction with Alaska''s academic content and performance
+    standards'', so general standards owned outside this corpus, and it prints none of the CTE terms. The owner may add it
+    as a policy.'
+- text: 'Curriculum Development Resources page rows: Common Career Technical Core standards, Career Ready Practices, National
+    Program of Study Models and the ACTE High Quality Framework (national association documents, not Alaska instruments),
+    ''Alaska Labor & Safety Standards Division'' (a link), ''Alaska Standards'' and ''CTE Forms Website'' (links to DEED pages
+    already reconciled).'
+- text: 'State Board of Education and Early Development page (education.alaska.gov/State_Board), reconciled: its bylaws (general
+    governance of the Board), Zoom meeting protocols, the resolutions on the page (03-2026 Blue and Gold Ribbon School Recognition
+    Program, 01-2025 Green to Teach pathway, 10-2024 cell phones, 02-2023 preserving the opportunity for athletes, 01-2023
+    alternative teacher pathways; the two teacher pathway resolutions were read and print no CTE term; the other three were
+    not read and are not about CTE by title), the decisional document of 9.20.23 on 4 AAC 06, the annual reports to the Legislature
+    for 2017 to 2025 (reports, not instruments), the 2017-2018 archive (one resolution, 01-2017 ''In support of streamlining
+    transfer credit policies'': general transfer, corpus 4) and the meeting schedule. The Board''s meeting packets and minutes
+    were not read. No Board policy specific to CTE was found; the Board''s CTE act is the plan it approves (ak-cte-plan-2010
+    prints DEED''s motion to approve) and its role in AS 14.35.020 (seeded).'
+- text: 'University of Alaska Board of Regents policy and regulation (alaska.edu/bor/policy-regulations): the 61 chapter pages
+    were searched for the CTE term list. Hits are general: the chapter on advisory councils (the Community Campus Directors
+    group, CCDC) describes community campuses as providing ''career and technical education (CTE)'' among other programs,
+    P10.02.050 lists workforce credentials and occupational endorsements among what community campuses deliver, P10.04.020
+    (degree and certificate program approval, which delegates occupational endorsements and workforce credentials to the president)
+    and P10.04.030 apply to every program (corpus 3, academic program approval), and P10.02.060 sets community college criteria
+    including ''a career and vocational program''. Under the inclusion test they go to the corpus for academic program approval
+    and governance. Read again on 2026-11-20 against the inclusion test, the chapter 10.04 page prints CTE-specific provisions that the first reading passed over as general: P10.04.020 (''The board delegates approval authority of occupational endorsements, workforce credentials, and graduate certificates to the president''), R10.04.020 (the Regents approve all degree and certificate programs ''with the exception of Occupational Endorsements, Workforce Credentials, and Graduate Certificates'', whose approval the president delegates to the chancellor, and ''All approved occupational endorsements and workforce credentials will be reported to the VPAA at least annually'') and P10.04.030 (an Occupational Endorsement requires a minimum of 9 and a maximum of 29 credits; non-credit only workforce credentials have no minimum or maximum). The held 2018 CTE Addendum names occupational endorsements among CTE awards. Alaska therefore has no seeded postsecondary CTE program-approval and award-standards instrument, which is the spec''s headline user question; Minnesota''s list does the same for Minnesota State Procedure 3.36.1. Proposed for the owner''s approval, not yet seeded (a new entry needs the owner''s approval to fetch): slices of P10.04.020 and P10.04.030 and of R10.04.020 on the chapter 10.04 page, with ''occupational endorsement'' and ''workforce credential'' added to `cte_terms` in `_meta/domain.yml` (it is a CTE term this list would rely on), and a watch entry for the Regents'' policy and regulation index.'
+- text: 'AWIB Plans, Policies and Initiatives page (awib.alaska.gov/ppi.htm), rows reconciled. Seeded: ''Alaska Career and
+    Technical Education Plan 2010'', ''2018 Addendum to the Career and Technical Education Plan'', and ''Policy 100-2014 Alaska
+    Technical and Vocational Education Program Assessment and Transcription of Credit for Military Training and Experience''
+    (stub: scanned). TVEP rows ''Technical and Vocational Education Program Report'' (SFY2020, SFY2022, SFY2023, 2024, FY2025
+    at alaska.edu) and ''Training Program Performance'' / ''Training Program Performance Report'' (TPPR, 2019 to FY24): agency
+    and grantee performance reports, self-reported results, out with the CAR narrative reports.'
+- text: 'AWIB Plans, Policies and Initiatives page, remaining rows left out: the industry workforce plans (Apprenticeship
+    Training Plan, Gasline Workforce Plan, Healthcare, Construction, Transportation, Maritime and Mining workforce plans,
+    State Apprenticeship Expansion Formula Five-year Plan, AWIB Priority Industry Sectors, Alaska Workforce Future of March
+    2025) are workforce and apprenticeship planning (apprenticeship law is in no corpus; Alaska Workforce Future was read
+    and prints ''vocational'' only in passing); the apprenticeship, regional needs, convening and youth workforce reports
+    are reports; AWIB Policy 100-2020 (support service limits for IT supplies), 100-2016 (endorsement of industry workforce
+    development plans), 200-2016 (grant monitor corrective action timelines) and 100-2017 with Attachments A and B (one-stop
+    certification), the DETS youth policies 07-502, 07-503 and 07-522, the one-stop partner MOU, the WIOA waiver letters (2016
+    to 2024) and the job center certifications are WIOA Title I and workforce grant administration, out (WIOA Title I is in
+    no corpus; an MOU is a stub type and is not CTE); ''Alaska Education Tax Credit'' (a 2011 fact sheet, scanned, no text
+    layer, that summarises the credit for donations to vocational education programs; a summary, not the statute), the Fair
+    Chance Employment fact sheet and ''David G. Stone Awards'' are not instruments.'
+- text: 'AWIB Board Resolutions page (awib.alaska.gov/resolutions.htm) and the Board page (awib.alaska.gov/board.htm), reconciled.
+    Seeded: Resolutions 10-03 and 18-05 (the Board''s adoption of the CTE plan and of its addendum, which the Board says it will oversee). Read and left out as advocacy that binds no one, all on the same ground: 10-01 (recommends to the Governor and Legislature that priority be given to career and technical education in Alaskan schools), 17-04 (urges participants in Alaska''s Education Challenge and policy makers to support CTE), and 14-04, 16-05 and 24-04 below; whether a resolution of support is binding on anyone is the owner''s open question, and the owner may add all five if the answer is yes (14-04 and 24-04 would be stubs: scans). Also read and left out: 11-04 (support for secondary engineering academies and an MOU), 14-10 (recommends SFY2015 CTE Plan
+    Implementation Grant applicants: a one-year award list), 16-05 (asks the Legislature to reauthorize the technical vocational
+    education program before its June 2017 sunset), 02-06 (adopts the priority list for the vocational and technical education
+    program for the fiscal year beginning July 1, 2002 under 8 AAC 86.110(b): an expired annual list, and no later list was
+    found on AWIB''s pages), 02-15 (a 2002 requirement that training providers align to national skill standards and industry
+    certification), 08-02 (employability skill standards), 25-04 (a bill to raise the STEP diversion rate), 17-05 and 18-02
+    (65 by 2025; the Alaska Performance Scholarship, student aid, corpus 5). Resolutions 14-04 and 24-04 (support for TVEP and its reauthorization) are scanned PDFs with no text layer, one page each, advocacy for a program already seeded through AS 23.15.820 to 23.15.850, and are left out with the other advocacy resolutions above. Resolutions 02-01, 02-04 to 02-06 and 02-11 to 02-15,
+    04-03 to 04-05, 04-07, 04-08, 06-01, 06-04, 07-01 to 07-12, 08-01 to 08-03 and 09-01 and 09-03 (09-01 and 07-04 are scans
+    with no text layer) were fetched and searched for the CTE term list: apart from 02-06 and 11-04 above, the hits are the
+    Board''s stock recital that it is the lead planning entity for programs ''involving employment training, career and technical
+    education, and workforce development'', not CTE provisions. The other rows were not read and are out by title: apprenticeship,
+    job center and one-stop certification, WIOA and STEP grants and allocation formulas, industry workforce plans, support
+    for legislation, honorary and administrative resolutions (25-01 to 25-03, 25-05, 26-01, 26-02, 24-01 to 24-03, 24-05,
+    21-01, 21-02, 18-01, 18-03, 18-04, 18-06, 18-07, 17-01 to 17-03, 17-06 to 17-08, 16-01, 16-02, 16-04, 16-06, 15-01 to
+    15-06, 14-01 to 14-03, 14-06 to 14-09, 14-11, 14-12, 11-01, 11-03, 10-02, 10-04, 09-02, 02-09, 02-10, 02-16, 02-17 and
+    00-07 to 00-10). The Board''s ''Chronology of Board Decisions'' (a 15-page list of Board actions through May 2018), its
+    bylaws, member handbook and roster are not instruments of CTE policy.'
+- text: 'AWIB training programs index and TVEP pages: ''TVEP Providers'' (a list of grantee contacts and award amounts), ''Grantee
+    Resources'' (STEP participant forms, AlaskaJobs and EGrAMS user guides, discrimination complaint policies 07-506 and 07-510,
+    a form-filling manual), ''State Training and Employment Program (STEP)'', ''Alaska Construction Academies'' (workforce
+    programs, not CTE under the term list), ''Apprenticeships'' and ''WIOA Youth'' (apprenticeship law and WIOA Title I are
+    in no corpus). AWIB Board and WIOA pages (board.htm, wioa.htm) are board membership and WIOA Title I material. The TVEP
+    page''s ''Alaska''s Future Workforce Strategic Policies and Investment Blueprint'' was named but no file for it was found
+    on any AWIB page read, and is not seeded.'
+- text: 'Alaska Statutes, search method: the Legislature''s print endpoint was asked, through the Fetcher, for every chapter
+    of Title 14 (nine of the 36 chapters on its list, 14.05, 14.10, 14.15, 14.36, 14.37, 14.47, 14.52, 14.55 and 14.58, returned
+    an empty body and were not read), of Titles 43, 47, 18 and 8 (empty: 43.15, 43.21, 43.25, 43.26, 43.30, 43.45, 43.57,
+    43.58, 43.85, 47.23, 47.35, 47.50, 47.62, 18.06, 18.18, 18.30, 18.54, 18.90, 8.12 and 8.16), and for chapters 05, 10,
+    15, 20, 45 and 90 of Title 23, 26.05, 36.30, 37.05, 37.07, 37.10, 44.17, 44.27, 44.31, 44.33, 44.99, 47.05, 47.17, 47.30
+    and 47.80 (the last group were fetched earlier, so Titles 26, 36, 37 and 44 are only partly covered). Every section was
+    searched for the CTE term list and for ''vocational'', ''career pathway'' and ''work-based learning''. The sections that
+    matched and were seeded are in the entries; the others are below. Titles not named here were not searched.'
+- text: 'AS 14.07.020(a)(12) (the Department ''shall provide educational opportunities in the areas of vocational education and training, and basic education to individuals over 16 years of age who are no longer attending school; ... may consult with businesses and labor unions to develop a program to prepare students for apprenticeships or internships''): one of about 30 duties in the Department''s general-supervision section, so general K-12 law that mentions CTE, out except as a CTE-specific slice (domain pack, out_of_scope); the same ground as ORS 327.180 in the Oregon list. AS 44.27.020 (Duties of department) is out on the same ground: its clause (1) is the Department''s general mandate to ''administer the state''s program of education at the elementary, secondary, and adult levels, including, but not limited to, programs of vocational education and training, library services, and correspondence courses'', where vocational education is one example beside library services and correspondence courses . The chapter 44.27 page is no longer watched for the same reason. AS 44.31.020(7) (the
+    Department of Labor and Workforce Development ''shall administer the programs of the Alaska Vocational Technical Center
+    and adopt regulations ... that set rates for student tuition'') is one of eight duties in a general-duties section; 8
+    AAC 82.100, the regulation under it, is seeded. The owner may add either section.'
+- text: 'AS 14.17.410 (public school funding formula) and 14.17.440 (state boarding schools funding): the general formula,
+    which multiplies by the secondary school vocational and technical instruction factor set out in 14.17.420(a)(3) (seeded).
+    General K-12 finance, out.'
+- text: 'AS 14.18.030 (guidance and counseling ''shall stress access to career and vocational opportunities to students without
+    regard to sex'') and 4 AAC 06.530 (guidance and counseling services; ''vocational programs and career opportunities without
+    regard to gender''): sex-discrimination provisions for counseling in all public education, general, not CTE under the
+    term test''s purpose. AS 14.03.065 (maximum classroom size excludes ''vocational-technical'' classes), 14.03.260 (charter
+    school funding), 14.30.365 and 14.45.150 (interscholastic eligibility for students in ''a public vocational ... program''),
+    14.30.500 (adventure-based education), 14.34.010 (military children compact lists ''vocational, technical, and career
+    pathways courses'' among course placements), 14.20.165 (tenure restoration after rehabilitation certified by the ''division
+    of vocational rehabilitation''), 14.25.485 (occupational disability benefits): the term appears in passing or means vocational
+    rehabilitation, no CTE provision.'
+- text: 'AS 14.43.110 to 14.43.173 and 14.43.750 (education loans for ''career education'', ''technical training'' and ''vocational''
+    programs), 14.43.820 and 14.43.830 (Alaska Performance Scholarship: ''career and technical education'' counts in the required
+    courses; 14.43.830(a)(2) names ''a career and technical school program ... included on a list of certified career and
+    technical school programs received from the Department of Labor and Workforce Development''), 26.05.296 (National Guard
+    tuition assistance for ''vocational, or technical training''): student aid paid to students, corpus 5. Whether the Labor
+    Department''s certified list is published was not determined.'
+- text: 'AS 14.48 (private postsecondary educational institution authorization; 14.48.030 exemptions, 14.48.060 minimum standards,
+    14.48.210 definitions use ''vocational'' and ''program of study'') and 20 AAC 17 (its regulations, which mention ''vocational''
+    institutions): authorization of postsecondary institutions applies to every program, corpus 3. AS 14.40.210 (university
+    president''s policy to accept credit for military training toward ''a degree or technical program''): general credit for
+    prior learning at the University, corpus 4; the CTE counterpart for technical and vocational education program recipients
+    is AS 23.15.820(a)(4), seeded.'
+- text: 'AS 23.15.010 to 23.15.320 (vocational rehabilitation: services to individuals with disabilities, the Division of
+    Vocational Rehabilitation and the State Vocational Rehabilitation Committee) and AS 23.15.550 to 23.15.585 (the Alaska
+    Workforce Investment Board: its members include ''one from secondary vocational education'' and ''one from a postsecondary
+    vocational education institution'', as the state planning entity and its functions) and 23.15.620 to 23.15.660 (state training and employment program): vocational rehabilitation is not CTE as Perkins V section 3(5) defines it. The workforce board sections are mainly employment training and WIOA Title I (in no corpus), but two provisions name CTE: AS 23.15.575 makes the Board ''the lead state planning and coordinating entity for state human resource programs administered under'' seven listed laws, among them ''(2) 20 U.S.C. 2301 - 2471 (Carl D. Perkins Vocational and Applied Technology Education Act)'' and ''(7) all state laws involving employment training, vocational education, and workforce development'', and AS 23.15.580(f) subjects to the Board''s evaluation standards in (d) and (e) the Alaska Vocational Technical Center (f)(1)(H) and, in the Department of Education and Early Development, ''the non-public-school portions of the'' vocational education and technical preparation program (f)(2)(A) (read on the Legislature''s print page for AS 23.15.001 to 23.15.999, fetched through the Fetcher on 2026-11-20). They are one of seven programs listed in a general workforce planning section, like AS 14.07.020(a)(12) above, and are left out on that ground; but the Board is the state''s Perkins planning entity and its resolutions on the CTE plan are seeded, so the owner may add AS 23.15.575 to 23.15.580 as a governance range (a new seed entry needs the owner''s approval to fetch). They share the chapter page with the seeded AS
+    23.15.820 to 23.15.850 and are not part of that entry''s section range.'
+- text: 'AS 23.20.382 and 23.20.406 (unemployment benefits while attending an approved vocational training course), 36.30.321
+    (procurement preferences listing vocational rehabilitation), 37.05.146 and 37.05.500 (accounting treatment of Alaska Vocational
+    Technical Center receipts and the vocational rehabilitation revolving fund), 37.10.100, 44.33.910 (office of broadband),
+    47.10.080, 47.18.050 to 47.18.320, 47.21.020, 47.27.900, 47.30.660, 47.33.990, 47.37.270, 47.38.100, 47.80.500, 47.90.020
+    and 47.90.040 (child, family, drug, aging and brain injury programs), 43.23.008 and 43.23.130 (Permanent Fund Dividend),
+    18.31.200 and 18.63.040 (asbestos and hazardous painting certification programs, which approve programs offered by ''public
+    and private vocational training programs''), 8.01.064, 8.32.125, 8.68.850, 8.84.190 and 8.87.120 (professional licensing):
+    the CTE terms appear in passing, no CTE provision.'
+- text: 'The education tax credits, AS 43.20.014 (income tax education credit), 43.55.019 (oil or gas producer), 43.56.018
+    (property tax), 43.65.018 (mining), 43.75.018 (fisheries business) and 43.77.045 (fisheries resource landing tax): each
+    allows a credit for contributions of cash or equipment ''accepted for secondary school level vocational education courses,
+    programs, and facilities by a school district'' (43.20.014(a)(2)) and ''for vocational education courses, programs, equipment,
+    and facilities by a state-operated vocational technical education and training school, a nonprofit regional training center
+    recognized by the Department of Labor and Workforce Development, and an apprenticeship program'' ((a)(3)), among more
+    than a dozen purposes. Tax law whose obligated parties are taxpayers; the CTE purposes are two of many. The owner may
+    add 43.20.014 as a funding section.'
+- text: 'Alaska Administrative Code, search method: 4 AAC chapters 03, 04, 05, 06, 07, 09, 12, 15, 18, 19, 27, 31, 32, 33,
+    34, 39, 40, 42, 43, 51, 52, 60 and 67, 8 AAC chapters 82 and 84 to 89 and 20 AAC 17 were fetched through the Fetcher from
+    the Legislature''s print endpoint and every rule searched for the CTE term list. Other chapters of Titles 4 and 8, and the other titles, were not searched. Of the chapters searched, the rules that matched and were not seeded are below. The two indexes (the Legislature''s table of contents for Title 4 and for Title 8, fetched through the Fetcher on 2026-11-20) are reconciled row by row here. Title 4 rows not searched and out by their titles (not read): Chapter 30 Exchange Teachers and Student Teachers, 36 Cigarette Tax Administration, 57 Library Services, 58 Museum Services, 59 Alaska State Archives and Records and Information Management Services, 62 Child Care Facilities Licensing, 64 Child Care Grant Program, 65 Child Care Assistance Program and 66 Regional Resource Centers; chapters 21, 24, 45, 48 and 80 are marked (Repealed) and 54 and 63 (Relocated). Title 8 rows not searched and out by their titles (not read): Part 1 Industrial Welfare, Part 2 Resident Employment, Part 3 Workers'' Compensation, Part 4 Occupational Safety and Health Division, Part 5 Alaska Performance Scholarship Program (student aid, corpus 5), Part 8 Certificates of Fitness, Part 9 Administrative Services Division, Part 10 Labor Relations, Part 11 Vocational Rehabilitation and Adult Basic Education (8 AAC 98.010 - 8 AAC 99.200; vocational rehabilitation is not CTE as Perkins V section 3(5) defines it, and adult basic education is WIOA Title II, corpus 2) and Part 12 Recommendations for Debarment to the Department of Administration. Part 6 (8 AAC 82.100) and Part 7 (8 AAC 84 to 89) were searched as stated above.'
+- text: '4 AAC 12.396 (addition and removal of endorsements): one of five routes to add an endorsement is ''two years of teaching
+    in a career and technical education (CTE) area, six semester hours of coursework ... and successful completion of an industrial
+    competency examination''. General teacher certification with one CTE route, out except as a slice; the same ground as
+    ORS 327.180. 4 AAC 12.395 (teaching endorsements) prints no CTE term; 4 AAC 12.370 (limited certificate Type M) is not
+    about CTE. The owner may add 4 AAC 12.396.'
+- text: '4 AAC 06.077 (credit for Alaska Army National Guard training; prints ''career technical''), 4 AAC 33.110 (charter
+    school application), 4 AAC 52.145 (transition services in an IEP; ''vocational''), 4 AAC 43.020 (Alaska Performance Scholarship:
+    student aid, corpus 5), 8 AAC 84.900, 8 AAC 85.010, 85.095, 85.200 and 85.842 (unemployment insurance and priority of
+    service definitions that print ''vocational''), and the rest of 8 AAC 84 to 89 (workforce investment board and employment
+    security rules; 8 AAC 86 is seeded): general or WIOA material, out.'
+- text: 'Governor''s administrative orders: all 374 order pages reached from the Governor''s index (Nos. 1 to 364 with amended
+    and repeated pages) were fetched through the Fetcher and searched for the CTE term list. Only AO 84 and AO 96 are about
+    CTE; AO 96 is seeded. AO 84 (October 14, 1985) designates the Department of Labor for the occupational information system
+    under ''the Carl Perkins Act'' in nearly the same words as AO 96 (May 13, 1987), which restates it; neither says it replaces
+    the other, so AO 84 is left out as the earlier text of the same designation (open question). AOs 30, 41, 113, 122, 147,
+    171, 224 and 241 print ''vocational'' in passing (state manpower and job training councils, the Job Training Partnership
+    Act, vocational rehabilitation, sustainability guidelines); AO 358 names the Alaska Vocational Technical Center in a fiscal
+    restraint list; AO 226 and AO 278 (apprenticeship utilization) are apprenticeship, in no corpus; AO 261 (education data
+    sharing among DEED, DOLWD and ACPE) prints no CTE term.'

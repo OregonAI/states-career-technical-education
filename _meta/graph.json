@@ -1,9 +1,39 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 359,
+ "n_nodes": 503,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
+  {
+   "id": "ak-as-14-17-420",
+   "title": "AS 14.17.420: Funding for special needs, secondary school vocational and technical instruction, and intensive services",
+   "doc_type": "statute",
+   "path": "statutes/alaska/ak-as-14-17-420.md"
+  },
+  {
+   "id": "ak-as-14-20-025",
+   "title": "AS 14.20.025: Limited teacher certificates",
+   "doc_type": "statute",
+   "path": "statutes/alaska/ak-as-14-20-025.md"
+  },
+  {
+   "id": "ak-as-14-35",
+   "title": "Chapter 35. Vocational Education (AS 14.35.010 - 14.35.040)",
+   "doc_type": "statute",
+   "path": "statutes/alaska/ak-as-14-35.md"
+  },
+  {
+   "id": "ak-as-23-15-820",
+   "title": "Alaska technical and vocational education program: Sec. 23.15.820 Powers and duties of the Alaska Workforce Investment Board; 23.15.830 Alaska technical and vocational education program account; 23.15.835 Special employee unemployment contributions for program; 23.15.840 Grants for technical and vocational education; 23.15.850 Definitions",
+   "doc_type": "statute",
+   "path": "statutes/alaska/ak-as-23-15-820.md"
+  },
+  {
+   "id": "ak-as-37-10-200",
+   "title": "AS 37.10.200: Vocational education account",
+   "doc_type": "statute",
+   "path": "statutes/alaska/ak-as-37-10-200.md"
+  },
   {
    "id": "id-idc-33-1002g",
    "title": "33-1002G: Career technical center funding and eligibility",
@@ -647,6 +677,36 @@
    "path": "statutes/wisconsin/wi-stat-38-40.md"
   },
   {
+   "id": "ak-aac-4-12-372",
+   "title": "4 AAC 12.372: Limited career or technical education certificate (Type M)",
+   "doc_type": "rule",
+   "path": "rules/alaska/ak-aac-4-12-372.md"
+  },
+  {
+   "id": "ak-aac-4-12-385",
+   "title": "4 AAC 12.385: Career and technical education personnel qualifications",
+   "doc_type": "rule",
+   "path": "rules/alaska/ak-aac-4-12-385.md"
+  },
+  {
+   "id": "ak-aac-4-51",
+   "title": "Chapter 51. Vocational Education (4 AAC 51.200 - 4 AAC 51.390)",
+   "doc_type": "rule",
+   "path": "rules/alaska/ak-aac-4-51.md"
+  },
+  {
+   "id": "ak-aac-8-82-100",
+   "title": "8 AAC 82.100: Tuition rates and fees for training at Alaska Vocational Technical Center",
+   "doc_type": "rule",
+   "path": "rules/alaska/ak-aac-8-82-100.md"
+  },
+  {
+   "id": "ak-aac-8-86",
+   "title": "8 AAC chapter 86 (8 AAC 86.100 - 8 AAC 86.900)",
+   "doc_type": "rule",
+   "path": "rules/alaska/ak-aac-8-86.md"
+  },
+  {
    "id": "id-idapa-08-02-02-015-04",
    "title": "08.02.02.015.04 – Career Technical Certification Requirements (Rules Governing Uniformity)",
    "doc_type": "rule",
@@ -1211,6 +1271,12 @@
    "path": "rules/wisconsin/wi-tcs-9.md"
   },
   {
+   "id": "ak-ao-96",
+   "title": "Administrative Order No. 96",
+   "doc_type": "executive_order",
+   "path": "executive-orders/alaska/ak-ao-96.md"
+  },
+  {
    "id": "id-eo-2026-05",
    "title": "Executive Order No. 2026-05: Creation of the State Workforce PELL Coordinating Council",
    "doc_type": "executive_order",
@@ -1221,6 +1287,222 @@
    "title": "Executive Order 99-02: Workforce Development",
    "doc_type": "executive_order",
    "path": "executive-orders/washington/wa-eo-99-02.md"
+  },
+  {
+   "id": "al-accs-policy-105-01",
+   "title": "105.01: Technical/Community College Designation",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-policy-105-01.md"
+  },
+  {
+   "id": "al-accs-policy-710-01",
+   "title": "710.01: Live Work",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-policy-710-01.md"
+  },
+  {
+   "id": "al-accs-policy-711-01",
+   "title": "711.01: Program Advisory Committees",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-policy-711-01.md"
+  },
+  {
+   "id": "al-accs-policy-724-01",
+   "title": "724.01: Loaning Training Equipment",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-accs-policy-724-01.md"
+  },
+  {
+   "id": "al-cos-afnr-2020",
+   "title": "2020 Alabama Course of Study: CTE – Agriculture, Food, and Natural Resources",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-afnr-2020.md"
+  },
+  {
+   "id": "al-cos-arch-2023",
+   "title": "Architecture and Construction Course of Study",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-arch-2023.md"
+  },
+  {
+   "id": "al-cos-arts-2023",
+   "title": "2023 Alabama Course of Study: Arts, A-V Technology, and Communications",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-arts-2023.md"
+  },
+  {
+   "id": "al-cos-bma-2021",
+   "title": "2021 BMA Course of Study",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-bma-2021.md"
+  },
+  {
+   "id": "al-cos-cosmo-2022",
+   "title": "2022 Alabama Course of Study: Cosmetology",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-cosmo-2022.md"
+  },
+  {
+   "id": "al-cos-edu-2022",
+   "title": "2022 Education and Training Course of Study",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-edu-2022.md"
+  },
+  {
+   "id": "al-cos-fin-2023",
+   "title": "2023 Finance Course of Study",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-fin-2023.md"
+  },
+  {
+   "id": "al-cos-health-2023",
+   "title": "2023 Alabama Course of Study: Health Science",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-health-2023.md"
+  },
+  {
+   "id": "al-cos-hosp-2024",
+   "title": "2024 Hospitality and Tourism Course of Study",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-hosp-2024.md"
+  },
+  {
+   "id": "al-cos-human-2024",
+   "title": "2024 Alabama Course of Study: Human Services",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-human-2024.md"
+  },
+  {
+   "id": "al-cos-it-2022",
+   "title": "Alabama Course of Study: Information Technology",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-it-2022.md"
+  },
+  {
+   "id": "al-cos-law-2020",
+   "title": "2020 Alabama Course of Study: Career and Technical Education – Law, Public Safety, Corrections, and Security",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-law-2020.md"
+  },
+  {
+   "id": "al-cos-mfg-2021",
+   "title": "2021 Manufacturing Course of Study",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-mfg-2021.md"
+  },
+  {
+   "id": "al-cos-mkt-2021",
+   "title": "2021 Marketing Course of Study",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-mkt-2021.md"
+  },
+  {
+   "id": "al-cos-stem-2020",
+   "title": "2020 Alabama Course of Study: STEM: Science, Technology, Engineering, and Mathematics",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-stem-2020.md"
+  },
+  {
+   "id": "al-cos-tdl-2023",
+   "title": "Alabama Course of Study: Transportation, Distribution and Logistics",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-tdl-2023.md"
+  },
+  {
+   "id": "al-cos-wbl-2023",
+   "title": "2023 WBL Course of Study",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-cos-wbl-2023.md"
+  },
+  {
+   "id": "al-sboe-res-202201-bd8d",
+   "title": "Resolution for Adoption of Career and Technical Education State Course of Study",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-sboe-res-202201-bd8d.md"
+  },
+  {
+   "id": "al-sboe-res-202212-a017",
+   "title": "Resolution for Adoption Career and Technical Education State Course of Study 2022",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-sboe-res-202212-a017.md"
+  },
+  {
+   "id": "al-sboe-res-202307-19b3",
+   "title": "Resolution for Revision of 2022 CTE State Course Of Study Career Cluster Architecture Construction",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-sboe-res-202307-19b3.md"
+  },
+  {
+   "id": "al-sboe-res-202307-8c06",
+   "title": "Resolution for Revision of 2022 CTE State Course of Study Career Cluster Transportation Distribution Logistics",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-sboe-res-202307-8c06.md"
+  },
+  {
+   "id": "al-sboe-res-202311-4136",
+   "title": "Resolution for Revision of the 2022 CTE State Course of Study, Work Based Learning",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-sboe-res-202311-4136.md"
+  },
+  {
+   "id": "al-sboe-res-202311-8b6b",
+   "title": "Resolution for Revision of the 2022 CTE State Course of Study Cluster, Finance",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-sboe-res-202311-8b6b.md"
+  },
+  {
+   "id": "al-sboe-res-202312-918d",
+   "title": "Resolution for Adoption Career and Technical Education Course of Study",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-sboe-res-202312-918d.md"
+  },
+  {
+   "id": "al-sboe-res-202407-1e97",
+   "title": "Resolution for Revision of the 2023 CTE State Course of Study, Human Services",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-sboe-res-202407-1e97.md"
+  },
+  {
+   "id": "al-sboe-res-202407-ee81",
+   "title": "Resolution for Revision of the 2022 CTE State Course of Study, Hospitality and Tourism",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-sboe-res-202407-ee81.md"
+  },
+  {
+   "id": "al-sboe-res-202408-fe80",
+   "title": "Resolution for Revision of 2024 CTE State Course of Study (Career Cluster: Human Services)",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-sboe-res-202408-fe80.md"
+  },
+  {
+   "id": "al-sboe-res-202606-8559",
+   "title": "Resolution to Embed Career Preparation Standards and Financial Literacy Requirements into Business Software Applications I",
+   "doc_type": "policy",
+   "path": "policies/alabama/al-sboe-res-202606-8559.md"
+  },
+  {
+   "id": "ak-awib-resolution-10-03",
+   "title": "RESOLUTION IN SUPPORT OF THE ALASKA CAREER AND TECHNICAL EDUCATION (CTE) PLAN",
+   "doc_type": "policy",
+   "path": "policies/alaska/ak-awib-resolution-10-03.md"
+  },
+  {
+   "id": "ak-awib-resolution-18-05",
+   "title": "RESOLUTION IN SUPPORT OF THE 2018 ADDENDUM TO THE ALASKA CAREER AND TECHNICAL EDUCATION PLAN",
+   "doc_type": "policy",
+   "path": "policies/alaska/ak-awib-resolution-18-05.md"
+  },
+  {
+   "id": "ak-cte-plan-2010",
+   "title": "Alaska Career and Technical Education Plan: A Call to Action",
+   "doc_type": "policy",
+   "path": "policies/alaska/ak-cte-plan-2010.md"
+  },
+  {
+   "id": "ak-cte-plan-2018-addendum",
+   "title": "2018 Addendum to the Alaska Career and Technical Education (CTE) Plan",
+   "doc_type": "policy",
+   "path": "policies/alaska/ak-cte-plan-2018-addendum.md"
   },
   {
    "id": "id-sboe-policy-iii-g-4",
@@ -1377,6 +1659,96 @@
    "title": "Policy #601 – WTCS Commitment to Diversity",
    "doc_type": "policy",
    "path": "policies/wisconsin/wi-wtcs-policy-601.md"
+  },
+  {
+   "id": "al-perkins-plan-a",
+   "title": "a. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/alabama/al-perkins-plan-a.md"
+  },
+  {
+   "id": "al-perkins-plan-b",
+   "title": "b. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/alabama/al-perkins-plan-b.md"
+  },
+  {
+   "id": "al-perkins-plan-c",
+   "title": "c. Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/alabama/al-perkins-plan-c.md"
+  },
+  {
+   "id": "al-perkins-plan-d",
+   "title": "d. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/alabama/al-perkins-plan-d.md"
+  },
+  {
+   "id": "ak-perkins-plan-a",
+   "title": "A. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/alaska/ak-perkins-plan-a.md"
+  },
+  {
+   "id": "ak-perkins-plan-app-a",
+   "title": "Appendix A - Alaska Perkins V: CTE Program of Study: Guidance - CTEPS Form",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/alaska/ak-perkins-plan-app-a.md"
+  },
+  {
+   "id": "ak-perkins-plan-app-b",
+   "title": "Appendix B - Alaska Perkins V: Four-Year Plan and Local Application",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/alaska/ak-perkins-plan-app-b.md"
+  },
+  {
+   "id": "ak-perkins-plan-app-c",
+   "title": "Appendix C - Alaska Perkins V: Comprehensive Local Needs Assessment",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/alaska/ak-perkins-plan-app-c.md"
+  },
+  {
+   "id": "ak-perkins-plan-approval-letter",
+   "title": "US Department of Education Approval Letter",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/alaska/ak-perkins-plan-approval-letter.md"
+  },
+  {
+   "id": "ak-perkins-plan-b",
+   "title": "B. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/alaska/ak-perkins-plan-b.md"
+  },
+  {
+   "id": "ak-perkins-plan-c",
+   "title": "C. Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/alaska/ak-perkins-plan-c.md"
+  },
+  {
+   "id": "ak-perkins-plan-cover",
+   "title": "I. COVER PAGE",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/alaska/ak-perkins-plan-cover.md"
+  },
+  {
+   "id": "ak-perkins-plan-d",
+   "title": "D. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/alaska/ak-perkins-plan-d.md"
+  },
+  {
+   "id": "ak-perkins-plan-revisions",
+   "title": "Proposed Revisions to Alaska’s Perkins V State Plan for submission May 2024",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/alaska/ak-perkins-plan-revisions.md"
+  },
+  {
+   "id": "ak-perkins-plan-sdpl",
+   "title": "V. State-Determined Performance Levels",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/alaska/ak-perkins-plan-sdpl.md"
   },
   {
    "id": "id-perkins-plan-a",
@@ -1605,6 +1977,498 @@
    "title": "D. Accountability for Results",
    "doc_type": "perkins_plan",
    "path": "perkins-plans/wisconsin/wi-perkins-plan-d.md"
+  },
+  {
+   "id": "al-accs-procedure-706-01-cte-articulation",
+   "title": "706.01: Credit Awarded Through Non-Traditional Means (item 3, Nontraditional Credit: Career and Technical Education)",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-accs-procedure-706-01-cte-articulation.md"
+  },
+  {
+   "id": "al-accs-procedure-710-01",
+   "title": "Chancellor's Procedure for Policy 710.01 Live Work",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-accs-procedure-710-01.md"
+  },
+  {
+   "id": "al-accs-procedure-712-01-technical-award-requirements",
+   "title": "712.01: Degrees and Certificates (requirement charts of the technical awards)",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-accs-procedure-712-01-technical-award-requirements.md"
+  },
+  {
+   "id": "al-accs-procedure-712-01-technical-awards",
+   "title": "712.01: Degrees and Certificates (definitions of the technical awards)",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-accs-procedure-712-01-technical-awards.md"
+  },
+  {
+   "id": "al-advisory-committee-handbook-2013",
+   "title": "Handbook for Career and Technical Education/Workforce Development Advisory Councils and Advisory Committees",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-advisory-committee-handbook-2013.md"
+  },
+  {
+   "id": "al-career-readiness-indicator-list-2026-27",
+   "title": "2026-2027 Career Readiness Indicator List",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-career-readiness-indicator-list-2026-27.md"
+  },
+  {
+   "id": "al-equip-accounting",
+   "title": "Alabama CTE Equipment List: Finance: Accounting",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-accounting.md"
+  },
+  {
+   "id": "al-equip-additive-manufacturing",
+   "title": "Alabama CTE Equipment List: Manufacturing: Additive Manufacturing",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-additive-manufacturing.md"
+  },
+  {
+   "id": "al-equip-afnr-middle-school",
+   "title": "Alabama CTE Equipment List: Agriculture, Food, and Natural Resources: Middle School",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-afnr-middle-school.md"
+  },
+  {
+   "id": "al-equip-animal-science",
+   "title": "Alabama CTE Equipment List: Agriculture, Food, and Natural Resources: Animal Science",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-animal-science.md"
+  },
+  {
+   "id": "al-equip-automotive-technology",
+   "title": "Alabama CTE Equipment List: Transportation, Distribution and Logistics: Automotive Technology",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-automotive-technology.md"
+  },
+  {
+   "id": "al-equip-aviation-technology",
+   "title": "Alabama CTE Equipment List: Transportation, Distribution and Logistics: Aviation Technology",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-aviation-technology.md"
+  },
+  {
+   "id": "al-equip-business-administrative-services",
+   "title": "Alabama CTE Equipment List: Business Management and Administration: Business Administrative Services",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-business-administrative-services.md"
+  },
+  {
+   "id": "al-equip-business-information-technology",
+   "title": "Alabama CTE Equipment List: Business Management and Administration: Business Information Technology",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-business-information-technology.md"
+  },
+  {
+   "id": "al-equip-clothing-textiles-and-interior-design",
+   "title": "Alabama CTE Equipment List: Human Services: Clothing, Textiles, and Interior Design",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-clothing-textiles-and-interior-design.md"
+  },
+  {
+   "id": "al-equip-collision-repair",
+   "title": "Alabama CTE Equipment List: Transportation, Distribution and Logistics: Collision Repair",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-collision-repair.md"
+  },
+  {
+   "id": "al-equip-computer-science",
+   "title": "Alabama CTE Equipment List: Information Technology: Computer Science",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-computer-science.md"
+  },
+  {
+   "id": "al-equip-construction-technology",
+   "title": "Alabama CTE Equipment List: Architecture and Construction: Construction Technology",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-construction-technology.md"
+  },
+  {
+   "id": "al-equip-consumer-services",
+   "title": "Alabama CTE Equipment List: Human Services: Consumer Services",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-consumer-services.md"
+  },
+  {
+   "id": "al-equip-cosmetology",
+   "title": "Alabama CTE Equipment List: Human Services: Cosmetology and Barbering",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-cosmetology.md"
+  },
+  {
+   "id": "al-equip-cte-engineering",
+   "title": "Alabama CTE Equipment List: STEM: Engineering",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-cte-engineering.md"
+  },
+  {
+   "id": "al-equip-cybersecurity-and-infrastructure",
+   "title": "Alabama CTE Equipment List: Information Technology: Cybersecurity and Infrastructure",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-cybersecurity-and-infrastructure.md"
+  },
+  {
+   "id": "al-equip-diesel-technology",
+   "title": "Alabama CTE Equipment List: Transportation, Distribution and Logistics: Diesel Technology",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-diesel-technology.md"
+  },
+  {
+   "id": "al-equip-early-childhood-education",
+   "title": "Alabama CTE Equipment List: Education and Training: Early Childhood Education",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-early-childhood-education.md"
+  },
+  {
+   "id": "al-equip-educators-in-training",
+   "title": "Alabama CTE Equipment List: Education and Training: Educators in Training",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-educators-in-training.md"
+  },
+  {
+   "id": "al-equip-electrical",
+   "title": "Alabama CTE Equipment List: Architecture and Construction: Electrical",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-electrical.md"
+  },
+  {
+   "id": "al-equip-electronics",
+   "title": "Alabama CTE Equipment List: Manufacturing: Electronics",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-electronics.md"
+  },
+  {
+   "id": "al-equip-emergency-and-fire-management-services-24-25",
+   "title": "Alabama CTE Equipment List: Law, Public Safety, Corrections and Security: Emergency and Fire Services",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-emergency-and-fire-management-services-24-25.md"
+  },
+  {
+   "id": "al-equip-entertainment-and-media-audio-production",
+   "title": "Alabama CTE Equipment List: Arts, A/V Technology, and Communications: Entertainment and Media – Audio Production",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-entertainment-and-media-audio-production.md"
+  },
+  {
+   "id": "al-equip-entertainment-and-media-broadcast-and-film-production",
+   "title": "Alabama CTE Equipment List: Arts, A/V Technology, and Communications: Entertainment and Media – Broadcast Production & Film Production",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-entertainment-and-media-broadcast-and-film-production.md"
+  },
+  {
+   "id": "al-equip-entertainment-and-media-drones",
+   "title": "Alabama CTE Equipment List: Arts, A/V Technology, and Communications: Entertainment and Media – Drone",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-entertainment-and-media-drones.md"
+  },
+  {
+   "id": "al-equip-entertainment-and-media-technical-theatre",
+   "title": "Alabama CTE Equipment List: Arts, A/V Technology, and Communications: Entertainment and Media – Technical Théâtre",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-entertainment-and-media-technical-theatre.md"
+  },
+  {
+   "id": "al-equip-environment-and-natural-resources",
+   "title": "Alabama CTE Equipment List: Agriculture, Food, and Natural Resources: Environmental and Natural Resources",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-environment-and-natural-resources.md"
+  },
+  {
+   "id": "al-equip-family-and-consumer-sciences-middle-school",
+   "title": "Alabama CTE Equipment List: Human Services: Middle School",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-family-and-consumer-sciences-middle-school.md"
+  },
+  {
+   "id": "al-equip-family-studies-and-community-services",
+   "title": "Alabama CTE Equipment List: Human Services: Family Studies and Community Services",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-family-studies-and-community-services.md"
+  },
+  {
+   "id": "al-equip-financial-management",
+   "title": "Alabama CTE Equipment List: Finance: Financial Management",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-financial-management.md"
+  },
+  {
+   "id": "al-equip-flight-technology",
+   "title": "Alabama CTE Equipment List: Transportation, Distribution and Logistics: Flight Technology",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-flight-technology.md"
+  },
+  {
+   "id": "al-equip-food-and-beverage-services",
+   "title": "Alabama CTE Equipment List: Hospitality and Tourism: Food and Beverage Services",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-food-and-beverage-services.md"
+  },
+  {
+   "id": "al-equip-general-agriculture",
+   "title": "Alabama CTE Equipment List: Agriculture, Food, and Natural Resources: General Agriculture",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-general-agriculture.md"
+  },
+  {
+   "id": "al-equip-health-science-middle-school",
+   "title": "Alabama CTE Equipment List: Health Science: Health Science Middle School",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-health-science-middle-school.md"
+  },
+  {
+   "id": "al-equip-health-science",
+   "title": "Alabama CTE Equipment List: Health Science: Health Science",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-health-science.md"
+  },
+  {
+   "id": "al-equip-heating-ventilation-and-air-conditioning",
+   "title": "Alabama CTE Equipment List: Architecture and Construction: Heating, Ventilation, and Air Conditioning",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-heating-ventilation-and-air-conditioning.md"
+  },
+  {
+   "id": "al-equip-human-services",
+   "title": "Human Services Cluster Program Equipment List",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-human-services.md"
+  },
+  {
+   "id": "al-equip-industrial-agriculture",
+   "title": "Alabama CTE Equipment List: Agriculture, Food, and Natural Resources: Industrial Agriculture",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-industrial-agriculture.md"
+  },
+  {
+   "id": "al-equip-industrial-maintenance-electrical-and-instrumentation",
+   "title": "Alabama CTE Equipment List: Manufacturing: Industrial Maintenance Electrical and Instrumentation",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-industrial-maintenance-electrical-and-instrumentation.md"
+  },
+  {
+   "id": "al-equip-industrial-maintenance-mechanical",
+   "title": "Alabama CTE Equipment List: Manufacturing: Industrial Maintenance Mechanical",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-industrial-maintenance-mechanical.md"
+  },
+  {
+   "id": "al-equip-information-technology-support-and-service",
+   "title": "Alabama CTE Equipment List: Information Technology: Information Technology and Support Services",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-information-technology-support-and-service.md"
+  },
+  {
+   "id": "al-equip-insurance",
+   "title": "Alabama CTE Equipment List: Finance: Insurance",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-insurance.md"
+  },
+  {
+   "id": "al-equip-jrotc",
+   "title": "Alabama CTE Equipment List: Government and Public Administration: JROTC",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-jrotc.md"
+  },
+  {
+   "id": "al-equip-law-enforcement-and-corrections-24-25",
+   "title": "Alabama CTE Equipment List: Law, Public Safety, Corrections and Security: Law Enforcement Services and Correctional Services",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-law-enforcement-and-corrections-24-25.md"
+  },
+  {
+   "id": "al-equip-legal-services-24-25",
+   "title": "Alabama CTE Equipment List: Law, Public Safety, Corrections and Security: Legal Services",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-legal-services-24-25.md"
+  },
+  {
+   "id": "al-equip-lodging",
+   "title": "Alabama CTE Equipment List: Hospitality and Tourism: Lodging",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-lodging.md"
+  },
+  {
+   "id": "al-equip-logistics",
+   "title": "Alabama CTE Equipment List: Transportation, Distribution and Logistics: Logistics",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-logistics.md"
+  },
+  {
+   "id": "al-equip-management",
+   "title": "Alabama CTE Equipment List: Business Management and Administration: Management",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-management.md"
+  },
+  {
+   "id": "al-equip-marketing",
+   "title": "Alabama CTE Equipment List: Marketing: Marketing",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-marketing.md"
+  },
+  {
+   "id": "al-equip-masonry",
+   "title": "Alabama CTE Equipment List: Architecture and Construction: Masonry",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-masonry.md"
+  },
+  {
+   "id": "al-equip-modern-manufacturing-center-of-excellence",
+   "title": "Alabama CTE Equipment List: Manufacturing: Modern Manufacturing Center of Excellence",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-modern-manufacturing-center-of-excellence.md"
+  },
+  {
+   "id": "al-equip-modern-manufacturing",
+   "title": "Alabama CTE Equipment List: Manufacturing: Modern Manufacturing",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-modern-manufacturing.md"
+  },
+  {
+   "id": "al-equip-nutrition-and-wellness",
+   "title": "Alabama CTE Equipment List: Human Services: Nutrition and Wellness",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-nutrition-and-wellness.md"
+  },
+  {
+   "id": "al-equip-plant-science",
+   "title": "Alabama CTE Equipment List: Agriculture, Food, and Natural Resources: Plant Science",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-plant-science.md"
+  },
+  {
+   "id": "al-equip-plumbing",
+   "title": "Alabama CTE Equipment List: Architecture and Construction: Plumbing",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-plumbing.md"
+  },
+  {
+   "id": "al-equip-precision-machining",
+   "title": "Alabama CTE Equipment List: Manufacturing: Precision Machining",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-precision-machining.md"
+  },
+  {
+   "id": "al-equip-printing-technologies-printing",
+   "title": "Alabama CTE Equipment List: Arts, A/V Technology, and Communications: Printing Technologies – Printing",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-printing-technologies-printing.md"
+  },
+  {
+   "id": "al-equip-printing-technologies-screen-printing",
+   "title": "Alabama CTE Equipment List: Arts, A/V Technology, and Communications: Printing Technologies – Screen Printing",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-printing-technologies-screen-printing.md"
+  },
+  {
+   "id": "al-equip-professional-sales",
+   "title": "Alabama CTE Equipment List: Marketing: Professional Sales",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-professional-sales.md"
+  },
+  {
+   "id": "al-equip-real-estate-sales",
+   "title": "Alabama CTE Equipment List: Marketing: Real Estate Sales",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-real-estate-sales.md"
+  },
+  {
+   "id": "al-equip-robotics-and-automated-manufacturing",
+   "title": "Alabama CTE Equipment List: Manufacturing: Robotics and Automated Manufacturing",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-robotics-and-automated-manufacturing.md"
+  },
+  {
+   "id": "al-equip-sports-recreation-and-attractions",
+   "title": "Alabama CTE Equipment List: Hospitality and Tourism: Sports, Recreation and Attractions",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-sports-recreation-and-attractions.md"
+  },
+  {
+   "id": "al-equip-stem-technologies",
+   "title": "Alabama CTE Equipment List: STEM: STEM Technologies",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-stem-technologies.md"
+  },
+  {
+   "id": "al-equip-technical-design",
+   "title": "Alabama CTE Equipment List: Architecture and Construction: Technical Design",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-technical-design.md"
+  },
+  {
+   "id": "al-equip-travel-and-tourism",
+   "title": "Alabama CTE Equipment List: Hospitality and Tourism: Travel and Tourism",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-travel-and-tourism.md"
+  },
+  {
+   "id": "al-equip-utility-line-worker",
+   "title": "Alabama CTE Equipment List: Architecture and Construction: Utility Line Worker",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-utility-line-worker.md"
+  },
+  {
+   "id": "al-equip-visual-arts-advertising-and-graphic-design",
+   "title": "Alabama CTE Equipment List: Arts, A/V Technology, and Communications: Visual Arts – Advertising & Graphic Design",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-visual-arts-advertising-and-graphic-design.md"
+  },
+  {
+   "id": "al-equip-visual-arts-animation",
+   "title": "Alabama CTE Equipment List: Arts, A/V Technology, and Communications: Visual Arts – Animation",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-visual-arts-animation.md"
+  },
+  {
+   "id": "al-equip-visual-arts-photography",
+   "title": "Alabama CTE Equipment List: Arts, A/V Technology, and Communications: Visual Arts – Photography",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-visual-arts-photography.md"
+  },
+  {
+   "id": "al-equip-welding",
+   "title": "Alabama CTE Equipment List: Architecture and Construction: Welding",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-welding.md"
+  },
+  {
+   "id": "al-equip-work-based-learning-wbl-equipment-list",
+   "title": "Alabama CTE Equipment List: N/A: Work-Based Learning (WBL)",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-equip-work-based-learning-wbl-equipment-list.md"
+  },
+  {
+   "id": "al-perkins-operational-handbook",
+   "title": "Career and Technical Education Perkins V Operational Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-perkins-operational-handbook.md"
+  },
+  {
+   "id": "al-tape-process-faqs-2025-26",
+   "title": "2025-26 TAPE Process and FAQs",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-tape-process-faqs-2025-26.md"
+  },
+  {
+   "id": "al-wbl-manual-2014",
+   "title": "Alabama Work-Based Learning Manual",
+   "doc_type": "procedure",
+   "path": "procedures/alabama/al-wbl-manual-2014.md"
+  },
+  {
+   "id": "ak-deed-four-year-plan-guidance",
+   "title": "Alaska Perkins V: Four-Year Plan and Local Application Guidance",
+   "doc_type": "procedure",
+   "path": "procedures/alaska/ak-deed-four-year-plan-guidance.md"
+  },
+  {
+   "id": "ak-deed-tsa-list",
+   "title": "Complete TSAs List",
+   "doc_type": "procedure",
+   "path": "procedures/alaska/ak-deed-tsa-list.md"
   },
   {
    "id": "id-idcte-approved-industry-certifications",
