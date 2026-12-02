@@ -147,6 +147,7 @@ sources:
     Guide prompts and the state''s answer apart; the answer is the state''s text and the prompts are left out (spec, Perkins
     plans 2).'
 - id: al-perkins-plan-portal
+  sha256: "cd3ef96dace1e3f739607b5eca3c172f30030193c959178366fce2b146594a86"
   url: https://perkins.ed.gov/
   format: html
   citation: Alabama Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the Perkins
@@ -1134,6 +1135,7 @@ sources:
   currency_note: Prints 'Effective 8.1.26 / Revised 7.24.26'. Listed on ALSDE's CTE Resources page as '2026-2027 Career Readiness
     Indicator List', fetched through the Fetcher on 2026-11-20. The list is replaced each year on August 1.
 - id: al-admin-code-290-6-1
+  sha256: "0f85f6e8c7889a56203d3660132a58d2036dacb70c595b1b1e1ee9a8461c9439"
   url: https://admincode.legislature.state.al.us/administrative-code/290-6-1
   format: html
   citation: Ala. Admin. Code ch. 290-6-1
@@ -1169,6 +1171,7 @@ sources:
     Manual (Advisory Committee Handbook, Business and Industry Certification guidelines, Equipment Lists, Work-based Learning
     Manual and others) the binding procedure. Citation and title from the ALSDE-hosted PDF.'
 - id: al-code-title-16-chapter-37
+  sha256: "2490436ad8f83c89cb1db37e6c210d0483195b627d83648ec34e2ae2676146fa"
   url: https://alison.legislature.state.al.us/code-of-alabama?section=16-37-1
   format: html
   citation: Code of Ala. 1975, sections 16-37-1 through 16-37-8 (as cited by Ala. Admin. Code ch. 290-6-1)
@@ -2620,6 +2623,7 @@ sources:
   currency_note: Listed on ALSDE's CTE page under 'Equipment Lists', fetched through the Fetcher on 2026-11-20, which gives
     no status beyond the title; the file prints 'Revised 5/23/2024'.
 - id: al-tape-review-tool-2025-26
+  sha256: "45199ddc68b0692414e08af2725836a9b3886a9780dce35fce4cf9dd4b5a3d15"
   url: https://www.alabamaachieves.org/wp-content/uploads/2025/05/CTE_20250527_2025-2026-TAPE-Review-Tool_V1.0.pdf
   format: pdf
   citation: ALSDE CTE, 2025-2026 LEA TAPE Tool - Secondary (revised May 19, 2025)
@@ -2638,6 +2642,7 @@ sources:
   why_relevant: The quality program indicators (Level 1, Level 2 and EPIC descriptors) against which a secondary CTE program
     is reviewed.
 - id: al-form-14-1-2025-26
+  sha256: "4ddbe763b6f68710ba593c2ea3839d74b0bbecd937fc8f7d66d91e5706b76cff"
   url: https://www.alabamaachieves.org/wp-content/uploads/2025/05/CTE_20250522_2025-2026-Continued-Compliance-Form-14-1_V1.0.pdf
   format: pdf
   citation: ALSDE CTE, 2025-2026 Continued Compliance Form 14-1
@@ -2655,6 +2660,7 @@ sources:
     Out).
   why_relevant: The annual continued-compliance check on each approved secondary CTE program.
 - id: al-cte-implementation-plan-form
+  sha256: "36302f807fb64f6f3fa46a22918451307ada597ec8cce71e3aa996b3dfb594fd"
   url: https://www.alabamaachieves.org/wp-content/uploads/2025/05/CTE_20250527_Career-Technical-Education-Implementation-Plan-fill-in_V1.0.pdf
   format: pdf
   citation: ALSDE CTE, Career/Technical Implementation Plan (CTIP), Fill In and Checkbox versions
@@ -2835,6 +2841,7 @@ sources:
     text or a form is not known, so it is held as a stub.
   why_relevant: The guide that 706.01 item 3 refers colleges to for the articulation agreement's procedures.
 - id: al-cte-certificate-rules
+  sha256: "118d977a1e8503c630ab37f1d3e77d3f0a5dfd448ab5e6d36ab522215a443379"
   url: https://www.alabamaachieves.org/teacher-center/teacher-certification/
   format: html
   citation: Rules for Career and Technical Certificates (citation not printed on the pages read)
@@ -2855,6 +2862,7 @@ sources:
   why_relevant: 'The State Board''s rule behind CTE teacher certification: the licensure and qualifications of CTE teachers
     (tag educators); the Career and Technical Teacher Certification Program (CTE TCP) is run by ALSDE''s CTE Section.'
 - id: al-cte-certificate-application-forms
+  sha256: "55ad7671d19b0c359f093efc486e735b22d176205ab0f222d64b567ed7a392b6"
   url: https://www.alabamaachieves.org/2025/09/ctc-de-technical-education/
   format: html
   citation: ALSDE, Career and Technical Certificate application forms
@@ -2872,6 +2880,7 @@ sources:
     2026-11-20.
   why_relevant: The forms an employing superintendent or applicant files for a CTE certificate.
 - id: al-watch-alsde-cte-certificates
+  sha256: "8e03d5013fb640b265caa80efbf5da8a08da38fc9e12a01e01590c728724f111"
   url: https://www.alabamaachieves.org/teacher-center/teacher-certification/career-technical-certificates/
   format: html
   citation: ALSDE Career and Technical Certificates page
@@ -2887,6 +2896,7 @@ sources:
     Teaching Field, Health Science, Technical Education, Temporary, JROTC, Work Based Learning). A new approach or rule citation
     here is a seed-list change.
 - id: al-watch-alsde-cte
+  sha256: "ea6165189a1cb049a8681fe7bb8bc615fe1bc0ee000ecac2d2fa2e92bdda5b0c"
   url: https://www.alabamaachieves.org/cte/
   format: html
   citation: ALSDE Career and Technical Education page
@@ -2901,6 +2911,7 @@ sources:
   why_relevant: The CTE home page of the Department that administers the Perkins V basic grant (the Operational Handbook says ALSDE does); the pages below hang off it. A new document
     type or link here raises a seed-list review.
 - id: al-watch-alsde-cte-resources
+  sha256: "fc7bf1aba67b3c2bb140ed862c211b0f6c5065c922e66967fbd8cc511e31c3c6"
   url: https://www.alabamaachieves.org/cte/cte-resources/
   format: html
   citation: ALSDE CTE Resources page
@@ -2915,6 +2926,7 @@ sources:
   why_relevant: Index of the Advisory Committee Handbook, CLNA materials, Perkins Operational Handbook, Career Readiness Indicator
     List and other CTE resources.
 - id: al-watch-alsde-cte-directors
+  sha256: "405c8b751ec9d38358b14d79743d8ffa51f66f108666d3a6bf5d7734c0f5bc3f"
   url: https://www.alabamaachieves.org/cte/cte-directors/
   format: html
   citation: ALSDE CTE Directors page
@@ -2929,6 +2941,7 @@ sources:
   why_relevant: Index of the TAPE documents, forms, Perkins fiscal guidance, equipment lists, the CTE chapter of the Administrative
     Code and other director resources.
 - id: al-watch-alsde-cte-course-of-study
+  sha256: "b8c162393b7206a84fb4dffa5e756941a9ae903dcecfe8acdd3c05ba0b0497ba"
   url: https://www.alabamaachieves.org/cte/cte-course-of-study/
   format: html
   citation: ALSDE CTE Course of Study page
@@ -2942,6 +2955,7 @@ sources:
   watch_only: true
   why_relevant: Index of the 18 Courses of Study (the Program Guides and the Equipment Lists are on the CTE page).
 - id: al-watch-alsde-cte-student-orgs
+  sha256: "0dc5d7740b6b7c18d95b381506c5d86927dea1438134289bb1fbf8b4a8f41f43"
   url: https://www.alabamaachieves.org/cte/stu-org/
   format: html
   citation: ALSDE CTE Student Organizations page
@@ -2955,6 +2969,7 @@ sources:
   watch_only: true
   why_relevant: Index of links to the eleven career and technical student organizations (no instrument is hosted on it).
 - id: al-watch-sboe-adopted-resolutions
+  sha256: "41c2758f970276f3855723c96ec1bcef8ab55c072996100f5553edebfa6918f4"
   url: https://www.alabamaachieves.org/state-board-of-education/adopted-resolutions/
   format: html
   citation: ALSDE State Board of Education Adopted Resolutions
@@ -2969,6 +2984,7 @@ sources:
   why_relevant: Where State Board CTE actions (Course of Study adoptions and revisions, CTE cluster actions) appear. A new
     CTE resolution is a seed-list change.
 - id: al-watch-sboe-archived-resolutions
+  sha256: "c87b058da16c7f52c0e0bf22a8d7603ea7d17e31f31cfdb842709085bbb7ec1a"
   url: https://www.alabamaachieves.org/state-board-of-education/archived-adopted-resolutions/
   format: html
   citation: ALSDE State Board of Education Archived Adopted Resolutions
@@ -2982,6 +2998,7 @@ sources:
   watch_only: true
   why_relevant: Older State Board resolutions, including the 2022 CTE Course of Study adoptions.
 - id: al-watch-accs-cte-equipment-grant
+  sha256: "cf02b25a9cd6bf6be30cc6e4c8287165c8d0eba74c1574f7638c67f5233b21aa"
   url: https://www.accs.edu/workforcegrants/career-technical-education-equipment-grant-guidelines/
   format: html
   citation: ACCS Career Technical Education Equipment Grant Guidelines
@@ -2997,6 +3014,7 @@ sources:
     colleges'' CTE programs: eligibility, allowable expenses, allocation criteria and review. A web page that prints no fiscal
     year, date or approving body; watched until the owner decides whether to mirror it (it needs an ACCS page reader).'
 - id: al-watch-accs-policies
+  sha256: "daff448ad1df098f6023efc3cd5a45410cff22866e3d7b5d357cb63c1d476688"
   url: https://www.accs.edu/about-accs/board-of-trustees/policies-and-procedures/
   format: html
   citation: ACCS Board Policies and Chancellor's Procedures
@@ -3011,6 +3029,7 @@ sources:
   why_relevant: The library of the System's Board policies and Chancellor's procedures (series 100 to 900). The monthly run
     watches it for new or changed policies.
 - id: al-watch-accs-plans-of-instruction
+  sha256: "185385387c89ec4ce811c1e66368a36a7ab134e15ec219ba4ce4afd255a0157a"
   url: https://www.accs.edu/plans-of-instruction/
   format: html
   citation: ACCS CTE Plans of Instruction
@@ -3024,6 +3043,7 @@ sources:
   watch_only: true
   why_relevant: Index of 94 program folders of per-course Plans of Instruction for the System's technical programs.
 - id: al-watch-governor-executive-orders
+  sha256: "ef629c356b3810840d0f52a03a7e1358f864c54abe46d74f0514dea4541c910c"
   url: https://governor.alabama.gov/newsroom/category/executive-orders/
   format: html
   citation: Governor of Alabama executive orders

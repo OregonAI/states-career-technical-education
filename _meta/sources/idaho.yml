@@ -734,6 +734,7 @@ sources:
     and says ''WRI is currently being revised for 26/27'', so its Workforce Readiness Incentive column may be behind the
     Division''s current practice.'
 - id: id-idcte-secondary-occupational-specialist-application
+  sha256: "c13766d3e615b7a11ef3d96304db0396a2dc0eb863f29bce281d4b10d1d1bff3"
   url: https://cte.idaho.gov/wp-content/uploads/2026/07/es-ec-in-sec-occupational-specialist-application.pdf
   format: pdf
   citation: Secondary Occupational Specialist Application Packet
@@ -752,6 +753,7 @@ sources:
   why_relevant: The Division's application for the secondary occupational specialist certificate, linked on its 'Become a
     CTE Teacher' page as 'Secondary Occupational Specialist Application'.
 - id: id-idcte-postsecondary-occupational-specialist-application
+  sha256: "7b469d3115d51d69b6813ddef950cdc90697ee53d47a4e52004512f703e5a44f"
   url: https://cte.idaho.gov/wp-content/uploads/2026/07/es-ec-in-ps-occupational-specialist-application.pdf
   format: pdf
   citation: Postsecondary Occupational Specialist Application
@@ -769,6 +771,7 @@ sources:
     a CTE Teacher'' page links it as ''Postsecondary Occupational Specialist Application''.'
   why_relevant: The Division's application for the postsecondary occupational specialist certificate.
 - id: id-idcte-secondary-degree-based-application
+  sha256: "775e193a4ea30784c3d56c6ca2b1ff7aea25b89386bde109e670a15725a8e3af"
   url: https://cte.idaho.gov/wp-content/uploads/2026/07/es-ec-in-sec-degree-based-application.pdf
   format: pdf
   citation: Secondary Degree-Based Application
@@ -786,6 +789,7 @@ sources:
     Teacher'' page links it as ''Secondary Degree-Based Application''.'
   why_relevant: The Division's application for the degree-based career technical certificate.
 - id: id-idcte-secondary-program-request-application
+  sha256: "cdb4dbeddd19e3c55c1f7f45f9d3d1e42baac6b4f7554b5cbf662641cc8e2868"
   url: https://form.jotform.com/262365541396160
   format: html
   citation: 2027-2028 Secondary Program Request Application
@@ -805,6 +809,7 @@ sources:
   why_relevant: The application a local education agency files to establish a new secondary CTE program, change a program
     type or reactivate an inactive program (due February 15 per Board Policy VII.B).
 - id: id-idcte-middle-school-program-request-application
+  sha256: "65b771c43639abc5f0e78d8b33764d64c399ceecb5b15a48697726a912452bdd"
   url: https://form.jotform.com/262364639755166
   format: html
   citation: 2027-2028 Middle School Program Request Application
@@ -822,6 +827,7 @@ sources:
     Application''; the form''s page title is ''2027-2028 Program Request Application: Middle School (Grades 7-8)''.'
   why_relevant: The application for a middle school CTE program.
 - id: id-idcte-potential-pathway-application
+  sha256: "ca3c8f575d63f198783ee97d981604bf509a3cd7a89b03b048025e536b721333"
   url: https://form.jotform.com/262365968682171
   format: html
   citation: Potential IDCTE Pathway Application
@@ -904,6 +910,7 @@ sources:
     this URL is read as the one for this application by that order.'
   why_relevant: 'The application for a postsecondary Perkins V nontraditional-field project.'
 - id: id-idcte-perkins-reimbursement-form
+  sha256: "6ad4d974860580afdfa8f7d595eb8b5f0d9f926bd91d3595d47b1f11da0447da"
   url: https://form.jotform.com/262375586876173
   format: html
   citation: 'Perkins Reimbursement'
@@ -923,6 +930,7 @@ sources:
   why_relevant: 'The request a Perkins V subrecipient files for reimbursement of allowable costs (handbook, expenditure and
     reimbursement procedures).'
 - id: watch-cte-perkins-v
+  sha256: "98224169dacc39e534955d8ba0b48dc2621247b4c8fd589ea1c56b35b88c80de"
   url: https://cte.idaho.gov/find-funding/perkins-v/
   format: html
   citation: Perkins V (Idaho Division of Career Technical Education)
@@ -951,6 +959,7 @@ sources:
   why_relevant: The combined plan whose Perkins section is held as id-perkins-plan-a to -d. Its 'Combined Plan Partner Program(s)'
     list names the Perkins CTE programs. Watched for a new plan cycle or a changed block.
 - id: watch-wdc-wioa-state-plan
+  sha256: "0186b83d3847ff99b2b573d8b5c0e6745c49af92f09641bf5bb0dac3f0896860"
   url: https://wdc.idaho.gov/workforce-innovation-opportunity-act/
   format: html
   citation: WIOA State Plan (Idaho Workforce Development Council)
@@ -964,6 +973,7 @@ sources:
   watch_only: true
   why_relevant: The Council's page that links the Perkins V section of the 2026 plan and the full 2026 WIOA plan as PDFs.
 - id: watch-idaho-code-title-33
+  sha256: "ca3d85d6a624a87584338f9eba637ad7b02090e642e381342304619c67588cb9"
   url: https://legislature.idaho.gov/statutesrules/idstat/Title33/
   format: html
   citation: Idaho Code Title 33 (Education)
@@ -978,6 +988,7 @@ sources:
   why_relevant: Index of Title 33. The chapters read for the seed list are 1 to 18, 20, 21, 24, 28, 30, 31, 34 to 37, 40,
     42 to 44, 46 to 48, 51, 52, 55, 56, 58, 61, 64, 65 and 70 and chapter 22; new CTE sections would appear here.
 - id: watch-idaho-code-33-22
+  sha256: "44016ad2d886a339ada0c3ddec9c824715a9684de90549ded3ce23495bac9b77"
   url: https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH22/
   format: html
   citation: Idaho Code Title 33, Chapter 22 (section list)
@@ -991,6 +1002,7 @@ sources:
   watch_only: true
   why_relevant: The section list of the CTE chapter, held whole as id-idc-33-22; a new or repealed section shows here.
 - id: watch-sboe-idapa
+  sha256: "c789a148184aee3e3e365608cc446e479a663bc0b5e7fe63be49c183015d259a"
   url: https://boardofed.idaho.gov/board-of-education/policies-rules/idaho-education-rules-idapa/
   format: html
   citation: Idaho Education Rules (IDAPA)
@@ -1006,6 +1018,7 @@ sources:
     rule texts. It lists 55.01.03 and 55.01.04, the only IDAPA 55 chapters it names. The Division of Financial Management's
     rule search page (adminrules.idaho.gov/current-rules) draws its list by script, so it cannot be watched.
 - id: watch-sboe-policies-section-vii
+  sha256: "08f804c7f2cf31a947b6482dce069c170d5ece4654f908f446db7fffca223c3c"
   url: https://boardofed.idaho.gov/board-of-education/policies-rules/board-policies/section-vii-division-of-career-technical-education/
   format: html
   citation: Board Policies, Section VII - Division of Career Technical Education
@@ -1019,6 +1032,7 @@ sources:
   watch_only: true
   why_relevant: The index of the Board's CTE policies (VII.A to VII.D); a new VII policy shows here.
 - id: watch-sboe-policies-section-iii
+  sha256: "faca98e7cf65e968559fc80c0d6d944ff2561de657240b882876d8b9bec3d1a1"
   url: https://boardofed.idaho.gov/board-of-education/policies-rules/board-policies/section-iii-postsecondary-affairs/
   format: html
   citation: Board Policies, Section III - Postsecondary Affairs
@@ -1033,6 +1047,7 @@ sources:
   why_relevant: The index of the Board's postsecondary policies; III.G, III.E and III.Z are the ones that touch CTE. Also
     where the Board posts redlines of policies under review.
 - id: watch-sboe-board-policies
+  sha256: "16fd6e47d5161e5c57856150da311b842b6664aaf826a093493bd809cafbcd59"
   url: https://boardofed.idaho.gov/board-of-education/policies-rules/board-policies/
   format: html
   citation: Board Policies (Idaho State Board of Education)
@@ -1046,6 +1061,7 @@ sources:
   watch_only: true
   why_relevant: The Board's policy library with its list of redlines under review (VII.C, III.G and others in October 2026).
 - id: watch-sboe-postsecondary-programs
+  sha256: "349a1f1f1325c604a901ef36fa66706f25bdccf24bb9646750160e51e7dc595c"
   url: https://boardofed.idaho.gov/office-of-state-board/public-institution-resources/postsecondary-programs/
   format: html
   citation: Postsecondary Programs (Office of the State Board of Education)
@@ -1060,6 +1076,7 @@ sources:
   why_relevant: 'The postsecondary program approval page: the flowchart, the proposal and budget forms, the Letter of Notification
     guidelines and the three-year plans, shared by academic and career technical programs.'
 - id: watch-id-gov-executive-orders
+  sha256: "e7bdb2666ac847ff0ec05df9f23d8d5a0cd988a0100861c7ef9ce908af1fdd58"
   url: https://gov.idaho.gov/executive-orders/
   format: html
   citation: Executive Orders (Governor of Idaho)
@@ -1075,6 +1092,7 @@ sources:
     with workforce, education or training in their titles were 2026-05 (seeded), 2024-02 and 2019-08 (workforce council, left
     out) and 2024-11 (phone-free learning, left out).
 - id: watch-cte-find-funding
+  sha256: "5339f27cb31063b8829eb1a04c89db5493a4c87fc8fec496751c090d1a807fef"
   url: https://cte.idaho.gov/find-funding/
   format: html
   citation: Find Funding (Idaho Division of Career Technical Education)
@@ -1089,6 +1107,7 @@ sources:
   why_relevant: 'Index of the Division''s funding programs: Idaho Quality Program Standards, Perkins V, Program Added-Cost
     Funds, the Program Quality Initiative and the Workforce Readiness Incentive.'
 - id: watch-id-cte-programs
+  sha256: "fee700066bfbdcaed9e4dbbe6d6c8c77eb26a7657c366de250cb801c2590b9ff"
   url: https://cte.idaho.gov/programs/
   format: html
   citation: Explore Programs (Idaho Division of Career Technical Education)
@@ -1103,6 +1122,7 @@ sources:
   why_relevant: Index of the Division's program areas and program-approval pages (program requests, technical advisory committees,
     pathway standards, assignment manual).
 - id: watch-cte-curricular-materials
+  sha256: "35cf9706a6adf7926a2706636d97a2f0bd896ab65ce551164971f91c9c5a4ca2"
   url: https://cte.idaho.gov/programs/curricular-materials-review-adoption/
   format: html
   citation: Curricular Materials Review and Adoption (Idaho Division of Career Technical Education)
@@ -1117,6 +1137,7 @@ sources:
   why_relevant: The page that links the current program standards for the pathways under review (fy26 standards files) and
     the State Department of Education's CTE adoption guide.
 - id: watch-cte-teach-cte
+  sha256: "60d39a71f4c159e23e26c04e0de5acf6aa12e78f6dbb61139778ef4a09454e3d"
   url: https://cte.idaho.gov/teach-cte/
   format: html
   citation: Teach CTE (Idaho Division of Career Technical Education)

@@ -1,0 +1,5359 @@
+{
+  "group_filter": null,
+  "groups": {
+    "alabama": {
+      "archive_unreadable": 0,
+      "changed": 3,
+      "checked": 144,
+      "fetch_failed": 12,
+      "no_baseline": 20,
+      "unchanged": 109,
+      "unreadable_json": 0,
+      "watch_path_missing": 0
+    },
+    "alaska": {
+      "archive_unreadable": 0,
+      "changed": 2,
+      "checked": 52,
+      "fetch_failed": 0,
+      "no_baseline": 24,
+      "unchanged": 26,
+      "unreadable_json": 0,
+      "watch_path_missing": 0
+    },
+    "idaho": {
+      "archive_unreadable": 0,
+      "changed": 8,
+      "checked": 56,
+      "fetch_failed": 8,
+      "no_baseline": 21,
+      "unchanged": 19,
+      "unreadable_json": 0,
+      "watch_path_missing": 0
+    },
+    "indiana": {
+      "archive_unreadable": 0,
+      "changed": 0,
+      "checked": 73,
+      "fetch_failed": 0,
+      "no_baseline": 23,
+      "unchanged": 50,
+      "unreadable_json": 0,
+      "watch_path_missing": 0
+    },
+    "minnesota": {
+      "archive_unreadable": 0,
+      "changed": 1,
+      "checked": 100,
+      "fetch_failed": 5,
+      "no_baseline": 26,
+      "unchanged": 68,
+      "unreadable_json": 0,
+      "watch_path_missing": 0
+    },
+    "oregon": {
+      "archive_unreadable": 0,
+      "changed": 0,
+      "checked": 113,
+      "fetch_failed": 0,
+      "no_baseline": 30,
+      "unchanged": 83,
+      "unreadable_json": 0,
+      "watch_path_missing": 0
+    },
+    "washington": {
+      "archive_unreadable": 0,
+      "changed": 2,
+      "checked": 65,
+      "fetch_failed": 5,
+      "no_baseline": 21,
+      "unchanged": 37,
+      "unreadable_json": 0,
+      "watch_path_missing": 0
+    },
+    "wisconsin": {
+      "archive_unreadable": 0,
+      "changed": 0,
+      "checked": 147,
+      "fetch_failed": 1,
+      "no_baseline": 68,
+      "unchanged": 78,
+      "unreadable_json": 0,
+      "watch_path_missing": 0
+    }
+  },
+  "groups_in_scope": [
+    "alabama",
+    "alaska",
+    "idaho",
+    "indiana",
+    "minnesota",
+    "oregon",
+    "washington",
+    "wisconsin"
+  ],
+  "mode": null,
+  "schema_version": 1,
+  "sources": [
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-perkins-plan-a",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/688056"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-perkins-plan-b",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/688341"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-perkins-plan-c",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/688626"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-perkins-plan-d",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/688911"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-perkins-plan-portal",
+      "outcome": "no_baseline",
+      "url": "https://perkins.ed.gov/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-perkins-plan-index",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/585171"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-perkins-operational-handbook",
+      "outcome": "changed",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/11/CTE-Perkins-Operational-Handbook-2020.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-tape-process-faqs-2025-26",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2025/05/CTE_20250523_2025-2026-TAPE-Process-and-FAQs_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-sboe-res-202201-bd8d",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2022/01/SBOE_202213_RESOLUTION-FOR-ADOPTION-COS-CTE__V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-sboe-res-202212-a017",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2022/12/SBOE_AR_20221216_Resolution-for-adoption-of-2022-CTE-Course-of-Study_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-sboe-res-202307-19b3",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/07/SBOE_2023711_Resolution-for-Revision-of-2022-CTE-State-COS-Career-Cluster-Architecture-Construction_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-sboe-res-202307-8c06",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/07/SBOE_2023711_Resolution-for-Revision-of-2022-CTE-State-Course-of-Study-Career-Cluster-Transportation-Distrubution-Logistics_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-sboe-res-202311-8b6b",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/11/SBOE_AR_20231113_Resolution-for-Revision-of-the-2022-CTE-State-Course-of-Study-Cluster-Finance_v1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-sboe-res-202311-4136",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/11/SBOE_AR_20231113_Resolution-for-Revision-of-the-2022-CTE-State-Course-of-Study-Work-Based-Learning_v1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-sboe-res-202312-918d",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/12/SBOE_AR_20231219_Resolution-for-Adoption-CTE-COS_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-sboe-res-202407-ee81",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/07/SBOE_AR_20240710_Resolution-for-Revision-of-the-2022-CTE-State-Course-of-Study-Hospitality-and-Tourism_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-sboe-res-202407-1e97",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/07/SBOE_AR_20240710_Resolution-for-Revision-of-the-2023-CTE-State-Course-of-Study-Human-Services_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-sboe-res-202408-fe80",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/08/SBOE_AR_20240809_2024-CTE-Resolution-Human-Services_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-sboe-res-202606-8559",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/adopted-resolutions/resolution-to-embed-career-preparation-standards-and-financial-literacy-requirements-into-business-software-applications-i/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-afnr-2020",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/04/CTE-Final-2020-AFNR-Course-of-Study.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-arch-2023",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/10/CTE_20231019_Architecture-and-Construction-COS_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-arts-2023",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/03/CTE_20240304_2023-Alabama-Course-of-Study-Arts-AV-Technology-Communications_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-bma-2021",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/04/CTE-2021-BMA-COS-2021.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-edu-2022",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/11/CTE_20230126_2022-Education-and-Training_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-fin-2023",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/03/CTE_20240220_2023-Finance-COS_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-health-2023",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/03/CTE_20241121_2023-Alabama-COS-Health-Science_V2.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-hosp-2024",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/08/CTE_20240822_2024-Hospitality-and-Tourism-COS_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-human-2024",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2021/03/CTE_20240806_2024-COS-Human-Services_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-cosmo-2022",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_20240516_2022-Alabama-COS-Cosmetology_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-it-2022",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/01/CTE_20220215_Information-Technology-COS_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-law-2020",
+      "outcome": "changed",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/11/CTE-Final-2020-Law-and-Public-Safety-COS.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-mfg-2021",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/03/CTE-2021-Manufacturing-Course-of-Study.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-mkt-2021",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2021/08/2021-Marketing-Course-of-Study-MARCH2021.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-stem-2020",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2021/03/CTE-2020-STEM-Science-Technology-Engineering-and-Mathematics.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-tdl-2023",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/11/CTE_20231019_TDL-Course-of-Study_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-cos-wbl-2023",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/01/CTE_20231128_2023-WBL-COS_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-accs-policy-105-01",
+      "outcome": "unchanged",
+      "url": "https://www.accs.edu/wp-content/uploads/2021/06/105.01-Technical-Community-College-Designation.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-accs-policy-710-01",
+      "outcome": "unchanged",
+      "url": "https://www.accs.edu/wp-content/uploads/2019/02/710.01-Live-Work-Policy.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-accs-procedure-710-01",
+      "outcome": "unchanged",
+      "url": "https://www.accs.edu/wp-content/uploads/2020/02/Chancellors-Procedures-Policy-710.01-Live-Work.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-accs-policy-711-01",
+      "outcome": "unchanged",
+      "url": "https://www.accs.edu/wp-content/uploads/2019/02/711.01-Program-Advisory-Committees-Policy.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-accs-policy-724-01",
+      "outcome": "unchanged",
+      "url": "https://www.accs.edu/wp-content/uploads/2019/02/724.01-Loaning-Training-Equipment-Policy.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-accs-procedure-706-01-cte-articulation",
+      "outcome": "unchanged",
+      "url": "https://www.accs.edu/wp-content/uploads/2019/02/706.01-Credit-Awarded-Through-Non-Traditional-MeansGeneral-Procedure.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-accs-procedure-712-01-technical-awards",
+      "outcome": "unchanged",
+      "url": "https://www.accs.edu/wp-content/uploads/2024/06/712.01-Degrees-and-Certificates-Procedure-Revised-06.10.24.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-accs-procedure-712-01-technical-award-requirements",
+      "outcome": "unchanged",
+      "url": "https://www.accs.edu/wp-content/uploads/2024/06/712.01-Degrees-and-Certificates-Procedure-Revised-06.10.24.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-advisory-committee-handbook-2013",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2021/08/Advisory-Committee-Handbook.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-wbl-manual-2014",
+      "outcome": "changed",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/10/W-B-L-Manual.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-career-readiness-indicator-list-2026-27",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2026/08/CTE_20260804_CareerReadInd_v1.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-admin-code-290-6-1",
+      "outcome": "no_baseline",
+      "url": "https://admincode.legislature.state.al.us/administrative-code/290-6-1"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-code-title-16-chapter-37",
+      "outcome": "no_baseline",
+      "url": "https://alison.legislature.state.al.us/code-of-alabama?section=16-37-1"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-afnr-middle-school",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_2024529_AFNR-Middle-School-Equipment-List_v1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-animal-science",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_2024529_AFNR-Animal-Science-Equipment-List_v1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-environment-and-natural-resources",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_2024529_AFNR-Environment-and-Natural-Resources-Equipment-List_v1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-general-agriculture",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_2024529_AFNR-General-Agriculture-Equipment-List_v1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-industrial-agriculture",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_2024529_AFNR-Industrial-Agriculture-Equipment-List_v1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-plant-science",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_2024529_AFNR-Plant-Science-Equipment-List_v1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-construction-technology",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/08/CTE_20240812-Equipment-List-Construction-Technology_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-electrical",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/08/CTE_20240812-Equipment-List-Electrical_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-heating-ventilation-and-air-conditioning",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/08/CTE_20240812-Equipment-List-Heating-Ventilation-Air-Conditioning_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-masonry",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/08/CTE_20240812-Equipment-List-Masonry_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-plumbing",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/08/CTE_20240812-Equipment-List-Plumbing_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-technical-design",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/08/CTE_20240812-Equipment-List-Technical-Design_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-utility-line-worker",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/08/CTE_20240812-Equipment-List-Utility-Line-Worker_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-welding",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/08/CTE_20240812-Equipment-List-Welding_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-entertainment-and-media-broadcast-and-film-production",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/07/CTE_20240719-Equipment-List-Entertainment-and-Media-Broadcast-Production-and-Film-Production_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-entertainment-and-media-audio-production",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/07/CTE_20240719-Equipment-List-Entertainment-and-Media-Audio-Production_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-entertainment-and-media-drones",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/07/CTE_20240719-Equipment-List-Entertainment-and-Media-Drone_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-entertainment-and-media-technical-theatre",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/07/CTE_20240719-Equipment-List-Entertainment-and-Media-Technical-Theatre_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-printing-technologies-screen-printing",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/07/CTE_20240719-Equipment-List-Printing-Technologies-Screen-Printing_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-printing-technologies-printing",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/07/CTE_20240719-Equipment-List-Printing-Technologies-Printing_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-visual-arts-advertising-and-graphic-design",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/07/CTE_20240719-Equipment-List-Visual-Arts-Advertising-Graphic-Design_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-visual-arts-animation",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/07/CTE_20240719-Equipment-List-Visual-Arts-Animation_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-visual-arts-photography",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/07/CTE_20240719-Equipment-List-Visual-Arts-Photography_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-business-administrative-services",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/01/CTE_20240116_Business-Administrative-Services-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-business-information-technology",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/01/CTE_20240116_Business-Information-Technology-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-management",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/01/CTE_20240116_Management-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-early-childhood-education",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/09/CTE_2023918_Early-Childhood-Education-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-educators-in-training",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/09/CTE_2023918_Educators-in-Training-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-accounting",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/01/CTE_20240116_Accounting-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-financial-management",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/01/CTE_20240116_Financial-Management-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-insurance",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/01/CTE_20240116_Insurance-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-jrotc",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_2024523_JROTC-Alabama-CTE-Equipment-List_v1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-health-science",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/07/CTE_20240501_Health-Science-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-health-science-middle-school",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/08/CTE_20240826-Equipment-List-Health-Science-Middle-School_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-food-and-beverage-services",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/09/CTE_2023918_Food-and-Beverage-Services-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-lodging",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/09/CTE_2023918_Lodging-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-sports-recreation-and-attractions",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/09/CTE_2023918_Sports-Recreation-and-Attractions-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-travel-and-tourism",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2023/09/CTE_2023918_Travel-and-Tourism-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-clothing-textiles-and-interior-design",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_20240502_Clothing-Textiles-and-Interior-Design-Equipment-Lists_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-consumer-services",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/07/CTE_20240709_Consumer-Services-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-cosmetology",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_20240509_Cosmetology-Equipment-List-24-25_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-family-and-consumer-sciences-middle-school",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_20240502_Middle-School-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-family-studies-and-community-services",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_20240502_Family-Studies-and-Community-Services-Equipment-Lists_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-human-services",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2022/09/CTE_2022922_HumanServicesEquipmentList_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-nutrition-and-wellness",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_20240815-Nutrition-and-Wellness-Equipment-Lists_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-law-enforcement-and-corrections-24-25",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_2024516_LPSCS-Equipment-List-Law-Enforcement-and-Corrections-24.25_v1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-emergency-and-fire-management-services-24-25",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_2024516_LPSCS-Equipment-List-Emergency-and-Fire-Services-24-25_v1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-legal-services-24-25",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_2024516_LPSCS-Equipment-List-Legal-Services-24-25_v1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-computer-science",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/08/CTE_20240812-Equipment-List-Computer-Science_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-cybersecurity-and-infrastructure",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/08/CTE_20240812-Equipment-List-Cybersecurity-and-Infrastructure_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-information-technology-support-and-service",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/08/CTE_20240812-Equipment-List-Information-Technology-and-Support-Services_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-additive-manufacturing",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/06/CTE_20240610-Equipment-List-Additive-Manufacturing_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-electronics",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/06/CTE_20240610-Equipment-List-Electronics_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-industrial-maintenance-electrical-and-instrumentation",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/06/CTE_20240610-Equipment-List-Industrial-Maintenance-Electrical-Instrumentation_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-industrial-maintenance-mechanical",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/06/CTE_20240610-Equipment-List-Industrial-Maintenance-Mechanical_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-modern-manufacturing",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/06/CTE_20240610-Equipment-List-Modern-Manufacturing_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-modern-manufacturing-center-of-excellence",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/06/CTE_20240610-Equipment-List-Modern-Manufacturing-Center-of-Excellence_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-precision-machining",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/06/CTE_20240610-Equipment-List-Precision-Machining_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-robotics-and-automated-manufacturing",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/06/CTE_20240610-Equipment-List-Robotics-Automated-Manufacturing_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-marketing",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/01/CTE_20240116_Marketing-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-professional-sales",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/01/CTE_20240116_Professional-Sales-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-real-estate-sales",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/01/CTE_20240116_Real-Estate-Sales-Equipment-List_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-stem-technologies",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/06/CTE_20240610-Equipment-List-STEM-Tecnologies_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-cte-engineering",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/06/CTE_20240607-Equipment-List-STEM-Engineering_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-automotive-technology",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/06/CTE_20240610-Equipment-List-Automotive-Technology_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-aviation-technology",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/06/CTE_20240610-Equipment-List-Aviation-Technology_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-collision-repair",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/06/CTE_20240611-Equipment-List-Collision-Repair_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-diesel-technology",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/06/CTE_20240611-Equipment-List-Diesel-Technology_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-flight-technology",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/06/CTE_20240611-Equipment-List-Flight-Technology_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-logistics",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/06/CTE_20240611-Equipment-List-Logistics_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": true,
+      "id": "al-equip-work-based-learning-wbl-equipment-list",
+      "outcome": "unchanged",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2024/05/CTE_2024528_Equipment-List-WBL_v.1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-tape-review-tool-2025-26",
+      "outcome": "no_baseline",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2025/05/CTE_20250527_2025-2026-TAPE-Review-Tool_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-form-14-1-2025-26",
+      "outcome": "no_baseline",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2025/05/CTE_20250522_2025-2026-Continued-Compliance-Form-14-1_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-cte-implementation-plan-form",
+      "outcome": "no_baseline",
+      "url": "https://www.alabamaachieves.org/wp-content/uploads/2025/05/CTE_20250527_Career-Technical-Education-Implementation-Plan-fill-in_V1.0.pdf"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-perkins-plan-appendix-1",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/604551"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-perkins-plan-appendix-2",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/604551"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-perkins-plan-appendix-3",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/604551"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-perkins-plan-appendix-4",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/604551"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-perkins-plan-appendix-5",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/604551"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-statewide-cte-articulation-agreement",
+      "outcome": "fetch_failed",
+      "url": "https://www.accs.cc/index.cfm/workforce-development/career-technical-education/articulation-documents/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-statewide-articulation-procedural-guide",
+      "outcome": "fetch_failed",
+      "url": "https://www.accs.cc/index.cfm/workforce-development/career-technical-education/articulation-documents/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-cte-certificate-rules",
+      "outcome": "no_baseline",
+      "url": "https://www.alabamaachieves.org/teacher-center/teacher-certification/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-cte-certificate-application-forms",
+      "outcome": "no_baseline",
+      "url": "https://www.alabamaachieves.org/2025/09/ctc-de-technical-education/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-watch-alsde-cte-certificates",
+      "outcome": "no_baseline",
+      "url": "https://www.alabamaachieves.org/teacher-center/teacher-certification/career-technical-certificates/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-watch-alsde-cte",
+      "outcome": "no_baseline",
+      "url": "https://www.alabamaachieves.org/cte/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-watch-alsde-cte-resources",
+      "outcome": "no_baseline",
+      "url": "https://www.alabamaachieves.org/cte/cte-resources/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-watch-alsde-cte-directors",
+      "outcome": "no_baseline",
+      "url": "https://www.alabamaachieves.org/cte/cte-directors/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-watch-alsde-cte-course-of-study",
+      "outcome": "no_baseline",
+      "url": "https://www.alabamaachieves.org/cte/cte-course-of-study/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-watch-alsde-cte-student-orgs",
+      "outcome": "no_baseline",
+      "url": "https://www.alabamaachieves.org/cte/stu-org/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-watch-sboe-adopted-resolutions",
+      "outcome": "no_baseline",
+      "url": "https://www.alabamaachieves.org/state-board-of-education/adopted-resolutions/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-watch-sboe-archived-resolutions",
+      "outcome": "no_baseline",
+      "url": "https://www.alabamaachieves.org/state-board-of-education/archived-adopted-resolutions/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-watch-accs-cte-equipment-grant",
+      "outcome": "no_baseline",
+      "url": "https://www.accs.edu/workforcegrants/career-technical-education-equipment-grant-guidelines/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-watch-accs-policies",
+      "outcome": "no_baseline",
+      "url": "https://www.accs.edu/about-accs/board-of-trustees/policies-and-procedures/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-watch-accs-plans-of-instruction",
+      "outcome": "no_baseline",
+      "url": "https://www.accs.edu/plans-of-instruction/"
+    },
+    {
+      "group": "alabama",
+      "had_baseline": false,
+      "id": "al-watch-governor-executive-orders",
+      "outcome": "no_baseline",
+      "url": "https://governor.alabama.gov/newsroom/category/executive-orders/"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-perkins-plan-cover",
+      "outcome": "unchanged",
+      "url": "https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-perkins-plan-a",
+      "outcome": "unchanged",
+      "url": "https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-perkins-plan-b",
+      "outcome": "unchanged",
+      "url": "https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-perkins-plan-c",
+      "outcome": "unchanged",
+      "url": "https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-perkins-plan-d",
+      "outcome": "unchanged",
+      "url": "https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-perkins-plan-sdpl",
+      "outcome": "unchanged",
+      "url": "https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-perkins-plan-app-a",
+      "outcome": "unchanged",
+      "url": "https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-perkins-plan-app-b",
+      "outcome": "unchanged",
+      "url": "https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-perkins-plan-app-c",
+      "outcome": "unchanged",
+      "url": "https://education.alaska.gov/tls/CTE/docs/cteplan/Approved%202020%20AK%20Perkins%20V%20State%20Plan.pdf"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-perkins-plan-revisions",
+      "outcome": "unchanged",
+      "url": "https://education.alaska.gov/Media/Default/akreads/2025%20Perkins%20CTE%20Plan%20REVISIONS%20Call%20For%20Public%20Comment.pdf"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-perkins-plan-approval-letter",
+      "outcome": "unchanged",
+      "url": "https://education.alaska.gov/tls/CTE/docs/cteplan/Alaska%20Perkins%20State%20Plan%20Approval%20Ltr%20-%206-30-2020.pdf"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "ak-perkins-plan-portal",
+      "outcome": "no_baseline",
+      "url": "https://perkins.ed.gov/"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-as-14-35",
+      "outcome": "unchanged",
+      "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14.35.010&secEnd=14.35.999"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-as-14-17-420",
+      "outcome": "unchanged",
+      "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14.17.420&secEnd=14.17.420"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-as-14-20-025",
+      "outcome": "unchanged",
+      "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14.20.025&secEnd=14.20.025"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-as-37-10-200",
+      "outcome": "unchanged",
+      "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=37.10.200&secEnd=37.10.200"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-as-23-15-820",
+      "outcome": "unchanged",
+      "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=23.15.820&secEnd=23.15.850"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-aac-4-51",
+      "outcome": "unchanged",
+      "url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=4.51.200&secEnd=4.51.390"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-aac-4-12-372",
+      "outcome": "unchanged",
+      "url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=4.12.372&secEnd=4.12.372"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-aac-4-12-385",
+      "outcome": "unchanged",
+      "url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=4.12.385&secEnd=4.12.385"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-aac-8-82-100",
+      "outcome": "unchanged",
+      "url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=8.82.100&secEnd=8.82.100"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-aac-8-86",
+      "outcome": "unchanged",
+      "url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=8.86.100&secEnd=8.86.900"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-cte-plan-2010",
+      "outcome": "changed",
+      "url": "https://awib.alaska.gov/AK_CTE_Plan_AUG2010.pdf"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-cte-plan-2018-addendum",
+      "outcome": "changed",
+      "url": "https://awib.alaska.gov/CTE_Addendum_10-2018.pdf"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "ak-awib-policy-100-2014",
+      "outcome": "no_baseline",
+      "url": "https://awib.alaska.gov/forms/AWIB_Policy_100-2014.pdf"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-deed-four-year-plan-guidance",
+      "outcome": "unchanged",
+      "url": "https://education.alaska.gov/forms/05-24-016b.docx"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-deed-tsa-list",
+      "outcome": "unchanged",
+      "url": "https://education.alaska.gov/tls/cte/perkins/Public/TsaList"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "ak-deed-form-05-24-016",
+      "outcome": "no_baseline",
+      "url": "https://education.alaska.gov/forms/05-24-016.docx"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "ak-deed-form-05-20-036a",
+      "outcome": "no_baseline",
+      "url": "https://education.alaska.gov/forms/05-20-036a.docx"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "ak-deed-form-05-20-035",
+      "outcome": "no_baseline",
+      "url": "https://education.alaska.gov/forms/05-20-035.docx"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "ak-deed-form-05-20-038",
+      "outcome": "no_baseline",
+      "url": "https://education.alaska.gov/forms/05-20-038.docx"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "ak-deed-form-05-21-021",
+      "outcome": "no_baseline",
+      "url": "https://education.alaska.gov/forms/05-21-021.docx"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-ao-96",
+      "outcome": "unchanged",
+      "url": "https://gov.alaska.gov/admin-orders/administrative-order-no-96/"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-deed-perkins-plan-page",
+      "outcome": "no_baseline",
+      "url": "https://education.alaska.gov/cte/perkins-state-plan"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-deed-cte",
+      "outcome": "no_baseline",
+      "url": "https://education.alaska.gov/cte"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-deed-forms",
+      "outcome": "no_baseline",
+      "url": "https://education.alaska.gov/forms"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-deed-state-board",
+      "outcome": "no_baseline",
+      "url": "https://education.alaska.gov/State_Board"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-deed-regs",
+      "outcome": "no_baseline",
+      "url": "https://education.alaska.gov/regs"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-as-title-14-toc",
+      "outcome": "no_baseline",
+      "url": "https://www.akleg.gov/basis/statutes.asp?media=js&type=TOC&title=14"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-as-14-17",
+      "outcome": "no_baseline",
+      "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14.17.001&secEnd=14.17.999"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-as-14-20",
+      "outcome": "no_baseline",
+      "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14.20.001&secEnd=14.20.999"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-as-23-15",
+      "outcome": "no_baseline",
+      "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=23.15.001&secEnd=23.15.999"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-as-37-10",
+      "outcome": "no_baseline",
+      "url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=37.10.001&secEnd=37.10.999"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-aac-title-4-toc",
+      "outcome": "no_baseline",
+      "url": "https://www.akleg.gov/basis/aac.asp?media=js&type=TOC&title=4"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-aac-4-12",
+      "outcome": "no_baseline",
+      "url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=4.12.001&secEnd=4.12.999"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-aac-title-8-toc",
+      "outcome": "no_baseline",
+      "url": "https://www.akleg.gov/basis/aac.asp?media=js&type=TOC&title=8"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-awib-tvep",
+      "outcome": "no_baseline",
+      "url": "https://awib.alaska.gov/training-programs/tvep.htm"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-awib-resolutions",
+      "outcome": "no_baseline",
+      "url": "https://awib.alaska.gov/resolutions.htm"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-awib-plans-policies",
+      "outcome": "no_baseline",
+      "url": "https://awib.alaska.gov/ppi.htm"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": false,
+      "id": "watch-governor-admin-orders",
+      "outcome": "no_baseline",
+      "url": "https://gov.alaska.gov/administrative-orders/"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-awib-resolution-10-03",
+      "outcome": "unchanged",
+      "url": "https://awib.alaska.gov/forms/res-10-03.pdf"
+    },
+    {
+      "group": "alaska",
+      "had_baseline": true,
+      "id": "ak-awib-resolution-18-05",
+      "outcome": "unchanged",
+      "url": "https://awib.alaska.gov/forms/res-18-05.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-perkins-plan-a",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/688126"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-perkins-plan-b",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/688411"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-perkins-plan-c",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/688696"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-perkins-plan-d",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/688981"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idc-33-22",
+      "outcome": "unchanged",
+      "url": "https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title33/T33CH22.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idc-33-123",
+      "outcome": "changed",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH1/SECT33-123/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idc-33-124",
+      "outcome": "changed",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH1/SECT33-124/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idc-33-526",
+      "outcome": "changed",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH5/SECT33-526/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idc-33-1002g",
+      "outcome": "changed",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH10/SECT33-1002G/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idc-33-1004b",
+      "outcome": "changed",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH10/SECT33-1004B/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idc-33-1614",
+      "outcome": "changed",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH16/SECT33-1614/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idc-33-1629",
+      "outcome": "changed",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH16/SECT33-1629/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idc-33-1635",
+      "outcome": "changed",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH16/SECT33-1635/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idapa-55-01-03",
+      "outcome": "unchanged",
+      "url": "https://adminrules.idaho.gov/rules/current/55/550103.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idapa-55-01-04",
+      "outcome": "unchanged",
+      "url": "https://adminrules.idaho.gov/rules/current/55/550104.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idapa-08-02-02-015-04",
+      "outcome": "unchanged",
+      "url": "https://adminrules.idaho.gov/rules/current/08/080202.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-sboe-policy-vii-a",
+      "outcome": "unchanged",
+      "url": "https://boardofed.idaho.gov/wp-content/uploads/2026/08/VIIA-CTE-General-Policies-and-Definitions-0826.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-sboe-policy-vii-b",
+      "outcome": "unchanged",
+      "url": "https://boardofed.idaho.gov/wp-content/uploads/2026/08/VIIB-CTE-Program-Delivery-0826.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-sboe-policy-vii-c",
+      "outcome": "unchanged",
+      "url": "https://boardofed.idaho.gov/wp-content/uploads/2026/08/VIIC-CTE-Certification-0826.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-sboe-policy-vii-d",
+      "outcome": "unchanged",
+      "url": "https://boardofed.idaho.gov/wp-content/uploads/2026/05/VIID-Misc-Grant-Program-Standards-and-Requirements-1024.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-sboe-policy-iii-g-4",
+      "outcome": "unchanged",
+      "url": "https://boardofed.idaho.gov/wp-content/uploads/2026/05/III.G.-Postsecondary-Program-Review-and-Approval-08-2025.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-sboe-policy-iii-g-8",
+      "outcome": "unchanged",
+      "url": "https://boardofed.idaho.gov/wp-content/uploads/2026/05/III.G.-Postsecondary-Program-Review-and-Approval-08-2025.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-sboe-policy-iii-q-3",
+      "outcome": "unchanged",
+      "url": "https://boardofed.idaho.gov/wp-content/uploads/2026/08/IIIQ-Admission-Standards-0626.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-sboe-policy-iii-y-2c",
+      "outcome": "unchanged",
+      "url": "https://boardofed.idaho.gov/wp-content/uploads/2026/05/IIIY-Advanced-Opportunities-0224.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-sboe-policy-iii-y-3d",
+      "outcome": "unchanged",
+      "url": "https://boardofed.idaho.gov/wp-content/uploads/2026/05/IIIY-Advanced-Opportunities-0224.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-eo-2026-05",
+      "outcome": "unchanged",
+      "url": "https://gov.idaho.gov/wp-content/uploads/2026/06/eo-2026-05.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idcte-assignment-credential-manual",
+      "outcome": "unchanged",
+      "url": "https://cte.idaho.gov/wp-content/uploads/2026/08/20262027-Assignment-Manual.html"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idcte-approved-industry-certifications",
+      "outcome": "unchanged",
+      "url": "https://cte.idaho.gov/wp-content/uploads/2026/09/es-ec-approved-industry-certification-list.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idcte-tac-guidance",
+      "outcome": "unchanged",
+      "url": "https://cte.idaho.gov/wp-content/uploads/2026/08/ps-pq-tac-guidance-document.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idcte-perkins-subrecipient-handbook",
+      "outcome": "unchanged",
+      "url": "https://cte.idaho.gov/wp-content/uploads/2026/08/ps-frp-pm-subrecipient-handbook.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": true,
+      "id": "id-idcte-state-grants-quick-sheet",
+      "outcome": "unchanged",
+      "url": "https://cte.idaho.gov/wp-content/uploads/2026/07/ps-pq-gr-quick-sheet.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "id-idcte-secondary-occupational-specialist-application",
+      "outcome": "no_baseline",
+      "url": "https://cte.idaho.gov/wp-content/uploads/2026/07/es-ec-in-sec-occupational-specialist-application.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "id-idcte-postsecondary-occupational-specialist-application",
+      "outcome": "no_baseline",
+      "url": "https://cte.idaho.gov/wp-content/uploads/2026/07/es-ec-in-ps-occupational-specialist-application.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "id-idcte-secondary-degree-based-application",
+      "outcome": "no_baseline",
+      "url": "https://cte.idaho.gov/wp-content/uploads/2026/07/es-ec-in-sec-degree-based-application.pdf"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "id-idcte-secondary-program-request-application",
+      "outcome": "no_baseline",
+      "url": "https://form.jotform.com/262365541396160"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "id-idcte-middle-school-program-request-application",
+      "outcome": "no_baseline",
+      "url": "https://form.jotform.com/262364639755166"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "id-idcte-potential-pathway-application",
+      "outcome": "no_baseline",
+      "url": "https://form.jotform.com/262365968682171"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "id-idcte-perkins-secondary-application",
+      "outcome": "fetch_failed",
+      "url": "https://portal.cte.idaho.gov/Catalog?eventID=3505"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "id-idcte-perkins-postsecondary-application",
+      "outcome": "fetch_failed",
+      "url": "https://portal.cte.idaho.gov/Catalog?eventID=3739"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "id-idcte-perkins-postsecondary-nontraditional-application",
+      "outcome": "fetch_failed",
+      "url": "https://portal.cte.idaho.gov/Catalog?eventID=3508"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "id-idcte-perkins-reimbursement-form",
+      "outcome": "no_baseline",
+      "url": "https://form.jotform.com/262375586876173"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "watch-cte-perkins-v",
+      "outcome": "no_baseline",
+      "url": "https://cte.idaho.gov/find-funding/perkins-v/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "watch-dol-idaho-plan",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/585241"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "watch-wdc-wioa-state-plan",
+      "outcome": "no_baseline",
+      "url": "https://wdc.idaho.gov/workforce-innovation-opportunity-act/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "watch-idaho-code-title-33",
+      "outcome": "no_baseline",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title33/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "watch-idaho-code-33-22",
+      "outcome": "no_baseline",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH22/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "watch-sboe-idapa",
+      "outcome": "no_baseline",
+      "url": "https://boardofed.idaho.gov/board-of-education/policies-rules/idaho-education-rules-idapa/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "watch-sboe-policies-section-vii",
+      "outcome": "no_baseline",
+      "url": "https://boardofed.idaho.gov/board-of-education/policies-rules/board-policies/section-vii-division-of-career-technical-education/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "watch-sboe-policies-section-iii",
+      "outcome": "no_baseline",
+      "url": "https://boardofed.idaho.gov/board-of-education/policies-rules/board-policies/section-iii-postsecondary-affairs/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "watch-sboe-board-policies",
+      "outcome": "no_baseline",
+      "url": "https://boardofed.idaho.gov/board-of-education/policies-rules/board-policies/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "watch-sboe-postsecondary-programs",
+      "outcome": "no_baseline",
+      "url": "https://boardofed.idaho.gov/office-of-state-board/public-institution-resources/postsecondary-programs/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "watch-id-gov-executive-orders",
+      "outcome": "no_baseline",
+      "url": "https://gov.idaho.gov/executive-orders/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "watch-cte-find-funding",
+      "outcome": "no_baseline",
+      "url": "https://cte.idaho.gov/find-funding/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "watch-id-cte-programs",
+      "outcome": "no_baseline",
+      "url": "https://cte.idaho.gov/programs/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "watch-cte-curricular-materials",
+      "outcome": "no_baseline",
+      "url": "https://cte.idaho.gov/programs/curricular-materials-review-adoption/"
+    },
+    {
+      "group": "idaho",
+      "had_baseline": false,
+      "id": "watch-cte-teach-cte",
+      "outcome": "no_baseline",
+      "url": "https://cte.idaho.gov/teach-cte/"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-perkins-plan-a",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/cad9867cf1/Perkins-CTE-State-Plan_FY-24-27-.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-perkins-plan-b",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/cad9867cf1/Perkins-CTE-State-Plan_FY-24-27-.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-perkins-plan-c",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/cad9867cf1/Perkins-CTE-State-Plan_FY-24-27-.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-perkins-plan-d",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/cad9867cf1/Perkins-CTE-State-Plan_FY-24-27-.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-perkins-plan-budget",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/cad9867cf1/Perkins-CTE-State-Plan_FY-24-27-.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-perkins-plan-governor-letter",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/58f7794b5d/Perkins-Plan_Governor-Support-Letter.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-perkins-plan-public-comment",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/81d60cec94/State-Plan_Public-Comment-Responses_5.6.24.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "in-perkins-plan-portal",
+      "outcome": "no_baseline",
+      "url": "https://perkins.ed.gov/"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-20-5-10",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-19-2-17",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-37-1",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-37-2",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-37-3",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-37-4",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-43-8",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-27-12-1",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-28-5-22-1",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-28-5-22-5",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-32-4-1-5",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-32-4-15",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-34-3-19",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-21-2-12",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-22-2-12",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-21-18-1-7",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_21.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-21-42-2-2",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_21.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-22-4-1-4-16",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_22.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-20-5-11",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-20-5-11-5",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-43-1-14-5",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-43-1-30",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-20-43-4-4-6",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_20.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-21-41-5-10",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_21.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-21-22-1-2",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_21.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-11-10-16",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_11.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-11-10-5-1",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_11.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-11-10-5-3",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_11.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-ic-16-33-4-10",
+      "outcome": "unchanged",
+      "url": "https://iga.in.gov/ic/2026/Title_16.html"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-workforce-pell-policy",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/che/state-financial-aid/state-financial-aid-by-program/State-Financial-Aid-Assets/Indiana%20Workforce%20Pell%20Policy%20and%20Technical%20Appendices_072026.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-cte-funding-memo-2026-27",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/6e4f00eacd/CTE-Funding-Memo_26-27-v2FINAL_.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-cte-funding-memo-summary-2026-27",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/8badbb9c5e/26-27_CTE-Funding-Memo-Overview_FINAL.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-cte-course-titles-descriptions-2026-27",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/3e69d70e52/CTE-Course-Titles-and-Descriptions_SY-26-27.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-cte-master-pathways-2026-27",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/210e776fa9/2026-2027-Master-Pathways-List.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-cte-adoption-form-guidance",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/che/cte/files/Adoption%20Form%20Guidance_UPDATE_08-19-2026.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-cte-virtual-online-guidance",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/15566c5790/Virtual-and-Online-Courses-Guidance-Version_07.22.24.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-cte-non-traditional-delivery-guidance",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/88cd5de749/Guidance_Non-Traditional-Delivery-Models_FINAL.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-cte-dual-credit-guidance",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/529602349b/Guidance_Dual-Credit-Attainment_8.30.23.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-cte-clna-guidebook",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/6a5797f7d7/250729_CTE_CLNA_V2.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-cte-local-application-guide",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/63adf46f6e/Local-Application-Memo_3.1.24.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-cte-annual-review-guide",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/che/cte/files/Indiana%20CTE%20Monitoring%20Checklist_updated_10.02.26.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-cte-wbl-reporting-guidance",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/che/cte/intersperformance-and-accountability/Reporting%20WBL%20Experience%20Guidance_09-01-2026.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "in-cte-dual-credit-crosswalk-2026-27",
+      "outcome": "no_baseline",
+      "url": "https://www.in.gov/che/cte/cte-resources/26-27%20CTE%20Dual%20Credit%20Crosswalk%20-%20Final%20Copy%207.28.26.xlsx"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "in-credentials-of-value-2026-27",
+      "outcome": "no_baseline",
+      "url": "https://docs.google.com/spreadsheets/d/1etdJzhDjpyURB0x5GbcQ9AG77O0_q-vUuCnwoxCXkrE/edit?gid=1598172342"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": true,
+      "id": "in-cte-waiver-guidance",
+      "outcome": "unchanged",
+      "url": "https://www.in.gov/dA/424c19f95f/InTERS-Waiver-Guidance_08-18-25.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "in-cte-student-release-form",
+      "outcome": "no_baseline",
+      "url": "https://www.in.gov/dA/d270af442f/CTE-Student-Release-Form_7.28.21.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "in-workforce-pell-application",
+      "outcome": "no_baseline",
+      "url": "https://www.in.gov/che/state-financial-aid/state-financial-aid-by-program/State-Financial-Aid-Assets/Indiana%20Workforce%20Pell%20Application_PDF_063026.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "in-workforce-pell-flowchart",
+      "outcome": "no_baseline",
+      "url": "https://www.in.gov/che/state-financial-aid/state-financial-aid-by-program/State-Financial-Aid-Assets/Workforce%20Pell%20Flowchart.pdf"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "in-iac-511-17-1-2",
+      "outcome": "no_baseline",
+      "url": "https://iar.iga.in.gov/code/2026/511/17"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "watch-che-about-cte",
+      "outcome": "no_baseline",
+      "url": "https://www.in.gov/che/cte/about-cte/"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "watch-che-cte-resources",
+      "outcome": "no_baseline",
+      "url": "https://www.in.gov/che/cte/cte-resources"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "watch-che-cte-programs-of-study",
+      "outcome": "no_baseline",
+      "url": "https://www.in.gov/che/cte/career-pathways-programs-of-study"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "watch-che-cte-grants",
+      "outcome": "no_baseline",
+      "url": "https://www.in.gov/che/cte/grants-administration-and-compliance"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "watch-che-cte-inters",
+      "outcome": "no_baseline",
+      "url": "https://www.in.gov/che/cte/intersperformance-and-accountability"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "watch-che-workforce-pell",
+      "outcome": "no_baseline",
+      "url": "https://www.in.gov/che/state-financial-aid/state-financial-aid-by-program/workforce-pell"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "watch-che-commission-policies",
+      "outcome": "no_baseline",
+      "url": "https://www.in.gov/che/policy-and-legislation/commission-policies"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "watch-iac-index",
+      "outcome": "no_baseline",
+      "url": "http://www.in.gov/legislative/iac/"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "watch-gwc-wioa-plan",
+      "outcome": "no_baseline",
+      "url": "https://www.in.gov/gwc/about-the-cabinet/wioa-state-plan/"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "watch-in-gov-executive-orders",
+      "outcome": "no_baseline",
+      "url": "https://www.in.gov/gov/newsroom/executive-orders/"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "watch-sboe-meetings",
+      "outcome": "no_baseline",
+      "url": "https://www.in.gov/sboe/board-meetings-and-materials/board-meetings-and-materials"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "watch-ic-title-20",
+      "outcome": "no_baseline",
+      "url": "https://iga.in.gov/ic/2026/Title_20.json"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "watch-ic-title-21",
+      "outcome": "no_baseline",
+      "url": "https://iga.in.gov/ic/2026/Title_21.json"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "watch-ic-title-22",
+      "outcome": "no_baseline",
+      "url": "https://iga.in.gov/ic/2026/Title_22.json"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "watch-ic-title-11",
+      "outcome": "no_baseline",
+      "url": "https://iga.in.gov/ic/2026/Title_11.json"
+    },
+    {
+      "group": "indiana",
+      "had_baseline": false,
+      "id": "watch-ic-title-16",
+      "outcome": "no_baseline",
+      "url": "https://iga.in.gov/ic/2026/Title_16.json"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-plan-a",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/543786"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-plan-b",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/544071"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-plan-c",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/544356"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-plan-d",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/544641"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "mn-perkins-plan-portal",
+      "outcome": "no_baseline",
+      "url": "https://perkins.ed.gov/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-136f-79",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/136F.79"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-136f-32",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/136F.32"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-136f-361",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/136F.361"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-136f-37",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/136F.37"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-124d-4531",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/124D.4531"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-124d-4536",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/124D.4536"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-124d-452",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/124D.452"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-124d-454",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/124D.454"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-124d-355",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/124D.355"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-124d-34",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/124D.34"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-124d-475",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/124D.475"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-120b-022",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/120B.022"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-120b-024",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/120B.024"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-122a-09",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/122A.09"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-122a-181",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/122A.181"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-122a-182",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/122A.182"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-122a-183",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/122A.183"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-123a-22",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/123A.22"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-136d-73",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/136D.73"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-127a-70",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/127A.70"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-stat-175-46",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/statutes/cite/175.46"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-3505",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/3505/full"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-3517",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/3517/full"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-0311",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.0311/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-0312",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.0312/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-0313",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.0313/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-0314",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.0314/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-0320",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.0320/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-0325",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.0325/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-0330",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.0330/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-5900",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.5900/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-8000",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.8000/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-8010",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.8010/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-8020",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.8020/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-8030",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.8030/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-8040",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.8040/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-8050",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.8050/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-8060",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.8060/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-8070",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.8070/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-8080",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.8080/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-9010",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.9010/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-rule-8710-4825",
+      "outcome": "unchanged",
+      "url": "https://www.revisor.mn.gov/rules/8710.4825/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-policy-3-30",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/board/policy/330.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-procedure-3-30-1",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/board/procedure/330p1.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-procedure-3-36-1",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/board/procedure/336p1.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-procedure-3-36-1-4",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/board/procedure/336p1g4.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s1-administration",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-1-administration.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s2-the-perkins-v-act",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-2-the-perkins-v-act.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s3-program-planning-and-operation",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-3-program-planning-and-operation.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s4-minnesota-perkins-model",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-4-minnesota-perkins-model.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s5-high-quality-cte-programming",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-5-high-quality-cte-programming.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s6-the-local-application",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-6-the-local-application.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s7-performance-indicators",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-7-performance-indicators.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s7-accountability-reporting-and-cte-data",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-7-accountability-reporting-and-cte-data.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s8-distribution-of-perkins-and-financial-requirements",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-8-distribution-of-perkins-and-financial-requirements.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s9-requirements-local-uses-of-funds",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-9-requirements-local-uses-of-funds.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s9-fund-usage-guidelines",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-9-fund-usage-guidelines.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s9-equipment-capital-assets",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-9-equipment-capital-assets.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s10-monitoring",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-10-monitoring.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s11-office-of-civil-rights-reviews",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-11-office-of-civil-rights-reviews.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s12-retention-of-perkins-v-grant-records",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-12-retention-of-perkins-v-grant-records.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s13-policies",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-13-policies.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-s14-glossary",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/section-14-glossary.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-annual-workflow-table",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/annual-workflow-table.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-guide-annual-workflow-swim-lane",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/annual-workflow-swim-lane.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-pos-guide",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/programs/programs-of-study.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-consortia",
+      "outcome": "changed",
+      "url": "https://www.minnstate.edu/system/cte/perkins-consortia.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-accountability-resources",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/consortium-resources/accountabilityresources.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": true,
+      "id": "mn-perkins-improvement-plan-guide",
+      "outcome": "unchanged",
+      "url": "https://www.minnstate.edu/system/cte/perkins-local-application/improvement-plan-guide.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "mn-perkins-form-assurances",
+      "outcome": "no_baseline",
+      "url": "https://www.minnstate.edu/system/cte/perkins-local-application/documents/statement-of-assurance-fy27-template.docx"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "mn-perkins-form-local-application",
+      "outcome": "no_baseline",
+      "url": "https://www.minnstate.edu/system/cte/perkins-local-application/documents/perkins-v-local-application-narrative-fy27-template.docx"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "mn-perkins-form-clna-results",
+      "outcome": "no_baseline",
+      "url": "https://www.minnstate.edu/system/cte/perkins-local-application/documents/clna-results-priorities-template.docx"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "mn-perkins-form-budget",
+      "outcome": "no_baseline",
+      "url": "https://www.minnstate.edu/system/cte/perkins-local-application/combined-secondary-postsecondary-budget-fy27-template.xlsx"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "mn-perkins-form-budget-revised",
+      "outcome": "no_baseline",
+      "url": "https://www.minnstate.edu/system/cte/perkins-local-application/revised-combined-secondary-postsecondary-budget-fy27-5-4-2026.xlsx"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "mn-perkins-form-improvement-plan",
+      "outcome": "no_baseline",
+      "url": "https://www.minnstate.edu/system/cte/perkins-local-application/improvement-plan-template-5-08-2026.docx"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "mn-mde-cte-program-approval",
+      "outcome": "no_baseline",
+      "url": "https://education.mn.gov/MDE/dse/cte/progApp/index.htm"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-dol-plan",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/452011"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-guide-index",
+      "outcome": "no_baseline",
+      "url": "https://www.minnstate.edu/system/cte/operational-guide/index.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-cte-resources",
+      "outcome": "no_baseline",
+      "url": "https://www.minnstate.edu/system/cte/consortium-resources/index.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-cte-home",
+      "outcome": "no_baseline",
+      "url": "https://www.minnstate.edu/system/cte/index.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-cte-programs",
+      "outcome": "no_baseline",
+      "url": "https://www.minnstate.edu/system/cte/programs/index.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-cte-local-application",
+      "outcome": "no_baseline",
+      "url": "https://www.minnstate.edu/system/cte/perkins-local-application/index.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-board-policy-index",
+      "outcome": "no_baseline",
+      "url": "https://www.minnstate.edu/board/policy/index.html"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-stat-136f",
+      "outcome": "no_baseline",
+      "url": "https://www.revisor.mn.gov/statutes/cite/136F/full"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-stat-124d",
+      "outcome": "no_baseline",
+      "url": "https://www.revisor.mn.gov/statutes/cite/124D/full"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-stat-127a",
+      "outcome": "no_baseline",
+      "url": "https://www.revisor.mn.gov/statutes/cite/127A/full"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-stat-175",
+      "outcome": "no_baseline",
+      "url": "https://www.revisor.mn.gov/statutes/cite/175/full"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-stat-122a",
+      "outcome": "no_baseline",
+      "url": "https://www.revisor.mn.gov/statutes/cite/122A/full"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-stat-120b",
+      "outcome": "no_baseline",
+      "url": "https://www.revisor.mn.gov/statutes/cite/120B/full"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-stat-123a",
+      "outcome": "no_baseline",
+      "url": "https://www.revisor.mn.gov/statutes/cite/123A/full"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-stat-136d",
+      "outcome": "no_baseline",
+      "url": "https://www.revisor.mn.gov/statutes/cite/136D/full"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-rule-3505",
+      "outcome": "no_baseline",
+      "url": "https://www.revisor.mn.gov/rules/3505/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-rule-3517",
+      "outcome": "no_baseline",
+      "url": "https://www.revisor.mn.gov/rules/3517/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-rule-8710",
+      "outcome": "no_baseline",
+      "url": "https://www.revisor.mn.gov/rules/8710/"
+    },
+    {
+      "group": "minnesota",
+      "had_baseline": false,
+      "id": "watch-eo-walz",
+      "outcome": "no_baseline",
+      "url": "https://www.lrl.mn.gov/execorders/eoresults.aspx?gov=44"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-ors-344",
+      "outcome": "unchanged",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors344.html"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-ors-327-372",
+      "outcome": "unchanged",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors327.html"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-ors-327-820",
+      "outcome": "unchanged",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors327.html"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-ors-327-865",
+      "outcome": "unchanged",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors327.html"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-ors-327-910",
+      "outcome": "unchanged",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors327.html"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-ors-327-915",
+      "outcome": "unchanged",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors327.html"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-ors-341-655",
+      "outcome": "unchanged",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors341.html"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-ors-341-665",
+      "outcome": "unchanged",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors341.html"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-ors-660-390",
+      "outcome": "unchanged",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors660.html"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-044",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2581"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-589-006-0050",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-006-0050"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-589-006-0300",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-006-0300"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-589-006-0350",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-006-0350"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-589-007-0100",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0100"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-589-007-0110",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0110"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-589-007-0120",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0120"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-589-007-0130",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0130"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-589-007-0140",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0140"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-589-007-0150",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0150"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-589-007-0160",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0160"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-589-007-0170",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0170"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-589-007-0180",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=589-007-0180"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0287",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0287"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0291",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0291"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0294",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0294"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0297",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0297"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0301",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0301"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0302",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0302"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0306",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0306"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0309",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0309"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0315",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0315"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0335",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0335"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0450",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0450"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0453",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0453"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0456",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0456"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0459",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0459"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0462",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0462"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0466",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0466"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0470",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0470"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0474",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0474"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0478",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0478"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0482",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0482"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0486",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0486"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0601",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0601"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0604",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0604"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0607",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0607"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0610",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0610"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0613",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0613"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-581-017-0616",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=581-017-0616"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-584-230-0010",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0010"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-584-230-0020",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0020"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-584-230-0030",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0030"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-584-230-0040",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0040"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-584-230-0045",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0045"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-584-230-0050",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0050"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-584-230-0060",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0060"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-584-230-0070",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0070"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-584-230-0080",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0080"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-584-230-0100",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0100"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-584-230-0110",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-230-0110"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-oar-584-420-0050",
+      "outcome": "unchanged",
+      "url": "https://secure.sos.state.or.us/oard/view.action?ruleNumber=584-420-0050"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-perkins-plan",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%202024-28.docx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-perkins-plan-app-a",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20A_2024%20Community%20Partner%20Engagement.docx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-perkins-plan-app-b",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20B_CTE%20Needs%20Assessment.docx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-perkins-plan-app-c",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20C_Implementing%20the%20Plan%e2%80%93Proposed%20Partner%20Actions.docx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-perkins-plan-app-d",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-28_Appendix%20D_CTE%20Without%20Limits%20Action%20Plan%202024-2028.docx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-perkins-plan-app-e",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20E_CTE%20Program%20Approval%20Process%20%281%29.docx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-perkins-plan-app-f",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20F_CTE%20Program%20Size%2c%20Scope%2c%20and%20Quality.docx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-perkins-plan-app-h",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20H_Perkins%20Budget%202023-2024.docx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-perkins-plan-app-i",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20I_Performance%20Targets.docx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-perkins-plan-app-j",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20State%20Plan%2024-27_Appendix%20J_CTE%20State%20Plan%20Glossary%20%281%29.docx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-perkins-plan-app-g",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/resources/Documents/High%20Quality%20Programs%20of%20Study%20Rubric.pdf"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "or-perkins-plan-portal",
+      "outcome": "no_baseline",
+      "url": "https://perkins.ed.gov/"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "or-ode-irc-list",
+      "outcome": "no_baseline",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/resources/Documents/Oregon%20Secondary%20CTE%20IRC%20Approved%20List%202026-27.xlsx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-cte-policy-guidebook",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20Policy%20Guidebook.pdf"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-cc-policy-process-book",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/highered/about/community-colleges-workforce-development/Documents/community-college-program-approval/Oregon_Community_College_Policy_and_Process_Book.pdf"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-secondary-cte-application-guide",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/resources/Documents/Application%20Guide%20for%20Secondary%20CTE%20Programs.2026.docx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-wbl-handbook",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/careerareas/Documents/Work-Based%20Learning%20Handbook.docx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-scp-overview",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/careerareas/Documents/CTE%20Secondary%20Career%20Pathways%20Overview.pdf"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-scp-faq",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/careerareas/Documents/CTE%20Secondary%20Career%20Pathways%20FAQ.pdf"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-scp-roles",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/careerareas/Documents/CTE%20Secondary%20Career%20Pathways%20Roles%20and%20Responsibilities.pdf"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-scp-milestones-guide",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/SCPReportGuide25-26.pdf"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-postsecondary-clna-guide",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/Postsecondary%20CTE%20CLNA%20Guide%20%283%29.docx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-integrated-needs-assessment",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/StudentSuccess/Documents/AppendixE_IntegratedNeedsAssessmentTool.pdf"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": true,
+      "id": "or-statewide-cte-advisory-council-charter",
+      "outcome": "unchanged",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/2023%20Charter_Statewide%20CTE%20Advisory%20Council.docx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-2026-orlaw-ar",
+      "outcome": "no_baseline",
+      "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026OrLawAR.pdf"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-ors-329",
+      "outcome": "no_baseline",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors329.html"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-ors-350",
+      "outcome": "no_baseline",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors350.html"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-oard-2685",
+      "outcome": "no_baseline",
+      "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2685"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-oard-2558",
+      "outcome": "no_baseline",
+      "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2558"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-oard-2665",
+      "outcome": "no_baseline",
+      "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2665"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-oard-2668",
+      "outcome": "no_baseline",
+      "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2668"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-oard-2686",
+      "outcome": "no_baseline",
+      "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2686"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-oard-2687",
+      "outcome": "no_baseline",
+      "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2687"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-oard-2681",
+      "outcome": "no_baseline",
+      "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2681"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-oard-2555",
+      "outcome": "no_baseline",
+      "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2555"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-oard-2563",
+      "outcome": "no_baseline",
+      "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=2563"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-oard-4666",
+      "outcome": "no_baseline",
+      "url": "https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=4666"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-hecc-rules-statutes",
+      "outcome": "no_baseline",
+      "url": "https://www.oregon.gov/highered/about/Pages/rules-statutes.aspx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-hecc-hearings",
+      "outcome": "no_baseline",
+      "url": "https://www.oregon.gov/highered/public-engagement/Pages/oar-hearings.aspx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-hecc-program-approval",
+      "outcome": "no_baseline",
+      "url": "https://www.oregon.gov/highered/about/community-colleges-workforce-development/pages/community-college-program-approval.aspx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-hecc-postsecondary-cte",
+      "outcome": "no_baseline",
+      "url": "https://www.oregon.gov/highered/about/community-colleges-workforce-development/Pages/career-technical-education.aspx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-ode-state-plan",
+      "outcome": "no_baseline",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/Oregon-CTE-State-Plan.aspx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-ode-perkins-v",
+      "outcome": "no_baseline",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/Perkins-V.aspx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-ode-perkins-application",
+      "outcome": "no_baseline",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/Perkins-Implementation-2023-2025.aspx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-ode-pos-application",
+      "outcome": "no_baseline",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/resources/Pages/CTEPOS_Application_Resources.aspx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-ode-irc",
+      "outcome": "no_baseline",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/resources/Pages/Industry-Recognized-Credentials.aspx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-ode-scp",
+      "outcome": "no_baseline",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/Secondary-Career-Pathway.aspx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-ode-revitalization",
+      "outcome": "no_baseline",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/CTE-Revitalization-Grant.aspx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-ode-advisory-council",
+      "outcome": "no_baseline",
+      "url": "https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/Statewide-CTE-Advisory-Council.aspx"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-octae-state-plans",
+      "outcome": "no_baseline",
+      "url": "https://octae.ed.gov/cte/grants/state-formula-grants/state-plan"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-pcrn-explorer",
+      "outcome": "no_baseline",
+      "url": "https://octae.ed.gov/pcrn/explorer"
+    },
+    {
+      "group": "oregon",
+      "had_baseline": false,
+      "id": "watch-governor-executive-orders",
+      "outcome": "no_baseline",
+      "url": "https://www.oregon.gov/gov/Pages/executive-orders.aspx"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-perkins-plan-ii-a",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/688321"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-perkins-plan-ii-b",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/688606"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-perkins-plan-ii-c",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/688891"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-perkins-plan-ii-d",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/689176"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "wa-perkins-plan-portal",
+      "outcome": "no_baseline",
+      "url": "https://perkins.ed.gov/"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28a-700",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.700&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28a-245",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.245&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28a-150-265",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.150&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28a-150-275",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.150&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28a-150-500",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.150&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28a-230-010",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.230&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28a-230-097",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.230&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28a-300-080",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.300&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28a-300-230",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.300&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28a-300-380",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.300&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28a-410-050",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28A.410&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28b-50-252",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28b-50-531",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28b-50-880",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28b-50-945",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28c-18-020",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28C.18&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-rcw-28c-04-520",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=28C.04&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-wac-392-600",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=392-600&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-wac-181-77",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=181-77&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-wac-181-77a",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=181-77A&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-wac-131-16-091",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=131-16&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-wac-180-18-100",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=180-18&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-wac-392-121-138",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=392-121&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-wac-392-121-187",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=392-121&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-wac-392-121-465",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=392-121&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-wac-392-121-570",
+      "outcome": "unchanged",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=392-121&full=true"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-eo-99-02",
+      "outcome": "unchanged",
+      "url": "https://governor.wa.gov/sites/default/files/exe_order/eo_99-02.pdf"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-sbctc-policy-2-20-30",
+      "outcome": "unchanged",
+      "url": "https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/chapter-2.aspx"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-sbctc-policy-4-20-10",
+      "outcome": "unchanged",
+      "url": "https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/chapter-4.aspx"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-sbctc-policy-4-40",
+      "outcome": "unchanged",
+      "url": "https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/chapter-4.aspx"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-sbctc-policy-4-60-30",
+      "outcome": "unchanged",
+      "url": "https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/chapter-4.aspx"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-sbctc-par-guidelines",
+      "outcome": "unchanged",
+      "url": "https://www.sbctc.edu/resources/documents/colleges-staff/programs-services/professional-technical/par-guidelines-2026.pdf"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-sbctc-centers-of-excellence-procedures",
+      "outcome": "unchanged",
+      "url": "https://www.sbctc.edu/resources/documents/colleges-staff/policies-rules/policy-manual/centers-of-excellence-procedures.pdf"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-sbctc-advisory-committee-procedures",
+      "outcome": "unchanged",
+      "url": "https://www.sbctc.edu/resources/documents/colleges-staff/policies-rules/policy-manual/college-advisory-committee-procedures.pdf"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-sbctc-wbl-programs",
+      "outcome": "unchanged",
+      "url": "https://www.sbctc.edu/resources/documents/colleges-staff/policies-rules/policy-manual/work-based-learning-programs.pdf"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-sbctc-direct-transcription-guidelines",
+      "outcome": "unchanged",
+      "url": "https://www.sbctc.edu/resources/documents/colleges-staff/policies-rules/policy-manual/guidelines-for-articulation-using-the-direct-transcription-method.pdf"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-sbctc-perkins-grant-guidelines",
+      "outcome": "unchanged",
+      "url": "https://www.sbctc.edu/resources/documents/colleges-staff/grants/perkins/perkins-plan/fy27-perkins-plan-grant-guidelines.pdf"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-ospi-cte-approval",
+      "outcome": "changed",
+      "url": "https://ospi.k12.wa.us/student-success/career-technical-education-cte/cte-course-and-program-approval"
+    },
+    {
+      "group": "washington",
+      "had_baseline": true,
+      "id": "wa-ospi-statewide-course-equivalencies",
+      "outcome": "changed",
+      "url": "https://ospi.k12.wa.us/student-success/career-technical-education-cte/cte-resources-essentials/statewide-course-equivalencies"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "wa-ospi-cte-curriculum-framework",
+      "outcome": "no_baseline",
+      "url": "https://ospi.k12.wa.us/sites/default/files/2023-10/cte_curriculum_framework.docx"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "wa-ospi-preparatory-course-criteria-form",
+      "outcome": "no_baseline",
+      "url": "https://ospi.k12.wa.us/sites/default/files/2023-08/preparatory-course-criteria-form_0.docx"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-rcw-title-28a",
+      "outcome": "no_baseline",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?Cite=28A"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-rcw-title-28b",
+      "outcome": "no_baseline",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?Cite=28B"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-rcw-title-28c",
+      "outcome": "no_baseline",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?Cite=28C"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-wac-title-392",
+      "outcome": "no_baseline",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?Cite=392"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-wac-title-180",
+      "outcome": "no_baseline",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?Cite=180"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-wac-title-181",
+      "outcome": "no_baseline",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?Cite=181"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-wac-title-131",
+      "outcome": "no_baseline",
+      "url": "https://app.leg.wa.gov/WAC/default.aspx?Cite=131"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-wtb-perkins",
+      "outcome": "no_baseline",
+      "url": "https://wtb.wa.gov/about-us/carl-perkins-cte/"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-dol-wa-plan",
+      "outcome": "fetch_failed",
+      "url": "https://wioaplans.dol.gov/node/585436"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-sbctc-policy-manual",
+      "outcome": "no_baseline",
+      "url": "https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/default.aspx"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-sbctc-professional-technical",
+      "outcome": "no_baseline",
+      "url": "https://www.sbctc.edu/colleges-staff/programs-services/professional-technical/default.aspx"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-sbctc-cte-dual-credit",
+      "outcome": "no_baseline",
+      "url": "https://www.sbctc.edu/colleges-staff/programs-services/cte-dual-credit/default.aspx"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-sbctc-career-launch",
+      "outcome": "no_baseline",
+      "url": "https://www.sbctc.edu/career-launch/career-launch-endorsement-review.aspx"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-sbctc-perkins-grant",
+      "outcome": "no_baseline",
+      "url": "https://www.sbctc.edu/colleges-staff/grants/perkins-grant.aspx"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-ospi-cte",
+      "outcome": "no_baseline",
+      "url": "https://ospi.k12.wa.us/student-success/career-technical-education-cte"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-ospi-skill-centers",
+      "outcome": "no_baseline",
+      "url": "https://ospi.k12.wa.us/student-success/career-technical-education-cte/cte-skills-centers"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-ospi-perkins",
+      "outcome": "no_baseline",
+      "url": "https://ospi.k12.wa.us/student-success/career-technical-education-cte/carl-d-perkins-act"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-ospi-cip-codes",
+      "outcome": "no_baseline",
+      "url": "https://ospi.k12.wa.us/student-success/career-technical-education-cte/cte-resources-essentials/cip-codes"
+    },
+    {
+      "group": "washington",
+      "had_baseline": false,
+      "id": "watch-wa-governor-executive-orders",
+      "outcome": "no_baseline",
+      "url": "https://governor.wa.gov/office-governor/official-actions/executive-orders"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-perkins-plan-cover",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/Perkins-V-State-of-Wisconsin-Plan-April-2026.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-perkins-plan-a",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/Perkins-V-State-of-Wisconsin-Plan-April-2026.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-perkins-plan-b",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/Perkins-V-State-of-Wisconsin-Plan-April-2026.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-perkins-plan-c",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/Perkins-V-State-of-Wisconsin-Plan-April-2026.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-perkins-plan-d",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/Perkins-V-State-of-Wisconsin-Plan-April-2026.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-perkins-plan-app-a",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/Perkins-V-State-of-Wisconsin-Plan-April-2026.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-perkins-plan-app-b",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/Perkins-V-State-of-Wisconsin-Plan-April-2026.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-perkins-plan-app-c",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/Perkins-V-State-of-Wisconsin-Plan-April-2026.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-38-001",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/38.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-38-01",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/38.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-38-04",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/38.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-38-12",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/38.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-38-14",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/38.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-38-24",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/38.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-38-27",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/38.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-38-28",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/38.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-38-32",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/38.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-38-33",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/38.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-38-40",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/38.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-106-01-6",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/106.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-106-12",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/106.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-106-13",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/106.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-106-273",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/106.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-106-275",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/106.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-115-28-30",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/115.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-118-191",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/118.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-118-33-credit",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/118.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-118-33-g",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/118.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-118-34",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/118.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-stat-121-02-1-m",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/121.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-tcs-3",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/code/admin_code/tcs/3.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-tcs-9",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/code/admin_code/tcs/9.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-pi-20",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/code/admin_code/pi/20.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-pi-26",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/code/admin_code/pi/26.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-pi-34-037",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/code/admin_code/pi/34.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-pi-34-072",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/code/admin_code/pi/34.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-pi-34-084",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/code/admin_code/pi/34.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-pi-8-01-k",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/code/admin_code/pi/8.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-pi-8-01-m",
+      "outcome": "unchanged",
+      "url": "https://docs.legis.wisconsin.gov/code/admin_code/pi/8.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-policy-300",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/WTCS-Board-Policy-Manual.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-policy-309",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/WTCS-Board-Policy-Manual.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-policy-310",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/WTCS-Board-Policy-Manual.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-policy-312",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/WTCS-Board-Policy-Manual.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-policy-317",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/WTCS-Board-Policy-Manual.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-policy-322",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/WTCS-Board-Policy-Manual.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-policy-323",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/WTCS-Board-Policy-Manual.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-policy-404",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/WTCS-Board-Policy-Manual.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-policy-407",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/WTCS-Board-Policy-Manual.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-policy-601",
+      "outcome": "unchanged",
+      "url": "https://www.wtcsystem.edu/assets/WTCS-Board-Policy-Manual.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-esm",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/08/WTCS-ESM-Complete-2026-0925.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-aid-code-definitions",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2023/08/Aid-Code-Definitions.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-credential-credit-range-rules",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/07/WTCS-Credential-Credit-Range-Rules-2026-1030.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-focus-areas",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/05/WTCS-Focus-Areas-Requirements-and-Guidance_final_5.22.2026.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-third-party-engagement",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/04/WTCS-Third-Party-Engagement-Instruction-Curriculum-2026-0430.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-cip-soc-protocol",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/12/CIP-SOC-Guidance.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-perkins-grant-guidelines",
+      "outcome": "fetch_failed",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/09/FY-2027-2028-Perkins-Grant-Guidelines-September.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-state-grant-guidelines",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/07/FY-2027-2028-State-Grant-Guidelines-September.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-perkins-accountability-guide",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/11/Perkins-V-Accountability-Guide-2026.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-perkins-monitoring",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/08/PerkinsV_Monitoring_Updated-1.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-perkins-clna-data-guide",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/01/2025-Comprehensive-Local-Needs-Assessment-Data-Guide.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-perkins-special-populations",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/07/Collecting-Perkins-Special-Populations.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-dpi-perkins-grant-instructions",
+      "outcome": "unchanged",
+      "url": "https://dpi.wi.gov/media/27576/download?inline"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-dpi-perkins-ssq",
+      "outcome": "unchanged",
+      "url": "https://dpi.wi.gov/media/27571/download?inline"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-dpi-perkins-clna-guide",
+      "outcome": "unchanged",
+      "url": "https://dpi.wi.gov/media/41679/download?inline"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-dpi-perkins-budgeting",
+      "outcome": "unchanged",
+      "url": "https://dpi.wi.gov/media/27575/download?inline"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-dpi-perkins-grant-terms",
+      "outcome": "unchanged",
+      "url": "https://dpi.wi.gov/media/27581/download?inline"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-dpi-perkins-activities",
+      "outcome": "unchanged",
+      "url": "https://dpi.wi.gov/media/27570/download?inline"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-dpi-cte-equivalency",
+      "outcome": "unchanged",
+      "url": "https://dpi.wi.gov/cte/equivalency"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-dpi-wbl-criteria",
+      "outcome": "unchanged",
+      "url": "https://dpi.wi.gov/cte/work-based-learning"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-dwd-cte-shortage-list",
+      "outcome": "unchanged",
+      "url": "https://dwd.wisconsin.gov/sites/default/files/2026-10/2026-cte-industry-shortage.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-dwd-cte-certification-list",
+      "outcome": "unchanged",
+      "url": "https://dwd.wisconsin.gov/sites/default/files/2026-04/2027-cte-certification-list.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-dwd-cte-claims-howto",
+      "outcome": "unchanged",
+      "url": "https://dwd.wisconsin.gov/sites/default/files/2026-06/how-to-file-cte.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-apply-portal-guide",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/08/WTCS-Apply-Portal-Guide-updated-7.13.26.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-grant-rubric-career-pathways",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/07/Grant-Rubric-Career-Pathways-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-grant-rubric-completion",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/07/Grant-Rubric-Completion-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-grant-rubric-core-industries",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/07/Grant-Rubric-Core-Industries-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-grant-rubric-developing-markets",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/07/Grant-Rubric-Developing-Markets-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-grant-rubric-prof-growth",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/07/Grant-Rubric-Prof-Growth-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": true,
+      "id": "wi-wtcs-grant-rubric-wbl",
+      "outcome": "unchanged",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/07/Grant-Rubric-WBL-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-perkins-plan-portal",
+      "outcome": "no_baseline",
+      "url": "https://perkins.ed.gov/"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-3-1",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-3-1-Concept-Approval-Criteria-Accessibility-Version.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-3-2",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-3-2-Program-Approval-Criteria-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-4-1",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-4-1-Proposal-for-ETD-or-PW-Accessible-Version.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-4-2",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2022/11/Form-4-2-Embedded-Proposed-Curriculum-Acces.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-6-1",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-6-1-Program-Title-Number-Change-Form.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-6-3",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/08/Form-6-3-Program-Suspension-1.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-6-4",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/04/Form-6-4-Program-Discontinuance-2021-0826.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-6-6",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-6-6-Embedded-Parent-Change-Accessible-Version.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-6-7",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-6-7-Embed-Existing-Tech-Diploma-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-8-1",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/05/ESM-Form-8-1-New-Apprenticeship-Program-Approval-2026-0529-1.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-8-2",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/12/ESM-Form-8-2-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-9-1",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-9-1-Phase-1-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-9-2",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-9-2-Phase-2-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-9-3",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2021/01/Form-9-3-Third-Party-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-9-4",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-9-4-Phase-1-Revision-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-9-5",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-9-5-Phase-2-Revision-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-12-1",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2021/01/Form-12-1-Articulation-Cover-Page-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-13-1",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-13-1-ITS-Program-Plan-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-16-1",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-16-1-Agreement-Creation-Accessible-Version.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-16-2",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-16-2-Shared-Program-Financial-Aid-Agreement-Accessible-Version.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-16-3",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-16-3-Shared-Agreement-Courses-Accessible.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-esm-form-16-4",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-16-4-Agreement-Dissolution-Accessible-Version.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-dpi-equivalency-form-ag",
+      "outcome": "no_baseline",
+      "url": "https://dpi.wi.gov/media/55488/download?inline"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-dpi-equivalency-form-fs",
+      "outcome": "no_baseline",
+      "url": "https://dpi.wi.gov/media/55489/download?inline"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-dpi-equivalency-form-te",
+      "outcome": "no_baseline",
+      "url": "https://dpi.wi.gov/media/55490/download?inline"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-dpi-equivalency-crosswalk-ag",
+      "outcome": "no_baseline",
+      "url": "https://dpi.wi.gov/media/55484/download?inline"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-dpi-equivalency-crosswalk-fcs",
+      "outcome": "no_baseline",
+      "url": "https://dpi.wi.gov/media/55486/download?inline"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-dpi-equivalency-crosswalk-te",
+      "outcome": "no_baseline",
+      "url": "https://dpi.wi.gov/media/55487/download?inline"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-dpi-equivalency-course-list",
+      "outcome": "no_baseline",
+      "url": "https://dpi.wi.gov/media/55485/download?inline"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-wtcs-perkins-clna-template",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/09/CLNA_Template_2026_withCitations.docx"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-wtcs-perkins-local-plan-template",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2023/08/Perkins-Local-Plan-Template-1.docx"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-wtcs-perkins-improvement-plan-template",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2020/04/Perkins-Local-Improvement-Plan.docx"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-wtcs-perkins-data-template",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/05/PerkinsStrengtheningPrograms_data_template-1.xlsx"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-wtcs-apprenticeship-grant-report",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2023/11/Apprenticeship-Grant-Report.docx"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-wtcs-perkins-grant-report",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2023/11/Perkins-Grant-Report.docx"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-wtcs-perkins-grant-report-gaps",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/07/Perkins-Grant-Report-Targeting-Attainment-Gaps.docx"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-wtcs-state-grant-report-1",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/10/State-Grant-Report-1-Year-Grants.docx"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-wtcs-state-grant-report-2",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/10/State-Grant-Report-2-Year-Grants.docx"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-wtcs-occupational-competency-portfolio",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2021/05/Occupational-Competency-Participant-Portfolio.docx"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-wtcs-occupational-competency-form",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/wp-content/uploads/2020/04/Occupational-Competency-Participant-Form-Accessible.xlsx"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-mou-cte-career-pathways-2016",
+      "outcome": "no_baseline",
+      "url": "https://www.wtcsystem.edu/assets/Perkins-V-State-of-Wisconsin-Plan-April-2026.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "wi-mou-dwd-dpi-cte-incentive-grants",
+      "outcome": "no_baseline",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/106.pdf"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-wtcs-perkins-plan-page",
+      "outcome": "no_baseline",
+      "url": "https://www.wtcsystem.edu/impact/priorities/perkins-state-plan/"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-wtcs-board-policies",
+      "outcome": "no_baseline",
+      "url": "https://www.wtcsystem.edu/about/wtcs-board/board-policies/"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-wtcs-esm-page",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/educational-services/instructional-resources/educational-services-manual/"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-wtcs-esm-forms",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/educational-services/instructional-resources/educational-services-manual/esm-forms/"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-wtcs-tsa-cip",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/educational-services/instructional-resources/technical-skills-attainment-cip/"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-wtcs-perkins-grant-guidelines",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/perkins/grant-guidelines/"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-wtcs-perkins-resources",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/perkins/resources/"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-wtcs-perkins-accountability",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/perkins/accountability/"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-wtcs-grant-resources",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/application-forms/"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-wtcs-state-grants",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/state-grants/"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-wtcs-state-grant-guidelines",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/state-grants/grant-guidelines/"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-wtcs-legislation-policy",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/priorities-policies/state-law-policy/"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-wtcs-fqas",
+      "outcome": "no_baseline",
+      "url": "https://mywtcs.wtcsystem.edu/educational-services/fqas/"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-legis-tcs-code",
+      "outcome": "no_baseline",
+      "url": "https://docs.legis.wisconsin.gov/code/admin_code/tcs"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-legis-pi-code",
+      "outcome": "no_baseline",
+      "url": "https://docs.legis.wisconsin.gov/code/admin_code/pi"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-legis-ch38",
+      "outcome": "no_baseline",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/38"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-legis-executive-orders",
+      "outcome": "no_baseline",
+      "url": "https://docs.legis.wisconsin.gov/code/executive_orders"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-dpi-cte",
+      "outcome": "no_baseline",
+      "url": "https://dpi.wi.gov/cte"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-dpi-perkins-formula-grants",
+      "outcome": "no_baseline",
+      "url": "https://dpi.wi.gov/cte/carl-perkins/grants/formula-grants"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-dpi-perkins-finance",
+      "outcome": "no_baseline",
+      "url": "https://dpi.wi.gov/cte/carl-perkins/finance"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-dpi-incentive-grants",
+      "outcome": "no_baseline",
+      "url": "https://dpi.wi.gov/cte/technical-incentive"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-dpi-career-clusters",
+      "outcome": "no_baseline",
+      "url": "https://dpi.wi.gov/cte/career-clusters"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-dpi-technical-education-diploma",
+      "outcome": "no_baseline",
+      "url": "https://dpi.wi.gov/cte/resources/technical-education"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-dpi-youth-apprenticeship",
+      "outcome": "no_baseline",
+      "url": "https://dpi.wi.gov/cte/youth-apprenticeship"
+    },
+    {
+      "group": "wisconsin",
+      "had_baseline": false,
+      "id": "watch-dwd-cte-incentive",
+      "outcome": "no_baseline",
+      "url": "https://dwd.wisconsin.gov/det/cteincentive/"
+    }
+  ],
+  "totals": {
+    "archive_unreadable": 0,
+    "changed": 16,
+    "fetch_failed": 31,
+    "no_baseline": 233,
+    "total": 750,
+    "unchanged": 470,
+    "unreadable_json": 0,
+    "watch_path_missing": 0
+  }
+}

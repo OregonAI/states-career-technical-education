@@ -1,6 +1,6 @@
 # STATUS — State Career and Technical Education Policy
 
-Generated 2026-11-20. Non-authoritative; see DISCLAIMER.md.
+Generated 2026-12-02. Non-authoritative; see DISCLAIMER.md.
 
 ## Documents by type
 

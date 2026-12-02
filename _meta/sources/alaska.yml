@@ -451,6 +451,7 @@ sources:
   currency_note: The page and the file name date the letter 6-30-2020; the letter prints 'July 1, 2020'. Read through the
     Fetcher on 2026-11-20.
 - id: ak-perkins-plan-portal
+  sha256: "cd3ef96dace1e3f739607b5eca3c172f30030193c959178366fce2b146594a86"
   url: https://perkins.ed.gov/
   format: html
   citation: Alaska Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the Perkins
@@ -823,6 +824,7 @@ sources:
   currency_note: 26 pages; page 25 is a blank colour page with no text layer (viewed as an image 2026-11-20), listed in no_text_pages.
     Read through the Fetcher on 2026-11-20. It is an addendum to, not a replacement of, the 2010 plan.
 - id: ak-awib-policy-100-2014
+  sha256: "080a68ee75c0d5ae1433716e4e2a605df1832c7e061d16a3657ff7cd31c745e0"
   url: https://awib.alaska.gov/forms/AWIB_Policy_100-2014.pdf
   format: pdf
   citation: AWIB Policy 100-2014 (effective January 1, 2014; revised May 24, 2016)
@@ -898,6 +900,7 @@ sources:
     is 'similar', not the same; whether the plan makes this list binding on districts is the owner's call (open question).
     Fetched through the Fetcher on 2026-11-20.
 - id: ak-deed-form-05-24-016
+  sha256: "377550e57ea67232369d1119d6d5e574b0e7190ae84c842d0e7c214dc6c8c016"
   url: https://education.alaska.gov/forms/05-24-016.docx
   format: docx
   citation: DEED Form 05-24-016
@@ -918,6 +921,7 @@ sources:
   why_relevant: The combined CLNA and Four-Year Plan reporting form that the 2024 revisions notice describes as combining
     two documents 'into one template'; the form recipients file in DEED's Grants Management System.
 - id: ak-deed-form-05-20-036a
+  sha256: "36a27861f4542ff9dd9418e71eca844ec089c8141a892dc379cbf04565304569"
   url: https://education.alaska.gov/forms/05-20-036a.docx
   format: docx
   citation: DEED Form 05-20-036a
@@ -937,6 +941,7 @@ sources:
     CTE programs of study, recruitment, retention and training of CTE educators, equity and access) that recipients complete.
     Its guidance text overlaps the 2020 plan''s Appendix C (ak-perkins-plan-app-c).'
 - id: ak-deed-form-05-20-035
+  sha256: "96f7e56c6fadd773f056392a3c488ec742cc838656b0e3d69177e3df1f31d83b"
   url: https://education.alaska.gov/forms/05-20-035.docx
   format: docx
   citation: DEED Form 05-20-035
@@ -957,6 +962,7 @@ sources:
   why_relevant: The template a district fills in to have a CTE program of study approved by DEED; its guidance is the 2020
     plan's Appendix A (ak-perkins-plan-app-a).
 - id: ak-deed-form-05-20-038
+  sha256: "f1757fb8575e4a150375f52f28c4dc0ee69de1012418ef5c50155344fbd90793"
   url: https://education.alaska.gov/forms/05-20-038.docx
   format: docx
   citation: DEED Form 05-20-038
@@ -977,6 +983,7 @@ sources:
   why_relevant: The course crosswalk form DEED requires for each CTE course ('DEED/CTE requires a course crosswalk form for
     each course', plan II.B), showing the standards each topic addresses.
 - id: ak-deed-form-05-21-021
+  sha256: "6ea60d28438aecb5b16be752b7fb940cf4b4156ce8f03407b0db38033b37104f"
   url: https://education.alaska.gov/forms/05-21-021.docx
   format: docx
   citation: DEED Form 05-21-021
@@ -1021,6 +1028,7 @@ sources:
     designation in nearly the same words; neither order says it replaces the other (see left_out). Whether the designation
     still operates under the current federal law it cites by its 1987 name is not stated: UNVERIFIED.'
 - id: watch-deed-perkins-plan-page
+  sha256: "9fc5453023e493d27fe6f5a5b3f51dbae7ba39aa0314e3f93059a452585b9310"
   url: https://education.alaska.gov/cte/perkins-state-plan
   format: html
   citation: DEED, Alaska Career and Technical Education Perkins State Plan page
@@ -1035,6 +1043,7 @@ sources:
   why_relevant: 'The plan page of record: lists the 2020 approved plan, the ED approval letter and the newest item, the proposed
     revisions. A new plan, a restated plan or an approved revision shows up here first.'
 - id: watch-deed-cte
+  sha256: "88643d0adcdee58d464059f3cb3491a3c0311b6a346c92ad8b40fbf7e752b654"
   url: https://education.alaska.gov/cte
   format: html
   citation: DEED, Career & Technical Education (CareerTech) page
@@ -1049,6 +1058,7 @@ sources:
   why_relevant: 'DEED''s CTE home page: Perkins tools, informational documents, required Perkins forms and guidance, and resources
     (every link reconciled in left_out or seeded).'
 - id: watch-deed-forms
+  sha256: "2d89e3b9e53211a9c431edbfbe81bb6911cf5fd640abb1651fbcae155c428b06"
   url: https://education.alaska.gov/forms
   format: html
   citation: DEED, Forms index (Career & Technical Education section)
@@ -1063,6 +1073,7 @@ sources:
   why_relevant: DEED's forms index, with a Career & Technical Education section (05-20-035, 05-20-036a, 05-20-038, 05-21-021,
     05-24-016, 05-24-016b and the FY27 Perkins professional development RFA 05-26-015).
 - id: watch-deed-state-board
+  sha256: "89adb4ebea23318d8ac8bc9f9a6036223d83aa42eea70d185d4580e308d680c7"
   url: https://education.alaska.gov/State_Board
   format: html
   citation: State Board of Education and Early Development page
@@ -1077,6 +1088,7 @@ sources:
   why_relevant: 'The State Board''s page: bylaws, resolutions (2023 to 2026 listed on the page, none about CTE), annual reports
     to the Legislature and meeting packets. A CTE resolution would appear here.'
 - id: watch-deed-regs
+  sha256: "85dc2032582cdb42ef6f772f0127ba47bf96ac286001abc62363eedde34ec7a1"
   url: https://education.alaska.gov/regs
   format: html
   citation: DEED, Regulations (notices of proposed changes)
@@ -1091,6 +1103,7 @@ sources:
   why_relevant: DEED's page for proposed changes to its regulations (on 2026-11-20 it carries a notice on local contributions,
     not CTE). A proposed CTE rule would appear here.
 - id: watch-as-title-14-toc
+  sha256: "fe895316e440426c7a75db1028425e9e6870c407de0b94d6e498c25d6912b4b1"
   url: https://www.akleg.gov/basis/statutes.asp?media=js&type=TOC&title=14
   format: html
   citation: Alaska Statutes, Title 14 chapter list
@@ -1105,6 +1118,7 @@ sources:
   why_relevant: The chapter index of Title 14 as the Legislature serves it; a new or renamed chapter shows here. Chapter 35
     (Vocational Education) is the whole-chapter entry.
 - id: watch-as-14-17
+  sha256: "a3d9c423f7dd32629b6ed46872db97c59f58753088111a0cb9b7d35bdebdd77b"
   url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14.17.001&secEnd=14.17.999
   format: html
   citation: AS chapter 14.17 (Financing of Public Schools)
@@ -1118,6 +1132,7 @@ sources:
   watch_only: true
   why_relevant: Chapter page watched for amendments to AS 14.17.420 and to the foundation formula it feeds (14.17.410).
 - id: watch-as-14-20
+  sha256: "780d8fd9ff57d2ddc9a8da17a1a4978840152b74ebd88a36b2ecfa2dca1dac5d"
   url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14.20.001&secEnd=14.20.999
   format: html
   citation: AS chapter 14.20 (Teachers and School Personnel)
@@ -1131,6 +1146,7 @@ sources:
   watch_only: true
   why_relevant: Chapter page watched for amendments to AS 14.20.025 and for new CTE certificate provisions.
 - id: watch-as-23-15
+  sha256: "b11091c569b6eecbed078ae56a0f33822581717453a22ea5dc2a9d3b2a0b2f22"
   url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=23.15.001&secEnd=23.15.999
   format: html
   citation: AS chapter 23.15 (Employment Services)
@@ -1145,6 +1161,7 @@ sources:
   why_relevant: Chapter page watched for amendments to AS 23.15.820 - 23.15.850 and for new technical and vocational education
     provisions (the vocational rehabilitation and workforce board sections in it are left out).
 - id: watch-as-37-10
+  sha256: "d7bad4f1e6d6da204dbc664c6eaa31fdc9416e1fa1b4d449aa15ca333a0538d1"
   url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=37.10.001&secEnd=37.10.999
   format: html
   citation: AS chapter 37.10 (Public Finance)
@@ -1158,6 +1175,7 @@ sources:
   watch_only: true
   why_relevant: Chapter page watched for amendments to AS 37.10.200 (vocational education account).
 - id: watch-aac-title-4-toc
+  sha256: "17a3d8eb7cd4cd2a080c0bc7b9c90bed117d720e530613fcae89d46dddd2bc0b"
   url: https://www.akleg.gov/basis/aac.asp?media=js&type=TOC&title=4
   format: html
   citation: Alaska Administrative Code, Title 4 chapter list
@@ -1172,6 +1190,7 @@ sources:
   why_relevant: The chapter index of 4 AAC as the Legislature serves it; a new or renamed chapter shows here. Chapter 51 (Vocational
     Education) is the whole-division entry.
 - id: watch-aac-4-12
+  sha256: "37b4eda94e7257cbfa2e729e026f9f5131e7daec026ccd230d7ba3d18e255682"
   url: https://www.akleg.gov/basis/aac.asp?media=print&secStart=4.12.001&secEnd=4.12.999
   format: html
   citation: 4 AAC chapter 12 (Certification of Professional Teachers)
@@ -1186,6 +1205,7 @@ sources:
   why_relevant: Chapter page watched for amendments to 4 AAC 12.372 and 12.385 and any new CTE certificate or endorsement
     rule (4 AAC 12.396, which mentions CTE experience as one route to an endorsement, is left out).
 - id: watch-aac-title-8-toc
+  sha256: "7e770f27c74bcb11b23635a8f0ed39dece1f3c9eadcb2937c6cd884b6554b42c"
   url: https://www.akleg.gov/basis/aac.asp?media=js&type=TOC&title=8
   format: html
   citation: Alaska Administrative Code, Title 8 part list
@@ -1200,6 +1220,7 @@ sources:
   why_relevant: The part index of 8 AAC; Part 6 is 'Alaska Technical and Vocational Education Program (8 AAC 82.100)'. 8 AAC
     86, the grant rules, is the whole-division entry.
 - id: watch-awib-tvep
+  sha256: "f2c2a241efde1e9a516614249a55e2266be6878655189e6225a2c67c5e85e4be"
   url: https://awib.alaska.gov/training-programs/tvep.htm
   format: html
   citation: AWIB, Alaska Technical Vocational Education Program (TVEP) page
@@ -1215,6 +1236,7 @@ sources:
     education that it names (''Alaska''s Future Workforce Strategic Policies and Investment Blueprint'', not found as a file
     on the page).'
 - id: watch-awib-resolutions
+  sha256: "0928d0e8654d829c9bd77ad74df5ca5507d24b1ecee46cd17843e7efda43b527"
   url: https://awib.alaska.gov/resolutions.htm
   format: html
   citation: AWIB, Board Resolutions page
@@ -1229,6 +1251,7 @@ sources:
   why_relevant: AWIB's list of Board resolutions, newest first (2025 to 2000). A new resolution about CTE would appear here;
     10-01, 10-03, 17-04 and 18-05 are seeded from it.
 - id: watch-awib-plans-policies
+  sha256: "ae8680d29673286a9f9fd55f3f46bc8f8eb1962556fc186247077e8021753d11"
   url: https://awib.alaska.gov/ppi.htm
   format: html
   citation: AWIB, Plans, Policies and Initiatives page
@@ -1243,6 +1266,7 @@ sources:
   why_relevant: AWIB's list of plans, TVEP and training program reports and board policies (the 2010 CTE plan, the 2018 addendum
     and AWIB policy 100-2014 are seeded from it; the other rows are reconciled in left_out).
 - id: watch-governor-admin-orders
+  sha256: "b606576f8f96c49410eb954b806d8d464cf79299e8430431e8ff706c43906ed9"
   url: https://gov.alaska.gov/administrative-orders/
   format: html
   citation: Office of the Governor, Administrative Orders index

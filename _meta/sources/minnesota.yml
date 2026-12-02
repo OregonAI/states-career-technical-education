@@ -142,6 +142,7 @@ sources:
     apart; the answer is the state's text, the prompts are left out (spec, Perkins plans 2).
   jurisdiction: minnesota
 - id: mn-perkins-plan-portal
+  sha256: "cd3ef96dace1e3f739607b5eca3c172f30030193c959178366fce2b146594a86"
   url: https://perkins.ed.gov/
   format: html
   citation: Minnesota Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the
@@ -1624,6 +1625,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-form-assurances
+  sha256: "a7b28ef393c70c8989ec29c4d0f03afcedf5b711c6526304f8c5e00b46805f2e"
   url: https://www.minnstate.edu/system/cte/perkins-local-application/documents/statement-of-assurance-fy27-template.docx
   format: docx
   citation: 'Minnesota State, Perkins local application: Statements of Assurance (FY27)'
@@ -1642,6 +1644,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-form-local-application
+  sha256: "61ead5eb75e72f544d054eb26163df6c1fca5e2da121a365135c9890fa9e6d0d"
   url: https://www.minnstate.edu/system/cte/perkins-local-application/documents/perkins-v-local-application-narrative-fy27-template.docx
   format: docx
   citation: 'Minnesota State, Perkins local application: Perkins V Local Application (FY27)'
@@ -1660,6 +1663,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-form-clna-results
+  sha256: "70ac8c21357198fc1f201e75be30f891506a271e0a7b369bdd110450336340f2"
   url: https://www.minnstate.edu/system/cte/perkins-local-application/documents/clna-results-priorities-template.docx
   format: docx
   citation: 'Minnesota State, Perkins local application: CLNA Results & Priorities (FY27)'
@@ -1678,6 +1682,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-form-budget
+  sha256: "6723597fa6a1952cc74056068d39c6e7aca4f7e61224631f42e94aa703397160"
   url: https://www.minnstate.edu/system/cte/perkins-local-application/combined-secondary-postsecondary-budget-fy27-template.xlsx
   format: xlsx
   citation: 'Minnesota State, Perkins local application: Combined Secondary Postsecondary Budget (FY27)'
@@ -1696,6 +1701,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-form-budget-revised
+  sha256: "e9da0a89a5d483cc3b2024e5660113a7d7f0329a12018c29fc82c1dd9163e71a"
   url: https://www.minnstate.edu/system/cte/perkins-local-application/revised-combined-secondary-postsecondary-budget-fy27-5-4-2026.xlsx
   format: xlsx
   citation: 'Minnesota State, Perkins local application: Revised combined secondary postsecondary budget (FY27), file dated
@@ -1716,6 +1722,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-perkins-form-improvement-plan
+  sha256: "b294469c8531c7a6bb19ad9396137074c2ca2251843b7a8c0e3dc19857701e92"
   url: https://www.minnstate.edu/system/cte/perkins-local-application/improvement-plan-template-5-08-2026.docx
   format: docx
   citation: 'Minnesota State, Perkins local application: Improvement Plan'
@@ -1735,6 +1742,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: mn-mde-cte-program-approval
+  sha256: "3d0c27f48b365f1b34df1ca7347a00b532e685bca8365e43ba74127db66adeee"
   url: https://education.mn.gov/MDE/dse/cte/progApp/index.htm
   format: html
   citation: Minnesota Department of Education, secondary CTE program approval, and the Table of Career and Technical Education
@@ -1773,6 +1781,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-guide-index
+  sha256: "15aa1969e0aced6b4ed5250e27841ad24ae0fc6e9299450dd8d89e0788ae124b"
   url: https://www.minnstate.edu/system/cte/operational-guide/index.html
   format: html
   citation: Minnesota Perkins V Operational Guide
@@ -1786,6 +1795,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-cte-resources
+  sha256: "3fe1c1c3878e491aad90ac3f81aa43efaca67b3d2c33bc0efe622215dd6ff6e6"
   url: https://www.minnstate.edu/system/cte/consortium-resources/index.html
   format: html
   citation: Operational Guide and Resources
@@ -1799,6 +1809,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-cte-home
+  sha256: "b36a6d097d6b748e4feb1d02459453aecd6c3f37ddca198cffe7a7440b3beef1"
   url: https://www.minnstate.edu/system/cte/index.html
   format: html
   citation: Minnesota Career and Technical Education
@@ -1812,6 +1823,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-cte-programs
+  sha256: "2d67d4e41f0b7acf45542eb9822511742f11b8cbb10c2d5a767840575eb5e5ed"
   url: https://www.minnstate.edu/system/cte/programs/index.html
   format: html
   citation: Minnesota Programs of Study
@@ -1825,6 +1837,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-cte-local-application
+  sha256: "9e2a6250e7171a67fa4ae2e1cb7c86ce7f55928d5df060201c265ecb790cbb6b"
   url: https://www.minnstate.edu/system/cte/perkins-local-application/index.html
   format: html
   citation: Perkins Local Application
@@ -1838,6 +1851,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-board-policy-index
+  sha256: "ddc1f254e544a2a0a1dc315d1cdf9436ca83035629b8c46fefa025fd4f8b4d29"
   url: https://www.minnstate.edu/board/policy/index.html
   format: html
   citation: Minnesota State Board policies and procedures
@@ -1851,6 +1865,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-stat-136f
+  sha256: "89b144400466278a9c7ddf5f51408314c3f35cfd4473f2bee366ed1c2d683899"
   url: https://www.revisor.mn.gov/statutes/cite/136F/full
   format: html
   citation: Minn. Stat. chapter 136F
@@ -1865,6 +1880,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-stat-124d
+  sha256: "90c6bf10b6a8f657241e1a6ef67cbe184f420e4b571ab47c791566bfa7de0920"
   url: https://www.revisor.mn.gov/statutes/cite/124D/full
   format: html
   citation: Minn. Stat. chapter 124D
@@ -1879,6 +1895,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-stat-127a
+  sha256: "6d79d4392428f78db32fff97621f64546042df1df18e8af35b42b9cf6515b16d"
   url: https://www.revisor.mn.gov/statutes/cite/127A/full
   format: html
   citation: Minn. Stat. chapter 127A
@@ -1893,6 +1910,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-stat-175
+  sha256: "c8ad726f945b55640dd58edb6d6cfe847138993d07f4dbb92b5faec78f73a7a6"
   url: https://www.revisor.mn.gov/statutes/cite/175/full
   format: html
   citation: Minn. Stat. chapter 175
@@ -1907,6 +1925,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-stat-122a
+  sha256: "4e0d213af677b3a169f4d29d6a51204509d32a2fc5721431a86df77ee234b14d"
   url: https://www.revisor.mn.gov/statutes/cite/122A/full
   format: html
   citation: Minn. Stat. chapter 122A
@@ -1921,6 +1940,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-stat-120b
+  sha256: "11c70e9d351fc76f89fd6aec9be9452b5fb6ea41bd29a9330677e6fc600cf2c0"
   url: https://www.revisor.mn.gov/statutes/cite/120B/full
   format: html
   citation: Minn. Stat. chapter 120B
@@ -1935,6 +1955,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-stat-123a
+  sha256: "026ec71c98d10999d78010cdf482a3f3e4c6b90bc333493d5a213230c965b6f9"
   url: https://www.revisor.mn.gov/statutes/cite/123A/full
   format: html
   citation: Minn. Stat. chapter 123A
@@ -1949,6 +1970,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-stat-136d
+  sha256: "1e665876a48ef432a392a5d261ba4da215d88eda34e425386a0778871dd7196d"
   url: https://www.revisor.mn.gov/statutes/cite/136D/full
   format: html
   citation: Minn. Stat. chapter 136D
@@ -1963,6 +1985,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-rule-3505
+  sha256: "e1f49008eedd04b6354feeea5f44974c28d0a54fc798484e89889a3f4ae511d6"
   url: https://www.revisor.mn.gov/rules/3505/
   format: html
   citation: Minn. R. chapter 3505
@@ -1977,6 +2000,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-rule-3517
+  sha256: "6336562275fa87f3c9b1bdb6df6ea422dd0558f351071cbcc5545a55a18c7276"
   url: https://www.revisor.mn.gov/rules/3517/
   format: html
   citation: Minn. R. chapter 3517
@@ -1991,6 +2015,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-rule-8710
+  sha256: "d1763d7e5ded16304336117c7a52c3cbfa73991e422724b772ee3115cda14c85"
   url: https://www.revisor.mn.gov/rules/8710/
   format: html
   citation: Minn. R. chapter 8710
@@ -2005,6 +2030,7 @@ sources:
   jurisdiction: minnesota
   recheck: monthly
 - id: watch-eo-walz
+  sha256: "9861c43caecdb33537ce1f711ed02d0f8425a206fcad3bf3f3eb958a6ed43160"
   url: https://www.lrl.mn.gov/execorders/eoresults.aspx?gov=44
   format: html
   citation: Minnesota executive orders, Governor Walz
