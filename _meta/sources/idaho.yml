@@ -922,7 +922,7 @@ sources:
     Request FY27''.'
   why_relevant: 'The request a Perkins V subrecipient files for reimbursement of allowable costs (handbook, expenditure and
     reimbursement procedures).'
-- id: watch-cte-perkins-v
+- id: watch-id-cte-perkins-v
   url: https://cte.idaho.gov/find-funding/perkins-v/
   format: html
   citation: Perkins V (Idaho Division of Career Technical Education)
@@ -936,7 +936,7 @@ sources:
   watch_only: true
   why_relevant: 'The plan page of the eligible agency: it links the 2024 plan PDF, the Perkins Grant Award Notification letter,
     the Perkins Subrecipient Handbook and the Perkins Reimbursement form. Watched for a new plan file or handbook.'
-- id: watch-dol-idaho-plan
+- id: watch-id-dol-idaho-plan
   url: https://wioaplans.dol.gov/node/585241
   format: html
   citation: Idaho PYs 2026-2027 (Mod) (WIOA State Plan Portal)
@@ -950,7 +950,7 @@ sources:
   watch_only: true
   why_relevant: The combined plan whose Perkins section is held as id-perkins-plan-a to -d. Its 'Combined Plan Partner Program(s)'
     list names the Perkins CTE programs. Watched for a new plan cycle or a changed block.
-- id: watch-wdc-wioa-state-plan
+- id: watch-id-wdc-wioa-state-plan
   url: https://wdc.idaho.gov/workforce-innovation-opportunity-act/
   format: html
   citation: WIOA State Plan (Idaho Workforce Development Council)
@@ -963,7 +963,7 @@ sources:
   recheck: monthly
   watch_only: true
   why_relevant: The Council's page that links the Perkins V section of the 2026 plan and the full 2026 WIOA plan as PDFs.
-- id: watch-idaho-code-title-33
+- id: watch-id-idaho-code-title-33
   url: https://legislature.idaho.gov/statutesrules/idstat/Title33/
   format: html
   citation: Idaho Code Title 33 (Education)
@@ -977,7 +977,7 @@ sources:
   watch_only: true
   why_relevant: Index of Title 33. The chapters read for the seed list are 1 to 18, 20, 21, 24, 28, 30, 31, 34 to 37, 40,
     42 to 44, 46 to 48, 51, 52, 55, 56, 58, 61, 64, 65 and 70 and chapter 22; new CTE sections would appear here.
-- id: watch-idaho-code-33-22
+- id: watch-id-idaho-code-33-22
   url: https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH22/
   format: html
   citation: Idaho Code Title 33, Chapter 22 (section list)
@@ -990,7 +990,7 @@ sources:
   recheck: monthly
   watch_only: true
   why_relevant: The section list of the CTE chapter, held whole as id-idc-33-22; a new or repealed section shows here.
-- id: watch-sboe-idapa
+- id: watch-id-sboe-idapa
   url: https://boardofed.idaho.gov/board-of-education/policies-rules/idaho-education-rules-idapa/
   format: html
   citation: Idaho Education Rules (IDAPA)
@@ -1005,7 +1005,7 @@ sources:
   why_relevant: The Board's list of education rules and the current rulemaking cycle (2026-27), with proposed and temporary
     rule texts. It lists 55.01.03 and 55.01.04, the only IDAPA 55 chapters it names. The Division of Financial Management's
     rule search page (adminrules.idaho.gov/current-rules) draws its list by script, so it cannot be watched.
-- id: watch-sboe-policies-section-vii
+- id: watch-id-sboe-policies-section-vii
   url: https://boardofed.idaho.gov/board-of-education/policies-rules/board-policies/section-vii-division-of-career-technical-education/
   format: html
   citation: Board Policies, Section VII - Division of Career Technical Education
@@ -1018,7 +1018,7 @@ sources:
   recheck: monthly
   watch_only: true
   why_relevant: The index of the Board's CTE policies (VII.A to VII.D); a new VII policy shows here.
-- id: watch-sboe-policies-section-iii
+- id: watch-id-sboe-policies-section-iii
   url: https://boardofed.idaho.gov/board-of-education/policies-rules/board-policies/section-iii-postsecondary-affairs/
   format: html
   citation: Board Policies, Section III - Postsecondary Affairs
@@ -1032,7 +1032,7 @@ sources:
   watch_only: true
   why_relevant: The index of the Board's postsecondary policies; III.G, III.E and III.Z are the ones that touch CTE. Also
     where the Board posts redlines of policies under review.
-- id: watch-sboe-board-policies
+- id: watch-id-sboe-board-policies
   url: https://boardofed.idaho.gov/board-of-education/policies-rules/board-policies/
   format: html
   citation: Board Policies (Idaho State Board of Education)
@@ -1045,7 +1045,7 @@ sources:
   recheck: monthly
   watch_only: true
   why_relevant: The Board's policy library with its list of redlines under review (VII.C, III.G and others in October 2026).
-- id: watch-sboe-postsecondary-programs
+- id: watch-id-sboe-postsecondary-programs
   url: https://boardofed.idaho.gov/office-of-state-board/public-institution-resources/postsecondary-programs/
   format: html
   citation: Postsecondary Programs (Office of the State Board of Education)
@@ -1074,7 +1074,7 @@ sources:
   why_relevant: The Governor's list of orders by year, in the page's HTML (85 orders were listed on 2026-11-19). The orders
     with workforce, education or training in their titles were 2026-05 (seeded), 2024-02 and 2019-08 (workforce council, left
     out) and 2024-11 (phone-free learning, left out).
-- id: watch-cte-find-funding
+- id: watch-id-cte-find-funding
   url: https://cte.idaho.gov/find-funding/
   format: html
   citation: Find Funding (Idaho Division of Career Technical Education)
@@ -1102,7 +1102,7 @@ sources:
   watch_only: true
   why_relevant: Index of the Division's program areas and program-approval pages (program requests, technical advisory committees,
     pathway standards, assignment manual).
-- id: watch-cte-curricular-materials
+- id: watch-id-cte-curricular-materials
   url: https://cte.idaho.gov/programs/curricular-materials-review-adoption/
   format: html
   citation: Curricular Materials Review and Adoption (Idaho Division of Career Technical Education)
@@ -1116,7 +1116,7 @@ sources:
   watch_only: true
   why_relevant: The page that links the current program standards for the pathways under review (fy26 standards files) and
     the State Department of Education's CTE adoption guide.
-- id: watch-cte-teach-cte
+- id: watch-id-cte-teach-cte
   url: https://cte.idaho.gov/teach-cte/
   format: html
   citation: Teach CTE (Idaho Division of Career Technical Education)
