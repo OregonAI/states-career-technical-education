@@ -14,7 +14,7 @@ edits those lines by regex when it records a baseline).
 Rules: a key written twice anywhere in the file (e.g. two `sources:` blocks) fails; every entry has the required fields, non-empty; `doc_type` and
 `tags` take only values from domain.yml, and a document (not a watched index page) carries at least one
 `level-*` tag (docs/spec.md, Corpus rules 1), a perkins_plan all of them (spec, Levels); `format` is declared from a known set; ids and
-urls are unique, except that stubs may share one (ED's Perkins portal); a stub carries `stub_reason` and `issuing_body`; `stub` and `watch_only` are true booleans
+urls are unique, an id starts with its state's code (`<code>-` or `watch-<code>-`, #80), except that stubs may share one (ED's Perkins portal); a stub carries `stub_reason` and `issuing_body`; `stub` and `watch_only` are true booleans
 and never both. A state file with no entries fails.
 """
 from __future__ import annotations
@@ -29,6 +29,23 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 REQUIRED = ("id", "url", "format", "citation", "title", "doc_type", "jurisdiction", "tags",
             "why_relevant")
+# A state file is named for its jurisdiction (`oregon.yml`); every id in it starts with the USPS code,
+# `<code>-` or, for a watched index page, `watch-<code>-`, so states built in parallel cannot collide
+# (#80). The table holds every state, DC and the territories so a new state's PR edits no shared file.
+STATE_CODES = {
+    "alabama": "al", "alaska": "ak", "arizona": "az", "arkansas": "ar", "california": "ca",
+    "colorado": "co", "connecticut": "ct", "delaware": "de", "florida": "fl", "georgia": "ga",
+    "hawaii": "hi", "idaho": "id", "illinois": "il", "indiana": "in", "iowa": "ia", "kansas": "ks",
+    "kentucky": "ky", "louisiana": "la", "maine": "me", "maryland": "md", "massachusetts": "ma",
+    "michigan": "mi", "minnesota": "mn", "mississippi": "ms", "missouri": "mo", "montana": "mt",
+    "nebraska": "ne", "nevada": "nv", "new-hampshire": "nh", "new-jersey": "nj", "new-mexico": "nm",
+    "new-york": "ny", "north-carolina": "nc", "north-dakota": "nd", "ohio": "oh", "oklahoma": "ok",
+    "oregon": "or", "pennsylvania": "pa", "rhode-island": "ri", "south-carolina": "sc",
+    "south-dakota": "sd", "tennessee": "tn", "texas": "tx", "utah": "ut", "vermont": "vt",
+    "virginia": "va", "washington": "wa", "west-virginia": "wv", "wisconsin": "wi", "wyoming": "wy",
+    "district-of-columbia": "dc", "puerto-rico": "pr", "guam": "gu", "american-samoa": "as",
+    "northern-mariana-islands": "mp", "us-virgin-islands": "vi",
+}
 FORMATS = {"html", "pdf", "doc", "docx", "xlsx", "json", "xml", "txt"}
 
 
@@ -159,6 +176,19 @@ def check_left_out(name: str, left_out, seeded_urls: set) -> list[str]:
     return errors
 
 
+def check_id_prefixes(f: Path, entries: list) -> list[str]:
+    """Every id in state file `f` starts `<code>-` or `watch-<code>-` (the code is a whole token: `in-`
+    is not met by `indiana-...` or `info-...`)."""
+    code = STATE_CODES.get(f.stem)
+    if code is None:
+        return [f"{f.name}: no state code is registered for {f.stem!r} in STATE_CODES, so its id prefix "
+                f"cannot be checked: add it to src/check_seed_list.py"]
+    ok = (f"{code}-", f"watch-{code}-")
+    return [f"{f.name}: id {e['id']!r} must start with the state prefix {ok[0]!r} or {ok[1]!r}"
+            for e in entries if isinstance(e, dict) and isinstance(e.get("id"), str)
+            and not e["id"].startswith(ok)]
+
+
 def check_seed_dir(seed_dir, domain: dict) -> tuple[dict, list[str]]:
     """(the combined manifest `{"sources": [...]}`, problems) for a directory of per-state seed files."""
     seed_dir = Path(seed_dir)
@@ -181,6 +211,7 @@ def check_seed_dir(seed_dir, domain: dict) -> tuple[dict, list[str]]:
             if isinstance(e, dict) and e.get("jurisdiction") != f.stem:
                 errors.append(f"{f.name}: entry {e.get('id')!r} has jurisdiction {e.get('jurisdiction')!r}: "
                               f"a state file holds only {f.stem!r} entries")
+        errors += check_id_prefixes(f, entries)
         sources += entries
         left.append((f, entries, doc.get("left_out")))
     errors += check({"sources": sources}, domain)
