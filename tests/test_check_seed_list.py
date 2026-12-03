@@ -266,3 +266,64 @@ def test_cli_fails_on_two_sources_blocks_and_on_a_broken_manifest(tmp_path):
     r = subprocess.run([sys.executable, "-m", "src.check_seed_list", "--seed-dir", str(tmp_path)],
                        cwd=ROOT, capture_output=True, text=True)
     assert r.returncode == 1 and "nope" in r.stdout
+
+
+# ---- every id carries its state's code (#80): parallel states cannot collide ----
+
+def prefix_errs(tmp_path, state, *ids, **kw):
+    entries = [entry(id=i, jurisdiction=state, url=f"https://example.gov/{n}", **kw) for n, i in enumerate(ids)]
+    write_state(tmp_path, state, entries)
+    return [m for m in seed_errs(tmp_path)[1] if "prefix" in m]
+
+
+def test_an_id_may_start_with_the_state_code_or_watch_and_the_state_code(tmp_path):
+    assert prefix_errs(tmp_path, "oregon", "or-ors-344", "watch-or-ors-329") == []
+
+
+def test_every_state_in_the_repo_has_a_code_and_the_codes_are_unique():
+    for state in ("alabama", "alaska", "idaho", "indiana", "minnesota", "oregon", "washington", "wisconsin"):
+        assert state in c.STATE_CODES, state
+    assert len(set(c.STATE_CODES.values())) == len(c.STATE_CODES)
+    # DC and the territories are states for this purpose; a new state's PR edits no shared file
+    for state, code in (("district-of-columbia", "dc"), ("puerto-rico", "pr"), ("guam", "gu")):
+        assert c.STATE_CODES[state] == code
+
+
+def test_an_unprefixed_id_fails_naming_the_file_the_id_and_the_expected_prefix(tmp_path):
+    (msg,) = prefix_errs(tmp_path, "oregon", "watch-plan-page")
+    assert "oregon.yml" in msg and "watch-plan-page" in msg and "or-" in msg and "watch-or-" in msg
+
+
+def test_an_id_with_a_bare_prefix_but_no_state_code_fails(tmp_path):
+    assert prefix_errs(tmp_path, "oregon", "ors-344")
+
+
+def test_an_id_carrying_another_states_code_fails(tmp_path):
+    assert prefix_errs(tmp_path, "oregon", "wa-rcw-28a")
+    assert prefix_errs(tmp_path, "oregon", "watch-wa-rcw-28a")
+
+
+def test_a_code_is_a_whole_token_not_a_prefix_of_a_longer_word(tmp_path):
+    # `in-` is Indiana's; `indiana-...` and `info-...` merely begin with the same letters
+    assert prefix_errs(tmp_path, "indiana", "in-ic-20-19") == []
+    assert prefix_errs(tmp_path, "indiana", "indiana-ic-20-19")
+    assert prefix_errs(tmp_path, "indiana", "info-ic-20-19")
+    assert prefix_errs(tmp_path, "indiana", "watch-indiana-ic", "watch-info-ic")
+    assert prefix_errs(tmp_path, "idaho", "idaho-code-33")
+
+
+def test_the_code_must_lead_the_id_not_appear_later(tmp_path):
+    assert prefix_errs(tmp_path, "oregon", "x-or-ors-344")
+    assert prefix_errs(tmp_path, "oregon", "watch-x-or-ors-344")
+
+
+def test_a_state_with_no_registered_code_fails_rather_than_passing_unchecked(tmp_path):
+    (msg,) = prefix_errs(tmp_path, "atlantis", "at-1")
+    assert "atlantis" in msg and "code" in msg
+
+
+def test_the_repos_own_ids_all_carry_their_code():
+    for f in (ROOT / "_meta" / "sources").glob("*.yml"):
+        code = c.STATE_CODES[f.stem]
+        for e in yaml.safe_load(f.read_text())["sources"]:
+            assert e["id"].startswith((f"{code}-", f"watch-{code}-")), (f.name, e["id"])

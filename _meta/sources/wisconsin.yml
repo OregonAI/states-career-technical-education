@@ -1310,7 +1310,7 @@ sources:
   currency_note: 'Read from the PDF fetched through the Fetcher on 2026-11-19. The landing page says "Revisions and updates are released on a
     monthly basis" and lists it as "2026 WTCS Educational Services Manual, PDF, Uploaded 11/02/2026"; the file''s page footers print "Update 10/02/2026"
     and some chapters print "Content manager: Danika Woods ... Last revised: 09/03/2026". The URL names the file "2026-0925". The landing page
-    is watched (watch-wtcs-esm-page).'
+    is watched (watch-wi-wtcs-esm-page).'
 - id: wi-wtcs-aid-code-definitions
   sha256: "7cc0372baf8121ecfa6a9612953c0d635ea3efa5d10520d7a9f69ee1ec7d2283"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2023/08/Aid-Code-Definitions.pdf
@@ -2701,7 +2701,7 @@ sources:
     workforce development will annually furnish funds to the department of public instruction to make the payments under subs. (3) and (4)".
     The agreement is a known instrument kept as a stub (spec, Out: interagency agreements and memorandums); the link is the statute that
     requires it.'
-- id: watch-wtcs-perkins-plan-page
+- id: watch-wi-wtcs-perkins-plan-page
   url: https://www.wtcsystem.edu/impact/priorities/perkins-state-plan/
   format: html
   citation: Perkins State Plan | WTCS
@@ -2715,7 +2715,7 @@ sources:
   watch_only: true
   why_relevant: The eligible agency's Perkins plan page; links the plan PDF (April 2026), so a new file or revision shows here. The annual re-fetch
     of the plan does not depend on this page changing.
-- id: watch-wtcs-board-policies
+- id: watch-wi-wtcs-board-policies
   url: https://www.wtcsystem.edu/about/wtcs-board/board-policies/
   format: html
   citation: Board Policies | WTCS
@@ -2729,7 +2729,7 @@ sources:
   watch_only: true
   why_relevant: The index of the WTCS Board Policy Manual (one PDF, "Current as of November 2026"); a new edition or a changed link shows here.
     The ten policies seeded and the twenty left out are listed in this file.
-- id: watch-wtcs-esm-page
+- id: watch-wi-wtcs-esm-page
   url: https://mywtcs.wtcsystem.edu/educational-services/instructional-resources/educational-services-manual/
   format: html
   citation: Educational Services Manual |
@@ -2743,7 +2743,7 @@ sources:
   watch_only: true
   why_relevant: 'The Educational Services Manual page: the manual (monthly updates), its release notes, archived summaries of policy updates,
     the Related Guidance files and the TCS 10.07 guidance; a new file or a new upload date shows here.'
-- id: watch-wtcs-esm-forms
+- id: watch-wi-wtcs-esm-forms
   url: https://mywtcs.wtcsystem.edu/educational-services/instructional-resources/educational-services-manual/esm-forms/
   format: html
   citation: ESM Forms |
@@ -2756,7 +2756,7 @@ sources:
   recheck: monthly
   watch_only: true
   why_relevant: 'The ESM forms page (23 forms by chapter: 22 stubs and Form 5-1, left out); a new form or revision shows here.'
-- id: watch-wtcs-tsa-cip
+- id: watch-wi-wtcs-tsa-cip
   url: https://mywtcs.wtcsystem.edu/educational-services/instructional-resources/technical-skills-attainment-cip/
   format: html
   citation: Technical Skill Attainment, CIP & SOC Codes |
@@ -2771,7 +2771,7 @@ sources:
   watch_only: true
   why_relevant: 'The Technical Skill Attainment, CIP & SOC Codes page: links the CIP SOC protocol seeded as wi-wtcs-cip-soc-protocol and the TSA
     instructions (ESM Chapter 9).'
-- id: watch-wtcs-perkins-grant-guidelines
+- id: watch-wi-wtcs-perkins-grant-guidelines
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/perkins/grant-guidelines/
   format: html
   citation: Grant Guidelines |
@@ -2785,7 +2785,7 @@ sources:
   watch_only: true
   why_relevant: 'The Perkins Grant Guidelines page: a new fiscal-year edition (FY 2027-2028 is seeded; FY 2026-2027 and the archived FY 2025-2026
     are left out) shows here.'
-- id: watch-wtcs-perkins-resources
+- id: watch-wi-wtcs-perkins-resources
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/perkins/resources/
   format: html
   citation: Perkins Resources |
@@ -2799,7 +2799,7 @@ sources:
   watch_only: true
   why_relevant: 'The Perkins Resources page: the monitoring procedure, CLNA data guide and templates, local plan template and improvement plan
     template.'
-- id: watch-wtcs-perkins-accountability
+- id: watch-wi-wtcs-perkins-accountability
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/perkins/accountability/
   format: html
   citation: Accountability |
@@ -2812,7 +2812,7 @@ sources:
   recheck: monthly
   watch_only: true
   why_relevant: 'The Perkins Accountability page: the Accountability Guide and the special populations guidance.'
-- id: watch-wtcs-grant-resources
+- id: watch-wi-wtcs-grant-resources
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/application-forms/
   format: html
   citation: Grant Resources and Forms |
@@ -2826,7 +2826,7 @@ sources:
   watch_only: true
   why_relevant: 'The Grant Resources and Forms page: the FY2027-2028 grant rubrics, the Q&A, general forms and the reporting templates; a new
     rubric or template shows here.'
-- id: watch-wtcs-state-grants
+- id: watch-wi-wtcs-state-grants
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/state-grants/
   format: html
   citation: State Grants |
@@ -2840,7 +2840,7 @@ sources:
   watch_only: true
   why_relevant: 'The State Grants page: the descriptions of the state grant categories (apprentice-related instruction, career pathways, core
     industry, developing markets, professional growth, completion, workforce advancement training, work-based learning grants to tribal colleges).'
-- id: watch-wtcs-state-grant-guidelines
+- id: watch-wi-wtcs-state-grant-guidelines
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/state-grants/grant-guidelines/
   format: html
   citation: Grant Guidelines |
@@ -2854,7 +2854,7 @@ sources:
   watch_only: true
   why_relevant: 'The State Grants Grant Guidelines page: it lists the FY 2027-2028 State Grant Guidelines (seeded) above the FY 2026-2027 and archived FY
     2025-2026 editions and the grant guidelines of single programs; a new fiscal-year edition shows here.'
-- id: watch-wtcs-legislation-policy
+- id: watch-wi-wtcs-legislation-policy
   url: https://mywtcs.wtcsystem.edu/priorities-policies/state-law-policy/
   format: html
   citation: Legislation & Policy |
@@ -2868,7 +2868,7 @@ sources:
   watch_only: true
   why_relevant: The Legislation & Policy page; it still links an older upload of the Board Policy Manual (see left_out), so a change in what it
     links shows here.
-- id: watch-wtcs-fqas
+- id: watch-wi-wtcs-fqas
   url: https://mywtcs.wtcsystem.edu/educational-services/fqas/
   format: html
   citation: Faculty Quality Assurance System |
@@ -2881,7 +2881,7 @@ sources:
   recheck: monthly
   watch_only: true
   why_relevant: The Faculty Quality Assurance System page, which points to ESM Chapter 20 and Wis. Admin. Code ch. TCS 3.
-- id: watch-legis-tcs-code
+- id: watch-wi-legis-tcs-code
   url: https://docs.legis.wisconsin.gov/code/admin_code/tcs
   format: html
   citation: Technical College System Board (TCS)
@@ -2895,7 +2895,7 @@ sources:
   watch_only: true
   why_relevant: 'The chapter list of the Technical College System Board''s administrative code (13 chapters: TCS 1 to 10, 12, 14, 17); a new or
     repealed chapter shows here. TCS 3 and TCS 9 are seeded; the others are in left_out.'
-- id: watch-legis-pi-code
+- id: watch-wi-legis-pi-code
   url: https://docs.legis.wisconsin.gov/code/admin_code/pi
   format: html
   citation: Department of Public Instruction (PI)
@@ -2909,7 +2909,7 @@ sources:
   watch_only: true
   why_relevant: The chapter list of the Department of Public Instruction's administrative code; a new or repealed chapter shows here. PI 26 and
     slices of PI 8 and PI 34 are seeded; the other chapters read are in left_out.
-- id: watch-legis-ch38
+- id: watch-wi-legis-ch38
   url: https://docs.legis.wisconsin.gov/statutes/statutes/38
   format: html
   citation: 'Wisconsin Legislature: Chapter 38'
@@ -2923,7 +2923,7 @@ sources:
   watch_only: true
   why_relevant: 'The Legislature''s page for chapter 38 (Technical College System): the section list and edition line, so a new, renumbered or
     repealed section shows here as well as in the PDF the documents are cut from.'
-- id: watch-legis-executive-orders
+- id: watch-wi-legis-executive-orders
   url: https://docs.legis.wisconsin.gov/code/executive_orders
   format: html
   citation: Executive Orders
@@ -2938,7 +2938,7 @@ sources:
   why_relevant: 'The Legislature''s index of executive orders: one page per governor (1965 to 2019 and "2019- Tony Evers"). A new governor''s orders appear
     here as a new page and not on the page of the previous governor, so the parent index is the one watched. It lists the governors only; a
     drift run cannot see a new CTE order by its title.'
-- id: watch-dpi-cte
+- id: watch-wi-dpi-cte
   url: https://dpi.wi.gov/cte
   format: html
   citation: Career and Technical Education | Department of Public Instruction
@@ -2952,7 +2952,7 @@ sources:
   watch_only: true
   why_relevant: DPI's Career and Technical Education page, the index of the secondary CTE pages (academic programs, career clusters and pathways,
     work-based learning, dual enrollment, grants, Perkins, data).
-- id: watch-dpi-perkins-formula-grants
+- id: watch-wi-dpi-perkins-formula-grants
   url: https://dpi.wi.gov/cte/carl-perkins/grants/formula-grants
   format: html
   citation: Perkins Formula Grants | Department of Public Instruction
@@ -2966,7 +2966,7 @@ sources:
   watch_only: true
   why_relevant: 'DPI''s Perkins Formula Grants page: the CLNA guide, application instructions, size, scope and quality appendix and the other
     application resources.'
-- id: watch-dpi-perkins-finance
+- id: watch-wi-dpi-perkins-finance
   url: https://dpi.wi.gov/cte/carl-perkins/finance
   format: html
   citation: Carl Perkins Finance Information | Department of Public Instruction
@@ -2980,7 +2980,7 @@ sources:
   watch_only: true
   why_relevant: 'DPI''s Perkins finance page: allocations, the fiscal agent policy, consortium FAQ and the allowable cost and supplanting handouts
     (left out; see left_out).'
-- id: watch-dpi-incentive-grants
+- id: watch-wi-dpi-incentive-grants
   url: https://dpi.wi.gov/cte/technical-incentive
   format: html
   citation: CTE Incentive Grants | Department of Public Instruction
@@ -2994,7 +2994,7 @@ sources:
   recheck: monthly
   watch_only: true
   why_relevant: DPI's CTE Incentive Grants page; the claims guidance DPI posts for the program Wis. Stat. 106.273 sets up.
-- id: watch-dpi-career-clusters
+- id: watch-wi-dpi-career-clusters
   url: https://dpi.wi.gov/cte/career-clusters
   format: html
   citation: Career Clusters | Department of Public Instruction
@@ -3008,7 +3008,7 @@ sources:
   watch_only: true
   why_relevant: 'DPI''s Career Clusters page: the transition from 16 clusters to the modernized 14-cluster National Career Cluster Framework (2026-27
     school year), with the cluster descriptions document.'
-- id: watch-dpi-technical-education-diploma
+- id: watch-wi-dpi-technical-education-diploma
   url: https://dpi.wi.gov/cte/resources/technical-education
   format: html
   citation: Technical Education High School Diploma | Department of Public Instruction
@@ -3023,7 +3023,7 @@ sources:
   watch_only: true
   why_relevant: DPI's Technical Education High School Diploma page, which explains the option in Wis. Stat. 118.33 (1) (g) and links DPI's FAQs
     and list of industry-recognized certifications.
-- id: watch-dpi-youth-apprenticeship
+- id: watch-wi-dpi-youth-apprenticeship
   url: https://dpi.wi.gov/cte/youth-apprenticeship
   format: html
   citation: Youth Apprenticeship | Department of Public Instruction
@@ -3036,7 +3036,7 @@ sources:
   recheck: monthly
   watch_only: true
   why_relevant: DPI's Youth Apprenticeship page (one of the six work-based learning programs).
-- id: watch-dwd-cte-incentive
+- id: watch-wi-dwd-cte-incentive
   url: https://dwd.wisconsin.gov/det/cteincentive/
   format: html
   citation: Career and Technical Education Incentive Grants | Wisconsin DWD

@@ -22,6 +22,9 @@ instrument that state holds or is known to have. `corpus.yml` is toolkit configu
   and system board CTE policy; program-approval and other CTE procedures that an instrument makes binding;
   designation lists made binding; and the index page for each of these. Reconcile each official index row
   by row: every row ends as an entry, a stub or a `left_out:` item with the reason.
+- **Every id starts with the state's USPS code:** `<code>-`, or `watch-<code>-` for a watched index page
+  (`or-ors-344`, `watch-or-ode-state-plan`), so states built in parallel cannot collide. `check_seed_list.py`
+  holds the code table (all states, DC, territories) and fails any other id (#80).
 - **Each entry carries:** `id`, `url` (the official source), `format` (declared, never inferred),
   `citation`, `title`, `doc_type`, `jurisdiction`, `tags`, `why_relevant`. A document carries at least one
   `level-*` tag; a perkins_plan carries all four (`check_seed_list.py` enforces it).

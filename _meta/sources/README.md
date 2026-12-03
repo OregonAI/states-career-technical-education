@@ -7,7 +7,7 @@ the approval to fetch. Do not add a placeholder file to make a tool happy: the s
 ```
 # <state>.yml
 sources:
-  - id: ""                # -> _meta/snapshots/<id>.<format>; lowercase letters, digits, hyphens
+  - id: ""                # -> _meta/snapshots/<id>.<format>; lowercase letters, digits, hyphens; starts `<state code>-` or `watch-<state code>-` (check_seed_list.py)
     url: ""               # REQUIRED: the official host's page or file
     format: pdf           # html | pdf | docx | ... declared explicitly, never inferred from the url
     citation: ""

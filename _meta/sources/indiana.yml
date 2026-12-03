@@ -1440,7 +1440,7 @@ sources:
     is unconfirmed. Held as a stub.'
   why_relevant: The rule that describes the workplace specialist license, the CTE licence route IC 20-28-5-22.5 sets eligibility
     for.
-- id: watch-che-about-cte
+- id: watch-in-che-about-cte
   url: https://www.in.gov/che/cte/about-cte/
   format: html
   citation: 'CHE, Career and Technical Education: About CTE (state plan page)'
@@ -1455,7 +1455,7 @@ sources:
   why_relevant: 'The plan page: the vision, the approved plan, the executive summary, the Governor''s letter and the response
     to public comment, and the awards. A change here (a revised plan, an approval date, a CTE Strategic Plan) raises ''review
     the seed list''.'
-- id: watch-che-cte-resources
+- id: watch-in-che-cte-resources
   url: https://www.in.gov/che/cte/cte-resources
   format: html
   citation: CHE, CTE Resources
@@ -1469,7 +1469,7 @@ sources:
   watch_only: true
   why_relevant: The library of CTE guidance, funding memos, course lists and the credential and dual credit lists; the source
     of the procedures and designation lists seeded or stubbed here and of the files left out.
-- id: watch-che-cte-programs-of-study
+- id: watch-in-che-cte-programs-of-study
   url: https://www.in.gov/che/cte/career-pathways-programs-of-study
   format: html
   citation: CHE, Career Pathways / Programs of Study
@@ -1483,7 +1483,7 @@ sources:
   watch_only: true
   why_relevant: 'The programs of study page: course titles and descriptions, the master pathways list, assignment codes, the
     adoption instructions and the NLPS review document.'
-- id: watch-che-cte-grants
+- id: watch-in-che-cte-grants
   url: https://www.in.gov/che/cte/grants-administration-and-compliance
   format: html
   citation: CHE, Grants Administration and Compliance
@@ -1497,7 +1497,7 @@ sources:
   watch_only: true
   why_relevant: 'The Perkins grants page: the CLNA guidebook, local application guidance, monitoring, size, scope and quality
     definition and rubric, allocations, forms and templates.'
-- id: watch-che-cte-inters
+- id: watch-in-che-cte-inters
   url: https://www.in.gov/che/cte/intersperformance-and-accountability
   format: html
   citation: CHE, InTERS/Performance and Accountability
@@ -1511,7 +1511,7 @@ sources:
   watch_only: true
   why_relevant: 'The CTE data and accountability page: InTERS guides, the work based learning reporting guidance and template,
     certification reimbursement reports and the release forms.'
-- id: watch-che-workforce-pell
+- id: watch-in-che-workforce-pell
   url: https://www.in.gov/che/state-financial-aid/state-financial-aid-by-program/workforce-pell
   format: html
   citation: CHE, Workforce Pell
@@ -1525,7 +1525,7 @@ sources:
   watch_only: true
   why_relevant: 'The Workforce Pell page: the policy, flowchart and application, and the list of approved programs (one at
     2026-11-19).'
-- id: watch-che-commission-policies
+- id: watch-in-che-commission-policies
   url: https://www.in.gov/che/policy-and-legislation/commission-policies
   format: html
   citation: CHE, Commission Policies
@@ -1540,7 +1540,7 @@ sources:
   why_relevant: The Commission's policy library. It was read for CTE policy on 2026-11-19; the policies on dual credit, associate
     degree programs and regional campuses belong to sibling corpora and a 1999 apprenticeship technology decision item is
     left out (see left_out). A new CTE policy would appear here.
-- id: watch-iac-index
+- id: watch-in-iac-index
   url: http://www.in.gov/legislative/iac/
   format: html
   citation: Indiana Administrative Code (the index address the CHE CTE pages link in their footers)
@@ -1557,7 +1557,7 @@ sources:
     read from it; it is watched so that a change of host, or a plain-HTML code, raises ''review the seed list''. A rule exists for the CTE
     course list (511 IAC 6.1-5-4.5, cited by the IDOE 2027-2028 course list) and IC 20-43-8-7.5(c) speaks of a CTE program created by rule.'
 
-- id: watch-gwc-wioa-plan
+- id: watch-in-gwc-wioa-plan
   url: https://www.in.gov/gwc/about-the-cabinet/wioa-state-plan/
   format: html
   citation: Governor's Workforce Cabinet, WIOA State Plan
@@ -1586,7 +1586,7 @@ sources:
   watch_only: true
   why_relevant: The index of executive orders. Every title was read on 2026-11-19 and none is on CTE (see left_out); a new
     order on education or workforce would appear here.
-- id: watch-sboe-meetings
+- id: watch-in-sboe-meetings
   url: https://www.in.gov/sboe/board-meetings-and-materials/board-meetings-and-materials
   format: html
   citation: Indiana State Board of Education, Board Meetings and Materials
@@ -1600,7 +1600,7 @@ sources:
   watch_only: true
   why_relevant: The Board's meeting pages. IC 20-43-8-7.5 has the Board review and approve the CTE funding memo each December
     (the December 10, 2025 page posts it), and IC 20-20.5-10 gives it CTE duties.
-- id: watch-ic-title-20
+- id: watch-in-ic-title-20
   url: https://iga.in.gov/ic/2026/Title_20.json
   format: json
   citation: Indiana Code Title 20 (Education), 2026 table of contents
@@ -1615,7 +1615,7 @@ sources:
   why_relevant: 'The 2026 contents file for Title 20 (Education) (JSON: every article, chapter and section number and caption).
     It is the index that was reconciled row by row for this seed list; a new or renumbered section shows here. The text itself
     is read from the Title_20.html file the statute entries use. The 2027 edition is a new address.'
-- id: watch-ic-title-21
+- id: watch-in-ic-title-21
   url: https://iga.in.gov/ic/2026/Title_21.json
   format: json
   citation: Indiana Code Title 21 (Higher Education), 2026 table of contents
@@ -1630,7 +1630,7 @@ sources:
   why_relevant: 'The 2026 contents file for Title 21 (Higher Education) (JSON: every article, chapter and section number and
     caption). It is the index that was reconciled row by row for this seed list; a new or renumbered section shows here. The
     text itself is read from the Title_21.html file the statute entries use. The 2027 edition is a new address.'
-- id: watch-ic-title-22
+- id: watch-in-ic-title-22
   url: https://iga.in.gov/ic/2026/Title_22.json
   format: json
   citation: Indiana Code Title 22 (Labor and Safety), 2026 table of contents
@@ -1645,7 +1645,7 @@ sources:
   why_relevant: 'The 2026 contents file for Title 22 (Labor and Safety) (JSON: every article, chapter and section number and
     caption). It is the index that was reconciled row by row for this seed list; a new or renumbered section shows here. The
     text itself is read from the Title_22.html file the statute entries use. The 2027 edition is a new address.'
-- id: watch-ic-title-11
+- id: watch-in-ic-title-11
   url: https://iga.in.gov/ic/2026/Title_11.json
   format: json
   citation: Indiana Code Title 11 (Corrections), 2026 table of contents
@@ -1660,7 +1660,7 @@ sources:
   why_relevant: 'The 2026 contents file for Title 11 (Corrections) (JSON: every article, chapter and section number and caption).
     It is the index that was reconciled row by row for this seed list; a new or renumbered section shows here. The text itself
     is read from the Title_11.html file the statute entries use. The 2027 edition is a new address.'
-- id: watch-ic-title-16
+- id: watch-in-ic-title-16
   url: https://iga.in.gov/ic/2026/Title_16.json
   format: json
   citation: Indiana Code Title 16 (Health), 2026 table of contents
@@ -1749,7 +1749,7 @@ left_out:
     program ... created by rule'', IC 20-20.5-10-5(a)(5) and (6) and 20-20.5-10-16 authorize state board CTE rules, IC 20-43-8-16
     authorizes commission rules, and the IDOE 2027-2028 course list says its courses are offered ''Pursuant to 511 Indiana
     Administrative Code (IAC) 6.1-5-4.5''. The IAC''s official host (iar.iga.in.gov and the old in.gov/legislative/iac addresses,
-    the last one printed in the footer of every CHE CTE page and watched as watch-iac-index) answers every page, rule and PDF
+    the last one printed in the footer of every CHE CTE page and watched as watch-in-iac-index) answers every page, rule and PDF
     address with a 735-byte JavaScript application shell and no rule text (the same bytes for /code/2026/511/17 and /code/2026/511),
     and the application''s own data service was not queried (it is not a published document address). The only rule number
     the seed list''s own bytes tie to CTE is 511 IAC 17-1-2 (stubbed); the Title 20 file prints other rule numbers (for example
