@@ -1,0 +1,1000 @@
+# New Jersey seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# New Jersey files Perkins alone (Perkins-only plan: the DOL WIOA portal was not read, see left_out), so its plan is cut from NJDOE's own PDF.
+# Plan slices (slice: section_start, section_end_before) are one or more whole printed lines of `pdftotext -layout` output of the file at
+# `url` (spacing and case ignored; a two-line marker is two printed lines; `<end of file>` as the end runs to the last line). The state's
+# to_text hook cuts at the first run of lines that matches section_start and stops before the first run that matches section_end_before
+# after it. Rule sections cut from a chapter PDF name the section's heading AND the first line of its text, because the chapter's table
+# of contents prints every heading too. Statutes: N.J.S.A. Title 18A is served by the Legislature's script-loaded Folio application and
+# no section address is printed in any page fetched, so its sections are one stub (see its stub_reason).
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms ("career and technical education",
+# "career education", "programs of study", "work-based learning", "CTE").
+sources:
+- id: nj-perkins-plan-front
+  sha256: "0d355d2e6f1b1cda0d23e8ec698b7d1789bacb1ba2543ed9285894af1d9097eb"
+  url: https://www.nj.gov/education/cte/perkins/docs/FinalPerkinsVStatePlan_April2020.pdf
+  format: pdf
+  citation: New Jersey Perkins V State Plan (Updated April 2020), title page through Foundational Elements and Goals
+  title: 'Perkins V Plan: Title Page, Table of Contents, Executive Summary, Introduction and Key Features'
+  identity_text: Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Department of Education, Office of Career Readiness (the eligible agency; N.J.A.C. 6A:8-2.2 names
+    the State Board of Education as the sole agency responsible for the State Plan)
+  tags:
+  - governance
+  - programs-of-study
+  - work-based-learning
+  - educators
+  - special-populations
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'New Jersey State Department of Education
+
+      Perkins V Plan'
+    section_end_before: 'Narrative Descriptions
+
+      Plan Development and Consultation'
+  why_relevant: 'New Jersey files Perkins as a Perkins-only plan, one 138-page PDF with no cover-page block, so this document holds
+    the pages before the narrative: the title page, the table of contents, the Executive Summary, Acknowledgements, Introduction
+    (the Governor''s economic plan), the Key Features (stakeholder findings, the new program-of-study definition, the Assurance
+    of Postsecondary Preparation) and the two Foundational Elements and four Strategic Goals (equity of opportunity and access,
+    partnerships, quality programs, work-based learning; CTE teacher recruitment and retention). The plan calls itself the framework
+    that ''will govern policy direction, guide new initiatives and drive investment strategies''.'
+  currency_note: 'Read from the PDF that NJDOE''s Perkins V page links as ''New Jersey State Department of Education Perkins V
+    Plan - Adopted in 2020, this is the full New Jersey Perkins V Plan Document'', fetched through the Fetcher on 2026-12-04 (138
+    pages; every page footer prints ''Updated April 2020''). The page also lists annual performance-level revisions: the FY 26
+    table is seeded as nj-perkins-plan-sdpl, and a revisions page that proposes levels for program year 2026-27 (due to the U.S.
+    Department of Education April 30, 2026, ''Option 2'') is watched as watch-nj-doe-perkins-revisions. Whether the proposed levels
+    were submitted or approved, and whether any newer plan exists, is UNVERIFIED: neither page says, and ED''s log-in portal was
+    not read. This document prints the 2020 text.'
+- id: nj-perkins-plan-a
+  sha256: "0d355d2e6f1b1cda0d23e8ec698b7d1789bacb1ba2543ed9285894af1d9097eb"
+  url: https://www.nj.gov/education/cte/perkins/docs/FinalPerkinsVStatePlan_April2020.pdf
+  format: pdf
+  citation: New Jersey Perkins V State Plan (Updated April 2020), Narrative Descriptions, Plan Development and Consultation
+  title: Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Department of Education, Office of Career Readiness (the eligible agency; N.J.A.C. 6A:8-2.2 names
+    the State Board of Education as the sole agency responsible for the State Plan)
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Narrative Descriptions
+
+      Plan Development and Consultation'
+    section_end_before: 'Program Administration and Implementation
+
+      State’s Vision for Education and Workforce Development'
+  why_relevant: 'Plan Guide block II.A in the plan''s own order: how the plan was developed with stakeholders (landscape analysis,
+    six regional symposia in May and June 2019, online surveys of students, parents and businesses, focus groups), the consultation
+    with other state agencies on the use of reserve funds, and the opportunities for public comment. The federal Plan Guide''s
+    prompt wording is left out by the ingester''s hook.'
+  currency_note: 'Read from the PDF that NJDOE''s Perkins V page links as ''New Jersey State Department of Education Perkins V
+    Plan - Adopted in 2020, this is the full New Jersey Perkins V Plan Document'', fetched through the Fetcher on 2026-12-04 (138
+    pages; every page footer prints ''Updated April 2020''). The page also lists annual performance-level revisions: the FY 26
+    table is seeded as nj-perkins-plan-sdpl, and a revisions page that proposes levels for program year 2026-27 (due to the U.S.
+    Department of Education April 30, 2026, ''Option 2'') is watched as watch-nj-doe-perkins-revisions. Whether the proposed levels
+    were submitted or approved, and whether any newer plan exists, is UNVERIFIED: neither page says, and ED''s log-in portal was
+    not read. This document prints the 2020 text.'
+- id: nj-perkins-plan-b
+  sha256: "0d355d2e6f1b1cda0d23e8ec698b7d1789bacb1ba2543ed9285894af1d9097eb"
+  url: https://www.nj.gov/education/cte/perkins/docs/FinalPerkinsVStatePlan_April2020.pdf
+  format: pdf
+  citation: New Jersey Perkins V State Plan (Updated April 2020), Narrative Descriptions, Program Administration and Implementation
+  title: Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Department of Education, Office of Career Readiness (the eligible agency; N.J.A.C. 6A:8-2.2 names
+    the State Board of Education as the sole agency responsible for the State Plan)
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Program Administration and Implementation
+
+      State’s Vision for Education and Workforce Development'
+    section_end_before: Fiscal Responsibility
+  why_relevant: 'Plan Guide block II.B (65 pages): the State''s vision for education and workforce development and its joint planning
+    with the workforce system and the Credentials Review Board, the use of State leadership funds, how programs of study are approved
+    and reapproved (the Comprehensive Local Needs Assessment, the ''size, scope and quality'' definition, industry-valued credentials),
+    dual and concurrent enrollment, work-based learning, program strategies for special populations, and the preparation of CTE
+    teachers and faculty. The federal Plan Guide''s prompt wording is left out by the ingester''s hook.'
+  currency_note: 'Read from the PDF that NJDOE''s Perkins V page links as ''New Jersey State Department of Education Perkins V
+    Plan - Adopted in 2020, this is the full New Jersey Perkins V Plan Document'', fetched through the Fetcher on 2026-12-04 (138
+    pages; every page footer prints ''Updated April 2020''). The page also lists annual performance-level revisions: the FY 26
+    table is seeded as nj-perkins-plan-sdpl, and a revisions page that proposes levels for program year 2026-27 (due to the U.S.
+    Department of Education April 30, 2026, ''Option 2'') is watched as watch-nj-doe-perkins-revisions. Whether the proposed levels
+    were submitted or approved, and whether any newer plan exists, is UNVERIFIED: neither page says, and ED''s log-in portal was
+    not read. This document prints the 2020 text.'
+- id: nj-perkins-plan-c
+  sha256: "0d355d2e6f1b1cda0d23e8ec698b7d1789bacb1ba2543ed9285894af1d9097eb"
+  url: https://www.nj.gov/education/cte/perkins/docs/FinalPerkinsVStatePlan_April2020.pdf
+  format: pdf
+  citation: New Jersey Perkins V State Plan (Updated April 2020), Narrative Descriptions, Fiscal Responsibility
+  title: Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Department of Education, Office of Career Readiness (the eligible agency; N.J.A.C. 6A:8-2.2 names
+    the State Board of Education as the sole agency responsible for the State Plan)
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: Fiscal Responsibility
+    section_end_before: Accountability for Results
+  why_relevant: 'Plan Guide block II.C: the criteria and process for approving eligible recipients, how Perkins funds are split
+    between the secondary and the postsecondary and adult level and among consortia, the 85 percent to eligible recipients and
+    the reserve funds, the allocation formulas, and the State''s fiscal effort baseline. The federal Plan Guide''s prompt wording
+    is left out by the ingester''s hook.'
+  currency_note: 'Read from the PDF that NJDOE''s Perkins V page links as ''New Jersey State Department of Education Perkins V
+    Plan - Adopted in 2020, this is the full New Jersey Perkins V Plan Document'', fetched through the Fetcher on 2026-12-04 (138
+    pages; every page footer prints ''Updated April 2020''). The page also lists annual performance-level revisions: the FY 26
+    table is seeded as nj-perkins-plan-sdpl, and a revisions page that proposes levels for program year 2026-27 (due to the U.S.
+    Department of Education April 30, 2026, ''Option 2'') is watched as watch-nj-doe-perkins-revisions. Whether the proposed levels
+    were submitted or approved, and whether any newer plan exists, is UNVERIFIED: neither page says, and ED''s log-in portal was
+    not read. This document prints the 2020 text.'
+- id: nj-perkins-plan-d
+  sha256: "0d355d2e6f1b1cda0d23e8ec698b7d1789bacb1ba2543ed9285894af1d9097eb"
+  url: https://www.nj.gov/education/cte/perkins/docs/FinalPerkinsVStatePlan_April2020.pdf
+  format: pdf
+  citation: New Jersey Perkins V State Plan (Updated April 2020), Narrative Descriptions, Accountability for Results
+  title: Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Department of Education, Office of Career Readiness (the eligible agency; N.J.A.C. 6A:8-2.2 names
+    the State Board of Education as the sole agency responsible for the State Plan)
+  tags:
+  - accountability
+  - special-populations
+  - credentials
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: Accountability for Results
+    section_end_before: Works Consulted
+  why_relevant: 'Plan Guide block II.D: the program-quality indicator New Jersey chose (participation in work-based learning),
+    the measurement definitions, the process for setting State-determined levels of performance with public comment, the written
+    response to comments, and how disparities and gaps in performance will be addressed. The block prints the plan''s 2020 secondary
+    and postsecondary core performance indicator tables (targets for FY 2020 to FY 2023); the levels now in force are in the
+    FY 26 table, held as nj-perkins-plan-sdpl. The federal Plan Guide''s prompt wording is left out by the ingester''s
+    hook.'
+  currency_note: 'Read from the PDF that NJDOE''s Perkins V page links as ''New Jersey State Department of Education Perkins V
+    Plan - Adopted in 2020, this is the full New Jersey Perkins V Plan Document'', fetched through the Fetcher on 2026-12-04 (138
+    pages; every page footer prints ''Updated April 2020''). The page also lists annual performance-level revisions: the FY 26
+    table is seeded as nj-perkins-plan-sdpl, and a revisions page that proposes levels for program year 2026-27 (due to the U.S.
+    Department of Education April 30, 2026, ''Option 2'') is watched as watch-nj-doe-perkins-revisions. Whether the proposed levels
+    were submitted or approved, and whether any newer plan exists, is UNVERIFIED: neither page says, and ED''s log-in portal was
+    not read. This document prints the 2020 text.'
+- id: nj-perkins-plan-e
+  sha256: "0d355d2e6f1b1cda0d23e8ec698b7d1789bacb1ba2543ed9285894af1d9097eb"
+  url: https://www.nj.gov/education/cte/perkins/docs/FinalPerkinsVStatePlan_April2020.pdf
+  format: pdf
+  citation: New Jersey Perkins V State Plan (Updated April 2020), Works Consulted, Appendix A (Local Plan Template), Appendix B
+    (Comprehensive Local Needs Assessment) and Appendix C (Innovation Reserve Funds)
+  title: Works Consulted and Appendices A to C
+  identity_text: 'Appendix C: Innovation Reserve Funds'
+  doc_type: perkins_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Department of Education, Office of Career Readiness (the eligible agency; N.J.A.C. 6A:8-2.2 names
+    the State Board of Education as the sole agency responsible for the State Plan)
+  tags:
+  - funding
+  - accountability
+  - programs-of-study
+  - work-based-learning
+  - career-advising
+  - educators
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: Works Consulted
+    section_end_before: <end of file>
+  why_relevant: 'The plan''s closing pages: the works consulted (a bibliography), Appendix A (the requirements a local application
+    must meet and the stakeholder verification the Comprehensive Local Needs Assessment requires, to be typed into NJDOE''s EWEG
+    system), Appendix B (a one-paragraph description of the Comprehensive Local Needs Assessment, whose guide and template are
+    a separate file, see left_out) and Appendix C (the strategy for the innovation reserve: up to 7.5 percent of local funds).'
+  currency_note: 'Read from the PDF that NJDOE''s Perkins V page links as ''New Jersey State Department of Education Perkins V
+    Plan - Adopted in 2020, this is the full New Jersey Perkins V Plan Document'', fetched through the Fetcher on 2026-12-04 (138
+    pages; every page footer prints ''Updated April 2020''). The page also lists annual performance-level revisions: the FY 26
+    table is seeded as nj-perkins-plan-sdpl, and a revisions page that proposes levels for program year 2026-27 (due to the U.S.
+    Department of Education April 30, 2026, ''Option 2'') is watched as watch-nj-doe-perkins-revisions. Whether the proposed levels
+    were submitted or approved, and whether any newer plan exists, is UNVERIFIED: neither page says, and ED''s log-in portal was
+    not read. This document prints the 2020 text.'
+- id: nj-perkins-plan-sdpl
+  sha256: "2216a963858ef2ac6b49e8c9daf943d7b3f11e12156f0f9ec3a21945638bdca4"
+  url: https://www.nj.gov/education/cte/perkins/docs/NJ%20FY26%20SDPLTargetpage.docx
+  format: docx
+  citation: NJDOE Perkins V page, FY 26 New Jersey States Determined Performance Levels (SDPL)
+  title: New Jersey States Determined Performance Levels (SDPL)
+  doc_type: perkins_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Department of Education, Office of Career Readiness (the eligible agency; N.J.A.C. 6A:8-2.2 names
+    the State Board of Education as the sole agency responsible for the State Plan)
+  tags:
+  - accountability
+  - special-populations
+  - credentials
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The State-determined levels of performance in force for the secondary and postsecondary core indicators, as a
+    table of the baseline and each year''s level (the plan''s Plan Guide block II.D and form V.B ask for them). The Word file prints
+    its own footnote: ''The fiscal years in the tables are based on federal fiscal years. FY25 in the tables is equivalent to New
+    Jersey FY26''. The annual revision of these levels is how a Perkins plan stays in force between full plans.'
+  currency_note: Read from the Word file NJDOE's Perkins V page links as 'FY 26 New Jersey States Determined Performance Levels
+    (SDPL)', fetched through the Fetcher on 2026-12-04. The file prints no date of its own. The levels proposed for program year
+    2026-27 are on a separate revisions page (watched), not in this file.
+- id: nj-njac-6a-19
+  sha256: "2b97f2f578e1cf5840df39123afcfd99c59fc217691c23674e19a153f2f29630"
+  url: https://www.nj.gov/education/code/current/title6a/chap19.pdf
+  format: pdf
+  citation: N.J.A.C. 6A:19
+  title: Career and Technical Education Programs and Standards
+  identity_text: N.J.A.C. 6A:19, Career and Technical Education Programs and Standards
+  doc_type: rule
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Board of Education (Title 6A, Chapter 19; posted by NJDOE)
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - accountability
+  - special-populations
+  - career-advising
+  - educators
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The State''s career and technical education rules, whole: the State system and its purposes (1), the administration
+    and delivery of CTE by district boards and county vocational school districts (2), program requirements, approval and re-approval
+    every five years, programs for students with specialized needs and career education and counseling (3), structured learning
+    experiences and coordinator authority (4), the accountability system (5), safety and health standards (6) and private career
+    schools (7). The whole chapter is CTE law, so it is held whole (spec, Corpus rules 4).'
+  currency_note: NJDOE's Current Rules index lists chapter 19 as 'Career and Technical Education Programs and Standards', sunset
+    date 6/5/27, posting date 12/4/17; the PDF was fetched on 2026-12-04 through the link that index prints. The PDF prints no
+    effective date. The index rows are reconciled in left_out.
+- id: nj-njac-6a-9b-7-4
+  sha256: "49fb6596640c90c1d9d35b7e6796fcb4807bba8b1ad2c94e45e4ac96dec6c46d"
+  url: https://www.nj.gov/education/code/current/title6a/chap9b.pdf
+  format: pdf
+  citation: N.J.A.C. 6A:9B-7.4
+  title: Career and technical education substitute credential
+  doc_type: rule
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Board of Education (Title 6A, Chapter 9B, State Board of Examiners and Certification; posted by
+    NJDOE)
+  tags:
+  - educators
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: '6A:9B-7.4 Career and technical education substitute credential
+
+      (a) The career and technical education substitute credential shall be required for a holder to'
+    section_end_before: 6A:9B-7.5 Substitute credential for positions not requiring instructional certificates
+  why_relevant: 'The substitute credential a person needs to substitute for specific CTE skills: the general substitute requirements
+    apply except that two years of full-time work or teaching experience in the career cluster, shown by an employer''s statement
+    or a State or out-of-State occupational licence, replaces the 30 college credits.'
+  currency_note: 'A section of N.J.A.C. 6A:9B (177 pages), which NJDOE''s Current Rules index lists as ''State Board of Examiners
+    and Certification'', sunset date 4/6/30, posting date 9/8/26; fetched on 2026-12-04 through the link that index prints. The
+    rest of the chapter is general educator certification and is left out (spec, Out: general education law).'
+- id: nj-njac-6a-9b-9-4
+  sha256: "49fb6596640c90c1d9d35b7e6796fcb4807bba8b1ad2c94e45e4ac96dec6c46d"
+  url: https://www.nj.gov/education/code/current/title6a/chap9b.pdf
+  format: pdf
+  citation: N.J.A.C. 6A:9B-9.4
+  title: 21st century life and careers, and career and technical education endorsements and authorizations
+  doc_type: rule
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Board of Education (Title 6A, Chapter 9B, State Board of Examiners and Certification; posted by
+    NJDOE)
+  tags:
+  - educators
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: '6A:9B-9.4 21st century life and careers, and career and technical education endorsements
+
+      and authorizations
+
+      (a) The teaching endorsements below authorize the holder to teach kindergarten through'
+    section_end_before: 'Subchapter 10. Additional Requirements or Exceptions to Requirements
+
+      for Instructional Endorsements for Certification'
+  why_relevant: 'The CTE teaching endorsements, by career cluster: what each authorizes the holder to teach in approved CTE programs
+    in grades nine through 12, the endorsement for supervising cooperative education, and how a district asks the Department to
+    establish a new CTE endorsement. The same section also lists the 21st century life and careers endorsements, which are not
+    CTE; it is one section and is held whole.'
+  currency_note: 'A section of N.J.A.C. 6A:9B (177 pages), which NJDOE''s Current Rules index lists as ''State Board of Examiners
+    and Certification'', sunset date 4/6/30, posting date 9/8/26; fetched on 2026-12-04 through the link that index prints. The
+    rest of the chapter is general educator certification and is left out (spec, Out: general education law).'
+- id: nj-njac-6a-9b-11-3
+  sha256: "49fb6596640c90c1d9d35b7e6796fcb4807bba8b1ad2c94e45e4ac96dec6c46d"
+  url: https://www.nj.gov/education/code/current/title6a/chap9b.pdf
+  format: pdf
+  citation: N.J.A.C. 6A:9B-11.3
+  title: Career and technical education
+  doc_type: rule
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Board of Education (Title 6A, Chapter 9B, State Board of Examiners and Certification; posted by
+    NJDOE)
+  tags:
+  - educators
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: '6A:9B-11.3 Career and technical education
+
+      (a) Candidates for the instructional certificate in a career and technical education endorsement'
+    section_end_before: 6A:9B-11.4 Teacher of students with disabilities
+  why_relevant: 'The requirements for the instructional certificate in a CTE endorsement: the coursework and occupational experience
+    a candidate completes, the experience-based option (8,000 hours of employment), proficiency requirements, and the CTE Teacher
+    Bridge by which a holder of a standard certificate may obtain a CTE endorsement in an in-demand industry sector.'
+  currency_note: 'A section of N.J.A.C. 6A:9B (177 pages), which NJDOE''s Current Rules index lists as ''State Board of Examiners
+    and Certification'', sunset date 4/6/30, posting date 9/8/26; fetched on 2026-12-04 through the link that index prints. The
+    rest of the chapter is general educator certification and is left out (spec, Out: general education law).'
+- id: nj-njac-6a-9b-14-19
+  sha256: "49fb6596640c90c1d9d35b7e6796fcb4807bba8b1ad2c94e45e4ac96dec6c46d"
+  url: https://www.nj.gov/education/code/current/title6a/chap9b.pdf
+  format: pdf
+  citation: N.J.A.C. 6A:9B-14.19
+  title: Cooperative education coordinator – hazardous occupations
+  doc_type: rule
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Board of Education (Title 6A, Chapter 9B, State Board of Examiners and Certification; posted by
+    NJDOE)
+  tags:
+  - educators
+  - work-based-learning
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: '6A:9B-14.19 Cooperative education coordinator – hazardous occupations
+
+      (a) The cooperative education coordinator (CEC) – hazardous occupations endorsement'
+    section_end_before: 6A:9B-14.20 Cooperative education coordinator
+  why_relevant: 'The endorsement that authorizes a coordinator to supervise CTE students in cooperative education experiences in
+    hazardous occupations (and the emergency certificate for it): the structured-learning-experience coordinator that N.J.A.C.
+    6A:19-4.2 relies on.'
+  currency_note: 'A section of N.J.A.C. 6A:9B (177 pages), which NJDOE''s Current Rules index lists as ''State Board of Examiners
+    and Certification'', sunset date 4/6/30, posting date 9/8/26; fetched on 2026-12-04 through the link that index prints. The
+    rest of the chapter is general educator certification and is left out (spec, Out: general education law).'
+- id: nj-njac-6a-9b-14-20
+  sha256: "49fb6596640c90c1d9d35b7e6796fcb4807bba8b1ad2c94e45e4ac96dec6c46d"
+  url: https://www.nj.gov/education/code/current/title6a/chap9b.pdf
+  format: pdf
+  citation: N.J.A.C. 6A:9B-14.20
+  title: Cooperative education coordinator
+  doc_type: rule
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Board of Education (Title 6A, Chapter 9B, State Board of Examiners and Certification; posted by
+    NJDOE)
+  tags:
+  - educators
+  - work-based-learning
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: '6A:9B-14.20 Cooperative education coordinator
+
+      (a) The cooperative education coordinator endorsement authorizes the holder to serve as a coordinator'
+    section_end_before: 6A:9B-14.21 Requirements for interstate reciprocity
+  why_relevant: The endorsement that authorizes a coordinator to supervise CTE students in cooperative education experiences in
+    non-hazardous occupations (and the emergency certificate for it).
+  currency_note: 'A section of N.J.A.C. 6A:9B (177 pages), which NJDOE''s Current Rules index lists as ''State Board of Examiners
+    and Certification'', sunset date 4/6/30, posting date 9/8/26; fetched on 2026-12-04 through the link that index prints. The
+    rest of the chapter is general educator certification and is left out (spec, Out: general education law).'
+- id: nj-njac-6a-8-2-2
+  sha256: "38f485eb2797e578872c2a91ab6520b4ba3ef2175b8c8da7c6e30d1030add379"
+  url: https://www.nj.gov/education/code/current/title6a/chap8.pdf
+  format: pdf
+  citation: N.J.A.C. 6A:8-2.2
+  title: Authority for the State Plan for Career and Technical Education
+  doc_type: rule
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Board of Education (Title 6A, Chapter 8; posted by NJDOE)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: '6A:8-2.2 Authority for the State Plan for Career and Technical Education
+
+      (a) The State Board shall serve, pursuant to P.L. 109-270 and N.J.S.A. 18A:35-4.2 and 18A:59-5,'
+    section_end_before: Subchapter 3. Implementation of The New Jersey Student Learning Standards
+  why_relevant: Names the State Board of Education as the sole agency responsible for administering the State Plan for Career and
+    Technical Education and as the legally constituted State Board for Career and Technical Education, and says the Board is guided
+    by the NJSLS and Perkins V in developing the plan. This is the rule that answers who the eligible agency is (the plan's own
+    cover does not name one).
+  currency_note: 'A section of N.J.A.C. 6A:8 (40 pages), which NJDOE''s Current Rules index lists as ''Standards and Assessment'',
+    sunset date 10/9/32, posting date 11/3/25; fetched on 2026-12-04 through the link that index prints. The rest of the chapter
+    is the general student learning standards and assessment and is left out (spec, Out: general education law).'
+- id: nj-njac-6a-8-5-1
+  sha256: "38f485eb2797e578872c2a91ab6520b4ba3ef2175b8c8da7c6e30d1030add379"
+  url: https://www.nj.gov/education/code/current/title6a/chap8.pdf
+  format: pdf
+  citation: N.J.A.C. 6A:8-5.1
+  title: Graduation requirements
+  doc_type: rule
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Board of Education (Title 6A, Chapter 8; posted by NJDOE)
+  tags:
+  - level-secondary
+  - work-based-learning
+  recheck: quarterly
+  slice:
+    section_start: '6A:8-5.1 Graduation requirements
+
+      (a) For a State-endorsed diploma, district boards of education shall develop, adopt, and implement'
+    section_end_before: 6A:8-5.2 High school diplomas
+  why_relevant: 'The State-endorsed diploma requirements, held whole because the section carries CTE-specific provisions: the
+    credit requirement of ''at least five credits in career readiness, or career and technical education'' and clause (I), which
+    says individualized learning opportunities in approved career and technical education programs and work-based learning
+    experiences are designed, approved and supervised by appropriately certified educators under N.J.A.C. 6A:19-6.4 and 6A:9B-14.19
+    and 14.20. The rest of the section is general graduation law; it is held with the CTE provisions rather than cut apart (spec,
+    Out: graduation requirements except their CTE-specific provisions, cut as section slices).'
+  currency_note: 'A section of N.J.A.C. 6A:8 (40 pages), which NJDOE''s Current Rules index lists as ''Standards and Assessment'',
+    sunset date 10/9/32, posting date 11/3/25; fetched on 2026-12-04 through the link that index prints. The rest of the chapter
+    is the general student learning standards and assessment and is left out (spec, Out: general education law).'
+- id: nj-njac-6a-8-6-1
+  sha256: "38f485eb2797e578872c2a91ab6520b4ba3ef2175b8c8da7c6e30d1030add379"
+  url: https://www.nj.gov/education/code/current/title6a/chap8.pdf
+  format: pdf
+  citation: N.J.A.C. 6A:8-6.1
+  title: Career education and academic counseling
+  doc_type: rule
+  jurisdiction: new-jersey
+  issuing_body: New Jersey State Board of Education (Title 6A, Chapter 8; posted by NJDOE)
+  tags:
+  - career-advising
+  - work-based-learning
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: '6A:8-6.1 Career education and academic counseling
+
+      (a) In fulfillment of the NJSLS, district boards of education shall develop and implement a'
+    section_end_before: 6A:8-6.2 Enrollment in college courses
+  why_relevant: The K-12 system of career awareness, exploration and preparation that district boards must deliver to all students
+    (developmental career guidance, academic counseling, work-based learning supervised under N.J.A.C. 6A:9B-14.19 and 14.20).
+    The section's own heading uses the CTE term 'career education'; the chapter around it is general standards and is left out.
+  currency_note: 'A section of N.J.A.C. 6A:8 (40 pages), which NJDOE''s Current Rules index lists as ''Standards and Assessment'',
+    sunset date 10/9/32, posting date 11/3/25; fetched on 2026-12-04 through the link that index prints. The rest of the chapter
+    is the general student learning standards and assessment and is left out (spec, Out: general education law).'
+- id: nj-ivc-process-manual
+  sha256: "77f50cbf7961bd4d99c0038cae1efc0795736d0e4373c8fa99c2071ec4e97c21"
+  url: https://www.nj.gov/education/cte/secondary/docs/IVC_Submission_Review_Process_Manual.pdf
+  format: pdf
+  citation: NJDOE Office of Career Readiness, Industry Valued Credential Submission and Review Process Manual
+  title: Industry Valued Credential Submission and Review Process Manual
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
+  tags:
+  - program-approval
+  - credentials
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The process by which a school district proposes an industry credential for approval so that a CTE program of study
+    can be approved under Perkins V: the initial review criteria, the evidence a credential must show, the review, the timeline,
+    and sunsetting. The manual says the process was submitted to and approved by the Credentials Review Board under N.J.A.C. 34:1A-1.10
+    ''for use in identifying and approving IVC for the pursuit of secondary-level CTE POS'', and NJDOE''s program-of-study page
+    makes approved credentials a condition of program approval.'
+  currency_note: Fetched on 2026-12-04 through the link NJDOE's CTE Program of Study page prints. The PDF prints no date. The list
+    it produces (the Industry Valued Credential List, 'Updated 5-21-26') is a spreadsheet and is the stub nj-ivc-list.
+- id: nj-cte-dms-timeline-memo
+  sha256: "74c0b275c5c76929e76bb46d6a51cd4dd0c8ac03cdce6ff9cbd1b538ed0ffae7"
+  url: https://www.nj.gov/education/cte/secondary/docs/CTE_DMS.pdf
+  format: pdf
+  citation: NJDOE broadcast memo to Local Educational Agency Leads, January 22, 2025
+  title: Career and Technical Education Data Management System Application Submission Timeline
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education, Division of Teaching and Learning Services (Assistant Commissioner)
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The one-page memo that sets the submission timeline for new, reapproval and change applications for a CTE program
+    of study in the CTE-DMS (portal open May to October, reviews May to December, closed January to April, deletions August to
+    December). NJDOE's CTE Program of Study page links it as 'the CTE-DMS Application Submission Timeline'; the CTE-DMS overview
+    page gives the dates day by day.
+  currency_note: Fetched on 2026-12-04 through the link NJDOE's CTE Program of Study page prints. The memo prints its date (January
+    22, 2025) in its header, not as an effective date.
+- id: nj-cte-program-of-study-page
+  sha256: "1db17047e107e60a15bfbb282ca7d50589fd94cbcc1a64540b40aae93a9ffcca"
+  url: https://www.nj.gov/education/cte/secondary/index.shtml
+  format: html
+  citation: NJDOE Office of Career Readiness, CTE Program of Study page
+  title: CTE Program of Study
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
+  tags:
+  - program-approval
+  - programs-of-study
+  - credentials
+  - work-based-learning
+  - educators
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Office''s own statement of what a secondary CTE program-of-study application must contain (work-based learning
+    details, student organization membership, minutes of two annual advisory committee meetings, alignment to the Comprehensive
+    Local Needs Assessment), the application route (CTE-DMS), the rule it applies (N.J.A.C. 6A:19-3.2: apply for initial approval
+    and re-approval every five years) and the reapproval schedule by career cluster, program years 2026-27 to 2030-31.'
+  currency_note: 'Fetched on 2026-12-04; the page prints ''Page Last Updated: 06/16/2026'' (read as its version). The spreadsheets
+    and handbooks it links are reconciled in stubs and left_out.'
+- id: nj-cte-dms-overview
+  sha256: "5b893b2224f03769ec87660da6e3e53afb81e687c909c702beb5444a2a430e61"
+  url: https://www.nj.gov/education/cte/secondary/dms/index.shtml
+  format: html
+  citation: NJDOE Office of Career Readiness, CTE-DMS Overview page
+  title: Career and Technical Education – Data Management System (CTE-DMS) Overview
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
+  tags:
+  - program-approval
+  - programs-of-study
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'How a program of study is submitted and reviewed: the dates the portal is open for submissions, reviews and deletions
+    (May 1 to October 31, May 1 to December 15, August 1 to December 15), the three review levels (County Career Readiness Specialist,
+    Cluster Lead, Director), the rule that an application must be approved at all levels by December 15 to be eligible for Perkins
+    funding, and the district account set-up.'
+  currency_note: 'Fetched on 2026-12-04; the page prints ''Page Last Updated: 07/01/2026'' (read as its version).'
+- id: nj-cte-endorsement-crosswalk
+  sha256: "04d3063229b22b2ce763e0427f23c0325be6d94e0d0e90fcf5ebfe5a2cd19d3d"
+  url: https://www.nj.gov/education/certification/cte/crosswalk.shtml
+  format: html
+  citation: NJDOE Office of Certification, CTE Certificate Crosswalk
+  title: Career and Technical Education Endorsement Crosswalk
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education, Office of Certification
+  tags:
+  - educators
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'A designation list: the current CTE endorsement titles and codes by career cluster against the previous endorsements
+    no longer issued, with the statement that a holder of a previous endorsement ''is grandfathered into'' the current one and
+    is eligible to teach in CTE programs of study without applying again.'
+  currency_note: Fetched on 2026-12-04 through the link NJDOE's CTE Teachers Certification page prints. The page prints no date.
+    The same list is posted as a legacy Excel file (see left_out).
+- id: nj-cte-approved-teaching-experience-substitutes
+  sha256: "b51da27b57ab8b41ff763bb717322d5af9245ef6b74f9d91e4a363d1525a0ad2"
+  url: https://www.nj.gov/education/certification/cte/altroute/step1cte/apprvsubs.shtml
+  format: html
+  citation: NJDOE Office of Certification, Approved Teaching Experience Substitutes
+  title: Approved Teaching Experience Substitutes
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education, Office of Certification
+  tags:
+  - educators
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'A designation list for CTE certification by the experience-based route: the teaching and training experiences
+    (college or private career school teaching, full-time public or private school teaching, health occupations trainer, apprenticeship
+    trainer, officer military trainer) that count as one year (2,000 hours) of occupational experience, up to three of the four
+    years the 8,000-hour option requires.'
+  currency_note: Fetched on 2026-12-04 through the link NJDOE's CTE alternate-route page prints. The page prints no date.
+- id: nj-pcs-criminal-background-memo
+  sha256: "4660ee910b08ef2588ca8b71464238f71e43385e6d5476c931691b9ca1ee0ce5"
+  url: https://www.nj.gov/education/cte/postsec/ppcs/docs/2024%20Criminal%20History%20memo%20with%20form.pdf
+  format: pdf
+  citation: NJDOE Office of Career Readiness memo to all approved Private Career Schools, June 1, 2024
+  title: Criminal Background Check Procedures for Private Career Schools Contracting with School District
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education, Office of Career Readiness (Director)
+  tags:
+  - governance
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The mandatory procedure a private career school follows when it contracts with a school district to provide part
+    of a CTE program: contact the Office of Student Protection, sign a memorandum of understanding, have employees fingerprinted
+    under the assigned code, and remove a disqualified employee. The memo cites N.J.A.C. 6A:19-2.4(a)5 as the rule it carries out
+    and says NJDOE ''is requiring all PCS''s that are contracting with school districts'' to return the attached information sheet.
+    The file''s third page is that blank sheet (Contracted Private Career School Information Form); it is part of the memo as posted.'
+  currency_note: Fetched on 2026-12-04 through the link NJDOE's 'Contracting with a District Board of Education' page prints. The
+    memo prints its date (June 1, 2024) in its header, not as an effective date.
+- id: nj-njsa-title-18a-county-vocational-schools
+  url: https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu
+  format: html
+  citation: N.J.S.A. 18A:54-2, 18A:54-5 et seq., 18A:54-12, 18A:54-20.1, 18A:54-23.4 and 18A:54-24
+  title: County vocational school sections of N.J.S.A. Title 18A, chapter 54, as cited in N.J.A.C. 6A:19
+  doc_type: statute
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Legislature
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  stub: true
+  stub_reason: The official host is the Legislature's 'N.J. Legislative Statutes' site, the address NJDOE's Administrative Code
+    and Statute page prints for N.J.S.A. Title 18A. Fetched through the Fetcher on 2026-12-04 it answers 200 with a script-loaded
+    shell ('Simple Search / Advanced Search / Boolean Search', 'Not initialized yet') and no text of any statute; its table of
+    contents is loaded by script, and no page fetched in this run prints the address of a chapter or section. An address built
+    by guessing is not requested (agent rules). The owner must supply the Legislature's address for N.J.S.A. 18A:54 (county vocational
+    schools), 18A:59-5 (the State Board and the Perkins plan), 18A:35-4.2 and the other CTE sections. The sections named in the
+    citation are the ones N.J.A.C. 6A:19 and 6A:8-2.2 print.
+  why_relevant: The statutory basis of CTE delivery by county vocational school districts, which N.J.A.C. 6A:19 implements (it
+    cites 18A:54-2, 5, 12, 20.1, 23.4 and 24), held as a stub until an official section address is supplied.
+- id: nj-ivc-list
+  url: https://www.nj.gov/education/cte/secondary/docs/IVC_List.xlsx
+  format: xlsx
+  citation: NJDOE Office of Career Readiness, Industry Valued Credential List (updated 5-21-26)
+  title: Industry Valued Credential List
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
+  tags:
+  - credentials
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The file is an Excel workbook (.xlsx). This corpus has no spreadsheet reader (a known shared-reader gap; src/states/__init__.py
+    reads PDF, Word and HTML only), so the workbook is a stub, not a document. Fetched through the Fetcher on 2026-12-04 and its
+    sheet names and header cells read to confirm what it is; it has two sheets, ''Approved Credential List'' (140 rows by 14 columns:
+    certification name, organization, OCR cluster(s), credential status, note, up to nine CIP codes) and ''Credential Change Tracker''.
+    NJDOE''s CTE Program of Study page links it as ''Industry Valued Credential List Updated 5-21-26''.'
+  why_relevant: The designation list of industry-valued credentials that a secondary CTE program of study must culminate in for
+    approval, with the CIP codes each serves.
+- id: nj-cip-code-deletion-chart
+  url: https://www.nj.gov/education/cte/secondary/docs/CIP_Code_Deletion.xlsx
+  format: xlsx
+  citation: NJDOE Office of Career Readiness, CIP Code Deletion Chart
+  title: CIP Code Deletion Chart
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The file is an Excel workbook (.xlsx). This corpus has no spreadsheet reader (a known shared-reader gap; src/states/__init__.py
+    reads PDF, Word and HTML only), so the workbook is a stub, not a document. Fetched through the Fetcher on 2026-12-04 and its
+    sheet names and header cells read to confirm what it is; its one sheet, 'CIPs deleting', has the columns CIP Code, Program
+    Name, Career Cluster and Reason. NJDOE's CTE Program of Study page links it as 'CIP Code Deletion Chart'.
+  why_relevant: The CIP codes NJDOE removed from the allowable CTE program list after analysing them against the high-skill, high-wage,
+    in-demand requirement.
+- id: nj-cip-code-merge-chart
+  url: https://www.nj.gov/education/cte/secondary/docs/CIP_Code_Merges.xlsx
+  format: xlsx
+  citation: NJDOE Office of Career Readiness, CIP Code Merge Chart
+  title: CIP Code Merge Chart
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The file is an Excel workbook (.xlsx). This corpus has no spreadsheet reader (a known shared-reader gap; src/states/__init__.py
+    reads PDF, Word and HTML only), so the workbook is a stub, not a document. Fetched through the Fetcher on 2026-12-04 and its
+    sheet names and header cells read to confirm what it is; its one sheet, 'CIPCodes_Merges', has the columns CIP Code and Program
+    Name and the career clusters the merged codes serve. NJDOE's CTE Program of Study page links it as 'CIP Code Merge Chart'.
+  why_relevant: The CIP codes NJDOE merged into other codes in the allowable CTE program list.
+- id: nj-perkins-eligible-college-programs
+  url: https://www.nj.gov/education/cte/postsec/pcollegecte/docs/PostsecondaryCollegeCTE_Programs.xlsx
+  format: xlsx
+  citation: NJDOE Office of Career Readiness, Perkins-eligible programs at county colleges in New Jersey
+  title: Perkins-eligible programs at county colleges in New Jersey
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The file is an Excel workbook (.xlsx). This corpus has no spreadsheet reader (a known shared-reader gap; src/states/__init__.py
+    reads PDF, Word and HTML only), so the workbook is a stub, not a document. Fetched through the Fetcher on 2026-12-04 and its
+    sheet names and header cells read to confirm what it is; its one sheet, named 'Postsecondary College CTE Progr' (as the workbook prints it), has the columns
+    Count Code, College Name, Career Cluster, CIP Code, Program Code and 'Name of Approved Perkins Eligible Program'. The page
+    that links it (watched as watch-nj-doe-postsecondary-college-cte) says Perkins eligibility of a college program is 'determined
+    through a joint college committee under the auspices of the New Jersey Council of County Colleges'.
+  why_relevant: The designation list of postsecondary college programs that are eligible for Perkins funds, by college, career
+    cluster and CIP code.
+- id: nj-clna-summary-form
+  url: https://www.nj.gov/education/cte/perkins/docs/clnasummaryform.docx
+  format: docx
+  citation: 'NJDOE Office of Career Readiness, Form B: Comprehensive Local Needs Assessment Summary'
+  title: 'Form B: Comprehensive Local Needs Assessment Summary'
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form: the Word file (fetched through the Fetcher on 2026-12-04, text read to confirm) opens ''Form B: Comprehensive
+    Local Needs Assessment Summary. This is a required upload in New Jersey Department of Education''s Electronic Web-Enabled Grant
+    (EWEG) system'' and is a fill-in table for a grantee''s priority strategies and funding estimates. Forms and blank templates
+    stay stubs (spec, Out).'
+  why_relevant: The required summary form a Perkins grantee uploads with its local application after the Comprehensive Local Needs
+    Assessment.
+- id: watch-nj-doe-perkins-page
+  url: https://www.nj.gov/education/cte/perkins/index.shtml
+  format: html
+  citation: NJDOE, Perkins V page
+  title: Perkins V
+  doc_type: perkins_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The plan page of record: the 2020 plan, the allocations by year (FY25 to FY27), the performance data, the FY 26
+    State-determined levels, the Comprehensive Local Needs Assessment guide and form, the guidelines on allowable costs and the
+    office hours. A new plan, a new levels table or a new guide shows up here first.'
+- id: watch-nj-doe-perkins-revisions
+  url: https://www.nj.gov/education/cte/perkins/publiccomment.shtml
+  format: html
+  citation: NJDOE, Revisions to Perkins V New Jersey State Plan (Performance Targets)
+  title: Revisions to Perkins V New Jersey State Plan (Performance Targets)
+  doc_type: perkins_plan
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The notice that proposes State-determined performance levels for program year 2026-27 (''Option 2'') for the 60-day
+    public comment before the April 30, 2026 submission. A proposal is not in force, so it is watched, not held: its final levels
+    will replace the FY 26 table.'
+- id: watch-nj-doe-code-current-rules
+  url: https://www.nj.gov/education/code/current/index.shtml
+  format: html
+  citation: NJDOE, Current Rules (Title 6A)
+  title: Current Rules
+  doc_type: rule
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The rule index: every chapter of N.J.A.C. Title 6A in effect, with its sunset and posting dates (chapter 19 sunsets
+    6/5/27). Every row is reconciled in left_out or seeded.'
+- id: watch-nj-doe-code-proposed-rules
+  url: https://www.nj.gov/education/code/proposed/index.shtml
+  format: html
+  citation: NJDOE, Proposed Rules (current)
+  title: Proposed Rules (current)
+  doc_type: rule
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The list of Title 6A rules under consideration: a proposal to readopt or amend N.J.A.C. 6A:19 or the CTE sections
+    of 6A:9B or 6A:8 would show here first (its one row when fetched on 2026-12-04 was chapter 10, Educator Effectiveness, not
+    CTE).'
+- id: watch-nj-doe-cte-certification
+  url: https://www.nj.gov/education/certification/cte/index.shtml
+  format: html
+  citation: NJDOE, Career and Technical Education (CTE) Teachers
+  title: Career and Technical Education (CTE) Teachers
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The index of CTE teacher certification: the traditional and alternate routes and the candidate pages (the endorsement
+    crosswalk and the approved teaching experience substitutes are seeded).'
+- id: watch-nj-doe-postsecondary-college-cte
+  url: https://www.nj.gov/education/cte/postsec/pcollegecte/
+  format: html
+  citation: NJDOE, Postsecondary College CTE Programs
+  title: Postsecondary College CTE Programs
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The page for the county colleges'' Perkins-eligible programs: its statement of how Perkins eligibility is determined
+    and the link to the list (the stub nj-perkins-eligible-college-programs).'
+- id: watch-nj-doe-private-career-schools
+  url: https://www.nj.gov/education/cte/postsec/ppcs/
+  format: html
+  citation: NJDOE, Postsecondary Private Career Schools
+  title: Postsecondary Private Career Schools
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The page for private career school approval: which approvals are NJDOE''s under N.J.A.C. 6A:19-7.1 and which are
+    the Department of Labor''s under N.J.A.C. 12:41, and the links to the rules and the unit''s resources.'
+- id: watch-nj-doe-work-based-learning
+  url: https://www.nj.gov/education/cte/secondary/wbl/
+  format: html
+  citation: NJDOE, Work-Based Learning
+  title: Work-Based Learning
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The page for work-based learning (formerly structured learning experiences): the Work-Based Learning Handbook,
+    the coordinator endorsements, and the sample forms (left out, see left_out).'
+left_out:
+- text: 'Perkins plan, how New Jersey files: Perkins-only. NJDOE''s Perkins V page links the plan PDF (seeded) and no combined
+    plan; the DOL WIOA State Plan Portal was not read because no page fetched in this run prints a portal address for New Jersey
+    and none is guessed. The issue''s lead says the 2024 WIOA plan is combined without Perkins and that no 2026 node exists (UNVERIFIED
+    here). The parts of a Perkins V plan submission that are filed only in ED''s log-in Perkins Web Portal (cover page, assurances,
+    certifications, budget) are not on NJDOE''s page and the portal address is not printed in any page fetched, so they are neither
+    fetched nor stubbed; the owner supplies the exports (spec, Perkins plans 4; issue #11). The plan PDF itself has no cover page
+    and no section III (assurances): its pages are all seeded, front matter, the four narrative blocks and the closing pages (nj-perkins-plan-front
+    to nj-perkins-plan-e).'
+- text: 'NJDOE Perkins V page (watched), rows left out. The allocations workbooks (secondary and postsecondary, FY25, FY26 and
+    FY27: six .xlsx files) and the statewide performance data workbooks (''Perkins State Wide Performance Data Definitions'', ''Secondary
+    SY23-24'', ''Postsecondary SY22-23 submitted in 2024''): annual figure sets for years that have ended or are not yet final
+    (spec, Corpus rules 8) and self-reported Consolidated Annual Report data (spec, Out), and the corpus has no spreadsheet reader.
+    The ''Guidelines for Allowable Costs'' text printed on the page itself (allowable and unallowable costs, a quick decision checklist,
+    supplanting): the Office''s annual guidance on the page, which says the Office ''reserves the right to determine'' what is
+    allowable and cites no instrument that makes it binding; it is read when the page changes (the page is watched). ''Additional
+    Perkins V Resources'' (links to NJSLEDS, a performance report, the EWEG grant portal, a CTE data collection page, Advance CTE
+    and ACTE) and the FY 27 secondary Perkins office-hours table (meeting links): tools, third-party sites and a schedule.'
+- text: 'NJDOE Perkins V page, ''Comprehensive Local Needs Assessment Guide and Template'' (NJ_CLNA_Final_02282020.pdf, 100 pages,
+    fetched and read on 2026-12-04): a ''working guide'' that ''aims to translate the language of the law into concrete, actionable
+    steps'' with worksheets, and the plan''s Appendix B points to it. It is guidance and a template; no instrument found makes
+    it binding, and its template is a form. The owner may add it as a procedure for the CLNA. The companion ''CLNA Summary Form''
+    is the stub nj-clna-summary-form.'
+- text: 'NJDOE Perkins V page, ''Revisions to Perkins V New Jersey State Plan (Performance Targets)'' (seeded as watched): its
+    tables propose State-determined levels for program year 2026-27 for the 60-day comment before April 30, 2026. A proposal is
+    not in force (spec, Out: bills not yet enacted, by analogy), the page prints no final levels and no approval, and the FY 26
+    table is what is held. Whether the proposed levels were adopted is UNVERIFIED.'
+- text: 'NJDOE Administrative Code and Statute page (https://www.nj.gov/education/code/) and the Current Rules index, row by row.
+    Seeded: chapter 19 ''Career and Technical Education Programs and Standards'' (whole); ''Standards and Assessment'' (chapter
+    8) as three sections, 6A:8-2.2, 6A:8-5.1 and 6A:8-6.1; ''State Board of Examiners and Certification'' (chapter 9B) as five sections, 6A:9B-7.4,
+    9.4, 11.3, 14.19 and 14.20. Read and left out: chapter 8''s other sections (the NJSLS, curriculum, assessment and diploma
+    sections are general education law, spec, Out; 6A:8-5.1 graduation requirements is seeded because it carries CTE provisions;
+    6A:8-1.3 Definitions and 6A:8-3.1 Curriculum and instruction each print a term from cte_terms inside general text and are left
+    out, an owner decision: seed either as a section slice if the corpus should hold them); chapter 9 ''Professional Standards'' (36 pages, fetched and searched: the
+    only CTE terms are the definitions of ''career and technical education'' and ''CTE Teacher Bridge'', and its standards are
+    general); chapter 9A ''New Jersey Educator Preparation Programs'', chapter 13 ''Programs and Practices to Support Student Achievement''
+    and chapter 16 ''Programs to Support Student Development'' (fetched and searched for every term in cte_terms: none prints one);
+    chapter 20 ''Adult Education Programs'' (15 pages, fetched and searched: its one term is ''vocational'' in a definition of
+    proprietary school; adult education and credit for prior learning are corpus 2 and corpus 4, spec, Out, and its apprenticeship
+    credit text is apprenticeship, in no corpus); the rest of chapter 9B (general educator certification). Not fetched, by their
+    titles: chapters 1 to 7, 10, 11, 12, 13A, 14, 15, 17, 21, 22, 23A, 25, 26, 26A, 26B, 27, 28, 30, 31, 32 and 33 (State Board
+    bylaws and procedure, appeals, charter schools, special education, bilingual education, facilities, transportation, ethics
+    and operations: not CTE by subject); the owner may ask for a full-text search of them. The index marks chapters 10A, 24 and
+    29 as Reserved. The same page links the Proposed Rules index (watched; its one row on 2026-12-04 is chapter 10 ''Educator Effectiveness'',
+    a proposal posted 12/2/26, not CTE), Past Proposed Rules, Rulemaking Petitions and the State Board''s pages, which are process
+    pages, not instruments.'
+- text: 'Private career schools: NJDOE''s page says approval is shared between NJDOE (N.J.A.C. 6A:19-7.1, program and course curricula
+    and credentialing, in the seeded chapter 19) and the Department of Labor and Workforce Development''s Training Evaluation Unit
+    (N.J.A.C. 12:41, administrative components). Two PDFs it links were fetched and read on 2026-12-04 and left out: ''Labor and
+    Workforce Development Code Regulating Private Career Schools'' (29 pages) prints ''This file includes all Regulations adopted
+    and published through the New Jersey Register, Vol. 49 No. 1, January 3, 2017'': a LexisNexis copy hosted by the Department
+    of Labor, a 2017 edition that cannot be shown to be in force, of an NJDOL rule on workforce training providers; and ''New Jersey
+    Department of Education Code Regulating Private Career Schools'' (8 pages), an extract of N.J.A.C. 6A:19-2.4 and subchapter
+    7 hosted by the Department of Labor whose wording differs from the seeded chapter 19 PDF on NJDOE''s own host (for example
+    its 6A:19-7.1 cites P.L. 101-392 where the chapter PDF cites N.J.S.A. 34:15D-1 et seq. and N.J.A.C. 12:41; 25 word-level differences
+    in all); the index lists the chapter PDF as current, and which text is newer is not stated. The page''s contracting page is
+    seeded as the memo nj-pcs-criminal-background-memo. Its resources, closure, student records and accreditation pages were fetched
+    and read: process text, a student transcript request form hosted by the Department of Labor (a form), links to accrediting
+    agencies and the Intelligrants (IGX) log-in system, and no instrument of their own.'
+- text: 'NJDOE CTE Program of Study page (seeded), links left out. ''Approved CTE Programs Study'' (CTEProgramsofStudybyLEA.xlsx,
+    a sortable list of every approved program of study by district): the register of approvals the process produces, not an instrument
+    that binds anyone, and a spreadsheet. ''CTE Program Advisory Committee Handbook'' (PDF): says it ''details several key roles''
+    and ''offers a general process'' with templates; guidance, with no instrument making it binding (N.J.A.C. 6A:19-3.1 requires
+    advisory committees; the handbook is the Office''s suggested process). ''Articulation Agreement Template'' (a legacy .doc):
+    a template, and an agreement template for dual and articulated credit, corpus 4. ''CTE Program of Study United States Department
+    of Labor (USDOL) Registered Apprenticeship Verification Instructions'' (PDF): registered apprenticeship, in no corpus (spec,
+    Out). ''List of CTE Endorsements'' (a page on the certification site) and the Career Cluster Resources and NCES CIP links:
+    reference lists and third-party sites. ''CTE Licensure Crosswalk Chart'' (GrandfatherChart.xls, a legacy Excel file last saved
+    March 2021): the same subject as the seeded HTML Endorsement Crosswalk, in a format with no reader and outside the seed list''s
+    format set.'
+- text: 'NJDOE CTE site, other pages fetched and read on 2026-12-04, no instrument on them: Career Clusters (an explanation of
+    the 16 clusters and a directory of cluster leads), CTE Data Collection (how districts and colleges submit CTE data through
+    NJSLEDS and NJ Homeroom: a data-submission instruction page naming a help desk, no rule), Teacher Certification (a pointer
+    to the certification site), Grants (a notice of grant opportunity for artificial intelligence career pathways and a limited-competitive
+    grant page: grant competitions, not CTE rules), Toolbox (links to career-exploration websites ''for informational purposes'',
+    which the Department ''does not recommend or endorse''), Dual Enrollment (the Dual Enrollment Study Commission Report 2022,
+    a toolkit and four sample documents: general dual credit, corpus 4, and samples and a memorandum template), and the Postsecondary
+    Vocational CTE Programs page, whose one link is a spreadsheet of adult programs ''self-reported by each county vocational school
+    district'' (a self-reported list, not a designation). Not fetched, by their titles on the site menu: CTE Opportunity Center,
+    CTE Scholar Awards (student awards: student aid, corpus 5, spec, Out), NJ Career and Technical Student Organizations directory,
+    NJ Career Assistance Navigator, CelebrateCTE, U.S. Presidential Scholars Program and Contact Us.'
+- text: 'Work-based learning. The ''Work-Based Learning Handbook'' (WBL_Handbook.pdf, 44 pages, January 2023, fetched and read
+    on 2026-12-04) says it ''is meant to serve as a resource for secondary high school district personnel'' and that ''All WBL
+    forms provided on the Office of Career Readiness website are sample forms'' which districts ''may modify at their discretion'';
+    it also states what is required (a worksite analysis, a business or agency agreement, an individualized student training plan,
+    a worksite evaluation, employment certificates) ''by the NJDOL, Child Labor Laws and Regulations and the NJDOE''. No instrument
+    was found that makes the handbook itself binding, and the binding text is in the seeded N.J.A.C. 6A:19-4 and 6A:19-6; the owner
+    may add the handbook as a procedure for work-based learning. The page''s ten sample forms (business and agency agreements,
+    student training plans, worksite evaluation, hazards list) are forms and templates, stubs by type; they are not listed one
+    by one. Its links to the Department of Labor (child labor, working papers), Rutgers'' New Jersey Safe Schools program, OSHA,
+    NIOSH and others are other agencies'' or third-party sites. The two cooperative education coordinator endorsement detail sheets
+    (certification site) were not fetched: the endorsements are the seeded N.J.A.C. 6A:9B-14.19 and 14.20.'
+- text: 'CTE teacher certification pages (traditional route, alternate route; fetched and read on 2026-12-04): process pages that
+    describe the pathways of N.J.A.C. 6A:9B (seeded) and name an e-mail address; the alternate route''s three step pages, the general
+    Certifications and Endorsements pages and the detail sheets for each endorsement were not fetched (general educator certification,
+    spec, Out). The index is watched.'
+- text: 'Postsecondary CTE rules and policy: New Jersey''s county colleges and the Office of the Secretary of Higher Education
+    have no CTE-specific rule or policy on any page fetched in this run (the page for college programs says college-level Perkins
+    programs ''are approved by the colleges through their internal processes and through the relevant accrediting bodies''). Executive
+    orders and State Board resolutions on CTE: none is named on any page fetched; the Governor''s order index and the State Board''s
+    agenda and minutes pages were not fetched because no page printed a CTE-specific address in them. The Legislature''s N.J.S.A.
+    sections are the stub nj-njsa-title-18a-county-vocational-schools.'
