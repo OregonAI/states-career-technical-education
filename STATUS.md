@@ -6,22 +6,22 @@ Generated 2026-12-04. Non-authoritative; see DISCLAIMER.md.
 
 | doc_type | count |
 |---|---|
-| statute | 321 |
-| procedure | 280 |
-| perkins_plan | 186 |
-| rule | 176 |
-| policy | 81 |
-| executive_order | 4 |
+| statute | 378 |
+| procedure | 292 |
+| perkins_plan | 193 |
+| rule | 190 |
+| policy | 89 |
+| executive_order | 6 |
 
-**Total: 1048**
+**Total: 1148**
 
 ## Source manifest
 
-1581 declared source(s) across 23 group(s) in `sources`.
+1749 declared source(s) across 28 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
-1048 of 1048 document(s) overdue for re-verification.
+1148 of 1148 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -75,5 +75,5 @@ Generated 2026-12-04. Non-authoritative; see DISCLAIMER.md.
 | de-14-c26 | statute | never |
 | de-14-c32 | statute | never |
 | de-14-c33-3308 | statute | never |
-| … | *998 more* | |
+| … | *1098 more* | |
 
