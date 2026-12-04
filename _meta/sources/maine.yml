@@ -1,0 +1,1250 @@
+# Maine seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Every host answered the Fetcher with HTTP 200 (www.maine.gov, www.mainelegislature.org); nothing was refused or blocked. The ticket's lead that
+# www.maine.gov answers 403 to curl did not hold for the Fetcher in this run.
+# Maine files Perkins alone (the plan's cover page, item F, says it is not part of a WIOA combined plan), so its plan is cut from the Department of
+# Education's own PDF, not from the DOL WIOA portal. The plan PDF's page numbers below are PDF page numbers of the whole file.
+# Plan slices (slice: section_start, section_end_before) are lines printed in `pdftotext -layout` output of the file at `url`; a marker ending in a
+# newline is the whole printed line. The state's to_text hook cuts at the first occurrence of section_start and stops before the next
+# section_end_before, and leaves out the federal Plan Guide's prompt wording (bold in the Guide's colours) line by line.
+# Statute slices are lines of the Legislature's section page (one line per paragraph): the cut runs from the first line that begins with
+# section_start to the line before the first later line that begins with section_end_before, under the section's heading line.
+# Statutes are the Legislature's own pages: a chapter that is wholly CTE (20-A ch. 313, ch. 229) is its official chapter PDF, a section or subsection is the
+# section page. Rules are the Word files linked from the Secretary of State's rule index; legacy .doc files are stubs.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
+sources:
+- id: me-perkins-plan-cover
+  sha256: "8848a601a2c70c70d49b9daa6bee0c168dc7b026a4e1a615280c1c852c4091b9"
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf
+  format: pdf
+  citation: Maine Perkins V State Plan, July 1, 2024 to June 30, 2028 (2024 update submitted May 17, 2024, with the 2025 performance-level adjustment)
+  title: Title page, glossary, introduction and I. Cover Page
+  identity_text: Maine State Plan (2024 Update)
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Maine State Plan (2024 Update)
+
+      '
+    section_end_before: 'II. NARRATIVE DESCRIPTIONS
+
+      '
+  why_relevant: 'Maine files Perkins alone: the plan''s cover page, item F (''Submitting Perkins V State Plan as Part of a Workforce Innovation
+    and Opportunities Act (WIOA) Combined State Plan - Subsequent Years: No''), says so, and the Department''s Perkins V state plan page links
+    one plan PDF, so the source of record is that file, not the DOL WIOA portal (spec, Perkins plans 1, 4). The title page (covering July 1, 2024
+    to June 30, 2028, an update of the plan for July 1, 2020 to June 30, 2024, originally approved February 12, 2020 by the Maine State Board
+    of Education), the cover page (the State Board of Education as the eligible agency, the State Director for CTE, a Perkins-only submission),
+    the glossary of terms, the introduction ''CTE in Maine'' (with the Maine laws and rule chapters the plan names) and the heading of the Governor''s
+    letter. The outline of the plan''s contents and the Governor''s letter are pictures with no text layer.'
+  currency_note: Read from the PDF that the Department's Perkins V State Plan page links as 'Maine Perkins State Plan 2024 (2026 SDPL Adjustment)',
+    fetched through the Fetcher on 2026-12-04 (122 pages; title page 'Maine State Plan (2024 Update)', 'Update Completed and Submitted May 17,
+    2024'; the file's name and PDF creation date are 2025-10-06 and 2025-08-11). The page prints beside that link the file name 'CTE_Perkins 2024
+    Perkins State Plan Revision_2026 SDPLs - 10.21.2026.pdf', which is not the file the link serves, and the page's own Accountability table prints
+    performance levels for reporting years 2026 to 2029; whether a later revision than the posted PDF exists, and whether the U.S. Department
+    of Education approved the update or its 2025 adjustment, is UNVERIFIED (ED's log-in portal is the only place it could be shown).
+  jurisdiction: maine
+- id: me-perkins-plan-a
+  sha256: "8848a601a2c70c70d49b9daa6bee0c168dc7b026a4e1a615280c1c852c4091b9"
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf
+  format: pdf
+  citation: Maine Perkins V State Plan, July 1, 2024 to June 30, 2028 (2024 update submitted May 17, 2024, with the 2025 performance-level adjustment)
+  title: II.1 Plan Development and Consultation
+  identity_text: II. NARRATIVE DESCRIPTIONS
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'II. NARRATIVE DESCRIPTIONS
+
+      '
+    section_end_before: '2. Program Administration and Implementation
+
+      '
+  why_relevant: 'Maine files Perkins alone: the plan''s cover page, item F (''Submitting Perkins V State Plan as Part of a Workforce Innovation
+    and Opportunities Act (WIOA) Combined State Plan - Subsequent Years: No''), says so, and the Department''s Perkins V state plan page links
+    one plan PDF, so the source of record is that file, not the DOL WIOA portal (spec, Perkins plans 1, 4). Section II.1 (Plan Guide block A):
+    the timeline of plan development, stakeholder input and consultation, the opportunities for public comment, and the 2024 update''s public
+    comment period on the performance levels and the spring 2025 adjustment.'
+  jurisdiction: maine
+- id: me-perkins-plan-b
+  sha256: "8848a601a2c70c70d49b9daa6bee0c168dc7b026a4e1a615280c1c852c4091b9"
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf
+  format: pdf
+  citation: Maine Perkins V State Plan, July 1, 2024 to June 30, 2028 (2024 update submitted May 17, 2024, with the 2025 performance-level adjustment)
+  title: II.2 Program Administration and Implementation
+  identity_text: 2. Program Administration and Implementation
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credit-transfer
+  - career-advising
+  - special-populations
+  - educators
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: '2. Program Administration and Implementation
+
+      '
+    section_end_before: '3. Fiscal Responsibility
+
+      '
+  why_relevant: 'Maine files Perkins alone: the plan''s cover page, item F (''Submitting Perkins V State Plan as Part of a Workforce Innovation
+    and Opportunities Act (WIOA) Combined State Plan - Subsequent Years: No''), says so, and the Department''s Perkins V state plan page links
+    one plan PDF, so the source of record is that file, not the DOL WIOA portal (spec, Perkins plans 1, 4). Section II.2 (Plan Guide block B):
+    Maine''s vision for education and workforce development (2.a), how CTE programs and programs of study are approved and supported, secondary-postsecondary
+    articulation and dual enrollment, middle-school CTE, the Methods of Administration reviews (2.b), special populations (2.c) and the preparation
+    of teachers and faculty (2.d).'
+  jurisdiction: maine
+- id: me-perkins-plan-c
+  sha256: "8848a601a2c70c70d49b9daa6bee0c168dc7b026a4e1a615280c1c852c4091b9"
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf
+  format: pdf
+  citation: Maine Perkins V State Plan, July 1, 2024 to June 30, 2028 (2024 update submitted May 17, 2024, with the 2025 performance-level adjustment)
+  title: II.3 Fiscal Responsibility
+  identity_text: 3. Fiscal Responsibility
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: '3. Fiscal Responsibility
+
+      '
+    section_end_before: '4. Accountability for Results
+
+      '
+  why_relevant: 'Maine files Perkins alone: the plan''s cover page, item F (''Submitting Perkins V State Plan as Part of a Workforce Innovation
+    and Opportunities Act (WIOA) Combined State Plan - Subsequent Years: No''), says so, and the Department''s Perkins V state plan page links
+    one plan PDF, so the source of record is that file, not the DOL WIOA portal (spec, Perkins plans 1, 4). Section II.3 (Plan Guide block C):
+    how the eligible agency approves eligible recipients and distributes Perkins funds between secondary and postsecondary, the allocation formula
+    and the reserve.'
+  jurisdiction: maine
+- id: me-perkins-plan-d
+  sha256: "8848a601a2c70c70d49b9daa6bee0c168dc7b026a4e1a615280c1c852c4091b9"
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf
+  format: pdf
+  citation: Maine Perkins V State Plan, July 1, 2024 to June 30, 2028 (2024 update submitted May 17, 2024, with the 2025 performance-level adjustment)
+  title: II.4 Accountability for Results
+  identity_text: 4. Accountability for Results
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: '4. Accountability for Results
+
+      '
+    section_end_before: 'III. ASSURANCES, CERTIFICATIONS, AND OTHER FORMS
+
+      '
+  why_relevant: 'Maine files Perkins alone: the plan''s cover page, item F (''Submitting Perkins V State Plan as Part of a Workforce Innovation
+    and Opportunities Act (WIOA) Combined State Plan - Subsequent Years: No''), says so, and the Department''s Perkins V state plan page links
+    one plan PDF, so the source of record is that file, not the DOL WIOA portal (spec, Perkins plans 1, 4). Section II.4 (Plan Guide block D):
+    the program quality indicators, the performance-level setting procedure, the public comments on the performance levels and Maine''s written
+    response, and how the State will address performance gaps.'
+  jurisdiction: maine
+- id: me-perkins-plan-sdpl
+  sha256: "8848a601a2c70c70d49b9daa6bee0c168dc7b026a4e1a615280c1c852c4091b9"
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf
+  format: pdf
+  citation: Maine Perkins V State Plan, July 1, 2024 to June 30, 2028 (2024 update submitted May 17, 2024, with the 2025 performance-level adjustment)
+  title: V. State Determined Performance Levels (SDPL)
+  identity_text: V. STATE DETERMINED PERFORMANCE LEVELS (SDPL)
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'V. STATE DETERMINED PERFORMANCE LEVELS (SDPL)
+
+      '
+    section_end_before: 'VI. APPENDICES
+
+      '
+  why_relevant: 'Maine files Perkins alone: the plan''s cover page, item F (''Submitting Perkins V State Plan as Part of a Workforce Innovation
+    and Opportunities Act (WIOA) Combined State Plan - Subsequent Years: No''), says so, and the Department''s Perkins V state plan page links
+    one plan PDF, so the source of record is that file, not the DOL WIOA portal (spec, Perkins plans 1, 4). Section V: the core indicators, the
+    2020 levels and the 2024 update with its 2025 adjustments. The 2024 update''s levels and the 2025 adjustments are screenshots of ED''s Perkins
+    web portal in the PDF and have no text layer, so the text here prints the indicator definitions and the 2020 levels.'
+  jurisdiction: maine
+- id: me-perkins-plan-app-a
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf#page=91
+  format: pdf
+  citation: Maine Perkins V State Plan (2024 update), Appendix A
+  title: 'Appendix A: Credit with a Purpose'
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: The appendix's pages in the plan PDF (fetched through the Fetcher on 2026-12-04; pages viewed) are a picture (PDF page 91, the only page of
+    Appendix A, prints only the appendix heading and a page number over a page-sized image); the corpus has no OCR, so there is no text to mirror and the appendix
+    is a stub until the owner decides how to read it (spec, Corpus rules 6).
+  why_relevant: 'The plan''s appendix on CTE credit with a purpose: secondary-postsecondary credit.'
+  jurisdiction: maine
+- id: me-perkins-plan-app-b
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf#page=92
+  format: pdf
+  citation: Maine Perkins V State Plan (2024 update), Appendix B
+  title: 'Appendix B: Stakeholders'
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: The appendix's pages in the plan PDF (fetched through the Fetcher on 2026-12-04; pages viewed) are a table of stakeholder names
+    and organisations printed as images (PDF pages 92 to 94); the corpus has no OCR, so there is no text to mirror and the appendix is a stub
+    until the owner decides how to read it (spec, Corpus rules 6).
+  why_relevant: The list of the stakeholders who took part in developing the plan.
+  jurisdiction: maine
+- id: me-perkins-plan-app-c
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf#page=95
+  format: pdf
+  citation: Maine Perkins V State Plan (2024 update), Appendix C
+  title: 'Appendix C: Stakeholder Input'
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: The appendix's pages in the plan PDF (fetched through the Fetcher on 2026-12-04; pages viewed) are mostly charts printed as images
+    (PDF pages 96 and 97), with one printed paragraph on page 95 (94 words on the regional stakeholder meetings, their dates and how the dots were
+    counted) that the corpus could mirror as a page slice; the corpus has no OCR for the charts, so the appendix is a stub until the owner decides
+    whether the paragraph alone is worth a document (spec, Corpus rules 6).
+  why_relevant: The regional stakeholder meetings' tallied input on what mattered most in CTE in Maine.
+  jurisdiction: maine
+- id: me-perkins-plan-app-e
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf#page=107
+  format: pdf
+  citation: Maine Perkins V State Plan (2024 update), Appendix E
+  title: 'Appendix E: Maine State Plan (2024 Update): Public Comment Survey'
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: The appendix's pages in the plan PDF (fetched through the Fetcher on 2026-12-04; pages viewed) are survey screenshots (PDF pages
+    107 to 111); the corpus has no OCR, so there is no text to mirror and the appendix is a stub until the owner decides how to read it (spec,
+    Corpus rules 6).
+  why_relevant: The public comment survey on the 2024 update.
+  jurisdiction: maine
+- id: me-perkins-plan-app-g
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf#page=114
+  format: pdf
+  citation: Maine Perkins V State Plan (2024 update), Appendix G
+  title: 'Appendix G: Program of Study Template'
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A blank template for a district or institution to fill in (spec, Out: forms and blank templates are kept as stubs). PDF page 114
+    prints the heading and a picture of the form.'
+  why_relevant: The template for a local program of study.
+  jurisdiction: maine
+- id: me-perkins-plan-app-h
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf#page=115
+  format: pdf
+  citation: Maine Perkins V State Plan (2024 update), Appendix H
+  title: 'Appendix H: Memorandum of Understanding between the Maine Department of Education and the Maine Community College System'
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - credit-transfer
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'An interagency memorandum of understanding (spec, Out: interagency agreements and memorandums are kept as stubs). PDF pages 115
+    to 117 print it, dated 12.21.18, signed by the Commissioner and the President of the system under 20-A M.R.S. section 12709(11-A).'
+  why_relevant: The MOU by which the Maine Community College System reviews CTE programs that use national industry or state certification standards
+    to decide the college credit awarded to secondary CTE students.
+  jurisdiction: maine
+- id: me-perkins-plan-app-i
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf#page=118
+  format: pdf
+  citation: Maine Perkins V State Plan (2024 update), Appendix I
+  title: 'Appendix I: Early College to Career Pathways'
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: The appendix's pages in the plan PDF (fetched through the Fetcher on 2026-12-04; pages viewed) are a picture (PDF page 118 prints
+    the appendix heading over an image); the corpus has no OCR, so there is no text to mirror and the appendix is a stub until the owner decides
+    how to read it (spec, Corpus rules 6).
+  why_relevant: The plan's appendix on early-college-to-career pathways.
+  jurisdiction: maine
+- id: me-perkins-plan-app-j
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf#page=119
+  format: pdf
+  citation: Maine Perkins V State Plan (2024 update), Appendix J
+  title: 'Appendix J: Local Perkins Application (Secondary Template)'
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template for a district to fill in, and the file does not print it: PDF page 119 says ''This application is available
+    online in Maine DOE''s grant management system'' (spec, Out: forms and blank templates are kept as stubs).'
+  why_relevant: The secondary local application template that eligible recipients must submit (Perkins V section 134(b)).
+  jurisdiction: maine
+- id: me-perkins-plan-app-k
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf#page=120
+  format: pdf
+  citation: Maine Perkins V State Plan (2024 update), Appendix K
+  title: 'Appendix K: Comprehensive Local Needs Assessment (Secondary Template)'
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template for a district to fill in, and the file does not print it: PDF page 120 says ''This application is available
+    online in Maine DOE''s grant management system'' (spec, Out: forms and blank templates are kept as stubs).'
+  why_relevant: The secondary comprehensive local needs assessment template (Perkins V section 134(c)).
+  jurisdiction: maine
+- id: me-perkins-plan-app-l
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf#page=121
+  format: pdf
+  citation: Maine Perkins V State Plan (2024 update), Appendix L
+  title: 'Appendix L: Secondary CTE Program Approval'
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: The file prints only the appendix heading and its title on PDF page 121 (7 words); the program approval procedure it names is not
+    in the PDF, so there is no text to mirror. The plan's own description of the approval process is in me-perkins-plan-b.
+  why_relevant: The plan's appendix for the secondary CTE program approval process.
+  jurisdiction: maine
+- id: me-perkins-plan-app-m
+  url: https://www.maine.gov/doe/sites/maine.gov.doe/files/inline-files/CTE%20-%202024%20Perkins%20State%20Plan%20-%2010.6.2025.pdf#page=122
+  format: pdf
+  citation: Maine Perkins V State Plan (2024 update), Appendix M
+  title: 'Appendix M: Postsecondary CTE Program Approval'
+  doc_type: perkins_plan
+  issuing_body: Maine State Board of Education, the eligible agency; the plan is administered by the Department of Education's CTE team and filed
+    with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: The file prints only the appendix heading and its title on PDF page 122 (7 words); the postsecondary program approval procedure
+    it names is not in the PDF, so there is no text to mirror.
+  why_relevant: The plan's appendix for the postsecondary CTE program approval process.
+  jurisdiction: maine
+- id: me-ms-20a-ch313
+  sha256: "9b53a9360bebf44b0a5b4ac3e00aca05e5a5b0f69f17e486dec411b370444258"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Ach313.pdf
+  format: pdf
+  citation: 20-A M.R.S. ch. 313
+  title: 'Chapter 313: Career and Technical Education (20-A M.R.S. sections 8301 to 8468)'
+  identity_text: MRS Title 20-A, Chapter 313. CAREER AND TECHNICAL EDUCATION
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - credit-transfer
+  - educators
+  - level-secondary
+  - level-middle-grades
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: 'Maine''s CTE chapter, taken whole (spec, Corpus rules 4): every section is CTE law. Subchapter 1 defines career and technical
+    education, centers, regions and articulation agreements and sets the State Board''s powers, the approval of programs and courses, industry
+    standards and the memorandum of understanding between the Department and the Maine Community College System (8301-A to 8308); subchapter 2
+    finances centers and regions (8351 to 8354); subchapters 3 and 4 set up the career and technical education centers and regions, their boards,
+    directors, budgets and bonding (8401 to 8468). Sections the Legislature printed as repealed stay in the PDF as it prints them.'
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-ch229
+  sha256: "5c9c14e878471b150f833f060deda2654099f8b27831e8130aaa47360e3cf927"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Ach229.pdf
+  format: pdf
+  citation: 20-A M.R.S. ch. 229
+  title: 'Chapter 229: Dual Enrollment Career and Technical Education Programs (20-A M.R.S. sections 6971 to 6975)'
+  identity_text: MRS Title 20-A, Chapter 229. DUAL ENROLLMENT CAREER AND TECHNICAL EDUCATION PROGRAMS
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - credit-transfer
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: 'The cohort-based dual enrollment programs for CTE students (collaborative partnerships and boards, application, approval and
+    student eligibility). The chapter is CTE-only, so it is held here and not in the dual-credit corpus (spec, Boundaries: CTE-only dual credit
+    rules are here).'
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-405-3i
+  sha256: "c96f45c28cbd4daf434d4abb2ee3739c192493f842800c398c7b272a0ecc7be3"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec405.html
+  format: html
+  citation: 20-A M.R.S. section 405, subsection 3, paragraph I
+  title: Section 405, subsection 3, paragraph I. Plan for career and technical education centers and regions (State Board)
+  identity_text: '§405. Powers and duties'
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: The State Board's duty to develop and adopt a plan for the establishment of career and technical education centers and regions and to act on applications to alter their delivery. The rest of section 405 is the Board's general powers.
+  slice:
+    section_start: 'I. Develop and adopt a plan for the establishment of career and technical education'
+    section_end_before: 'J. Adopt or amend rules on standards for school construction'
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-405-3q
+  sha256: "c96f45c28cbd4daf434d4abb2ee3739c192493f842800c398c7b272a0ecc7be3"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec405.html
+  format: html
+  citation: 20-A M.R.S. section 405, subsection 3, paragraph Q
+  title: Section 405, subsection 3, paragraph Q. State agency for administering federal funds (State Board)
+  identity_text: '§405. Powers and duties'
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: The State Board serves as the state agency for administering federal funds, the paragraph that names career and technical education among them. The rest of section 405 is the Board's general powers.
+  slice:
+    section_start: 'Q. Serve as state agency for administering federal funds'
+    section_end_before: 'R. [PL 1985, c. 797'
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-405-7
+  sha256: "c96f45c28cbd4daf434d4abb2ee3739c192493f842800c398c7b272a0ecc7be3"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec405.html
+  format: html
+  citation: 20-A M.R.S. section 405, subsection 7
+  title: Section 405, subsection 7. Federal career and technical education aid (State Board)
+  identity_text: '§405. Powers and duties'
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: The State Board administers any federal career and technical education aid, develops the state plan, approves the State's application and disburses the money. The rest of section 405 is the Board's general powers.
+  slice:
+    section_start: 7. Federal career and technical education aid.
+    section_end_before: 8. Maine Merchant Marine Day.
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-254-3
+  sha256: "4fbd38445ebf29fec8cfe621b39c6bcbe1dbde87817bcf7fe1729efe0d39f46b"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec254.html
+  format: html
+  citation: 20-A M.R.S. section 254, subsection 3
+  title: Section 254, subsection 3. Contracts for career and technical educational programs (Commissioner)
+  identity_text: §254. Educational duties
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: The Commissioner may contract with a private school for the conduct of career and technical education courses and reimburse the
+    private schools for part of the cost of approved CTE courses from federal CTE funds. The rest of section 254 is the Commissioner's general
+    educational duties.
+  slice:
+    section_start: 3. Contracts for career and technical educational programs.
+    section_end_before: 4. Superintendent conference.
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-4725
+  sha256: "0d0fc4f080a6dc485c2f1d68360f11837269514084a916e39b8e0acb0f1a499e"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec4725.html
+  format: html
+  citation: 20-A M.R.S. section 4725
+  title: Section 4725. Career and technical instruction
+  identity_text: §4725. Career and technical instruction
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: Each school administrative unit operating a secondary school must provide career and technical instruction through a career and
+    technical education center or region under chapter 313.
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-4801-2a
+  sha256: "82873e639fcf4c4f705cb23f2c2ad4c2b309b5b6920cff754d4bee9bd86ba3e7"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec4801.html
+  format: html
+  citation: 20-A M.R.S. section 4801, subsection 2-A
+  title: Section 4801, subsection 2-A. Regional school calendars; plan; rules
+  identity_text: §4801. School days
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: To be eligible for state subsidy, school administrative units and approved private schools must develop a regional school calendar
+    aligning sending schools' calendars with their CTE center or region (no more than 5 dissimilar instructional days, with waivers), and CTE
+    students must have access to their programs for the full instructional time the Department's rules require. The rest of section 4801 is the
+    general school-day law.
+  slice:
+    section_start: 2-A. Regional school calendars; plan; rules.
+    section_end_before: 3. Noncompliance.
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-5401-9
+  sha256: "08a226219c0127e2849c497514243035541efc8c75b08621d764bceba23ff229"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec5401.html
+  format: html
+  citation: 20-A M.R.S. section 5401, subsection 9
+  title: 'Section 5401, subsection 9. Transportation: career and technical education'
+  identity_text: §5401. Transportation
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - funding
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: The provisions that apply to transportation for career and technical education (to and from a center or satellite program). The
+    rest of section 5401 is general school transportation law.
+  slice:
+    section_start: 9. Career and technical education.
+    section_end_before: 10. Duration.
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-5809
+  sha256: "510d5ac97847c4310d204f871de90c5a45a97b0879dff587fca896ec9686698a"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec5809.html
+  format: html
+  citation: 20-A M.R.S. section 5809
+  title: Section 5809. Students enrolled in career and technical educational programs
+  identity_text: §5809. Students enrolled in career and technical educational programs
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: A school receiving tuition students enrolled in regular school day CTE programs at centers, satellites or regions under chapter
+    313 may charge up to 2/3 of the maximum tuition rate.
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-15681a-4a
+  sha256: "e26a83751d0889c5047245a87d2a7f829c318818d104f365b5069a124ffb0064"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec15681-A.html
+  format: html
+  citation: 20-A M.R.S. section 15681-A, subsection 4-A
+  title: Section 15681-A, subsection 4-A. Costs of plans for middle school career and technical education exploration programs
+  identity_text: §15681-A. Other subsidizable costs
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - funding
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: The essential programs and services subsidy counts, from 2018-19, the costs approved under chapter 313 of establishing and operating
+    CTE exploration programs for middle school students. Subsection 4 of the same section (career and technical education costs) is printed as
+    repealed and is not held.
+  slice:
+    section_start: 4-A. Costs of plans for middle school career and technical education exploration programs.
+    section_end_before: 5. Gifted and talented education costs.
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-15688a-1
+  sha256: "e782cb89c2eeecd8faa332dcc64d9409e8141a7371a43d1595bde41c5ecac4ae"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec15688-A.html
+  format: html
+  citation: 20-A M.R.S. section 15688-A, subsections 1 and 1-A
+  title: Section 15688-A, subsections 1 and 1-A. Career and technical education program components
+  identity_text: §15688-A. Enhancing student performance and opportunity; costs
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: How the allocation for career and technical education centers and regions is built from program components (salary data, costs)
+    from 2018-19, and the transition period. The other CTE subsections of section 15688-A (6, 8 and 10) are held as slices of their own (subsection 11
+    is printed as repealed and is not held).
+  slice:
+    section_start: 1. Career and technical education program components.
+    section_end_before: 2. College transitions programs.
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-15688a-6
+  sha256: "e782cb89c2eeecd8faa332dcc64d9409e8141a7371a43d1595bde41c5ecac4ae"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec15688-A.html
+  format: html
+  citation: 20-A M.R.S. section 15688-A, subsection 6
+  title: Section 15688-A, subsection 6. National industry standards for career and technical education
+  identity_text: '§15688-A. Enhancing student performance and opportunity; costs'
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - funding
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: The commissioner's expenditure of funds to support national industry standards for career and technical education programs.
+  slice:
+    section_start: 6. National industry standards for career and technical education.
+    section_end_before: 7. Educator effectiveness.
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-15688a-8
+  sha256: "e782cb89c2eeecd8faa332dcc64d9409e8141a7371a43d1595bde41c5ecac4ae"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec15688-A.html
+  format: html
+  citation: 20-A M.R.S. section 15688-A, subsection 8
+  title: Section 15688-A, subsection 8. Projects for middle school career and technical education exploration
+  identity_text: '§15688-A. Enhancing student performance and opportunity; costs'
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - funding
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: The commissioner's expenditure of funds for projects for middle school career and technical education exploration.
+  slice:
+    section_start: 8. Projects for middle school career and technical education exploration.
+    section_end_before: 9. Regional school leadership academy.
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-15688a-10
+  sha256: "e782cb89c2eeecd8faa332dcc64d9409e8141a7371a43d1595bde41c5ecac4ae"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec15688-A.html
+  format: html
+  citation: 20-A M.R.S. section 15688-A, subsection 10
+  title: Section 15688-A, subsection 10. Career and technical education early childhood education program expansion support
+  identity_text: '§15688-A. Enhancing student performance and opportunity; costs'
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: Funds to support expansion of career and technical education early childhood education programs.
+  slice:
+    section_start: 10. Career and technical education early childhood education program expansion support.
+    section_end_before: 11. Career and technical education instructional supply cost support.
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-3002
+  sha256: "5e7328f4ebfdcc288e0bb849d5e835f67f618778e3acaaab8919ca5a68c9aebc"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec3002.html
+  format: html
+  citation: 20-A M.R.S. section 3002
+  title: Section 3002. Career and technical education (private school contracts)
+  identity_text: '§3002. Career and technical education'
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: The whole section, one paragraph. The commissioner may contract with a private school serving municipalities in lieu of a public school for the conduct of career and technical education courses that meet the same standards for approval.
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-8607a-2
+  sha256: "62a7efe1593155cb67f15b030c91c684092fa3b70efceaa6491df1159fc42f08"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec8607-A.html
+  format: html
+  citation: 20-A M.R.S. section 8607-A, subsection 2
+  title: Section 8607-A, subsection 2. Adult career and technical education courses (reimbursement rate)
+  identity_text: '§8607-A. Reimbursement rates'
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - funding
+  - level-adult
+  recheck: monthly
+  why_relevant: The reimbursement rate for adult career and technical education courses. The rest of section 8607-A is the reimbursement rates for other adult education courses (adult education is another corpus).
+  slice:
+    section_start: 2. Adult career and technical education courses.
+    section_end_before: 3. Courses for students with disabilities and adult learners with disabilities.
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-12703
+  sha256: "1220124f42143616b5a7078aa564e15c632ba3b601e9153221731d144640a4b6"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec12703.html
+  format: html
+  citation: 20-A M.R.S. section 12703
+  title: Section 12703. Mission and goals (Maine Community College System)
+  identity_text: §12703. Mission and goals
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - governance
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: The basic mission of the Maine Community College System is to provide associate degree, diploma and certificate programs directed
+    at the educational, career and technical needs of the State's citizens, and the primary goals of postsecondary career and technical education
+    and the System are stated. The whole section (two paragraphs) is held.
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-12704
+  sha256: "19a94491b62ac7b9c539921c22d474bcffe51fe6b4ae0ef0f52e80b54ead952c"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec12704.html
+  format: html
+  citation: 20-A M.R.S. section 12704
+  title: Section 12704. Tasks (Maine Community College System)
+  identity_text: §12704. Tasks
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - governance
+  - level-postsecondary
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The tasks of the Maine Community College System include the long-term education and training for career and technical occupations
+    and the statewide and regional coordination of post-secondary career and technical education programs with the Department''s secondary CTE
+    programs. Held whole: the tasks are those of a CTE provider.'
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-ms-20a-12709-11a
+  sha256: "d8f935b57e3667179d4b4771dadef87807097e49a5a886743aa00a70cbc51df1"
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Asec12709.html
+  format: html
+  citation: 20-A M.R.S. section 12709, subsection 11-A
+  title: Section 12709, subsection 11-A. Memorandum of understanding with career and technical education system
+  identity_text: §12709. Powers and duties of the President of the community college system
+  doc_type: statute
+  issuing_body: Maine Legislature, Office of the Revisor of Statutes (Maine Revised Statutes, Title 20-A)
+  tags:
+  - credit-transfer
+  - governance
+  - level-postsecondary
+  - level-secondary
+  recheck: monthly
+  why_relevant: The President of the Maine Community College System must enter into a memorandum of understanding with the Department of Education
+    under which the System reviews the programs of the CTE centers and regions that use national industry or state certification standards and
+    decides the college credit awarded to the student on completion of an approved secondary program. The MOU itself is Appendix H of the state
+    plan (a stub). The rest of section 12709 is the President's general powers.
+  slice:
+    section_start: 11-A. Memorandum of understanding with career and technical education system.
+    section_end_before: 12. Coordination with the public sector.
+  currency_note: Read from the Legislature's page for the section or chapter, fetched through the Fetcher on 2026-12-04; the chapter PDFs print
+    'Generated 10.05.2026' and the section pages 'Data for this page extracted on 10/05/2026'. A statute carries no effective date of its own
+    here (a section's bracketed history notes name the amending acts).
+  jurisdiction: maine
+- id: me-doe-ch-231
+  sha256: "fc53d1902c5623dc77f4b0baf622e22b1efce7919115264af3e8334d4ae63427"
+  url: https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/071c231%20-%20JUL%202025.docx
+  format: docx
+  citation: 05-071 C.M.R. ch. 231
+  title: 'Chapter 231: Vocational Program Approval Procedure'
+  identity_text: 'Chapter 231: VOCATIONAL PROGRAM APPROVAL PROCEDURE'
+  doc_type: rule
+  issuing_body: Maine Department of Education (rules of the Department and the State Board of Education, 05-071 C.M.R., as published by the Secretary
+    of State)
+  tags:
+  - program-approval
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: Consolidates the approval of state-subsidized vocational instructional programs by the State Board of Education before implementation,
+    the processing of local applications, hearings and appeals, and the funding procedure. The Department's own rule index and its CTE Regulations
+    page list it.
+  currency_note: Read from the Word file the Secretary of State's index of Department of Education and State Board of Education rules links for
+    the chapter, fetched through the Fetcher on 2026-12-04. The file prints 'APAO WORD VERSION CONVERSION ... July 15, 2025' (a conversion and
+    accessibility check date, not an effective date).
+  jurisdiction: maine
+- id: me-doe-ch-232
+  sha256: "c7e093f96782760c2e75c28267533021b6f16ba6b0bc72e8f558a964eb2427a4"
+  url: https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/071c232%20-%20JUL%202025.docx
+  format: docx
+  citation: 05-071 C.M.R. ch. 232
+  title: 'Chapter 232: Standard Criteria for Maine Secondary Vocational Programs'
+  identity_text: 'Chapter 232: STANDARD CRITERIA FOR MAINE SECONDARY VOCATIONAL PROGRAMS'
+  doc_type: rule
+  issuing_body: Maine Department of Education (rules of the Department and the State Board of Education, 05-071 C.M.R., as published by the Secretary
+    of State)
+  tags:
+  - program-approval
+  - programs-of-study
+  - educators
+  - special-populations
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The minimum standards for planning, implementing and evaluating secondary vocational (CTE) courses and programs: the procedure
+    for initial approval of a program, scope, sequence, curriculum, class size, facilities, student organizations, safety, teacher certification
+    and advisory committees, with appendices on accreditation, program review, Methods of Administration and student services.'
+  currency_note: Read from the Word file the Secretary of State's index of Department of Education and State Board of Education rules links for
+    the chapter, fetched through the Fetcher on 2026-12-04. The file prints 'APAO WORD VERSION CONVERSION ... July 15, 2025' (a conversion and
+    accessibility check date, not an effective date).
+  jurisdiction: maine
+- id: me-doe-ch-236
+  url: https://www.maine.gov/sos/sites/maine.gov.sos/files/content/assets/071c236.doc
+  format: doc
+  citation: 05-071 C.M.R. ch. 236
+  title: 'Chapter 236: Program Evaluation Requirements'
+  doc_type: rule
+  issuing_body: Maine Department of Education (rules of the Department and the State Board of Education, 05-071 C.M.R., as published by the Secretary
+    of State)
+  tags:
+  - accountability
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  stub: true
+  stub_reason: 'A legacy Word 97-2003 file (.doc). The Secretary of State''s rule index links the chapter only as a .doc; the file was fetched
+    through the Fetcher on 2026-12-04 and its bytes are an OLE compound document (''Composite Document File V2''). The corpus reads Word files
+    with the toolkit''s .docx reader only (documents rule: a legacy .doc stays a stub). No other source of the text was used.'
+  why_relevant: The rule requiring program evaluation of vocational programs (named in the state plan's list of Maine rule chapters).
+  jurisdiction: maine
+- id: me-doe-ch-237
+  url: https://www.maine.gov/sos/sites/maine.gov.sos/files/content/assets/071c237.doc
+  format: doc
+  citation: 05-071 C.M.R. ch. 237
+  title: 'Chapter 237: Live or Outside Work'
+  doc_type: rule
+  issuing_body: Maine Department of Education (rules of the Department and the State Board of Education, 05-071 C.M.R., as published by the Secretary
+    of State)
+  tags:
+  - work-based-learning
+  - level-secondary
+  recheck: monthly
+  stub: true
+  stub_reason: 'A legacy Word 97-2003 file (.doc). The Secretary of State''s rule index links the chapter only as a .doc; the file was fetched
+    through the Fetcher on 2026-12-04 and its bytes are an OLE compound document (''Composite Document File V2''). The corpus reads Word files
+    with the toolkit''s .docx reader only (documents rule: a legacy .doc stays a stub). No other source of the text was used.'
+  why_relevant: The rule on live or outside work in vocational programs, school-based enterprises and school-to-work programs (reproduced as the
+    plan's Appendix F, see left_out).
+  jurisdiction: maine
+- id: me-doe-ch-222
+  url: https://www.maine.gov/sos/sites/maine.gov.sos/files/content/assets/071c222.doc
+  format: doc
+  citation: 05-071 C.M.R. ch. 222
+  title: 'Chapter 222: Adult Career and Technical Education, and Workforce Training and Re-training, Cost Reimbursement'
+  doc_type: rule
+  issuing_body: Maine Department of Education (rules of the Department and the State Board of Education, 05-071 C.M.R., as published by the Secretary
+    of State)
+  tags:
+  - funding
+  - level-adult
+  recheck: monthly
+  stub: true
+  stub_reason: 'A legacy Word 97-2003 file (.doc). The Secretary of State''s rule index links the chapter only as a .doc; the file was fetched
+    through the Fetcher on 2026-12-04 and its bytes are an OLE compound document (''Composite Document File V2''). The corpus reads Word files
+    with the toolkit''s .docx reader only (documents rule: a legacy .doc stays a stub). No other source of the text was used.'
+  why_relevant: Cost reimbursement for adult career and technical education courses and workforce training.
+  jurisdiction: maine
+- id: me-doe-ch-115-part-2
+  url: https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/071c115-2-2026-210-NSC.docx
+  format: docx
+  citation: 05-071 C.M.R. ch. 115, Part II, Section 3
+  title: 'Chapter 115, Part II: Requirements for Specific Certificates and Endorsements (CTE certificates and endorsements, Section 3)'
+  doc_type: rule
+  issuing_body: Maine Department of Education (rules of the Department and the State Board of Education, 05-071 C.M.R., as published by the Secretary
+    of State)
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  stub: true
+  stub_reason: 'The CTE-specific provisions are Section 3 of a general teacher-credentialing file (Part II prints every certificate and endorsement;
+    Section 3 ''Teachers and Educational Specialists: Career and Technical Education (CTE) Certificates and Endorsements'' begins at the file''s
+    line 1361 of 2,114 in the toolkit''s text of it). Spec, Scope: general teacher licensure is out except its CTE-specific provisions, cut as section slices. The shared
+    Word reader (src/states/__init__.py to_text) reads a Word file whole and ignores a slice, and holding the whole file would admit all of the
+    State''s general credentialing rules, so the entry is a stub; the file was fetched through the Fetcher on 2026-12-04 and read.'
+  why_relevant: The CTE teacher endorsement (secondary CTE teacher, CTE cooperative education coordinator, Career Development Coordinator in CTE,
+    Student Services Coordinator in CTE) and the CTE administrator certificates.
+  jurisdiction: maine
+- id: watch-me-doe-perkins-page
+  url: https://www.maine.gov/doe/learning/cte/perkinsv
+  format: html
+  citation: 'Maine DOE, Career and Technical Education: Perkins V page'
+  title: Perkins V (Maine DOE)
+  doc_type: perkins_plan
+  issuing_body: Maine Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The Department''s Perkins V page: the State Plan, Accountability, the CLNA trainings, allowable-use guidance and the formula
+    distributions by fiscal year (every link reconciled in left_out or seeded).'
+  jurisdiction: maine
+- id: watch-me-doe-perkins-state-plan
+  url: https://www.maine.gov/doe/learning/cte/perkinsv/stateplan
+  format: html
+  citation: Maine DOE, Perkins V Grant - State Plan page
+  title: Perkins V Grant - State Plan (Maine DOE)
+  doc_type: perkins_plan
+  issuing_body: Maine Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The page that links the 2024 plan PDF (and the 2020 plan and its approval letter): a change here is a new plan or revision.'
+  jurisdiction: maine
+- id: watch-me-doe-accountability
+  url: https://www.maine.gov/doe/learning/cte/accountability
+  format: html
+  citation: Maine DOE, Perkins V Grant - Accountability page
+  title: Perkins V Grant - Accountability (Maine DOE)
+  doc_type: perkins_plan
+  issuing_body: Maine Department of Education
+  tags:
+  - accountability
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The state determined performance levels for reporting years 2026 to 2029 and the indicator definitions, which move more often
+    than the plan PDF.
+  jurisdiction: maine
+- id: watch-me-doe-cte-regulations
+  url: https://www.maine.gov/doe/learning/cte/regulations
+  format: html
+  citation: 'Maine DOE, Career and Technical Education: Regulations & Funding page'
+  title: Regulations & Funding (Maine DOE CTE)
+  doc_type: rule
+  issuing_body: Maine Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: Lists the state rule chapters (231, 232, 236, 237, 4) and chapter 313 of Title 20-A that govern CTE, and the funding streams.
+  jurisdiction: maine
+- id: watch-me-doe-cte-schools
+  url: https://www.maine.gov/doe/learning/cte/schools
+  format: html
+  citation: 'Maine DOE, Career and Technical Education: Schools & Programs page'
+  title: Schools & Programs (Maine DOE CTE)
+  doc_type: procedure
+  issuing_body: Maine Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The CTE centers and regions, program standards and assessments, new-program contact, and the pages on middle school CTE, articulation
+    and regional calendars.
+  jurisdiction: maine
+- id: watch-me-doe-cte-resources
+  url: https://www.maine.gov/doe/learning/cte/resources
+  format: html
+  citation: 'Maine DOE, Career and Technical Education: Resources page'
+  title: Resources (Maine DOE CTE)
+  doc_type: procedure
+  issuing_body: Maine Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: CTE resources, teacher certification information and student-support guides.
+  jurisdiction: maine
+- id: watch-me-sbe-career-committee
+  url: https://www.maine.gov/doe/about/leadership/stateboard/committees/career
+  format: html
+  citation: Maine State Board of Education, Career and Technical Education Committee page
+  title: CTE Committee Meeting Minutes (State Board of Education)
+  doc_type: policy
+  issuing_body: Maine Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The State Board's CTE committee, which oversees the Board's administration of the federal Perkins funds and the state plan; its
+    agendas and minutes would show any CTE policy action.
+  jurisdiction: maine
+- id: watch-me-sbe-page
+  url: https://www.maine.gov/doe/about/leadership/stateboard
+  format: html
+  citation: Maine State Board of Education page
+  title: State Board of Education (Maine DOE)
+  doc_type: policy
+  issuing_body: Maine Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The Board''s page: membership, committees, reports and rulemaking.'
+  jurisdiction: maine
+- id: watch-me-sos-doe-rules
+  url: https://www.maine.gov/sos/rulemaking/agency-rules/department-education-and-state-board-education-rules
+  format: html
+  citation: Maine Secretary of State, rule index for 05-071 Department of Education and State Board of Education
+  title: Department of Education and State Board of Education Rules (Secretary of State)
+  doc_type: rule
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The official index of the Department's and State Board's rule chapters, each linked as a Word file.
+  jurisdiction: maine
+- id: watch-me-ms-20a-toc
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Ach0sec0.html
+  format: html
+  citation: Maine Revised Statutes, Title 20-A contents
+  title: 'Title 20-A: Education (chapter list)'
+  doc_type: statute
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The Legislature's list of Title 20-A chapters, from which the CTE chapters and sections were found.
+  jurisdiction: maine
+- id: watch-me-ms-20a-ch313
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Ach313sec0.html
+  format: html
+  citation: Maine Revised Statutes, 20-A ch. 313 contents
+  title: 'Title 20-A, Chapter 313: Career and Technical Education (section list)'
+  doc_type: statute
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The section list of the CTE chapter: a section added or repealed shows here.'
+  jurisdiction: maine
+- id: watch-me-ms-20a-ch229
+  url: https://www.mainelegislature.org/legis/statutes/20-A/title20-Ach229sec0.html
+  format: html
+  citation: Maine Revised Statutes, 20-A ch. 229 contents
+  title: 'Title 20-A, Chapter 229: Dual Enrollment Career and Technical Education Programs (section list)'
+  doc_type: statute
+  tags:
+  - credit-transfer
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The section list of the dual enrollment CTE chapter.
+  jurisdiction: maine
+left_out:
+- text: 'Perkins plan file, the 2020 plan: ''The Maine Perkins V State Plan'' (Final_Maine Perkins V State Plan_b.pdf, 284 pages, PDF created
+    April 21, 2020) and ''The Maine Perkins State Plan Approval Letter'' (U.S. Department of Education letter of May 20, 2020), both linked under
+    ''2020'' on the Department''s Perkins V State Plan page. The 2024 update (me-perkins-plan-*) says it is an ''Update to original Maine State
+    Plan covering July 1, 2020 to June 30, 2024'' and covers July 1, 2024 to June 30, 2028; each year''s plan replaces the last (spec, Perkins
+    plans 3) and a replaced plan is removed (Corpus rules 8), git history is the record. The approval letter approves the 2020 plan; no approval
+    of the 2024 update is posted (UNVERIFIED).'
+- text: 'Perkins V page, ''2019-2023 Archive: Transition Plan'' (PerkinsVTransitionPlan_FINAL_1.pdf): the transition plan for 2019-20, an expired
+    plan the 2020 state plan replaced (spec, Corpus rules 8: in force only). Not fetched.'
+- text: 'Perkins plan file, parts of the 2024 update PDF not seeded: section III Assurances, Certifications, and Other Forms (PDF pages 80 and
+    81: the statutory assurances, the EDGAR certifications and the list of other forms, which are the federal Plan Guide''s own text with no wording
+    Maine wrote, so left out under spec, Perkins plans 2; the signed forms are ''Signed in PCRN'', ED''s log-in portal, #11); section IV Budget
+    (PDF page 82: the FY 2024 budget form, a one-year figure set for a grant year that has run, not text in force; the owner may add it); Appendix
+    D, ''2019 - 2020 State Plan Development: Public Comment (Feedback & Documentation)'' (PDF pages 98 to 106, a record of the 2019-20 public
+    comments and Maine''s responses, partly pictures, not an instrument; the owner may add it); Appendix F, ''Maine Chapter 237'' (PDF pages 112
+    and 113), which reproduces the rule chapter held as the stub me-doe-ch-237 (spec, Perkins plans 6: an appendix that reproduces another instrument
+    points to that instrument; because that rule is a legacy .doc stub the appendix is the only text of it the corpus could hold, an owner decision).
+    Everything else in the file is seeded or a stub: the title page, glossary, introduction and cover (I), II.1 to II.4, V, and Appendices A,
+    B, C, E, G, H, I, J, K, L and M (stubs).'
+- text: 'Perkins V page rows not seeded: ''Read the Act'' (the federal Public Law 115-224, in federal-reference); ''FY27 CLNA Overview Training''
+    and ''FY27 CLNA Accountability Data Training'' (YouTube recordings); ''Allowable Use of Funds'' (Allowable Uses of Funds.pdf, Department guidance
+    on the federal law''s allowable uses, not an instrument that binds a provider); ''Perkins Collaborative Resource Network'' and ''Consolidated
+    Annual Report (CAR)'' (a federal site and the self-reported CAR page, out: self-reported CAR narrative reports); ''Perkins Formula & Distributions
+    by Fiscal Year'' FY26, FY25 and FY24 (secondary and postsecondary awards by local recipient, SAIPE data and the State Perkins budget: one-year
+    award and data tables, not text in force); ''Stakeholders'' and ''Contact''.'
+- text: 'Accountability page rows not seeded (the page is watched as watch-me-doe-accountability): the accountability trainings (4 PDFs, e.g.
+    ''3S1 - Placement''), ''Stakeholder Accountability Input'' (Acc_Section_60day_comments.pdf, survey input with responses), ''Maine''s Proposed
+    Secondary Concentrator Definition'' (dated 8.27.2026; the page calls it proposed, so not in force), the secondary and postsecondary performance
+    level tables printed on the page (reporting years 2026 to 2029; they differ from the plan PDF''s 2025 adjustment, see the currency note on
+    me-perkins-plan-cover; the owner may want the page itself held as a document) and the calculation-definition PDFs linked from each indicator
+    row (1S1 to 5S2 and 1P1 to 3P1, dated 8.26.2026 and 8.27.2026 and 10_01). Not fetched.'
+- text: 'Regulations & Funding page rows not seeded: the Career and Technical Education Equipment Bond (RFA Selection Packet, Request for Equipment
+    Change form, Receipt Tracker: a grant solicitation and forms, out by type); ''CTE EPS Funds'', ''CTE Program Update Funds'', ''CTE Early Childhood
+    Funds'', ''Education CTE Supply Funds'' and ''Grants4ME'' (funding streams described on the page; their law is in the statute entries and
+    20-A section 15688-A); ''Perkins Funds (formula)'' (the federal Act); ''Regional School Calendars'' (20-A section 4801, seeded as a slice);
+    ''Equal Educational Opportunity, Chapter 4'' (the Department''s general civil rights rule for all programs, not CTE-specific; the page lists
+    it among CTE regulations); ''Federal'' (EDGAR and 34 CFR parts 75 to 77 and 2 CFR 200, federal law); ''MOA Resources'' and ''Methods of Administration
+    Guidance'' (Department guidance on the civil rights Methods of Administration reviews, which the page says are suspended; not an instrument).'
+- text: 'CTE pages rows not seeded: ''Standards and Assessments by Program'', ''Current Data Dictionaries (CIP codes and Master Lists)'', ''Common
+    Yearly Program Evaluation'' (a question and answer page), ''Regional Calendar Guidance'' and its template and waiver request form, ''Middle
+    School CTE'' pages (guidance, a grant workflow and standards PDFs), ''Articulation Agreements'' and the two Statewide Program of Study PDFs
+    (Automotive, Electrical), ''CTE Teacher Certification/Endorsement'' (the endorsement requirements spreadsheet and the NOCTI request form),
+    Extended Learning Opportunities definitions and agreement packets, the 2026 Fact Sheet, the IEP and 504 field guide and the CTE acronyms and
+    FAQ pages: Department guidance, forms and templates, none a binding instrument the Department''s rules or the plan make binding (the binding
+    ones are chapter 313, rule chapters 231 and 232 and the plan). The CTE home page and the schools and resources pages are watched.'
+- text: 'State Board of Education: no board policy on CTE was found. The board''s page and its Career and Technical Education Committee page list
+    agendas and minutes (2025 and 2026), a Strategic Plan 2022-2026 PDF (general, not CTE-specific) and rulemaking for chapters 61 (school construction)
+    and 115 (credentialing); committee minutes are not instruments. Both pages are watched.'
+- text: 'Executive orders: none found. No fetched official page (the Department''s CTE pages, the State Board page, the Legislature''s pages)
+    links a Governor''s executive order on career and technical education, and no Governor''s order page was fetched in this run.'
+- text: 'Statutes, Title 20-A, the official PDF of the whole title (fetched through the Fetcher on 2026-12-04 for discovery, the address printed
+    on the title''s contents page) was searched for ''career and technical education'', ''technical education'' and ''vocational'' in every section;
+    the CTE-specific provisions are seeded (chapters 313 and 229 whole; sections 3002, 4725, 5809, 12703 and 12704 whole; the CTE provisions of
+    254, 405 (subsection 3 paragraphs I and Q, subsection 7), 4801, 5401, 8607-A (subsection 2), 15681-A, 15688-A (subsections 1, 1-A, 6, 8 and 10) and 12709
+    as slices of their own). Not seeded: section 13019-C ''Director of career and technical education certificate''
+    (printed as repealed) and subsection 4 of section 15681-A (repealed); section 15672 (the two definitions that named CTE, subsection 1-D ''Career and technical education costs'' and
+    subsection 32-D ''Vocational education costs'', are printed as repealed on the section page, PL 2021, c. 571, §23 and PL 2011, c. 679, §28, so there is
+    no CTE text to hold; the rest of the section is general school finance definitions) and subsection 11 of section 15688-A (printed as repealed); sections 13407 and 13408 (minimum
+    teacher salaries, which name CTE teachers as one of two groups: general teacher pay) and sections 15689 to 15695-A and 15005 (general school
+    finance with CTE regions among the units it applies to); sections 4722, 4774 and chapter 208-A (high school diploma standards and postsecondary
+    enrollment: general dual enrollment and credit, which belong to the dual credit corpus, and the CTE path inside them is a clause); chapter
+    315 except section 8607-A subsection 2, which is seeded (adult education, corpus 2; the rest of the chapter is general adult education); chapter 323 (licensing of private business, trade and technical
+    schools: not CTE as the Perkins definition has it); chapters 103, 103-A, 105, 111, 112, 117 (except section 3002, which is seeded), 119, 121 and 202 (school unit organisation, charter
+    schools, private schools and the interstate compact, which mention CTE regions or centers as units or programs and are general school organisation
+    law); chapter 431 sections 12706, 12712 and 12718 (the community college board''s general powers, the presidents'' duties and the annual report,
+    each with a CTE clause) and chapters 431-A, 432, 432-A and 447 (workforce training programs, customized training for employers and credential
+    grants: out); and Title 26 chapter 25, Workforce Investment, which the plan names (WIOA Title I: in no corpus). Only Title 20-A was reconciled;
+    no other Title was searched.'
+- text: 'Rules, the Secretary of State''s index of Department of Education and State Board of Education rules (the 05-071 rows, each judged by the title the
+    index prints; only the rows named below were read in the Word files, the others were not opened): the CTE chapters are 231 and 232 (documents), 236, 237 and 222 (stubs, legacy .doc) and the CTE part of 115 Part II (stub). Not seeded
+    as general rules: chapter 115 Part I (credentialing standards and procedures), chapters 125 (basic approval standards for schools), 127 (instruction,
+    assessment and diploma requirements) and 4 (equal educational opportunity), which apply to all programs; chapter 147 (licensing of privately
+    owned business, trade and technical schools) and chapters 149, 150 and 170 (degree authorisation and correspondence schools: corpus 3 or out);
+    chapters 221, 225, 229 and 230 (adult education: corpus 2); chapter 301 (State Board membership). Chapter 61 is listed on the State Board
+    page as under rulemaking (school construction, not CTE). Every other 05-071 row ends here: its index title names no CTE subject (chapters 4-A,
+    7 (EPS funding model), 13, 14, 18, 26, 28, 33, 38, 40, 41, 45, 52, 54, 60, 64, 81, 85, 86, 101, 104, 112, 114, 117, 119, 122, 124, 126, 128, 131,
+    132, 138, 140, 161, 180 and 228; chapters 83, 84 and 118 are printed as repealed), and their contents were not read. The rows most likely to hold
+    a CTE clause, and so the ones to open if the owner wants a content pass, are chapters 7, 127, 131, 132 and 138.'
+- text: 'WIOA: the DOL WIOA State Plan Portal was not read. The plan''s cover page, item F, says Maine''s Perkins plan is not part of a combined
+    plan; the ticket''s lead says the 2024 combined plan lists no Perkins program (UNVERIFIED in this run). The plan''s Title I and II sections
+    are out of this corpus (WIOA Title I in no corpus; Title II to corpus 2).'
