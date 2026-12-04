@@ -6,22 +6,22 @@ Generated 2026-12-04. Non-authoritative; see DISCLAIMER.md.
 
 | doc_type | count |
 |---|---|
-| procedure | 204 |
-| statute | 148 |
-| rule | 104 |
-| perkins_plan | 90 |
-| policy | 74 |
-| executive_order | 3 |
+| statute | 321 |
+| procedure | 280 |
+| perkins_plan | 186 |
+| rule | 176 |
+| policy | 81 |
+| executive_order | 4 |
 
-**Total: 623**
+**Total: 1048**
 
 ## Source manifest
 
-946 declared source(s) across 13 group(s) in `sources`.
+1581 declared source(s) across 23 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
-623 of 623 document(s) overdue for re-verification.
+1048 of 1048 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -66,14 +66,14 @@ Generated 2026-12-04. Non-authoritative; see DISCLAIMER.md.
 | az-ars-15-943-02 | statute | never |
 | az-ars-15-947-01 | statute | never |
 | az-ars-15-962-01 | statute | never |
-| id-idc-33-1002g | statute | never |
-| id-idc-33-1004b | statute | never |
-| id-idc-33-123 | statute | never |
-| id-idc-33-124 | statute | never |
-| id-idc-33-1614 | statute | never |
-| id-idc-33-1629 | statute | never |
-| id-idc-33-1635 | statute | never |
-| id-idc-33-22 | statute | never |
-| id-idc-33-526 | statute | never |
-| … | *573 more* | |
+| de-14-1029 | statute | never |
+| de-14-104-14 | statute | never |
+| de-14-1210-e | statute | never |
+| de-14-1703-g-j | statute | never |
+| de-14-1706 | statute | never |
+| de-14-205 | statute | never |
+| de-14-c26 | statute | never |
+| de-14-c32 | statute | never |
+| de-14-c33-3308 | statute | never |
+| … | *998 more* | |
 

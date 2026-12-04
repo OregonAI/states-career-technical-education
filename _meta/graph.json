@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 623,
+ "n_nodes": 1048,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -251,6 +251,318 @@
    "path": "statutes/arizona/az-ars-15-962-01.md"
   },
   {
+   "id": "de-14-1029",
+   "title": "§ 1029. Vocational-technical school districts; school boards.",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-1029.md"
+  },
+  {
+   "id": "de-14-104-14",
+   "title": "§ 104(b)(14): State Board of Education as the Perkins eligible agency",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-104-14.md"
+  },
+  {
+   "id": "de-14-1210-e",
+   "title": "§ 1210(e): Initial license for a skilled and technical sciences area",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-1210-e.md"
+  },
+  {
+   "id": "de-14-1703-g-j",
+   "title": "§ 1703(g)-(j): Occupational-vocational units",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-1703-g-j.md"
+  },
+  {
+   "id": "de-14-1706",
+   "title": "§ 1706. Determination of amount of Division II appropriation.",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-1706.md"
+  },
+  {
+   "id": "de-14-205",
+   "title": "§ 205. Vocational-technical centers, or schools.",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-205.md"
+  },
+  {
+   "id": "de-14-c26",
+   "title": "Chapter 26. Vocational School",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-c26.md"
+  },
+  {
+   "id": "de-14-c32",
+   "title": "Chapter 32. Vocational Youth Organizations",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-c32.md"
+  },
+  {
+   "id": "de-14-c33-3308",
+   "title": "§§ 3308-3310: Vocational education (Chapter 33, Vocational Education and Vocational Rehabilitation)",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-c33-3308.md"
+  },
+  {
+   "id": "de-14-c35-3501",
+   "title": "§§ 3501-3503: Part-time schools or classes for employed minors (Chapter 35, Part-Time Schools and Classes)",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-c35-3501.md"
+  },
+  {
+   "id": "de-14-c47",
+   "title": "Chapter 47. Teacher Academies [For application of this chapter, see 84 Del. Laws, c. 524, § 2]",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-c47.md"
+  },
+  {
+   "id": "de-14-c86",
+   "title": "Chapter 86. Delaware Advisory Council on Career and Technical Education",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-c86.md"
+  },
+  {
+   "id": "de-19-205",
+   "title": "§ 205. Apprenticeship and Training Fund.",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-19-205.md"
+  },
+  {
+   "id": "dc-code-38-1011-01",
+   "title": "Establishment of evening, weekend, and summer adult technical career training program",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-1011-01.md"
+  },
+  {
+   "id": "dc-code-38-1011-03",
+   "title": "Instructional expertise in implementation of the Program",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-1011-03.md"
+  },
+  {
+   "id": "dc-code-38-1011-04",
+   "title": "Sources of funding",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-1011-04.md"
+  },
+  {
+   "id": "dc-code-38-1011-05",
+   "title": "Rules",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-1011-05.md"
+  },
+  {
+   "id": "dc-code-38-2602-b-21",
+   "title": "Responsibilities (paragraph (21): the CTE grant program and fund)",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-2602-b-21.md"
+  },
+  {
+   "id": "dc-code-38-2602-b-29",
+   "title": "Responsibilities (paragraph (29): grants for career and postsecondary education opportunities)",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-2602-b-29.md"
+  },
+  {
+   "id": "dc-code-38-2608-f",
+   "title": "Supervision of adult education program (subsection (f): 24-hour vocational education programs)",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-2608-f.md"
+  },
+  {
+   "id": "dc-code-38-2611",
+   "title": "CTE grant program",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-2611.md"
+  },
+  {
+   "id": "dc-code-38-2612-01",
+   "title": "CTE and dual enrollment reporting",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-2612-01.md"
+  },
+  {
+   "id": "dc-code-38-2612-02",
+   "title": "Advanced Technical Centers Fund",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-2612-02.md"
+  },
+  {
+   "id": "dc-code-38-2612",
+   "title": "CTE Grant Program Fund",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-2612.md"
+  },
+  {
+   "id": "fl-fs-1001-44",
+   "title": "1001.44 Career centers",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1001-44.md"
+  },
+  {
+   "id": "fl-fs-1002-34",
+   "title": "1002.34 Charter technical career centers",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1002-34.md"
+  },
+  {
+   "id": "fl-fs-1003-4203",
+   "title": "1003.4203 Digital materials, CAPE Digital Tool certificates, CAPE industry certifications, and technical assistance",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1003-4203.md"
+  },
+  {
+   "id": "fl-fs-1003-4282-7",
+   "title": "1003.4282(7) Career education courses that satisfy high school credit requirements",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1003-4282-7.md"
+  },
+  {
+   "id": "fl-fs-1003-4282-9-10",
+   "title": "1003.4282(9)-(10) Career and technical education graduation pathway option; career and technical education credit",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1003-4282-9-10.md"
+  },
+  {
+   "id": "fl-fs-1003-491",
+   "title": "1003.491 Florida Career and Professional Education Act",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1003-491.md"
+  },
+  {
+   "id": "fl-fs-1003-492",
+   "title": "1003.492 Industry-certified career education programs",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1003-492.md"
+  },
+  {
+   "id": "fl-fs-1003-493",
+   "title": "1003.493 Career and professional academies and career-themed courses",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1003-493.md"
+  },
+  {
+   "id": "fl-fs-1003-4935",
+   "title": "1003.4935 Middle grades career and professional academy courses and career-themed courses",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1003-4935.md"
+  },
+  {
+   "id": "fl-fs-1004-91",
+   "title": "1004.91 Requirements for career education program basic skills",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1004-91.md"
+  },
+  {
+   "id": "fl-fs-1004-92",
+   "title": "1004.92 Purpose and responsibilities for career education",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1004-92.md"
+  },
+  {
+   "id": "fl-fs-1007-233",
+   "title": "1007.233 Career pathways agreements",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1007-233.md"
+  },
+  {
+   "id": "fl-fs-1007-331",
+   "title": "1007.331 Site-determined associate in applied science and associate in science degree access",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1007-331.md"
+  },
+  {
+   "id": "fl-fs-1008-40",
+   "title": "1008.40 Workforce Development Information System",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1008-40.md"
+  },
+  {
+   "id": "fl-fs-1008-41",
+   "title": "1008.41 Workforce education; management information system",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1008-41.md"
+  },
+  {
+   "id": "fl-fs-1008-42",
+   "title": "1008.42 Public information on career education programs",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1008-42.md"
+  },
+  {
+   "id": "fl-fs-1008-43",
+   "title": "1008.43 Career program reporting requirements",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1008-43.md"
+  },
+  {
+   "id": "fl-fs-1008-44",
+   "title": "1008.44 CAPE Industry Certification Funding List",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1008-44.md"
+  },
+  {
+   "id": "fl-fs-1009-22",
+   "title": "1009.22 Workforce education postsecondary student fees",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1009-22.md"
+  },
+  {
+   "id": "fl-fs-1011-62-17f",
+   "title": "1011.62(17)(f) Academic acceleration options supplement: CAPE Digital Tool and industry certifications",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-62-17f.md"
+  },
+  {
+   "id": "fl-fs-1011-62-1c",
+   "title": "1011.62(1)(c) Determination of programs (cost factors, including secondary career education programs)",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-62-1c.md"
+  },
+  {
+   "id": "fl-fs-1011-62-1j",
+   "title": "1011.62(1)(j) Instruction in exploratory career education",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-62-1j.md"
+  },
+  {
+   "id": "fl-fs-1011-80",
+   "title": "1011.80 Funds for operation of workforce education programs",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-80.md"
+  },
+  {
+   "id": "fl-fs-1011-801",
+   "title": "1011.801 Workforce Development Capitalization Incentive Grant Program",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-801.md"
+  },
+  {
+   "id": "fl-fs-1011-81-2",
+   "title": "1011.81(2) Performance funding for industry certifications for Florida College System institutions",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-81-2.md"
+  },
+  {
+   "id": "fl-fs-1012-39-1c",
+   "title": "1012.39(1)(c) Part-time and full-time nondegreed teachers of career programs",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1012-39-1c.md"
+  },
+  {
+   "id": "fl-fs-1012-43",
+   "title": "1012.43 Career teachers",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1012-43.md"
+  },
+  {
+   "id": "fl-fs-446-0915",
+   "title": "446.0915 Work-based learning opportunities",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-446-0915.md"
+  },
+  {
    "id": "id-idc-33-1002g",
    "title": "33-1002G: Career technical center funding and eligibility",
    "doc_type": "statute",
@@ -477,6 +789,732 @@
    "title": "IC 22-4.1-4-16: Eligible workforce training programs",
    "doc_type": "statute",
    "path": "statutes/indiana/in-ic-22-4-1-4-16.md"
+  },
+  {
+   "id": "ia-code-256-11-5h",
+   "title": "Educational standards",
+   "doc_type": "statute",
+   "path": "statutes/iowa/ia-code-256-11-5h.md"
+  },
+  {
+   "id": "ia-code-256-11b",
+   "title": "Career and technical education instruction — nonpublic schools",
+   "doc_type": "statute",
+   "path": "statutes/iowa/ia-code-256-11b.md"
+  },
+  {
+   "id": "ia-code-256-125-137",
+   "title": "Community Colleges and Post-Secondary Readiness Bureau",
+   "doc_type": "statute",
+   "path": "statutes/iowa/ia-code-256-125-137.md"
+  },
+  {
+   "id": "ia-code-260c-14-1",
+   "title": "Authority of directors",
+   "doc_type": "statute",
+   "path": "statutes/iowa/ia-code-260c-14-1.md"
+  },
+  {
+   "id": "ia-code-260c-48-1a",
+   "title": "Standards for accrediting community college programs",
+   "doc_type": "statute",
+   "path": "statutes/iowa/ia-code-260c-48-1a.md"
+  },
+  {
+   "id": "ia-code-280-20",
+   "title": "Career and technical agriculture education",
+   "doc_type": "statute",
+   "path": "statutes/iowa/ia-code-280-20.md"
+  },
+  {
+   "id": "ks-ksa-71-1507",
+   "title": "K.S.A. 71-1507. Career technical education programs; agreements for transfers authorized, conditions",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-71-1507.md"
+  },
+  {
+   "id": "ks-ksa-71-1701",
+   "title": "K.S.A. 71-1701. Authorization to consolidate; approval by state board of regents required, when; operation, management and control of community college not affected; applicability of statutes",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-71-1701.md"
+  },
+  {
+   "id": "ks-ksa-71-1702",
+   "title": "K.S.A. 71-1702. Agreements; required provisions; notification of state board of regents; review and approval; conflict resolution",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-71-1702.md"
+  },
+  {
+   "id": "ks-ksa-71-1703",
+   "title": "K.S.A. 71-1703. Advisory boards, establishment upon consolidation, duties, meetings; program area advisory councils, appointment, qualifications, terms",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-71-1703.md"
+  },
+  {
+   "id": "ks-ksa-71-1704",
+   "title": "K.S.A. 71-1704. Judicial, administrative and criminal actions; rights preserved",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-71-1704.md"
+  },
+  {
+   "id": "ks-ksa-71-1801",
+   "title": "K.S.A. 71-1801. Postsecondary tiered technical education state aid act; citation",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-71-1801.md"
+  },
+  {
+   "id": "ks-ksa-71-1802",
+   "title": "K.S.A. 71-1802. Same; definitions",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-71-1802.md"
+  },
+  {
+   "id": "ks-ksa-71-1803",
+   "title": "K.S.A. 71-1803. Same; eligibility for state aid; determination of residency",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-71-1803.md"
+  },
+  {
+   "id": "ks-ksa-71-1804",
+   "title": "K.S.A. 71-1804. Same; certification of information provided",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-71-1804.md"
+  },
+  {
+   "id": "ks-ksa-71-1805",
+   "title": "K.S.A. 71-1805. Same; distribution, when; credit to appropriate fund",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-71-1805.md"
+  },
+  {
+   "id": "ks-ksa-71-1806",
+   "title": "K.S.A. 71-1806. Same; no state aid for certain credit hours",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-71-1806.md"
+  },
+  {
+   "id": "ks-ksa-71-1807",
+   "title": "K.S.A. 71-1807. Same; failure to comply with law, penalty",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-71-1807.md"
+  },
+  {
+   "id": "ks-ksa-71-1808",
+   "title": "K.S.A. 71-1808. Same; establishment of funds for deposit of state aid; use of money; accounting procedures",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-71-1808.md"
+  },
+  {
+   "id": "ks-ksa-71-1809",
+   "title": "K.S.A. 71-1809. Same; transfer of money from general fund; limitation on expenditures",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-71-1809.md"
+  },
+  {
+   "id": "ks-ksa-71-1810",
+   "title": "K.S.A. 71-1810. Same; policies adopted by state board",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-71-1810.md"
+  },
+  {
+   "id": "ks-ksa-72-1432",
+   "title": "K.S.A. 72-1432. Vocational education building programs; sale of property authorized",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-1432.md"
+  },
+  {
+   "id": "ks-ksa-72-295",
+   "title": "K.S.A. 72-295. Study of state aid for career technical education programs",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-295.md"
+  },
+  {
+   "id": "ks-ksa-72-3810",
+   "title": "K.S.A. 72-3810. Tuition and fees of students; liability; schedule",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-3810.md"
+  },
+  {
+   "id": "ks-ksa-72-3811",
+   "title": "K.S.A. 72-3811. Same; billing and payment, times",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-3811.md"
+  },
+  {
+   "id": "ks-ksa-72-3812",
+   "title": "K.S.A. 72-3812. Enrollment and admission of students",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-3812.md"
+  },
+  {
+   "id": "ks-ksa-72-3813",
+   "title": "K.S.A. 72-3813. Career technical education fund; source of payment of tuition; transfers from general fund authorized, when",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-3813.md"
+  },
+  {
+   "id": "ks-ksa-72-3814",
+   "title": "K.S.A. 72-3814. Agreements between boards authorized; conditions; terms; financing; approval; modifications; property ownership and disposition",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-3814.md"
+  },
+  {
+   "id": "ks-ksa-72-3815",
+   "title": "K.S.A. 72-3815. Out-of-state students; admission; tuition and fees",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-3815.md"
+  },
+  {
+   "id": "ks-ksa-72-3816",
+   "title": "K.S.A. 72-3816. Gifts, grants, bequests for career technical education programs",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-3816.md"
+  },
+  {
+   "id": "ks-ksa-72-3817",
+   "title": "K.S.A. 72-3817. Reports, audits and inspections",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-3817.md"
+  },
+  {
+   "id": "ks-ksa-72-3818",
+   "title": "K.S.A. 72-3818. Savings clause",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-3818.md"
+  },
+  {
+   "id": "ks-ksa-72-3819",
+   "title": "K.S.A. 72-3819. Career technical education incentive program",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-3819.md"
+  },
+  {
+   "id": "ks-ksa-72-3820",
+   "title": "K.S.A. 72-3820. Secondary career technical education credentialing and student transitioning to employment success; survey of courses; report by state department of education",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-3820.md"
+  },
+  {
+   "id": "ks-ksa-72-3821",
+   "title": "K.S.A. 72-3821. Determination of high-value and standard industry-recognized credentials by state board of education",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-3821.md"
+  },
+  {
+   "id": "ks-ksa-72-3822",
+   "title": "K.S.A. 72-3822. Pilot program established for high schools in the Washburn institute of technology service area; provision of stipends and reimbursements",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-3822.md"
+  },
+  {
+   "id": "ks-ksa-72-3823",
+   "title": "K.S.A. 72-3823. Report on pilot program from participating school districts and the Washburn institute of technology",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-3823.md"
+  },
+  {
+   "id": "ks-ksa-72-3824",
+   "title": "K.S.A. 72-3824. Secondary student work-based learning programs; liability protection for acts by or injuries to students",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-3824.md"
+  },
+  {
+   "id": "ks-ksa-72-3825",
+   "title": "K.S.A. 72-3825. Career technical education credential and transition incentive for employment success act; duties of school districts; joint survey and list of industry-sought credentials; definitions",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-3825.md"
+  },
+  {
+   "id": "ks-ksa-72-5155",
+   "title": "K.S.A. 72-5155. Same; career technical education weighting",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-5155.md"
+  },
+  {
+   "id": "ks-ksa-72-5162",
+   "title": "K.S.A. 72-5162. Same; career and postsecondary education fund; use",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-72-5162.md"
+  },
+  {
+   "id": "ks-ksa-74-32-141",
+   "title": "K.S.A. 74-32,141. Technical colleges, area vocational schools, area vocational-technical schools; supervision and coordination; powers, duties and functions of governing boards preserved",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-141.md"
+  },
+  {
+   "id": "ks-ksa-74-32-401",
+   "title": "K.S.A. 74-32,401. Postsecondary technical education authority; membership qualifications; vacancies; meetings; compensation",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-401.md"
+  },
+  {
+   "id": "ks-ksa-74-32-402",
+   "title": "K.S.A. 74-32,402. Postsecondary technical education authority; powers and duties; credit hour funding distribution formula; vice-president of workforce development and executive director of authority",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-402.md"
+  },
+  {
+   "id": "ks-ksa-74-32-403",
+   "title": "K.S.A. 74-32,403. Same; duties of state board of regents",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-403.md"
+  },
+  {
+   "id": "ks-ksa-74-32-405",
+   "title": "K.S.A. 74-32,405. Acceptance of federal act; state board to prepare state plan and supervise administration",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-405.md"
+  },
+  {
+   "id": "ks-ksa-74-32-406",
+   "title": "K.S.A. 74-32,406. Purpose of act",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-406.md"
+  },
+  {
+   "id": "ks-ksa-74-32-407",
+   "title": "K.S.A. 74-32,407. Definitions",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-407.md"
+  },
+  {
+   "id": "ks-ksa-74-32-408",
+   "title": "K.S.A. 74-32,408. State plan for career and technical education",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-408.md"
+  },
+  {
+   "id": "ks-ksa-74-32-409",
+   "title": "K.S.A. 74-32,409. Contracts for research in career technical education",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-409.md"
+  },
+  {
+   "id": "ks-ksa-74-32-410",
+   "title": "K.S.A. 74-32,410. Allocation and distribution of state and federal funds",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-410.md"
+  },
+  {
+   "id": "ks-ksa-74-32-411",
+   "title": "K.S.A. 74-32,411. Johnson county area vocational-technical school; presentation of plan for establishment authorized; required information; conditions",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-411.md"
+  },
+  {
+   "id": "ks-ksa-74-32-413",
+   "title": "K.S.A. 74-32,413. Definitions",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-413.md"
+  },
+  {
+   "id": "ks-ksa-74-32-414",
+   "title": "K.S.A. 74-32,414. Career technical education capital outlay fund; use of money",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-414.md"
+  },
+  {
+   "id": "ks-ksa-74-32-415",
+   "title": "K.S.A. 74-32,415. Career technical education capital outlay aid; determination of amounts; payments and disposition; overpayments and underpayments",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-415.md"
+  },
+  {
+   "id": "ks-ksa-74-32-416",
+   "title": "K.S.A. 74-32,416. Transfers from operating fund authorized; operating budget, certain prohibitions",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-416.md"
+  },
+  {
+   "id": "ks-ksa-74-32-417",
+   "title": "K.S.A. 74-32,417. Kansas training information program; definitions",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-417.md"
+  },
+  {
+   "id": "ks-ksa-74-32-418",
+   "title": "K.S.A. 74-32,418. Kansas training information program, establishment and administration; rules and regulations; reports; advisory committee; forms",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-418.md"
+  },
+  {
+   "id": "ks-ksa-74-32-419",
+   "title": "K.S.A. 74-32,419. Transmittal of certain information required, when; availability of certain information to enrollees",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-419.md"
+  },
+  {
+   "id": "ks-ksa-74-32-422",
+   "title": "K.S.A. 74-32,422. Statewide articulation agreement, development",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-422.md"
+  },
+  {
+   "id": "ks-ksa-74-32-429",
+   "title": "K.S.A. 74-32,429. Definitions",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-429.md"
+  },
+  {
+   "id": "ks-ksa-74-32-430",
+   "title": "K.S.A. 74-32,430. Kansas technology innovation and internship program, establishment; administration; purposes; grants, award and conditions; rules and regulations",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-430.md"
+  },
+  {
+   "id": "ks-ksa-74-32-431",
+   "title": "K.S.A. 74-32,431. Technical colleges, grants; certification of enrolled credit hours, when",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-431.md"
+  },
+  {
+   "id": "ks-ksa-74-32-432",
+   "title": "K.S.A. 74-32,432. Same; proration of insufficient appropriation for non-tiered grant aid, when; overpayments; underpayments",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-432.md"
+  },
+  {
+   "id": "ks-ksa-74-32-433",
+   "title": "K.S.A. 74-32,433. Career technical education programs located outside service area",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-433.md"
+  },
+  {
+   "id": "ks-ksa-74-32-434",
+   "title": "K.S.A. 74-32,434. Performance-based incentive payments for certain postsecondary educational institutions; eligibility; amount of payment",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-434.md"
+  },
+  {
+   "id": "ks-ksa-74-32-435",
+   "title": "K.S.A. 74-32,435. Dues payments to certain associations and organizations authorized; area vocational-technical schools",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-435.md"
+  },
+  {
+   "id": "ks-ksa-74-32-436",
+   "title": "K.S.A. 74-32,436. Approval of workforce training programs eligible for federal workforce Pell grants; duties of state workforce development board",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-436.md"
+  },
+  {
+   "id": "ks-ksa-74-32-451",
+   "title": "K.S.A. 74-32,451. Supervision by state board; rules and regulations",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-451.md"
+  },
+  {
+   "id": "ks-ksa-74-32-452",
+   "title": "K.S.A. 74-32,452. Governing body; powers and duties",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-452.md"
+  },
+  {
+   "id": "ks-ksa-74-32-456",
+   "title": "K.S.A. 74-32,456. Applicability of statutes; provision of career technical vocational education courses and programs; supremacy of act",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-456.md"
+  },
+  {
+   "id": "ks-ksa-74-32-458",
+   "title": "K.S.A. 74-32,458. Wichita state university campus of applied sciences and technology; official designation",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-458.md"
+  },
+  {
+   "id": "ks-ksa-74-32-459",
+   "title": "K.S.A. 74-32,459. Wichita state university campus of applied sciences and technology; affiliation and approval thereof; designation; governing body; programs; admissions",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-459.md"
+  },
+  {
+   "id": "ks-ksa-74-32-460",
+   "title": "K.S.A. 74-32,460. Flint Hills technical college; official designation",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-460.md"
+  },
+  {
+   "id": "ks-ksa-74-32-461",
+   "title": "K.S.A. 74-32,461. Fort Hays state university – north central Kansas technical college; official designation",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-461.md"
+  },
+  {
+   "id": "ks-ksa-74-32-462",
+   "title": "K.S.A. 74-32,462. Manhattan area technical college; official designation",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-462.md"
+  },
+  {
+   "id": "ks-ksa-74-32-463",
+   "title": "K.S.A. 74-32,463. Northeast Kansas technical college; official designation",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-463.md"
+  },
+  {
+   "id": "ks-ksa-74-32-464",
+   "title": "K.S.A. 74-32,464. Fort Hays state university – northwest Kansas technical college; official designation",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-464.md"
+  },
+  {
+   "id": "ks-ksa-74-32-468",
+   "title": "K.S.A. 74-32,468. Technical colleges; quality performance grants, eligibility and amount",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-468.md"
+  },
+  {
+   "id": "ks-ksa-74-32-469",
+   "title": "K.S.A. 74-32,469. Fort Hays state university – northwest Kansas technical college and Fort Hays state university – north central Kansas technical college; affiliation and approval thereof; industry or regional advisory boards; governing body; programs; admissions",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-469.md"
+  },
+  {
+   "id": "ks-ksa-74-32-470",
+   "title": "K.S.A. 74-32,470. Kansas technical college operating grant fund; expenditures",
+   "doc_type": "statute",
+   "path": "statutes/kansas/ks-ksa-74-32-470.md"
+  },
+  {
+   "id": "ky-krs-156-800",
+   "title": "KRS 156.800 Definitions for KRS 156.800 to 156.860.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-800.md"
+  },
+  {
+   "id": "ky-krs-156-802",
+   "title": "KRS 156.802 Office of Career and Technical Education -- Kentucky Board of Education.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-802.md"
+  },
+  {
+   "id": "ky-krs-156-804",
+   "title": "KRS 156.804 Organizational structure of Office of Career and Technical Education -- Ombudsman.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-804.md"
+  },
+  {
+   "id": "ky-krs-156-806",
+   "title": "KRS 156.806 Career and Technical Education Advisory Committee -- Purpose -- Members.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-806.md"
+  },
+  {
+   "id": "ky-krs-156-808",
+   "title": "KRS 156.808 Personnel of Office of Career and Technical Education -- Administrative regulations -- Appeals to Kentucky Technical Education Personnel Board.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-808.md"
+  },
+  {
+   "id": "ky-krs-156-810",
+   "title": "KRS 156.810 Posting of full-time vacancies.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-810.md"
+  },
+  {
+   "id": "ky-krs-156-812",
+   "title": "KRS 156.812 Employee benefits.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-812.md"
+  },
+  {
+   "id": "ky-krs-156-814",
+   "title": "KRS 156.814 Personnel files.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-814.md"
+  },
+  {
+   "id": "ky-krs-156-816",
+   "title": "KRS 156.816 Grounds for refusal to consider or to disqualify an applicant for, or to remove a person from, a certified or equivalent position.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-816.md"
+  },
+  {
+   "id": "ky-krs-156-818",
+   "title": "KRS 156.818 Criminal conviction as grounds for disciplinary action.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-818.md"
+  },
+  {
+   "id": "ky-krs-156-820",
+   "title": "KRS 156.820 Employees with continuing status -- Appeals.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-820.md"
+  },
+  {
+   "id": "ky-krs-156-822",
+   "title": "KRS 156.822 Appeal from final order of board.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-822.md"
+  },
+  {
+   "id": "ky-krs-156-824",
+   "title": "KRS 156.824 Payment of reinstated employee.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-824.md"
+  },
+  {
+   "id": "ky-krs-156-826",
+   "title": "KRS 156.826 Employment status.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-826.md"
+  },
+  {
+   "id": "ky-krs-156-828",
+   "title": "KRS 156.828 Employee evaluations.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-828.md"
+  },
+  {
+   "id": "ky-krs-156-830",
+   "title": "KRS 156.830 Coercion of employees prohibited -- Lay-off priorities.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-830.md"
+  },
+  {
+   "id": "ky-krs-156-832",
+   "title": "KRS 156.832 Procedures for lay-offs.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-832.md"
+  },
+  {
+   "id": "ky-krs-156-834",
+   "title": "KRS 156.834 Appeal to board of lay-off by continuing status employee.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-834.md"
+  },
+  {
+   "id": "ky-krs-156-836",
+   "title": "KRS 156.836 Appeal of board's final order relating to lay-off of continuing status employee.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-836.md"
+  },
+  {
+   "id": "ky-krs-156-838",
+   "title": "KRS 156.838 Prohibited activities.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-838.md"
+  },
+  {
+   "id": "ky-krs-156-840",
+   "title": "KRS 156.840 Kentucky Technical Education Personnel Board.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-840.md"
+  },
+  {
+   "id": "ky-krs-156-842",
+   "title": "KRS 156.842 Office of Career and Technical Education to manage state-operated secondary area vocational education and technology centers.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-842.md"
+  },
+  {
+   "id": "ky-krs-156-844",
+   "title": "KRS 156.844 Local board's petition to commissioner of education seeking power to manage and control state-operated secondary vocational education and technology center -- Issues related to transfer of employees.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-844.md"
+  },
+  {
+   "id": "ky-krs-156-846",
+   "title": "KRS 156.846 Local board's power to relinquish management and control of vocational education center -- Issues related to transfer of employees.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-846.md"
+  },
+  {
+   "id": "ky-krs-156-850",
+   "title": "KRS 156.850 Federal acts relating to vocational education accepted.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-850.md"
+  },
+  {
+   "id": "ky-krs-156-852",
+   "title": "KRS 156.852 Kentucky Board of Education authorized to carry out vocational education programs.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-852.md"
+  },
+  {
+   "id": "ky-krs-156-854",
+   "title": "KRS 156.854 State Treasurer custodian of funds.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-854.md"
+  },
+  {
+   "id": "ky-krs-156-856",
+   "title": "KRS 156.856 Tuition and fees in secondary area vocational education and technology centers.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-856.md"
+  },
+  {
+   "id": "ky-krs-156-858",
+   "title": "KRS 156.858 Liability insurance for motor vehicles owned or operated by office in vocational schools and centers.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-858.md"
+  },
+  {
+   "id": "ky-krs-156-860",
+   "title": "KRS 156.860 Medical and accident insurance for students.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-156-860.md"
+  },
+  {
+   "id": "ky-krs-157-069",
+   "title": "KRS 157.069 Definitions -- Distribution of general funds for technology centers and converted career and technical education centers -- Career and technical education innovation and support fund -- Distribution of funds to state- operated area technology centers and locally operated career and technical education -- Oversight by the Office of Career and Technical Education -- Administrative regulations -- Publication of information on Kentucky Department of Education website.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-157-069.md"
+  },
+  {
+   "id": "ky-krs-157-072",
+   "title": "KRS 157.072 Career and technical education accessibility fund.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-157-072.md"
+  },
+  {
+   "id": "ky-krs-158-7603",
+   "title": "KRS 158.7603 School-to-Careers Grant Program -- Authority for administrative regulations -- Advisory committee.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-158-7603.md"
+  },
+  {
+   "id": "ky-krs-158-810",
+   "title": "KRS 158.810 Definitions for KRS 158.810 to 158.816.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-158-810.md"
+  },
+  {
+   "id": "ky-krs-158-812",
+   "title": "KRS 158.812 Legislative intent, findings, and declarations.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-158-812.md"
+  },
+  {
+   "id": "ky-krs-158-814",
+   "title": "KRS 158.814 Comprehensive plan on secondary career and technical education programs -- Consultation with Career and Technical Education Advisory Committee.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-158-814.md"
+  },
+  {
+   "id": "ky-krs-158-816",
+   "title": "KRS 158.816 Annual statewide analysis and report of academic achievement of technical education students -- Assistance plan -- Occupation skill standards and assessments.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-158-816.md"
+  },
+  {
+   "id": "ky-krs-164-296",
+   "title": "KRS 164.296 Vocational and nonvocational programs at state universities -- Joint programming -- Review of programs below associate level.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-164-296.md"
+  },
+  {
+   "id": "ky-krs-164-580",
+   "title": "KRS 164.580 Kentucky Community and Technical College System -- Curricula -- Goals -- Degree, certificate, and diploma programs -- Duties of president.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-164-580.md"
+  },
+  {
+   "id": "ky-krs-164-5805",
+   "title": "KRS 164.5805 Transfer of assets, liabilities, and staff positions of Kentucky Tech System -- Employee benefits and salaries of transferred employees -- Rules governing transferred employees.",
+   "doc_type": "statute",
+   "path": "statutes/kentucky/ky-krs-164-5805.md"
   },
   {
    "id": "mn-stat-120b-022",
@@ -953,6 +1991,72 @@
    "path": "rules/colorado/co-8-ccr-1504-2.md"
   },
   {
+   "id": "ga-rule-160-1-4-14",
+   "title": "Rule 160-1-4-.14 Career, Technical and Agriculture Education Grants",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-1-4-14.md"
+  },
+  {
+   "id": "ga-rule-160-1-4-288",
+   "title": "Rule 160-1-4-.288 CTAE Middle School Computer Coding Program (CS4GA)",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-1-4-288.md"
+  },
+  {
+   "id": "ga-rule-160-1-4-294",
+   "title": "Rule 160-1-4-.294 CTAE Opportunities Equipment Grant",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-1-4-294.md"
+  },
+  {
+   "id": "ga-rule-160-4-10",
+   "title": "Subject 160-4-10 VOCATIONAL EVALUATION",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-4-10.md"
+  },
+  {
+   "id": "ga-rule-160-4-3",
+   "title": "Subject 160-4-3 SECONDARY VOCATIONAL EDUCATION",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-4-3.md"
+  },
+  {
+   "id": "ga-rule-160-4-9-03",
+   "title": "Rule 160-4-9-.03 Statewide Vocational Staff Development Eligibility",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-4-9-03.md"
+  },
+  {
+   "id": "ga-rule-160-5-1-15d",
+   "title": "Rule 160-5-1-.15(2)(d) Awarding Units of Credit for Career, Technical and Agricultural Education (CTAE) courses with Embedded Academic Core Standards",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-5-1-15d.md"
+  },
+  {
+   "id": "ga-rule-160-5-1-22-9",
+   "title": "Rule 160-5-1-.22(2)(a)9. Personnel Required: vocational director and supervisors",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-5-1-22-9.md"
+  },
+  {
+   "id": "ga-rule-160-5-2-05-c2",
+   "title": "Rule 160-5-2-.05(4)(c)2. Experience for Salary Purposes: work experience in CTAE fields",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-5-2-05-c2.md"
+  },
+  {
+   "id": "ga-rule-668-1-01",
+   "title": "Rule 668-1-.01 Area School Program",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-668-1-01.md"
+  },
+  {
+   "id": "hi-har-8-54-9-6",
+   "title": "Limited duty special permit",
+   "doc_type": "rule",
+   "path": "rules/hawaii/hi-har-8-54-9-6.md"
+  },
+  {
    "id": "id-idapa-08-02-02-015-04",
    "title": "08.02.02.015.04 – Career Technical Certification Requirements (Rules Governing Uniformity)",
    "doc_type": "rule",
@@ -969,6 +2073,372 @@
    "title": "55.01.04 – Rules Governing Idaho Quality Program Standards Incentive Grants and Agricultural Education Program Start-Up Grants",
    "doc_type": "rule",
    "path": "rules/idaho/id-idapa-55-01-04.md"
+  },
+  {
+   "id": "ia-iac-281-21-62",
+   "title": "Accreditation components and criteria—additional state standards",
+   "doc_type": "rule",
+   "path": "rules/iowa/ia-iac-281-21-62.md"
+  },
+  {
+   "id": "ia-iac-281-46",
+   "title": "Career and Technical Education",
+   "doc_type": "rule",
+   "path": "rules/iowa/ia-iac-281-46.md"
+  },
+  {
+   "id": "ks-kar-88-26-5",
+   "title": "K.A.R. 88-26-5. Graduation or completion requirements",
+   "doc_type": "rule",
+   "path": "rules/kansas/ks-kar-88-26-5.md"
+  },
+  {
+   "id": "ky-kar-16-2-020",
+   "title": "16 KAR 2:020. Occupation-based career and technical education certification.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-16-2-020.md"
+  },
+  {
+   "id": "ky-kar-16-2-100",
+   "title": "16 KAR 2:100. Junior Reserve Officers Training Corps.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-16-2-100.md"
+  },
+  {
+   "id": "ky-kar-705-2-140",
+   "title": "705 KAR 2:140. Equalization of funding for locally-operated area vocational centers and vocational departments.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-705-2-140.md"
+  },
+  {
+   "id": "ky-kar-705-3-141",
+   "title": "705 KAR 3:141. Area center or public high school, standards for vocational department.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-705-3-141.md"
+  },
+  {
+   "id": "ky-kar-705-4-041",
+   "title": "705 KAR 4:041. Work-based learning program standards.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-705-4-041.md"
+  },
+  {
+   "id": "ky-kar-705-4-081",
+   "title": "705 KAR 4:081. FFA Leadership Training Center.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-705-4-081.md"
+  },
+  {
+   "id": "ky-kar-705-4-231",
+   "title": "705 KAR 4:231. General program standards for secondary career and technical education programs.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-705-4-231.md"
+  },
+  {
+   "id": "ky-kar-780-2-030",
+   "title": "780 KAR 2:030. Steering and advisory committees for area technology centers primarily serving secondary students.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-2-030.md"
+  },
+  {
+   "id": "ky-kar-780-2-040",
+   "title": "780 KAR 2:040. Live work projects.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-2-040.md"
+  },
+  {
+   "id": "ky-kar-780-2-060",
+   "title": "780 KAR 2:060. Discipline of students.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-2-060.md"
+  },
+  {
+   "id": "ky-kar-780-2-110",
+   "title": "780 KAR 2:110. Student medical and accident insurance.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-2-110.md"
+  },
+  {
+   "id": "ky-kar-780-2-140",
+   "title": "780 KAR 2:140. Tuition and fees.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-2-140.md"
+  },
+  {
+   "id": "ky-kar-780-3-010",
+   "title": "780 KAR 3:010. Classification plan.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-010.md"
+  },
+  {
+   "id": "ky-kar-780-3-020",
+   "title": "780 KAR 3:020. Compensation plan.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-020.md"
+  },
+  {
+   "id": "ky-kar-780-3-030",
+   "title": "780 KAR 3:030. Appointments.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-030.md"
+  },
+  {
+   "id": "ky-kar-780-3-035",
+   "title": "780 KAR 3:035. Employee evaluations.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-035.md"
+  },
+  {
+   "id": "ky-kar-780-3-040",
+   "title": "780 KAR 3:040. Special appointments.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-040.md"
+  },
+  {
+   "id": "ky-kar-780-3-050",
+   "title": "780 KAR 3:050. Employment lists.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-050.md"
+  },
+  {
+   "id": "ky-kar-780-3-060",
+   "title": "780 KAR 3:060. Probationary periods.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-060.md"
+  },
+  {
+   "id": "ky-kar-780-3-065",
+   "title": "780 KAR 3:065. Certified and equivalent service administrative regulations.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-065.md"
+  },
+  {
+   "id": "ky-kar-780-3-072",
+   "title": "780 KAR 3:072. Attendance, compensatory time, and leave for certified and equivalent service.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-072.md"
+  },
+  {
+   "id": "ky-kar-780-3-080",
+   "title": "780 KAR 3:080. Extent and duration of school term, use of school days and extended employment.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-080.md"
+  },
+  {
+   "id": "ky-kar-780-3-090",
+   "title": "780 KAR 3:090. Records and reports.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-090.md"
+  },
+  {
+   "id": "ky-kar-780-3-100",
+   "title": "780 KAR 3:100. Employee actions.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-100.md"
+  },
+  {
+   "id": "ky-kar-780-3-110",
+   "title": "780 KAR 3:110. Disciplinary actions.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-110.md"
+  },
+  {
+   "id": "ky-kar-780-3-120",
+   "title": "780 KAR 3:120. Appeals and hearings.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-120.md"
+  },
+  {
+   "id": "ky-kar-780-3-130",
+   "title": "780 KAR 3:130. Employee grievances.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-130.md"
+  },
+  {
+   "id": "ky-kar-780-3-140",
+   "title": "780 KAR 3:140. Certification and professional development requirements.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-140.md"
+  },
+  {
+   "id": "ky-kar-780-3-150",
+   "title": "780 KAR 3:150. Staff development and in-service.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-150.md"
+  },
+  {
+   "id": "ky-kar-780-3-160",
+   "title": "780 KAR 3:160. Local school district service credit.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-3-160.md"
+  },
+  {
+   "id": "ky-kar-780-6-005",
+   "title": "780 KAR 6:005. Unclassified service administrative regulation.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-6-005.md"
+  },
+  {
+   "id": "ky-kar-780-6-010",
+   "title": "780 KAR 6:010. Classification plan.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-6-010.md"
+  },
+  {
+   "id": "ky-kar-780-6-020",
+   "title": "780 KAR 6:020. Compensation plan.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-6-020.md"
+  },
+  {
+   "id": "ky-kar-780-6-030",
+   "title": "780 KAR 6:030. Appointments.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-6-030.md"
+  },
+  {
+   "id": "ky-kar-780-6-040",
+   "title": "780 KAR 6:040. Special appointments.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-6-040.md"
+  },
+  {
+   "id": "ky-kar-780-6-050",
+   "title": "780 KAR 6:050. Probationary periods.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-6-050.md"
+  },
+  {
+   "id": "ky-kar-780-6-062",
+   "title": "780 KAR 6:062. Attendance, compensatory time and leave for unclassified service.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-6-062.md"
+  },
+  {
+   "id": "ky-kar-780-6-065",
+   "title": "780 KAR 6:065. Sick leave sharing procedures for unclassified service.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-6-065.md"
+  },
+  {
+   "id": "ky-kar-780-6-070",
+   "title": "780 KAR 6:070. Records and reports.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-6-070.md"
+  },
+  {
+   "id": "ky-kar-780-6-080",
+   "title": "780 KAR 6:080. Employee actions.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-6-080.md"
+  },
+  {
+   "id": "ky-kar-780-6-090",
+   "title": "780 KAR 6:090. Disciplinary actions.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-6-090.md"
+  },
+  {
+   "id": "ky-kar-780-6-100",
+   "title": "780 KAR 6:100. Appeals and hearings.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-6-100.md"
+  },
+  {
+   "id": "ky-kar-780-7-010",
+   "title": "780 KAR 7:010. Definitions for 780 KAR Chapter 7.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-7-010.md"
+  },
+  {
+   "id": "ky-kar-780-7-020",
+   "title": "780 KAR 7:020. Area technology center facility standards.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-7-020.md"
+  },
+  {
+   "id": "ky-kar-780-7-040",
+   "title": "780 KAR 7:040. Facility maintenance.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-7-040.md"
+  },
+  {
+   "id": "ky-kar-780-7-060",
+   "title": "780 KAR 7:060. Equipment inventory and insurance.",
+   "doc_type": "rule",
+   "path": "rules/kentucky/ky-kar-780-7-060.md"
+  },
+  {
+   "id": "la-lac-28-bulletin-106",
+   "title": "Bulletin 106: Agriculture Education Content Standards Curriculum Framework",
+   "doc_type": "rule",
+   "path": "rules/louisiana/la-lac-28-bulletin-106.md"
+  },
+  {
+   "id": "la-lac-28-bulletin-107",
+   "title": "Bulletin 107: Health Occupations Content Standards Curriculum Framework",
+   "doc_type": "rule",
+   "path": "rules/louisiana/la-lac-28-bulletin-107.md"
+  },
+  {
+   "id": "la-lac-28-bulletin-108",
+   "title": "Bulletin 108: Marketing Education Content Standards Curriculum Framework",
+   "doc_type": "rule",
+   "path": "rules/louisiana/la-lac-28-bulletin-108.md"
+  },
+  {
+   "id": "la-lac-28-bulletin-109",
+   "title": "Bulletin 109: Family and Consumer Sciences Content Standards Curriculum Framework",
+   "doc_type": "rule",
+   "path": "rules/louisiana/la-lac-28-bulletin-109.md"
+  },
+  {
+   "id": "la-lac-28-bulletin-110",
+   "title": "Bulletin 110: Technology Education Content Standards Curriculum Framework",
+   "doc_type": "rule",
+   "path": "rules/louisiana/la-lac-28-bulletin-110.md"
+  },
+  {
+   "id": "la-lac-28-bulletin-114",
+   "title": "Bulletin 114: Trade and Industrial Education Content Standards Curriculum Framework: Automotive, Carpentry, and Welding",
+   "doc_type": "rule",
+   "path": "rules/louisiana/la-lac-28-bulletin-114.md"
+  },
+  {
+   "id": "la-lac-28-bulletin-115",
+   "title": "Bulletin 115: Trade and Industrial Education Content Standards Curriculum Framework: Drafting; Electricity; and Heating, Ventilating, Air Conditioning, and Refrigeration",
+   "doc_type": "rule",
+   "path": "rules/louisiana/la-lac-28-bulletin-115.md"
+  },
+  {
+   "id": "la-lac-28-bulletin-122",
+   "title": "Bulletin 122: Trade and Industrial Education Curricula",
+   "doc_type": "rule",
+   "path": "rules/louisiana/la-lac-28-bulletin-122.md"
+  },
+  {
+   "id": "la-lac-28-bulletin-128",
+   "title": "Bulletin 128: Entrepreneurship Content Standards Curriculum Framework",
+   "doc_type": "rule",
+   "path": "rules/louisiana/la-lac-28-bulletin-128.md"
+  },
+  {
+   "id": "la-lac-28-bulletin-138",
+   "title": "Bulletin 138: Jump Start Program",
+   "doc_type": "rule",
+   "path": "rules/louisiana/la-lac-28-bulletin-138.md"
+  },
+  {
+   "id": "la-lac-28-bulletin-1674",
+   "title": "Bulletin 1674: Safety Manual for Career and Technical Education Programs",
+   "doc_type": "rule",
+   "path": "rules/louisiana/la-lac-28-bulletin-1674.md"
+  },
+  {
+   "id": "la-lac-28-bulletin-1977",
+   "title": "Bulletin 1977: Business Education Content Standards Curriculum Framework",
+   "doc_type": "rule",
+   "path": "rules/louisiana/la-lac-28-bulletin-1977.md"
   },
   {
    "id": "mn-rule-3505",
@@ -1523,6 +2993,12 @@
    "path": "executive-orders/alaska/ak-ao-96.md"
   },
   {
+   "id": "de-eo-2025-01",
+   "title": "Committing to Increasing Youth Apprenticeships and Earn-and-Learn Opportunities",
+   "doc_type": "executive_order",
+   "path": "executive-orders/delaware/de-eo-2025-01.md"
+  },
+  {
    "id": "id-eo-2026-05",
    "title": "Executive Order No. 2026-05: Creation of the State Workforce PELL Coordinating Council",
    "doc_type": "executive_order",
@@ -1823,6 +3299,18 @@
    "path": "policies/connecticut/ct-ctecs-policy-6001.md"
   },
   {
+   "id": "hi-boe-policy-105-6",
+   "title": "Career and Technical Education",
+   "doc_type": "policy",
+   "path": "policies/hawaii/hi-boe-policy-105-6.md"
+  },
+  {
+   "id": "hi-uhcc-policy-5-203",
+   "title": "Program Credentials: Degrees and Certificates",
+   "doc_type": "policy",
+   "path": "policies/hawaii/hi-uhcc-policy-5-203.md"
+  },
+  {
    "id": "id-sboe-policy-iii-g-4",
    "title": "Governing Policies and Procedures, Section III.G. Postsecondary Program Review and Approval: Section 4, Career Technical Program Proposal Submission and Approval",
    "doc_type": "policy",
@@ -1881,6 +3369,36 @@
    "title": "Workforce Pell: Indiana Policy and Technical Appendices",
    "doc_type": "policy",
    "path": "policies/indiana/in-workforce-pell-policy.md"
+  },
+  {
+   "id": "ia-cte-standards-business",
+   "title": "Business, Finance, Marketing & Management CTE Program Standards",
+   "doc_type": "policy",
+   "path": "policies/iowa/ia-cte-standards-business.md"
+  },
+  {
+   "id": "ks-kbor-policy-iii-a-5",
+   "title": "Approval of programs for community colleges, technical colleges and Washburn Institute of Technology",
+   "doc_type": "policy",
+   "path": "policies/kansas/ks-kbor-policy-iii-a-5.md"
+  },
+  {
+   "id": "ks-kbor-policy-iii-b-2",
+   "title": "Kansas Technology Innovation and Internship Grants",
+   "doc_type": "policy",
+   "path": "policies/kansas/ks-kbor-policy-iii-b-2.md"
+  },
+  {
+   "id": "la-lctcs-policy-1-017-technical-education",
+   "title": "Institutional Agreements, Transfer, and Articulation: common course numbering and credit for industry-based certifications in technical education (item 2 of LCTCS Internal Transferability)",
+   "doc_type": "policy",
+   "path": "policies/louisiana/la-lctcs-policy-1-017-technical-education.md"
+  },
+  {
+   "id": "la-lctcs-policy-1-024",
+   "title": "Curriculum Development Process and Requests",
+   "doc_type": "policy",
+   "path": "policies/louisiana/la-lctcs-policy-1-024.md"
   },
   {
    "id": "mn-policy-3-30",
@@ -2291,6 +3809,246 @@
    "path": "perkins-plans/connecticut/ct-perkins-sdpl.md"
   },
   {
+   "id": "de-perkins-plan-a",
+   "title": "Perkins Career and Technical Education Program: Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/delaware/de-perkins-plan-a.md"
+  },
+  {
+   "id": "de-perkins-plan-b",
+   "title": "Perkins Career and Technical Education Program: Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/delaware/de-perkins-plan-b.md"
+  },
+  {
+   "id": "de-perkins-plan-c",
+   "title": "Perkins Career and Technical Education Program: Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/delaware/de-perkins-plan-c.md"
+  },
+  {
+   "id": "de-perkins-plan-d",
+   "title": "Perkins Career and Technical Education Program: Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/delaware/de-perkins-plan-d.md"
+  },
+  {
+   "id": "dc-perkins-plan-a",
+   "title": "Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-a.md"
+  },
+  {
+   "id": "dc-perkins-plan-app-a",
+   "title": "Appendix A: Career and Technical Education State Approved Programs of Study",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-app-a.md"
+  },
+  {
+   "id": "dc-perkins-plan-app-c",
+   "title": "Appendix C: Secondary Local Application",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-app-c.md"
+  },
+  {
+   "id": "dc-perkins-plan-app-d",
+   "title": "Appendix D: Postsecondary Local Application",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-app-d.md"
+  },
+  {
+   "id": "dc-perkins-plan-app-e",
+   "title": "Appendix E: Secondary Career and Technical Education Comprehensive Needs Assessment",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-app-e.md"
+  },
+  {
+   "id": "dc-perkins-plan-app-f",
+   "title": "Appendix F: Postsecondary Career and Technical Education Comprehensive Needs Assessment",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-app-f.md"
+  },
+  {
+   "id": "dc-perkins-plan-app-g",
+   "title": "Appendix G: SDPL Public Comment Announcement",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-app-g.md"
+  },
+  {
+   "id": "dc-perkins-plan-app-h",
+   "title": "Appendix H: SDPL Form with Benchmark Explanations for Public Comment",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-app-h.md"
+  },
+  {
+   "id": "dc-perkins-plan-approval-letter",
+   "title": "Letter from the Secretary of Education approving the plan (July 9, 2024)",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-approval-letter.md"
+  },
+  {
+   "id": "dc-perkins-plan-b",
+   "title": "Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-b.md"
+  },
+  {
+   "id": "dc-perkins-plan-c",
+   "title": "Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-c.md"
+  },
+  {
+   "id": "dc-perkins-plan-cover",
+   "title": "I. COVER PAGE",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-cover.md"
+  },
+  {
+   "id": "dc-perkins-plan-d",
+   "title": "Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-d.md"
+  },
+  {
+   "id": "dc-perkins-plan-overview",
+   "title": "Overview of Perkins V and the State Plan",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-overview.md"
+  },
+  {
+   "id": "dc-perkins-plan-sdpl",
+   "title": "B: State Determined Performance Levels (SDPL) Form",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-sdpl.md"
+  },
+  {
+   "id": "fl-perkins-plan-a",
+   "title": "a. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/florida/fl-perkins-plan-a.md"
+  },
+  {
+   "id": "fl-perkins-plan-b",
+   "title": "b. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/florida/fl-perkins-plan-b.md"
+  },
+  {
+   "id": "fl-perkins-plan-c",
+   "title": "c. Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/florida/fl-perkins-plan-c.md"
+  },
+  {
+   "id": "fl-perkins-plan-d",
+   "title": "d. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/florida/fl-perkins-plan-d.md"
+  },
+  {
+   "id": "ga-perkins-plan-a",
+   "title": "a. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/georgia/ga-perkins-plan-a.md"
+  },
+  {
+   "id": "ga-perkins-plan-b",
+   "title": "b. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/georgia/ga-perkins-plan-b.md"
+  },
+  {
+   "id": "ga-perkins-plan-c",
+   "title": "c. Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/georgia/ga-perkins-plan-c.md"
+  },
+  {
+   "id": "ga-perkins-plan-d",
+   "title": "d. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/georgia/ga-perkins-plan-d.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-b",
+   "title": "Appendix B: Best Practices for Strategy Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-b.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-d",
+   "title": "Appendix D: Comprehensive Local Needs Assessment (CLNA)",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-d.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-e-a",
+   "title": "A) Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-e-a.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-e-b",
+   "title": "B) Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-e-b.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-e-c",
+   "title": "C) Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-e-c.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-e-d",
+   "title": "D) Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-e-d.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-f",
+   "title": "Appendix F: Hawaiʻi Methods of Administration Plan",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-f.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-g",
+   "title": "Appendix G: Labor Market Data Sources",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-g.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-i",
+   "title": "Appendix I: Plan Development & Stakeholder Outreach",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-i.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-k",
+   "title": "Appendix K: Public Comments and Responses",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-k.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-m-sdpl",
+   "title": "B. State Determined Performance Levels (SDPL) Form",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-m-sdpl.md"
+  },
+  {
+   "id": "hi-perkins-plan-cover",
+   "title": "HAWAI‘I STATE CTE PLAN",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-cover.md"
+  },
+  {
+   "id": "hi-perkins-plan-main",
+   "title": "Hawaiʻi State CTE Plan (Perkins V), main plan: Overview to Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-main.md"
+  },
+  {
    "id": "id-perkins-plan-a",
    "title": "Perkins Career and Technical Education Program: Plan Development and Consultation",
    "doc_type": "perkins_plan",
@@ -2313,6 +4071,66 @@
    "title": "Perkins Career and Technical Education Program: Accountability for Results",
    "doc_type": "perkins_plan",
    "path": "perkins-plans/idaho/id-perkins-plan-d.md"
+  },
+  {
+   "id": "il-perkins-plan-a",
+   "title": "III. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/illinois/il-perkins-plan-a.md"
+  },
+  {
+   "id": "il-perkins-plan-app-d",
+   "title": "Appendix D: Secondary Instructional Programs that are Currently Undergoing Evaluation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/illinois/il-perkins-plan-app-d.md"
+  },
+  {
+   "id": "il-perkins-plan-app-j",
+   "title": "Appendix J: Post Secondary Local Application",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/illinois/il-perkins-plan-app-j.md"
+  },
+  {
+   "id": "il-perkins-plan-app-k",
+   "title": "Appendix K: College and Career Pathway Endorsements (CCPE)",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/illinois/il-perkins-plan-app-k.md"
+  },
+  {
+   "id": "il-perkins-plan-app-m",
+   "title": "Appendix M: Postsecondary and Career Expectations (PaCE) framework",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/illinois/il-perkins-plan-app-m.md"
+  },
+  {
+   "id": "il-perkins-plan-b",
+   "title": "IV. Program Administration and Implementation of CTE Programs, with V to VIII",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/illinois/il-perkins-plan-b.md"
+  },
+  {
+   "id": "il-perkins-plan-c",
+   "title": "IX. Funding",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/illinois/il-perkins-plan-c.md"
+  },
+  {
+   "id": "il-perkins-plan-cover",
+   "title": "Illinois Perkins V State Plan, SFY 2025-28: title page, introduction, and State's vision and goals",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/illinois/il-perkins-plan-cover.md"
+  },
+  {
+   "id": "il-perkins-plan-d",
+   "title": "X. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/illinois/il-perkins-plan-d.md"
+  },
+  {
+   "id": "il-perkins-plan-exec-summary",
+   "title": "Executive Summary of the Illinois Perkins V FY 2025-28 State Plan",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/illinois/il-perkins-plan-exec-summary.md"
   },
   {
    "id": "in-perkins-plan-a",
@@ -2355,6 +4173,282 @@
    "title": "Indiana’s 2024-2027 Perkins State Plan Response to Public Comment",
    "doc_type": "perkins_plan",
    "path": "perkins-plans/indiana/in-perkins-plan-public-comment.md"
+  },
+  {
+   "id": "ia-perkins-plan-a",
+   "title": "A. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/iowa/ia-perkins-plan-a.md"
+  },
+  {
+   "id": "ia-perkins-plan-b",
+   "title": "B. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/iowa/ia-perkins-plan-b.md"
+  },
+  {
+   "id": "ia-perkins-plan-budget",
+   "title": "Budget Form",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/iowa/ia-perkins-plan-budget.md"
+  },
+  {
+   "id": "ia-perkins-plan-c",
+   "title": "C. Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/iowa/ia-perkins-plan-c.md"
+  },
+  {
+   "id": "ia-perkins-plan-cover",
+   "title": "Iowa’s State Plan for Perkins V (2025-2029) – Updated",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/iowa/ia-perkins-plan-cover.md"
+  },
+  {
+   "id": "ia-perkins-plan-d",
+   "title": "D. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/iowa/ia-perkins-plan-d.md"
+  },
+  {
+   "id": "ia-perkins-plan-sdpl",
+   "title": "State Determined Performance Levels",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/iowa/ia-perkins-plan-sdpl.md"
+  },
+  {
+   "id": "ks-perkins-plan-a",
+   "title": "A. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kansas/ks-perkins-plan-a.md"
+  },
+  {
+   "id": "ks-perkins-plan-appendices",
+   "title": "Appendices to the Kansas State Plan for Career Technical Education (2020-2023)",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kansas/ks-perkins-plan-appendices.md"
+  },
+  {
+   "id": "ks-perkins-plan-approval-letter",
+   "title": "U.S. Department of Education Approval Letter",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kansas/ks-perkins-plan-approval-letter.md"
+  },
+  {
+   "id": "ks-perkins-plan-b",
+   "title": "B. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kansas/ks-perkins-plan-b.md"
+  },
+  {
+   "id": "ks-perkins-plan-budget",
+   "title": "B: Budget Form",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kansas/ks-perkins-plan-budget.md"
+  },
+  {
+   "id": "ks-perkins-plan-c",
+   "title": "C. Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kansas/ks-perkins-plan-c.md"
+  },
+  {
+   "id": "ks-perkins-plan-d",
+   "title": "D. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kansas/ks-perkins-plan-d.md"
+  },
+  {
+   "id": "ks-perkins-plan-sdlp",
+   "title": "B: State Determined Levels of Performance (SDLP) Form",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kansas/ks-perkins-plan-sdlp.md"
+  },
+  {
+   "id": "ks-perkins-plan-title",
+   "title": "Kansas State Plan for Career Technical Education (2020-2023): title page",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kansas/ks-perkins-plan-title.md"
+  },
+  {
+   "id": "ky-perkins-performance-levels-revised-2026",
+   "title": "Perkins V State Levels of Performance Revised",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kentucky/ky-perkins-performance-levels-revised-2026.md"
+  },
+  {
+   "id": "ky-perkins-plan-a",
+   "title": "A. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kentucky/ky-perkins-plan-a.md"
+  },
+  {
+   "id": "ky-perkins-plan-appendix-a",
+   "title": "APPENDIX A: SUMMARY OF PUBLIC COMMENTS",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kentucky/ky-perkins-plan-appendix-a.md"
+  },
+  {
+   "id": "ky-perkins-plan-appendix-b",
+   "title": "APPENDIX B: LOCAL APPLICATION AND COMPREHENSIVE LOCAL NEEDS ASSESSMENT (CLNA) TOOL",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kentucky/ky-perkins-plan-appendix-b.md"
+  },
+  {
+   "id": "ky-perkins-plan-appendix-c",
+   "title": "APPENDIX C: GLOSSARY OF KEY TERMS, ABBREVIATIONS AND DEFINITIONS",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kentucky/ky-perkins-plan-appendix-c.md"
+  },
+  {
+   "id": "ky-perkins-plan-appendix-d",
+   "title": "APPENDIX D: BUDGET",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kentucky/ky-perkins-plan-appendix-d.md"
+  },
+  {
+   "id": "ky-perkins-plan-appendix-e",
+   "title": "APPENDIX E: STATE DETERMINED PERFORMANCE LEVELS",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kentucky/ky-perkins-plan-appendix-e.md"
+  },
+  {
+   "id": "ky-perkins-plan-b",
+   "title": "B. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kentucky/ky-perkins-plan-b.md"
+  },
+  {
+   "id": "ky-perkins-plan-c",
+   "title": "C. Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kentucky/ky-perkins-plan-c.md"
+  },
+  {
+   "id": "ky-perkins-plan-cover",
+   "title": "Title page, I. Cover Page and Introduction & Overview",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kentucky/ky-perkins-plan-cover.md"
+  },
+  {
+   "id": "ky-perkins-plan-d",
+   "title": "D. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kentucky/ky-perkins-plan-d.md"
+  },
+  {
+   "id": "ky-perkins-plan-iii",
+   "title": "III. ASSURANCES, CERTIFICATIONS, AND OTHER FORMS",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/kentucky/ky-perkins-plan-iii.md"
+  },
+  {
+   "id": "la-perkins-plan-a",
+   "title": "II.A Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-a.md"
+  },
+  {
+   "id": "la-perkins-plan-app-a",
+   "title": "Appendix A - Public Comments and Responses",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-app-a.md"
+  },
+  {
+   "id": "la-perkins-plan-app-b",
+   "title": "Appendix B - Secondary Allocations FY 2019-2020",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-app-b.md"
+  },
+  {
+   "id": "la-perkins-plan-app-c",
+   "title": "Appendix C - Postsecondary Allocations FY 19-20",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-app-c.md"
+  },
+  {
+   "id": "la-perkins-plan-app-d",
+   "title": "Appendix D - Essential Employability Skills",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-app-d.md"
+  },
+  {
+   "id": "la-perkins-plan-app-e",
+   "title": "Appendix E - Progression of CTE Programs in Louisiana",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-app-e.md"
+  },
+  {
+   "id": "la-perkins-plan-app-f",
+   "title": "Appendix F - CTE Advisory Committee Handbook",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-app-f.md"
+  },
+  {
+   "id": "la-perkins-plan-app-g",
+   "title": "Appendix G - Comprehensive Local Needs Assessment Guide",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-app-g.md"
+  },
+  {
+   "id": "la-perkins-plan-app-h",
+   "title": "Appendix H - Postsecondary Local Application",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-app-h.md"
+  },
+  {
+   "id": "la-perkins-plan-app-i",
+   "title": "Appendix I - Secondary Local Application",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-app-i.md"
+  },
+  {
+   "id": "la-perkins-plan-app-k",
+   "title": "Appendix K - Sample Template for Needs Assessment",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-app-k.md"
+  },
+  {
+   "id": "la-perkins-plan-b",
+   "title": "II.B Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-b.md"
+  },
+  {
+   "id": "la-perkins-plan-c",
+   "title": "II.C Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-c.md"
+  },
+  {
+   "id": "la-perkins-plan-cover",
+   "title": "Title page and introduction",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-cover.md"
+  },
+  {
+   "id": "la-perkins-plan-d",
+   "title": "II.D Accountability for Results (printed as C)",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-d.md"
+  },
+  {
+   "id": "la-perkins-plan-glossary",
+   "title": "Glossary",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-glossary.md"
+  },
+  {
+   "id": "la-perkins-plan-iii",
+   "title": "III. Assurances, Certifications, and Other Forms",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-iii.md"
+  },
+  {
+   "id": "la-perkins-plan-iv",
+   "title": "IV. Budget",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/louisiana/la-perkins-plan-iv.md"
   },
   {
    "id": "mn-perkins-plan-a",
@@ -3191,6 +5285,30 @@
    "path": "procedures/connecticut/ct-perkins-teacher-endorsement-codes.md"
   },
   {
+   "id": "dc-osse-cte-course-pos-closure-guide",
+   "title": "Career and Technical Education Course/Program of Study Closure Guide",
+   "doc_type": "procedure",
+   "path": "procedures/district-of-columbia/dc-osse-cte-course-pos-closure-guide.md"
+  },
+  {
+   "id": "ga-tcsg-general-program-standards",
+   "title": "General Program Standards",
+   "doc_type": "procedure",
+   "path": "procedures/georgia/ga-tcsg-general-program-standards.md"
+  },
+  {
+   "id": "ga-tcsg-perkins-local-application-handbook",
+   "title": "Perkins V Local Application Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/georgia/ga-tcsg-perkins-local-application-handbook.md"
+  },
+  {
+   "id": "ga-tcsg-perkins-planar-handbook",
+   "title": "Perkins V PLANAR Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/georgia/ga-tcsg-perkins-planar-handbook.md"
+  },
+  {
    "id": "id-idcte-approved-industry-certifications",
    "title": "Approved Industry Certifications",
    "doc_type": "procedure",
@@ -3219,6 +5337,168 @@
    "title": "Technical Advisory Committee Guidance Document",
    "doc_type": "procedure",
    "path": "procedures/idaho/id-idcte-tac-guidance.md"
+  },
+  {
+   "id": "il-iccb-program-approval-manual",
+   "title": "Illinois Community College Board Program Approval Manual, July 2023",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-iccb-program-approval-manual.md"
+  },
+  {
+   "id": "il-isbe-cte-licensing-guidance",
+   "title": "ISBE CTE Licensing and Endorsements",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-cte-licensing-guidance.md"
+  },
+  {
+   "id": "il-isbe-cte-program-alignment-sy25",
+   "title": "New CTE Program Structure for SY 2024-25",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-cte-program-alignment-sy25.md"
+  },
+  {
+   "id": "il-isbe-irc-running-list",
+   "title": "Industry-Recognized Credentials Running List (cover page)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-irc-running-list.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-agriculture-environmental-systems",
+   "title": "Career Programs in Agriculture and Environmental Systems (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-agriculture-environmental-systems.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-arts-communication",
+   "title": "Arts and Communications Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-arts-communication.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-business-systems",
+   "title": "Business Systems Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-business-systems.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-computer-information-sciences",
+   "title": "Computer and Information Sciences Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-computer-information-sciences.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-construction-design",
+   "title": "Construction and Design Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-construction-design.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-culinary-arts",
+   "title": "Culinary Arts Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-culinary-arts.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-education-professions",
+   "title": "Education Professions Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-education-professions.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-engineering-energy-systems",
+   "title": "Engineering and Energy Systems Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-engineering-energy-systems.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-family-human-services",
+   "title": "Family and Human Services Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-family-human-services.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-finance-systems",
+   "title": "Finance Systems Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-finance-systems.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-health-professions",
+   "title": "Health Professions Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-health-professions.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-law-public-safety",
+   "title": "Law and Public Safety Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-law-public-safety.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-legal-professions",
+   "title": "Legal Professions Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-legal-professions.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-manufacturing-systems",
+   "title": "Manufacturing Systems Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-manufacturing-systems.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-marketing",
+   "title": "Marketing Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-marketing.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-military-public-service",
+   "title": "Military and Public Service Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-military-public-service.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-personal-services",
+   "title": "Personal Services Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-personal-services.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-tourism-management",
+   "title": "Tourism Management Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-tourism-management.md"
+  },
+  {
+   "id": "il-isbe-matrix-sy25-transportation-distribution",
+   "title": "Transportation and Distribution Career Program (SY 2025 CTE program matrix)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-matrix-sy25-transportation-distribution.md"
+  },
+  {
+   "id": "il-isbe-program-of-study-expectations-tool",
+   "title": "Illinois CTE Secondary Program of Study Expectations Tool",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-program-of-study-expectations-tool.md"
+  },
+  {
+   "id": "il-isbe-program-of-study-submission-faq",
+   "title": "Illinois CTE Secondary Program of Study Submission FAQ",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-program-of-study-submission-faq.md"
+  },
+  {
+   "id": "il-isbe-teacher-of-record-workplace-experience",
+   "title": "CTE Designated Workplace Experience Coursework: Determining Teacher of Record Qualifications for Group 5 Workplace Experience Courses",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-teacher-of-record-workplace-experience.md"
+  },
+  {
+   "id": "il-isbe-work-based-learning-manual",
+   "title": "Work-Based Learning Manual",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-work-based-learning-manual.md"
   },
   {
    "id": "in-cte-adoption-form-guidance",
@@ -3297,6 +5577,276 @@
    "title": "InTERS WBL Reporting",
    "doc_type": "procedure",
    "path": "procedures/indiana/in-cte-wbl-reporting-guidance.md"
+  },
+  {
+   "id": "ia-cc-cte-certificate-approval-guidance",
+   "title": "Community College Program Approval Guidance",
+   "doc_type": "procedure",
+   "path": "procedures/iowa/ia-cc-cte-certificate-approval-guidance.md"
+  },
+  {
+   "id": "ia-cc-program-approval-guidelines",
+   "title": "Iowa Community College Program Approval Guidelines",
+   "doc_type": "procedure",
+   "path": "procedures/iowa/ia-cc-program-approval-guidelines.md"
+  },
+  {
+   "id": "ia-cte-standards-guidance",
+   "title": "Career and Technical Education State Standards",
+   "doc_type": "procedure",
+   "path": "procedures/iowa/ia-cte-standards-guidance.md"
+  },
+  {
+   "id": "ia-secondary-cte-program-requirements",
+   "title": "Requirements for Operating a High-Quality Secondary Career and Technical Education (CTE) Program",
+   "doc_type": "procedure",
+   "path": "procedures/iowa/ia-secondary-cte-program-requirements.md"
+  },
+  {
+   "id": "ks-excel-in-cte-credential-determination-process",
+   "title": "Determination Process for Excel in CTE (SB155) Qualifying Credential Incentive List for High Demand Occupations",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-excel-in-cte-credential-determination-process.md"
+  },
+  {
+   "id": "ks-excel-in-cte-qualifying-credentials-2026-27",
+   "title": "2026-2027 Excel in CTE (SB155) Qualifying Industry Recognized Credential Incentive List",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-excel-in-cte-qualifying-credentials-2026-27.md"
+  },
+  {
+   "id": "ks-moa-plan",
+   "title": "Kansas Method of Administration Plan",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-moa-plan.md"
+  },
+  {
+   "id": "ks-program-alignment-associate-degree-nurse",
+   "title": "Program Alignment: Associate Degree Nurse",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-associate-degree-nurse.md"
+  },
+  {
+   "id": "ks-program-alignment-automation-engineer-technology",
+   "title": "Program Alignment: Automation Engineer Technology",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-automation-engineer-technology.md"
+  },
+  {
+   "id": "ks-program-alignment-automotive-collision-repair",
+   "title": "Program Alignment: Automotive Collision and Refinishing Technology",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-automotive-collision-repair.md"
+  },
+  {
+   "id": "ks-program-alignment-automotive-technology",
+   "title": "Program Alignment: Automotive Technology",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-automotive-technology.md"
+  },
+  {
+   "id": "ks-program-alignment-computer-support-specialist",
+   "title": "Program Alignment: Computer Support Specialist",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-computer-support-specialist.md"
+  },
+  {
+   "id": "ks-program-alignment-construction-technology",
+   "title": "Program Alignment: Construction Technology",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-construction-technology.md"
+  },
+  {
+   "id": "ks-program-alignment-corrections",
+   "title": "Program Alignment: Corrections",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-corrections.md"
+  },
+  {
+   "id": "ks-program-alignment-dental-assistant",
+   "title": "Program Alignment: Dental Assistant",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-dental-assistant.md"
+  },
+  {
+   "id": "ks-program-alignment-dental-hygiene",
+   "title": "Program Alignment: Dental Hygiene",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-dental-hygiene.md"
+  },
+  {
+   "id": "ks-program-alignment-diesel-technology",
+   "title": "Program Alignment: Diesel Technology",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-diesel-technology.md"
+  },
+  {
+   "id": "ks-program-alignment-electrical-technology",
+   "title": "Program Alignment: Electrical Technology",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-electrical-technology.md"
+  },
+  {
+   "id": "ks-program-alignment-faq",
+   "title": "Program Alignment FAQ",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-faq.md"
+  },
+  {
+   "id": "ks-program-alignment-handbook",
+   "title": "Program Alignment Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-handbook.md"
+  },
+  {
+   "id": "ks-program-alignment-healthcare-documentation-transcription-specialist",
+   "title": "Program Alignment: Healthcare Documentation & Transcription Specialist",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-healthcare-documentation-transcription-specialist.md"
+  },
+  {
+   "id": "ks-program-alignment-hvac",
+   "title": "Program Alignment: HVAC",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-hvac.md"
+  },
+  {
+   "id": "ks-program-alignment-industrial-machine-maintenance-technology",
+   "title": "Program Alignment: Industrial Machine/Maintenance Technology",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-industrial-machine-maintenance-technology.md"
+  },
+  {
+   "id": "ks-program-alignment-machining-manufacturing-technology",
+   "title": "Program Alignment: Machining & Manufacturing Technology",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-machining-manufacturing-technology.md"
+  },
+  {
+   "id": "ks-program-alignment-medical-assistant",
+   "title": "Program Alignment: Medical Assistant",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-medical-assistant.md"
+  },
+  {
+   "id": "ks-program-alignment-medical-coding",
+   "title": "Program Alignment: Medical Coding",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-medical-coding.md"
+  },
+  {
+   "id": "ks-program-alignment-medical-laboratory-technology",
+   "title": "Program Alignment: Medical Laboratory Technology",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-medical-laboratory-technology.md"
+  },
+  {
+   "id": "ks-program-alignment-physical-therapist-assistant",
+   "title": "Program Alignment: Physical Therapist Assistant",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-physical-therapist-assistant.md"
+  },
+  {
+   "id": "ks-program-alignment-police-science",
+   "title": "Program Alignment: Police Science",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-police-science.md"
+  },
+  {
+   "id": "ks-program-alignment-practical-nursing",
+   "title": "Program Alignment: Practical Nursing",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-practical-nursing.md"
+  },
+  {
+   "id": "ks-program-alignment-radiologic-technology",
+   "title": "Program Alignment: Radiologic Technology",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-radiologic-technology.md"
+  },
+  {
+   "id": "ks-program-alignment-respiratory-therapy",
+   "title": "Program Alignment: Respiratory Care",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-respiratory-therapy.md"
+  },
+  {
+   "id": "ks-program-alignment-surgical-technology",
+   "title": "Program Alignment: Surgical Technology",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-surgical-technology.md"
+  },
+  {
+   "id": "ks-program-alignment-welding",
+   "title": "Program Alignment: Welding Technology",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-program-alignment-welding.md"
+  },
+  {
+   "id": "ks-sb123-qualifying-credentials-2026-27",
+   "title": "2026-2027 SB123 Qualifying Industry Recognized Credential List",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-sb123-qualifying-credentials-2026-27.md"
+  },
+  {
+   "id": "ks-tea-cip-codes-not-retained-technical",
+   "title": "CIP Codes not being retained for Technical Funding",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-tea-cip-codes-not-retained-technical.md"
+  },
+  {
+   "id": "ks-tea-technical-program-criteria",
+   "title": "Technical Program Criteria",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-tea-technical-program-criteria.md"
+  },
+  {
+   "id": "ks-tea-tiered-nontiered-review",
+   "title": "Review Process for Tiered/Non-Tiered Course Status",
+   "doc_type": "procedure",
+   "path": "procedures/kansas/ks-tea-tiered-nontiered-review.md"
+  },
+  {
+   "id": "ky-career-pathway-request-guidance-2026-27",
+   "title": "2026-2027 Career Pathway Request Guidance",
+   "doc_type": "procedure",
+   "path": "procedures/kentucky/ky-career-pathway-request-guidance-2026-27.md"
+  },
+  {
+   "id": "ky-pathway-phaseout-guidance",
+   "title": "OCTE PATHWAY PHASEOUT PROCESS",
+   "doc_type": "procedure",
+   "path": "procedures/kentucky/ky-pathway-phaseout-guidance.md"
+  },
+  {
+   "id": "ky-pathway-weights-2026-27",
+   "title": "26_27_Pathway_Weights_High_General_Cost",
+   "doc_type": "procedure",
+   "path": "procedures/kentucky/ky-pathway-weights-2026-27.md"
+  },
+  {
+   "id": "ky-perkins-grant-management-manual",
+   "title": "Perkins V Grant Management Procedure Manual",
+   "doc_type": "procedure",
+   "path": "procedures/kentucky/ky-perkins-grant-management-manual.md"
+  },
+  {
+   "id": "ky-programs-of-study-directory-2026-27",
+   "title": "2026 - 2027 KENTUCKY PROGRAMS OF STUDY DIRECTORY",
+   "doc_type": "procedure",
+   "path": "procedures/kentucky/ky-programs-of-study-directory-2026-27.md"
+  },
+  {
+   "id": "ky-programs-of-study-directory-2027-28",
+   "title": "2027 – 2028 Programs of Study Directory",
+   "doc_type": "procedure",
+   "path": "procedures/kentucky/ky-programs-of-study-directory-2027-28.md"
+  },
+  {
+   "id": "ky-wbl-manual",
+   "title": "Work-Based Learning Manual",
+   "doc_type": "procedure",
+   "path": "procedures/kentucky/ky-wbl-manual.md"
   },
   {
    "id": "mn-perkins-accountability-resources",
