@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1258,
+ "n_nodes": 1337,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -2267,6 +2267,78 @@
    "path": "statutes/nevada/nv-nrs-392-455.md"
   },
   {
+   "id": "nc-gs-115c-174-25",
+   "title": "115C-174.25. WorkKeys.",
+   "doc_type": "statute",
+   "path": "statutes/north-carolina/nc-gs-115c-174-25.md"
+  },
+  {
+   "id": "nc-gs-115c-81-10",
+   "title": "115C-81.10. Career and technical education.",
+   "doc_type": "statute",
+   "path": "statutes/north-carolina/nc-gs-115c-81-10.md"
+  },
+  {
+   "id": "nc-gs-115c-art-10",
+   "title": "Article 10. Career and Technical Education.",
+   "doc_type": "statute",
+   "path": "statutes/north-carolina/nc-gs-115c-art-10.md"
+  },
+  {
+   "id": "nc-gs-115c-art-6c",
+   "title": "Article 6C. Education and Workforce Innovation and CTE Grade Expansion Program.",
+   "doc_type": "statute",
+   "path": "statutes/north-carolina/nc-gs-115c-art-6c.md"
+  },
+  {
+   "id": "nc-gs-115d-1",
+   "title": "115D-1. Statement of purpose.",
+   "doc_type": "statute",
+   "path": "statutes/north-carolina/nc-gs-115d-1.md"
+  },
+  {
+   "id": "nd-ndcc-12-46-25",
+   "title": "Youth correctional center career and technical education shop revolving fund",
+   "doc_type": "statute",
+   "path": "statutes/north-dakota/nd-ndcc-12-46-25.md"
+  },
+  {
+   "id": "nd-ndcc-15-1-01-02",
+   "title": "Joint meetings of the State Board of Public School Education, the State Board of Higher Education, the Education Standards and Practices Board and the State Board for Career and Technical Education",
+   "doc_type": "statute",
+   "path": "statutes/north-dakota/nd-ndcc-15-1-01-02.md"
+  },
+  {
+   "id": "nd-ndcc-15-1-14-23",
+   "title": "Area career and technology center directors: evaluation, dismissal and nonrenewal",
+   "doc_type": "statute",
+   "path": "statutes/north-dakota/nd-ndcc-15-1-14-23.md"
+  },
+  {
+   "id": "nd-ndcc-15-10-57",
+   "title": "Unified workforce, vocational, and technical education program system",
+   "doc_type": "statute",
+   "path": "statutes/north-dakota/nd-ndcc-15-10-57.md"
+  },
+  {
+   "id": "nd-ndcc-15-10-75",
+   "title": "Workforce education innovation program",
+   "doc_type": "statute",
+   "path": "statutes/north-dakota/nd-ndcc-15-10-75.md"
+  },
+  {
+   "id": "nd-ndcc-15-20-1",
+   "title": "Career and Technical Education",
+   "doc_type": "statute",
+   "path": "statutes/north-dakota/nd-ndcc-15-20-1.md"
+  },
+  {
+   "id": "nd-ndcc-15-20-2",
+   "title": "Area Career and Technology Centers",
+   "doc_type": "statute",
+   "path": "statutes/north-dakota/nd-ndcc-15-20-2.md"
+  },
+  {
    "id": "or-ors-327-372",
    "title": "ORS 327.372: Funding for activities related to science, technology, engineering and mathematics education and to career and technical education; report",
    "doc_type": "statute",
@@ -3305,6 +3377,66 @@
    "path": "rules/nevada/nv-nac-390-560.md"
   },
   {
+   "id": "nj-njac-6a-19",
+   "title": "Career and Technical Education Programs and Standards",
+   "doc_type": "rule",
+   "path": "rules/new-jersey/nj-njac-6a-19.md"
+  },
+  {
+   "id": "nj-njac-6a-8-2-2",
+   "title": "Authority for the State Plan for Career and Technical Education",
+   "doc_type": "rule",
+   "path": "rules/new-jersey/nj-njac-6a-8-2-2.md"
+  },
+  {
+   "id": "nj-njac-6a-8-5-1",
+   "title": "Graduation requirements",
+   "doc_type": "rule",
+   "path": "rules/new-jersey/nj-njac-6a-8-5-1.md"
+  },
+  {
+   "id": "nj-njac-6a-8-6-1",
+   "title": "Career education and academic counseling",
+   "doc_type": "rule",
+   "path": "rules/new-jersey/nj-njac-6a-8-6-1.md"
+  },
+  {
+   "id": "nj-njac-6a-9b-11-3",
+   "title": "Career and technical education",
+   "doc_type": "rule",
+   "path": "rules/new-jersey/nj-njac-6a-9b-11-3.md"
+  },
+  {
+   "id": "nj-njac-6a-9b-14-19",
+   "title": "Cooperative education coordinator – hazardous occupations",
+   "doc_type": "rule",
+   "path": "rules/new-jersey/nj-njac-6a-9b-14-19.md"
+  },
+  {
+   "id": "nj-njac-6a-9b-14-20",
+   "title": "Cooperative education coordinator",
+   "doc_type": "rule",
+   "path": "rules/new-jersey/nj-njac-6a-9b-14-20.md"
+  },
+  {
+   "id": "nj-njac-6a-9b-7-4",
+   "title": "Career and technical education substitute credential",
+   "doc_type": "rule",
+   "path": "rules/new-jersey/nj-njac-6a-9b-7-4.md"
+  },
+  {
+   "id": "nj-njac-6a-9b-9-4",
+   "title": "21st century life and careers, and career and technical education endorsements and authorizations",
+   "doc_type": "rule",
+   "path": "rules/new-jersey/nj-njac-6a-9b-9-4.md"
+  },
+  {
+   "id": "nc-sbccc-1d-300-10",
+   "title": "1D SBCCC 300.10 Work-Based Learning",
+   "doc_type": "rule",
+   "path": "rules/north-carolina/nc-sbccc-1d-300-10.md"
+  },
+  {
    "id": "or-oar-581-017-0287",
    "title": "OAR 581-017-0287: Definitions",
    "doc_type": "rule",
@@ -4227,6 +4359,66 @@
    "title": "Degree Programs; General Community Colleges",
    "doc_type": "policy",
    "path": "policies/montana/mt-bor-policy-310-2.md"
+  },
+  {
+   "id": "nd-board-monitoring-calendar",
+   "title": "Monitoring Calendar",
+   "doc_type": "policy",
+   "path": "policies/north-dakota/nd-board-monitoring-calendar.md"
+  },
+  {
+   "id": "nd-board-student-outcome-goals",
+   "title": "Board Student Outcome Goals",
+   "doc_type": "policy",
+   "path": "policies/north-dakota/nd-board-student-outcome-goals.md"
+  },
+  {
+   "id": "nd-board-theory-of-action",
+   "title": "Theory of Action and Board Guardrails",
+   "doc_type": "policy",
+   "path": "policies/north-dakota/nd-board-theory-of-action.md"
+  },
+  {
+   "id": "nd-consortium-policies",
+   "title": "Consortium Policies and Procedures",
+   "doc_type": "policy",
+   "path": "policies/north-dakota/nd-consortium-policies.md"
+  },
+  {
+   "id": "nd-enrollment-data-policy",
+   "title": "Enrollment Data Policy",
+   "doc_type": "policy",
+   "path": "policies/north-dakota/nd-enrollment-data-policy.md"
+  },
+  {
+   "id": "nd-equipment-instructional-materials-policy",
+   "title": "Equipment and Instructional Materials Policies and Procedures",
+   "doc_type": "policy",
+   "path": "policies/north-dakota/nd-equipment-instructional-materials-policy.md"
+  },
+  {
+   "id": "nd-postsecondary-instructor-certification-standards",
+   "title": "Postsecondary Instructor Certification Standards",
+   "doc_type": "policy",
+   "path": "policies/north-dakota/nd-postsecondary-instructor-certification-standards.md"
+  },
+  {
+   "id": "nd-secondary-licensing-policy",
+   "title": "Secondary Licensing & Certification Policy",
+   "doc_type": "policy",
+   "path": "policies/north-dakota/nd-secondary-licensing-policy.md"
+  },
+  {
+   "id": "nd-secondary-program-approval-policy",
+   "title": "Secondary Program Approval Policy",
+   "doc_type": "policy",
+   "path": "policies/north-dakota/nd-secondary-program-approval-policy.md"
+  },
+  {
+   "id": "nd-secondary-program-funding-policy",
+   "title": "Secondary Program Funding Policy",
+   "doc_type": "policy",
+   "path": "policies/north-dakota/nd-secondary-program-funding-policy.md"
   },
   {
    "id": "or-statewide-cte-advisory-council-charter",
@@ -5439,6 +5631,102 @@
    "title": "B. State Determined Performance Levels (SDPL) Form",
    "doc_type": "perkins_plan",
    "path": "perkins-plans/nevada/nv-perkins-plan-sdpl.md"
+  },
+  {
+   "id": "nj-perkins-plan-a",
+   "title": "Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/new-jersey/nj-perkins-plan-a.md"
+  },
+  {
+   "id": "nj-perkins-plan-b",
+   "title": "Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/new-jersey/nj-perkins-plan-b.md"
+  },
+  {
+   "id": "nj-perkins-plan-c",
+   "title": "Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/new-jersey/nj-perkins-plan-c.md"
+  },
+  {
+   "id": "nj-perkins-plan-d",
+   "title": "Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/new-jersey/nj-perkins-plan-d.md"
+  },
+  {
+   "id": "nj-perkins-plan-e",
+   "title": "Works Consulted and Appendices A to C",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/new-jersey/nj-perkins-plan-e.md"
+  },
+  {
+   "id": "nj-perkins-plan-front",
+   "title": "Perkins V Plan: Title Page, Table of Contents, Executive Summary, Introduction and Key Features",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/new-jersey/nj-perkins-plan-front.md"
+  },
+  {
+   "id": "nj-perkins-plan-sdpl",
+   "title": "New Jersey States Determined Performance Levels (SDPL)",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/new-jersey/nj-perkins-plan-sdpl.md"
+  },
+  {
+   "id": "nd-perkins-plan-a",
+   "title": "Narrative Descriptions – Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/north-dakota/nd-perkins-plan-a.md"
+  },
+  {
+   "id": "nd-perkins-plan-b",
+   "title": "Narrative Descriptions – Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/north-dakota/nd-perkins-plan-b.md"
+  },
+  {
+   "id": "nd-perkins-plan-budget",
+   "title": "North Dakota Budget",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/north-dakota/nd-perkins-plan-budget.md"
+  },
+  {
+   "id": "nd-perkins-plan-c",
+   "title": "Narrative Descriptions – Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/north-dakota/nd-perkins-plan-c.md"
+  },
+  {
+   "id": "nd-perkins-plan-cover",
+   "title": "Cover Page",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/north-dakota/nd-perkins-plan-cover.md"
+  },
+  {
+   "id": "nd-perkins-plan-d",
+   "title": "Narrative Descriptions – Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/north-dakota/nd-perkins-plan-d.md"
+  },
+  {
+   "id": "nd-perkins-plan-other-forms",
+   "title": "Other Forms",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/north-dakota/nd-perkins-plan-other-forms.md"
+  },
+  {
+   "id": "nd-perkins-plan-sdpl-postsecondary",
+   "title": "North Dakota State Determined Performance Levels - Postsecondary",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/north-dakota/nd-perkins-plan-sdpl-postsecondary.md"
+  },
+  {
+   "id": "nd-perkins-plan-sdpl-secondary",
+   "title": "North Dakota State Determined Performance Levels - Secondary",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/north-dakota/nd-perkins-plan-sdpl-secondary.md"
   },
   {
    "id": "or-perkins-plan-app-a",
@@ -7263,6 +7551,192 @@
    "title": "Nevada, Perkins V Data Operational Handbook",
    "doc_type": "procedure",
    "path": "procedures/nevada/nv-perkins-data-handbook.md"
+  },
+  {
+   "id": "nj-cte-approved-teaching-experience-substitutes",
+   "title": "Approved Teaching Experience Substitutes",
+   "doc_type": "procedure",
+   "path": "procedures/new-jersey/nj-cte-approved-teaching-experience-substitutes.md"
+  },
+  {
+   "id": "nj-cte-dms-overview",
+   "title": "Career and Technical Education – Data Management System (CTE-DMS) Overview",
+   "doc_type": "procedure",
+   "path": "procedures/new-jersey/nj-cte-dms-overview.md"
+  },
+  {
+   "id": "nj-cte-dms-timeline-memo",
+   "title": "Career and Technical Education Data Management System Application Submission Timeline",
+   "doc_type": "procedure",
+   "path": "procedures/new-jersey/nj-cte-dms-timeline-memo.md"
+  },
+  {
+   "id": "nj-cte-endorsement-crosswalk",
+   "title": "Career and Technical Education Endorsement Crosswalk",
+   "doc_type": "procedure",
+   "path": "procedures/new-jersey/nj-cte-endorsement-crosswalk.md"
+  },
+  {
+   "id": "nj-cte-program-of-study-page",
+   "title": "CTE Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/new-jersey/nj-cte-program-of-study-page.md"
+  },
+  {
+   "id": "nj-ivc-process-manual",
+   "title": "Industry Valued Credential Submission and Review Process Manual",
+   "doc_type": "procedure",
+   "path": "procedures/new-jersey/nj-ivc-process-manual.md"
+  },
+  {
+   "id": "nj-pcs-criminal-background-memo",
+   "title": "Criminal Background Check Procedures for Private Career Schools Contracting with School District",
+   "doc_type": "procedure",
+   "path": "procedures/new-jersey/nj-pcs-criminal-background-memo.md"
+  },
+  {
+   "id": "nc-cte-course-inventory",
+   "title": "North Carolina Career and Technical Education Course Inventory",
+   "doc_type": "procedure",
+   "path": "procedures/north-carolina/nc-cte-course-inventory.md"
+  },
+  {
+   "id": "nc-cte-fiscal-policy-guide",
+   "title": "Career and Technical Education Fiscal and Policy Guide",
+   "doc_type": "procedure",
+   "path": "procedures/north-carolina/nc-cte-fiscal-policy-guide.md"
+  },
+  {
+   "id": "nc-nccs-perkins-handbook",
+   "title": "2026-2027 Perkins Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/north-carolina/nc-nccs-perkins-handbook.md"
+  },
+  {
+   "id": "nd-area-center-guidelines",
+   "title": "Area Career and Technology Center Guidelines",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-area-center-guidelines.md"
+  },
+  {
+   "id": "nd-area-center-members",
+   "title": "Area Career and Technology Centers",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-area-center-members.md"
+  },
+  {
+   "id": "nd-bus-route-reimbursement-procedure",
+   "title": "Bus Route Reimbursement Funding Procedure",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-bus-route-reimbursement-procedure.md"
+  },
+  {
+   "id": "nd-clna-application-guide",
+   "title": "Comprehensive Local Needs Assessment and Application Guide",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-clna-application-guide.md"
+  },
+  {
+   "id": "nd-clna-requirement-overview",
+   "title": "Perkins V Comprehensive Local Needs Assessment Requirement",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-clna-requirement-overview.md"
+  },
+  {
+   "id": "nd-consortium-membership-change-requirements",
+   "title": "Carl D. Perkins Consortium Membership Change Requirements",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-consortium-membership-change-requirements.md"
+  },
+  {
+   "id": "nd-cooperative-arrangements-guide",
+   "title": "Cooperative Arrangements Procedures Guide",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-cooperative-arrangements-guide.md"
+  },
+  {
+   "id": "nd-emerging-technology-guidelines",
+   "title": "Emerging Technology Guidelines and Policies",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-emerging-technology-guidelines.md"
+  },
+  {
+   "id": "nd-fiscal-activity-schedule",
+   "title": "Fiscal Activity Schedule",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-fiscal-activity-schedule.md"
+  },
+  {
+   "id": "nd-indicator-definitions",
+   "title": "Secondary and Postsecondary Measure Indicator Definitions",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-indicator-definitions.md"
+  },
+  {
+   "id": "nd-industry-certifications",
+   "title": "North Dakota Career and Technical Education Industry Certifications",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-industry-certifications.md"
+  },
+  {
+   "id": "nd-perkins-allocations",
+   "title": "Carl D Perkins Allocations",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-perkins-allocations.md"
+  },
+  {
+   "id": "nd-perkins-approved-local-uses",
+   "title": "Approved Local Uses of Federal Perkins V Funds",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-perkins-approved-local-uses.md"
+  },
+  {
+   "id": "nd-perkins-procedural-methods",
+   "title": "Procedural Methods",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-perkins-procedural-methods.md"
+  },
+  {
+   "id": "nd-salary-percent-of-time-table",
+   "title": "Percent of Time Table",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-salary-percent-of-time-table.md"
+  },
+  {
+   "id": "nd-size-scope-quality-definitions",
+   "title": "Perkins V: Size, Scope, Quality Definitions",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-size-scope-quality-definitions.md"
+  },
+  {
+   "id": "nd-standards-of-quality",
+   "title": "Standards of Quality",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-standards-of-quality.md"
+  },
+  {
+   "id": "nd-vision-visit-overview",
+   "title": "Team Vision Visit",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-vision-visit-overview.md"
+  },
+  {
+   "id": "nd-wbl-coordinator-endorsement-renewal",
+   "title": "Work-based Learning Coordinator Endorsement Renewal",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-wbl-coordinator-endorsement-renewal.md"
+  },
+  {
+   "id": "nd-wbl-coordinator-endorsement",
+   "title": "Work-based Learning Coordinator Endorsement",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-wbl-coordinator-endorsement.md"
+  },
+  {
+   "id": "nd-wbl-guidance",
+   "title": "Work-based Learning Guidance",
+   "doc_type": "procedure",
+   "path": "procedures/north-dakota/nd-wbl-guidance.md"
   },
   {
    "id": "or-cc-policy-process-book",
