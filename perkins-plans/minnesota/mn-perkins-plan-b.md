@@ -14,7 +14,7 @@ issuing_body: Minnesota State Colleges and Universities (Minnesota State), the e
 source_url: https://wioaplans.dol.gov/node/544071
 source_format: html
 retrieved: '2026-11-19'
-source_sha256: c6dd7de3c24061adc58fb95a18785835f45b0d29bc7f6be64878f457f596fc85
+source_sha256: 089289412508f3b6c92e9818200b140a2d83d9937ef21f5886ef4eef9a531983
 effective_date: null
 source_version: ''
 status: current
@@ -133,6 +133,8 @@ Advancing Career and Technical Education
 - Outreach
 - Awareness and communication
 Career-Connected Learning
+- Career pathways
+  - Programs of study
 - Career preparation
   - Work-based learning (WBL)
 Integrated Network

@@ -14,7 +14,7 @@ issuing_body: Minnesota State Colleges and Universities (Minnesota State), the e
 source_url: https://wioaplans.dol.gov/node/543786
 source_format: html
 retrieved: '2026-11-19'
-source_sha256: 70071ced70be1c31ea466e620ae144c72b14fcfc3e9a5db806a5e1d43896b893
+source_sha256: e1f966e0ea906fe0542073711c11b491b2e186f4adb5ab9a655d648e945a7439
 effective_date: null
 source_version: ''
 status: current
@@ -93,7 +93,7 @@ The Perkins allocation for the state of Minnesota was approximately $21.3 millio
 BasicRevenue: 85% (of the 85%) will be distributed utilizing the current formula process
 ReserveRevenue: 15% (of the 85%) will be distributed between rural and high numbers of CTE concentrators
 Secondary/postsecondary split: 50:50 in all calculations, basic and reserve
-1. State Leadership: the secondary/postsecondary split of state leadership funds will be distributed as 42% secondary and 58% postsecondary.
+2. State Leadership: the secondary/postsecondary split of state leadership funds will be distributed as 42% secondary and 58% postsecondary.
 State Institutions and Nontraditional will continue to be part of the leadership funds allocated to postsecondary. Minnesota State also will continue to fund major statewide work such as the annual conferences, and communication and software supporting the local applications with that higher percentage of leadership funds.
 Planning teams and Perkins state leadership researched and considered utilizing the RFP process to distribute the 15% reserve funding competitively to provide potentially larger investments to consortia selected to receive this funding. Feedback received on this was not supportive of the change prior to the submission of the first Perkins V state plan. Minnesota also considered alternative ways to distribute reserve funding with the revised state plan, but data showed that percentage changes would negatively impact rural consortia. As a result, state leadership decided to continue the formula distribution model at this time.
 Minnesota State and MDE state staff held an in-person meeting with Minnesota Consortium Leaders at the Annual Perkins Leaders Fall Meeting on October 30, 2023, to provide an overview of the 2024 State Plan draft and to collect input on the use of Reserve Funds and proposed changes to the CLNA reporting form and the Local Application template. State staff facilitated discussion and provided “Your Input Matters” forms to collect feedback. In addition, a webinar with Perkins Leaders was held on December 14, 2023, to provide updates on the use of Reserve Funds and the revised template forms based on the feedback. The public comment process and the state plan submittal timeline, including the WIOA submittal requirements were also reviewed.
