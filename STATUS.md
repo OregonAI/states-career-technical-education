@@ -1,27 +1,27 @@
 # STATUS — State Career and Technical Education Policy
 
-Generated 2026-11-20. Non-authoritative; see DISCLAIMER.md.
+Generated 2026-12-04. Non-authoritative; see DISCLAIMER.md.
 
 ## Documents by type
 
 | doc_type | count |
 |---|---|
-| procedure | 174 |
-| statute | 112 |
-| rule | 99 |
-| policy | 62 |
-| perkins_plan | 53 |
-| executive_order | 3 |
+| procedure | 178 |
+| statute | 164 |
+| rule | 110 |
+| perkins_plan | 93 |
+| policy | 64 |
+| executive_order | 4 |
 
-**Total: 503**
+**Total: 613**
 
 ## Source manifest
 
-750 declared source(s) across 8 group(s) in `sources`.
+973 declared source(s) across 13 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
-503 of 503 document(s) overdue for re-verification.
+613 of 613 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -30,50 +30,50 @@ Generated 2026-11-20. Non-authoritative; see DISCLAIMER.md.
 | ak-as-14-35 | statute | never |
 | ak-as-23-15-820 | statute | never |
 | ak-as-37-10-200 | statute | never |
-| id-idc-33-1002g | statute | never |
-| id-idc-33-1004b | statute | never |
-| id-idc-33-123 | statute | never |
-| id-idc-33-124 | statute | never |
-| id-idc-33-1614 | statute | never |
-| id-idc-33-1629 | statute | never |
-| id-idc-33-1635 | statute | never |
-| id-idc-33-22 | statute | never |
-| id-idc-33-526 | statute | never |
-| in-ic-11-10-16 | statute | never |
-| in-ic-11-10-5-1 | statute | never |
-| in-ic-11-10-5-3 | statute | never |
-| in-ic-16-33-4-10 | statute | never |
-| in-ic-20-19-2-17 | statute | never |
-| in-ic-20-20-5-10 | statute | never |
-| in-ic-20-20-5-11-5 | statute | never |
-| in-ic-20-20-5-11 | statute | never |
-| in-ic-20-21-2-12 | statute | never |
-| in-ic-20-22-2-12 | statute | never |
-| in-ic-20-27-12-1 | statute | never |
-| in-ic-20-28-5-22-1 | statute | never |
-| in-ic-20-28-5-22-5 | statute | never |
-| in-ic-20-32-4-1-5 | statute | never |
-| in-ic-20-32-4-15 | statute | never |
-| in-ic-20-34-3-19 | statute | never |
-| in-ic-20-37-1 | statute | never |
-| in-ic-20-37-2 | statute | never |
-| in-ic-20-37-3 | statute | never |
-| in-ic-20-37-4 | statute | never |
-| in-ic-20-43-1-14-5 | statute | never |
-| in-ic-20-43-1-30 | statute | never |
-| in-ic-20-43-4-4-6 | statute | never |
-| in-ic-20-43-8 | statute | never |
-| in-ic-21-18-1-7 | statute | never |
-| in-ic-21-22-1-2 | statute | never |
-| in-ic-21-41-5-10 | statute | never |
-| in-ic-21-42-2-2 | statute | never |
-| in-ic-22-4-1-4-16 | statute | never |
-| mn-stat-120b-022 | statute | never |
-| mn-stat-120b-024 | statute | never |
-| mn-stat-122a-09 | statute | never |
-| mn-stat-122a-181 | statute | never |
-| mn-stat-122a-182 | statute | never |
-| mn-stat-122a-183 | statute | never |
-| mn-stat-123a-22 | statute | never |
-| … | *453 more* | |
+| de-14-1029 | statute | never |
+| de-14-104-14 | statute | never |
+| de-14-1210-e | statute | never |
+| de-14-1703-g-j | statute | never |
+| de-14-1706 | statute | never |
+| de-14-205 | statute | never |
+| de-14-c26 | statute | never |
+| de-14-c32 | statute | never |
+| de-14-c33-3308 | statute | never |
+| de-14-c35-3501 | statute | never |
+| de-14-c47 | statute | never |
+| de-14-c86 | statute | never |
+| de-19-205 | statute | never |
+| dc-code-38-1011-01 | statute | never |
+| dc-code-38-1011-03 | statute | never |
+| dc-code-38-1011-04 | statute | never |
+| dc-code-38-1011-05 | statute | never |
+| dc-code-38-2602-b-21 | statute | never |
+| dc-code-38-2602-b-29 | statute | never |
+| dc-code-38-2608-f | statute | never |
+| dc-code-38-2611 | statute | never |
+| dc-code-38-2612-01 | statute | never |
+| dc-code-38-2612-02 | statute | never |
+| dc-code-38-2612 | statute | never |
+| fl-fs-1001-44 | statute | never |
+| fl-fs-1002-34 | statute | never |
+| fl-fs-1003-4203 | statute | never |
+| fl-fs-1003-4282-7 | statute | never |
+| fl-fs-1003-4282-9-10 | statute | never |
+| fl-fs-1003-491 | statute | never |
+| fl-fs-1003-492 | statute | never |
+| fl-fs-1003-493 | statute | never |
+| fl-fs-1003-4935 | statute | never |
+| fl-fs-1004-91 | statute | never |
+| fl-fs-1004-92 | statute | never |
+| fl-fs-1007-233 | statute | never |
+| fl-fs-1007-331 | statute | never |
+| fl-fs-1008-40 | statute | never |
+| fl-fs-1008-41 | statute | never |
+| fl-fs-1008-42 | statute | never |
+| fl-fs-1008-43 | statute | never |
+| fl-fs-1008-44 | statute | never |
+| fl-fs-1009-22 | statute | never |
+| fl-fs-1011-62-17f | statute | never |
+| fl-fs-1011-62-1c | statute | never |
+| … | *563 more* | |
 

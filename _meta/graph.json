@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 503,
+ "n_nodes": 613,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -33,6 +33,318 @@
    "title": "AS 37.10.200: Vocational education account",
    "doc_type": "statute",
    "path": "statutes/alaska/ak-as-37-10-200.md"
+  },
+  {
+   "id": "de-14-1029",
+   "title": "§ 1029. Vocational-technical school districts; school boards.",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-1029.md"
+  },
+  {
+   "id": "de-14-104-14",
+   "title": "§ 104(b)(14): State Board of Education as the Perkins eligible agency",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-104-14.md"
+  },
+  {
+   "id": "de-14-1210-e",
+   "title": "§ 1210(e): Initial license for a skilled and technical sciences area",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-1210-e.md"
+  },
+  {
+   "id": "de-14-1703-g-j",
+   "title": "§ 1703(g)-(j): Occupational-vocational units",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-1703-g-j.md"
+  },
+  {
+   "id": "de-14-1706",
+   "title": "§ 1706. Determination of amount of Division II appropriation.",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-1706.md"
+  },
+  {
+   "id": "de-14-205",
+   "title": "§ 205. Vocational-technical centers, or schools.",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-205.md"
+  },
+  {
+   "id": "de-14-c26",
+   "title": "Chapter 26. Vocational School",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-c26.md"
+  },
+  {
+   "id": "de-14-c32",
+   "title": "Chapter 32. Vocational Youth Organizations",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-c32.md"
+  },
+  {
+   "id": "de-14-c33-3308",
+   "title": "§§ 3308-3310: Vocational education (Chapter 33, Vocational Education and Vocational Rehabilitation)",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-c33-3308.md"
+  },
+  {
+   "id": "de-14-c35-3501",
+   "title": "§§ 3501-3503: Part-time schools or classes for employed minors (Chapter 35, Part-Time Schools and Classes)",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-c35-3501.md"
+  },
+  {
+   "id": "de-14-c47",
+   "title": "Chapter 47. Teacher Academies [For application of this chapter, see 84 Del. Laws, c. 524, § 2]",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-c47.md"
+  },
+  {
+   "id": "de-14-c86",
+   "title": "Chapter 86. Delaware Advisory Council on Career and Technical Education",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-14-c86.md"
+  },
+  {
+   "id": "de-19-205",
+   "title": "§ 205. Apprenticeship and Training Fund.",
+   "doc_type": "statute",
+   "path": "statutes/delaware/de-19-205.md"
+  },
+  {
+   "id": "dc-code-38-1011-01",
+   "title": "Establishment of evening, weekend, and summer adult technical career training program",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-1011-01.md"
+  },
+  {
+   "id": "dc-code-38-1011-03",
+   "title": "Instructional expertise in implementation of the Program",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-1011-03.md"
+  },
+  {
+   "id": "dc-code-38-1011-04",
+   "title": "Sources of funding",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-1011-04.md"
+  },
+  {
+   "id": "dc-code-38-1011-05",
+   "title": "Rules",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-1011-05.md"
+  },
+  {
+   "id": "dc-code-38-2602-b-21",
+   "title": "Responsibilities (paragraph (21): the CTE grant program and fund)",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-2602-b-21.md"
+  },
+  {
+   "id": "dc-code-38-2602-b-29",
+   "title": "Responsibilities (paragraph (29): grants for career and postsecondary education opportunities)",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-2602-b-29.md"
+  },
+  {
+   "id": "dc-code-38-2608-f",
+   "title": "Supervision of adult education program (subsection (f): 24-hour vocational education programs)",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-2608-f.md"
+  },
+  {
+   "id": "dc-code-38-2611",
+   "title": "CTE grant program",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-2611.md"
+  },
+  {
+   "id": "dc-code-38-2612-01",
+   "title": "CTE and dual enrollment reporting",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-2612-01.md"
+  },
+  {
+   "id": "dc-code-38-2612-02",
+   "title": "Advanced Technical Centers Fund",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-2612-02.md"
+  },
+  {
+   "id": "dc-code-38-2612",
+   "title": "CTE Grant Program Fund",
+   "doc_type": "statute",
+   "path": "statutes/district-of-columbia/dc-code-38-2612.md"
+  },
+  {
+   "id": "fl-fs-1001-44",
+   "title": "1001.44 Career centers",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1001-44.md"
+  },
+  {
+   "id": "fl-fs-1002-34",
+   "title": "1002.34 Charter technical career centers",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1002-34.md"
+  },
+  {
+   "id": "fl-fs-1003-4203",
+   "title": "1003.4203 Digital materials, CAPE Digital Tool certificates, CAPE industry certifications, and technical assistance",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1003-4203.md"
+  },
+  {
+   "id": "fl-fs-1003-4282-7",
+   "title": "1003.4282(7) Career education courses that satisfy high school credit requirements",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1003-4282-7.md"
+  },
+  {
+   "id": "fl-fs-1003-4282-9-10",
+   "title": "1003.4282(9)-(10) Career and technical education graduation pathway option; career and technical education credit",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1003-4282-9-10.md"
+  },
+  {
+   "id": "fl-fs-1003-491",
+   "title": "1003.491 Florida Career and Professional Education Act",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1003-491.md"
+  },
+  {
+   "id": "fl-fs-1003-492",
+   "title": "1003.492 Industry-certified career education programs",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1003-492.md"
+  },
+  {
+   "id": "fl-fs-1003-493",
+   "title": "1003.493 Career and professional academies and career-themed courses",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1003-493.md"
+  },
+  {
+   "id": "fl-fs-1003-4935",
+   "title": "1003.4935 Middle grades career and professional academy courses and career-themed courses",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1003-4935.md"
+  },
+  {
+   "id": "fl-fs-1004-91",
+   "title": "1004.91 Requirements for career education program basic skills",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1004-91.md"
+  },
+  {
+   "id": "fl-fs-1004-92",
+   "title": "1004.92 Purpose and responsibilities for career education",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1004-92.md"
+  },
+  {
+   "id": "fl-fs-1007-233",
+   "title": "1007.233 Career pathways agreements",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1007-233.md"
+  },
+  {
+   "id": "fl-fs-1007-331",
+   "title": "1007.331 Site-determined associate in applied science and associate in science degree access",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1007-331.md"
+  },
+  {
+   "id": "fl-fs-1008-40",
+   "title": "1008.40 Workforce Development Information System",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1008-40.md"
+  },
+  {
+   "id": "fl-fs-1008-41",
+   "title": "1008.41 Workforce education; management information system",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1008-41.md"
+  },
+  {
+   "id": "fl-fs-1008-42",
+   "title": "1008.42 Public information on career education programs",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1008-42.md"
+  },
+  {
+   "id": "fl-fs-1008-43",
+   "title": "1008.43 Career program reporting requirements",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1008-43.md"
+  },
+  {
+   "id": "fl-fs-1008-44",
+   "title": "1008.44 CAPE Industry Certification Funding List",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1008-44.md"
+  },
+  {
+   "id": "fl-fs-1009-22",
+   "title": "1009.22 Workforce education postsecondary student fees",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1009-22.md"
+  },
+  {
+   "id": "fl-fs-1011-62-17f",
+   "title": "1011.62(17)(f) Academic acceleration options supplement: CAPE Digital Tool and industry certifications",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-62-17f.md"
+  },
+  {
+   "id": "fl-fs-1011-62-1c",
+   "title": "1011.62(1)(c) Determination of programs (cost factors, including secondary career education programs)",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-62-1c.md"
+  },
+  {
+   "id": "fl-fs-1011-62-1j",
+   "title": "1011.62(1)(j) Instruction in exploratory career education",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-62-1j.md"
+  },
+  {
+   "id": "fl-fs-1011-80",
+   "title": "1011.80 Funds for operation of workforce education programs",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-80.md"
+  },
+  {
+   "id": "fl-fs-1011-801",
+   "title": "1011.801 Workforce Development Capitalization Incentive Grant Program",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-801.md"
+  },
+  {
+   "id": "fl-fs-1011-81-2",
+   "title": "1011.81(2) Performance funding for industry certifications for Florida College System institutions",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-81-2.md"
+  },
+  {
+   "id": "fl-fs-1012-39-1c",
+   "title": "1012.39(1)(c) Part-time and full-time nondegreed teachers of career programs",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1012-39-1c.md"
+  },
+  {
+   "id": "fl-fs-1012-43",
+   "title": "1012.43 Career teachers",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1012-43.md"
+  },
+  {
+   "id": "fl-fs-446-0915",
+   "title": "446.0915 Work-based learning opportunities",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-446-0915.md"
   },
   {
    "id": "id-idc-33-1002g",
@@ -707,6 +1019,72 @@
    "path": "rules/alaska/ak-aac-8-86.md"
   },
   {
+   "id": "ga-rule-160-1-4-14",
+   "title": "Rule 160-1-4-.14 Career, Technical and Agriculture Education Grants",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-1-4-14.md"
+  },
+  {
+   "id": "ga-rule-160-1-4-288",
+   "title": "Rule 160-1-4-.288 CTAE Middle School Computer Coding Program (CS4GA)",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-1-4-288.md"
+  },
+  {
+   "id": "ga-rule-160-1-4-294",
+   "title": "Rule 160-1-4-.294 CTAE Opportunities Equipment Grant",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-1-4-294.md"
+  },
+  {
+   "id": "ga-rule-160-4-10",
+   "title": "Subject 160-4-10 VOCATIONAL EVALUATION",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-4-10.md"
+  },
+  {
+   "id": "ga-rule-160-4-3",
+   "title": "Subject 160-4-3 SECONDARY VOCATIONAL EDUCATION",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-4-3.md"
+  },
+  {
+   "id": "ga-rule-160-4-9-03",
+   "title": "Rule 160-4-9-.03 Statewide Vocational Staff Development Eligibility",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-4-9-03.md"
+  },
+  {
+   "id": "ga-rule-160-5-1-15d",
+   "title": "Rule 160-5-1-.15(2)(d) Awarding Units of Credit for Career, Technical and Agricultural Education (CTAE) courses with Embedded Academic Core Standards",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-5-1-15d.md"
+  },
+  {
+   "id": "ga-rule-160-5-1-22-9",
+   "title": "Rule 160-5-1-.22(2)(a)9. Personnel Required: vocational director and supervisors",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-5-1-22-9.md"
+  },
+  {
+   "id": "ga-rule-160-5-2-05-c2",
+   "title": "Rule 160-5-2-.05(4)(c)2. Experience for Salary Purposes: work experience in CTAE fields",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-5-2-05-c2.md"
+  },
+  {
+   "id": "ga-rule-668-1-01",
+   "title": "Rule 668-1-.01 Area School Program",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-668-1-01.md"
+  },
+  {
+   "id": "hi-har-8-54-9-6",
+   "title": "Limited duty special permit",
+   "doc_type": "rule",
+   "path": "rules/hawaii/hi-har-8-54-9-6.md"
+  },
+  {
    "id": "id-idapa-08-02-02-015-04",
    "title": "08.02.02.015.04 – Career Technical Certification Requirements (Rules Governing Uniformity)",
    "doc_type": "rule",
@@ -1277,6 +1655,12 @@
    "path": "executive-orders/alaska/ak-ao-96.md"
   },
   {
+   "id": "de-eo-2025-01",
+   "title": "Committing to Increasing Youth Apprenticeships and Earn-and-Learn Opportunities",
+   "doc_type": "executive_order",
+   "path": "executive-orders/delaware/de-eo-2025-01.md"
+  },
+  {
    "id": "id-eo-2026-05",
    "title": "Executive Order No. 2026-05: Creation of the State Workforce PELL Coordinating Council",
    "doc_type": "executive_order",
@@ -1503,6 +1887,18 @@
    "title": "2018 Addendum to the Alaska Career and Technical Education (CTE) Plan",
    "doc_type": "policy",
    "path": "policies/alaska/ak-cte-plan-2018-addendum.md"
+  },
+  {
+   "id": "hi-boe-policy-105-6",
+   "title": "Career and Technical Education",
+   "doc_type": "policy",
+   "path": "policies/hawaii/hi-boe-policy-105-6.md"
+  },
+  {
+   "id": "hi-uhcc-policy-5-203",
+   "title": "Program Credentials: Degrees and Certificates",
+   "doc_type": "policy",
+   "path": "policies/hawaii/hi-uhcc-policy-5-203.md"
   },
   {
    "id": "id-sboe-policy-iii-g-4",
@@ -1749,6 +2145,246 @@
    "title": "V. State-Determined Performance Levels",
    "doc_type": "perkins_plan",
    "path": "perkins-plans/alaska/ak-perkins-plan-sdpl.md"
+  },
+  {
+   "id": "de-perkins-plan-a",
+   "title": "Perkins Career and Technical Education Program: Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/delaware/de-perkins-plan-a.md"
+  },
+  {
+   "id": "de-perkins-plan-b",
+   "title": "Perkins Career and Technical Education Program: Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/delaware/de-perkins-plan-b.md"
+  },
+  {
+   "id": "de-perkins-plan-c",
+   "title": "Perkins Career and Technical Education Program: Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/delaware/de-perkins-plan-c.md"
+  },
+  {
+   "id": "de-perkins-plan-d",
+   "title": "Perkins Career and Technical Education Program: Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/delaware/de-perkins-plan-d.md"
+  },
+  {
+   "id": "dc-perkins-plan-a",
+   "title": "Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-a.md"
+  },
+  {
+   "id": "dc-perkins-plan-app-a",
+   "title": "Appendix A: Career and Technical Education State Approved Programs of Study",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-app-a.md"
+  },
+  {
+   "id": "dc-perkins-plan-app-c",
+   "title": "Appendix C: Secondary Local Application",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-app-c.md"
+  },
+  {
+   "id": "dc-perkins-plan-app-d",
+   "title": "Appendix D: Postsecondary Local Application",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-app-d.md"
+  },
+  {
+   "id": "dc-perkins-plan-app-e",
+   "title": "Appendix E: Secondary Career and Technical Education Comprehensive Needs Assessment",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-app-e.md"
+  },
+  {
+   "id": "dc-perkins-plan-app-f",
+   "title": "Appendix F: Postsecondary Career and Technical Education Comprehensive Needs Assessment",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-app-f.md"
+  },
+  {
+   "id": "dc-perkins-plan-app-g",
+   "title": "Appendix G: SDPL Public Comment Announcement",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-app-g.md"
+  },
+  {
+   "id": "dc-perkins-plan-app-h",
+   "title": "Appendix H: SDPL Form with Benchmark Explanations for Public Comment",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-app-h.md"
+  },
+  {
+   "id": "dc-perkins-plan-approval-letter",
+   "title": "Letter from the Secretary of Education approving the plan (July 9, 2024)",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-approval-letter.md"
+  },
+  {
+   "id": "dc-perkins-plan-b",
+   "title": "Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-b.md"
+  },
+  {
+   "id": "dc-perkins-plan-c",
+   "title": "Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-c.md"
+  },
+  {
+   "id": "dc-perkins-plan-cover",
+   "title": "I. COVER PAGE",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-cover.md"
+  },
+  {
+   "id": "dc-perkins-plan-d",
+   "title": "Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-d.md"
+  },
+  {
+   "id": "dc-perkins-plan-overview",
+   "title": "Overview of Perkins V and the State Plan",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-overview.md"
+  },
+  {
+   "id": "dc-perkins-plan-sdpl",
+   "title": "B: State Determined Performance Levels (SDPL) Form",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/district-of-columbia/dc-perkins-plan-sdpl.md"
+  },
+  {
+   "id": "fl-perkins-plan-a",
+   "title": "a. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/florida/fl-perkins-plan-a.md"
+  },
+  {
+   "id": "fl-perkins-plan-b",
+   "title": "b. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/florida/fl-perkins-plan-b.md"
+  },
+  {
+   "id": "fl-perkins-plan-c",
+   "title": "c. Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/florida/fl-perkins-plan-c.md"
+  },
+  {
+   "id": "fl-perkins-plan-d",
+   "title": "d. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/florida/fl-perkins-plan-d.md"
+  },
+  {
+   "id": "ga-perkins-plan-a",
+   "title": "a. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/georgia/ga-perkins-plan-a.md"
+  },
+  {
+   "id": "ga-perkins-plan-b",
+   "title": "b. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/georgia/ga-perkins-plan-b.md"
+  },
+  {
+   "id": "ga-perkins-plan-c",
+   "title": "c. Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/georgia/ga-perkins-plan-c.md"
+  },
+  {
+   "id": "ga-perkins-plan-d",
+   "title": "d. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/georgia/ga-perkins-plan-d.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-b",
+   "title": "Appendix B: Best Practices for Strategy Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-b.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-d",
+   "title": "Appendix D: Comprehensive Local Needs Assessment (CLNA)",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-d.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-e-a",
+   "title": "A) Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-e-a.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-e-b",
+   "title": "B) Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-e-b.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-e-c",
+   "title": "C) Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-e-c.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-e-d",
+   "title": "D) Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-e-d.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-f",
+   "title": "Appendix F: Hawaiʻi Methods of Administration Plan",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-f.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-g",
+   "title": "Appendix G: Labor Market Data Sources",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-g.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-i",
+   "title": "Appendix I: Plan Development & Stakeholder Outreach",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-i.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-k",
+   "title": "Appendix K: Public Comments and Responses",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-k.md"
+  },
+  {
+   "id": "hi-perkins-plan-app-m-sdpl",
+   "title": "B. State Determined Performance Levels (SDPL) Form",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-app-m-sdpl.md"
+  },
+  {
+   "id": "hi-perkins-plan-cover",
+   "title": "HAWAI‘I STATE CTE PLAN",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-cover.md"
+  },
+  {
+   "id": "hi-perkins-plan-main",
+   "title": "Hawaiʻi State CTE Plan (Perkins V), main plan: Overview to Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/hawaii/hi-perkins-plan-main.md"
   },
   {
    "id": "id-perkins-plan-a",
@@ -2469,6 +3105,30 @@
    "title": "Complete TSAs List",
    "doc_type": "procedure",
    "path": "procedures/alaska/ak-deed-tsa-list.md"
+  },
+  {
+   "id": "dc-osse-cte-course-pos-closure-guide",
+   "title": "Career and Technical Education Course/Program of Study Closure Guide",
+   "doc_type": "procedure",
+   "path": "procedures/district-of-columbia/dc-osse-cte-course-pos-closure-guide.md"
+  },
+  {
+   "id": "ga-tcsg-general-program-standards",
+   "title": "General Program Standards",
+   "doc_type": "procedure",
+   "path": "procedures/georgia/ga-tcsg-general-program-standards.md"
+  },
+  {
+   "id": "ga-tcsg-perkins-local-application-handbook",
+   "title": "Perkins V Local Application Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/georgia/ga-tcsg-perkins-local-application-handbook.md"
+  },
+  {
+   "id": "ga-tcsg-perkins-planar-handbook",
+   "title": "Perkins V PLANAR Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/georgia/ga-tcsg-perkins-planar-handbook.md"
   },
   {
    "id": "id-idcte-approved-industry-certifications",
