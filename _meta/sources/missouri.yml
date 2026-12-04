@@ -1,0 +1,1263 @@
+# Missouri seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Missouri files Perkins alone (Perkins-only plan: the plan's cover names the State Board of Education as eligible agency and marks 'No' for a
+# WIOA combined state plan, items G and H), so its plan comes from DESE's own files, not from the DOL WIOA portal. DESE's /media/pdf/<name>
+# addresses answer 200 with an HTML landing page; the PDF address is the one the landing page prints (iframe data-src), and that address is the url here.
+# The Perkins V plan itself is a stub: its PDF's text layer is doubled (the shared readers print every line twice); see its stub_reason.
+# The statute urls are the Revisor of Missouri's bookmark link for one section (OneSection.aspx?section=NNN.NNN), the link each section page prints
+# The two DESE IRC guidance PDFs are stubs too: their text layers are doubled or garbled by the shared reader (see their stub_reason).
+# for itself ("use this link to bookmark section"), built from the PageSelect.aspx links the chapter index pages print. A section is one entry.
+# The rule entries are stubs: the Secretary of State publishes a chapter as one two-column PDF that the shared PDF reader interleaves.
+# Executive Order 25-16 is a stub: the page's list styles (upper-roman, lower-alpha) are read by the shared html_reader as 1., 2., 3.
+# No plan slices are used (no entry carries a slice). Missouri's CCQI and plan PDFs are whole files read by the shared PDF reader.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms ("vocational", "career and technical education",
+# "technical education", "program of study", "CTE").
+sources:
+  - id: mo-rsmo-161-106
+    sha256: 216db1a7ed9da41744271425788b127e8a32ef205eaa5c983bf3f59ce7f64017
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=161.106
+    format: html
+    citation: RSMo 161.106
+    title: 161.106. Career and student organizations' activities, department to provide staffing support — handling of organization
+      funds.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - governance
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Requires the department to staff and coordinate career and technical student organization activities that are
+      an integral part of department-approved CTE programs, and to handle the organizations' funds.
+  - id: mo-rsmo-161-193
+    sha256: f0b4aa711b1d76925da0bd5880edddf5f32417455d85870c2fd98f9a739d643d
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=161.193
+    format: html
+    citation: RSMo 161.193
+    title: 161.193. State council on vocational education established by executive order, assigned to department — reports, distribution.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - governance
+      - accountability
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Assigns the state council on vocational education, created by executive orders 85-3 and 85-5, to the department
+      and requires its reports to be shared with the education and appropriations committees and others.
+  - id: mo-rsmo-161-610
+    sha256: 9ae4a3a82434964f203c74c823396351406b83790f77da558106ee5399652afb
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=161.610
+    format: html
+    citation: RSMo 161.610
+    title: 161.610. Procedure for reporting performance of high school graduates completing vocational education programs — procedure
+      — data included — public reports.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - accountability
+      - level-secondary
+    why_relevant: Directs the State Board of Education to report annually, by high school and area vocational school, how students
+      who completed a vocational education program fared (employment related to training, military service, postsecondary education).
+  - id: mo-rsmo-162-895
+    sha256: f7ddcf4b31713a27fe7ce10afda1db64e0af4a4258d26a04380a2d466b719bd8
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=162.895
+    format: html
+    citation: RSMo 162.895
+    title: 162.895. Vocational training to be provided.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - governance
+      - special-populations
+      - level-secondary
+    why_relevant: Requires a special school district to provide free vocational instruction to children under twenty-one, in a
+      program the department approves.
+  - id: mo-rsmo-162-1115
+    sha256: fbc92c5b17400cb113444266654b2bb4552e527863820c01f81021281233237c
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=162.1115
+    format: html
+    citation: RSMo 162.1115
+    title: 162.1115. Career and technical education programs, districts not penalized under school improvement program, when —
+      revision of scoring.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - accountability
+      - programs-of-study
+      - work-based-learning
+      - credentials
+      - level-secondary
+    why_relevant: Bars penalties under the Missouri school improvement program for graduates of department-approved CTE programs
+      not placed in related work within six months; directs scoring credit for CTE, internship or apprenticeship and industry-credential
+      pathways; lets workplace employability exam scores count toward college and career readiness.
+  - id: mo-rsmo-167-908
+    sha256: 207e0a1a66d17b4ea90785af446c589fe59e2087dbccd29882bc5810c8764fc2
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=167.908
+    format: html
+    citation: RSMo 167.908
+    title: 167.908. Federal aid for students in career and technical education programs — completion of application, procedure.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - funding
+      - special-populations
+      - level-secondary
+    why_relevant: Requires a rule giving high school students in CTE programs (section 170.029) the means to apply for federal
+      Workforce Innovation and Opportunity Act aid, with stated percentages of area career centers equipped by school year.
+  - id: mo-rsmo-170-017
+    sha256: 2c2bf27e6cf937f099b95a179ba1ba02e454be423fc05698cb6b8b80c512b062
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=170.017
+    format: html
+    citation: RSMo 170.017
+    title: 170.017. Agriculture or career and technical course may be substituted for certain units required for high school graduation,
+      exception.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - credit-transfer
+      - programs-of-study
+      - level-secondary
+    why_relevant: Requires the department's high school graduation policy to let a district-approved agriculture or career and
+      technical education course fulfil a unit of communication arts, mathematics, science or social studies, within limits.
+  - id: mo-rsmo-170-028
+    sha256: 00c462ccfbc86a515f7e7126a2b55c2ddac7c1be5f403e9b1c1faf571325ebd3
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=170.028
+    format: html
+    citation: RSMo 170.028
+    title: 170.028. Industry certifications, professional licenses, and occupational competency assessments — council to have list,
+      use of — department duties.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - credentials
+      - governance
+      - level-secondary
+      - level-postsecondary
+    why_relevant: Has the career and technical education advisory council annually review and approve a list of industry certifications,
+      state-issued professional licenses and occupational competency assessments, and sets the department's duties about course
+      providers.
+  - id: mo-rsmo-170-029
+    sha256: eae6e66b4fdf19eded8ebc8ec0642417e76e062bbce6cd1bef324825189e15a4
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=170.029
+    format: html
+    citation: RSMo 170.029
+    title: 170.029. Career and technical education (CTE) plan — CTE certificates, minimum requirements — curriculum — work groups
+      — recognition of program — rulemaking authority.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - governance
+      - program-approval
+      - programs-of-study
+      - credentials
+      - accountability
+      - level-secondary
+    why_relevant: Requires the State Board of Education to develop a statewide CTE plan and the minimum requirements for a CTE
+      certificate, sets how districts offer CTE programs of study, and directs the department to convene work groups on program
+      standards and to recognise district CTE programs offering the certificate.
+  - id: mo-rsmo-178-411
+    sha256: a8ed8ccb6ca5c83f53d15d46efbe7c0af592e6762f0b1ded70c89e0a98b408a3
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.411
+    format: html
+    citation: RSMo 178.411
+    title: 178.411. Definitions — duties of state board of education — fee waiver, effect on agency benefits — eligibility requirements
+      — no guarantee of acceptance in or graduation from program — rules, promulgation, procedure.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - special-populations
+      - funding
+      - level-postsecondary
+      - level-adult
+    why_relevant: Sets the displaced homemaker fee waiver for public area vocational-technical schools and community colleges,
+      with the State Board of Education as the administering agency.
+  - id: mo-rsmo-178-420
+    sha256: 6ada4703b6365a1895b3c5968f1a7de8e156d9a0d135b8dff0045a9d757dcdbd
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.420
+    format: html
+    citation: RSMo 178.420
+    title: 178.420. Definitions.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - governance
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Defines prevocational education, vocational education and the State Technical College of Missouri for the vocational
+      education sections 178.420 to 178.580.
+  - id: mo-rsmo-178-430
+    sha256: 2bf7fb4ffe007bc9497afab21c32b012630d1abacc56a7602eb44d90ff7d9cda
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.430
+    format: html
+    citation: RSMo 178.430
+    title: 178.430. Acceptance of federal acts and funds.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - governance
+      - funding
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Accepts the federal vocational education acts and the funds appropriated under them.
+  - id: mo-rsmo-178-440
+    sha256: b5af5e2785151340e7f89b04fc3b662abe21a868fa39137805615fa7955a2adc
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.440
+    format: html
+    citation: RSMo 178.440
+    title: 178.440. State board of education to cooperate with federal authorities.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - governance
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Designates the State Board of Education as the state board for the federal vocational education acts and charges
+      it with cooperating with the federal board.
+  - id: mo-rsmo-178-450
+    sha256: 8456556cb3f9d698ac6a63c8152288a1a9f908ac1cb30854b86e1bd512663846
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.450
+    format: html
+    citation: RSMo 178.450
+    title: 178.450. Duties of state board of education.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - governance
+      - educators
+      - program-approval
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: 'Sets the State Board of Education''s duties for prevocational, vocational and postsecondary training: studies,
+      aid to local classes, standards, and testing and certifying teachers and supervisors.'
+  - id: mo-rsmo-178-460
+    sha256: d2db3dedf117aef6e5d06ae3e1e6a2e41049dbd77e7c072b928ff14329caaaaf
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.460
+    format: html
+    citation: RSMo 178.460
+    title: 178.460. State treasurer to be custodian of funds.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - funding
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Makes the state treasurer custodian of vocational education funds, disbursed on the State Board of Education's
+      requisition.
+  - id: mo-rsmo-178-470
+    sha256: 8b6638acc05758ac74a91782046b495d18e97a4c6d3d5480e3dc78a54414de23
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.470
+    format: html
+    citation: RSMo 178.470
+    title: 178.470. Report to the general assembly.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - funding
+      - accountability
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Requires the state treasurer and the director of revenue to report vocational education receipts and disbursements
+      in the annual report to the general assembly.
+  - id: mo-rsmo-178-480
+    sha256: 7b4512497f875863e6d639fcb372011eb30e4135e3737ef2ef9f08531911e0cb
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.480
+    format: html
+    citation: RSMo 178.480
+    title: 178.480. Approved schools to receive federal money, when — appropriation of state's share.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - funding
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Entitles approved vocational schools, departments and classes to federal money on a dollar-for-dollar match for
+      salaries, and provides for the state's share.
+  - id: mo-rsmo-178-490
+    sha256: 22def5083e5e22184d3922bdc3c1e6ee374ff92b964eea46e50a82910f20dc89
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.490
+    format: html
+    citation: RSMo 178.490
+    title: 178.490. Local boards may contract for vocational education services.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - governance
+      - funding
+      - level-secondary
+    why_relevant: Lets a school district with a high school contract with another district for vocational education services not
+      available in the district.
+  - id: mo-rsmo-178-500
+    sha256: 8fe6144bee9742493e93a381895d1fa3c1e7f466164d476fe614c2309dcb7c04
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.500
+    format: html
+    citation: RSMo 178.500
+    title: 178.500. May also contract for additional instruction in approved courses.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - governance
+      - funding
+      - level-secondary
+    why_relevant: Lets districts that contract for vocational education services also contract for additional instruction in courses
+      approved for graduation.
+  - id: mo-rsmo-178-510
+    sha256: 5747446c11918b8cba06d4b8043b54b0feb618b81109a8bf67d1ac55a690e0b0
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.510
+    format: html
+    citation: RSMo 178.510
+    title: 178.510. Contracting district to pay tuition — apportionment of state aid.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - funding
+      - level-secondary
+    why_relevant: Makes the contracting district pay the receiving district or state institution of higher learning tuition for
+      vocational services, net of state and federal reimbursement, and provides for apportioning state aid.
+  - id: mo-rsmo-178-520
+    sha256: 1d0d97f5a1c4c0d0ebd397bd86bd3c07b6ae4e74cd2286d60a0bf8e86aba8232
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.520
+    format: html
+    citation: RSMo 178.520
+    title: 178.520. Vocational education fund — how obtained when no state appropriation is made.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - funding
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Provides a vocational education fund, built from contributions by local boards, when no state appropriation makes
+      the state eligible for federal money.
+  - id: mo-rsmo-178-530
+    sha256: 066c7b88fd2aabc9e42ee384834f3352a97ea3a60974d91669ab26ad129832ef
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.530
+    format: html
+    citation: RSMo 178.530
+    title: 178.530. State board to establish standards, inspect and approve schools — local boards to report — allocation of money
+      — standards for agricultural education — program for agricultural education in elementary schools, requirements.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - program-approval
+      - governance
+      - funding
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Requires the State Board of Education to set standards for, and annually inspect and approve, vocational schools,
+      departments and classes receiving state or federal money (a condition of that money), sets standards for agricultural education,
+      and authorises an elementary agricultural education program.
+  - id: mo-rsmo-178-540
+    sha256: 02ecf494bc8b0b1d1d5bea6f30675fa056cee4b842f904462c8bd361be2c02a6
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.540
+    format: html
+    citation: RSMo 178.540
+    title: 178.540. Commissioner of education to be executive officer — assistants.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - governance
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Makes the commissioner of education the executive officer of the state board for the vocational education sections.
+  - id: mo-rsmo-178-550
+    sha256: 462164171d9901d221855801625c0985b800d6c146aeba6498193c8f96212264
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.550
+    format: html
+    citation: RSMo 178.550
+    title: 178.550. Career and technical education student protection act — council established, members, terms, meetings, duties.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - governance
+      - accountability
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Creates the Career and Technical Education Advisory Council in the department, with its membership, terms, meetings,
+      annual report and duties (statewide strategic plan, service gaps, recommendations on student organization funds).
+  - id: mo-rsmo-178-560
+    sha256: 27282c3d344f3775f3303f86b9e103a81b6a8a01834fb2863141944f81348700
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.560
+    format: html
+    citation: RSMo 178.560
+    title: 178.560. Advisory committee to be appointed in each district offering vocational subjects — no compensation.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - governance
+      - program-approval
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Requires an advisory committee in each district or State Technical College of Missouri running a vocational school
+      with state or federal money, as a condition of approval.
+  - id: mo-rsmo-178-570
+    sha256: f02d86a81a616fd0923ba00b16ffb0883caa9db8dd3090a6d5aea119bc31dc46
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.570
+    format: html
+    citation: RSMo 178.570
+    title: 178.570. State board may incur necessary administration expenses.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - funding
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Lets the State Board of Education incur the administrative expenses of the vocational education sections.
+  - id: mo-rsmo-178-580
+    sha256: 789f9b553b873e09dbf0fe6d3d5bff2af427f52fd40ccbf1a5929f6b163d8a19
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.580
+    format: html
+    citation: RSMo 178.580
+    title: 178.580. State board to report to general assembly.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - accountability
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Requires the State Board of Education to report to the general assembly each biennial session on the administration
+      of the vocational education law and its expenditures.
+  - id: mo-rsmo-178-585
+    sha256: d4907b766164e7ebf48efc5c89ca1fc26cebd6aa7bff6fb22a597c961e27eacc
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.585
+    format: html
+    citation: RSMo 178.585
+    title: 178.585. Upgrade of vocational and technical education — advisory committees — listing of demand occupations — use of
+      funds.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - funding
+      - governance
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Provides grants to public high schools, vocational-technical schools, State Technical College of Missouri and
+      community colleges to upgrade vocational and technical education, with advisory committees, a demand occupations listing
+      and a 75 percent use requirement.
+  - id: mo-rsmo-178-636
+    sha256: 7202bef84232b77fc32c2d93ac06c045c36b493287f882a8e126a6d97ce466f8
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.636
+    format: html
+    citation: RSMo 178.636
+    title: 178.636. State Technical College of Missouri, purpose and mission — certificates, diplomas and applied science associate
+      degrees, limitations — baccalaureate degrees, limitations.
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - governance
+      - level-postsecondary
+    why_relevant: Sets the purpose and mission of State Technical College of Missouri, a special purpose institution for technical
+      education at the certificate and associate degree level, and limits its degrees.
+  - id: mo-rsmo-178-716
+    sha256: 2585b81df8254b0aa6ad320de7a5bed7d16d35ec8c4b5efc1dc0cb1cdfee3ee6
+    url: https://revisor.mo.gov/main/OneSection.aspx?section=178.716
+    format: html
+    citation: RSMo 178.716
+    title: 178.716. Vocational school districts permitted, procedure (Butler, Stoddard, Wayne, Ripley, New Madrid, Pemiscot, Dunklin,
+      Mississippi, Cape Girardeau, Bollinger, and Scott counties).
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri General Assembly; text published by the Revisor of Missouri
+    tags:
+      - governance
+      - level-secondary
+      - level-postsecondary
+    why_relevant: Permits vocational school districts to be organised by residents of the listed counties, with the procedure and
+      the findings required.
+  - id: mo-perkins-sdpl-fy21-fy24
+    sha256: f4cf08c64cf8da930f150917bc155933795f1aba3ea3af30f896e62bd1138edd
+    url: https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/11/PerkinsV-CurrentStateDeterminedPerformanceLevelsFY21-FY24Revised5.21.2021_AOD.pdf
+    format: pdf
+    citation: Missouri Perkins V State Determined Performance Levels FY2021-FY2024 (revised 5/20/21; USDE approved 6/10/2021)
+    title: Current State Determined Performance Level (SDPL)
+    doc_type: perkins_plan
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education, Office of College and Career Readiness; the State
+      Board of Education is the eligible agency
+    tags:
+      - accountability
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+      - level-middle-grades
+    recheck: quarterly
+    why_relevant: 'Missouri files Perkins as a Perkins-only plan, so its plan sits on the eligible agency''s own site. This one-page
+      table is the file DESE''s Perkins state plan pages link as the current Perkins V State Determined Performance Levels: the
+      secondary indicators 1S1 to 5S1 and the postsecondary indicators 1P1 to 3P1, with a percentage for each of FY2021 to FY2024,
+      as revised 5/20/21 and approved by the U.S. Department of Education on 6/10/2021.'
+    currency_note: 'Read from the PDF that DESE''s page ''Perkins V SDPL Accountability Measures - Current'' links, fetched through
+      the Fetcher on 2026-12-04. The levels run to FY2024. The page also posts a proposed table for FY2024 to FY2027 (held as mo-perkins-sdpl-fy24-fy27);
+      whether the U.S. Department of Education approved it is UNVERIFIED: the file prints no approval.'
+  - id: mo-perkins-sdpl-fy24-fy27
+    sha256: 80f6a24494bd2a0f381082e96e79e5267f351c38c644a754f353db0abf26fa9b
+    url: https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/11/PerkinsV-Proposed_State_Determined_Performance_Levels_FY24-FY27_AOD.pdf
+    format: pdf
+    citation: Missouri Perkins V State Determined Performance Levels FY2024-FY2027 (proposed)
+    title: Proposed State Determined Performance Level (SDPL)
+    doc_type: perkins_plan
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education, Office of College and Career Readiness; the State
+      Board of Education is the eligible agency
+    tags:
+      - accountability
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+      - level-middle-grades
+    recheck: quarterly
+    why_relevant: 'The one-page table DESE posts as the proposed Perkins V State Determined Performance Levels: the same secondary
+      and postsecondary indicators as the current table, with a percentage for each of FY2024 to FY2027.'
+    currency_note: 'Read from the PDF that DESE''s page ''Perkins V SDPL Accountability Measures - Proposed'' links, fetched through
+      the Fetcher on 2026-12-04. The file is headed ''Proposed'' and prints no approval or effective date. Whether it was approved,
+      and so replaces the table held as mo-perkins-sdpl-fy21-fy24, is UNVERIFIED: only DESE and the U.S. Department of Education''s
+      log-in portal could show it.'
+  - id: mo-state-plan-career-education
+    sha256: a4349a39ebea5b89e489b37ebf8a010d335c91602f0a141f76a8fb81414bd97e
+    url: https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2021/01/cte-perkins-state-plan-revisions-final-June-2018.pdf
+    format: pdf
+    citation: Missouri State Plan for Career Education (incorporated by reference in 5 CSR 20-200.160)
+    title: Missouri State Plan for Career Education
+    identity_text: Eligible Agency Submitting Plan on Behalf of State
+    doc_type: procedure
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education; incorporated into 5 CSR 20-200.160 by the State Board
+      of Education
+    tags:
+      - governance
+      - accountability
+      - programs-of-study
+      - special-populations
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: DESE's page of incorporated-by-reference materials lists 'Missouri State Plan for Career Education' as the incorporated
+      material for 5 CSR 20-200.160, a rule whose purpose is to incorporate the current state plan for career education as the
+      basis for operating and administering the federally assisted career education program. The file is the plan on the Carl D.
+      Perkins Career and Technical Education Improvement Act of 2006 (Perkins IV) cover page, so it is held as the procedure the
+      rule makes binding, not as a Perkins V plan.
+    currency_note: 'Read from the PDF at the address DESE''s page ''Missouri State Plan for Career Education'' prints, fetched
+      through the Fetcher on 2026-12-04 (its PDF metadata title is ''Missouri State Transition Plan''; its file name ends ''revisions-final-June-2018'').
+      It is a Perkins IV plan; the Perkins V plan is the stub mo-perkins-v-state-plan. Whether 5 CSR 20-200.160 still incorporates
+      this file after Perkins V is UNVERIFIED: the rule text still reads ''current state plan''. The cover prints a 6-year full plan for FY 2007 to FY 2013, so whether it is in force at all is the owner''s decision (Corpus rule 8). Its budget table and Appendices D to I are images and are not in the text.'
+  - id: mo-irc-guidance-2026-27
+    url: https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/10/2026-27NewSystemGuidanceDocument_Final_AOD_0.pdf
+    format: pdf
+    citation: Missouri DESE-Approved IRC, Stackable Credential and TSA Guidance Document, 2026-27 (new system, 10/15/2026)
+    title: 2026-27 Guidance Document for DESE-Approved Industry-Recognized Credentials, Stackable Credentials, and Technical Skill
+      Attainment Assessments
+    doc_type: procedure
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education, Office of College and Career Readiness
+    tags:
+      - credentials
+      - accountability
+      - programs-of-study
+      - work-based-learning
+      - level-secondary
+    why_relevant: 'The credential designation list DESE''s CTE page makes binding: it says the local education agency ''must use
+      this document for students graduating in 2029 and 2030'' and the file says the classes of 2029 and 2030 ''must follow this
+      new guidance''. It defines the DESE-approved industry-recognized credentials, stackable credentials and technical skill attainment
+      assessments and lists each approved one with its code and reporting criteria.'
+    stub: true
+    stub_reason: 'The PDF''s text layer is garbled where the file has an invisible link overlay: the shared PDF reader (pdftotext -layout) prints each of the 37 ''Back to Table of Contents'' navigation lines as ''Back to Tableofof Contents'' or ''Back to TableofofContents'', so the committed text would not be the document''s own words. The body is intact, but a state module may not hold a private reader and the corpus holds text verbatim, so the file is a stub until a shared reader handles it (owner rule, wave 5). Fetched 2026-12-04; the page DESE prints dates it 10/15/2026.'
+  - id: mo-irc-guidance-previous
+    url: https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/10/PreviousSystemGuidanceFY27-Final_AOD.pdf
+    format: pdf
+    citation: Missouri DESE-Approved IRC, Stackable Credential and TSA Guidance Document, previous system (10/19/2026)
+    title: Guidance Document for DESE-Approved Industry-Recognized Credentials, Stackable Credentials, and Technical Skill Attainment
+      Assessments
+    doc_type: procedure
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education, Office of College and Career Readiness
+    tags:
+      - credentials
+      - accountability
+      - programs-of-study
+      - work-based-learning
+      - level-secondary
+    why_relevant: 'The previous-system credential designation list, still in use: DESE''s page says a local education agency ''may
+      use this document or the new system guidance for students graduating in 2027 or 2028'', and the file says it does not apply
+      to the classes of 2029 and 2030. It lists the DESE-approved industry-recognized credentials, stackable credentials and technical
+      skill attainment assessments of that system.'
+    stub: true
+    stub_reason: 'The PDF''s text layer is doubled on every page: each of its 27 pages carries a banner that the shared PDF reader (pdftotext -layout) prints twice, offset (''Created / Created October / October 2026 / 2026 -- This / Thisisis the / thePrevious''), the same defect as the Perkins V plan stub, so the committed text would not be the document''s own words. A state module may not hold a private reader (owner rule, wave 5). Fetched 2026-12-04; the page DESE prints dates it 10/19/2026.'
+  - id: mo-ccqi-secondary
+    sha256: 207e7fc1d22e9e92b89c10bacaf8ab8d4de2aa1083b0da6f4d205fa3c5b1c47e
+    url: https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2025/09/CCQI_QualityIndicators-Acc9.19_0.pdf
+    format: pdf
+    citation: Missouri Common Criteria and Quality Indicators (CCQI) for Secondary Career and Technical Education Programs (Secondary
+      Revised 2025)
+    title: Common Criteria and Quality Indicators for Secondary Career and Technical Education Programs Evaluation and Program
+      Improvement Tool
+    doc_type: procedure
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education, Office of College and Career Readiness
+    tags:
+      - program-approval
+      - accountability
+      - programs-of-study
+      - work-based-learning
+      - educators
+      - credit-transfer
+      - level-secondary
+    why_relevant: 'The secondary CTE program evaluation tool whose Appendix C, ''CTE In-Person Program Assurances'', DESE states
+      ''must be followed in order to remain an approved CTE program'' (''All CTE programs must be in compliance with the program
+      assurances''): advisory committee, performance data, nondiscrimination, teacher certification, facilities, articulation,
+      CTSO, competency-based curriculum, program of study. It also holds the six criteria and their rubrics.'
+    currency_note: Read from the PDF DESE's page 'Secondary CCQI Document' links, fetched through the Fetcher on 2026-12-04 (footer
+      'Secondary Revised 2025'). The rubrics and Appendices A and B are the tool's own guidance; the binding part is Appendix C.
+  - id: mo-perkins-v-state-plan
+    url: https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/08/Perkins-V-Plan_AOD.pdf
+    format: pdf
+    citation: Missouri Perkins V State Plan, FY 2019-23 (U.S. Department of Education, Office of Career, Technical, and Adult Education)
+    title: U. S. Department of Education Office of Career, Technical, and Adult Education Strengthening Career and Technical Education
+      for the 21st Century Act (Perkins V) State Plan
+    doc_type: perkins_plan
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education, Office of College and Career Readiness; the Missouri
+      State Board of Education is the eligible agency
+    tags:
+      - governance
+      - accountability
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+      - level-middle-grades
+    why_relevant: Missouri's Perkins V state plan, a Perkins-only plan (the cover names the Missouri State Board of Education as
+      eligible agency and checks 'State Plan (FY 2019-23)'), 65 pages, re-posted by DESE in August 2026 as an accessible PDF. DESE's
+      page 'Perkins V Plan' (/media/pdf/Perkins-V-Plan) prints this address.
+    stub: true
+    stub_reason: 'The PDF''s text layer is doubled: pdftotext -layout, the only reading the shared Perkins plan reader and PDF
+      reader make, prints every line twice, the second copy offset and with different apostrophes (page 1: ''Strengthening Career
+      / Strengthening  and Technical ...''; page 12: ''assistance to / assistance to policymakers''), so the committed text would
+      not be the plan''s own text and no cut at the Plan Guide''s blocks could be made. pdftotext -raw reads it differently and
+      is not a reading the shared readers offer. A state module may not hold a private reader (owner rule, wave 5). Fetched 2026-12-04,
+      1,148,211 bytes, 65 pages. Evidence is in the build report.'
+  - id: mo-5-csr-20-200-160
+    url: https://www.sos.mo.gov/cmsimages/adrules/csr/current/5csr/5c20-200.pdf
+    format: pdf
+    citation: 5 CSR 20-200.160
+    title: State Plan for Career Education
+    doc_type: rule
+    jurisdiction: missouri
+    issuing_body: Missouri State Board of Education and Department of Elementary and Secondary Education; published in the Code
+      of State Regulations by the Secretary of State
+    tags:
+      - governance
+      - accountability
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Incorporates the current state plan for career education as the basis for operating and administering Missouri's
+      federally assisted career education program.
+    stub: true
+    stub_reason: 'The Secretary of State''s file is the whole chapter as one PDF in two printed columns; the shared PDF reader
+      (pdftotext -layout) prints the two columns interleaved line by line (page 3: the end of 5 CSR 20-200.160 and the start of
+      20-200.170 are mixed with the right column''s text), so the rule''s text would not be its own text. A slice cannot separate
+      the columns, and a state module may not hold a private reader (owner rule, wave 5). Fetched 2026-12-04 as part of the chapter
+      file.'
+  - id: mo-5-csr-20-200-170
+    url: https://www.sos.mo.gov/cmsimages/adrules/csr/current/5csr/5c20-200.pdf
+    format: pdf
+    citation: 5 CSR 20-200.170
+    title: Implementation of Vocational Educational Programs
+    doc_type: rule
+    jurisdiction: missouri
+    issuing_body: Missouri State Board of Education and Department of Elementary and Secondary Education; published in the Code
+      of State Regulations by the Secretary of State
+    tags:
+      - program-approval
+      - educators
+      - governance
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Incorporates the Handbook for Vocational Education in Missouri, which sets the guidelines for implementing and
+      operating vocational education programs (applications, terminating programs, reimbursement, teacher certification, facilities,
+      evaluation, advisory committees).
+    stub: true
+    stub_reason: 'The Secretary of State''s file is the whole chapter as one PDF in two printed columns; the shared PDF reader
+      (pdftotext -layout) prints the two columns interleaved line by line (page 3: the end of 5 CSR 20-200.160 and the start of
+      20-200.170 are mixed with the right column''s text), so the rule''s text would not be its own text. A slice cannot separate
+      the columns, and a state module may not hold a private reader (owner rule, wave 5). Fetched 2026-12-04 as part of the chapter
+      file.'
+  - id: mo-5-csr-20-200-180
+    url: https://www.sos.mo.gov/cmsimages/adrules/csr/current/5csr/5c20-200.pdf
+    format: pdf
+    citation: 5 CSR 20-200.180
+    title: Area Career Center Service Regions
+    doc_type: rule
+    jurisdiction: missouri
+    issuing_body: Missouri State Board of Education and Department of Elementary and Secondary Education; published in the Code
+      of State Regulations by the Secretary of State
+    tags:
+      - governance
+      - funding
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Assigns sending school districts to area career centers (service regions) and sets the procedure for altering
+      an assignment.
+    stub: true
+    stub_reason: 'The Secretary of State''s file is the whole chapter as one PDF in two printed columns; the shared PDF reader
+      (pdftotext -layout) prints the two columns interleaved line by line (page 3: the end of 5 CSR 20-200.160 and the start of
+      20-200.170 are mixed with the right column''s text), so the rule''s text would not be its own text. A slice cannot separate
+      the columns, and a state module may not hold a private reader (owner rule, wave 5). Fetched 2026-12-04 as part of the chapter
+      file.'
+  - id: mo-5-csr-20-200-190
+    url: https://www.sos.mo.gov/cmsimages/adrules/csr/current/5csr/5c20-200.pdf
+    format: pdf
+    citation: 5 CSR 20-200.190
+    title: Vocational-Technical Education Enhancement Grant Award Program
+    doc_type: rule
+    jurisdiction: missouri
+    issuing_body: Missouri State Board of Education and Department of Elementary and Secondary Education; published in the Code
+      of State Regulations by the Secretary of State
+    tags:
+      - funding
+      - program-approval
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: 'Sets the minimum requirements for the Vocational-Technical Education Enhancement Grant Award Program under section
+      178.585: eligibility, advisory committee, matching funds, proposals, demand occupations.'
+    stub: true
+    stub_reason: 'The Secretary of State''s file is the whole chapter as one PDF in two printed columns; the shared PDF reader
+      (pdftotext -layout) prints the two columns interleaved line by line (page 3: the end of 5 CSR 20-200.160 and the start of
+      20-200.170 are mixed with the right column''s text), so the rule''s text would not be its own text. A slice cannot separate
+      the columns, and a state module may not hold a private reader (owner rule, wave 5). Fetched 2026-12-04 as part of the chapter
+      file.'
+  - id: mo-5-csr-20-200-280
+    url: https://www.sos.mo.gov/cmsimages/adrules/csr/current/5csr/5c20-200.pdf
+    format: pdf
+    citation: 5 CSR 20-200.280
+    title: Private School Agriculture Programs
+    doc_type: rule
+    jurisdiction: missouri
+    issuing_body: Missouri State Board of Education and Department of Elementary and Secondary Education; published in the Code
+      of State Regulations by the Secretary of State
+    tags:
+      - program-approval
+      - level-secondary
+    why_relevant: Sets how a private school may adopt the State Board of Education's agricultural education standards under section
+      178.530.2.
+    stub: true
+    stub_reason: 'The Secretary of State''s file is the whole chapter as one PDF in two printed columns; the shared PDF reader
+      (pdftotext -layout) prints the two columns interleaved line by line (page 3: the end of 5 CSR 20-200.160 and the start of
+      20-200.170 are mixed with the right column''s text), so the rule''s text would not be its own text. A slice cannot separate
+      the columns, and a state module may not hold a private reader (owner rule, wave 5). Fetched 2026-12-04 as part of the chapter
+      file.'
+  - id: mo-5-csr-20-400-660
+    url: https://www.sos.mo.gov/CMSImages/AdRules/csr/current/5csr/5c20-400.pdf
+    format: pdf
+    citation: 5 CSR 20-400.660
+    title: Certification Requirements for Career Education (Secondary) 7-12 Certificates
+    doc_type: rule
+    jurisdiction: missouri
+    issuing_body: Missouri State Board of Education and Department of Elementary and Secondary Education; published in the Code
+      of State Regulations by the Secretary of State
+    tags:
+      - educators
+      - level-secondary
+    why_relevant: Sets the certification requirements for the career education certificate named in the title; the table of contents
+      of the chapter file lists it as 5 CSR 20-400.660.
+    stub: true
+    stub_reason: The Secretary of State's file is the whole of Chapter 400 (Office of Educator Quality) as one PDF, set in two
+      printed columns; the shared PDF reader (pdftotext -layout) prints the two columns interleaved line by line (the page that
+      opens this rule prints the end of 5 CSR 20-400.650 in the left column beside this rule's heading in the right column), so
+      the rule's text would not be its own text. A slice cannot separate the columns, and a state module may not hold a private
+      reader (owner rule, wave 5). Chapter 400 is also mostly out of scope (general educator certification), so the whole file
+      is not held. Fetched 2026-12-04.
+  - id: mo-5-csr-20-400-670
+    url: https://www.sos.mo.gov/CMSImages/AdRules/csr/current/5csr/5c20-400.pdf
+    format: pdf
+    citation: 5 CSR 20-400.670
+    title: Certification Requirements for Career Education (Adult) Certificate
+    doc_type: rule
+    jurisdiction: missouri
+    issuing_body: Missouri State Board of Education and Department of Elementary and Secondary Education; published in the Code
+      of State Regulations by the Secretary of State
+    tags:
+      - educators
+      - level-adult
+    why_relevant: Sets the certification requirements for the career education certificate named in the title; the table of contents
+      of the chapter file lists it as 5 CSR 20-400.670.
+    stub: true
+    stub_reason: The Secretary of State's file is the whole of Chapter 400 (Office of Educator Quality) as one PDF, set in two
+      printed columns; the shared PDF reader (pdftotext -layout) prints the two columns interleaved line by line (the page that
+      opens this rule prints the end of 5 CSR 20-400.650 in the left column beside this rule's heading in the right column), so
+      the rule's text would not be its own text. A slice cannot separate the columns, and a state module may not hold a private
+      reader (owner rule, wave 5). Chapter 400 is also mostly out of scope (general educator certification), so the whole file
+      is not held. Fetched 2026-12-04.
+  - id: mo-5-csr-20-400-680
+    url: https://www.sos.mo.gov/CMSImages/AdRules/csr/current/5csr/5c20-400.pdf
+    format: pdf
+    citation: 5 CSR 20-400.680
+    title: Certification Requirements for Career Education (Secondary/Adult) Certificates
+    doc_type: rule
+    jurisdiction: missouri
+    issuing_body: Missouri State Board of Education and Department of Elementary and Secondary Education; published in the Code
+      of State Regulations by the Secretary of State
+    tags:
+      - educators
+      - level-secondary
+      - level-adult
+    why_relevant: Sets the certification requirements for the career education certificate named in the title; the table of contents
+      of the chapter file lists it as 5 CSR 20-400.680.
+    stub: true
+    stub_reason: The Secretary of State's file is the whole of Chapter 400 (Office of Educator Quality) as one PDF, set in two
+      printed columns; the shared PDF reader (pdftotext -layout) prints the two columns interleaved line by line (the page that
+      opens this rule prints the end of 5 CSR 20-400.650 in the left column beside this rule's heading in the right column), so
+      the rule's text would not be its own text. A slice cannot separate the columns, and a state module may not hold a private
+      reader (owner rule, wave 5). Chapter 400 is also mostly out of scope (general educator certification), so the whole file
+      is not held. Fetched 2026-12-04.
+  - id: mo-5-csr-20-400-690
+    url: https://www.sos.mo.gov/CMSImages/AdRules/csr/current/5csr/5c20-400.pdf
+    format: pdf
+    citation: 5 CSR 20-400.690
+    title: Certification Requirements for Career Continuous Career Education Certificate
+    doc_type: rule
+    jurisdiction: missouri
+    issuing_body: Missouri State Board of Education and Department of Elementary and Secondary Education; published in the Code
+      of State Regulations by the Secretary of State
+    tags:
+      - educators
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: Sets the certification requirements for the career education certificate named in the title; the table of contents
+      of the chapter file lists it as 5 CSR 20-400.690.
+    stub: true
+    stub_reason: The Secretary of State's file is the whole of Chapter 400 (Office of Educator Quality) as one PDF, set in two
+      printed columns; the shared PDF reader (pdftotext -layout) prints the two columns interleaved line by line (the page that
+      opens this rule prints the end of 5 CSR 20-400.650 in the left column beside this rule's heading in the right column), so
+      the rule's text would not be its own text. A slice cannot separate the columns, and a state module may not hold a private
+      reader (owner rule, wave 5). Chapter 400 is also mostly out of scope (general educator certification), so the whole file
+      is not held. Fetched 2026-12-04.
+  - id: mo-eo-25-16
+    url: https://www.sos.mo.gov/library/reference/orders/2025/eo16
+    format: html
+    citation: Executive Order 25-16 (Governor Mike Kehoe, January 28, 2025)
+    title: EXECUTIVE ORDER 25-16
+    doc_type: executive_order
+    jurisdiction: missouri
+    issuing_body: Governor of Missouri; published by the Secretary of State
+    tags:
+      - governance
+      - accountability
+      - career-advising
+      - work-based-learning
+      - credentials
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+      - level-middle-grades
+    why_relevant: Charges DESE, with the Department of Higher Education and Workforce Development as principal partner, with improving
+      career and technical education delivery systems as the Governor's Workforce of the Future Challenge; in effect until December
+      31, 2028 unless dissolved. The Secretary of State's page and the DESE page 'Workforce of the Future Challenge (EO 25-16)'
+      print it.
+    stub: true
+    stub_reason: The Secretary of State's page numbers the order's sections with CSS list styles (an <ol> styled upper-roman, nested
+      <ol> styled lower-alpha and decimal) and the shared html_reader prints every <ol> as 1., 2., 3., so the committed text would
+      renumber the order's I-IV and a-i. The scan PDF the page links (25-16.pdf, fetched 2026-12-04) has an OCR text layer with
+      errors ('arid' for 'and', 'modem' for 'modern', 'm.' for 'III.', 'WI1NESS'), so it is not a faithful text either. Fetched
+      2026-12-04.
+  - id: mo-form-cte-program-application
+    url: https://dese.mo.gov/media/pdf/cte-program-application
+    format: pdf
+    citation: Application For Approval of Career and Technical Education Programs Secondary/Adult Only (Revised 2025)
+    title: Application For Approval of Career and Technical Education Programs Secondary/Adult Only (Revised 2025)
+    doc_type: procedure
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education, Office of College and Career Readiness
+    tags:
+      - program-approval
+      - level-secondary
+      - level-adult
+    why_relevant: The application a district files to have a secondary or adult CTE program approved. Listed under 'Forms & Applications'
+      on DESE's Career and Technical Education page.
+    stub: true
+    stub_reason: 'A form or blank application: forms and blank templates are kept as stubs (docs/spec.md, Scope, Out). The page
+      DESE prints for it was not read into a document.'
+  - id: mo-form-cte-new-program-expansion
+    url: https://dese.mo.gov/media/pdf/cte-new-program-or-career-pathway-expansion-form
+    format: pdf
+    citation: Career & Technical Education New/Expansion Program Form
+    title: Career & Technical Education New/Expansion Program Form
+    doc_type: procedure
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education, Office of College and Career Readiness
+    tags:
+      - program-approval
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    why_relevant: The form for a new or expanded CTE program or career pathway. Listed under 'Forms & Applications' on DESE's Career
+      and Technical Education page.
+    stub: true
+    stub_reason: 'A form or blank application: forms and blank templates are kept as stubs (docs/spec.md, Scope, Out). The page
+      DESE prints for it was not read into a document.'
+  - id: mo-form-postsecondary-program-approval
+    url: https://dese.mo.gov/media/pdf/mo5002686
+    format: pdf
+    citation: Postsecondary Career Education Program Approval Request
+    title: Postsecondary Career Education Program Approval Request
+    doc_type: procedure
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education, Office of College and Career Readiness
+    tags:
+      - program-approval
+      - level-postsecondary
+    why_relevant: The form a postsecondary institution files to request approval of a career education program. Listed under 'Forms
+      & Applications' on DESE's Career and Technical Education page.
+    stub: true
+    stub_reason: 'A form or blank application: forms and blank templates are kept as stubs (docs/spec.md, Scope, Out). The page
+      DESE prints for it was not read into a document.'
+  - id: watch-mo-dese-perkins-act
+    url: https://dese.mo.gov/college-career-readiness/career-education/perkins-act
+    format: html
+    citation: Perkins Act
+    title: DESE Perkins Act page
+    doc_type: perkins_plan
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education
+    tags:
+      - governance
+    recheck: quarterly
+    why_relevant: 'DESE''s Perkins Act page: links to the Perkins V plan, the State Determined Performance Level files and the
+      local application documents. The drift run watches it.'
+    watch_only: true
+  - id: watch-mo-dese-perkins-state-plan
+    url: https://dese.mo.gov/college-career-readiness/career-education/perkins-act/state-plan
+    format: html
+    citation: State Plan
+    title: DESE Perkins State Plan page
+    doc_type: perkins_plan
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education
+    tags:
+      - governance
+    recheck: quarterly
+    why_relevant: DESE's State Plan page (it still describes the Perkins IV plan effective July 1, 2018). The drift run watches
+      it for a new plan.
+    watch_only: true
+  - id: watch-mo-dese-career-education
+    url: https://dese.mo.gov/college-career-readiness/career-education
+    format: html
+    citation: Career and Technical Education
+    title: DESE Career and Technical Education page
+    doc_type: procedure
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education
+    tags:
+      - governance
+    recheck: quarterly
+    why_relevant: The index of Missouri CTE resources, forms and applications, CTE certificate pages and the IRC and TSA guidance
+      documents.
+    watch_only: true
+  - id: watch-mo-dese-ccqi
+    url: https://dese.mo.gov/college-career-readiness/career-education/common-criteria-and-quality-indicators-ccqi
+    format: html
+    citation: CCQI
+    title: DESE CCQI page
+    doc_type: procedure
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education
+    tags:
+      - governance
+    recheck: quarterly
+    why_relevant: Links the secondary and postsecondary Common Criteria and Quality Indicators documents and their FAQ.
+    watch_only: true
+  - id: watch-mo-dese-program-management
+    url: https://dese.mo.gov/college-career-readiness/career-education/program-management-accountability-finance
+    format: html
+    citation: Program Management, Accountability, & Finance
+    title: DESE Program Management, Accountability, & Finance page
+    doc_type: procedure
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education
+    tags:
+      - governance
+    recheck: quarterly
+    why_relevant: Links the Common Program Standards, the enhancement grant planning guides, the program directory and the CTE
+      finance and forms pages.
+    watch_only: true
+  - id: watch-mo-dese-admin-rules
+    url: https://dese.mo.gov/governmental-affairs/dese-administrative-rules
+    format: html
+    citation: DESE Administrative Rules
+    title: DESE Administrative Rules page
+    doc_type: rule
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education
+    tags:
+      - governance
+    recheck: quarterly
+    why_relevant: 'DESE''s rules page: Code of State Regulations, the Missouri Register and incorporated-by-reference materials.'
+    watch_only: true
+  - id: watch-mo-dese-incorporated-reference
+    url: https://dese.mo.gov/governmental-affairs/dese-administrative-rules/incorporated-reference-materials
+    format: html
+    citation: Incorporated By Reference Materials
+    title: DESE Incorporated By Reference Materials page
+    doc_type: rule
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education
+    tags:
+      - governance
+    recheck: quarterly
+    why_relevant: Lists the material the State Board of Education incorporates into its rules, among them the Missouri State Plan
+      for Career Education for 5 CSR 20-200.160.
+    watch_only: true
+  - id: watch-mo-sos-5-csr
+    url: https://www.sos.mo.gov/adrules/csr/current/5csr/5csr
+    format: html
+    citation: Title 5 CSR index
+    title: Code of State Regulations, Title 5, Department of Elementary and Secondary Education
+    doc_type: rule
+    jurisdiction: missouri
+    issuing_body: Missouri Secretary of State
+    tags:
+      - governance
+    recheck: quarterly
+    why_relevant: The Secretary of State's index of Title 5 by division and chapter (Chapters 20-200 Office of College and Career
+      Readiness and 20-400 Office of Educator Quality hold the CTE rules).
+    watch_only: true
+  - id: watch-mo-dese-executive-orders
+    url: https://dese.mo.gov/governor-kehoe-executive-orders
+    format: html
+    citation: Executive Orders
+    title: DESE Governor Kehoe Executive Orders page
+    doc_type: executive_order
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education
+    tags:
+      - governance
+    recheck: quarterly
+    why_relevant: DESE's list of the Governor's executive orders that affect it.
+    watch_only: true
+  - id: watch-mo-sos-executive-orders
+    url: https://www.sos.mo.gov/library/reference/orders/default
+    format: html
+    citation: Governor's Executive Orders
+    title: Secretary of State Governor's Executive Orders index
+    doc_type: executive_order
+    jurisdiction: missouri
+    issuing_body: Missouri Secretary of State
+    tags:
+      - governance
+    recheck: quarterly
+    why_relevant: The Secretary of State's index of the Governor's executive orders by year.
+    watch_only: true
+  - id: watch-mo-dese-public-school-laws
+    url: https://dese.mo.gov/governmental-affairs/public-school-laws-missouri
+    format: html
+    citation: Public School Laws of Missouri
+    title: DESE Public School Laws of Missouri page
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Missouri Department of Elementary and Secondary Education
+    tags:
+      - governance
+    recheck: quarterly
+    why_relevant: DESE's list of the Revised Statutes of Missouri chapters that hold the public school laws.
+    watch_only: true
+  - id: watch-mo-revisor-ch161
+    url: https://revisor.mo.gov/main/OneChapter.aspx?chapter=161
+    format: html
+    citation: RSMo chapter 161
+    title: Revisor of Missouri, Chapter 161 State Department of Elementary and Secondary Education
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Revisor of Missouri
+    tags:
+      - governance
+    recheck: quarterly
+    why_relevant: The Revisor's section list of chapter 161, which holds CTE sections held here. The drift run watches it for a
+      new or repealed section.
+    watch_only: true
+  - id: watch-mo-revisor-ch162
+    url: https://revisor.mo.gov/main/OneChapter.aspx?chapter=162
+    format: html
+    citation: RSMo chapter 162
+    title: Revisor of Missouri, Chapter 162 School Districts
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Revisor of Missouri
+    tags:
+      - governance
+    recheck: quarterly
+    why_relevant: The Revisor's section list of chapter 162, which holds CTE sections held here. The drift run watches it for a
+      new or repealed section.
+    watch_only: true
+  - id: watch-mo-revisor-ch167
+    url: https://revisor.mo.gov/main/OneChapter.aspx?chapter=167
+    format: html
+    citation: RSMo chapter 167
+    title: Revisor of Missouri, Chapter 167 Pupils and Special Services
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Revisor of Missouri
+    tags:
+      - governance
+    recheck: quarterly
+    why_relevant: The Revisor's section list of chapter 167, which holds CTE sections held here. The drift run watches it for a
+      new or repealed section.
+    watch_only: true
+  - id: watch-mo-revisor-ch170
+    url: https://revisor.mo.gov/main/OneChapter.aspx?chapter=170
+    format: html
+    citation: RSMo chapter 170
+    title: Revisor of Missouri, Chapter 170 Instruction--Materials and Subjects
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Revisor of Missouri
+    tags:
+      - governance
+    recheck: quarterly
+    why_relevant: The Revisor's section list of chapter 170, which holds CTE sections held here. The drift run watches it for a
+      new or repealed section.
+    watch_only: true
+  - id: watch-mo-revisor-ch178
+    url: https://revisor.mo.gov/main/OneChapter.aspx?chapter=178
+    format: html
+    citation: RSMo chapter 178
+    title: Revisor of Missouri, Chapter 178 Special Schools and Instruction and Special Districts
+    doc_type: statute
+    jurisdiction: missouri
+    issuing_body: Revisor of Missouri
+    tags:
+      - governance
+    recheck: quarterly
+    why_relevant: The Revisor's section list of chapter 178, which holds CTE sections held here. The drift run watches it for a
+      new or repealed section.
+    watch_only: true
+left_out:
+  - text: 'Missouri statutes: RSMo 167.266 (academic and career counseling program) and 167.902 (critical need occupations data
+      and information): they use no CTE term and are career-advising provisions outside CTE authority, so they are out under the
+      inclusion test (docs/spec.md, Scope).'
+  - text: 'RSMo 178.300 to 178.360 (part-time schools for employed children): the sections name no CTE term (the schools are for
+      children under sixteen with employment certificates) and are child-labor continuation schools, so they are out by the inclusion
+      test. 178.300 and 178.310 were read; the other sections of the group were read by their titles only.'
+  - text: 'RSMo 178.631 to 178.635 and 178.637 to 178.640 (State Technical College of Missouri: establishment, board of regents,
+      terms, expenses, organization and powers, student loan eligibility, oversight, employee retirement): institution governance
+      and employment sections whose CTE content is the mission held as mo-rsmo-178-636; the owner decides whether the system-mission
+      rule should bring the rest in (178.631 was read; the others are held by their titles).'
+  - text: 'RSMo 178.370 to 178.400, 178.770 to 178.891 (community college courses and districts, including the core curriculum
+      transfer act 178.785 to 178.789): community college organization and credit transfer are not CTE (owned by the corpus for
+      credit transfer and academic program approval).'
+  - text: 'RSMo 178.160 to 178.180, 178.280, 178.290, 178.295 to 178.298, 178.590 to 178.630 (vocational rehabilitation), 178.651
+      to 178.658 (independent living centers), 178.691 to 178.699, 178.900 to 178.960 (sheltered workshops), 178.1100 (innovation
+      education campus): not CTE under Perkins V section 3(5); read by their titles on the chapter''s index page only.'
+  - text: 'RSMo chapter 163 (State Aid), chapters 168 and 173 (educator and higher education law), and the sections of chapters
+      160, 161, 162, 167, 170 and 171 not seeded: the Revisor''s chapter indexes for 160, 161, 162, 163, 167, 168, 170, 171 and
+      177 were read by section title for CTE terms; a CTE provision inside a section whose title names none (for example career
+      and technical education inside 163.191 community college state aid or 168.021 teacher licensure) was not looked for in the
+      section texts. Chapter 173 is not linked on the DESE public school laws page and was not requested.'
+  - text: '5 CSR 60-420 Vocational Home Economics: the Secretary of State''s file prints the one rule as rescinded September 30,
+      1991, so there is nothing in force.'
+  - text: '5 CSR 20-200 other rules (200.200 flag etiquette, 200.210 to 200.220, 200.260 to 200.265, 200.275, 200.290 to 200.310
+      and others): not CTE. The chapter file prints 5 CSR 20-200.110, 200.120 (Allowable Activities and Participating Student
+      Eligibility), 200.130 (Administration, Eligible Contributors, and Tax Credits), 200.140 (Standards for Submission and Review
+      of Proposals), 200.150 and 200.270 as rescinded January 30, 2017, so there is nothing in force there.'
+  - text: 'The Handbook for Vocational Education in Missouri: 5 CSR 20-200.170 states that the rule is contained in it and the
+      chapter file says the incorporated material is on file with the agency. It is not listed on DESE''s page of incorporated-by-reference
+      materials and no address for it was printed on any page read, so it was not requested. It is not public as far as the pages
+      read show; the owner decides whether to ask DESE or the Secretary of State for it.'
+  - text: '5 CSR 20-100 (Office of Quality Schools: the Missouri School Improvement Program standards), 5 CSR 20-400.500 and 20-400.610
+      and 20-400.630 (administrator certificates that include career and technical education administrator requirements) and 5
+      CSR 20-500 (adult learning, vocational rehabilitation): general accreditation, general educator certification or adult education
+      and rehabilitation. Their CTE-specific passages (for example 5 CSR 20-100 standard TL3, High-Quality Career Education) were
+      seen in the chapter files and are not cut as slices here because a PDF slice needs a reader this state may not write; the
+      owner decides.'
+  - text: 'Title 6 CSR (Department of Higher Education and Workforce Development): the Secretary of State''s index lists no CTE
+      chapter (Division 10 chapters are student aid, residency, new programs, proprietary schools and similar).'
+  - text: 'Executive Orders 85-3 and 85-5 (1985, the State Advisory Council for Vocational Education, which RSMo 161.193 still
+      names): fetched 2026-12-04 from the Secretary of State''s 1985 page. They were created to meet Public Law 98-524, a federal
+      requirement Perkins V does not carry, and whether they remain in force is UNVERIFIED: the Secretary of State''s pages print
+      no repeal. Not seeded; the owner decides.'
+  - text: 'Other executive orders on DESE''s list (26-01 A-F grade card framework, 25-14 school funding, 25-15 child care licensing):
+      not CTE.'
+  - text: 'DESE''s Common Standards for Career Education Programs (CommonStandardsCareerEducationPrograms_AOD.pdf) and the Postsecondary
+      Common Criteria and Quality Indicators (CTE-CCQI PostSecQualityIndicators): both state that they are ''designed to provide
+      guidance and direction'' and print no assurance or binding requirement, so no instrument was found that makes them binding.
+      The first also has a doubled text layer. The Secondary CCQI is held because its Appendix C says the program assurances must
+      be followed. The owner decides on the postsecondary tool.'
+  - text: 'DESE''s CTE Certificate pages (Certificate Criteria, FAQ, Work-Based Learning Experiences Definitions, Certificate Award
+      Document): administrative statements of the minimum requirements RSMo 170.029 directs the State Board to set; the criteria
+      were read and no instrument making the PDF binding was found. Held out for the owner.'
+  - text: 'DESE''s CTE grant and finance guidance (FY25 to FY28 Limited Access Grant Guidance Documents, Limited Access Grant Application,
+      FY27 and FY28 Enhancement Grant Administrative Planning Guides, ARPA MACCO Grant guidance and awards, PLTW 50/50 grant guidelines,
+      2023-2024 Technology and Engineering Grant, TCTW grant packets, CTE Mentoring Program letter and manual, Guide for Computing
+      Fees for Secondary Students, Construction Project Survey and Forms 1-3, FV-2 and FV-4 and 50/50 forms): grant-year guidance
+      and forms. The enhancement grant is governed by 5 CSR 20-200.190 (a stub here); no instrument making the yearly guides binding
+      was found, and the forms are stubs by type.'
+  - text: 'DESE''s Perkins V local application, Comprehensive Local Needs Assessment guidance, Local Application Guidance Document,
+      workshop presentation, FAQ, accountability reporting help documents (secondary, postsecondary, adult, and the Perkins IV
+      nontraditional identification help), and Perkins IV pages (Guiding Assumptions, state-adjusted levels for 2018-2019): the
+      local application is a form, the others are help and guidance; none was found made binding. The 2021 SDPL revision public
+      comment file (/media/pdf/cte-perkins-v-sdpl-revision-2021) is linked from the Perkins Act page but returned 404 on 2026-12-04;
+      a 404 is not a withdrawal, and the current and proposed SDPL files supersede it in the page''s own list.'
+  - text: 'DESE''s programs of study (about 80 one-program PDFs under Perkins Act, Programs of Study, with sector profiles, the
+      Career Cluster Poster, Top Missouri Jobs 2025, ICAP template) and Career and Technical Education Support Materials (about
+      150 PDF, DOC and Excel competency and framework files by program): curricular frameworks and guidance; no instrument making
+      them binding was found. The Approved Course List, DESE-Approved IRC, Stackable Credential and TSA List and the Program Directory
+      are behind DESE''s application sign-in or are data lists not fetched. The owner decides whether the 2025-26 and 2026-27 program
+      directories are designation lists made binding.'
+  - text: 'DESE''s CTE Advisory Council page (members, meeting agendas, minutes and materials 2018 to 2026), CTE Strategic Plan
+      2024 and July 2026 plan, the 2025 CTE Perceptions Survey, CTE Fact Sheet, Data Calendar, Admissions Best Practices, enrollment
+      and placement reports, Core Data and MOSIS Reference Manual, the Workforce of the Future Challenge work group files and reports
+      (EO 25-16 annual reports are self-reported agency narratives): reports, minutes and plans, not instruments (docs/spec.md,
+      Scope, Out).'
+  - text: 'Missouri State Board of Education CTE policy: DESE''s career education pages link no board policy on CTE, and the State
+      Board Bylaws are not CTE; no state or system board CTE policy was found in the pages read (the Board''s own agendas, minutes
+      and policy pages were not requested).'
+  - text: 'Registered Youth Apprenticeships (Missouri Career Pathways page): apprenticeship registration is in no corpus (docs/spec.md,
+      Scope, Out).'
+  - text: 'The official pages'' links to federal materials (the Perkins IV statute and ED questions and answers, ed.gov Perkins
+      V page) and to student organization sites: federal requirements are in the federal-reference corpus and the student organizations
+      are not state instruments.'
