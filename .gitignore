@@ -23,6 +23,9 @@ site/
 *.env
 .env
 *.pem
+# The one exception: TLS chain supplements are public CA intermediates, one file per host
+# (corpus-toolkit ADR-0012). The toolkit refuses any file there that holds a private key.
+!_meta/tls-chain/*.pem
 *.key
 credentials.json
 
