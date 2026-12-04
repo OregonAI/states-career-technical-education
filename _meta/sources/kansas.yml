@@ -1,0 +1,2913 @@
+# Kansas seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Kansas files Perkins alone (Perkins-only plan: its 2024-2027 and 2026-2027 WIOA combined plans on the DOL portal list only Trade Adjustment
+# Assistance, Jobs for Veterans State Grants and Senior Community Service Employment as partner programs), so its plan is cut from the Board of
+# Regents' own PDF, not from the DOL portal. The plan of record is the PDF the Perkins grants page labels 'Perkins V Approved State Plan'
+# (KS_2020_State_Plan.pdf, 54 pages); the older 56-page file on the Perkins V page is in left_out.
+# Slices (slice: section_start, section_end_before) are strings printed in `pdftotext -layout` output of the file at `url`: the state's
+# to_text hook cuts at the first occurrence of section_start and stops before the first section_end_before after it (a marker keeps its
+# printed spacing). A plan slice also has the federal Plan Guide's prompts removed (the PDF sets them in bold italic). Policy Manual slices are
+# cut at the manual's printed section headings, with page headers and footers inside the cut kept as extracted.
+# Statutes are one section a page of the Revisor of Statutes' site (www.ksrevisor.gov): a section is one entry. K.A.R. rules are the Board
+# of Regents' pages (one rule a page, ?start=N). Program Alignment pages are the Board's article pages.
+# No scope term was added to _meta/domain.yml: every held entry prints a term already in cte_terms (K.A.R. 88-26-6 and Policy Manual
+# III.A.10 print none and are in left_out).
+# Blocked or unreadable: the Perkins V Handbook (garbled text layer), the Governor's letter (scan), spreadsheets and forms are stubs; no host
+# answered with a 403, 429, challenge or login wall. See the report in the PR.
+sources:
+- id: ks-perkins-plan-title
+  sha256: "b8f8629f6f29df5d32428b694984f4b6a28e3e9141b7f22e1887bf9fe7c8dd60"
+  url: https://kansasregents.gov/resources/KS_2020_State_Plan.pdf
+  format: pdf
+  citation: Kansas Perkins V State Plan, FY 2020-23, title page
+  title: 'Kansas State Plan for Career Technical Education (2020-2023): title page'
+  identity_text: KANSAS STATE PLAN
+  doc_type: perkins_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE);
+    filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: "U. S. Department of Education\n"
+    section_end_before: "I. NARRATIVE DESCRIPTIONS\n"
+  why_relevant: 'The title page of the approved state plan: it names the U.S. Department of Education, Office of Career, Technical,
+    and Adult Education, and the plan as ''KANSAS STATE PLAN for CAREER TECHNICAL EDUCATION (2020-2023)'' under Perkins V. Cut
+    from the 54-page PDF the Board of Regents'' Perkins grants page links as ''Perkins V Approved State Plan'' (PDF created February
+    2020, last modified June 3, 2020; title page ''KANSAS STATE PLAN for CAREER TECHNICAL EDUCATION (2020-2023)''), fetched through
+    the Fetcher on 2026-12-04.'
+- id: ks-perkins-plan-a
+  sha256: "b8f8629f6f29df5d32428b694984f4b6a28e3e9141b7f22e1887bf9fe7c8dd60"
+  url: https://kansasregents.gov/resources/KS_2020_State_Plan.pdf
+  format: pdf
+  citation: Kansas Perkins V State Plan, FY 2020-23, I.A Plan Development and Consultation
+  title: A. Plan Development and Consultation
+  identity_text: null
+  doc_type: perkins_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE);
+    filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: "I. NARRATIVE DESCRIPTIONS\n"
+    section_end_before: "B.       Program Administration and Implementation\n"
+  why_relevant: 'Block I.A of the plan, the stakeholder consultation, State Plan Management Team, public hearings and comments.
+    Kansas files Perkins alone (Perkins-only plan: the 2024-2027 and 2026-2027 WIOA combined plans on the DOL portal list only
+    Trade Adjustment Assistance, Jobs for Veterans State Grants and Senior Community Service Employment as partner programs), so
+    the source of record is the eligible agency''s own file (spec, Perkins plans 1, 4). Cut from the 54-page PDF the Board of Regents''
+    Perkins grants page links as ''Perkins V Approved State Plan'' (PDF created February 2020, last modified June 3, 2020; title
+    page ''KANSAS STATE PLAN for CAREER TECHNICAL EDUCATION (2020-2023)''), fetched through the Fetcher on 2026-12-04. The federal
+    Plan Guide''s prompts, which the PDF sets in bold italic, are left out by the ingester''s hook.'
+- id: ks-perkins-plan-b
+  sha256: "b8f8629f6f29df5d32428b694984f4b6a28e3e9141b7f22e1887bf9fe7c8dd60"
+  url: https://kansasregents.gov/resources/KS_2020_State_Plan.pdf
+  format: pdf
+  citation: Kansas Perkins V State Plan, FY 2020-23, I.B Program Administration and Implementation
+  title: B. Program Administration and Implementation
+  identity_text: null
+  doc_type: perkins_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE);
+    filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - funding
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - accountability
+  - educators
+  - special-populations
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: "B.       Program Administration and Implementation\n"
+    section_end_before: "C. Fiscal Responsibility\n"
+  why_relevant: 'Block I.B of the plan: the state''s vision, how CTE programs and programs of study are implemented and approved,
+    special populations, and teachers and faculty. Cut from the 54-page PDF the Board of Regents'' Perkins grants page links as
+    ''Perkins V Approved State Plan'' (PDF created February 2020, last modified June 3, 2020; title page ''KANSAS STATE PLAN for
+    CAREER TECHNICAL EDUCATION (2020-2023)''), fetched through the Fetcher on 2026-12-04.'
+- id: ks-perkins-plan-c
+  sha256: "b8f8629f6f29df5d32428b694984f4b6a28e3e9141b7f22e1887bf9fe7c8dd60"
+  url: https://kansasregents.gov/resources/KS_2020_State_Plan.pdf
+  format: pdf
+  citation: Kansas Perkins V State Plan, FY 2020-23, I.C Fiscal Responsibility
+  title: C. Fiscal Responsibility
+  identity_text: null
+  doc_type: perkins_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE);
+    filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: "C. Fiscal Responsibility\n"
+    section_end_before: "D. Accountability for Results\n"
+  why_relevant: 'Block I.C of the plan: how eligible recipients are approved for funds, the 50/50 secondary and postsecondary distribution,
+    allocations, waivers and fiscal effort. Cut from the 54-page PDF the Board of Regents'' Perkins grants page links as ''Perkins
+    V Approved State Plan'' (PDF created February 2020, last modified June 3, 2020; title page ''KANSAS STATE PLAN for CAREER TECHNICAL
+    EDUCATION (2020-2023)''), fetched through the Fetcher on 2026-12-04.'
+- id: ks-perkins-plan-d
+  sha256: "b8f8629f6f29df5d32428b694984f4b6a28e3e9141b7f22e1887bf9fe7c8dd60"
+  url: https://kansasregents.gov/resources/KS_2020_State_Plan.pdf
+  format: pdf
+  citation: Kansas Perkins V State Plan, FY 2020-23, I.D Accountability for Results
+  title: D. Accountability for Results
+  identity_text: null
+  doc_type: perkins_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE);
+    filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: "D. Accountability for Results\n"
+    section_end_before: "B:     Budget Form\n"
+  why_relevant: 'Block I.D of the plan: the program quality indicators, the procedure for the state determined levels of performance,
+    and how gaps are addressed. Cut from the 54-page PDF the Board of Regents'' Perkins grants page links as ''Perkins V Approved
+    State Plan'' (PDF created February 2020, last modified June 3, 2020; title page ''KANSAS STATE PLAN for CAREER TECHNICAL EDUCATION
+    (2020-2023)''), fetched through the Fetcher on 2026-12-04.'
+- id: ks-perkins-plan-budget
+  sha256: "b8f8629f6f29df5d32428b694984f4b6a28e3e9141b7f22e1887bf9fe7c8dd60"
+  url: https://kansasregents.gov/resources/KS_2020_State_Plan.pdf
+  format: pdf
+  citation: Kansas Perkins V State Plan, FY 2020-23, Budget Form (FY19)
+  title: 'B: Budget Form'
+  identity_text: 'B: Budget Form'
+  doc_type: perkins_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE);
+    filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: "B:     Budget Form\n"
+    section_end_before: "Table 6: Section 113(b) Core Indicators of Performance\n"
+  why_relevant: 'The plan''s budget form (State Name: Kansas; Fiscal Year FY19): the Perkins V allocation of $11,362,299 and its
+    split into state administration, state leadership, individuals in state institutions, local formula distribution and reserve.
+    Cut from the 54-page PDF the Board of Regents'' Perkins grants page links as ''Perkins V Approved State Plan'' (PDF created
+    February 2020, last modified June 3, 2020; title page ''KANSAS STATE PLAN for CAREER TECHNICAL EDUCATION (2020-2023)''), fetched
+    through the Fetcher on 2026-12-04. The Guide''s Table 6 that follows it (three pages) is the federal Guide''s text and is left
+    out (see left_out).'
+- id: ks-perkins-plan-sdlp
+  sha256: "b8f8629f6f29df5d32428b694984f4b6a28e3e9141b7f22e1887bf9fe7c8dd60"
+  url: https://kansasregents.gov/resources/KS_2020_State_Plan.pdf
+  format: pdf
+  citation: Kansas Perkins V State Plan, FY 2020-23, State Determined Levels of Performance (SDLP) Form
+  title: 'B: State Determined Levels of Performance (SDLP) Form'
+  identity_text: 'B: State Determined Levels of Performance (SDLP) Form'
+  doc_type: perkins_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE);
+    filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: "B:    State Determined Levels of Performance (SDLP) Form\n"
+    section_end_before: "                                              55\n"
+  why_relevant: 'The plan''s SDLP form: baseline and FY 2020 to FY 2023 performance levels for each secondary and postsecondary
+    core indicator. Cut from the 54-page PDF the Board of Regents'' Perkins grants page links as ''Perkins V Approved State Plan''
+    (PDF created February 2020, last modified June 3, 2020; title page ''KANSAS STATE PLAN for CAREER TECHNICAL EDUCATION (2020-2023)''),
+    fetched through the Fetcher on 2026-12-04. The cut ends before the page number ''55'' (a page footer).'
+- id: ks-perkins-plan-approval-letter
+  sha256: "419f2cb493b17de0a99942f1d918ec29c82fea8ef7bc17fb5ec67376f935a6eb"
+  url: https://kansasregents.gov/resources/KS_2020_State_Plan_Approval.pdf
+  format: pdf
+  citation: U.S. Secretary of Education, letter approving the Kansas 4-year Perkins V State Plan (FY 2020-23), June 12, 2020
+  title: U.S. Department of Education Approval Letter
+  identity_text: I am pleased to approve the Kansas 4-year State Plan
+  doc_type: perkins_plan
+  jurisdiction: kansas
+  issuing_body: U.S. Department of Education (Secretary of Education), addressed to the President and CEO of the Kansas Board of
+    Regents; posted by the Board of Regents
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: One page, posted under 'Perkins V Approved State Plan' on the Board of Regents' Perkins grants page as 'U.S. Department
+    of Education Approval Letter'. It dates the approval June 12, 2020, covers FY 2020-23, and says Kansas must periodically review
+    and revise the plan during the 4-year period. It is ED's letter, not a Regents instrument; it is held because the page presents
+    it as part of the approved plan. Read through the Fetcher on 2026-12-04.
+- id: ks-perkins-plan-appendices
+  sha256: "cfdb4e3165ae34c65e8d612210b2212c3e2a6f086e40276455c354d78d12721a"
+  url: https://kansasregents.gov/resources/Appendices_to_Kansas_State_Plan_for_Career_Technical_Education_2020-2023.pdf
+  format: pdf
+  citation: Appendices to the Kansas State Plan for Career Technical Education (2020-2023)
+  title: Appendices to the Kansas State Plan for Career Technical Education (2020-2023)
+  identity_text: Kansas State Plan Management Team (State Team)
+  doc_type: perkins_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - accountability
+  - funding
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'The plan''s appendices as one 89-page PDF, linked on the Board of Regents'' Perkins V page as ''Appendices to
+    the Kansas State Plan for Career Technical Education (2020-2023)'': definitions (Appendix A), the stakeholder comments and
+    the state''s responses, and the local application, consortium and grant-form templates the plan commits to require (federal
+    Guide items I.B.4.f and g). Held whole as one published file (spec, Perkins plans 1). The same page''s file of the plan itself
+    is an earlier, 56-page version (see left_out); whether these appendices belong to that version or to the approved one is not
+    stated. Read through the Fetcher on 2026-12-04.'
+- id: ks-governors-letter-of-support
+  url: https://kansasregents.gov/resources/Governors_Letter_of_Support_-_Kansas_State_Plan.pdf
+  format: pdf
+  citation: Governor of Kansas, letter of support for the Kansas State Plan
+  title: Governor Kelly Letter of Support
+  doc_type: perkins_plan
+  jurisdiction: kansas
+  issuing_body: Governor of Kansas; posted by the Kansas Board of Regents
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  stub: true
+  stub_reason: 'The one-page PDF (fetched through the Fetcher on 2026-12-04, 378,994 bytes) has no text layer: pdftotext returns
+    no characters. It is a scan, and this corpus has no OCR, so it is a stub (src/CLAUDE.md).'
+  why_relevant: Posted under 'Perkins V Approved State Plan' on the Perkins grants page as 'Governor Kelly Letter of Support';
+    the plan's consultation block records the Governor's consultation (October 2019).
+- id: ks-kbor-policy-iii-a-5
+  sha256: "fe3adfbb307d2939a72eaee99ce63bfa0199004f3301219221033a510a9aba5e"
+  url: https://kansasregents.gov/resources/PDF/About/Policies_ByLaws_Missions/11232026_Policy_Manual.pdf
+  format: pdf
+  citation: KBOR Policy Manual, Chapter III.A.5
+  title: Approval of programs for community colleges, technical colleges and Washburn Institute of Technology
+  identity_text: APPROVAL OF PROGRAMS FOR COMMUNITY COLLEGES, TECHNICAL COLLEGES AND WASHBURN
+  doc_type: policy
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents
+  tags:
+  - program-approval
+  - governance
+  - level-postsecondary
+  slice:
+    section_start: "5    APPROVAL OF PROGRAMS FOR COMMUNITY COLLEGES, TECHNICAL COLLEGES AND WASHBURN\n"
+    section_end_before: "6    APPROVAL OF CREDIT COURSES FOR COMMUNITY COLLEGES, TECHNICAL COLLEGES, AND\n"
+  why_relevant: 'The Board''s policy for approving new degree and technical certificate programs at community colleges, technical
+    colleges and the Institute of Technology: proposal and objection process, the Technical Education Authority''s review, the
+    criteria for approval and the note that ''Program approval does not indicate eligibility for Perkins funds''. The same section
+    also covers reduced credit baccalaureate degree programs (corpus 3''s subject); it is one section of the manual and is held
+    whole. Cut from the Board''s Policy Manual (186 pages, ''Rev. 11/23/2026''), the PDF that its Board Policy Manual page links,
+    fetched through the Fetcher on 2026-12-04.'
+- id: ks-kbor-policy-iii-b-2
+  sha256: "fe3adfbb307d2939a72eaee99ce63bfa0199004f3301219221033a510a9aba5e"
+  url: https://kansasregents.gov/resources/PDF/About/Policies_ByLaws_Missions/11232026_Policy_Manual.pdf
+  format: pdf
+  citation: KBOR Policy Manual, Chapter III.B.2
+  title: Kansas Technology Innovation and Internship Grants
+  identity_text: KANSAS TECHNOLOGY INNOVATION AND INTERNSHIP GRANTS
+  doc_type: policy
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents
+  tags:
+  - funding
+  - educators
+  - level-postsecondary
+  slice:
+    section_start: "2    KANSAS TECHNOLOGY INNOVATION AND INTERNSHIP GRANTS\n"
+    section_end_before: Kansas Board of Regents                                        177
+  why_relevant: 'The Board''s procedures for the grants K.S.A. 74-32,429 et seq. establishes: start-up support for innovative technical
+    courses and internships for career technical education faculty, with the conditions, allowable expenditures and reporting.
+    Cut from the Board''s Policy Manual (186 pages, ''Rev. 11/23/2026''), the PDF that its Board Policy Manual page links, fetched
+    through the Fetcher on 2026-12-04. The cut is the manual''s last section and ends before the footer of its last page (177).'
+- id: ks-kar-88-26-5
+  sha256: "aa01c031ecc4271c3e60f813bc62ee123c3bba287116d7a37f03e4538d9387e6"
+  url: https://kansasregents.gov/about/rules-regulations/coordinated-institutions-rules-regulations?start=5
+  format: html
+  citation: K.A.R. 88-26-5
+  title: K.A.R. 88-26-5. Graduation or completion requirements
+  doc_type: rule
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: Prints the requirements for the associate in applied science degree, the career technical certificate and the technical
+    certificate at community colleges and technical colleges. The Board of Regents' Coordinated Institutions page serves one rule
+    a page (start=5 of 8); fetched through the Fetcher on 2026-12-04.
+- id: ks-tea-technical-program-criteria
+  sha256: "55aaeecf4b79d7f3fcb1c5c5ded939893b74a572342718b210048ca72e98f779"
+  url: https://kansasregents.gov/resources/PDF/TEA/Technical_Program_State_Statute.pdf
+  format: pdf
+  citation: TEA/KBOR, Technical Program Criteria (applying K.S.A. 71-1802)
+  title: Technical Program Criteria
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - funding
+  - level-postsecondary
+  why_relevant: One page, linked as 'Technical Program Criteria' on the TEA page. K.S.A. 71-1802 makes a program technical when
+    the state board identifies it so for funding purposes; this page says how the TEA and the Board 'further defined each section
+    of the state law' (the education-level test, the labor-market test and the delivery test). It is the criteria the Board applies
+    to identify technical programs. Read through the Fetcher on 2026-12-04.
+- id: ks-tea-tiered-nontiered-review
+  sha256: "a086e7c1f31a21d23a279d83a73a3d03ec0f6fb9334525c8760fc36f6200549d"
+  url: https://kansasregents.gov/resources/T-NT_Decision_Tree.pdf
+  format: pdf
+  citation: TEA/KBOR, Review Process for Tiered/Non-Tiered Course Status (applying K.S.A. 71-1802)
+  title: Review Process for Tiered/Non-Tiered Course Status
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - funding
+  - level-postsecondary
+  why_relevant: 'One-page decision tree, linked as ''Tiered Non-tiered Decision Tree'' on the TEA page, set beside the text of
+    K.S.A. 71-1802: how a postsecondary course is classed tiered technical or non-tiered, which decides state aid. The PDF is a
+    flow chart; its two columns are read as pdftotext lays them out. Read through the Fetcher on 2026-12-04.'
+- id: ks-tea-cip-codes-not-retained-technical
+  sha256: "507ed7fd5fe3f4d0023bf693fd0ce1374a1f15d0b061f877653764f5104626c4"
+  url: https://kansasregents.gov/resources/PDF/TEA/Programs_moving_from_Technical_to_Non-Technical_Status.pdf
+  format: pdf
+  citation: TEA and Board of Regents, CIP codes not retained for technical funding (TEA program reviews of January 2019, May 2019 and January 2020; effective AY21 and AY22)
+  title: CIP Codes not being retained for Technical Funding
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - funding
+  - level-postsecondary
+  why_relevant: 'Two-page list, linked as ''Programs Moving from Technical to Non-Technical Status'' on the TEA page: the CIP codes
+    the Technical Education Authority and the Board approved as not retained for technical funding, in the program reviews of 1/23/2019
+    (Board 2/21/2019, ''Not Meeting Criteria'' and ''Requiring Further Review''), 5/30/2019 (Board 6/20/2019) and 1/22/2020 (Board
+    2/19/2020, ''Low Performing Programs''), effective AY21 or AY22. A designation list the Board made, which decides funding as a
+    technical program (K.S.A. 71-1802). Read through the Fetcher on 2026-12-04.'
+- id: ks-excel-in-cte-qualifying-credentials-2026-27
+  sha256: "b24813ad51be097dc1bcada440f39f2d0b6bb71073dba1c00fb8f2b111c1fa5b"
+  url: https://kansasregents.gov/resources/2026-2027_Excel_in_CTE_SB155_Qualifying_Credentials.pdf
+  format: pdf
+  citation: KBOR, 2026-2027 Excel in CTE (SB155) Qualifying Industry Recognized Credential Incentive List (approved April 2026)
+  title: 2026-2027 Excel in CTE (SB155) Qualifying Industry Recognized Credential Incentive List
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents
+  tags:
+  - credentials
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: Two-page list of the occupations, CIP codes and industry-recognized credentials that qualify for the Excel in CTE
+    incentive payment (K.S.A. 72-3819 and 72-3821), linked as '2026-2027 Qualifying Credentials - approved April 2026' on the Excel
+    in CTE page. A designation list the Board approved and the statute makes binding for the incentive. Read through the Fetcher
+    on 2026-12-04.
+- id: ks-sb123-qualifying-credentials-2026-27
+  sha256: "af62cfb1887a67e58fcac9bcd90d3ecf9a1b2816f032e64f6ea177a6b368dccb"
+  url: https://kansasregents.gov/resources/2026-2027_SB123_Qualifying_Credentials.pdf
+  format: pdf
+  citation: KBOR and KSDE, 2026-2027 SB123 Qualifying Industry Recognized Credential List
+  title: 2026-2027 SB123 Qualifying Industry Recognized Credential List
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents and Kansas State Board of Education
+  tags:
+  - credentials
+  - funding
+  - level-secondary
+  why_relevant: Two-page list of the credentials for which school districts pay assessment fees on a student's request under the
+    CTE credential and transition incentive for employment success act (K.S.A. 72-3825), linked as '2026-2027 Senate Bill 123 Credential
+    List' on the Excel in CTE page. A designation list made binding by the statute. Read through the Fetcher on 2026-12-04.
+- id: ks-excel-in-cte-credential-determination-process
+  sha256: "1809e92dd4a6e5ed4279d0f9d75abbee0bb27f0f9aa97c762cf2ff9cff1ccd89"
+  url: https://kansasregents.gov/resources/Determination_Process_for_Excel_in_CTE_Credential_Incentive_List.docx
+  format: docx
+  citation: KBOR, Determination Process for Excel in CTE (SB155) Qualifying Credential Incentive List
+  title: Determination Process for Excel in CTE (SB155) Qualifying Credential Incentive List for High Demand Occupations
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents
+  tags:
+  - credentials
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'A Word file, linked as ''HANDOUT: Determination process for the high demand credential incentive list'' on the
+    Excel in CTE page: the five criteria (entry-level education, wages of at least 70% of the Kansas average, an occupationally
+    specific credential attainable within six months after graduation, a matching CIP program, and programs open to high school
+    students) by which the credential incentive list is made. Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-handbook
+  sha256: "b58a8a0087c0c4f8d738774090cb39536fd5bde309cf82334d3b42f196444764"
+  url: https://kansasregents.gov/resources/Program_Alignment_Handbook_10.2018.pdf
+  format: pdf
+  citation: KBOR, Program Alignment Handbook
+  title: Program Alignment Handbook
+  identity_text: Program Alignment Handbook
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'Eight-page handbook linked as ''Program Alignment Handbook'' on the Program Alignment page: the TEA''s alignment
+    process (phases, business and industry and faculty committees, common courses, award levels). The FAQ states that program alignment
+    is one of the criteria for Perkins funding eligibility, which is why the alignment documents are procedures the Board makes
+    binding. Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-faq
+  sha256: "759456411ffc901e334fa72ee423f38651b77a1f663806f3b95ccfec2fe07c49"
+  url: https://kansasregents.gov/resources/Program_Alignment_FAQ.pdf
+  format: pdf
+  citation: KBOR, Program Alignment FAQ
+  title: Program Alignment FAQ
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - funding
+  - level-postsecondary
+  why_relevant: Linked as 'Program Alignment FAQ' on the Program Alignment page. It states what a program must keep consistent
+    to be compliant with alignment requirements and that 'program alignment is one of the criteria for Perkins funding eligibility'.
+    Read through the Fetcher on 2026-12-04.
+- id: ks-program-alignment-summary-2024
+  url: https://kansasregents.gov/resources/PDF/Program_Alignment/Program_Alignment_Summary_Fall_2024.pdf
+  format: pdf
+  citation: KBOR, Program Alignment Summary (August 1, 2024)
+  title: Program Alignment Summary
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  stub: true
+  stub_reason: 'The 19-page PDF was fetched through the Fetcher on 2026-12-04 and read. Pages 6 and 12 have no text layer and
+    are pictures that carry content (page 6, the Program Alignment Process Flowchart; page 12, the Construction Technology
+    alignment map with its levels, credit hours and courses; page images viewed), so a document built from the other pages
+    would not be the full text, and this corpus has no OCR. A stub until OCR is wired in.'
+  why_relevant: 'Nineteen-page summary dated August 1, 2024, linked as ''Program Alignment Summary - Fall 2024'' on the Program
+    Alignment page: the objectives, award levels, common courses and the state of each aligned program. Read through the Fetcher
+    on 2026-12-04.'
+- id: ks-program-alignment-associate-degree-nurse
+  sha256: "9e917cb408eb57e20b8b781ee2e8831f8f0b3591a1807883e48f2cd07de1014e"
+  url: https://kansasregents.gov/workforce_development/program-alignment/associate_degree_nurse
+  format: html
+  citation: 'KBOR Program Alignment page: Associate Degree Nurse'
+  title: 'Program Alignment: Associate Degree Nurse'
+  identity_text: Associate Degree Nurse
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Associate Degree Nurse: the aligned CIP code, award levels,
+    required credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is
+    one of the criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see
+    left_out). Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-automation-engineer-technology
+  sha256: "17a828e8b20814d6f60b5ba15b06313d984eba21963b04efec080f21a7cdf9e1"
+  url: https://kansasregents.gov/workforce_development/program-alignment/automation_engineer_technology
+  format: html
+  citation: 'KBOR Program Alignment page: Automation Engineer Technology'
+  title: 'Program Alignment: Automation Engineer Technology'
+  identity_text: Automation Engineer Technology
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Automation Engineer Technology: the aligned CIP code, award
+    levels, required credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment
+    is one of the criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held
+    (see left_out). Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-automotive-collision-repair
+  sha256: "7872c3b8a79bb9b5faf639722ffb394cd2515031d924577557b15638c694b550"
+  url: https://kansasregents.gov/workforce_development/program-alignment/automotive-collision-repair
+  format: html
+  citation: 'KBOR Program Alignment page: Automotive Collision and Refinishing Technology'
+  title: 'Program Alignment: Automotive Collision and Refinishing Technology'
+  identity_text: Automotive Collision and Refinishing Technology
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Automotive Collision and Refinishing Technology: the aligned
+    CIP code, award levels, required credit hours and common courses that institutions'' programs must follow. The FAQ states that
+    program alignment is one of the criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page
+    links are not held (see left_out). Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-automotive-technology
+  sha256: "d7a3b18b7abc6476d1673691eba0716611da0aa0471952b41540b2651fceacea"
+  url: https://kansasregents.gov/workforce_development/program-alignment/automotive_technology
+  format: html
+  citation: 'KBOR Program Alignment page: Automotive Technology'
+  title: 'Program Alignment: Automotive Technology'
+  identity_text: Automotive Technology
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Automotive Technology: the aligned CIP code, award levels, required
+    credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is one of the
+    criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see left_out).
+    Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-computer-support-specialist
+  sha256: "ad885f85e3e3194cd2f9f7a0979ff58ed19e244f195a661535187f1af9a78ae2"
+  url: https://kansasregents.gov/workforce_development/program-alignment/computer_support_specialist
+  format: html
+  citation: 'KBOR Program Alignment page: Computer Support Specialist'
+  title: 'Program Alignment: Computer Support Specialist'
+  identity_text: Computer Support Specialist
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Computer Support Specialist: the aligned CIP code, award levels,
+    required credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is
+    one of the criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see
+    left_out). Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-construction-technology
+  sha256: "9ed3c88d383eb094522a3787533d5599d8d75f44e7ce012ff36146d9004245f7"
+  url: https://kansasregents.gov/workforce_development/program-alignment/construction-technology
+  format: html
+  citation: 'KBOR Program Alignment page: Construction Technology'
+  title: 'Program Alignment: Construction Technology'
+  identity_text: Construction Technology
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Construction Technology: the aligned CIP code, award levels,
+    required credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is
+    one of the criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see
+    left_out). Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-corrections
+  sha256: "b0baf1ddc671a0a051e18ccab862745c70de46896d9c61313caa4aa7c8b45c47"
+  url: https://kansasregents.gov/workforce_development/program-alignment/corrections
+  format: html
+  citation: 'KBOR Program Alignment page: Corrections'
+  title: 'Program Alignment: Corrections'
+  identity_text: Corrections
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Corrections: the aligned CIP code, award levels, required credit
+    hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is one of the criteria
+    for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see left_out). Read
+    through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-dental-assistant
+  sha256: "2cb119562b388c76a53a6910e69d8c8601093a6352119cd11d86de384e866b9a"
+  url: https://kansasregents.gov/workforce_development/program-alignment/dental_assistant
+  format: html
+  citation: 'KBOR Program Alignment page: Dental Assistant'
+  title: 'Program Alignment: Dental Assistant'
+  identity_text: Dental Assistant
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Dental Assistant: the aligned CIP code, award levels, required
+    credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is one of the
+    criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see left_out).
+    Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-dental-hygiene
+  sha256: "838785b09a52bd15808f2ebbfa49b63232d461ba860b1e4e5b7f067fb35f8d18"
+  url: https://kansasregents.gov/workforce_development/program-alignment/dental_hygiene
+  format: html
+  citation: 'KBOR Program Alignment page: Dental Hygiene'
+  title: 'Program Alignment: Dental Hygiene'
+  identity_text: Dental Hygiene
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Dental Hygiene: the aligned CIP code, award levels, required
+    credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is one of the
+    criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see left_out).
+    Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-diesel-technology
+  sha256: "d74a7235be28e828c0f593e33f50f93b589b83fe922f30be3edc4bb0be1d3b13"
+  url: https://kansasregents.gov/workforce_development/program-alignment/diesel_technology
+  format: html
+  citation: 'KBOR Program Alignment page: Diesel Technology'
+  title: 'Program Alignment: Diesel Technology'
+  identity_text: Diesel Technology
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Diesel Technology: the aligned CIP code, award levels, required
+    credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is one of the
+    criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see left_out).
+    Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-electrical-technology
+  sha256: "0ab6acad0734159d71b22295260103c679e1ae06d2800d2e06d2924e4e462320"
+  url: https://kansasregents.gov/workforce_development/program-alignment/electrical_technology
+  format: html
+  citation: 'KBOR Program Alignment page: Electrical Technology'
+  title: 'Program Alignment: Electrical Technology'
+  identity_text: Electrical Technology
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Electrical Technology: the aligned CIP code, award levels, required
+    credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is one of the
+    criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see left_out).
+    Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-healthcare-documentation-transcription-specialist
+  sha256: "7d92aedaee43fba3c159dedd52b3e4b4f3458874cc1c529bd517e9d0d705ef85"
+  url: https://kansasregents.gov/workforce_development/program-alignment/healthcare_documentation_transcription_specialist
+  format: html
+  citation: 'KBOR Program Alignment page: Healthcare Documentation & Transcription Specialist'
+  title: 'Program Alignment: Healthcare Documentation & Transcription Specialist'
+  identity_text: Healthcare Documentation & Transcription Specialist
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Healthcare Documentation & Transcription Specialist: the aligned
+    CIP code, award levels, required credit hours and common courses that institutions'' programs must follow. The FAQ states that
+    program alignment is one of the criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page
+    links are not held (see left_out). Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-hvac
+  sha256: "236201a7e526530d3bc4dbcb75bf60aa6371801ca9920150263ef353f733833c"
+  url: https://kansasregents.gov/workforce_development/program-alignment/hvac
+  format: html
+  citation: 'KBOR Program Alignment page: HVAC'
+  title: 'Program Alignment: HVAC'
+  identity_text: HVAC
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for HVAC: the aligned CIP code, award levels, required credit hours
+    and common courses that institutions'' programs must follow. The FAQ states that program alignment is one of the criteria for
+    Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see left_out). Read through
+    the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-industrial-machine-maintenance-technology
+  sha256: "e0e162123b4a4c02a9d58583350a9bc4976cf57fc1e2c043ee80f292d3b9ddd1"
+  url: https://kansasregents.gov/workforce_development/program-alignment/industrial-machine-maintenance-technology
+  format: html
+  citation: 'KBOR Program Alignment page: Industrial Machine/Maintenance Technology'
+  title: 'Program Alignment: Industrial Machine/Maintenance Technology'
+  identity_text: Industrial Machine/Maintenance Technology
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Industrial Machine/Maintenance Technology: the aligned CIP code,
+    award levels, required credit hours and common courses that institutions'' programs must follow. The FAQ states that program
+    alignment is one of the criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are
+    not held (see left_out). Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-machining-manufacturing-technology
+  sha256: "dbbd50cdde8d4c3bd9c6ec88538d4a412282ad9dafd476837b1726a52c1b0a5a"
+  url: https://kansasregents.gov/workforce_development/program-alignment/machining-manufacturing-technology
+  format: html
+  citation: 'KBOR Program Alignment page: Machining & Manufacturing Technology'
+  title: 'Program Alignment: Machining & Manufacturing Technology'
+  identity_text: Machining & Manufacturing Technology
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Machining & Manufacturing Technology: the aligned CIP code,
+    award levels, required credit hours and common courses that institutions'' programs must follow. The FAQ states that program
+    alignment is one of the criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are
+    not held (see left_out). Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-medical-assistant
+  sha256: "85f9b14e6931481d271de5549af9829715f18a21504114cc731c59f15940f888"
+  url: https://kansasregents.gov/workforce_development/program-alignment/medical_assistant
+  format: html
+  citation: 'KBOR Program Alignment page: Medical Assistant'
+  title: 'Program Alignment: Medical Assistant'
+  identity_text: Medical Assistant
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Medical Assistant: the aligned CIP code, award levels, required
+    credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is one of the
+    criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see left_out).
+    Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-medical-coding
+  sha256: "5a92b59f4a10aa926b2b7010fb5015b84000690b5718c88da88a6a8cbe451e72"
+  url: https://kansasregents.gov/workforce_development/program-alignment/medical_coding
+  format: html
+  citation: 'KBOR Program Alignment page: Medical Coding'
+  title: 'Program Alignment: Medical Coding'
+  identity_text: Medical Coding
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Medical Coding: the aligned CIP code, award levels, required
+    credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is one of the
+    criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see left_out).
+    Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-medical-laboratory-technology
+  sha256: "764893340c076e6d475ff1de86402828fe62cbcdd9a0afafc52ae5dc62433cc1"
+  url: https://kansasregents.gov/workforce_development/program-alignment/medical_laboratory_technology
+  format: html
+  citation: 'KBOR Program Alignment page: Medical Laboratory Technology'
+  title: 'Program Alignment: Medical Laboratory Technology'
+  identity_text: Medical Laboratory Technology
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Medical Laboratory Technology: the aligned CIP code, award levels,
+    required credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is
+    one of the criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see
+    left_out). Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-physical-therapist-assistant
+  sha256: "6f883b5fe833d23bbda5d4df0b766ad2365618cf9083f5e6672d0dc3dc3703a3"
+  url: https://kansasregents.gov/workforce_development/program-alignment/physical_therapist_assistant
+  format: html
+  citation: 'KBOR Program Alignment page: Physical Therapist Assistant'
+  title: 'Program Alignment: Physical Therapist Assistant'
+  identity_text: Physical Therapist Assistant
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Physical Therapist Assistant: the aligned CIP code, award levels,
+    required credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is
+    one of the criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see
+    left_out). Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-police-science
+  sha256: "6d75a6299cbce90d4918a0f71f031ae20cbcfd3a5c4d8e61b871081c67b9c15b"
+  url: https://kansasregents.gov/workforce_development/program-alignment/police-science
+  format: html
+  citation: 'KBOR Program Alignment page: Police Science'
+  title: 'Program Alignment: Police Science'
+  identity_text: Police Science
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Police Science: the aligned CIP code, award levels, required
+    credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is one of the
+    criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see left_out).
+    Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-practical-nursing
+  sha256: "f6aa88b5046d8ddb3ffd65e203dc92721f92ba8e441d23c7a678acb26bf24c68"
+  url: https://kansasregents.gov/workforce_development/program-alignment/practical-nursing
+  format: html
+  citation: 'KBOR Program Alignment page: Practical Nursing'
+  title: 'Program Alignment: Practical Nursing'
+  identity_text: Practical Nursing
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Practical Nursing: the aligned CIP code, award levels, required
+    credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is one of the
+    criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see left_out).
+    Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-radiologic-technology
+  sha256: "d9e464e2609b00ce65088fd07a561e1e98693e69edf537767741656a37da213e"
+  url: https://kansasregents.gov/workforce_development/program-alignment/radiologic_technology
+  format: html
+  citation: 'KBOR Program Alignment page: Radiologic Technology'
+  title: 'Program Alignment: Radiologic Technology'
+  identity_text: Radiologic Technology
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Radiologic Technology: the aligned CIP code, award levels, required
+    credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is one of the
+    criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see left_out).
+    Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-respiratory-therapy
+  sha256: "1d1a546b9e7892759bb3958e50425a6afbc871d170cc1e2adefa5e456692572a"
+  url: https://kansasregents.gov/workforce_development/program-alignment/respiratory-therapy
+  format: html
+  citation: 'KBOR Program Alignment page: Respiratory Care'
+  title: 'Program Alignment: Respiratory Care'
+  identity_text: Respiratory Care
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Respiratory Care: the aligned CIP code, award levels, required
+    credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is one of the
+    criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see left_out).
+    Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-surgical-technology
+  sha256: "f5d9890cd9b4acbe5b54c1ba0a335f12aa716ee8affd3e481f99349fe8546583"
+  url: https://kansasregents.gov/workforce_development/program-alignment/surgical_technology
+  format: html
+  citation: 'KBOR Program Alignment page: Surgical Technology'
+  title: 'Program Alignment: Surgical Technology'
+  identity_text: Surgical Technology
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Surgical Technology: the aligned CIP code, award levels, required
+    credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is one of the
+    criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see left_out).
+    Read through the Fetcher on 2026-12-04.'
+- id: ks-program-alignment-welding
+  sha256: "a0c12c7e21ffada9f811adebb914f8b452f8cd6e20aa74fee3b76edec41bc64d"
+  url: https://kansasregents.gov/workforce_development/program-alignment/welding
+  format: html
+  citation: 'KBOR Program Alignment page: Welding Technology'
+  title: 'Program Alignment: Welding Technology'
+  identity_text: Welding Technology
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  why_relevant: 'The Board of Regents'' Program Alignment page for Welding Technology: the aligned CIP code, award levels, required
+    credit hours and common courses that institutions'' programs must follow. The FAQ states that program alignment is one of the
+    criteria for Perkins funding eligibility. The alignment map and common-course PDFs the page links are not held (see left_out).
+    Read through the Fetcher on 2026-12-04.'
+- id: ks-moa-plan
+  sha256: "98e57b6dd1a30bb6177d201059d454ac681ae1da0a4699aeaed6301e648b6b22"
+  url: https://kansasregents.gov/resources/PDF/Workforce/Kansas_MOA_Program/Kansas_MOA_Plan.pdf
+  format: pdf
+  citation: Kansas Method of Administration (MOA) Plan (civil rights compliance in CTE; memorandum of February 6, 2020)
+  title: Kansas Method of Administration Plan
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents and Kansas State Department of Education
+  tags:
+  - governance
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'Ten-page plan linked on the Board of Regents'' Methods of Administration page: how KBOR (postsecondary) and KSDE
+    (secondary) monitor civil rights compliance in CTE programs under 34 C.F.R. Part 100, Appendix B, how subrecipients are selected
+    for on-site reviews and how technical assistance is delivered. It supersedes the previous MOA plan. Read through the Fetcher
+    on 2026-12-04.'
+- id: ks-ksa-71-1507
+  sha256: "e3d026fb9f1f8938058bf95b717c1a729db17d5afad5c6c69357736fac27a8a2"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch71/071_015_0007.html
+  format: html
+  citation: K.S.A. 71-1507
+  title: K.S.A. 71-1507. Career technical education programs; agreements for transfers authorized, conditions
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - program-approval
+  - level-postsecondary
+  why_relevant: Lets postsecondary institutions agree to transfer career technical education programs, on the conditions the section
+    sets. The page prints it as '71-1507. Career technical education programs; agreements for transfers authorized, conditions';
+    read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-71-1701
+  sha256: "f948a76b02debb158a7e1a0461dee356de638ef67e9daf40b776bb3dafa18a47"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch71/071_017_0001.html
+  format: html
+  citation: K.S.A. 71-1701
+  title: K.S.A. 71-1701. Authorization to consolidate; approval by state board of regents required, when; operation, management
+    and control of community college not affected; applicability of statutes
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: One of four sections of the act that lets an area vocational school or area vocational-technical school consolidate
+    with a community college under the State Board of Regents' approval; it governs the institutions that deliver postsecondary
+    CTE. The page prints it as '71-1701. Authorization to consolidate; approval by state board of regents required, when; operation,
+    management and control of community college not affected; applicability of statutes'; read from the Revisor of Statutes' page
+    for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-71-1702
+  sha256: "0cdd2c8d6b82d34f3bb71f767b400766cdfcc34a2bfe3bc25c9821c792cab1cd"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch71/071_017_0002.html
+  format: html
+  citation: K.S.A. 71-1702
+  title: K.S.A. 71-1702. Agreements; required provisions; notification of state board of regents; review and approval; conflict
+    resolution
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: One of four sections of the act that lets an area vocational school or area vocational-technical school consolidate
+    with a community college under the State Board of Regents' approval; it governs the institutions that deliver postsecondary
+    CTE. The page prints it as '71-1702. Agreements; required provisions; notification of state board of regents; review and approval;
+    conflict resolution'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-71-1703
+  sha256: "f5b51a4f8ab08486076e04deb59f582167eec0b1bd75a400d22045f0543aa374"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch71/071_017_0003.html
+  format: html
+  citation: K.S.A. 71-1703
+  title: K.S.A. 71-1703. Advisory boards, establishment upon consolidation, duties, meetings; program area advisory councils, appointment,
+    qualifications, terms
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: One of four sections of the act that lets an area vocational school or area vocational-technical school consolidate
+    with a community college under the State Board of Regents' approval; it governs the institutions that deliver postsecondary
+    CTE. The page prints it as '71-1703. Advisory boards, establishment upon consolidation, duties, meetings; program area advisory
+    councils, appointment, qualifications, terms'; read from the Revisor of Statutes' page for the section, fetched through the
+    Fetcher on 2026-12-04.
+- id: ks-ksa-71-1704
+  sha256: "657c5590a858f962ed86e4761325d9a993615beb446456391ff5a7b4c4aec39c"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch71/071_017_0004.html
+  format: html
+  citation: K.S.A. 71-1704
+  title: K.S.A. 71-1704. Judicial, administrative and criminal actions; rights preserved
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: One of four sections of the act that lets an area vocational school or area vocational-technical school consolidate
+    with a community college under the State Board of Regents' approval; it governs the institutions that deliver postsecondary
+    CTE. The page prints it as '71-1704. Judicial, administrative and criminal actions; rights preserved'; read from the Revisor
+    of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-71-1801
+  sha256: "2b54c36988b69b37a717e0b2f84000ae3d2c31ec8cd4eb265e78e2a4650ff9dd"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch71/071_018_0001.html
+  format: html
+  citation: K.S.A. 71-1801
+  title: K.S.A. 71-1801. Postsecondary tiered technical education state aid act; citation
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-postsecondary
+  why_relevant: One of the ten sections (71-1801 to 71-1810) of the Postsecondary tiered technical education state aid act, which
+    sets the state aid paid for tiered technical courses. The page prints it as '71-1801. Postsecondary tiered technical education
+    state aid act; citation'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-71-1802
+  sha256: "18dad92c2f2800b0103282c0f1d3ed13d4ed6313acdf6aea5e3459ad91a1a26f"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch71/071_018_0002.html
+  format: html
+  citation: K.S.A. 71-1802
+  title: K.S.A. 71-1802. Same; definitions
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - program-approval
+  - level-postsecondary
+  why_relevant: Defines 'technical program' (a program the state board identifies as technical for funding purposes), 'tiered technical
+    course' and 'non-tiered course' for the Postsecondary tiered technical education state aid act (71-1801 to 71-1810); the Technical
+    Education Authority's criteria procedures cite it. The page prints it as '71-1802. Same; definitions'; read from the Revisor
+    of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-71-1803
+  sha256: "26737f509395085f881bd2dfb83a66dceca59cc830675e1baa07103123c876b9"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch71/071_018_0003.html
+  format: html
+  citation: K.S.A. 71-1803
+  title: K.S.A. 71-1803. Same; eligibility for state aid; determination of residency
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-postsecondary
+  why_relevant: One of the ten sections (71-1801 to 71-1810) of the Postsecondary tiered technical education state aid act, which
+    sets the state aid paid for tiered technical courses. The page prints it as '71-1803. Same; eligibility for state aid; determination
+    of residency'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-71-1804
+  sha256: "5c97a75a85da7e71f03588098dc7bb10a79d296efb1b8f8618a7c79f1105fd0d"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch71/071_018_0004.html
+  format: html
+  citation: K.S.A. 71-1804
+  title: K.S.A. 71-1804. Same; certification of information provided
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - accountability
+  - level-postsecondary
+  why_relevant: 'One of the ten sections (71-1801 to 71-1810) of the Postsecondary tiered technical education state aid act: the
+    institution certifies to the state board the information the board needs to carry out the act. It prints no CTE term itself
+    and is held with the rest of the act. The page prints it as ''71-1804. Same; certification of information provided''; read
+    from the Revisor of Statutes'' page for the section, fetched through the Fetcher on 2026-12-04.'
+- id: ks-ksa-71-1805
+  sha256: "840bb1b1006fdccfee055b84ba1c3a2f84addcb4840a54432899e43104df1f1a"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch71/071_018_0005.html
+  format: html
+  citation: K.S.A. 71-1805
+  title: K.S.A. 71-1805. Same; distribution, when; credit to appropriate fund
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-postsecondary
+  why_relevant: One of the ten sections (71-1801 to 71-1810) of the Postsecondary tiered technical education state aid act, which
+    sets the state aid paid for tiered technical courses. The page prints it as '71-1805. Same; distribution, when; credit to appropriate
+    fund'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-71-1806
+  sha256: "e3d428daa97aa342298a1c232aec78444245171dea73185d50aef83a781c5768"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch71/071_018_0006.html
+  format: html
+  citation: K.S.A. 71-1806
+  title: K.S.A. 71-1806. Same; no state aid for certain credit hours
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-postsecondary
+  why_relevant: One of the ten sections (71-1801 to 71-1810) of the Postsecondary tiered technical education state aid act, which
+    sets the state aid paid for tiered technical courses. The page prints it as '71-1806. Same; no state aid for certain credit
+    hours'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-71-1807
+  sha256: "534433897b0a1e012bf5be5e1206a6366c867c858802f2ee2ac45618e33b84dc"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch71/071_018_0007.html
+  format: html
+  citation: K.S.A. 71-1807
+  title: K.S.A. 71-1807. Same; failure to comply with law, penalty
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-postsecondary
+  why_relevant: One of the ten sections (71-1801 to 71-1810) of the Postsecondary tiered technical education state aid act, which
+    sets the state aid paid for tiered technical courses. The page prints it as '71-1807. Same; failure to comply with law, penalty';
+    read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-71-1808
+  sha256: "5f66526c93224317eda00bc9af73956979cb864e540459937128dc24e6280e85"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch71/071_018_0008.html
+  format: html
+  citation: K.S.A. 71-1808
+  title: K.S.A. 71-1808. Same; establishment of funds for deposit of state aid; use of money; accounting procedures
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-postsecondary
+  why_relevant: One of the ten sections (71-1801 to 71-1810) of the Postsecondary tiered technical education state aid act, which
+    sets the state aid paid for tiered technical courses. The page prints it as '71-1808. Same; establishment of funds for deposit
+    of state aid; use of money; accounting procedures'; read from the Revisor of Statutes' page for the section, fetched through
+    the Fetcher on 2026-12-04.
+- id: ks-ksa-71-1809
+  sha256: "1f067344c5440c3cf523b2f93982ad552ab6a56c63e0e8b2f168c3d8131016dc"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch71/071_018_0009.html
+  format: html
+  citation: K.S.A. 71-1809
+  title: K.S.A. 71-1809. Same; transfer of money from general fund; limitation on expenditures
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-postsecondary
+  why_relevant: One of the ten sections (71-1801 to 71-1810) of the Postsecondary tiered technical education state aid act, which
+    sets the state aid paid for tiered technical courses. The page prints it as '71-1809. Same; transfer of money from general
+    fund; limitation on expenditures'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on
+    2026-12-04.
+- id: ks-ksa-71-1810
+  sha256: "a9e2450723a6568c9594bacd5eec0ec860cb9315c24d70fde8e603af714e79cc"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch71/071_018_0010.html
+  format: html
+  citation: K.S.A. 71-1810
+  title: K.S.A. 71-1810. Same; policies adopted by state board
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - governance
+  - level-postsecondary
+  why_relevant: 'The last section of the Postsecondary tiered technical education state aid act (71-1801 to 71-1810): the state
+    board adopts policies to carry out the act. The page prints it as ''71-1810. Same; policies adopted by state board''; read
+    from the Revisor of Statutes'' page for the section, fetched through the Fetcher on 2026-12-04.'
+- id: ks-ksa-72-295
+  sha256: "266d3c07231059475794baac750a86be565dd920d2ba0ca4ed3ee61b153aa726"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_002_0095.html
+  format: html
+  citation: K.S.A. 72-295
+  title: K.S.A. 72-295. Study of state aid for career technical education programs
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-secondary
+  why_relevant: Directs the state board of education to report to the legislature on a plan for state aid to career technical education
+    programs or courses in school districts. The page prints it as '72-295. Study of state aid for career technical education programs';
+    read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-72-1432
+  sha256: "3b1e63d76a715f99b21b7f9d4d72e277b3334d7ed0b25ba7d9fdca35e520f0ae"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_014_0032.html
+  format: html
+  citation: K.S.A. 72-1432
+  title: K.S.A. 72-1432. Vocational education building programs; sale of property authorized
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-secondary
+  why_relevant: Lets a school district sell school property built or equipped as part of a vocational education program of the
+    district. The page prints it as '72-1432. Vocational education building programs; sale of property authorized'; read from the
+    Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-72-3810
+  sha256: "ee35fbd16cd14345df23184e36d9504edba7cbf6b2007b94b11d97debdae729a"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_038_0010.html
+  format: html
+  citation: K.S.A. 72-3810
+  title: K.S.A. 72-3810. Tuition and fees of students; liability; schedule
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: One of the sections (72-3810 to 72-3825) of the article on career technical education courses and programs conducted
+    by school districts and postsecondary institutions; this one sets who pays tuition and fees and how. The page prints it as
+    '72-3810. Tuition and fees of students; liability; schedule'; read from the Revisor of Statutes' page for the section, fetched
+    through the Fetcher on 2026-12-04.
+- id: ks-ksa-72-3811
+  sha256: "e7a3319faeddd73ed3a2b3ac18094801e88c98d868cbe94950d960199ee1c487"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_038_0011.html
+  format: html
+  citation: K.S.A. 72-3811
+  title: K.S.A. 72-3811. Same; billing and payment, times
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: One of the sections (72-3810 to 72-3825) of the article on career technical education courses and programs conducted
+    by school districts and postsecondary institutions; this one sets who pays tuition and fees and how. The page prints it as
+    '72-3811. Same; billing and payment, times'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher
+    on 2026-12-04.
+- id: ks-ksa-72-3812
+  sha256: "9df2475b279a54baa4bc506f17b20c00417f20553c67266ffa326687e454c472"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_038_0012.html
+  format: html
+  citation: K.S.A. 72-3812
+  title: K.S.A. 72-3812. Enrollment and admission of students
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'One of the sections (72-3810 to 72-3825) of the article on career technical education: the state board of regents
+    adopts rules on enrollment in career technical education courses and programs, and the section governs admission across school
+    districts. The page prints it as ''72-3812. Enrollment and admission of students''; read from the Revisor of Statutes'' page
+    for the section, fetched through the Fetcher on 2026-12-04.'
+- id: ks-ksa-72-3813
+  sha256: "4e2d9f9432ee661ec4f2700179c008bbb339f2768945138fa53b40b0925bf878"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_038_0013.html
+  format: html
+  citation: K.S.A. 72-3813
+  title: K.S.A. 72-3813. Career technical education fund; source of payment of tuition; transfers from general fund authorized,
+    when
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'One of the sections (72-3810 to 72-3825) of the article on career technical education: the fund or gifts that
+    pay for career technical education programs. The page prints it as ''72-3813. Career technical education fund; source of payment
+    of tuition; transfers from general fund authorized, when''; read from the Revisor of Statutes'' page for the section, fetched
+    through the Fetcher on 2026-12-04.'
+- id: ks-ksa-72-3814
+  sha256: "964f04841930419f3c6ee68cc50647d91b2dc19dfd2da1d1a925bf2022e91012"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_038_0014.html
+  format: html
+  citation: K.S.A. 72-3814
+  title: K.S.A. 72-3814. Agreements between boards authorized; conditions; terms; financing; approval; modifications; property
+    ownership and disposition
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'One of the sections (72-3810 to 72-3825) of the article on career technical education: sets the terms of agreements
+    between boards that deliver career technical education. The page prints it as ''72-3814. Agreements between boards authorized;
+    conditions; terms; financing; approval; modifications; property ownership and disposition''; read from the Revisor of Statutes''
+    page for the section, fetched through the Fetcher on 2026-12-04.'
+- id: ks-ksa-72-3815
+  sha256: "ca7e56b78d684319d34ac38d476aa2732ef58d1aeb9dbc84b0a5902ce130504a"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_038_0015.html
+  format: html
+  citation: K.S.A. 72-3815
+  title: K.S.A. 72-3815. Out-of-state students; admission; tuition and fees
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: One of the sections (72-3810 to 72-3825) of the article on career technical education courses and programs conducted
+    by school districts and postsecondary institutions; this one sets who pays tuition and fees and how. The page prints it as
+    '72-3815. Out-of-state students; admission; tuition and fees'; read from the Revisor of Statutes' page for the section, fetched
+    through the Fetcher on 2026-12-04.
+- id: ks-ksa-72-3816
+  sha256: "da8ae2b62578679c992f311f4f7cc37141edd30f0419686d109c385a3201c495"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_038_0016.html
+  format: html
+  citation: K.S.A. 72-3816
+  title: K.S.A. 72-3816. Gifts, grants, bequests for career technical education programs
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'One of the sections (72-3810 to 72-3825) of the article on career technical education: the fund or gifts that
+    pay for career technical education programs. The page prints it as ''72-3816. Gifts, grants, bequests for career technical
+    education programs''; read from the Revisor of Statutes'' page for the section, fetched through the Fetcher on 2026-12-04.'
+- id: ks-ksa-72-3817
+  sha256: "6788ad6b2f32cea6fb9d411f948be97b4216fde70bb3a7bc7ddd625946e831f8"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_038_0017.html
+  format: html
+  citation: K.S.A. 72-3817
+  title: K.S.A. 72-3817. Reports, audits and inspections
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - accountability
+  - governance
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'One of the sections (72-3810 to 72-3825) of the article on career technical education: reports, audits and inspections.
+    The page prints it as ''72-3817. Reports, audits and inspections''; read from the Revisor of Statutes'' page for the section,
+    fetched through the Fetcher on 2026-12-04.'
+- id: ks-ksa-72-3818
+  sha256: "e09ca1512bfe057ab2f7479a0cf5fd13598b5a90cba7868c9b20d393a4c74b86"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_038_0018.html
+  format: html
+  citation: K.S.A. 72-3818
+  title: K.S.A. 72-3818. Savings clause
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  why_relevant: The savings clause of the article on career technical education (72-3810 to 72-3825). It prints no CTE term itself
+    and is held with the article. The page prints it as '72-3818. Savings clause'; read from the Revisor of Statutes' page for
+    the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-72-3819
+  sha256: "ed9df095b4785980726dbbce62b1372fd76037d71c62017f409807331e80cd02"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_038_0019.html
+  format: html
+  citation: K.S.A. 72-3819
+  title: K.S.A. 72-3819. Career technical education incentive program
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - credentials
+  - level-secondary
+  - level-postsecondary
+  why_relevant: Establishes the career technical education incentive program under the state board of regents. The page prints
+    it as '72-3819. Career technical education incentive program'; read from the Revisor of Statutes' page for the section, fetched
+    through the Fetcher on 2026-12-04.
+- id: ks-ksa-72-3820
+  sha256: "ef6a0cd35f6a323642e1bac47f7eefe40134520b3bc88b14df3a7417eb4a8b5c"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_038_0020.html
+  format: html
+  citation: K.S.A. 72-3820
+  title: K.S.A. 72-3820. Secondary career technical education credentialing and student transitioning to employment success; survey
+    of courses; report by state department of education
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - credentials
+  - accountability
+  - level-secondary
+  why_relevant: Requires a state department of education survey of the high-value credential courses and standard career and technical
+    education courses offered in each public high school, and a report. The page prints it as '72-3820. Secondary career technical
+    education credentialing and student transitioning to employment success; survey of courses; report by state department of education';
+    read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-72-3821
+  sha256: "a0b38ec049a4a750d135f3d921be6674a21994476fbc3f2cd2d69583be4744b3"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_038_0021.html
+  format: html
+  citation: K.S.A. 72-3821
+  title: K.S.A. 72-3821. Determination of high-value and standard industry-recognized credentials by state board of education
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - credentials
+  - level-secondary
+  - level-postsecondary
+  why_relevant: The state boards determine which industry-recognized credentials are high-value and standard; the credential lists
+    KBOR publishes cite it. The page prints it as '72-3821. Determination of high-value and standard industry-recognized credentials
+    by state board of education'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-72-3822
+  sha256: "92ae3a39987b9f57840eb437ef25e6d95c839cc6407de688523f37485d97f713"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_038_0022.html
+  format: html
+  citation: K.S.A. 72-3822
+  title: K.S.A. 72-3822. Pilot program established for high schools in the Washburn institute of technology service area; provision
+    of stipends and reimbursements
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-secondary
+  why_relevant: A pilot program for high schools in the Washburn institute of technology service area and its report. The page
+    prints it as '72-3822. Pilot program established for high schools in the Washburn institute of technology service area; provision
+    of stipends and reimbursements'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-72-3823
+  sha256: "a8077a191d334ec0b72063c51dc264a360232b80794de4ace6e87739cc020815"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_038_0023.html
+  format: html
+  citation: K.S.A. 72-3823
+  title: K.S.A. 72-3823. Report on pilot program from participating school districts and the Washburn institute of technology
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-secondary
+  why_relevant: A pilot program for high schools in the Washburn institute of technology service area and its report. The page
+    prints it as '72-3823. Report on pilot program from participating school districts and the Washburn institute of technology';
+    read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-72-3824
+  sha256: "f5da00cb71e6ea77417b114ec82b3c0d62c3d8f492170ef6dafbf3ba43aa9e67"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_038_0024.html
+  format: html
+  citation: K.S.A. 72-3824
+  title: K.S.A. 72-3824. Secondary student work-based learning programs; liability protection for acts by or injuries to students
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - work-based-learning
+  - level-secondary
+  why_relevant: Liability protection for businesses that accept a secondary student in a work-based learning program. The page
+    prints it as '72-3824. Secondary student work-based learning programs; liability protection for acts by or injuries to students';
+    read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-72-3825
+  sha256: "7756e2bc85ae152dee17bb6287fd55418bda59c0cc78b84a8f6cc0f0fc873e8f"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_038_0025.html
+  format: html
+  citation: K.S.A. 72-3825
+  title: K.S.A. 72-3825. Career technical education credential and transition incentive for employment success act; duties of school
+    districts; joint survey and list of industry-sought credentials; definitions
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - credentials
+  - level-secondary
+  why_relevant: 'The CTE credential and transition incentive for employment success act: duties of school districts for credential
+    assessments. The page prints it as ''72-3825. Career technical education credential and transition incentive for employment
+    success act; duties of school districts; joint survey and list of industry-sought credentials; definitions''; read from the
+    Revisor of Statutes'' page for the section, fetched through the Fetcher on 2026-12-04.'
+- id: ks-ksa-72-5155
+  sha256: "0594212f7a1078748075e5a99427e88aa7e4af4f9bae4be580a4e89e13cc7a55"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_051_0055.html
+  format: html
+  citation: K.S.A. 72-5155
+  title: K.S.A. 72-5155. Same; career technical education weighting
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-secondary
+  why_relevant: Sets the career technical education weighting in the school district finance formula. The page prints it as '72-5155.
+    Same; career technical education weighting'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher
+    on 2026-12-04.
+- id: ks-ksa-72-5162
+  sha256: "2fbd0e58ed627d651d66aa6f3ec2fd6ab496c84ed872b9f0c4f64332f3dec251"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch72/072_051_0062.html
+  format: html
+  citation: K.S.A. 72-5162
+  title: K.S.A. 72-5162. Same; career and postsecondary education fund; use
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  why_relevant: Requires moneys a school district receives for career technical education courses and programs to be credited to
+    its career and postsecondary education fund. The page prints it as '72-5162. Same; career and postsecondary education fund;
+    use'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-141
+  sha256: "864bdd6d7ad8380468e7801d9bd52e7f30c2717e26d99f84e3efc71311e4b142"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0141.html
+  format: html
+  citation: K.S.A. 74-32,141
+  title: K.S.A. 74-32,141. Technical colleges, area vocational schools, area vocational-technical schools; supervision and coordination;
+    powers, duties and functions of governing boards preserved
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: Sets state board of regents supervision and coordination of technical colleges, area vocational schools and area
+    vocational-technical schools, and preserves their governing boards' powers. The page prints it as '74-32,141. Technical colleges,
+    area vocational schools, area vocational-technical schools; supervision and coordination; powers, duties and functions of governing
+    boards preserved'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-401
+  sha256: "5beaa9b206c5fb442994b4ca3cda03d6fc16fce9d2047168d1667ac0615bf11f"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0401.html
+  format: html
+  citation: K.S.A. 74-32,401
+  title: K.S.A. 74-32,401. Postsecondary technical education authority; membership qualifications; vacancies; meetings; compensation
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: One of the sections (74-32,401 to 74-32,403) that create and govern the Postsecondary technical education authority
+    and the board's duties to it. The page prints it as '74-32,401. Postsecondary technical education authority; membership qualifications;
+    vacancies; meetings; compensation'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on
+    2026-12-04.
+- id: ks-ksa-74-32-402
+  sha256: "3878a1889909f7bf40e9bd3b061166257b4fae7bf76222814438364dfb64f152"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0402.html
+  format: html
+  citation: K.S.A. 74-32,402
+  title: K.S.A. 74-32,402. Postsecondary technical education authority; powers and duties; credit hour funding distribution formula;
+    vice-president of workforce development and executive director of authority
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - program-approval
+  - funding
+  - level-postsecondary
+  why_relevant: Sets the powers and duties of the Postsecondary technical education authority, including review of postsecondary
+    technical education programs and the credit hour funding distribution formula. The page prints it as '74-32,402. Postsecondary
+    technical education authority; powers and duties; credit hour funding distribution formula; vice-president of workforce development
+    and executive director of authority'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher
+    on 2026-12-04.
+- id: ks-ksa-74-32-403
+  sha256: "4ad14f231b10abc708741865c0b25a31f1f8d82b3f4a82cde71f1c74629cae76"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0403.html
+  format: html
+  citation: K.S.A. 74-32,403
+  title: K.S.A. 74-32,403. Same; duties of state board of regents
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: One of the sections (74-32,401 to 74-32,403) that create and govern the Postsecondary technical education authority
+    and the board's duties to it. The page prints it as '74-32,403. Same; duties of state board of regents'; read from the Revisor
+    of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-405
+  sha256: "56db60e0fffeda0f5bb0200fa196441d004e8e1827bc98ad35a55c49c558716a"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0405.html
+  format: html
+  citation: K.S.A. 74-32,405
+  title: K.S.A. 74-32,405. Acceptance of federal act; state board to prepare state plan and supervise administration
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  why_relevant: One of the sections (74-32,405 to 74-32,410) in which Kansas accepts the federal Perkins act and designates the
+    state board of regents as the sole agency for the state plan for career and technical education. The page prints it as '74-32,405.
+    Acceptance of federal act; state board to prepare state plan and supervise administration'; read from the Revisor of Statutes'
+    page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-406
+  sha256: "820e20f02a0497df891248de8f99cde846ca312da61ae4aa8a083d149a0c0341"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0406.html
+  format: html
+  citation: K.S.A. 74-32,406
+  title: K.S.A. 74-32,406. Purpose of act
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  why_relevant: One of the sections (74-32,405 to 74-32,410) in which Kansas accepts the federal Perkins act and designates the
+    state board of regents as the sole agency for the state plan for career and technical education. The page prints it as '74-32,406.
+    Purpose of act'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-407
+  sha256: "03be61a547824fed69274259b425b9bcaf6361c5027c759b1d5c7aab12b905f1"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0407.html
+  format: html
+  citation: K.S.A. 74-32,407
+  title: K.S.A. 74-32,407. Definitions
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  why_relevant: The definitions for the sections (74-32,405 to 74-32,410) in which Kansas accepts the federal Perkins act and designates
+    the state board of regents to supervise the state plan for career and technical education. The page prints it as '74-32,407.
+    Definitions'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-408
+  sha256: "051f792cc6488e91df299725e9bc5a571d4db4132b63473ed6edb0872e0e2b70"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0408.html
+  format: html
+  citation: K.S.A. 74-32,408
+  title: K.S.A. 74-32,408. State plan for career and technical education
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  why_relevant: One of the sections (74-32,405 to 74-32,410) in which Kansas accepts the federal Perkins act and designates the
+    state board of regents as the sole agency for the state plan for career and technical education. The page prints it as '74-32,408.
+    State plan for career and technical education'; read from the Revisor of Statutes' page for the section, fetched through the
+    Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-409
+  sha256: "a96f95aedde61f95ed9da32abae0e4fc9d8b1fade327799396045a5cd681d3fb"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0409.html
+  format: html
+  citation: K.S.A. 74-32,409
+  title: K.S.A. 74-32,409. Contracts for research in career technical education
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  why_relevant: One of the sections (74-32,405 to 74-32,410) in which Kansas accepts the federal Perkins act and designates the
+    state board of regents as the sole agency for the state plan for career and technical education. The page prints it as '74-32,409.
+    Contracts for research in career technical education'; read from the Revisor of Statutes' page for the section, fetched through
+    the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-410
+  sha256: "61da9899b787bec3aaed5ba60fa0d0096d4e16e3120c7fbd7750e27329b98cb6"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0410.html
+  format: html
+  citation: K.S.A. 74-32,410
+  title: K.S.A. 74-32,410. Allocation and distribution of state and federal funds
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  why_relevant: Makes the state board of regents responsible for the allocation and distribution of state and federal career and
+    technical education funds. The page prints it as '74-32,410. Allocation and distribution of state and federal funds'; read
+    from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-411
+  sha256: "6ded2a0a65d57720a4745db04ef19dc6b0b84186e7de26c35c8ca1c5f4d6fbd8"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0411.html
+  format: html
+  citation: K.S.A. 74-32,411
+  title: K.S.A. 74-32,411. Johnson county area vocational-technical school; presentation of plan for establishment authorized;
+    required information; conditions
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  why_relevant: Lets school districts and a community college present a plan for the Johnson county area vocational-technical school
+    to the state board. The page prints it as '74-32,411. Johnson county area vocational-technical school; presentation of plan
+    for establishment authorized; required information; conditions'; read from the Revisor of Statutes' page for the section, fetched
+    through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-413
+  sha256: "01e42b03e23ba6a6331dacd3354a81d5c85a2e0f9b76785f9f11e935128eb8f4"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0413.html
+  format: html
+  citation: K.S.A. 74-32,413
+  title: K.S.A. 74-32,413. Definitions
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-postsecondary
+  why_relevant: One of the sections that set up the career technical education capital outlay fund and aid for area vocational-technical
+    schools and technical colleges. The page prints it as '74-32,413. Definitions'; read from the Revisor of Statutes' page for
+    the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-414
+  sha256: "e738a4b53da1205e777fcf7ed38dc7254c17dcb4523c00593127260b32ebcbfc"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0414.html
+  format: html
+  citation: K.S.A. 74-32,414
+  title: K.S.A. 74-32,414. Career technical education capital outlay fund; use of money
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-postsecondary
+  why_relevant: One of the sections that set up the career technical education capital outlay fund and aid for area vocational-technical
+    schools and technical colleges. The page prints it as '74-32,414. Career technical education capital outlay fund; use of money';
+    read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-415
+  sha256: "ddec7985c1126a144f7fdeca1fbd4e0c56cdf5f430db8d058020cd11afefad66"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0415.html
+  format: html
+  citation: K.S.A. 74-32,415
+  title: K.S.A. 74-32,415. Career technical education capital outlay aid; determination of amounts; payments and disposition; overpayments
+    and underpayments
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-postsecondary
+  why_relevant: One of the sections that set up the career technical education capital outlay fund and aid for area vocational-technical
+    schools and technical colleges. The page prints it as '74-32,415. Career technical education capital outlay aid; determination
+    of amounts; payments and disposition; overpayments and underpayments'; read from the Revisor of Statutes' page for the section,
+    fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-416
+  sha256: "9dc009f5d7db458447594c9e4abde10ec5b82abe3d4f486d89d7b2c6ef3df62c"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0416.html
+  format: html
+  citation: K.S.A. 74-32,416
+  title: K.S.A. 74-32,416. Transfers from operating fund authorized; operating budget, certain prohibitions
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-postsecondary
+  why_relevant: One of the sections that set up the career technical education capital outlay fund and aid for area vocational-technical
+    schools and technical colleges. The page prints it as '74-32,416. Transfers from operating fund authorized; operating budget,
+    certain prohibitions'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-417
+  sha256: "6b28181bc6daecb2e9842628a408533a319175cbc1039577a00e73cceeef8d0e"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0417.html
+  format: html
+  citation: K.S.A. 74-32,417
+  title: K.S.A. 74-32,417. Kansas training information program; definitions
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - accountability
+  - level-postsecondary
+  why_relevant: One of the sections that establish the Kansas training information program, which reports the employment and wages
+    of career technical education program graduates. The page prints it as '74-32,417. Kansas training information program; definitions';
+    read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-418
+  sha256: "10ae8079807f5c1e8c9488a1ce8de4ab3ba2e452e7d99e77a7f54535effcc97b"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0418.html
+  format: html
+  citation: K.S.A. 74-32,418
+  title: K.S.A. 74-32,418. Kansas training information program, establishment and administration; rules and regulations; reports;
+    advisory committee; forms
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - accountability
+  - level-postsecondary
+  why_relevant: One of the sections that establish the Kansas training information program, which reports the employment and wages
+    of career technical education program graduates. The page prints it as '74-32,418. Kansas training information program, establishment
+    and administration; rules and regulations; reports; advisory committee; forms'; read from the Revisor of Statutes' page for
+    the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-419
+  sha256: "da9a9703f2c035657cac42b6aa03332ece7b942b45de20e41265ed3edc10214a"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0419.html
+  format: html
+  citation: K.S.A. 74-32,419
+  title: K.S.A. 74-32,419. Transmittal of certain information required, when; availability of certain information to enrollees
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - accountability
+  - level-postsecondary
+  why_relevant: One of the sections that establish the Kansas training information program, which reports the employment and wages
+    of career technical education program graduates. The page prints it as '74-32,419. Transmittal of certain information required,
+    when; availability of certain information to enrollees'; read from the Revisor of Statutes' page for the section, fetched through
+    the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-422
+  sha256: "2998989f899b9a89869630235b20acc4b8bde979e6aa71970779b8a80b7311c6"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0422.html
+  format: html
+  citation: K.S.A. 74-32,422
+  title: K.S.A. 74-32,422. Statewide articulation agreement, development
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - credit-transfer
+  - level-postsecondary
+  why_relevant: Requires a statewide articulation agreement for career technical education. The page prints it as '74-32,422. Statewide
+    articulation agreement, development'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher
+    on 2026-12-04.
+- id: ks-ksa-74-32-429
+  sha256: "48e20df2982a046bf41c6c0738cdf3bb292ed866eff4b60f17187b22d1358288"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0429.html
+  format: html
+  citation: K.S.A. 74-32,429
+  title: K.S.A. 74-32,429. Definitions
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-postsecondary
+  why_relevant: One of the sections of the Kansas technology innovation and internship program, which pays grants to career technical
+    education institutions. The page prints it as '74-32,429. Definitions'; read from the Revisor of Statutes' page for the section,
+    fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-430
+  sha256: "0c15d7c019814bd6c4e0f0c4af767f9fb6bec58c12218b07433d5b5d3fc8b8f7"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0430.html
+  format: html
+  citation: K.S.A. 74-32,430
+  title: K.S.A. 74-32,430. Kansas technology innovation and internship program, establishment; administration; purposes; grants,
+    award and conditions; rules and regulations
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-postsecondary
+  why_relevant: One of the sections of the Kansas technology innovation and internship program, which pays grants to career technical
+    education institutions. The page prints it as '74-32,430. Kansas technology innovation and internship program, establishment;
+    administration; purposes; grants, award and conditions; rules and regulations'; read from the Revisor of Statutes' page for
+    the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-431
+  sha256: "e22649b2bbc155643b89e22df4334650fea010252d252c1175a67fd56570e6a6"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0431.html
+  format: html
+  citation: K.S.A. 74-32,431
+  title: K.S.A. 74-32,431. Technical colleges, grants; certification of enrolled credit hours, when
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-postsecondary
+  why_relevant: One of the sections that set the state's grants to technical colleges. The page prints it as '74-32,431. Technical
+    colleges, grants; certification of enrolled credit hours, when'; read from the Revisor of Statutes' page for the section, fetched
+    through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-432
+  sha256: "c1e7353029a8cbe71ace8a61b1caea0d72635e00ddd38f1ea979e24bea64a9c6"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0432.html
+  format: html
+  citation: K.S.A. 74-32,432
+  title: K.S.A. 74-32,432. Same; proration of insufficient appropriation for non-tiered grant aid, when; overpayments; underpayments
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-postsecondary
+  why_relevant: One of the sections that set the state's grants to technical colleges. The page prints it as '74-32,432. Same;
+    proration of insufficient appropriation for non-tiered grant aid, when; overpayments; underpayments'; read from the Revisor
+    of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-433
+  sha256: "bc313567f42a7af653d9d257a964bdf3cc2ca74b4b8e7a7c8412005f63559a39"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0433.html
+  format: html
+  citation: K.S.A. 74-32,433
+  title: K.S.A. 74-32,433. Career technical education programs located outside service area
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  why_relevant: Lets a postsecondary institution apply to the state board of regents to teach a career technical education program
+    located outside its service area. The page prints it as '74-32,433. Career technical education programs located outside service
+    area'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-434
+  sha256: "481a583f58b03ef05adf8ed4441910973145d7b56d703d6d9444d0a0d56c0f94"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0434.html
+  format: html
+  citation: K.S.A. 74-32,434
+  title: K.S.A. 74-32,434. Performance-based incentive payments for certain postsecondary educational institutions; eligibility;
+    amount of payment
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - accountability
+  - level-postsecondary
+  why_relevant: Performance-based incentive payments for certain postsecondary institutions. The page prints it as '74-32,434.
+    Performance-based incentive payments for certain postsecondary educational institutions; eligibility; amount of payment'; read
+    from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-435
+  sha256: "1b8b6759ba48d01fd8f3283713710c5b8ccd8417db76b857780e75c9fa47d20c"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0435.html
+  format: html
+  citation: K.S.A. 74-32,435
+  title: K.S.A. 74-32,435. Dues payments to certain associations and organizations authorized; area vocational-technical schools
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - level-postsecondary
+  why_relevant: Lets the board of an area vocational-technical school pay dues to associations and organizations. The page prints
+    it as '74-32,435. Dues payments to certain associations and organizations authorized; area vocational-technical schools'; read
+    from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-436
+  sha256: "56785bc0f750d91baf29cb219e631dea93a8b76bfbd77fca08ec3c435d1ad200"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0436.html
+  format: html
+  citation: K.S.A. 74-32,436
+  title: K.S.A. 74-32,436. Approval of workforce training programs eligible for federal workforce Pell grants; duties of state
+    workforce development board
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - program-approval
+  - level-postsecondary
+  - level-adult
+  why_relevant: Approval of workforce training programs eligible for federal workforce Pell grants (the spec places Workforce Pell
+    program approval in this corpus). The page prints it as '74-32,436. Approval of workforce training programs eligible for federal
+    workforce Pell grants; duties of state workforce development board'; read from the Revisor of Statutes' page for the section,
+    fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-451
+  sha256: "af3b817b706748d36205f0c9b5a68feca73bf6f1d36037f08ad8bff9acb9de28"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0451.html
+  format: html
+  citation: K.S.A. 74-32,451
+  title: K.S.A. 74-32,451. Supervision by state board; rules and regulations
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: One of the sections (74-32,451 to 74-32,470) that govern technical colleges. The page prints it as '74-32,451.
+    Supervision by state board; rules and regulations'; read from the Revisor of Statutes' page for the section, fetched through
+    the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-452
+  sha256: "c8b73eb7fa7789ca08273a97e6b2425a23d7f36f4aaf82a4632dc4cf5fd75bb4"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0452.html
+  format: html
+  citation: K.S.A. 74-32,452
+  title: K.S.A. 74-32,452. Governing body; powers and duties
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: One of the sections (74-32,451 to 74-32,470) that govern technical colleges. The page prints it as '74-32,452.
+    Governing body; powers and duties'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on
+    2026-12-04.
+- id: ks-ksa-74-32-456
+  sha256: "cc820cfce273a62620731d7eb99d5501bede4801b5b7bde9cf6dbb55c82d8d65"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0456.html
+  format: html
+  citation: K.S.A. 74-32,456
+  title: K.S.A. 74-32,456. Applicability of statutes; provision of career technical vocational education courses and programs;
+    supremacy of act
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: One of the sections (74-32,451 to 74-32,470) that govern technical colleges. The page prints it as '74-32,456.
+    Applicability of statutes; provision of career technical vocational education courses and programs; supremacy of act'; read
+    from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-458
+  sha256: "c3665969008e24e1535364c77a4393a166ed7f03a5b39b1b6e6043087e26b5e2"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0458.html
+  format: html
+  citation: K.S.A. 74-32,458
+  title: K.S.A. 74-32,458. Wichita state university campus of applied sciences and technology; official designation
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: Designates a named technical college by law (its institutional status and, in some, its governing relationship);
+    one of the sections 74-32,458 to 74-32,464. The page prints it as '74-32,458. Wichita state university campus of applied sciences
+    and technology; official designation'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher
+    on 2026-12-04.
+- id: ks-ksa-74-32-459
+  sha256: "0ee4896c03d5a0636c1165dea4398f687b428570beebec2267702e1301ef903d"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0459.html
+  format: html
+  citation: K.S.A. 74-32,459
+  title: K.S.A. 74-32,459. Wichita state university campus of applied sciences and technology; affiliation and approval thereof;
+    designation; governing body; programs; admissions
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: Designates a named technical college by law (its institutional status and, in some, its governing relationship);
+    one of the sections 74-32,458 to 74-32,464. The page prints it as '74-32,459. Wichita state university campus of applied sciences
+    and technology; affiliation and approval thereof; designation; governing body; programs; admissions'; read from the Revisor
+    of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-460
+  sha256: "ea653aa2baa43d9b752c976eff26af487ca69cd2a1d0565766a280cf184b438e"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0460.html
+  format: html
+  citation: K.S.A. 74-32,460
+  title: K.S.A. 74-32,460. Flint Hills technical college; official designation
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: Designates a named technical college by law (its institutional status and, in some, its governing relationship);
+    one of the sections 74-32,458 to 74-32,464. The page prints it as '74-32,460. Flint Hills technical college; official designation';
+    read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-461
+  sha256: "b365be8cd1f232a104b5977a8e8ab59120f0c6150dcb03beda52fd264ba2a780"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0461.html
+  format: html
+  citation: K.S.A. 74-32,461
+  title: K.S.A. 74-32,461. Fort Hays state university – north central Kansas technical college; official designation
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: Designates a named technical college by law (its institutional status and, in some, its governing relationship);
+    one of the sections 74-32,458 to 74-32,464. The page prints it as '74-32,461. Fort Hays state university – north central Kansas
+    technical college; official designation'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher
+    on 2026-12-04.
+- id: ks-ksa-74-32-462
+  sha256: "dd67946d5be4348a2b53e6e5d11f5696916a2d08fd7a1e2b2911f10ca715f3e0"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0462.html
+  format: html
+  citation: K.S.A. 74-32,462
+  title: K.S.A. 74-32,462. Manhattan area technical college; official designation
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: Designates a named technical college by law (its institutional status and, in some, its governing relationship);
+    one of the sections 74-32,458 to 74-32,464. The page prints it as '74-32,462. Manhattan area technical college; official designation';
+    read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-463
+  sha256: "d77f747e2c96988926ac52b3bcf9e44632aac1f8d3bbe40efe8e5518ef59e81f"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0463.html
+  format: html
+  citation: K.S.A. 74-32,463
+  title: K.S.A. 74-32,463. Northeast Kansas technical college; official designation
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: Designates a named technical college by law (its institutional status and, in some, its governing relationship);
+    one of the sections 74-32,458 to 74-32,464. The page prints it as '74-32,463. Northeast Kansas technical college; official
+    designation'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-464
+  sha256: "0e732894724d57252bbc2dc0f5f7f94c26b5c5ae028a2d77c308d0aad87e9906"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0464.html
+  format: html
+  citation: K.S.A. 74-32,464
+  title: K.S.A. 74-32,464. Fort Hays state university – northwest Kansas technical college; official designation
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - level-postsecondary
+  why_relevant: Designates a named technical college by law (its institutional status and, in some, its governing relationship);
+    one of the sections 74-32,458 to 74-32,464. The page prints it as '74-32,464. Fort Hays state university – northwest Kansas
+    technical college; official designation'; read from the Revisor of Statutes' page for the section, fetched through the Fetcher
+    on 2026-12-04.
+- id: ks-ksa-74-32-468
+  sha256: "1f79057dca17c06011d389e8f4a202476fcd1981e9f387387d9ba057a4b8219d"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0468.html
+  format: html
+  citation: K.S.A. 74-32,468
+  title: K.S.A. 74-32,468. Technical colleges; quality performance grants, eligibility and amount
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - accountability
+  - level-postsecondary
+  why_relevant: One of the sections that pay the state's performance and operating grants to technical colleges. The page prints
+    it as '74-32,468. Technical colleges; quality performance grants, eligibility and amount'; read from the Revisor of Statutes'
+    page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-469
+  sha256: "374b0eba6f59e061fe60961596148bfe8319cd3e3d35efaf1ac80c980bf2f1e1"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0469.html
+  format: html
+  citation: K.S.A. 74-32,469
+  title: K.S.A. 74-32,469. Fort Hays state university – northwest Kansas technical college and Fort Hays state university – north
+    central Kansas technical college; affiliation and approval thereof; industry or regional advisory boards; governing body; programs;
+    admissions
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - governance
+  - funding
+  - level-postsecondary
+  why_relevant: Provision for the Fort Hays state university technical colleges. The page prints it as '74-32,469. Fort Hays state
+    university – northwest Kansas technical college and Fort Hays state university – north central Kansas technical college; affiliation
+    and approval thereof; industry or regional advisory boards; governing body; programs; admissions'; read from the Revisor of
+    Statutes' page for the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-ksa-74-32-470
+  sha256: "4aa704a997baeafd4451da80921c2a25dbb1f8da287fa5c8c1524b106eeb0865"
+  url: https://www.ksrevisor.gov/statutes/chapters/ch74/074_032_0470.html
+  format: html
+  citation: K.S.A. 74-32,470
+  title: K.S.A. 74-32,470. Kansas technical college operating grant fund; expenditures
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Kansas Legislature; text published by the Office of Revisor of Statutes
+  tags:
+  - funding
+  - accountability
+  - level-postsecondary
+  why_relevant: One of the sections that pay the state's performance and operating grants to technical colleges. The page prints
+    it as '74-32,470. Kansas technical college operating grant fund; expenditures'; read from the Revisor of Statutes' page for
+    the section, fetched through the Fetcher on 2026-12-04.
+- id: ks-perkins-sdlp-adopted-revisions
+  url: https://perkins.ed.gov/
+  format: html
+  citation: Kansas Perkins V State Plan, annual revisions of the State Determined Levels of Performance (SDLP), as filed in ED's log-in portal
+  title: Kansas Perkins V State Plan, adopted annual revisions of the State Determined Levels of Performance
+  doc_type: perkins_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE);
+    filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The plan''s SDLP form (ks-perkins-plan-sdlp) holds the FY 2020 to FY 2023 levels only; the State revises its levels
+    each year and files the revisions in ED''s log-in portal (spec, Perkins plans 4). No page fetched through the Fetcher on
+    2026-12-04 links an adopted revision: the Board''s Perkins grants page and Perkins V page link the 2020 plan files, the approval letter and the appendices, and no later levels.
+    The url is the portal''s public page, the one every state''s portal stub uses (https://perkins.ed.gov/, fetched by the Alabama and Oregon
+    waves, not in this run; it was not requested here).
+    The one-page 2026-2027 proposal is a proposal for public comment and is in left_out. A stub until the adopted levels
+    are obtained; the owner decides whether the 2026-2027 table is seeded once adopted.'
+  why_relevant: The State determined levels of performance in force for each core indicator are a required part of the plan and
+    its yearly revisions (Perkins V section 113(b)(3)); the form the plan holds covers FY 2020 to FY 2023.
+- id: ks-perkins-v-handbook
+  url: https://kansasregents.gov/resources/Perkins_V_Handbook_-_Updated_FY26.pdf
+  format: pdf
+  citation: KBOR, Perkins V Local Grant Handbook (revised March 2025; FY26)
+  title: Perkins V Local Grant Handbook (revised March 2025)
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'The 69-page PDF was fetched through the Fetcher on 2026-12-04 (28,239,561 bytes). Only its title page (page 1) has
+    a plain text layer. Pages 2 to 41 are encoded with shifted character codes: pdftotext returns unreadable text (page 2 reads
+    ''ŽŶƚĞŶƚƐ'' for ''Contents''), and pages 42 to 69 carry page images with no text but the page number. The words cannot be read without
+    OCR, which this corpus does not have. Page 3 was read by mapping its shifted characters back by hand (not by pdftotext); it
+    says the handbook is ''to be used only as a reference tool'' and that its information ''is not exhaustive''. Whether any
+    instrument makes the handbook binding is UNVERIFIED. A stub until OCR is wired in.'
+  why_relevant: 'The Board''s handbook for subrecipients of Perkins V local grants (the Perkins grants page links it as ''Perkins
+    V Handbook''): eligibility, allocation, the local needs assessment and application, reporting and allowable expenditures.'
+- id: ks-excel-in-cte-fees-ay27
+  url: https://kansasregents.gov/resources/PDF/Workforce/Academic_Year_2027_Excel_in_CTE_Fees.xlsx
+  format: xlsx
+  citation: TEA, Academic Year 2027 Excel in CTE Fees (approved by the Technical Education Authority)
+  title: Academic Year 2027 Excel in CTE Fees
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authority (TEA)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: An Excel workbook (.xlsx). This corpus reads PDF, Word and HTML sources only, so the file was not fetched; it is
+    a stub until a spreadsheet reader exists.
+  why_relevant: The list of separate per-program fees the Technical Education Authority approved for Academic Year 2027 for the
+    Excel in CTE initiative (the Excel in CTE page links it as 'Academic Year 2027 Excel in CTE Fees').
+- id: ks-perkins-local-grant-2025-26-appendix-1
+  url: https://kansasregents.gov/resources/APPENDIX_1_Cover_Page.docx
+  format: docx
+  citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 1 Cover Page
+  title: Appendix 1 Cover Page
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
+    page links ('Appendix 1 Cover Page').
+- id: ks-perkins-local-grant-2025-26-appendix-2
+  url: https://kansasregents.gov/resources/APPENDIX_2_Updated_Contractual_Provisions_Assurances_Certifications.docx
+  format: docx
+  citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 2 Updated Contractual Provisions Assurances Certifications
+  title: Appendix 2 Updated Contractual Provisions Assurances Certifications
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
+    page links ('Appendix 2 Updated Contractual Provisions Assurances Certifications').
+- id: ks-perkins-local-grant-2025-26-appendix-2-1
+  url: https://kansasregents.gov/resources/APPENDIX_2.1_Consortium_Guidelines_and_Agreement.docx
+  format: docx
+  citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 2.1 Consortium Guidelines and Agreement
+  title: Appendix 2.1 Consortium Guidelines and Agreement
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
+    page links ('Appendix 2.1 Consortium Guidelines and Agreement').
+- id: ks-perkins-local-grant-2025-26-appendix-3
+  url: https://kansasregents.gov/resources/APPENDIX_3_Local_Grant_Goals_w_Corrections_and_Integrating_Academics.docx
+  format: docx
+  citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 3 Local Grant Goals w Corrections and Integrating Academics
+  title: Appendix 3 Local Grant Goals w Corrections and Integrating Academics
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
+    page links ('Appendix 3 Local Grant Goals w Corrections and Integrating Academics').
+- id: ks-perkins-local-grant-2025-26-appendix-4
+  url: https://kansasregents.gov/resources/APPENDIX_4_Expenditure_Matrix_.xlsx
+  format: xlsx
+  citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 4 Expenditure Matrix
+  title: Appendix 4 Expenditure Matrix
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
+    page links ('Appendix 4 Expenditure Matrix').
+- id: ks-perkins-local-grant-2025-26-appendix-4-1
+  url: https://kansasregents.gov/resources/APPENDIX_4.1_Expenditure_Matrix_w_Supplemental_Grants_and_Integ_Acad.xlsx
+  format: xlsx
+  citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 4.1 Expenditure Matrix w Supplemental Grants and Integ Acad
+  title: Appendix 4.1 Expenditure Matrix w Supplemental Grants and Integ Acad
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
+    page links ('Appendix 4.1 Expenditure Matrix w Supplemental Grants and Integ Acad').
+- id: ks-perkins-local-grant-2025-26-appendix-5
+  url: https://kansasregents.gov/resources/APPENDIX_5_Budget_Breakdown_w_Corrections_and_Integ_Acad.xlsx
+  format: xlsx
+  citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 5 Budget Breakdown w Corrections and Integ Acad
+  title: Appendix 5 Budget Breakdown w Corrections and Integ Acad
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
+    page links ('Appendix 5 Budget Breakdown w Corrections and Integ Acad').
+- id: ks-perkins-local-grant-2025-26-appendix-6
+  url: https://kansasregents.gov/resources/APPENDIX_6_Local_Grant_and_Supplemental_Equipment.xlsx
+  format: xlsx
+  citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 6 Local Grant and Supplemental Equipment
+  title: Appendix 6 Local Grant and Supplemental Equipment
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
+    page links ('Appendix 6 Local Grant and Supplemental Equipment').
+- id: ks-perkins-local-grant-2025-26-appendix-7
+  url: https://kansasregents.gov/resources/APPENDIX_7_Resources_Computing_Devices_Software_Subscriptions.xlsx
+  format: xlsx
+  citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 7 Resources Computing Devices Software Subscriptions
+  title: Appendix 7 Resources Computing Devices Software Subscriptions
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
+    page links ('Appendix 7 Resources Computing Devices Software Subscriptions').
+- id: ks-perkins-local-grant-2025-26-appendix-8
+  url: https://kansasregents.gov/resources/APPENDIX_8_Professional_Development_w_Outcomes.xlsx
+  format: xlsx
+  citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 8 Professional Development w Outcomes
+  title: Appendix 8 Professional Development w Outcomes
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
+    page links ('Appendix 8 Professional Development w Outcomes').
+- id: ks-perkins-local-grant-2025-26-appendix-9
+  url: https://kansasregents.gov/resources/APPENDIX_9_Time_and_Effort_Certification.docx
+  format: docx
+  citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 9 Time and Effort Certification
+  title: Appendix 9 Time and Effort Certification
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
+    page links ('Appendix 9 Time and Effort Certification').
+- id: ks-perkins-local-grant-2025-26-appendix-10
+  url: https://kansasregents.gov/resources/APPENDIX_10_Program_Income.xlsx
+  format: xlsx
+  citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 10 Program Income
+  title: Appendix 10 Program Income
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
+    page links ('Appendix 10 Program Income').
+- id: ks-perkins-local-grant-2025-26-appendix-11
+  url: https://kansasregents.gov/resources/APPENDIX_11_Advisory_Committee_Report.xlsx
+  format: xlsx
+  citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 11 Advisory Committee Report
+  title: Appendix 11 Advisory Committee Report
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
+    page links ('Appendix 11 Advisory Committee Report').
+- id: ks-perkins-local-grant-2025-26-appendix-12
+  url: https://kansasregents.gov/resources/APPENDIX_12_Revision_Request.docx
+  format: docx
+  citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 12 Revision Requests
+  title: Appendix 12 Revision Requests
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
+    page links ('Appendix 12 Revision Requests').
+- id: ks-perkins-local-grant-2025-26-appendix-13
+  url: https://kansasregents.gov/resources/APPENDIX_13_Final_Report_Narrative_Updated_July_2024.docx
+  format: docx
+  citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 13 Final Report Narrative Updated July 2024
+  title: Appendix 13 Final Report Narrative Updated July 2024
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
+    page links ('Appendix 13 Final Report Narrative Updated July 2024').
+- id: ks-perkins-local-grant-2025-26-appendix-14
+  url: https://kansasregents.gov/resources/APPENDIX_14_Equipment_Disposal_Form.docx
+  format: docx
+  citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 14 Equipment Disposal Form
+  title: Appendix 14 Equipment Disposal Form
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
+    page links ('Appendix 14 Equipment Disposal Form').
+- id: ks-fy27-kansas-talent-development-grant-application-and-budget-forms
+  url: https://kansasregents.gov/resources/FY27_Kansas_Talent_Development_Grant_-_Application_and_Budget_Forms.docx
+  format: docx
+  citation: KBOR, FY27 Kansas Talent Development Grant - Application and Budget Forms
+  title: FY27 Kansas Talent Development Grant - Application and Budget Forms
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant applicant or recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: A form of the FY27 Perkins reserve fund grant ('FY27 Kansas Talent Development Grant - Application and Budget Forms')
+    that the Perkins grants page links.
+- id: ks-fy27-kansas-talent-development-grant-budget-revision-form
+  url: https://kansasregents.gov/resources/FY27_Kansas_Talent_Development_Grant_-_Budget_Revision_Form.xlsx
+  format: xlsx
+  citation: KBOR, FY27 Kansas Talent Development Grant - Budget Revision Form
+  title: FY27 Kansas Talent Development Grant - Budget Revision Form
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant applicant or recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: A form of the FY27 Perkins reserve fund grant ('FY27 Kansas Talent Development Grant - Budget Revision Form') that
+    the Perkins grants page links.
+- id: ks-fy26-perkins-reserve-grant-application-and-budget-forms
+  url: https://kansasregents.gov/resources/FY26_Perkins_Reserve_Grant_Application_and_Budget_Forms.docx
+  format: docx
+  citation: KBOR, FY26 Perkins Reserve Grant Application and Budget Forms
+  title: FY26 Perkins Reserve Grant Application and Budget Forms
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant applicant or recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: A form of the FY26 Perkins reserve fund grant ('FY26 Perkins Reserve Grant Application and Budget Forms') that
+    the Perkins grants page links.
+- id: ks-fy26-perkins-reserve-grant-budget-revision-form
+  url: https://kansasregents.gov/resources/FY26_Reserve_Grant_Budget_Revision_Form.xlsx
+  format: xlsx
+  citation: KBOR, FY26 Perkins Reserve Grant - Budget Revision Form
+  title: FY26 Perkins Reserve Grant - Budget Revision Form
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant applicant or recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: A form of the FY26 Perkins reserve fund grant ('FY26 Perkins Reserve Grant - Budget Revision Form') that the Perkins
+    grants page links.
+- id: ks-fy26-perkins-reserve-equipment-form
+  url: https://kansasregents.gov/resources/FY26_Perkins_Reserve_-_Equipment_Form.xlsx
+  format: xlsx
+  citation: KBOR, FY26 Perkins Reserve - Equipment Form
+  title: FY26 Perkins Reserve - Equipment Form
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant applicant or recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: A form of the FY26 Perkins reserve fund grant ('FY26 Perkins Reserve - Equipment Form') that the Perkins grants
+    page links.
+- id: ks-fy26-perkins-reserve-final-expenditure-report
+  url: https://kansasregents.gov/resources/FY26_Perkins_Reserve_-_Final_Expenditure_Report.xlsx
+  format: xlsx
+  citation: KBOR, FY26 Perkins Reserve - Final Expenditure Report
+  title: FY26 Perkins Reserve - Final Expenditure Report
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant applicant or recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: A form of the FY26 Perkins reserve fund grant ('FY26 Perkins Reserve - Final Expenditure Report') that the Perkins
+    grants page links.
+- id: ks-fy26-perkins-reserve-final-report-narrative
+  url: https://kansasregents.gov/resources/FY26_Perkins_Reserve_-_Final_Report_Narrative.docx
+  format: docx
+  citation: KBOR, FY26 Perkins Reserve - Final Report Narrative
+  title: FY26 Perkins Reserve - Final Report Narrative
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant applicant or recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: A form of the FY26 Perkins reserve fund grant ('FY26 Perkins Reserve - Final Report Narrative') that the Perkins
+    grants page links.
+- id: ks-fy26-perkins-reserve-time-and-effort-certification
+  url: https://kansasregents.gov/resources/FY26_Perkins_Reserve_-_Time_and_Effort_Certification.docx
+  format: docx
+  citation: KBOR, FY26 Perkins Reserve - Time and Effort Certification
+  title: FY26 Perkins Reserve - Time and Effort Certification
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents, the eligible agency (with the Kansas State Department of Education for secondary CTE)
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Taken to be a form or blank template that a grant applicant or recipient completes and returns (spec, Out: forms and blank templates are kept as stubs). That rests on the file''s title and its place in the page''s list of forms: the file was not fetched or read.'
+  why_relevant: A form of the FY26 Perkins reserve fund grant ('FY26 Perkins Reserve - Time and Effort Certification') that the
+    Perkins grants page links.
+- id: watch-ks-kbor-perkins-v
+  url: https://kansasregents.gov/workforce_development/perkins_grants/perkins-v
+  format: html
+  citation: KBOR, Perkins V state plan page
+  title: Perkins V
+  doc_type: perkins_plan
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The Board of Regents'' Perkins V page: it links the plan and its appendices and the regional needs assessments.
+    A new plan or revision shows up here first.'
+- id: watch-ks-kbor-perkins-grants
+  url: https://kansasregents.gov/workforce_development/perkins_grants
+  format: html
+  citation: KBOR, Perkins Grants page
+  title: Perkins Grants
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents
+  tags:
+  - governance
+  - funding
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The Perkins grants page: the approved state plan and approval letter, the handbooks, the local grant forms and
+    the reserve fund requests for proposals.'
+- id: watch-ks-kbor-program-alignment
+  url: https://kansasregents.gov/workforce_development/program-alignment
+  format: html
+  citation: KBOR, Program Alignment page
+  title: Program Alignment
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents
+  tags:
+  - program-approval
+  recheck: monthly
+  watch_only: true
+  why_relevant: The index of the 25 aligned programs and the alignment handbook, summary, FAQ and webinar. A new or changed aligned
+    program shows up here.
+- id: watch-ks-kbor-tea
+  url: https://kansasregents.gov/workforce_development/technical_education_authority
+  format: html
+  citation: KBOR, Technical Education Authority page
+  title: Technical Education Authority
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents
+  tags:
+  - governance
+  - program-approval
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The Postsecondary Technical Education Authority''s page: its vision and mission and the technical program criteria,
+    the decision tree and the CIP codes list.'
+- id: watch-ks-kbor-excel-in-cte
+  url: https://kansasregents.gov/workforce_development/excel-in-career-technical-education-initiative-senate-bill-155
+  format: html
+  citation: KBOR, Excel in CTE page
+  title: Excel in Career Technical Education Initiative (Senate Bill 155)
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents
+  tags:
+  - credentials
+  - funding
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The Excel in CTE page: the qualifying credential lists, the determination process, the fees list and the SB 123
+    credential list.'
+- id: watch-ks-kbor-moa-program
+  url: https://kansasregents.gov/workforce_development/perkins_grants/moa-program
+  format: html
+  citation: KBOR, Methods of Administration program page
+  title: Kansas Methods Of Administration (MOA) Program
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents
+  tags:
+  - governance
+  - accountability
+  recheck: monthly
+  watch_only: true
+  why_relevant: The page for the MOA plan, the on-site coordinator's manual and the regions for plan review.
+- id: watch-ks-kbor-workforce-development
+  url: https://kansasregents.gov/workforce_development
+  format: html
+  citation: KBOR, Workforce Development page
+  title: Workforce Development
+  doc_type: procedure
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Board of Regents' workforce development page; it links the WIOA plan portal, the Kansas Framework for Growth
+    and Building a Future.
+- id: watch-ks-kbor-rules-regulations
+  url: https://kansasregents.gov/about/rules-regulations
+  format: html
+  citation: KBOR, Rules & Regulations index
+  title: Rules & Regulations
+  doc_type: rule
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The index of the Board of Regents'' rules and regulations: Coordinated Institutions, AO-K to Work and others.'
+- id: watch-ks-kbor-policy-manual
+  url: https://kansasregents.gov/about/policies-by-laws-missions/board_policy_manual_2
+  format: html
+  citation: KBOR, Board Policy Manual page
+  title: Board Policy Manual
+  doc_type: policy
+  jurisdiction: kansas
+  issuing_body: Kansas Board of Regents
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The page that links the Board Policy Manual PDF; a new revision of the manual shows up here.
+- id: watch-ks-sos-kar
+  url: https://sos.ks.gov/publications/pubs_kar.aspx
+  format: html
+  citation: Kansas Secretary of State, Kansas Administrative Regulations page
+  title: Kansas Administrative Regulations
+  doc_type: rule
+  jurisdiction: kansas
+  issuing_body: Kansas Secretary of State
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Secretary of State's page for the Kansas Administrative Regulations (the regulations themselves are served
+    by a script-loaded site, see left_out).
+- id: watch-ks-revisor-ksa-ch71
+  url: https://www.ksrevisor.gov/statutes/ksa_ch71.html
+  format: html
+  citation: Revisor of Statutes, K.S.A. chapter 71 index
+  title: 'K.S.A. Chapter 71: Universities and Colleges'
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Office of Revisor of Statutes
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Revisor of Statutes' index of every section of K.S.A. chapter 71, from which the CTE sections were chosen.
+    A new CTE section shows up here.
+- id: watch-ks-revisor-ksa-ch72
+  url: https://www.ksrevisor.gov/statutes/ksa_ch72.html
+  format: html
+  citation: Revisor of Statutes, K.S.A. chapter 72 index
+  title: 'K.S.A. Chapter 72: Schools'
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Office of Revisor of Statutes
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Revisor of Statutes' index of every section of K.S.A. chapter 72, from which the CTE sections were chosen.
+    A new CTE section shows up here.
+- id: watch-ks-revisor-ksa-ch74
+  url: https://www.ksrevisor.gov/statutes/ksa_ch74.html
+  format: html
+  citation: Revisor of Statutes, K.S.A. chapter 74 index
+  title: 'K.S.A. Chapter 74: State Boards, Commissions and Authorities'
+  doc_type: statute
+  jurisdiction: kansas
+  issuing_body: Office of Revisor of Statutes
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Revisor of Statutes' index of every section of K.S.A. chapter 74, from which the CTE sections were chosen.
+    A new CTE section shows up here.
+left_out:
+- text: 'The earlier file of the plan on the Perkins V page: the Perkins V page links ''Kansas State Plan for Career Technical
+    Education (2020-2023)'' (Kansas_State_Plan_for_Career_Technical_Education_2020-2023.pdf, 56 pages, PDF created December 30,
+    2019), while the Perkins grants page links ''Perkins V Approved State Plan'' (KS_2020_State_Plan.pdf, 54 pages, last modified
+    June 3, 2020) with ED''s approval letter dated June 12, 2020. Both print the same title page and blocks; the two differ in
+    about 1.3% of their text and the 56-page file also prints the Guide''s statutory assurances (II.A to C) that the 54-page file
+    does not. Only the file the Board labels ''approved'' is held, one version of the plan (spec, Perkins plans 3). Which file
+    is the plan of record is the owner''s to confirm.'
+- text: 'The plan''s Table 6, ''Section 113(b) Core Indicators of Performance'' (three pages between the budget form and the SDLP
+    form): the federal Plan Guide''s table of statutory indicator definitions, not the state''s text (spec, Perkins plans 2); left
+    out of the budget form''s cut.'
+- text: 'Proposed annual revision of the state determined levels of performance for 2026-2027 (Kansas_SDPLs_Proposed_for_Public_Comment_2026-2027.pdf,
+    one page, created February 20, 2026, last modified April 9, 2026), fetched through the Fetcher on 2026-12-04 from the address
+    the ticket gave as a lead (no page fetched in this run links it): it is ''the State''s proposed annual revision'' with actual
+    levels for 2023-24 and 2024-25 and proposed levels for 2026-27, a proposal for public comment and not an adopted level (spec,
+    Out: not yet enacted). The adopted levels, if any, are in ED''s log-in portal and are the stub ks-perkins-sdlp-adopted-revisions. The owner may add this table once adopted.'
+- text: 'Regional needs assessments linked on the Perkins V page: 19 regional comprehensive local needs assessments for each of
+    FY21-22, FY23-24 and FY25-26 (57 files, not fetched), the FY27-28 CLNA regional teams assignment list (CLNA_Region_Assignments_Updated_9.23.25.pdf)
+    and the CLNA template (COMPREHENSIVE_REGIONAL_NEEDS_ASSESSMENT.pdf, which the page also labels ''Pittsburg Region Fiscal Year
+    2025-2026 Needs Assessment''). They are reports of regional teams of schools and colleges, self-reported narratives and instruments
+    of individual colleges and districts (spec, Out); the template and the assignment list were fetched and read and are a form
+    and a roster, not instruments. The plan''s Appendices hold the state''s requirement for the needs assessment.'
+- text: 'Perkins V resources linked on the Perkins V page: ''Perkins V Legislation'' (federal law, in federal-reference), ''Perkins
+    V Overview'' (a one-page summary, 1_pager_narrative.pdf, fetched and read: an overview with no instrument text) and ''Perkins
+    V Key Definitions'' (Perkins_V_Key_Definitions.pdf, fetched and read: one page restating the federal Perkins V definitions).'
+- text: 'Perkins grants page rows: the CTE Grants Calendar (FY26_Coordinator_Calendar.pdf, a dated task calendar whose text layer
+    is unreadable, fetched and not read); the Perkins V Advisory Committee Handbook (updated May 2022, nine pages, fetched and
+    read: guidance on how local advisory committees are organised with ''must'' and ''shall'' in it, but no instrument fetched
+    in this run makes it binding); the Kansas Postsecondary Non Trad Program Designations (January 2021, ten pages, fetched and
+    read: the CIP codes the state designates as non-traditional for a gender; no instrument fetched in this run makes it binding
+    and it is a January 2021 list, so it is left out until the owner decides); the ''Statewide Student Performance Report (Perkins
+    V Core Indicators)'' for 2021 to 2024 (self-reported CAR reports, not fetched, spec Out); the 2024-2025 Perkins V local grant
+    forms (19 Word and Excel files, the previous year''s set; the 2025-2026 set is stubbed); and the Integrating Academics and
+    CTE Application Guidance (Integrating_Academics_and_CTE_Guidance.pdf, one page, fetched and read: an announcement of a grant
+    opportunity).'
+- text: 'The Perkins reserve fund requests for proposals (the FY27 Kansas Talent Development Grant RFP, fetched and read, and the
+    FY26 Perkins Reserve Grant RFP, not fetched) and the FY25 Innovative Technology Grant and Technology Internship Grant requests
+    for proposals (both fetched and read): grant solicitations for one year, not standing instruments. Their application and reporting
+    forms are stubs. The standing authority for the technology grants is K.S.A. 74-32,429 and 74-32,430 and the Policy Manual section
+    III.B.2, both held.'
+- text: The Perkins V local grant handbook, the Excel in CTE fee list and the sixteen 2025-2026 local grant forms and the reserve
+    grant forms are stubs, not left out (see their reasons).
+- text: 'Program Alignment page rows: the 25 aligned programs are seeded; the ''Institution Program Alignment Verification Webinar
+    3/9/26'' (AY27_IPAV_Webinar.pdf, slides, fetched and read: a presentation, not an instrument) is left out; and the alignment
+    pages link 136 PDF, Word and Excel files (63 of them ''Alignment Map'' or ''Alignment'' files such as the welding alignment
+    map revised 6/14/24, and the common core course PDFs). None was fetched: the owner decides whether the maps and common-course
+    PDFs, which show the aligned structure graphically, are added as procedures (a new entry needs approval to fetch). The page
+    tables the ingester reads print the aligned courses and credit hours.'
+- text: 'Technical Education Authority pages (members, the Technical Program and Curriculum Committee and Budget and Finance Committee
+    pages, and the meeting dates, agendas and minutes page, all fetched and read): rosters, committee schedules and meeting records
+    (the minutes are the TEA''s records, certified by the Board), not instruments; the 2026-2027 TEA meeting dates PDF was not
+    fetched. The TEA page itself is watched.'
+- text: 'Excel in CTE page rows: the January 2026 progress handout (not fetched: a report), the ''FAQ: Excel in Career Technical
+    Education - updated December 2018'' (Sec-PS_CTE_Initiative_FAQ.pdf, eight pages, fetched and read: answers to questions about
+    the initiative, rev. 12-3-2018, guidance that no instrument makes binding and that predates K.S.A. 72-3819 as amended), the
+    original 2012 SB155 legislation (a bill, now the enacted K.S.A. sections held), the online course listings of Allen, Cloud
+    County and Colby community colleges (instruments of individual colleges) and the Academic Year 2027 fees list (a stub).'
+- text: 'Methods of Administration page rows: the MOA plan is seeded; the ''Regions for MOA Plan Review 2025'' (Regions_for_MOA_Plan_Review_2025.pdf,
+    fetched and read: a list of regions) and the KBOR Civil Rights Compliance On-Site Coordinator''s Manual (MOA_On-Site_Coordinators_Manual_Oct_2025.pdf,
+    ''available to assist postsecondary institutions'', guidance that does not say it is binding) are left out.'
+- text: 'Workforce Development page rows: the Kansas Framework for Growth (a Department of Commerce report), Building a Future
+    (the Board''s system strategic agenda, not CTE-specific; not fetched), the WIOA plan portal (read for the Perkins-only finding:
+    the Kansas combined plans for PYs 2024-2027, a Word file fetched and read, and 2026-2027, a portal page fetched and read, list
+    Trade Adjustment Assistance, Jobs for Veterans State Grants and Senior Community Service Employment as combined partner programs
+    and no Perkins; the plans are WIOA Title I to IV material, out) and a Parker Dewey micro-internships page (an outside vendor).
+    The State Technology Program page (the FY25 technology grant requests for proposals) and the K-TIP report page (employment
+    and wage reports) were fetched and read: grant solicitations and data reports, not instruments.'
+- text: 'Board of Regents Rules & Regulations index rows (fetched): Coordinated Institutions (K.A.R. 88-26-5 is seeded;
+    the other seven, fetched and read, are left out: 88-26-1 Definitions prints ''career technical certificate'' once inside a definition
+    of the certificate award; 88-26-6 Approval of programs prints only ''career technical certificate'' of the scope terms and is
+    the approval rule for every program an institution offers, which corpus 3 owns (the inclusion test: a provision that applies
+    to all programs goes to the corpus that owns its subject; the owner can reverse this for 88-26-1 and 88-26-6 together by adding
+    ''career technical certificate'' to cte_terms, which would admit every state''s certificate rules that print it); 88-26-2 Accreditation; 88-26-3 Admissions, general academic eligibility for any community college
+    or technical college; 88-26-4 Credit, general transfer credit, corpus 4; 88-26-7 and 88-26-8, residence for state aid purposes);
+    AO-K to Work Program (K.A.R. 88-25-1 to 88-25-5, fetched and read: the Accelerating Opportunity: Kansas program combines adult
+    education with CTE credentials and awards a high school equivalency credential, adult education under WIOA Title II with integrated
+    education and training, corpus 2); and the rows Phased Retirement, Qualified Admissions, Private Postsecondary, Residency,
+    Student Health Insurance, GED, Kansas Promise Scholarship (student aid, corpus 5) and the proposed Qualified Admissions regulations
+    and economic impact statement (not opened: out by their titles, general admissions, student and employee matters, and proposals).'
+- text: 'Kansas Administrative Regulations of other agencies (the Kansas State Department of Education''s article 91 rules on teacher
+    licensure and CTE, and others): the Secretary of State''s regulations page, fetched through the Fetcher, links only a search
+    site, and that site''s address (a page of 749 bytes, rules.ks.gov, fetched) is a script-loaded shell with no text, so no regulation
+    outside the Board''s own pages could be read and none was searched. This is a gap, not a finding that no such rule exists;
+    the owner may supply the KSDE rule citations.'
+- text: 'The Kansas State Department of Education pages: the only KSDE address printed in a file fetched in this run (a KSDE Perkins
+    federal accountability page named in the CLNA template) redirected through the Fetcher to ksde.gov and answered 404 (not found;
+    a 404 is not a withdrawal and the page is simply not reachable at that address). No other KSDE page, State Board of Education
+    policy or KSDE CTE handbook was reached, because no fetched page links one. Secondary CTE standards and State Board of Education
+    CTE actions are therefore not held except through the statutes and the plan.'
+- text: 'Executive orders: no official page of the Governor''s executive orders is linked from any page fetched in this run, and
+    an address was not guessed (spec and task rule), so no Kansas executive order on CTE was looked for. This is a gap; the owner
+    may supply the Governor''s executive order index.'
+- text: 'K.S.A. sections found by caption and read, left out: 72-294 (study of an individual career plan of study for each pupil;
+    prints no CTE term and is a study of general school guidance); 74-3274 (Kansas work-study program with career and YES components;
+    student aid, corpus 5); 74-32,143 (adult education programs; adult basic education, WIOA Title II, corpus 2); 74-32,412 (participation
+    in the federal workforce investment act, vocational training funds under WIA; WIOA Title I, in no corpus); 74-32,420 and 74-32,421
+    (articulation agreements and the transfer policy among community colleges, technical colleges and state universities; general
+    transfer and articulation, corpus 4; 74-32,422, the statewide CTE articulation agreement, is seeded); 74-32,423 to 74-32,428
+    (the career technical workforce grant act: grants paid to students, student aid, corpus 5); 74-32,453 to 74-32,455 (contract
+    provisions for technical colleges: indemnification, governing law and mandatory provisions, general public contracting rules
+    that print only ''technical college''); 74-32,457 (change in designation or name of technical college), 74-32,465 (Salina area
+    technical college designation), 74-32,466 (faculty salary and benefits on transfer) and 74-32,467 (plans for accreditation
+    or merger): print no CTE term, institution-specific or employment provisions.'
+- text: 'K.S.A. search method: the Revisor''s chapter indexes for chapters 71, 72, 74 and 75 (fetched through the Fetcher on 2026-12-04)
+    were read for captions that name career technical education, vocational, technical education, technical college, tiered technical,
+    technical program, CTE, work-study or workforce; the sections those captions matched and the rest of their act or article were
+    fetched (94 sections) and read, and the 75 held are seeded. A section whose caption names no such term was not fetched, so
+    a section that uses a CTE term only in its text may be missing. Chapter 75 had no matching caption. Matching captions in K.S.A.
+    chapter 74 not seeded: 74-32,151 to 74-32,155 and 74-32,160 (the workforce development loan program, student aid, corpus 5),
+    74-32,287 (a workforce retention income tax credit), 74-5002s (the Department of Commerce''s division of workforce development)
+    and 74-50,209 (access to workforce training for older Kansans): not CTE as Perkins V section 3(5) defines it. The dual credit
+    act (the Kansas Challenge to Secondary School Students Act, K.S.A. 72-3220 to 72-3224, which the Policy Manual cites) is general
+    dual credit, corpus 4, and was not fetched. K.S.A. 74-32,401 to 74-32,470 is not all CTE law (the same range holds adult education
+    and student aid), so sections were taken one by one.'
+- text: 'Policy Manual sections found by text search of the manual PDF for the CTE term list and left out: III.A.10 Definition of Certificate for Community Colleges and Technical Colleges (defines the Technical Certificate and the Certificate of Completion for every program of a community or technical college; it prints no cte_terms term, and the definition of an award type for all programs is corpus 3''s subject; fetched and read);
+    III.A.2 Transfer and
+    Articulation (including the articulation of technical programs among technical colleges, community colleges and universities,
+    corpus 4); III.A.13 Dual Credit Enrollment (general dual credit, corpus 4; its paragraph 13.b.ii(4) bars school districts from
+    paying tuition for courses funded by Excel in CTE, one sentence of a general policy); III.A.19 Awarding Postsecondary Credit
+    for ACT WorkKeys Credentials (credit for prior learning, corpus 4); III.A.8 Off-Campus Delivery of Academic Courses and Programs
+    (service areas of technical colleges inside a general policy for all institutions); and chapter I and II passages that print
+    ''technical colleges'' only in listing council members. The manual''s TEA membership and powers are in K.S.A. 74-32,401 to
+    74-32,403, held.'
+- text: 'The Perkins V local grant handbook''s companion references: the Kansas Higher Education Data System''s ''TSA Credential
+    Active Listing'' (the list of approved Technical Skills Assessments and Credentials): the grants page says it is downloaded
+    from the KHEDS Program Inventory page, a log-in application whose address is not printed on any page fetched, so it was not
+    reached; it is an open item.'

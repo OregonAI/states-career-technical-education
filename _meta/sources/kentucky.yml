@@ -1,0 +1,2723 @@
+# Kentucky seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Kentucky files Perkins alone (Perkins-only plan; the cover page answers No to a WIOA combined plan), so its plan is cut from KDE's own
+# PDF (one file, 78 pages), not from the DOL WIOA portal; the PDF also carries the cover page, assurances and budget, so no ED portal stub is held.
+# Plan slices (slice: section_start, section_end_before) are strings printed in `pdftotext -layout` output of the file at `url`;
+# a marker ending in a newline is the whole printed line. The state's to_text hook cuts at the first occurrence of section_start and stops before
+# the next section_end_before, and removes the federal Plan Guide's prompt wording (the PDF sets it in bold above the state's answers in section II).
+# Statutes are the Legislative Research Commission's PDF of one section (statute.aspx?id=N); KRS 156.800 to 156.860 (the Office of Career and Technical
+# Education's chapter) is held section by section, except KRS 156.848 (customized
+# training for employers, left out). Regulations are the Commission's own regulation pages (hidden pre-engrossment copy ignored).
+# Blocked: nothing was refused. One request returned a 504 (KDE site map) and one a 404 for a link built from a relative path; neither was retried.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms, or is flagged in why_relevant as counting through its group.
+sources:
+- id: ky-perkins-plan-cover
+  sha256: "84a652c651bbbcb60f04464c450a86663150fce31db39f3e91205c88ff56cc96"
+  url: https://education.ky.gov/CTE/perkins/Documents/KY_Perkins_V_State_Plan.pdf
+  format: pdf
+  citation: Kentucky Perkins V State Plan, FY 2024-27, title page, I. Cover Page and Introduction & Overview
+  title: Title page, I. Cover Page and Introduction & Overview
+  identity_text: I. COVER PAGE
+  doc_type: perkins_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Board of Education, the eligible agency, through the Kentucky Department of Education, Office of Career
+    and Technical Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Perkins V
+
+      '
+    section_end_before: II. NARRATIVE DESCRIPTIONS
+  why_relevant: 'The state''s own filing of the plan (a Perkins-only plan: the cover page answers ''No'' to a WIOA combined
+    plan). It names the Kentucky State Board of Education as eligible agency, the Associate Commissioner of the Office of Career
+    and Technical Education as the responsible person, the plan type, and the introduction and overview. The federal Plan Guide''s
+    prompt wording is left out of the narrative blocks, not the cover.'
+  currency_note: 'Read from the PDF that KDE''s Perkins V Accountability page links as ''Kentucky Perkins V State Plan'' (78
+    pages; the cover block prints ''Date Governor was sent State Plan for signature: February 19, 2024'' and, for the authorized
+    representative''s signature, the date April 8, 2026; the PDF file''s creation date is June 5, 2026), fetched through the
+    Fetcher on 2026-12-04. The plan covers FY 2024-27 (the PDF''s Appendix E levels are FY 2024 to FY 2027). The April 8, 2026
+    signature date is later than the 2024 date, so the text held here is the version signed in 2026; whether ED has approved
+    it is UNVERIFIED here: neither KDE''s page nor the PDF prints an approval letter. Performance levels were revised January
+    13, 2026 (held as ky-perkins-performance-levels-revised-2026).'
+- id: ky-perkins-plan-a
+  sha256: "84a652c651bbbcb60f04464c450a86663150fce31db39f3e91205c88ff56cc96"
+  url: https://education.ky.gov/CTE/perkins/Documents/KY_Perkins_V_State_Plan.pdf
+  format: pdf
+  citation: Kentucky Perkins V State Plan, FY 2024-27, II.A Plan Development and Consultation
+  title: A. Plan Development and Consultation
+  identity_text: A. Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Board of Education, the eligible agency, through the Kentucky Department of Education, Office of Career
+    and Technical Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: II. NARRATIVE DESCRIPTIONS
+    section_end_before: B.   Program Administration and Implementation
+  why_relevant: How the plan was developed with stakeholders, the public comment opportunities and the state's response (Perkins
+    V section 122(d), (e)). One short block; the section's remaining answers refer to the budget and the appendices.
+  currency_note: 'Read from the PDF that KDE''s Perkins V Accountability page links as ''Kentucky Perkins V State Plan'' (78
+    pages; the cover block prints ''Date Governor was sent State Plan for signature: February 19, 2024'' and, for the authorized
+    representative''s signature, the date April 8, 2026; the PDF file''s creation date is June 5, 2026), fetched through the
+    Fetcher on 2026-12-04. The plan covers FY 2024-27 (the PDF''s Appendix E levels are FY 2024 to FY 2027). The April 8, 2026
+    signature date is later than the 2024 date, so the text held here is the version signed in 2026; whether ED has approved
+    it is UNVERIFIED here: neither KDE''s page nor the PDF prints an approval letter. Performance levels were revised January
+    13, 2026 (held as ky-perkins-performance-levels-revised-2026).'
+- id: ky-perkins-plan-b
+  sha256: "84a652c651bbbcb60f04464c450a86663150fce31db39f3e91205c88ff56cc96"
+  url: https://education.ky.gov/CTE/perkins/Documents/KY_Perkins_V_State_Plan.pdf
+  format: pdf
+  citation: Kentucky Perkins V State Plan, FY 2024-27, II.B Program Administration and Implementation
+  title: B. Program Administration and Implementation
+  identity_text: B. Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Board of Education, the eligible agency, through the Kentucky Department of Education, Office of Career
+    and Technical Education
+  tags:
+  - governance
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - special-populations
+  - educators
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: B.   Program Administration and Implementation
+    section_end_before: C.   Fiscal Responsibility
+  why_relevant: 'The state''s answers on its vision, how CTE programs and programs of study are implemented at the secondary
+    and postsecondary levels, special populations and teacher and faculty preparation (Perkins V section 122(d)(1) to (13)):
+    the largest block, about 1,290 lines.'
+  currency_note: 'Read from the PDF that KDE''s Perkins V Accountability page links as ''Kentucky Perkins V State Plan'' (78
+    pages; the cover block prints ''Date Governor was sent State Plan for signature: February 19, 2024'' and, for the authorized
+    representative''s signature, the date April 8, 2026; the PDF file''s creation date is June 5, 2026), fetched through the
+    Fetcher on 2026-12-04. The plan covers FY 2024-27 (the PDF''s Appendix E levels are FY 2024 to FY 2027). The April 8, 2026
+    signature date is later than the 2024 date, so the text held here is the version signed in 2026; whether ED has approved
+    it is UNVERIFIED here: neither KDE''s page nor the PDF prints an approval letter. Performance levels were revised January
+    13, 2026 (held as ky-perkins-performance-levels-revised-2026).'
+- id: ky-perkins-plan-c
+  sha256: "84a652c651bbbcb60f04464c450a86663150fce31db39f3e91205c88ff56cc96"
+  url: https://education.ky.gov/CTE/perkins/Documents/KY_Perkins_V_State_Plan.pdf
+  format: pdf
+  citation: Kentucky Perkins V State Plan, FY 2024-27, II.C Fiscal Responsibility
+  title: C. Fiscal Responsibility
+  identity_text: C. Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Board of Education, the eligible agency, through the Kentucky Department of Education, Office of Career
+    and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: C.   Fiscal Responsibility
+    section_end_before: D.   Accountability for Results
+  why_relevant: How the eligible agency approves eligible recipients for funds, the allocation of funds (the state plan's size,
+    scope and quality criteria are in block B) and the use of funds (Perkins V sections 122(d)(14) to (16)).
+  currency_note: 'Read from the PDF that KDE''s Perkins V Accountability page links as ''Kentucky Perkins V State Plan'' (78
+    pages; the cover block prints ''Date Governor was sent State Plan for signature: February 19, 2024'' and, for the authorized
+    representative''s signature, the date April 8, 2026; the PDF file''s creation date is June 5, 2026), fetched through the
+    Fetcher on 2026-12-04. The plan covers FY 2024-27 (the PDF''s Appendix E levels are FY 2024 to FY 2027). The April 8, 2026
+    signature date is later than the 2024 date, so the text held here is the version signed in 2026; whether ED has approved
+    it is UNVERIFIED here: neither KDE''s page nor the PDF prints an approval letter. Performance levels were revised January
+    13, 2026 (held as ky-perkins-performance-levels-revised-2026).'
+- id: ky-perkins-plan-d
+  sha256: "84a652c651bbbcb60f04464c450a86663150fce31db39f3e91205c88ff56cc96"
+  url: https://education.ky.gov/CTE/perkins/Documents/KY_Perkins_V_State_Plan.pdf
+  format: pdf
+  citation: Kentucky Perkins V State Plan, FY 2024-27, II.D Accountability for Results
+  title: D. Accountability for Results
+  identity_text: D. Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Board of Education, the eligible agency, through the Kentucky Department of Education, Office of Career
+    and Technical Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: D.   Accountability for Results
+    section_end_before: III.   ASSURANCES, CERTIFICATIONS, AND OTHER FORMS
+  why_relevant: The state's performance indicators, definitions (secondary and postsecondary concentrator) and its measurement
+    definition for the program quality indicator (Perkins V section 113). The levels themselves are in Appendix E and, as revised
+    in January 2026, in ky-perkins-performance-levels-revised-2026.
+  currency_note: 'Read from the PDF that KDE''s Perkins V Accountability page links as ''Kentucky Perkins V State Plan'' (78
+    pages; the cover block prints ''Date Governor was sent State Plan for signature: February 19, 2024'' and, for the authorized
+    representative''s signature, the date April 8, 2026; the PDF file''s creation date is June 5, 2026), fetched through the
+    Fetcher on 2026-12-04. The plan covers FY 2024-27 (the PDF''s Appendix E levels are FY 2024 to FY 2027). The April 8, 2026
+    signature date is later than the 2024 date, so the text held here is the version signed in 2026; whether ED has approved
+    it is UNVERIFIED here: neither KDE''s page nor the PDF prints an approval letter. Performance levels were revised January
+    13, 2026 (held as ky-perkins-performance-levels-revised-2026).'
+- id: ky-perkins-plan-iii
+  sha256: "84a652c651bbbcb60f04464c450a86663150fce31db39f3e91205c88ff56cc96"
+  url: https://education.ky.gov/CTE/perkins/Documents/KY_Perkins_V_State_Plan.pdf
+  format: pdf
+  citation: Kentucky Perkins V State Plan, FY 2024-27, III. Assurances, Certifications, and Other Forms
+  title: III. ASSURANCES, CERTIFICATIONS, AND OTHER FORMS
+  identity_text: III. ASSURANCES, CERTIFICATIONS, AND OTHER FORMS
+  doc_type: perkins_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Board of Education, the eligible agency, through the Kentucky Department of Education, Office of Career
+    and Technical Education
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: III.   ASSURANCES, CERTIFICATIONS, AND OTHER FORMS
+    section_end_before: 'APPENDIX A:'
+  why_relevant: The statutory assurances, EDGAR certifications and other forms as printed in the state's own PDF, so the PDF's
+    section III is the source here and no ED portal stub is needed.
+  currency_note: 'Read from the PDF that KDE''s Perkins V Accountability page links as ''Kentucky Perkins V State Plan'' (78
+    pages; the cover block prints ''Date Governor was sent State Plan for signature: February 19, 2024'' and, for the authorized
+    representative''s signature, the date April 8, 2026; the PDF file''s creation date is June 5, 2026), fetched through the
+    Fetcher on 2026-12-04. The plan covers FY 2024-27 (the PDF''s Appendix E levels are FY 2024 to FY 2027). The April 8, 2026
+    signature date is later than the 2024 date, so the text held here is the version signed in 2026; whether ED has approved
+    it is UNVERIFIED here: neither KDE''s page nor the PDF prints an approval letter. Performance levels were revised January
+    13, 2026 (held as ky-perkins-performance-levels-revised-2026).'
+- id: ky-perkins-plan-appendix-a
+  sha256: "84a652c651bbbcb60f04464c450a86663150fce31db39f3e91205c88ff56cc96"
+  url: https://education.ky.gov/CTE/perkins/Documents/KY_Perkins_V_State_Plan.pdf
+  format: pdf
+  citation: Kentucky Perkins V State Plan, FY 2024-27, Appendix A, Summary of Public Comments
+  title: 'APPENDIX A: SUMMARY OF PUBLIC COMMENTS'
+  identity_text: 'APPENDIX A: SUMMARY OF PUBLIC COMMENTS'
+  doc_type: perkins_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Board of Education, the eligible agency, through the Kentucky Department of Education, Office of Career
+    and Technical Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'APPENDIX A:'
+    section_end_before: 'APPENDIX B:'
+  why_relevant: The public comments on the state determined performance levels and the state's responses (Perkins V section
+    122(e)).
+  currency_note: 'Read from the PDF that KDE''s Perkins V Accountability page links as ''Kentucky Perkins V State Plan'' (78
+    pages; the cover block prints ''Date Governor was sent State Plan for signature: February 19, 2024'' and, for the authorized
+    representative''s signature, the date April 8, 2026; the PDF file''s creation date is June 5, 2026), fetched through the
+    Fetcher on 2026-12-04. The plan covers FY 2024-27 (the PDF''s Appendix E levels are FY 2024 to FY 2027). The April 8, 2026
+    signature date is later than the 2024 date, so the text held here is the version signed in 2026; whether ED has approved
+    it is UNVERIFIED here: neither KDE''s page nor the PDF prints an approval letter. Performance levels were revised January
+    13, 2026 (held as ky-perkins-performance-levels-revised-2026).'
+- id: ky-perkins-plan-appendix-b
+  sha256: "84a652c651bbbcb60f04464c450a86663150fce31db39f3e91205c88ff56cc96"
+  url: https://education.ky.gov/CTE/perkins/Documents/KY_Perkins_V_State_Plan.pdf
+  format: pdf
+  citation: Kentucky Perkins V State Plan, FY 2024-27, Appendix B, Local Application and CLNA Tool
+  title: 'APPENDIX B: LOCAL APPLICATION AND COMPREHENSIVE LOCAL NEEDS ASSESSMENT (CLNA) TOOL'
+  identity_text: 'APPENDIX B: LOCAL APPLICATION AND COMPREHENSIVE LOCAL NEEDS ASSESSMENT (CLNA) TOOL'
+  doc_type: perkins_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Board of Education, the eligible agency, through the Kentucky Department of Education, Office of Career
+    and Technical Education
+  tags:
+  - funding
+  - accountability
+  - special-populations
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'APPENDIX B:'
+    section_end_before: 'APPENDIX C:'
+  why_relevant: 'The local application and comprehensive local needs assessment tool that the plan adopts for eligible recipients
+    (Perkins V sections 134 and 135): the questions recipients must answer and the evidence they must show.'
+  currency_note: 'Read from the PDF that KDE''s Perkins V Accountability page links as ''Kentucky Perkins V State Plan'' (78
+    pages; the cover block prints ''Date Governor was sent State Plan for signature: February 19, 2024'' and, for the authorized
+    representative''s signature, the date April 8, 2026; the PDF file''s creation date is June 5, 2026), fetched through the
+    Fetcher on 2026-12-04. The plan covers FY 2024-27 (the PDF''s Appendix E levels are FY 2024 to FY 2027). The April 8, 2026
+    signature date is later than the 2024 date, so the text held here is the version signed in 2026; whether ED has approved
+    it is UNVERIFIED here: neither KDE''s page nor the PDF prints an approval letter. Performance levels were revised January
+    13, 2026 (held as ky-perkins-performance-levels-revised-2026).'
+- id: ky-perkins-plan-appendix-c
+  sha256: "84a652c651bbbcb60f04464c450a86663150fce31db39f3e91205c88ff56cc96"
+  url: https://education.ky.gov/CTE/perkins/Documents/KY_Perkins_V_State_Plan.pdf
+  format: pdf
+  citation: Kentucky Perkins V State Plan, FY 2024-27, Appendix C, Glossary of Key Terms, Abbreviations and Definitions
+  title: 'APPENDIX C: GLOSSARY OF KEY TERMS, ABBREVIATIONS AND DEFINITIONS'
+  identity_text: 'APPENDIX C: GLOSSARY OF KEY TERMS, ABBREVIATIONS AND DEFINITIONS'
+  doc_type: perkins_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Board of Education, the eligible agency, through the Kentucky Department of Education, Office of Career
+    and Technical Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'APPENDIX C:'
+    section_end_before: 'APPENDIX D:'
+  why_relevant: The plan's own glossary of terms and abbreviations.
+  currency_note: 'Read from the PDF that KDE''s Perkins V Accountability page links as ''Kentucky Perkins V State Plan'' (78
+    pages; the cover block prints ''Date Governor was sent State Plan for signature: February 19, 2024'' and, for the authorized
+    representative''s signature, the date April 8, 2026; the PDF file''s creation date is June 5, 2026), fetched through the
+    Fetcher on 2026-12-04. The plan covers FY 2024-27 (the PDF''s Appendix E levels are FY 2024 to FY 2027). The April 8, 2026
+    signature date is later than the 2024 date, so the text held here is the version signed in 2026; whether ED has approved
+    it is UNVERIFIED here: neither KDE''s page nor the PDF prints an approval letter. Performance levels were revised January
+    13, 2026 (held as ky-perkins-performance-levels-revised-2026).'
+- id: ky-perkins-plan-appendix-d
+  sha256: "84a652c651bbbcb60f04464c450a86663150fce31db39f3e91205c88ff56cc96"
+  url: https://education.ky.gov/CTE/perkins/Documents/KY_Perkins_V_State_Plan.pdf
+  format: pdf
+  citation: Kentucky Perkins V State Plan, FY 2024-27, Appendix D, Budget
+  title: 'APPENDIX D: BUDGET'
+  identity_text: 'APPENDIX D: BUDGET'
+  doc_type: perkins_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Board of Education, the eligible agency, through the Kentucky Department of Education, Office of Career
+    and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'APPENDIX D:'
+    section_end_before: 'APPENDIX E:'
+  why_relevant: The budget as filed in the plan PDF (the plan's required budget form).
+  currency_note: 'Read from the PDF that KDE''s Perkins V Accountability page links as ''Kentucky Perkins V State Plan'' (78
+    pages; the cover block prints ''Date Governor was sent State Plan for signature: February 19, 2024'' and, for the authorized
+    representative''s signature, the date April 8, 2026; the PDF file''s creation date is June 5, 2026), fetched through the
+    Fetcher on 2026-12-04. The plan covers FY 2024-27 (the PDF''s Appendix E levels are FY 2024 to FY 2027). The April 8, 2026
+    signature date is later than the 2024 date, so the text held here is the version signed in 2026; whether ED has approved
+    it is UNVERIFIED here: neither KDE''s page nor the PDF prints an approval letter. Performance levels were revised January
+    13, 2026 (held as ky-perkins-performance-levels-revised-2026).'
+- id: ky-perkins-plan-appendix-e
+  sha256: "84a652c651bbbcb60f04464c450a86663150fce31db39f3e91205c88ff56cc96"
+  url: https://education.ky.gov/CTE/perkins/Documents/KY_Perkins_V_State_Plan.pdf
+  format: pdf
+  citation: Kentucky Perkins V State Plan, FY 2024-27, Appendix E, State Determined Performance Levels
+  title: 'APPENDIX E: STATE DETERMINED PERFORMANCE LEVELS'
+  identity_text: 'APPENDIX E: STATE DETERMINED PERFORMANCE LEVELS'
+  doc_type: perkins_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Board of Education, the eligible agency, through the Kentucky Department of Education, Office of Career
+    and Technical Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'APPENDIX E:'
+    section_end_before: 'APPENDIX F:'
+  why_relevant: The baseline level and FY 2024 to FY 2027 performance levels for each indicator as filed. Several secondary
+    levels were revised in January 2026 (see ky-perkins-performance-levels-revised-2026).
+  currency_note: 'Read from the PDF that KDE''s Perkins V Accountability page links as ''Kentucky Perkins V State Plan'' (78
+    pages; the cover block prints ''Date Governor was sent State Plan for signature: February 19, 2024'' and, for the authorized
+    representative''s signature, the date April 8, 2026; the PDF file''s creation date is June 5, 2026), fetched through the
+    Fetcher on 2026-12-04. The plan covers FY 2024-27 (the PDF''s Appendix E levels are FY 2024 to FY 2027). The April 8, 2026
+    signature date is later than the 2024 date, so the text held here is the version signed in 2026; whether ED has approved
+    it is UNVERIFIED here: neither KDE''s page nor the PDF prints an approval letter. Performance levels were revised January
+    13, 2026 (held as ky-perkins-performance-levels-revised-2026).'
+- id: ky-perkins-performance-levels-revised-2026
+  sha256: "e9697d570606a08d6f0bc4f9ece446f2ff32665d8c8289c3445b07668bdebcda"
+  url: https://education.ky.gov/CTE/perkins/Documents/Perkins_V_Performance_Measures.pdf
+  format: pdf
+  citation: Perkins V State Levels of Performance Revised (January 13, 2026)
+  title: Perkins V State Levels of Performance Revised
+  doc_type: perkins_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Department of Education, Office of Career and Technical Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: The state's revised state determined levels of performance for the 2024-27 plan (secondary and postsecondary),
+    dated January 13, 2026, with the definitions of a concentrator and each indicator. Posted by KDE on its Perkins V Accountability
+    page; it replaces the academic attainment baselines and levels in Appendix E of the plan PDF.
+  currency_note: Read through the Fetcher on 2026-12-04 from the link 'Perkins V Performance Measures' on KDE's Perkins V Accountability
+    page. Whether ED has approved this revision is UNVERIFIED.
+- id: ky-krs-156-800
+  sha256: "74a50717b28cfbccc2848c33adcc624c5deb124f2a2ab5a37266621226475a6b"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42150
+  format: pdf
+  citation: KRS 156.800
+  title: KRS 156.800 Definitions for KRS 156.800 to 156.860.
+  identity_text: Definitions for KRS 156.800 to 156.860.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Definitions for KRS 156.800 to 156.860, the Office''s personnel and organization sections. Part of KRS 156.800
+    to 156.860, the Office of Career and Technical Education''s chapter (taken whole: the group is CTE law because it governs
+    the Office and its certified and equivalent staff; a few of these sections print no term from cte_terms, which counts through
+    the group, see open questions in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-802
+  sha256: "1bc573f89f77acbaabfa08004afc1d89c1adab8f5a91e9ee0aced34b1dd30cd9"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=58168
+  format: pdf
+  citation: KRS 156.802
+  title: KRS 156.802 Office of Career and Technical Education -- Kentucky Board of Education.
+  identity_text: Office of Career and Technical Education -- Kentucky Board of Education.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: Creates the Office of Career and Technical Education within the Department of Education, gives the Department
+    responsibility for the state-operated secondary area vocational education and technology centers and the FFA Leadership
+    Training Center, requires the Kentucky Board of Education to set program standards, and designates the Board the eligible
+    agency for Perkins plans (subsection (5)).
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-804
+  sha256: "6bfbc7384a8ce3417c7e2f085326d522482c25c05fa66dfa0028f1e0c0b6cb1a"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42157
+  format: pdf
+  citation: KRS 156.804
+  title: KRS 156.804 Organizational structure of Office of Career and Technical Education -- Ombudsman.
+  identity_text: Organizational structure of Office of Career and Technical Education -- Ombudsman.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The Office''s organizational structure: an assistant to the commissioner, an ombudsman, and the attached Kentucky
+    Technical Education Personnel Board. Part of KRS 156.800 to 156.860, the Office of Career and Technical Education''s chapter
+    (taken whole: the group is CTE law because it governs the Office and its certified and equivalent staff; a few of these
+    sections print no term from cte_terms, which counts through the group, see open questions in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-806
+  sha256: "46d3a9bcc9e786392d0c998bf790ac26527bf90e9982b048813fd2c4d17db865"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=52375
+  format: pdf
+  citation: KRS 156.806
+  title: KRS 156.806 Career and Technical Education Advisory Committee -- Purpose -- Members.
+  identity_text: Career and Technical Education Advisory Committee -- Purpose -- Members.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Establishes the Career and Technical Education Advisory Committee, its purpose and members.
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-808
+  sha256: "df709977512bc62507696a7c71a65411c7102ba1482b0e5df805d86cbcdd2231"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=58172
+  format: pdf
+  citation: KRS 156.808
+  title: KRS 156.808 Personnel of Office of Career and Technical Education -- Administrative regulations -- Appeals to Kentucky
+    Technical Education Personnel Board.
+  identity_text: Personnel of Office of Career and Technical Education -- Administrative regulations -- Appeals to Kentucky
+    Technical Education Personnel Board.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Personnel of the Office: administrative regulations and appeals to the Kentucky Technical Education Personnel
+    Board. Part of KRS 156.800 to 156.860, the Office of Career and Technical Education''s chapter (taken whole: the group is
+    CTE law because it governs the Office and its certified and equivalent staff; a few of these sections print no term from
+    cte_terms, which counts through the group, see open questions in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-810
+  sha256: "80606e8cc25c4f60f7aebfd8857a82a9c6d72ebec4bd41fc5ad0ea83db67033e"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42161
+  format: pdf
+  citation: KRS 156.810
+  title: KRS 156.810 Posting of full-time vacancies.
+  identity_text: Posting of full-time vacancies.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Posting of full-time vacancies. Part of KRS 156.800 to 156.860, the Office of Career and Technical Education''s
+    chapter (taken whole: the group is CTE law because it governs the Office and its certified and equivalent staff; a few of
+    these sections print no term from cte_terms, which counts through the group, see open questions in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-812
+  sha256: "02754c19f857e9de3d46aa638481beeb3a7b52c4419d4f872141f4363b63edd9"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42163
+  format: pdf
+  citation: KRS 156.812
+  title: KRS 156.812 Employee benefits.
+  identity_text: Employee benefits.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Employee benefits. Part of KRS 156.800 to 156.860, the Office of Career and Technical Education''s chapter
+    (taken whole: the group is CTE law because it governs the Office and its certified and equivalent staff; a few of these
+    sections print no term from cte_terms, which counts through the group, see open questions in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-814
+  sha256: "54c5ec6e855f217bc030180d9aa3314fef518f2ca20f40af35e5f7037127b5e2"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42165
+  format: pdf
+  citation: KRS 156.814
+  title: KRS 156.814 Personnel files.
+  identity_text: Personnel files.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Personnel files. Part of KRS 156.800 to 156.860, the Office of Career and Technical Education''s chapter (taken
+    whole: the group is CTE law because it governs the Office and its certified and equivalent staff; a few of these sections
+    print no term from cte_terms, which counts through the group, see open questions in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-816
+  sha256: "e9e267264152a869ab6060f474b9dc05b22bcd4a5b84ccf22db19bbcc76d9a53"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42167
+  format: pdf
+  citation: KRS 156.816
+  title: KRS 156.816 Grounds for refusal to consider or to disqualify an applicant for, or to remove a person from, a certified
+    or equivalent position.
+  identity_text: Grounds for refusal to consider or to disqualify an applicant for, or to remove a person from, a certified
+    or equivalent position.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Grounds for refusal to consider, disqualify or remove a person from a certified or equivalent position. Part
+    of KRS 156.800 to 156.860, the Office of Career and Technical Education''s chapter (taken whole: the group is CTE law because
+    it governs the Office and its certified and equivalent staff; a few of these sections print no term from cte_terms, which
+    counts through the group, see open questions in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-818
+  sha256: "c3321c9181a009e8132d32e515008be98eb4c6b1917531c04eaf1852bec0a6f7"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42169
+  format: pdf
+  citation: KRS 156.818
+  title: KRS 156.818 Criminal conviction as grounds for disciplinary action.
+  identity_text: Criminal conviction as grounds for disciplinary action.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Criminal conviction as grounds for disciplinary action. Part of KRS 156.800 to 156.860, the Office of Career
+    and Technical Education''s chapter (taken whole: the group is CTE law because it governs the Office and its certified and
+    equivalent staff; a few of these sections print no term from cte_terms, which counts through the group, see open questions
+    in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-820
+  sha256: "a18587bb325c6b51e31843d14535028eb3b1dd4876780c18ec21cb59f920adf7"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42171
+  format: pdf
+  citation: KRS 156.820
+  title: KRS 156.820 Employees with continuing status -- Appeals.
+  identity_text: Employees with continuing status -- Appeals.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Employees with continuing status and their appeals. Part of KRS 156.800 to 156.860, the Office of Career and
+    Technical Education''s chapter (taken whole: the group is CTE law because it governs the Office and its certified and equivalent
+    staff; a few of these sections print no term from cte_terms, which counts through the group, see open questions in the build
+    report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-822
+  sha256: "7739b43414622e704529ba573c604eb3e7321305417d6152d272cd29f5416c6b"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42173
+  format: pdf
+  citation: KRS 156.822
+  title: KRS 156.822 Appeal from final order of board.
+  identity_text: Appeal from final order of board.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Appeal from a final order of the Personnel Board. Part of KRS 156.800 to 156.860, the Office of Career and
+    Technical Education''s chapter (taken whole: the group is CTE law because it governs the Office and its certified and equivalent
+    staff; a few of these sections print no term from cte_terms, which counts through the group, see open questions in the build
+    report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-824
+  sha256: "ffd63618eea849ad9ce2359d91aad56c8a0353556a5f1d8edd4ff66895c5c107"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=50933
+  format: pdf
+  citation: KRS 156.824
+  title: KRS 156.824 Payment of reinstated employee.
+  identity_text: Payment of reinstated employee.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Payment of a reinstated employee. Part of KRS 156.800 to 156.860, the Office of Career and Technical Education''s
+    chapter (taken whole: the group is CTE law because it governs the Office and its certified and equivalent staff; a few of
+    these sections print no term from cte_terms, which counts through the group, see open questions in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-826
+  sha256: "079c8daca9d969651115acecd8f0913a910937beddc780c16473c1e9000ee6de"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42177
+  format: pdf
+  citation: KRS 156.826
+  title: KRS 156.826 Employment status.
+  identity_text: Employment status.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Employment status and probationary periods. Part of KRS 156.800 to 156.860, the Office of Career and Technical
+    Education''s chapter (taken whole: the group is CTE law because it governs the Office and its certified and equivalent staff;
+    a few of these sections print no term from cte_terms, which counts through the group, see open questions in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-828
+  sha256: "0fab6dae48b72ef1476f0de9867e0a55ba8f5421f045007d8147da3b49951608"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42179
+  format: pdf
+  citation: KRS 156.828
+  title: KRS 156.828 Employee evaluations.
+  identity_text: Employee evaluations.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Employee evaluations. Part of KRS 156.800 to 156.860, the Office of Career and Technical Education''s chapter
+    (taken whole: the group is CTE law because it governs the Office and its certified and equivalent staff; a few of these
+    sections print no term from cte_terms, which counts through the group, see open questions in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-830
+  sha256: "287eb4aca4c7d393e136efdb122596267b2594290aca45d277084c755ecfd1ac"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42181
+  format: pdf
+  citation: KRS 156.830
+  title: KRS 156.830 Coercion of employees prohibited -- Lay-off priorities.
+  identity_text: Coercion of employees prohibited -- Lay-off priorities.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Coercion of employees prohibited; lay-off priorities. Part of KRS 156.800 to 156.860, the Office of Career
+    and Technical Education''s chapter (taken whole: the group is CTE law because it governs the Office and its certified and
+    equivalent staff; a few of these sections print no term from cte_terms, which counts through the group, see open questions
+    in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-832
+  sha256: "0e4ec35760cfc9021372d0d97e87ed9b802d452d9c0e036d27aa48d54c031083"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42183
+  format: pdf
+  citation: KRS 156.832
+  title: KRS 156.832 Procedures for lay-offs.
+  identity_text: Procedures for lay-offs.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Procedures for lay-offs. Part of KRS 156.800 to 156.860, the Office of Career and Technical Education''s chapter
+    (taken whole: the group is CTE law because it governs the Office and its certified and equivalent staff; a few of these
+    sections print no term from cte_terms, which counts through the group, see open questions in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-834
+  sha256: "f138e1fd81b986c92da1ed9b0f30d7e4cc15b1dc651ca354836b0147209bc3a1"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42185
+  format: pdf
+  citation: KRS 156.834
+  title: KRS 156.834 Appeal to board of lay-off by continuing status employee.
+  identity_text: Appeal to board of lay-off by continuing status employee.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Appeal to the Board of a lay-off by a continuing status employee. Part of KRS 156.800 to 156.860, the Office
+    of Career and Technical Education''s chapter (taken whole: the group is CTE law because it governs the Office and its certified
+    and equivalent staff; a few of these sections print no term from cte_terms, which counts through the group, see open questions
+    in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-836
+  sha256: "58fd026f997286042d6feb593a8fa450ce63883e6237582646557d72ab2daf78"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42187
+  format: pdf
+  citation: KRS 156.836
+  title: KRS 156.836 Appeal of board's final order relating to lay-off of continuing status employee.
+  identity_text: Appeal of board's final order relating to lay-off of continuing status employee.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Appeal of the Board''s final order on a lay-off. Part of KRS 156.800 to 156.860, the Office of Career and Technical
+    Education''s chapter (taken whole: the group is CTE law because it governs the Office and its certified and equivalent staff;
+    a few of these sections print no term from cte_terms, which counts through the group, see open questions in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-838
+  sha256: "c1d4bb340568b3da0c750e48046f72a344946ff1b246c0fd5d4a173e27643bf6"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42189
+  format: pdf
+  citation: KRS 156.838
+  title: KRS 156.838 Prohibited activities.
+  identity_text: Prohibited activities.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Prohibited activities. Part of KRS 156.800 to 156.860, the Office of Career and Technical Education''s chapter
+    (taken whole: the group is CTE law because it governs the Office and its certified and equivalent staff; a few of these
+    sections print no term from cte_terms, which counts through the group, see open questions in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-840
+  sha256: "b18f8065761931b32d3782d31e07858e18e3a02f1c0abb4247616d4424db9a11"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42191
+  format: pdf
+  citation: KRS 156.840
+  title: KRS 156.840 Kentucky Technical Education Personnel Board.
+  identity_text: Kentucky Technical Education Personnel Board.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: Establishes the Kentucky Technical Education Personnel Board, its five members and appeals under KRS 156.800
+    to 156.860.
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-842
+  sha256: "511c9c18cd0f6661cdb5c8b8b6d97bead17f0f892c12c747b293ee2d60da32e4"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42193
+  format: pdf
+  citation: KRS 156.842
+  title: KRS 156.842 Office of Career and Technical Education to manage state-operated secondary area vocational education and
+    technology centers.
+  identity_text: Office of Career and Technical Education to manage state-operated secondary area vocational education and technology
+    centers.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: The Office manages and controls the state-operated secondary area vocational education and technology centers
+    and their programs and services.
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-844
+  sha256: "f8884209778f60a2c16f18272796a690b4d3f6aeb26fe6b274a9c9261a2bab70"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=50715
+  format: pdf
+  citation: KRS 156.844
+  title: KRS 156.844 Local board's petition to commissioner of education seeking power to manage and control state-operated
+    secondary vocational education and technology center -- Issues related to transfer of employees.
+  identity_text: Local board's petition to commissioner of education seeking power to manage and control state-operated secondary
+    vocational education and technology center -- Issues related to transfer of employees.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: A local board of education's petition to the commissioner to take over management and control of a state-operated
+    center, and the transfer of employees.
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-846
+  sha256: "300b9e76e812337f6e5b463344f7c01cc1d9d93e22bfad785f09dca7bdbb8998"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42155
+  format: pdf
+  citation: KRS 156.846
+  title: KRS 156.846 Local board's power to relinquish management and control of vocational education center -- Issues related
+    to transfer of employees.
+  identity_text: Local board's power to relinquish management and control of vocational education center -- Issues related to
+    transfer of employees.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: A local board may relinquish management and control of a vocational education center to the Department, with
+    approval of the Kentucky Board of Education, and the transfer of employees.
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-850
+  sha256: "2005fe8d8997b81de55a326d4f4cc59c9f50ee40d9418f5c23ced1c4fad618fd"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42197
+  format: pdf
+  citation: KRS 156.850
+  title: KRS 156.850 Federal acts relating to vocational education accepted.
+  identity_text: Federal acts relating to vocational education accepted.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'Accepts the federal vocational education Acts (the section''s caption: ''Federal acts relating to vocational
+    education accepted'').'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-852
+  sha256: "94550530044d579c6b1cae318e54e69e11770e0ebeb90c888583ce4f2f2669cb"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42199
+  format: pdf
+  citation: KRS 156.852
+  title: KRS 156.852 Kentucky Board of Education authorized to carry out vocational education programs.
+  identity_text: Kentucky Board of Education authorized to carry out vocational education programs.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Authorizes the Kentucky Board of Education to carry out vocational education programs.
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-854
+  sha256: "ca943794a54bc7e60aab81c347a2d775510ce032849552009e30dadb2df7557b"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42201
+  format: pdf
+  citation: KRS 156.854
+  title: KRS 156.854 State Treasurer custodian of funds.
+  identity_text: State Treasurer custodian of funds.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The State Treasurer as custodian of funds (caption: ''State Treasurer custodian of funds''). Part of KRS 156.800
+    to 156.860, the Office of Career and Technical Education''s chapter (taken whole: the group is CTE law because it governs
+    the Office and its certified and equivalent staff; a few of these sections print no term from cte_terms, which counts through
+    the group, see open questions in the build report).'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-856
+  sha256: "021617d70f24a7aa3ae746adbdb994d89ec841ccf5ad174fa813e2878281cf76"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42203
+  format: pdf
+  citation: KRS 156.856
+  title: KRS 156.856 Tuition and fees in secondary area vocational education and technology centers.
+  identity_text: Tuition and fees in secondary area vocational education and technology centers.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'Tuition and fees in secondary area vocational education and technology centers: free to residents; the Board
+    fixes rates for adults enrolled in secondary programs; postsecondary students pay Council and KCTCS rates.'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-858
+  sha256: "ca91b37d66334416ef7ab75ecb8c5389050cfe46e4dc7b71a66584778c2377c9"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42205
+  format: pdf
+  citation: KRS 156.858
+  title: KRS 156.858 Liability insurance for motor vehicles owned or operated by office in vocational schools and centers.
+  identity_text: Liability insurance for motor vehicles owned or operated by office in vocational schools and centers.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: Liability insurance for motor vehicles owned or operated by the Office in vocational schools and centers.
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-156-860
+  sha256: "bfe82b8b08184cb24a53af026f8be7e2717abd242f6b8497e8f212b232419911"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42207
+  format: pdf
+  citation: KRS 156.860
+  title: KRS 156.860 Medical and accident insurance for students.
+  identity_text: Medical and accident insurance for students.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - funding
+  - special-populations
+  - level-secondary
+  recheck: monthly
+  why_relevant: Medical and accident insurance for students in the centers.
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-157-069
+  sha256: "e8740e74f40832c3d483e37c11985de866eb63ba13f78544acfa67c3153c8dc4"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57841
+  format: pdf
+  citation: KRS 157.069
+  title: KRS 157.069 Definitions -- Distribution of general funds for technology centers and converted career and technical
+    education centers -- Career and technical education innovation and support fund -- Distribution of funds to state- operated
+    area technology centers and locally operated career and technical education -- Oversight by the Office of Career and Technical
+    Education -- Administrative regulations -- Publication of information on Kentucky Department of Education website.
+  identity_text: Definitions -- Distribution of general funds for technology centers and converted career and technical education
+    centers -- Career and technical education innovation and support fund -- Distribution of funds to state- operated area technology
+    centers and locally operated career and technical education -- Oversight by the Office of Career and Technical Education
+    -- Administrative regulations -- Publication of information on Kentucky Department of Education website.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - funding
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: Distribution of general funds for technology centers and converted CTE centers, the CTE innovation and support
+    fund, supplemental funding with weighted high-cost full-time equivalents, oversight by the Office, and the publication duties
+    in subsection (8) (the program list with its high-cost or general-cost designation, which is held as the 2026-27 pathway
+    weights document).
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-157-072
+  sha256: "19e0747563604d6f0d6361ead6690fb4076ce1f2788b313d1518e7e8cdb771c2"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=40074
+  format: pdf
+  citation: KRS 157.072
+  title: KRS 157.072 Career and technical education accessibility fund.
+  identity_text: Career and technical education accessibility fund.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - funding
+  - programs-of-study
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: 'The CTE accessibility fund: career academies and programs of study the fund supports.'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-158-7603
+  sha256: "d62a61f4e0258bce8cf01b9c1c887a9930f49a542e842c88fcbf18d1f597f80d"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=3581
+  format: pdf
+  citation: KRS 158.7603
+  title: KRS 158.7603 School-to-Careers Grant Program -- Authority for administrative regulations -- Advisory committee.
+  identity_text: School-to-Careers Grant Program -- Authority for administrative regulations -- Advisory committee.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - funding
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: The School-to-Careers Grant Program and its advisory committee, which names vocational education.
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-158-810
+  sha256: "fdfe462d558dd4c86780d13fc24e11ca18e4a9798128cdd260c6bb56e76c1d40"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=40071
+  format: pdf
+  citation: KRS 158.810
+  title: KRS 158.810 Definitions for KRS 158.810 to 158.816.
+  identity_text: Definitions for KRS 158.810 to 158.816.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - programs-of-study
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: Definitions for KRS 158.810 to 158.816, including career pathway, career pathway program of study and technical
+    preparation.
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-158-812
+  sha256: "951babd433be899041d988ffd18b5474c09794d3ffd6b5fae0b6022988046adc"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=40070
+  format: pdf
+  citation: KRS 158.812
+  title: KRS 158.812 Legislative intent, findings, and declarations.
+  identity_text: Legislative intent, findings, and declarations.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: Legislative intent and findings for rigorous academic and career and technical education programs and career
+    pathway programs.
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-158-814
+  sha256: "f8737be0cff7a69f66e8f65e757e723ee5f5006ee9eb0901e272fdf40c895722"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42221
+  format: pdf
+  citation: KRS 158.814
+  title: KRS 158.814 Comprehensive plan on secondary career and technical education programs -- Consultation with Career and
+    Technical Education Advisory Committee.
+  identity_text: Comprehensive plan on secondary career and technical education programs -- Consultation with Career and Technical
+    Education Advisory Committee.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: The comprehensive plan on secondary CTE programs and consultation with the CTE Advisory Committee.
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-158-816
+  sha256: "70cc0ac0567c0e7bd21f9ae2e0a0d2703a225244b181e4b92129d2a54e5af904"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42222
+  format: pdf
+  citation: KRS 158.816
+  title: KRS 158.816 Annual statewide analysis and report of academic achievement of technical education students -- Assistance
+    plan -- Occupation skill standards and assessments.
+  identity_text: Annual statewide analysis and report of academic achievement of technical education students -- Assistance
+    plan -- Occupation skill standards and assessments.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - accountability
+  - credentials
+  - level-secondary
+  recheck: monthly
+  why_relevant: Annual statewide analysis and report of the academic achievement of technical education students, the assistance
+    plan, and occupation skill standards and assessments.
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-164-296
+  sha256: "2f446dc823bca417d2b1a24eb810d8a47b4664d8d73e5cc18dba2b9d8a76550b"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=4254
+  format: pdf
+  citation: KRS 164.296
+  title: KRS 164.296 Vocational and nonvocational programs at state universities -- Joint programming -- Review of programs
+    below associate level.
+  identity_text: Vocational and nonvocational programs at state universities -- Joint programming -- Review of programs below
+    associate level.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - program-approval
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: 'Vocational and nonvocational programs at state universities: joint programming and review of programs below
+    the associate level.'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-164-580
+  sha256: "1e0472dc8b8a777b0240ea8df381a5168451dc9b6634b8c2b0eb869505bc1a3f"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57977
+  format: pdf
+  citation: KRS 164.580
+  title: KRS 164.580 Kentucky Community and Technical College System -- Curricula -- Goals -- Degree, certificate, and diploma
+    programs -- Duties of president.
+  identity_text: Kentucky Community and Technical College System -- Curricula -- Goals -- Degree, certificate, and diploma programs
+    -- Duties of president.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - program-approval
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'The Kentucky Community and Technical College System''s curricula and goals: technical and semiprofessional
+    programs of two years or less, degree, certificate and diploma programs.'
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-krs-164-5805
+  sha256: "c96b5829a1ebeb78ee23c946999533526606af7921ad87d9b1367fd211617eda"
+  url: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=47325
+  format: pdf
+  citation: KRS 164.5805
+  title: KRS 164.5805 Transfer of assets, liabilities, and staff positions of Kentucky Tech System -- Employee benefits and
+    salaries of transferred employees -- Rules governing transferred employees.
+  identity_text: Transfer of assets, liabilities, and staff positions of Kentucky Tech System -- Employee benefits and salaries
+    of transferred employees -- Rules governing transferred employees.
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - level-postsecondary
+  - level-secondary
+  recheck: monthly
+  why_relevant: The transfer of the Kentucky Tech System's assets, liabilities and staff to the KCTCS (a CTE system moved from
+    the Department to the colleges).
+  currency_note: Read from the Legislative Research Commission's PDF of the section, fetched through the Fetcher on 2026-12-04.
+    The PDF prints the section's effective date and history; the section is held whole.
+- id: ky-kar-705-4-041
+  sha256: "1656bf1b13546ee678b0d9db4a6bfee13a64e28ddb46b16431031fd2fb554836"
+  url: https://apps.legislature.ky.gov/law/kar/titles/705/004/041/
+  format: html
+  citation: 705 KAR 4:041
+  title: 705 KAR 4:041. Work-based learning program standards.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - work-based-learning
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: The Kentucky Board of Education's standards for work-based learning programs, which incorporates the Kentucky
+    Work-Based Learning Manual (August 2023) by reference (held as ky-wbl-manual).
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-705-4-081
+  sha256: "fe7fd0d9267a499a4c7fd398fe1c116bd4ce00c9802e900547db6726ff99c022"
+  url: https://apps.legislature.ky.gov/law/kar/titles/705/004/081/
+  format: html
+  citation: 705 KAR 4:081
+  title: 705 KAR 4:081. FFA Leadership Training Center.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: The operation of the Kentucky FFA Leadership Training Center at Hardinsburg as part of the state agribusiness
+    education program.
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-705-4-231
+  sha256: "923ec89fc5545e51909b63b775da00752146bc318f44fbac9dc0539822e1f8ae"
+  url: https://apps.legislature.ky.gov/law/kar/titles/705/004/231/
+  format: html
+  citation: 705 KAR 4:231
+  title: 705 KAR 4:231. General program standards for secondary career and technical education programs.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - program-approval
+  - programs-of-study
+  - credentials
+  - accountability
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The Board''s general program standards for secondary CTE programs: the state-approved four-course pathway sequence
+    in the Department''s program of studies (section 12, which makes the program of studies directories binding), industry-recognized
+    certificates, exceptions requests and program assessment.'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-2-030
+  sha256: "7d40aaec8c87ea006211a154ff78acd1b674cb48eefa926fdc2be9a19bbb04d3"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/002/030/
+  format: html
+  citation: 780 KAR 2:030
+  title: 780 KAR 2:030. Steering and advisory committees for area technology centers primarily serving secondary students.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: Steering and advisory committees for the area technology centers.
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-2-040
+  sha256: "cc76e9b65909562c23de1f42974f55a266ba30635e23de576644b3f7921f5e8b"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/002/040/6667/
+  format: html
+  citation: 780 KAR 2:040
+  title: 780 KAR 2:040. Live work projects.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - work-based-learning
+  - level-secondary
+  recheck: monthly
+  why_relevant: Live work projects in the area technology centers; incorporates the Work Order - Agreement form (August 2019).
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-2-060
+  sha256: "f2a5cba455ddc57c5c53648833b86d08cceaa0cbd272a0276e5737408a7302d2"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/002/060/6670/
+  format: html
+  citation: 780 KAR 2:060
+  title: 780 KAR 2:060. Discipline of students.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: Student discipline in the area technology centers.
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-2-110
+  sha256: "53d185191ec36352e5a0cf20c4551d56efb99377041ecd4f16b3b8e289b73158"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/002/110/
+  format: html
+  citation: 780 KAR 2:110
+  title: 780 KAR 2:110. Student medical and accident insurance.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: Medical and accident insurance for students of Kentucky TECH schools.
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-2-140
+  sha256: "8868fa98eadd4ceeb9c7ed90593e3ee18c5f377a5df0a46fbfed1592fdf9c013"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/002/140/
+  format: html
+  citation: 780 KAR 2:140
+  title: 780 KAR 2:140. Tuition and fees.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - funding
+  - level-secondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Application fees, tuition and fees for students in the area technology centers.
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-010
+  sha256: "19c73451257656ecd4193fd96cacb71334913542c2febbdf3e5787eef9318add"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/010/
+  format: html
+  citation: 780 KAR 3:010
+  title: 780 KAR 3:010. Classification plan.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: The classification plan for certified and equivalent staff of the Office. Only this regulation of 780 KAR Chapter
+    3 was read (see left_out for the chapter's other regulations).
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-7-010
+  sha256: "695f6e1b7fa66fdfcdd99b9e822986d89f1ae5ba9b2c9f724540a514fc15c862"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/007/010/
+  format: html
+  citation: 780 KAR 7:010
+  title: 780 KAR 7:010. Definitions for 780 KAR Chapter 7.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: Definitions for the area technology center facility chapter.
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-7-020
+  sha256: "63a7e4a3eb648555e3246c162d8e3cf06d19d45ee937030df07b54770acac3a5"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/007/020/
+  format: html
+  citation: 780 KAR 7:020
+  title: 780 KAR 7:020. Area technology center facility standards.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: Standards an area technology center facility must meet.
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-7-040
+  sha256: "0670e4f9c9660e157bda1800d075c952ee1c36735fc1d8efe5a32726a377d90b"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/007/040/
+  format: html
+  citation: 780 KAR 7:040
+  title: 780 KAR 7:040. Facility maintenance.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: Facility maintenance in the area technology centers.
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-7-060
+  sha256: "47e323a3ee00d7a517a946c1ff903e9ec04c6e212dd8bbbe65d1ea8a67b6acd9"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/007/060/
+  format: html
+  citation: 780 KAR 7:060
+  title: 780 KAR 7:060. Equipment inventory and insurance.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: Equipment inventory and insurance in the area technology centers.
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-16-2-020
+  sha256: "5b9bdada55f9fd0d90cca75d49764bd1db38750838f4152eac84270353657a2c"
+  url: https://apps.legislature.ky.gov/law/kar/titles/016/002/020/
+  format: html
+  citation: 16 KAR 2:020
+  title: 16 KAR 2:020. Occupation-based career and technical education certification.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - level-secondary
+  - level-adult
+  recheck: monthly
+  why_relevant: The Education Professional Standards Board's certificates for occupation-based career and technical teachers.
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-16-2-100
+  sha256: "204b14ed16389fc6d34cf70bbb633ce56f0c1adcfe3d0c932f4df11d52f2cf49"
+  url: https://apps.legislature.ky.gov/law/kar/titles/016/002/100/
+  format: html
+  citation: 16 KAR 2:100
+  title: 16 KAR 2:100. Junior Reserve Officers Training Corps.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: The certificate for the senior instructor of JROTC, a program KDE lists among its CTE program areas (the owner
+    may move it to left_out).
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-705-2-140
+  sha256: "f584292cddd89a1cb7776b58e5acd70448285ceb3d17daa719f0a4fd7c8a10c3"
+  url: https://apps.legislature.ky.gov/law/kar/titles/705/002/140/
+  format: html
+  citation: 705 KAR 2:140
+  title: 705 KAR 2:140. Equalization of funding for locally-operated area vocational centers and vocational departments.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The Kentucky Board of Education''s formula for distributing the funds the General Assembly appropriates to
+    locally-operated area vocational centers and vocational departments (weighted by program cost and FTE enrollment), under
+    KRS 157.069. Prints these terms of cte_terms: ''technical education'' (2), ''vocational'' (18), ''technical program'' (3).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-705-3-141
+  sha256: "1399eb5e100a775fff3ead9a389209f70034c910c1daf6c665acb542d7852729"
+  url: https://apps.legislature.ky.gov/law/kar/titles/705/003/141/
+  format: html
+  citation: 705 KAR 3:141
+  title: 705 KAR 3:141. Area center or public high school, standards for vocational department.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The Board''s standards for an area center or public high school vocational department; the program standards
+    that 780 KAR 2:030 and 780 KAR 7:040 name. Prints these terms of cte_terms: ''technical education'' (2), ''vocational''
+    (30).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-020
+  sha256: "3220dd253b62bd556e59fda1ba8d443571ff8def99b80453db0ca80bd5b3d076"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/020/
+  format: html
+  citation: 780 KAR 3:020
+  title: 780 KAR 3:020. Compensation plan.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (2), ''technical education''
+    (2).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-030
+  sha256: "b13c203144d526db5cb26ee0a908392f1c2e0d23db30acaf87aea4fe60d916b4"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/030/
+  format: html
+  citation: 780 KAR 3:030
+  title: 780 KAR 3:030. Appointments.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (2), ''technical education''
+    (2).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-035
+  sha256: "e63d85c1f29a0e93644170f7debec884bad03a1aefda1f71ae8630083fde691e"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/035/
+  format: html
+  citation: 780 KAR 3:035
+  title: 780 KAR 3:035. Employee evaluations.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (4), ''technical education''
+    (4).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-040
+  sha256: "00ea4066fa3393e432a8bc49a5ff744903d1510d50ab3bdba5021bced395ea5d"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/040/
+  format: html
+  citation: 780 KAR 3:040
+  title: 780 KAR 3:040. Special appointments.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (1), ''technical education''
+    (1).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-050
+  sha256: "9ca1908d1e438d69f89752b12b9eb3bcb2173146e59a70385093a60ced371898"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/050/
+  format: html
+  citation: 780 KAR 3:050
+  title: 780 KAR 3:050. Employment lists.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (3), ''technical education''
+    (3).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-060
+  sha256: "ee912d0e3995a52d5f3ce4421666b0ee8c606a6604a26258bb17d34d8d772a67"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/060/
+  format: html
+  citation: 780 KAR 3:060
+  title: 780 KAR 3:060. Probationary periods.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (3), ''technical education''
+    (3).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-065
+  sha256: "d4c7a0014fe53580ffef2d3f0ad4d6e85c190b59f28dc145fbc3fb5896eef009"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/065/
+  format: html
+  citation: 780 KAR 3:065
+  title: 780 KAR 3:065. Certified and equivalent service administrative regulations.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (2), ''technical education''
+    (2).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-072
+  sha256: "34494cdb261af80990402edf01128fde7adc4d878ba1796f33a1a30ee00173ba"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/072/15879/
+  format: html
+  citation: 780 KAR 3:072
+  title: 780 KAR 3:072. Attendance, compensatory time, and leave for certified and equivalent service.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (6), ''technical education''
+    (6), ''vocational'' (1).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-080
+  sha256: "27d1e1d4b58edd88b229df8e297cb6534dbb6a855f0eecf4f3a46b4191b99d72"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/080/
+  format: html
+  citation: 780 KAR 3:080
+  title: 780 KAR 3:080. Extent and duration of school term, use of school days and extended employment.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (6), ''technical education''
+    (6).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-090
+  sha256: "49352b329ad0660816ac621cc5bafd736438887f2806b9a56c59fd39b8b8a20d"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/090/
+  format: html
+  citation: 780 KAR 3:090
+  title: 780 KAR 3:090. Records and reports.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (5), ''technical education''
+    (5).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-100
+  sha256: "3730ab3c1b4603f8422da9c32aee1e7431091eb8b9db6ed5f7c552a0c10c0967"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/100/
+  format: html
+  citation: 780 KAR 3:100
+  title: 780 KAR 3:100. Employee actions.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (4), ''technical education''
+    (5).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-110
+  sha256: "5d3e98acf2b826b99979ed81d4d3248fb49f18ade446827a27d86be1506e565d"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/110/
+  format: html
+  citation: 780 KAR 3:110
+  title: 780 KAR 3:110. Disciplinary actions.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (5), ''technical education''
+    (5).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-120
+  sha256: "5e4f1404996bccf816fa03b84e6cfb351cb6de72f0982c908749a54992e3b6f6"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/120/
+  format: html
+  citation: 780 KAR 3:120
+  title: 780 KAR 3:120. Appeals and hearings.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (11), ''technical education''
+    (12).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-130
+  sha256: "931e520e72365f86e9750e3ad6c4178da5cddc8509ebaaefb762c7d4e4b75d08"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/130/
+  format: html
+  citation: 780 KAR 3:130
+  title: 780 KAR 3:130. Employee grievances.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (10), ''technical education''
+    (13).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-140
+  sha256: "65cc8c436594cef0faf5b7f43fd61faf1eddae469c8adb3d7e6002f62827368f"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/140/
+  format: html
+  citation: 780 KAR 3:140
+  title: 780 KAR 3:140. Certification and professional development requirements.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (4), ''technical education''
+    (4).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-150
+  sha256: "22db00b5d59d6ba175f056122f6456e1f0e26d10e87155bdb5023b2aeada3782"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/150/
+  format: html
+  citation: 780 KAR 3:150
+  title: 780 KAR 3:150. Staff development and in-service.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (1), ''technical education''
+    (1).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-3-160
+  sha256: "268aa6f6cc943f0a6df776d7b0f609451f512a8eba795b7ea32c42dac62b8a4c"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003/160/
+  format: html
+  citation: 780 KAR 3:160
+  title: 780 KAR 3:160. Local school district service credit.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for certified and equivalent staff in the Office of Career and Technical Education (780 KAR
+    Chapter 3, under KRS 151B.035). Prints these terms of cte_terms: ''career and technical education'' (3), ''technical education''
+    (4).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-6-005
+  sha256: "769cb4f87ed0bcfcb1643d28597621f118e49cbe0a70fa2cf42263a723a4bc05"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/006/005/
+  format: html
+  citation: 780 KAR 6:005
+  title: 780 KAR 6:005. Unclassified service administrative regulation.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for unclassified staff in the Kentucky Department of Education Office of Career and Technical
+    Education (780 KAR Chapter 6, under KRS 156.808). Prints these terms of cte_terms: ''career and technical education'' (2),
+    ''technical education'' (2).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-6-010
+  sha256: "cd54d413f95f513d64970d7f535cba4e2f0f2c1f345f8abcefdb5120bf6e3666"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/006/010/
+  format: html
+  citation: 780 KAR 6:010
+  title: 780 KAR 6:010. Classification plan.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for unclassified staff in the Kentucky Department of Education Office of Career and Technical
+    Education (780 KAR Chapter 6, under KRS 156.808). Prints these terms of cte_terms: ''career and technical education'' (4),
+    ''technical education'' (4).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-6-020
+  sha256: "7a0ff1a030e288e00755639f455c9ec9b081de23e223d9f72f4437db5a7ea7d9"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/006/020/
+  format: html
+  citation: 780 KAR 6:020
+  title: 780 KAR 6:020. Compensation plan.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for unclassified staff in the Kentucky Department of Education Office of Career and Technical
+    Education (780 KAR Chapter 6, under KRS 156.808). Prints these terms of cte_terms: ''career and technical education'' (5),
+    ''technical education'' (5).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-6-030
+  sha256: "2fc6113bc562edde320d5f4659b5ba4d7091229404e5c86651c0c1096aabbebc"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/006/030/
+  format: html
+  citation: 780 KAR 6:030
+  title: 780 KAR 6:030. Appointments.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for unclassified staff in the Kentucky Department of Education Office of Career and Technical
+    Education (780 KAR Chapter 6, under KRS 156.808). Prints these terms of cte_terms: ''career and technical education'' (2),
+    ''technical education'' (2).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-6-040
+  sha256: "236b256d2829a1a79158884eba197b777c4c481d63c4d0f10484c463eaaf84be"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/006/040/
+  format: html
+  citation: 780 KAR 6:040
+  title: 780 KAR 6:040. Special appointments.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for unclassified staff in the Kentucky Department of Education Office of Career and Technical
+    Education (780 KAR Chapter 6, under KRS 156.808). Prints these terms of cte_terms: ''career and technical education'' (2),
+    ''technical education'' (2).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-6-050
+  sha256: "bf775a06d747936be9f67deaff6576ddd812d9802436b2cf6cef6b7acd2b5b84"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/006/050/
+  format: html
+  citation: 780 KAR 6:050
+  title: 780 KAR 6:050. Probationary periods.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for unclassified staff in the Kentucky Department of Education Office of Career and Technical
+    Education (780 KAR Chapter 6, under KRS 156.808). Prints these terms of cte_terms: ''career and technical education'' (3),
+    ''technical education'' (3).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-6-062
+  sha256: "e501a11ea2321b959d05ed06f01ec8497132aaa9da57736a16c4e1175eb506a7"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/006/062/
+  format: html
+  citation: 780 KAR 6:062
+  title: 780 KAR 6:062. Attendance, compensatory time and leave for unclassified service.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for unclassified staff in the Kentucky Department of Education Office of Career and Technical
+    Education (780 KAR Chapter 6, under KRS 156.808). Prints these terms of cte_terms: ''career and technical education'' (2),
+    ''technical education'' (2), ''vocational'' (1).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-6-065
+  sha256: "8cc64659ff467888013cb29558dc8db31851fd6ff6732438ed6dda8308e887dc"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/006/065/
+  format: html
+  citation: 780 KAR 6:065
+  title: 780 KAR 6:065. Sick leave sharing procedures for unclassified service.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for unclassified staff in the Kentucky Department of Education Office of Career and Technical
+    Education (780 KAR Chapter 6, under KRS 156.808). Prints these terms of cte_terms: ''career and technical education'' (1),
+    ''technical education'' (1).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-6-070
+  sha256: "98c34b4cb3a5d6f3c21737d98453a7708ce944395edcc9595c7a67a26ddc7cb4"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/006/070/
+  format: html
+  citation: 780 KAR 6:070
+  title: 780 KAR 6:070. Records and reports.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for unclassified staff in the Kentucky Department of Education Office of Career and Technical
+    Education (780 KAR Chapter 6, under KRS 156.808). Prints these terms of cte_terms: ''career and technical education'' (5),
+    ''technical education'' (5).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-6-080
+  sha256: "ce3d6265708ef8ef02d3ad4ea5844f8d71ee0171b83f97388cb1ab46bf5e84cb"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/006/080/
+  format: html
+  citation: 780 KAR 6:080
+  title: 780 KAR 6:080. Employee actions.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for unclassified staff in the Kentucky Department of Education Office of Career and Technical
+    Education (780 KAR Chapter 6, under KRS 156.808). Prints these terms of cte_terms: ''career and technical education'' (2),
+    ''technical education'' (2), ''vocational'' (1).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-6-090
+  sha256: "843fd1240ed860d92b018f7c395ba0b54abf068e963f52ffa5c5d1e8c3f180e8"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/006/090/
+  format: html
+  citation: 780 KAR 6:090
+  title: 780 KAR 6:090. Disciplinary actions.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for unclassified staff in the Kentucky Department of Education Office of Career and Technical
+    Education (780 KAR Chapter 6, under KRS 156.808). Prints these terms of cte_terms: ''career and technical education'' (2),
+    ''technical education'' (3).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-kar-780-6-100
+  sha256: "28ae3e5ff06a4ea81823a34ceac497ba082de28219a362a771ce372e95197567"
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/006/100/
+  format: html
+  citation: 780 KAR 6:100
+  title: 780 KAR 6:100. Appeals and hearings.
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'A personnel rule for unclassified staff in the Kentucky Department of Education Office of Career and Technical
+    Education (780 KAR Chapter 6, under KRS 156.808). Prints these terms of cte_terms: ''career and technical education'' (1),
+    ''technical education'' (2).'
+  currency_note: Read from the regulation page on the Legislative Research Commission's site, fetched through the Fetcher on
+    2026-12-04 (the page's 'current' status in its chapter index). Only the regulation block of the page is read; the page's
+    hidden copy of the pre-engrossment text is not.
+- id: ky-wbl-manual
+  sha256: "72914c9d1c1fb9b23cd64dfcc6ff57afb5111d7f755d17e828cfdf2984561d2e"
+  url: https://education.ky.gov/CTE/cter/Documents/Work-Based_Learning_Manual.pdf
+  format: pdf
+  citation: Kentucky Work-Based Learning Manual (August 2023)
+  title: Work-Based Learning Manual
+  identity_text: Work-Based Learning Manual
+  doc_type: procedure
+  jurisdiction: kentucky
+  issuing_body: Kentucky Department of Education, Office of Career and Technical Education
+  tags:
+  - work-based-learning
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'Incorporated by reference in 705 KAR 4:041 (''Kentucky Work-Based Learning Manual'', August 2023), so binding:
+    the legal topics and the requirements for service learning, mentoring, shadowing, entrepreneurship, school-based enterprises,
+    internships, cooperative education and registered youth apprenticeship and pre-apprenticeship.'
+  currency_note: 87-page PDF fetched through the Fetcher on 2026-12-04; its cover prints August 2023, the edition the regulation
+    names.
+- id: ky-perkins-grant-management-manual
+  sha256: "6dc52535a45b97003292c6e18b69a346bc38b940e650fead80e4bb3fc5a24b33"
+  url: https://education.ky.gov/CTE/perkins/Documents/Kentucky_Perkins_Policy-Procedures.pdf
+  format: pdf
+  citation: Perkins V Grant Management Procedure Manual, 2026-2027 Edition
+  title: Perkins V Grant Management Procedure Manual
+  identity_text: Grant Management Procedure Manual
+  doc_type: procedure
+  jurisdiction: kentucky
+  issuing_body: Kentucky Department of Education, Office of Career and Technical Education
+  tags:
+  - funding
+  - accountability
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The Office''s procedures for the Perkins V grant: roles of the eligible agency, the use of funds, local applications,
+    monitoring and the audit rating process, stated as requirements on recipients (for example ''required to meet the state
+    level of performance''). No regulation incorporates it by reference; it binds recipients as a condition of the grant. The
+    owner decides whether it belongs.'
+  currency_note: 54-page PDF, 2026-2027 edition, fetched through the Fetcher on 2026-12-04 from the link 'Perkins V Grant Management
+    Procedure Manual' on KDE's Perkins V Accountability page.
+- id: ky-programs-of-study-directory-2026-27
+  sha256: "1ae81982f252933fdc41e97e53982eb97b373ae1c462c205e9f15459d377086f"
+  url: https://education.ky.gov/CTE/cter/Documents/26-27_CTE_POS.pdf
+  format: pdf
+  citation: 2026-2027 Kentucky Programs of Study Directory
+  title: 2026 - 2027 KENTUCKY PROGRAMS OF STUDY DIRECTORY
+  identity_text: KENTUCKY PROGRAMS OF STUDY DIRECTORY
+  doc_type: procedure
+  jurisdiction: kentucky
+  issuing_body: Kentucky Department of Education, Office of Career and Technical Education
+  tags:
+  - programs-of-study
+  - credentials
+  - program-approval
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: The state-approved career pathways and four-course sequences, with their course codes and valid industry certifications,
+    that 705 KAR 4:231 section 12 makes binding ('shall comply with the state-approved four (4)-course sequence, included in
+    the Kentucky Department of Education Career and Technical Education program of studies').
+  currency_note: 239-page PDF (version 1.1 per its revisions note), the 2026-27 directory in effect now, fetched through the
+    Fetcher on 2026-12-04 from KDE's CTE Resources page.
+- id: ky-programs-of-study-directory-2027-28
+  sha256: "6584d16821890ef2960a53de33e44b3970136a945febb5af0eb2deee9850caa7"
+  url: https://education.ky.gov/CTE/cter/Documents/27-28_CTE_POS_Directory.pdf
+  format: pdf
+  citation: 2027-2028 Programs of Study Directory
+  title: 2027 – 2028 Programs of Study Directory
+  identity_text: Programs of Study Directory
+  doc_type: procedure
+  jurisdiction: kentucky
+  issuing_body: Kentucky Department of Education, Office of Career and Technical Education
+  tags:
+  - programs-of-study
+  - credentials
+  - program-approval
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: The directory for the next school year, posted on KDE's CTE Resources page; the same binding basis as the 2026-27
+    directory (705 KAR 4:231 section 12). Earlier years' directories (2021-22 to 2025-26) are left out.
+  currency_note: 238-page PDF fetched through the Fetcher on 2026-12-04; it is posted ahead of the 2027-28 school year, so it
+    is not yet in force.
+- id: ky-pathway-weights-2026-27
+  sha256: "45017cd973b1e3266c933283707af0f8c6df5b167eff3191d165c4b6ac1326cc"
+  url: https://education.ky.gov/CTE/cter/Documents/26_27_Pathway_Weights_High_General_Cost.pdf
+  format: pdf
+  citation: '2026-2027 Supplemental CTE Funds: High and General Cost Pathway Weights'
+  title: 26_27_Pathway_Weights_High_General_Cost
+  identity_text: 26_27_Pathway_Weights_High_General_Cost
+  doc_type: procedure
+  jurisdiction: kentucky
+  issuing_body: Kentucky Department of Education, Office of Career and Technical Education
+  tags:
+  - funding
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The list of CTE programs with their high-cost or general-cost designation and weight (CIP code), which KRS 157.069(8)(a)
+    requires the Department to publish and which drives the weighted high-cost full-time equivalents in the supplemental funding
+    formula.
+  currency_note: 4-page PDF fetched through the Fetcher on 2026-12-04 from KDE's CTE Resources page (title taken from the page's
+    link text).
+- id: ky-pathway-phaseout-guidance
+  sha256: "04b65b0087753f9a38862ac7f7bd5077b5a7a78791f409842ac3e71069a9d365"
+  url: https://education.ky.gov/CTE/ctepa/Documents/Pathway_Phaseout_Guidance.pdf
+  format: pdf
+  citation: OCTE Pathway Phaseout Process
+  title: OCTE PATHWAY PHASEOUT PROCESS
+  identity_text: PATHWAY PHASEOUT PROCESS
+  doc_type: procedure
+  jurisdiction: kentucky
+  issuing_body: Kentucky Department of Education, Office of Career and Technical Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  why_relevant: Lists the career pathways being phased out, added or renamed and the enrollment rules for each (no new students
+    after the last enroll date). It operates the state-approved pathway list that 705 KAR 4:231 section 12 makes binding; the
+    owner decides whether it belongs.
+  currency_note: 7-page PDF fetched through the Fetcher on 2026-12-04 from KDE's CTE Resources page.
+- id: ky-career-pathway-request-guidance-2026-27
+  sha256: "a966fefa7bd1bd8aa1c1111bcfdc094276d43c5f6e271ec6afb11394a4fe4fac"
+  url: https://education.ky.gov/CTE/ctepa/Documents/Career_Pathways_Guidance.pdf
+  format: pdf
+  citation: 2026-2027 Career Pathway Request Guidance
+  title: 2026-2027 Career Pathway Request Guidance
+  identity_text: Career Pathway Request Guidance
+  doc_type: procedure
+  jurisdiction: kentucky
+  issuing_body: Kentucky Department of Education, Office of Career and Technical Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The process and deadline (February 1 to August 21, 2026) for schools to add, remove or alter pathways, and the
+    rule that a course counts toward a pathway only if valid for it the year taken. It is the route for the exception requests
+    705 KAR 4:231 section 12 requires to go to the Office; the owner decides whether it belongs.
+  currency_note: 1-page PDF fetched through the Fetcher on 2026-12-04 from KDE's Accountability and Postsecondary Readiness
+    in CTE page.
+- id: ky-valid-industry-certifications-2026-27
+  url: https://education.ky.gov/CTE/cter/Documents/26-27_Valid_Industry_Certification_List.xlsx
+  format: xlsx
+  citation: 2026-2027 Valid Industry Certifications
+  title: 2026-2027 Valid Industry Certifications
+  doc_type: procedure
+  jurisdiction: kentucky
+  issuing_body: Kentucky Department of Education, Office of Career and Technical Education
+  tags:
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A designation list KRS 158.6455 and 705 KAR 4:231 make binding (the credentials that count), posted by KDE as
+    a spreadsheet (.xlsx) on its CTE Resources page. This corpus has no reader for spreadsheets (the ingester handles html,
+    pdf and docx), so the file was not fetched. The spreadsheet's content is not held; the program of studies directory lists
+    the valid certifications by pathway.
+  why_relevant: The list of industry-recognized certifications that count for a pathway in the accountability system for the
+    school year.
+- id: watch-ky-kde-perkins-page
+  url: https://education.ky.gov/CTE/perkins/Pages/default.aspx
+  format: html
+  citation: KDE, Perkins V Accountability page
+  title: Perkins V Accountability
+  doc_type: perkins_plan
+  jurisdiction: kentucky
+  issuing_body: Kentucky Department of Education, Office of Career and Technical Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The plan page of record: the plan, the revised levels, the grant management procedure manual and the CLNA,
+    local application and advisory committee resources. A new plan, revision or manual shows up here first.'
+- id: watch-ky-kde-cte-resources
+  url: https://education.ky.gov/CTE/cter/Pages/default.aspx
+  format: html
+  citation: KDE, CTE Resources page
+  title: Career and Technical Education Resources
+  doc_type: procedure
+  jurisdiction: kentucky
+  issuing_body: Kentucky Department of Education, Office of Career and Technical Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: Posts the programs of study directories, valid industry certification lists, supplemental funding allocations
+    and weights, and the strategic plan (every row reconciled in seeds or left_out).
+- id: watch-ky-kde-cte-accountability
+  url: https://education.ky.gov/CTE/Pages/CTE-St-Acc.aspx
+  format: html
+  citation: KDE, Accountability and Postsecondary Readiness in CTE page
+  title: Accountability and Postsecondary Readiness in CTE
+  doc_type: procedure
+  jurisdiction: kentucky
+  issuing_body: Kentucky Department of Education, Office of Career and Technical Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: Posts the Work-Based Learning Manual, the career pathway request guidance and the dual credit guidance (left
+    to corpus 4).
+- id: watch-ky-kde-cte-home
+  url: https://education.ky.gov/CTE/Pages/default.aspx
+  format: html
+  citation: KDE, Career and Technical Education home page
+  title: Career and Technical Education
+  doc_type: procedure
+  jurisdiction: kentucky
+  issuing_body: Kentucky Department of Education, Office of Career and Technical Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'KDE''s CTE home page: the program areas and the section links.'
+- id: watch-ky-kbe-home
+  url: https://education.ky.gov/KBE/Pages/default.aspx
+  format: html
+  citation: KDE, Kentucky Board of Education page
+  title: Kentucky Board of Education
+  doc_type: policy
+  jurisdiction: kentucky
+  issuing_body: Kentucky Department of Education, Office of Career and Technical Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'Posts the Board''s policy manual (read: no CTE policy in it) and resolutions.'
+- id: watch-ky-krs-ch156
+  url: https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37825
+  format: html
+  citation: Legislative Research Commission, KRS Chapter 156 index
+  title: KRS Chapter 156 index
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The chapter''s section index: a new or repealed section on CTE shows up here first.'
+- id: watch-ky-krs-ch157
+  url: https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37840
+  format: html
+  citation: Legislative Research Commission, KRS Chapter 157 index
+  title: KRS Chapter 157 index
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The chapter''s section index: a new or repealed section on CTE shows up here first.'
+- id: watch-ky-krs-ch158
+  url: https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37853
+  format: html
+  citation: Legislative Research Commission, KRS Chapter 158 index
+  title: KRS Chapter 158 index
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The chapter''s section index: a new or repealed section on CTE shows up here first.'
+- id: watch-ky-krs-ch164
+  url: https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37900
+  format: html
+  citation: Legislative Research Commission, KRS Chapter 164 index
+  title: KRS Chapter 164 index
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The chapter''s section index: a new or repealed section on CTE shows up here first.'
+- id: watch-ky-krs-ch151b
+  url: https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37740
+  format: html
+  citation: Legislative Research Commission, KRS Chapter 151B index
+  title: KRS Chapter 151B index
+  doc_type: statute
+  jurisdiction: kentucky
+  issuing_body: Kentucky General Assembly, Legislative Research Commission (Kentucky Revised Statutes, as published on the Commission's
+    website)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The chapter''s section index: a new or repealed section on CTE shows up here first.'
+- id: watch-ky-kar-705-4
+  url: https://apps.legislature.ky.gov/law/kar/titles/705/004
+  format: html
+  citation: Legislative Research Commission, 705 KAR Chapter 4 index
+  title: 705 KAR Chapter 4 index
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The chapter's regulation index with each regulation's status (current, proposed, repealed).
+- id: watch-ky-kar-780-2
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/002
+  format: html
+  citation: Legislative Research Commission, 780 KAR Chapter 2 index
+  title: 780 KAR Chapter 2 index
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The chapter's regulation index with each regulation's status (current, proposed, repealed).
+- id: watch-ky-kar-780-3
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/003
+  format: html
+  citation: Legislative Research Commission, 780 KAR Chapter 3 index
+  title: 780 KAR Chapter 3 index
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The chapter's regulation index with each regulation's status (current, proposed, repealed).
+- id: watch-ky-kar-780-7
+  url: https://apps.legislature.ky.gov/law/kar/titles/780/007
+  format: html
+  citation: Legislative Research Commission, 780 KAR Chapter 7 index
+  title: 780 KAR Chapter 7 index
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The chapter's regulation index with each regulation's status (current, proposed, repealed).
+- id: watch-ky-kar-16-2
+  url: https://apps.legislature.ky.gov/law/kar/titles/016/002
+  format: html
+  citation: Legislative Research Commission, 16 KAR Chapter 2 index
+  title: 16 KAR Chapter 2 index
+  doc_type: rule
+  jurisdiction: kentucky
+  issuing_body: Kentucky Legislative Research Commission (Kentucky Administrative Regulations, as published on the Commission's
+    website)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The chapter's regulation index with each regulation's status (current, proposed, repealed).
+- id: watch-ky-kctcs-policies
+  url: https://secure4.compliancebridge.com/kctc/public/index.php?fuseaction=app.main&selected=7&lvl=1&msg=
+  format: html
+  citation: KCTCS, Board of Regents policy index
+  title: KCTCS Board of Regents policies
+  doc_type: policy
+  jurisdiction: kentucky
+  issuing_body: Kentucky Community and Technical College System
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The KCTCS policy index: a new CTE-related policy shows up here first.'
+left_out:
+- text: '705 KAR Chapter 4 index (fetched through the Fetcher on 2026-12-04, 34 rows), reconciled row by row. Seeded: 041, 081,
+    231. Rows the index prints with no current text (status as the Legislative Research Commission prints it, so there is no
+    instrument to mirror): repealed (010, 020, 051, 060, 070, 090, 100, 105, 110, 120, 130, 131, 140, 150, 151, 160, 170, 180,
+    190, 205, 210, 220); inactive (030, 052, 200); expired (040, 050, 080, 230, 250). Rows left out although current or proposed
+    (regulation numbers with their printed titles): 240 School to careers. [current].'
+- text: '705 KAR Chapter 2 index (fetched through the Fetcher on 2026-12-04, 10 rows), reconciled row by row. Seeded: 140 (Equalization
+    of funding for locally-operated area vocational centers and vocational departments). Rows the index prints with no current
+    text: repealed (020, 030, 090, 110, 120, 130); inactive (031, 111, 121). Rows left out although current or proposed: none.'
+- text: '705 KAR Chapter 3 index (fetched through the Fetcher on 2026-12-04, 18 rows), reconciled row by row. Seeded: 141 (Area
+    center or public high school, standards for vocational department). Rows the index prints with no current text: repealed
+    (010, 020, 030, 040, 050, 060, 070, 075, 080, 090, 110, 120); inactive (011, 071, 100, 130); expired (140). Rows left out
+    although current or proposed: none.'
+- text: '780 KAR Chapter 6 index (fetched through the Fetcher on 2026-12-04, 14 rows), reconciled row by row. Seeded: 005, 010,
+    020, 030, 040, 050, 062, 065, 070, 080, 090, 100 (each fetched in full; each prints a term of cte_terms). Rows the index
+    prints with no current text: repealed (060); inactive (061). Rows left out although current or proposed: none.'
+- text: '739 KAR Chapter 1 (Board of Regents of the Kentucky Community and Technical College System) index (fetched through
+    the Fetcher on 2026-12-04, 8 rows), reconciled row by row; the rows were not fetched, and are left out because their captions
+    are the system''s financial management and capital construction rules with no CTE subject: 010 Acquisition and disbursement
+    of funds, accounting system - records and annual report. [current]; 020 Delegation of financial management responsibility.
+    [current]; 030 Annual audit. [current]; 040 Purchase - inventories - sale of surplus property procedures. [current]; 050
+    Affiliated corporations. [current]; 060 Management of capital construction projects. [current]; 070 Contracting for capital
+    construction projects. [current]; 080 Issuance of bonds. [current]. The owner may ask for a follow-up read. 739 KAR Chapter
+    2 (Commission on Fire Protection Personnel Standards and Education) is not CTE.'
+- text: 'KAR title indexes (705, 780, 739, 16, 13 and 704, fetched through the Fetcher on 2026-12-04): the current chapters
+    not opened, by caption only: 13 KAR 1 Nonpublic Colleges, 2 Public Educational Institutions, 3 Adult Education and Literacy
+    (adult education under WIOA Title II is corpus 2), 4 Interstate Reciprocity Agreements, 5 Healthcare, 6 Aerospace (Council
+    on Postsecondary Education rules: postsecondary governance, corpora 3 to 5); 16 KAR 1, 3 to 9 (general educator certification,
+    preparation, assessment, internship, rank and alternative routes: general teacher licensure, out of scope except the CTE-specific
+    rules 16 KAR 2:020 and 2:100, which are held); 704 KAR 4 Health and Physical Education Programs, 5 Kindergartens and Nursery
+    Schools, 7 Office of Learning Support Services, 8 Academic Standards and 19 Alternative Education Programs (general K-12
+    programs, no CTE caption; 704 KAR 3, Office of Instruction, was read row by row above). The chapters of 705 and 780 that
+    are repealed, inactive or expired are listed by the index as having no current text.'
+- text: '780 KAR Chapter 2 index (fetched through the Fetcher on 2026-12-04, 24 rows), reconciled row by row. Seeded: 030, 040,
+    060, 110, 140. Rows the index prints with no current text (status as the Legislative Research Commission prints it, so there
+    is no instrument to mirror): repealed (010, 020, 035, 045, 050, 070, 080, 090, 100, 120, 130, 150); inactive (011, 021,
+    131); expired (015, 031). Rows left out although current or proposed (regulation numbers with their printed titles): 040REG
+    Live work projects. [proposed]; 060REG Discipline of students. [proposed].'
+- text: '780 KAR Chapter 3 index (fetched through the Fetcher on 2026-12-04, 22 rows), reconciled row by row. Seeded: 010, 020,
+    030, 035, 040, 050, 060, 065, 072, 080, 090, 100, 110, 120, 130, 140, 150, 160 (each fetched in full; each prints a term
+    of cte_terms). Rows the index prints with no current text (status as the Legislative Research Commission prints it, so there
+    is no instrument to mirror): repealed (070); inactive (071). Rows left out although current or proposed (regulation numbers
+    with their printed titles): 075 Sick leave sharing procedures for certified and equivalent service. [current] (fetched and
+    read in full: it prints no term of cte_terms); 072REG Attendance, compensatory time, and leave for certified and equivalent
+    service. [proposed] (a proposed amendment, not law in force; the current 780 KAR 3:072 is seeded).'
+- text: '780 KAR Chapter 7 index (fetched through the Fetcher on 2026-12-04, 12 rows), reconciled row by row. Seeded: 010, 020,
+    040, 060. Rows the index prints with no current text (status as the Legislative Research Commission prints it, so there
+    is no instrument to mirror): inactive (011, 036, 071); repealed (030, 032, 035, 050, 070). Rows left out although current
+    or proposed (regulation numbers with their printed titles): none.'
+- text: '16 KAR Chapter 2 index (fetched through the Fetcher on 2026-12-04, 25 rows), reconciled row by row. Seeded: 020, 100.
+    Rows the index prints with no current text (status as the Legislative Research Commission prints it, so there is no instrument
+    to mirror): inactive (060); expired (150, 160, 190). Rows left out although current or proposed (regulation numbers with
+    their printed titles): 010 Kentucky professional and provisional teacher certificates. [current]; 010REG Kentucky professional
+    and provisional teacher certificates. [proposed]; 030 Substitute teachers. [current]; 040 Interdisciplinary early childhood
+    education, birth to primary. [current]; 050 Certificates for teachers of exceptional children/communication disorders. [current];
+    070 Professional certificate for school social worker. [current]; 080 Provisional and probationary certificates for school
+    social worker. [current]; 090 School psychologist. [current]; 110 Endorsement for teachers for gifted education. [current];
+    120 Emergency teaching certification and out-of-field teaching. [current]; 130 Recruitment plan for position of school media
+    librarian. [current]; 140 Probationary certificate for teachers of exceptional children and interdisciplinary early childhood
+    education. [current]; 170 Probationary certificate for middle school teachers. [current]; 180 One (1) year conditional certificate.
+    [current]; 200 Probationary endorsement for teachers for English as a second language. [current]; 210 Provisional and professional
+    certificate for orientation and mobility specialist. [current]; 220 Emeritus Certificate. [current]; 230 Exception certificate.
+    [current]; 240 Interim certificate. [current].'
+- text: '704 KAR Chapter 3 index (fetched through the Fetcher on 2026-12-04, 98 rows), reconciled row by row. Seeded: none.
+    Rows the index prints with no current text (status as the Legislative Research Commission prints it, so there is no instrument
+    to mirror): repealed (005, 010, 025, 030, 040, 050, 052, 055, 060, 070, 080, 090, 100, 110, 120, 130, 140, 150, 160, 170,
+    180, 190, 200, 210, 220, 230, 240, 250, 260, 265, 270, 280, 290, 295, 300, 303, 312, 320, 340, 345, 401, 470); recodified
+    (006, 007, 306); inactive (011, 012, 266, 281, 291, 301, 314, 321, 335, 342, 346, 350, 402, 405, 450, 471); withdrawn (020,
+    310, 341); expired (175, 304, 313, 330, 355, 360, 380, 390, 400). Rows left out although current or proposed (regulation
+    numbers with their printed titles): 015 Kentucky All STARS for Preschool Programs. [current]; 035 Annual professional development
+    plan. [current]; 095 The Use of a Multitiered System of Supports. [current]; 285 Programs for the gifted and talented. [current];
+    292 Education of migratory children. [current]; 305 Minimum requirements for high school graduation. [current]; 307 Recognition
+    of credits when transferring without transcript. [current]; 315 Certification of Nonpublic Schools. [current]; 325 Effective
+    Instructional Leadership Act. [current]; 365 Complaint procedures for programs under the Elementary and Secondary Education
+    Act of 1965. [current]; 370 Kentucky Framework for Personnel Evaluation. [current]; 395 Extended school services. [current];
+    406 Superintendent training program and assessment process. [current]; 410 Preschool education program for four (4) year
+    old children. [current]; 420 Preschool associate teachers. [current]; 440 Primary school program guidelines. [current];
+    455 Instructional resource adoption process. [current]; 480 Reading diagnostic and intervention grants. [current]; 490 Teachers''
+    Professional Growth Fund. [current]; 500 Professional Development Leadership and Mentor Fund. [current]; 510 Advanced placement.
+    [current]; 530 Mathematics Achievement Fund. [current]; 535 Full-time enrolled online, virtual and remote learning programs.
+    [current]; 540 Uniform academic course codes. [current]; 550 Minimum qualifications for paraprofessionals. [current].'
+- text: 'Reasons for the ''left out although current or proposed'' rows in the chapter lists above: 705 KAR 4:240 (School to
+    careers) was fetched and read in full on 2026-12-04: its regulation block prints no term of cte_terms (it prints ''school
+    to careers'', ''tech prep'', ''technical skills'', ''occupational skill standards'' and ''work-based learning'', none of
+    which is on the list), so it fails the inclusion test by the same rule that holds KRS 158.7603 through its one printed term
+    ''vocational''. It implements the held KRS 158.7603, so the owner may move it in. The proposed rows (780 KAR 2:040REG and
+    2:060REG, and 780 KAR 3:072REG) are proposed amendments, not law in force; the current text of each is seeded or listed.
+    16 KAR Chapter 2 rows other than 2:020 and 2:100 are general educator certificates with no CTE term in their captions; 16
+    KAR 2:150 (Probationary certificate for teachers of engineering and technology education) and 16 KAR 2:190 (Probationary
+    certificate for information technology teachers, expired) were not fetched: their captions say ''technology education'',
+    which is not a term of cte_terms. 704 KAR Chapter 3 was read for local director of vocational education rules: the only
+    caption naming CTE (704 KAR 3:160) is repealed; every current row is general school staffing.'
+- text: 'KRS section selection: the chapter indexes for KRS 151B, 156, 157, 158, 160, 161, 162, 163 and 164 were read (fetched
+    through the Fetcher on 2026-12-04); only sections whose captions name a CTE subject were fetched. Fetched and left out:
+    KRS 156.848 (Agreements for training workers: customized training for employers, which no corpus holds); KRS 156.990 (Penalties:
+    witnesses and school officials, no CTE content); KRS 158.6457 (definitions of accountability index and nonacademic factors;
+    prints no CTE term); KRS 158.760 (School-to-Careers System intent and goals: prints no term of cte_terms); KRS 158.808 (Energy
+    technology career track program: prints no term of cte_terms, a career-track grant for middle and high schools; the owner
+    may move it in); KRS 156.492 (building and construction trade training program for school counselors: prints no term of
+    cte_terms); KRS 164.027 (occupational qualification development contracts with municipal junior colleges: no CTE term);
+    KRS 164.098 (Council on Postsecondary Education duties for advanced placement, dual enrollment and dual credit: corpus 4);
+    KRS 151B.290 (Kentucky Education and Workforce Collaborative: no CTE term). The chapter indexes of KRS 160, 161, 162 and
+    163 were scanned only for captions; no fetched section from them is held. Held earlier and moved out in the fix pass because
+    the fetched text prints no term of cte_terms: KRS 151B.138 (approval of eligible workforce training programs under federal
+    Workforce Pell Grants by the Governor and the Workforce Innovation Board: student aid and the workforce board, corpus 5
+    and WIOA Title I, and no CTE term); KRS 158.6455 (the general school accountability statute: it prints no term of cte_terms,
+    and general K-12 law is held only as section slices of its CTE-specific provisions; its paragraphs on industry-recognized
+    certifications, the list of certifications and the reimbursement for a certification assessment after two career pathway
+    courses are the CTE-specific part, and a slice of subsection (1)(b)7. to (e) is for the owner to decide, since the state
+    hook cuts no statute slice). The KRS 156.800 to 156.860 chapter is held section by section except KRS 156.848 (above).'
+- text: 'Executive orders: none seeded. No executive order on CTE was linked from the KDE pages read (the CTE pages, the legal
+    and legislative guidance pages and the Kentucky Board of Education page). The Governor''s executive order register was not
+    searched (only addresses printed in fetched bytes may be requested), so whether an order in force on CTE exists is UNVERIFIED.'
+- text: 'Kentucky Board of Education Policy Manual (August 2026, 16 pages, fetched through the Fetcher on 2026-12-04): read;
+    it is board governance (officers, committees, meetings, ethics) and prints no CTE policy, so it is left out (the Board page
+    is watched). Other items on the Board page (Call to Action, Title IX statement, consolidated compliance plan, resolutions)
+    are not CTE instruments.'
+- text: 'KCTCS Board of Regents policy index (fetched through the Fetcher on 2026-12-04) reconciled: the rows are administrative
+    structure, employment, faculty rank and status, academic freedom, retirement, Policy on Program Approval (BOR 4.11, current
+    06/11/2026), Policy on Collaborative Program Development, strategic planning and financial management. BOR 4.11 is academic
+    program approval for the colleges'' associate and certificate programs, which goes to corpus 3 (postsecondary program approval);
+    it was fetched and not held. None of the other rows names CTE.'
+- text: 'Perkins plan PDF: Appendix F (''Additional Supporting Documents'', page 78) prints only its title and has no content,
+    so it is not held as a block. Dual credit and the KDE-approved CTE dual credit guidance document (linked from the Accountability
+    page) go to corpus 4. The Work-Based Learning Manual is held; the Frequently Asked Questions on co-ops and internships for
+    state accountability, the TRACK pre-apprenticeship overview and the Postsecondary Impacts report are guidance or research
+    with no instrument making them binding and were not fetched.'
+- text: 'KDE Perkins V Accountability page (education.ky.gov/CTE/perkins/Pages/default.aspx), rows reconciled: held: Kentucky
+    Perkins V State Plan (11 blocks), Perkins V Performance Measures (revised levels), Perkins V Grant Management Procedure
+    Manual. Not fetched, left out as guidance, forms, templates or training with no instrument making them binding: Programs
+    of Study Application and Checklist (25-26 Word forms), 26-27 PS Perkins Contacts, Uses of Perkins Funds, Size Scope and
+    Quality, Perkins Basic Funding Eligibility Checklist for Secondary, Perkins V Basic Funding Size Scope and Quality FAQ,
+    Perkins Basic Funds Quick Reference, Perkins State Leadership Funds FAQ, Guidelines for Perkins V Advisory Committees (fetched:
+    8 pages of best-practice guidance, ''guidelines for best practices'' in its own words, so left out), Perkins Advisory Committee
+    Checklist, Sample Agenda, Meeting Minutes Template and Recommendations Template, CLNA Tool Template, CLNA Guide, CLNA Data
+    Tool 2025, CLNA Review Year Report Template, the 2026-27 GMAP training slides and quick start guides (secondary and postsecondary).
+    The plan''s Appendix B holds the CLNA and local application tool the state adopted. Whether a listed document is binding
+    through the plan is for the owner to decide.'
+- text: 'KDE CTE Resources page (education.ky.gov/CTE/cter/Pages/default.aspx), rows reconciled: held: 2026-27 and 2027-28 Programs
+    of Study Directories, 2026-27 Pathway Weights, Pathway Phase Out Process; stub: 2026-27 Valid Industry Certifications. Left
+    out: Programs of Study directories for 2021-22 through 2025-26 and Valid Industry Certification lists for 2021-22 through
+    2025-26 (superseded years); 2026-27 CTE Supplemental Funding Allocations, 2026-27 ATC Administrative Operating Budget, 2026-27
+    Transitioned Centers and Innovation and Support Funds (fetched: a one-page district amount table), and the 2024-25 and 2025-26
+    versions of these (one-year figure sets and the reports KRS 157.069(8)(b) and (c) require KDE to publish, not instruments);
+    the FY27 State CTE Funding FAQ and CTE Middle School Supplemental Waiver FAQ (guidance); Supplemental CTE Funds Allowable
+    and Nonallowable Expenses (fetched: a one-page table of allowable and non-allowable purchases that no regulation incorporates;
+    the owner may move it in); the Facilities Guide for Career and Technical Education, Occupation-Based Renewal/Rank Change
+    (CA-1 and CA-2) form, Verification of Experience (CA-3) form and Occupation-Based Certification Codes (forms and lists not
+    fetched; the certification regulation 16 KAR 2:020 is held); the OCTE Strategic Plan 2025-2027 (fetched: a plan of goals,
+    not binding); the 2023-24 and 2024-25 CTE Annual Reports; the Pathway Strengths guidance; the ''How to do Business with
+    the Commonwealth'' and online response documents (procurement notices); the FY25 corrected allocation spreadsheet and the
+    24-25 competitive funding matrix (spreadsheets).'
+- text: 'KDE CTE home page rows: the ''What is CTE'' and ''CTE Works'' brochures and the program areas image are outreach material,
+    not instruments. KDE''s CTE section pages not read: End of Program Assessments and Pathway Standards Documents, CTSOs, Continuous
+    Improvement Visits, KY Tech and OCTE Forms, the program area pages (Agriculture to Transportation), Statewide Articulation
+    Agreements (credit transfer, corpus 4), TEDS, Interdisciplinary Courses, TRACK and the guidance pages under Resources. They
+    were listed on the home page and the Perkins page and not followed in this run; the owner may ask for a follow-up on the
+    End of Program Assessments, Pathway Standards Documents and KY Tech forms rows in particular.'
+- text: 'KDE legal and legislative guidance pages (fetched through the Fetcher on 2026-12-04): the guidance documents listed
+    (2022 to 2026 legislative guidance and the bill-specific FAQs) are general school law guidance; the only CTE row is the
+    FY27 State CTE Funding FAQ, left out above. KDE''s site map (education.ky.gov/pages/sitemap.aspx) returned a 504 on the
+    one request and was not retried.'
+- text: 'Statutes outside the Kentucky Revised Statutes: Kentucky''s budget bill (the biennial appropriations act) sets CTE
+    appropriations but was not located by a link in fetched bytes and is not held. Kentucky Revised Statutes Chapter 158 sections
+    on the Kentucky Educational Collaborative and the high school graduation requirements, and the 13B hearing procedure, are
+    general law.'
+- text: 'WIOA: Kentucky files its Perkins V plan alone (the plan''s cover page answers ''No'' to a WIOA combined plan), so no
+    Perkins sections are cut from the DOL WIOA portal. The portal''s Kentucky combined plan was not read.'

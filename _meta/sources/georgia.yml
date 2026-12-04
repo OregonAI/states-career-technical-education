@@ -1,0 +1,982 @@
+# Georgia seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Georgia files Perkins in a WIOA combined plan ('Georgia PYs 2024-2027'), so the plan is cut at the Plan Guide's blocks from the DOL
+# WIOA State Plan Portal's Perkins nodes (one HTML node per block, a-d), not from a Word file: the toolkit reads a Word source whole.
+# The rules are the Georgia Secretary of State's Rules and Regulations site (rules.sos.ga.gov). A subject page prints every rule of the
+# subject; a single rule's own page loads its text by script and holds none, so a rule is cut from its subject page. A whole subject is
+# one entry only where every rule in it is CTE (160-4-3, 160-4-10); otherwise a rule (or one paragraph of a rule) is a slice. A slice
+# (section_start, section_end_before) is the start of a line of the page's text as the state's to_text hook writes it (an item's number
+# first, `(d) Awarding ...`): the cut runs from the first line that begins with section_start up to the first later line that begins
+# with section_end_before, and is written under the subject heading and the heading of its rule.
+# Statutes (O.C.G.A.) and the TCSG Policy Manual are stubs: the official code site and the Policy Manual (a Confluence application)
+# serve scripts, not text.
+# Two terms were added to cte_terms in _meta/domain.yml for this state: 'CTAE' and 'career, technical, and agricultural education'
+# (Georgia's name for CTE; rules .288, .294 and .14 print only these). Every other entry relies on terms already in cte_terms.
+sources:
+- id: ga-perkins-plan-a
+  sha256: "a1d0130b0e513e3a41239bc1115501d4d5cef63e1e3f4fa60edeff32de9f571e"
+  url: https://wioaplans.dol.gov/node/543716
+  format: html
+  citation: Georgia PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, a. Plan Development
+    and Consultation
+  title: a. Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: georgia
+  issuing_body: Georgia Department of Education (GaDOE) Career, Technical and Agricultural Education (CTAE) and the Technical College
+    System of Georgia (TCSG), the eligible agency's partners, with the Georgia State Board of Education; filed in the WIOA Combined
+    State Plan 'Georgia PYs 2024-2027' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - accountability
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Georgia PYs 2024-2027'
+  recheck: quarterly
+  why_relevant: 'Block II.A: how GaDOE CTAE and TCSG wrote the combined Perkins V/WIOA plan (a cross-agency working group, three
+    regional stakeholder meetings in November 2024, public comment) and how the revised plan reached the State Board of Education.
+    Georgia files Perkins in a WIOA combined plan, one document per Plan Guide block as the portal publishes them (spec, Perkins
+    plans 1). The same plan''s Title II (adult education) sections go to corpus 2.'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Georgia PYs 2024-2027', section 'Perkins Career
+    and Technical Education Program') fetched through the Fetcher on 2026-12-04. Block a of the node prints that the revised plan
+    'was submitted to the Georgia State Board of Education for review and approved at the Board's May 8, 2025, meeting'. The portal
+    page shows no ED approval status and the plan's page lists no newer edition or Mod, so this is the latest filing seen (UNVERIFIED
+    beyond the portal). The portal prints the federal Plan Guide prompts and the state's answer apart, and Georgia pasted many
+    prompts into its answer (with its own item numbers); the prompts are left out (spec, Perkins plans 2) by the to_text hook,
+    which drops a block of the answer whose words are the prompt's. The block's 'View corresponding narrative from PYs 2022-2023
+    (Mod)' link, the replaced edition, is not seeded (spec, Perkins plans 3).
+- id: ga-perkins-plan-b
+  sha256: "7da0f2073cfa8d184d697adf5362d53d6aff3e591be9a48c2ac28d0f1623dfa5"
+  url: https://wioaplans.dol.gov/node/544001
+  format: html
+  citation: Georgia PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, b. Program Administration
+    and Implementation
+  title: b. Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: georgia
+  issuing_body: Georgia Department of Education (GaDOE) Career, Technical and Agricultural Education (CTAE) and the Technical College
+    System of Georgia (TCSG), the eligible agency's partners, with the Georgia State Board of Education; filed in the WIOA Combined
+    State Plan 'Georgia PYs 2024-2027' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - credit-transfer
+  - educators
+  - special-populations
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Georgia PYs 2024-2027'
+  recheck: quarterly
+  why_relevant: 'Block II.B: the state''s vision and goals, State leadership funds, the CTE programs and programs of study and
+    the process and criteria for approving locally developed ones, dual enrollment, stakeholder involvement, the size, scope and
+    quality definition, special populations and the recruitment and preparation of teachers and faculty. The largest block of the
+    plan.'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Georgia PYs 2024-2027', section 'Perkins Career
+    and Technical Education Program') fetched through the Fetcher on 2026-12-04. Block a of the node prints that the revised plan
+    'was submitted to the Georgia State Board of Education for review and approved at the Board's May 8, 2025, meeting'. The portal
+    page shows no ED approval status and the plan's page lists no newer edition or Mod, so this is the latest filing seen (UNVERIFIED
+    beyond the portal). The portal prints the federal Plan Guide prompts and the state's answer apart, and Georgia pasted many
+    prompts into its answer (with its own item numbers); the prompts are left out (spec, Perkins plans 2) by the to_text hook,
+    which drops a block of the answer whose words are the prompt's. The block's 'View corresponding narrative from PYs 2022-2023
+    (Mod)' link, the replaced edition, is not seeded (spec, Perkins plans 3).
+- id: ga-perkins-plan-c
+  sha256: "e5c93d60cc06adea117ee3188b9a8fd8d695a9659c90d6b1d9def0703eb11093"
+  url: https://wioaplans.dol.gov/node/544286
+  format: html
+  citation: Georgia PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, c. Fiscal Responsibility
+  title: c. Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: georgia
+  issuing_body: Georgia Department of Education (GaDOE) Career, Technical and Agricultural Education (CTAE) and the Technical College
+    System of Georgia (TCSG), the eligible agency's partners, with the Georgia State Board of Education; filed in the WIOA Combined
+    State Plan 'Georgia PYs 2024-2027' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - governance
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Georgia PYs 2024-2027'
+  recheck: quarterly
+  why_relevant: 'Block II.C: how eligible recipients are approved, how Perkins funds are divided between secondary and postsecondary
+    (and the reserve), allocation formulas and waivers, and the state''s fiscal effort.'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Georgia PYs 2024-2027', section 'Perkins Career
+    and Technical Education Program') fetched through the Fetcher on 2026-12-04. Block a of the node prints that the revised plan
+    'was submitted to the Georgia State Board of Education for review and approved at the Board's May 8, 2025, meeting'. The portal
+    page shows no ED approval status and the plan's page lists no newer edition or Mod, so this is the latest filing seen (UNVERIFIED
+    beyond the portal). The portal prints the federal Plan Guide prompts and the state's answer apart, and Georgia pasted many
+    prompts into its answer (with its own item numbers); the prompts are left out (spec, Perkins plans 2) by the to_text hook,
+    which drops a block of the answer whose words are the prompt's. The block's 'View corresponding narrative from PYs 2022-2023
+    (Mod)' link, the replaced edition, is not seeded (spec, Perkins plans 3).
+- id: ga-perkins-plan-d
+  sha256: "23e66dc1eac9800186937c7884550bd3c170fd9c7de478323c6a146289d1547f"
+  url: https://wioaplans.dol.gov/node/544571
+  format: html
+  citation: Georgia PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, d. Accountability
+    for Results
+  title: d. Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: georgia
+  issuing_body: Georgia Department of Education (GaDOE) Career, Technical and Agricultural Education (CTAE) and the Technical College
+    System of Georgia (TCSG), the eligible agency's partners, with the Georgia State Board of Education; filed in the WIOA Combined
+    State Plan 'Georgia PYs 2024-2027' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - special-populations
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Georgia PYs 2024-2027'
+  recheck: quarterly
+  why_relevant: 'Block II.D: the indicators of CTE program quality, the state determined levels of performance and how they were
+    set, the public comment and the response to it, and how the state addresses disparities and gaps in performance.'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Georgia PYs 2024-2027', section 'Perkins Career
+    and Technical Education Program') fetched through the Fetcher on 2026-12-04. Block a of the node prints that the revised plan
+    'was submitted to the Georgia State Board of Education for review and approved at the Board's May 8, 2025, meeting'. The portal
+    page shows no ED approval status and the plan's page lists no newer edition or Mod, so this is the latest filing seen (UNVERIFIED
+    beyond the portal). The portal prints the federal Plan Guide prompts and the state's answer apart, and Georgia pasted many
+    prompts into its answer (with its own item numbers); the prompts are left out (spec, Perkins plans 2) by the to_text hook,
+    which drops a block of the answer whose words are the prompt's. The block's 'View corresponding narrative from PYs 2022-2023
+    (Mod)' link, the replaced edition, is not seeded (spec, Perkins plans 3).
+- id: ga-perkins-plan-portal
+  url: https://perkins.ed.gov/
+  format: html
+  citation: Georgia Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the Perkins
+    Web Portal
+  title: 'Georgia Perkins V State Plan: cover page, assurances and certifications, and budget as filed in the Perkins Web Portal'
+  doc_type: perkins_plan
+  jurisdiction: georgia
+  issuing_body: Georgia Department of Education and the Technical College System of Georgia; filed with the U.S. Department of
+    Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan are filed in ED''s Perkins Web Portal and are not on the DOL WIOA portal, whose
+    Georgia plan carries only blocks a to d. The portal''s page, fetched through the Fetcher on 2026-12-04 (https://perkins.ed.gov/),
+    is a log-on page with no plan content. A stub until the portal exports are obtained (spec, Perkins plans 4; #11).'
+  why_relevant: Cover page, assurances and certifications and the budget are required parts of the plan submission (federal Plan
+    Guide) that Georgia does not publish on the DOL portal.
+- id: watch-ga-perkins-plan-dol
+  url: https://wioaplans.dol.gov/node/451941
+  format: html
+  citation: Georgia PYs 2024-2027, WIOA State Plan Portal plan page
+  title: 'Georgia PYs 2024-2027: plan page on the WIOA State Plan Portal'
+  doc_type: perkins_plan
+  jurisdiction: georgia
+  issuing_body: U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - combined-plan
+  recheck: monthly
+  watch_only: true
+  why_relevant: The plan page that lists the Perkins blocks (nodes 543716, 544001, 544286, 544571). A change here (a new Mod, a
+    new edition, a new block) raises a review of the seed list.
+- id: watch-ga-gadoe-perkins-page
+  url: https://gadoe.org/ctae/perkins-v-state-plan/
+  format: html
+  citation: 'GaDOE CTAE: Perkins V State Plan page'
+  title: Perkins V State Plan (Georgia Department of Education)
+  doc_type: perkins_plan
+  jurisdiction: georgia
+  issuing_body: Georgia Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'GaDOE''s own plan page. It still links the 2020 Perkins V plan, appendices and FAQ (left out: replaced by the
+    2024-2027 combined plan). A new plan file linked here raises a review of the seed list.'
+- id: ga-rule-160-4-3
+  sha256: "bbc8905dc11afc925226a78d2a02dcc0230279fc196ced88e59bc10b280744ff"
+  url: https://rules.sos.ga.gov/gac/160-4-3
+  format: html
+  citation: Rules and Regulations of the State of Georgia, Subject 160-4-3
+  title: Subject 160-4-3 SECONDARY VOCATIONAL EDUCATION
+  doc_type: rule
+  jurisdiction: georgia
+  issuing_body: Georgia State Board of Education and Georgia Department of Education (published by the Georgia Secretary of State,
+    Rules and Regulations of the State of Georgia)
+  tags:
+  - funding
+  - program-approval
+  - work-based-learning
+  - educators
+  - accountability
+  - level-secondary
+  - level-middle-grades
+  - level-adult
+  identity_text: Subject 160-4-3 SECONDARY VOCATIONAL EDUCATION
+  recheck: quarterly
+  why_relevant: 'The State Board''s rules on secondary vocational education, whole because every rule in the subject is CTE: the
+    local plan/application for vocational education, short-term adult agribusiness and Young Farmer programs, the food systems
+    technology program, extended-year and extended-day grants, eye protection, youth apprenticeship and work-based learning programs.
+    Uses ''vocational education'' throughout and prints ''Career Related Education'' in its work-based learning rule. Rules .01, .03-.05 and .12 are listed as reserved or repealed.'
+  currency_note: Read from the Secretary of State's Rules and Regulations site subject page, fetched through the Fetcher on 2026-12-04.
+    The page prints no effective date for a rule and no administrative history, so none is recorded; it lists the subject's rules
+    that are repealed or reserved by heading only.
+- id: ga-rule-160-4-10
+  sha256: "a305daa8cb56878d25ab6f0d67bebd1f7ce1ef8192c943832dcaf2a8ec0a54df"
+  url: https://rules.sos.ga.gov/gac/160-4-10
+  format: html
+  citation: Rules and Regulations of the State of Georgia, Subject 160-4-10
+  title: Subject 160-4-10 VOCATIONAL EVALUATION
+  doc_type: rule
+  jurisdiction: georgia
+  issuing_body: Georgia State Board of Education and Georgia Department of Education (published by the Georgia Secretary of State,
+    Rules and Regulations of the State of Georgia)
+  tags:
+  - accountability
+  - program-approval
+  - level-secondary
+  identity_text: Subject 160-4-10 VOCATIONAL EVALUATION
+  recheck: quarterly
+  why_relevant: Rule .02 requires every vocational program funded under the Perkins vocational act to be reviewed at least once
+    every five years (self-assessment, review team, improvement plan, annual progress report). The subject's only live rule.
+  currency_note: Read from the Secretary of State's Rules and Regulations site subject page, fetched through the Fetcher on 2026-12-04.
+    The page prints no effective date for a rule and no administrative history, so none is recorded; it lists the subject's rules
+    that are repealed or reserved by heading only.
+- id: ga-rule-160-1-4-14
+  sha256: "43742125119a3b8af156fe2375e59cac7dc03e01f6eada0c675647228c50ae97"
+  url: https://rules.sos.ga.gov/gac/160-1-4
+  format: html
+  citation: Rules and Regulations of the State of Georgia, Rule 160-1-4-.14
+  title: Rule 160-1-4-.14 Career, Technical and Agriculture Education Grants
+  doc_type: rule
+  jurisdiction: georgia
+  issuing_body: Georgia State Board of Education and Georgia Department of Education (published by the Georgia Secretary of State,
+    Rules and Regulations of the State of Georgia)
+  tags:
+  - funding
+  - level-secondary
+  - level-middle-grades
+  identity_text: Rule 160-1-4-.14 Career, Technical and Agriculture Education Grants
+  recheck: quarterly
+  slice:
+    section_start: 'Rule 160-1-4-.14 '
+    section_end_before: 'Rule 160-1-4-.15 '
+  why_relevant: 'The State Board''s grant rule for CTAE: purpose, terms, eligible recipients, criteria for award and how to apply
+    for the Perkins IV program improvement and professional development grants, CTAE supervision, extended-year and apprenticeship
+    grants, the Industry Certification Grant and others. One rule cut from a subject page (Grant Programs) whose other rules are
+    terminated or are not CTE, except .288 and .294, seeded below.'
+  currency_note: Read from the Secretary of State's subject page for 160-1-4 (fetched through the Fetcher on 2026-12-04), cut at
+    rule .14. The rule still names Perkins IV (the 2006 Act) and 'Public Law 105.332' as printed; the page prints no effective
+    date and no administrative history, and whether the rule was updated for Perkins V is UNVERIFIED.
+- id: ga-rule-160-4-9-03
+  sha256: "0db8b8003f58bc42522b3b3e5a40700d833b224f1fa7e3160ea072d6ca834ea0"
+  url: https://rules.sos.ga.gov/gac/160-4-9
+  format: html
+  citation: Rules and Regulations of the State of Georgia, Rule 160-4-9-.03
+  title: Rule 160-4-9-.03 Statewide Vocational Staff Development Eligibility
+  doc_type: rule
+  jurisdiction: georgia
+  issuing_body: Georgia State Board of Education and Georgia Department of Education (published by the Georgia Secretary of State,
+    Rules and Regulations of the State of Georgia)
+  tags:
+  - educators
+  - funding
+  - level-secondary
+  identity_text: Rule 160-4-9-.03 Statewide Vocational Staff Development Eligibility
+  recheck: quarterly
+  slice:
+    section_start: 'Rule 160-4-9-.03 '
+    section_end_before: 'Rule 160-4-9-.04 '
+  why_relevant: Who may take part in statewide vocational staff development paid for with state or Perkins improvement funds, and
+    the order of priority for enrolment (certified personnel under contract, then students in teacher education programs, then
+    state agency employees). One rule cut from the Innovative Projects subject page, whose other rules are not CTE.
+  currency_note: Read from the Secretary of State's Rules and Regulations site subject page, fetched through the Fetcher on 2026-12-04.
+    The page prints no effective date for a rule and no administrative history, so none is recorded; it lists the subject's rules
+    that are repealed or reserved by heading only.
+- id: ga-rule-160-5-1-15d
+  sha256: "5014fc43ae3cd0052a890b84d820c3eeb9e223ea86886a7cc96a83ffbfeafa93"
+  url: https://rules.sos.ga.gov/gac/160-5-1
+  format: html
+  citation: Rules and Regulations of the State of Georgia, Rule 160-5-1-.15(2)(d)
+  title: Rule 160-5-1-.15(2)(d) Awarding Units of Credit for Career, Technical and Agricultural Education (CTAE) courses with Embedded
+    Academic Core Standards
+  doc_type: rule
+  jurisdiction: georgia
+  issuing_body: Georgia State Board of Education and Georgia Department of Education (published by the Georgia Secretary of State,
+    Rules and Regulations of the State of Georgia)
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-secondary
+  identity_text: Rule 160-5-1-.15 Awarding Units of Credit and Acceptance of Transfer Credit and/ or Grades
+  recheck: quarterly
+  slice:
+    section_start: (d) Awarding Units of Credit for Career, Technical
+    section_end_before: (e) Awarding Units of Credit for Mathematics
+  why_relevant: 'The CTAE-specific paragraph of the general rule on awarding units of credit: local boards award credit for a CTAE
+    course and for the academic core course whose standards it embeds (at most three units of academic core credit), as the Department''s
+    Guidance for Awarding Units of Credit sets out, with the End of Course assessment. One paragraph cut as a section slice (spec,
+    Out: general education law); the rest of rule .15 is general credit law.'
+  currency_note: Read from the Secretary of State's subject page for 160-5-1 (fetched through the Fetcher on 2026-12-04), cut at
+    paragraph (2)(d) of rule .15. The document prints the subject and rule headings above the paragraph (the page's own words);
+    the paragraph's number is (d) under '(2) REQUIREMENTS.'. The page prints no effective date.
+- id: ga-rule-160-1-4-288
+  sha256: "43742125119a3b8af156fe2375e59cac7dc03e01f6eada0c675647228c50ae97"
+  url: https://rules.sos.ga.gov/gac/160-1-4
+  format: html
+  citation: Rules and Regulations of the State of Georgia, Rule 160-1-4-.288
+  title: Rule 160-1-4-.288 CTAE Middle School Computer Coding Program (CS4GA)
+  doc_type: rule
+  jurisdiction: georgia
+  issuing_body: Georgia State Board of Education and Georgia Department of Education (published by the Georgia Secretary of State,
+    Rules and Regulations of the State of Georgia)
+  tags:
+  - funding
+  - level-middle-grades
+  identity_text: Rule 160-1-4-.288 CTAE Middle School Computer Coding Program (CS4GA)
+  recheck: quarterly
+  slice:
+    section_start: 'Rule 160-1-4-.288 '
+    section_end_before: 'Rule 160-1-4-.289 '
+  why_relevant: 'The grant rule for the CTAE Middle School Computer Coding Program: competitive grants to local educational agencies
+    with middle schools in rural underserved or high-poverty clusters, for equipment, training and curriculum. One rule cut from
+    the Grant Programs subject page; its title names CTAE.'
+  currency_note: 'Read from the Secretary of State''s subject page for 160-1-4 (fetched through the Fetcher on 2026-12-04), cut
+    at rule .288. The page prints no effective date. The rule''s own text prints ''CTAE'' only in its title; that it is a CTE rule
+    rests on the title and on the grant being a program of the Career, Technical and Agricultural Education Division (the page
+    does not say so for this rule: UNVERIFIED).'
+- id: ga-rule-160-1-4-294
+  sha256: "43742125119a3b8af156fe2375e59cac7dc03e01f6eada0c675647228c50ae97"
+  url: https://rules.sos.ga.gov/gac/160-1-4
+  format: html
+  citation: Rules and Regulations of the State of Georgia, Rule 160-1-4-.294
+  title: Rule 160-1-4-.294 CTAE Opportunities Equipment Grant
+  doc_type: rule
+  jurisdiction: georgia
+  issuing_body: Georgia State Board of Education and Georgia Department of Education (published by the Georgia Secretary of State,
+    Rules and Regulations of the State of Georgia)
+  tags:
+  - funding
+  - level-secondary
+  - level-middle-grades
+  identity_text: Rule 160-1-4-.294 CTAE Opportunities Equipment Grant
+  recheck: quarterly
+  slice:
+    section_start: 'Rule 160-1-4-.294 '
+    section_end_before: 'Rule 160-1-4-.295 '
+  why_relevant: Capital equipment grants for Career, Technical, and Agricultural Education labs and classrooms in high school and
+    middle school CTAE programs and the Elementary Agriculture Pilot programs (an active industry advisory committee, an industry
+    partner's letter of need). One rule cut from the Grant Programs subject page.
+  currency_note: Read from the Secretary of State's Rules and Regulations site subject page, fetched through the Fetcher on 2026-12-04.
+    The page prints no effective date for a rule and no administrative history, so none is recorded; it lists the subject's rules
+    that are repealed or reserved by heading only.
+- id: ga-rule-160-5-1-22-9
+  sha256: "5014fc43ae3cd0052a890b84d820c3eeb9e223ea86886a7cc96a83ffbfeafa93"
+  url: https://rules.sos.ga.gov/gac/160-5-1
+  format: html
+  citation: Rules and Regulations of the State of Georgia, Rule 160-5-1-.22(2)(a)9.
+  title: 'Rule 160-5-1-.22(2)(a)9. Personnel Required: vocational director and supervisors'
+  doc_type: rule
+  jurisdiction: georgia
+  issuing_body: Georgia State Board of Education and Georgia Department of Education (published by the Georgia Secretary of State,
+    Rules and Regulations of the State of Georgia)
+  tags:
+  - governance
+  - educators
+  - level-secondary
+  identity_text: Rule 160-5-1-.22 Personnel Required
+  recheck: quarterly
+  slice:
+    section_start: 9. A school system operating vocational programs
+    section_end_before: 10. A school system shall employ school counselors
+  why_relevant: 'The CTE item of the general rule on personnel a school system must employ: a school system operating vocational
+    programs under an approved Local Plan for Vocational and Technical Education employs a full-time vocational director at 300
+    or more vocational FTEs, and a half-time or one-fourth-time vocational supervisor below that, with their certification and
+    training. One item cut as a section slice (spec, Out: general education law). The combined plan cites this rule as ''State
+    Board Rule 160-5-122'' for the CTAE director.'
+  currency_note: 'Read from the Secretary of State''s subject page for 160-5-1 (fetched through the Fetcher on 2026-12-04), cut
+    at item 9 of paragraph (2)(a) of rule .22 (the page''s anchor is 160-5-1-.22(2)(a)9.). The page prints no effective date. The
+    plan''s citation ''State Board Rule 160-5-122'' is read as this rule (UNVERIFIED): the rule prints ''vocational director'',
+    not ''CTAE director''.'
+- id: ga-rule-160-5-2-05-c2
+  sha256: "3a97f577709ffb5e1d199d21d154f0b01c0e4b099e2d0b520cd060c96d08a799"
+  url: https://rules.sos.ga.gov/gac/160-5-2
+  format: html
+  citation: Rules and Regulations of the State of Georgia, Rule 160-5-2-.05(4)(c)2.
+  title: 'Rule 160-5-2-.05(4)(c)2. Experience for Salary Purposes: work experience in CTAE fields'
+  doc_type: rule
+  jurisdiction: georgia
+  issuing_body: Georgia State Board of Education and Georgia Department of Education (published by the Georgia Secretary of State,
+    Rules and Regulations of the State of Georgia)
+  tags:
+  - educators
+  - funding
+  - level-secondary
+  identity_text: Rule 160-5-2-.05 Experience for Salary Purposes
+  recheck: quarterly
+  slice:
+    section_start: 2. An LUA shall grant creditable years of experience for work in a vocational field
+    section_end_before: (d) Each LUA shall NOT recognize
+  why_relevant: 'The CTE item of the rule on creditable experience for the state salary schedule: a local unit of administration
+    grants creditable years for work in a vocational field included in Career, Technical, and Agricultural Education (up to three
+    years beyond the first two required for certification). One item cut as a section slice; the rest of rule .05 is general salary
+    law.'
+  currency_note: Read from the Secretary of State's subject page for 160-5-2 (fetched through the Fetcher on 2026-12-04), cut at
+    item 2 of paragraph (4)(c) of rule .05 (the page's anchor is 160-5-2-.05(4)(c)2.). The page prints no effective date.
+- id: ga-rule-668-1-01
+  sha256: "18a38e40216b25697d1bab88caebf672a37b9c0d4d25edb1fb508b30c93b37df"
+  url: https://rules.sos.ga.gov/gac/668-1
+  format: html
+  citation: Rules and Regulations of the State of Georgia, Rule 668-1-.01
+  title: Rule 668-1-.01 Area School Program
+  doc_type: rule
+  jurisdiction: georgia
+  issuing_body: Department of Technical and Adult Education (now the Technical College System of Georgia), published by the Georgia
+    Secretary of State, Rules and Regulations of the State of Georgia
+  tags:
+  - funding
+  - governance
+  - level-postsecondary
+  identity_text: Rule 668-1-.01 Area School Program
+  recheck: quarterly
+  slice:
+    section_start: 'Rule 668-1-.01 '
+    section_end_before: 'Rule 668-1-.02 '
+  why_relevant: A grant program of the former Department of Technical and Adult Education for postsecondary technical education
+    in a designated service area through locally governed technical institutes (statutory authority O.C.G.A. 20-4-14). Uses 'technical
+    education' and 'programs of study'. Rule .02 of the chapter (Adult Literacy Grants) goes to corpus 2 and rules .03-.10 are
+    terminated.
+  currency_note: Read from the Secretary of State's chapter page for 668-1 (fetched through the Fetcher on 2026-12-04), cut at
+    rule .01. Department 668 is headed 'GRANTS OF GEORGIA DEPARTMENT OF TECHNICAL AND ADULT EDUCATION'; the department's name and
+    board ('State Board of Technical and Adult Education') are printed as the rule has them and the page prints no effective date.
+    Whether the rule is applied by TCSG today is UNVERIFIED.
+- id: watch-ga-sos-160-1
+  url: https://rules.sos.ga.gov/gac/160-1
+  format: html
+  citation: Rules and Regulations of the State of Georgia, Chapter 160-1
+  title: 'Chapter 160-1: subject list on the Rules and Regulations site'
+  doc_type: rule
+  jurisdiction: georgia
+  issuing_body: Georgia Secretary of State, Rules and Regulations of the State of Georgia
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The subject list of Chapter 160-1 (general rules and grant programs). A new subject, or a retitled or repealed
+    one, raises a review of the seed list.
+- id: watch-ga-sos-160-4
+  url: https://rules.sos.ga.gov/gac/160-4
+  format: html
+  citation: Rules and Regulations of the State of Georgia, Chapter 160-4
+  title: 'Chapter 160-4: subject list on the Rules and Regulations site'
+  doc_type: rule
+  jurisdiction: georgia
+  issuing_body: Georgia Secretary of State, Rules and Regulations of the State of Georgia
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The subject list of Chapter 160-4 (programs: general instruction, secondary vocational education, student support,
+    innovative projects, vocational evaluation). A new subject, or a retitled or repealed one, raises a review of the seed list.'
+- id: watch-ga-sos-160-5
+  url: https://rules.sos.ga.gov/gac/160-5
+  format: html
+  citation: Rules and Regulations of the State of Georgia, Chapter 160-5
+  title: 'Chapter 160-5: subject list on the Rules and Regulations site'
+  doc_type: rule
+  jurisdiction: georgia
+  issuing_body: Georgia Secretary of State, Rules and Regulations of the State of Georgia
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The subject list of Chapter 160-5 (regional educational services and school operations). A new subject, or a retitled
+    or repealed one, raises a review of the seed list.
+- id: watch-ga-sos-668
+  url: https://rules.sos.ga.gov/gac/668
+  format: html
+  citation: Rules and Regulations of the State of Georgia, Department 668
+  title: 'Department 668 (Grants of Georgia Department of Technical and Adult Education): chapter list on the Rules and Regulations
+    site'
+  doc_type: rule
+  jurisdiction: georgia
+  issuing_body: Georgia Secretary of State, Rules and Regulations of the State of Georgia
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The chapter list of the department whose rule .01 is seeded. A new chapter raises a review of the seed list.
+- id: ga-ocga-20-4-11
+  url: http://www.lexisnexis.com/hottopics/gacode
+  format: html
+  citation: O.C.G.A. § 20-4-11
+  title: O.C.G.A. § 20-4-11 | Powers of Board
+  doc_type: statute
+  jurisdiction: georgia
+  issuing_body: Georgia General Assembly (Official Code of Georgia Annotated)
+  tags:
+  - governance
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The official Official Code of Georgia Annotated (O.C.G.A.) is the LexisNexis public site that the General Assembly's
+    site links (http://www.lexisnexis.com/hottopics/gacode, named in the General Assembly's script bundle at https://www.legis.ga.gov/).
+    Fetched through the Fetcher on 2026-12-04, it answers 200 with a 3.7 KB script page (a cookie test) and no code text; the General
+    Assembly's own page is likewise an empty application shell. No unofficial copy is used in its place (spec, Corpus rules 6).
+  why_relevant: 'A Title 20, Chapter 4 section on the powers of the State Board of the Technical College System of Georgia. Title
+    and number as the TCSG Policy Manual page prints them under ''General Guidelines for Interpretation'': ''Statute O.C.G.A. §
+    20-4-11 | Powers of Board''. The section''s text was not read, so whether all of it is CTE law is UNVERIFIED.'
+- id: ga-ocga-20-4-14
+  url: http://www.lexisnexis.com/hottopics/gacode
+  format: html
+  citation: O.C.G.A. § 20-4-14
+  title: O.C.G.A. § 20-4-14 | TCSG Powers and Duties
+  doc_type: statute
+  jurisdiction: georgia
+  issuing_body: Georgia General Assembly (Official Code of Georgia Annotated)
+  tags:
+  - governance
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The official Official Code of Georgia Annotated (O.C.G.A.) is the LexisNexis public site that the General Assembly's
+    site links (http://www.lexisnexis.com/hottopics/gacode, named in the General Assembly's script bundle at https://www.legis.ga.gov/).
+    Fetched through the Fetcher on 2026-12-04, it answers 200 with a 3.7 KB script page (a cookie test) and no code text; the General
+    Assembly's own page is likewise an empty application shell. No unofficial copy is used in its place (spec, Corpus rules 6).
+  why_relevant: 'A Title 20, Chapter 4 section on the powers and duties of the Technical College System of Georgia. Also the statutory
+    authority printed in Rule 668-1-.01. Title and number as the TCSG Policy Manual page prints them under ''General Guidelines
+    for Interpretation'': ''Statute O.C.G.A. § 20-4-14 | TCSG Powers and Duties''. The section''s text was not read, so whether
+    all of it is CTE law is UNVERIFIED.'
+- id: ga-tcsg-policy-2-1-3
+  url: https://tcsg.atlassian.net/wiki/spaces/policymanual/overview
+  format: html
+  citation: TCSG Policy 2.1.3
+  title: Policy 2.1.3 State Board Responsibilities and Authority
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: State Board of the Technical College System of Georgia
+  tags:
+  - governance
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The TCSG Policy Manual is a Confluence application. Fetched through the Fetcher on 2026-12-04 (https://tcsg.atlassian.net/wiki/spaces/policymanual/overview,
+    linked from https://www.tcsg.edu/about-tcsg/state-board/policy-manual/), it answers 200 with a script page whose embedded data
+    lists the manual's policy and procedure titles and names the 12 files attached to it, but holds no policy text and no URL for
+    any policy's PDF (the files are served from a media service by token). No unofficial copy is used in its place (spec, Corpus
+    rules 6).
+  why_relevant: The State Board's own statement of its responsibilities and authority over the technical colleges. Number and title
+    as the Policy Manual page prints them; the text was not read, so its use of a CTE term is UNVERIFIED.
+- id: ga-tcsg-policy-5-1-2
+  url: https://tcsg.atlassian.net/wiki/spaces/policymanual/overview
+  format: html
+  citation: TCSG Policy 5.1.2
+  title: Policy 5.1.2 General Program and Program Specific Standards
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: State Board of the Technical College System of Georgia
+  tags:
+  - program-approval
+  - accountability
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The TCSG Policy Manual is a Confluence application. Fetched through the Fetcher on 2026-12-04 (https://tcsg.atlassian.net/wiki/spaces/policymanual/overview,
+    linked from https://www.tcsg.edu/about-tcsg/state-board/policy-manual/), it answers 200 with a script page whose embedded data
+    lists the manual's policy and procedure titles and names the 12 files attached to it, but holds no policy text and no URL for
+    any policy's PDF (the files are served from a media service by token). No unofficial copy is used in its place (spec, Corpus
+    rules 6).
+  why_relevant: The policy for the standards every technical college program must meet (the General Program Standards document
+    is seeded as ga-tcsg-general-program-standards). Number and title as the Policy Manual page prints them; the text was not read,
+    so its use of a CTE term is UNVERIFIED.
+- id: ga-tcsg-policy-5-1-3
+  url: https://tcsg.atlassian.net/wiki/spaces/policymanual/overview
+  format: html
+  citation: TCSG Policy 5.1.3
+  title: Policy 5.1.3 Technical Advisory Committees
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: State Board of the Technical College System of Georgia
+  tags:
+  - governance
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The TCSG Policy Manual is a Confluence application. Fetched through the Fetcher on 2026-12-04 (https://tcsg.atlassian.net/wiki/spaces/policymanual/overview,
+    linked from https://www.tcsg.edu/about-tcsg/state-board/policy-manual/), it answers 200 with a script page whose embedded data
+    lists the manual's policy and procedure titles and names the 12 files attached to it, but holds no policy text and no URL for
+    any policy's PDF (the files are served from a media service by token). No unofficial copy is used in its place (spec, Corpus
+    rules 6).
+  why_relevant: Technical advisory committees for technical college programs. Number and title as the Policy Manual page prints
+    them; the text was not read, so its use of a CTE term is UNVERIFIED.
+- id: ga-tcsg-policy-5-1-4
+  url: https://tcsg.atlassian.net/wiki/spaces/policymanual/overview
+  format: html
+  citation: TCSG Policy 5.1.4
+  title: Policy 5.1.4 Service Delivery Areas
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: State Board of the Technical College System of Georgia
+  tags:
+  - governance
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The TCSG Policy Manual is a Confluence application. Fetched through the Fetcher on 2026-12-04 (https://tcsg.atlassian.net/wiki/spaces/policymanual/overview,
+    linked from https://www.tcsg.edu/about-tcsg/state-board/policy-manual/), it answers 200 with a script page whose embedded data
+    lists the manual's policy and procedure titles and names the 12 files attached to it, but holds no policy text and no URL for
+    any policy's PDF (the files are served from a media service by token). No unofficial copy is used in its place (spec, Corpus
+    rules 6).
+  why_relevant: The service delivery areas of the technical colleges. Number and title as the Policy Manual page prints them; the
+    text was not read, so its use of a CTE term is UNVERIFIED.
+- id: ga-tcsg-policy-5-1-6
+  url: https://tcsg.atlassian.net/wiki/spaces/policymanual/overview
+  format: html
+  citation: TCSG Policy 5.1.6
+  title: Policy 5.1.6 Structure of Associate Degree, Diploma, and Technical Certificate of Credit Programs
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: State Board of the Technical College System of Georgia
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The TCSG Policy Manual is a Confluence application. Fetched through the Fetcher on 2026-12-04 (https://tcsg.atlassian.net/wiki/spaces/policymanual/overview,
+    linked from https://www.tcsg.edu/about-tcsg/state-board/policy-manual/), it answers 200 with a script page whose embedded data
+    lists the manual's policy and procedure titles and names the 12 files attached to it, but holds no policy text and no URL for
+    any policy's PDF (the files are served from a media service by token). No unofficial copy is used in its place (spec, Corpus
+    rules 6).
+  why_relevant: The structure of the technical college awards (degree, diploma, technical certificate of credit). Number and title
+    as the Policy Manual page prints them; the text was not read, so its use of a CTE term is UNVERIFIED.
+- id: ga-tcsg-procedure-5-1-6p
+  url: https://tcsg.atlassian.net/wiki/spaces/policymanual/overview
+  format: html
+  citation: TCSG Procedure 5.1.6p
+  title: Procedure 5.1.6p Structure of Associate Degree, Diploma, and Technical Certificate of Credit Programs
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: State Board of the Technical College System of Georgia
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The TCSG Policy Manual is a Confluence application. Fetched through the Fetcher on 2026-12-04 (https://tcsg.atlassian.net/wiki/spaces/policymanual/overview,
+    linked from https://www.tcsg.edu/about-tcsg/state-board/policy-manual/), it answers 200 with a script page whose embedded data
+    lists the manual's policy and procedure titles and names the 12 files attached to it, but holds no policy text and no URL for
+    any policy's PDF (the files are served from a media service by token). No unofficial copy is used in its place (spec, Corpus
+    rules 6).
+  why_relevant: The procedure under Policy 5.1.6. Number and title as the Policy Manual page prints them; the text was not read,
+    so its use of a CTE term is UNVERIFIED.
+- id: ga-tcsg-policy-5-1-9
+  url: https://tcsg.atlassian.net/wiki/spaces/policymanual/overview
+  format: html
+  citation: TCSG Policy 5.1.9
+  title: Policy 5.1.9 Program Approval and Termination
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: State Board of the Technical College System of Georgia
+  tags:
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The TCSG Policy Manual is a Confluence application. Fetched through the Fetcher on 2026-12-04 (https://tcsg.atlassian.net/wiki/spaces/policymanual/overview,
+    linked from https://www.tcsg.edu/about-tcsg/state-board/policy-manual/), it answers 200 with a script page whose embedded data
+    lists the manual's policy and procedure titles and names the 12 files attached to it, but holds no policy text and no URL for
+    any policy's PDF (the files are served from a media service by token). No unofficial copy is used in its place (spec, Corpus
+    rules 6).
+  why_relevant: How technical college programs are approved and terminated. Number and title as the Policy Manual page prints them;
+    the text was not read, so its use of a CTE term is UNVERIFIED.
+- id: ga-tcsg-procedure-5-1-9p
+  url: https://tcsg.atlassian.net/wiki/spaces/policymanual/overview
+  format: html
+  citation: TCSG Procedure 5.1.9p
+  title: Procedure 5.1.9p Program Approval and Termination
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: State Board of the Technical College System of Georgia
+  tags:
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The TCSG Policy Manual is a Confluence application. Fetched through the Fetcher on 2026-12-04 (https://tcsg.atlassian.net/wiki/spaces/policymanual/overview,
+    linked from https://www.tcsg.edu/about-tcsg/state-board/policy-manual/), it answers 200 with a script page whose embedded data
+    lists the manual's policy and procedure titles and names the 12 files attached to it, but holds no policy text and no URL for
+    any policy's PDF (the files are served from a media service by token). No unofficial copy is used in its place (spec, Corpus
+    rules 6).
+  why_relevant: The procedure under Policy 5.1.9. Number and title as the Policy Manual page prints them; the text was not read,
+    so its use of a CTE term is UNVERIFIED.
+- id: watch-ga-tcsg-policy-manual
+  url: https://www.tcsg.edu/about-tcsg/state-board/policy-manual/
+  format: html
+  citation: TCSG Policy Manual page
+  title: Policy Manual (Technical College System of Georgia)
+  doc_type: policy
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: TCSG's page that links the Policy Manual. A change (a new link or manual) raises a review of the seed list; the
+    Policy Manual itself is a script application whose policies are stubs.
+- id: ga-tcsg-perkins-planar-handbook
+  sha256: "e2e00a6205c452135c641f1920363d086a62ee2d1a4dd8086c75cfcc7de44494"
+  url: https://intranet.tcsg.edu/teched/wp-content/uploads/sites/3/2026/05/Perkins-V-PLANAR-Content-Guide-FY-2026-2027.pdf
+  format: pdf
+  citation: TCSG Perkins V PLANAR Handbook, FY 2026-2027 (updated January 14, 2025)
+  title: Perkins V PLANAR Handbook
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Technical Education
+  tags:
+  - accountability
+  - funding
+  - special-populations
+  - programs-of-study
+  - level-postsecondary
+  identity_text: Perkins V PLANAR Handbook
+  recheck: quarterly
+  why_relevant: 'How each technical college writes its Perkins Local Area Needs Assessment Report (PLANAR), the comprehensive local
+    needs assessment that drives the college''s Perkins local application and budget: groundwork, the required assessment elements,
+    sustainability and consultation, with the size, scope and quality, high-skill high-wage in-demand and core indicator appendices.
+    It says each college ''will implement'' the needs assessment requirements and that results must be entered in the Perkins Grant
+    Management System form.'
+  currency_note: Linked as 'Perkins V PLANAR Handbook' on TCSG's Accountability & IE Resources 'Manuals' page (https://intranet.tcsg.edu/teched/aie-resources/manuals/),
+    fetched through the Fetcher on 2026-12-04; the file prints 'FY 2026-2027' and 'Updated January 14, 2025'. Which instrument
+    makes the handbook binding on the colleges is not stated in the file or the page (UNVERIFIED); it is a TCSG required content
+    guide for the Perkins grant form.
+- id: ga-tcsg-perkins-local-application-handbook
+  sha256: "754e242a6ab8320865acc66e40e9f1e3b888ca08ad39b17456adb6e97a407975"
+  url: https://intranet.tcsg.edu/teched/wp-content/uploads/sites/3/2026/05/Perkins-V-Local-Application-Content-Guide-FY-2025-2028.pdf
+  format: pdf
+  citation: TCSG Perkins V Local Application Handbook, FY 2025-2028 (updated January 14, 2025)
+  title: Perkins V Local Application Handbook
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Technical Education
+  tags:
+  - accountability
+  - funding
+  - special-populations
+  - programs-of-study
+  - work-based-learning
+  - credit-transfer
+  - educators
+  - level-postsecondary
+  identity_text: Perkins V Local Application Handbook
+  no_text_pages:
+  - 19
+  recheck: quarterly
+  why_relevant: The guide for the nine questions of a technical college's Perkins V local application (needs assessment, CTE courses
+    and offerings, career exploration and guidance, integration of academic standards, special populations, work-based learning,
+    dual enrollment, recruitment and training of faculty, disparities in performance), with the size, scope and quality, high-skill
+    high-wage in-demand, core indicator and programs-of-study appendices.
+  currency_note: 'Linked as ''Perkins V Local Application Handbook'' on TCSG''s Accountability & IE Resources ''Manuals'' page,
+    fetched through the Fetcher on 2026-12-04; the file prints ''FY 2025-2028'' and ''Updated January 14, 2025''. PDF page 19 has
+    no text layer: it is blank (page image viewed 2026-12-04), listed in no_text_pages. Which instrument makes the handbook binding
+    on the colleges is not stated (UNVERIFIED).'
+- id: ga-tcsg-general-program-standards
+  sha256: "ac36a9ace7d80797ec34fee598449f62016ca307522fa02513c58f1eaaeb582f"
+  url: https://intranet.tcsg.edu/teched/wp-content/uploads/sites/3/2020/09/aa_general.pdf
+  format: pdf
+  citation: TCSG General Program Standards (last updated October 5, 2016)
+  title: General Program Standards
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Technical Education
+  tags:
+  - program-approval
+  - accountability
+  - special-populations
+  - level-postsecondary
+  identity_text: General Program Standards
+  recheck: quarterly
+  why_relevant: The standards (admission, program structure, planning and evaluation, instructional program, advisory committees,
+    special student populations, equity, health and safety) each technical college program is held to; TCSG Policy 5.1.2 is titled
+    'General Program and Program Specific Standards'.
+  currency_note: 'Linked as ''General Program Standards'' on TCSG''s Academic Affairs Resources page (https://intranet.tcsg.edu/teched/academic-affairs/resources/),
+    fetched through the Fetcher on 2026-12-04. The file prints ''Last Updated: October 5, 2016'' and leaves ''State Board Approval
+    Date'' and ''Implementation Date'' blank. That it is the current text of the standards Policy 5.1.2 refers to is UNVERIFIED
+    (the policy''s text is unreadable, see ga-tcsg-policy-5-1-2).'
+- id: watch-ga-tcsg-manuals
+  url: https://intranet.tcsg.edu/teched/aie-resources/manuals/
+  format: html
+  citation: 'TCSG Accountability & IE Resources: Manuals page'
+  title: Manuals (Accountability & IE Resources)
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Technical Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The page that links the seeded TCSG handbook or standards. A new or replaced file raises a review of the seed list.
+- id: watch-ga-tcsg-academic-resources
+  url: https://intranet.tcsg.edu/teched/academic-affairs/resources/
+  format: html
+  citation: 'TCSG Academic Affairs: Resources page'
+  title: Resources (Academic Affairs)
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Technical College System of Georgia, Office of Technical Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The page that links the seeded TCSG handbook or standards. A new or replaced file raises a review of the seed list.
+- id: watch-ga-gadoe-ctae
+  url: https://gadoe.org/ctae/
+  format: html
+  citation: GaDOE Career, Technical, & Agricultural Education page
+  title: Career, Technical, & Agricultural Education (Georgia Department of Education)
+  doc_type: procedure
+  jurisdiction: georgia
+  issuing_body: Georgia Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: GaDOE CTAE's home page, which links its five subpages (career clusters and pathways, dual enrollment and articulation,
+    economic and workforce development, the Perkins V plan, work-based learning). A new page or a new binding document raises a
+    review of the seed list.
+- id: watch-ga-governor-executive-orders
+  url: https://gov.georgia.gov/executive-action/executive-orders
+  format: html
+  citation: Governor's Executive Orders index
+  title: Executive Orders (Office of the Governor of Georgia)
+  doc_type: executive_order
+  jurisdiction: georgia
+  issuing_body: Office of the Governor of Georgia
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The index of executive orders by year. None on it is a CTE instrument today (see left_out); a new order on CTE
+    governance would raise a review of the seed list.
+left_out:
+- text: 'Perkins plan, replaced edition: the 2020 Georgia Perkins V plan. GaDOE''s Perkins V State Plan page (https://gadoe.org/ctae/perkins-v-state-plan/,
+    a watch entry) still links three files under https://lor2.gadoe.org/gadoe/items/0405314d-5398-4c70-9002-19dd5ef87519/1/: ''Georgia''s
+    State Plan for Perkins V'' (60 pages, PDF created April 15, 2020, headed ''Georgia''s State Plan, Perkins V: Strengthening
+    CTE for the 21st Century Act''), ''Perkins V: Appendices'' (122 pages, created May 13, 2020) and ''Perkins: FAQs'' (3 pages,
+    created January 7, 2020; it speaks of Perkins V as new, FY21 and ''still being determined''). All three were fetched through
+    the Fetcher on 2026-12-04 and their first pages read. The 2024-2027 combined plan on the DOL portal replaces the 2020 plan
+    (spec, Perkins plans 3), so none is seeded; git history is the record. Open question for the owner: the combined plan says
+    GaDOE''s CLNA template, local application and guidance documents are in ''Appendix E'', which the portal nodes do not carry
+    and GaDOE''s page does not link in a current edition.'
+- text: 'WIOA combined plan ''Georgia PYs 2024-2027'' (https://wioaplans.dol.gov/node/451941, fetched 2026-12-04): only the four
+    Perkins nodes (a to d) are seeded. The plan''s other sections (WIOA Title I and Title II, Wagner-Peyser, Vocational Rehabilitation,
+    JVSG, TAA, assurances, performance indicators) are not Perkins and are out (Title I in no corpus, Title II to corpus 2). The
+    plan''s ''Other Appendices'' node (473321) holds only a map image (an LWDA map, alternative text) and no Perkins narrative; it
+    links node 352101, the earlier narrative for that appendix. The Perkins nodes link ''View corresponding narrative from PYs 2022-2023
+    (Mod)'' to nodes 422496, 422781, 423066 and 423351; these earlier narratives are the replaced edition. The plan''s ''Download
+    Plan'' DOCX (named in the research lead) was not fetched: a Word source is held whole by the toolkit reader, so it cannot be
+    cut to the Perkins sections, and the portal nodes hold the same text by block.'
+- text: 'Statutes: the official O.C.G.A. site (LexisNexis public access) and the General Assembly''s site serve scripts without
+    code text (see the stubs ga-ocga-20-4-11 and ga-ocga-20-4-14), so the code was not read and no CTE chapter or section could
+    be identified from it. Cited by official bytes by number or name only, and not seeded because neither a title nor a CTE subject
+    could be confirmed: O.C.G.A. 20-2-161.3 (dual enrollment; the combined plan cites it; general dual credit is corpus 4), 20-4-16
+    (printed as authority of Rule 668-1-.02, adult literacy grants: corpus 2), the ''BRIDGE Law of 2010'' (career advisement, named
+    by the combined plan with no section), ''Georgia HB 982'' (the High-Demand Career List, named by the plan with no section),
+    ''Georgia HB 402'' (workers'' compensation for work-based learning students, named on GaDOE''s work-based learning page) and
+    the Official Code sections the plan or the rules cite for general education finance (20-2-160, 20-2-161, 20-2-167.1 and others:
+    general K-12 finance, out). The owner should decide how the Code is to be read (counsel, or a licensed copy), the same question
+    as Alabama''s.'
+- text: 'Rule 160-1-4-.289 Creating Opportunities Now to Expand Credentialed Training (CONNECT) Grant (on the Secretary of State''s page for subject 160-1-4, Grant Programs,
+    fetched 2026-12-04): capital equipment grants to high schools whose skilled-trade programs are industry
+    certified. Read once and moved here from the seed list: its text prints none of the terms in cte_terms (not ''CTE'', ''CTAE'' or
+    ''vocational''), so it does not pass the inclusion test as written. Owner decision: it is a credentialing grant for skilled-trade
+    programs, and may be CTE by subject; a CTE term would have to be added to _meta/domain.yml, or the test relaxed, to seed it.'
+- text: 'Rules, Georgia Department of Education: every subject of chapters 160-1 and 160-3 to 160-8 that could hold CTE content
+    was fetched through the Fetcher on 2026-12-04 (160-1-3, 160-1-4, 160-3-1, 160-3-3, 160-4-2, 160-4-3, 160-4-4, 160-4-5, 160-4-7,
+    160-4-8, 160-4-9, 160-4-10, 160-5-1, 160-5-2, 160-7-1, 160-8-1) and each rule searched for ''career, technical'', ''CTAE'',
+    ''vocational'', ''career and technical'', ''technical education'', ''CTE'', ''Perkins'', ''work-based'', ''program of study'',
+    ''youth apprentice'', ''career pathway'' and ''industry certif''; 160-5-3 to 160-5-6 (transportation, facilities, hazardous
+    materials, school nutrition) and the repealed subjects 160-2-2, 160-2-3, 160-6-1 and 160-6-2 were not fetched. Seeded: 160-4-3
+    and 160-4-10 whole, and rules or items of 160-1-4, 160-4-9, 160-5-1 and 160-5-2. Not seeded: in 160-1-4 (Grant Programs) rule
+    .291 Title IV, Part A E3 (Entrepreneurship) Grant, which names CTAE pathways but whose one-time funds ran ''from January 1,
+    2019 through September 30, 2020'' as printed (the rule is still listed; owner decision), and rules .307, .312 and .323 (a computer
+    science teacher-capacity grant, and two teacher pipeline grants, one of them a ''Rural Teaching Apprenticeship'': general teacher-supply
+    rules that name CTAE only as an audience or an apprenticeship model); 160-4-2 (General Instruction, 1.8 MB page): graduation
+    requirements (.06, .30, .36, .46-.49) and the state-funded course lists (.03, .20) are general education law (spec, Out), .23
+    Georgia Scholar, .09 Governor''s Honors and .38 gifted education are general programs, .05 Middle School Program Criteria lists
+    an agricultural/technical education course area among general middle school courses, and .34 Dual Enrollment is general dual
+    credit (corpus 4; its CTAE-course provisions are inside it). CTAE appears in the course lists only as a designation list; whether
+    an instrument makes that list binding is the owner''s decision (a slice of the CTAE section of rule .20 is possible); 160-4-7
+    (Special Education): its only hits are the definition of vocational education in a special education rule, out; 160-4-8 Student
+    Support: .08 Career Education and .09 Student Advisement are general career-awareness and advisement rules that define work-based
+    learning and apprenticeship but do not govern CTE programs (the ''career-advising'' tag covers only advising under CTE authority),
+    out pending the owner; 160-5-1 (Regional Educational Services, 660 KB): .08 Class Size prints ''Vocational Labs'' as a row
+    of its class-size table (a maximum of 20 or 28), a general rule with one CTE row, and .15(2)(d) and .22(2)(a)9. are seeded;
+    160-3-1, 160-3-3, 160-4-4, 160-4-5, 160-7-1 and 160-8-1 print none of the terms as a CTE rule. The GaDOE page ''State Board
+    Rules'' (https://gadoe.org/state-board/rules/) answers 200 but its list of rules is not in the bytes (the page is script-rendered),
+    so rules were reconciled from the Secretary of State''s chapter and subject pages.'
+- text: 'Rules, other departments: Department 668 (grants of the former Department of Technical and Adult Education) has one chapter,
+    668-1: rule .01 is seeded, .02 Adult Literacy Grants goes to corpus 2, .03-.10 are terminated. No Technical College System
+    of Georgia department appears in the Secretary of State''s list of departments (fetched 2026-12-04; the department list was
+    searched for ''technical'', ''education'', ''college'', ''vocation'', ''workforce'' and ''labor''): the State Board of TCSG
+    adopts policy in its Policy Manual. Department 692 (State Workforce Development Board, WIOA) and Department 300 (Department
+    of Labor) were not read: WIOA Title I is in no corpus. A single rule''s own page on the Secretary of State''s site loads its
+    text by script and holds none (https://rules.sos.ga.gov/gac/160-5-1-.22 returned a 5.7 KB shell), so no entry''s url is a single
+    rule''s page.'
+- text: 'TCSG Policy Manual (title list from the Confluence page''s embedded data, fetched 2026-12-04), reconciled by section.
+    Stubs: 2.1.3, 5.1.2, 5.1.3, 5.1.4, 5.1.6, 5.1.6p, 5.1.9 and 5.1.9p (governance of the colleges and program standards, approval
+    and structure). Not seeded: section 1 (1.1, 1.1p: policy development) and 2.1.1-2.1.2, 2.1.4-2.1.8, 2.2.1-2.2.2, 2.3.1-2.3.6,
+    2.4.1-2.4.5p (equal opportunity, board bylaws and ethics, president employment, strategic planning, accreditation, local boards:
+    general governance with no CTE term in the title); section 3 (3.1.1-3.5.2p: finance, purchasing, records, facilities, technology
+    and AI use: general administration); section 4 (4.1.1-4.9.10: human resources, including 4.1.8 Instructional Staff Work Assignments:
+    general employment); 5.1.1p Academic Freedom, 5.1.5 Calendars, 5.1.7-5.1.7p Warranty of graduates, 5.1.8-5.1.8p Articulation
+    and Transfer (credit transfer, corpus 4), 5.1.10 College Campuses, 5.1.11-5.1.11p Live Work Projects, 5.2.1 Non-Credit Instruction,
+    5.2.2 Quick Start (customized training for employers: in no corpus), 5.2.3-5.2.8 adult education and high school equivalency
+    (corpus 2), 5.2.9p Requirements for Establishing a Career Plus High School Program and 6.5.2p2 Dual Achievement Program (secondary-postsecondary
+    programs whose texts could not be read to test the inclusion terms: the owner may add them as stubs), 5.3.1-5.3.1p Academic
+    Governance; section 6 student affairs (6.1.1-6.8.4p: admissions, records, conduct, tuition, athletics: general student policy,
+    with 6.6.1 tuition and fees in the student aid or general-finance domain); section 7 public safety (7.1.1-7.3.1p26). Forms
+    and agreements in the manual (4.1.2p.a1, 7.3.1p26 and the others marked ''Form'' or ''Attachment'') are out by type.'
+- text: 'TCSG intranet pages for the Office of Technical Education (fetched 2026-12-04), not seeded: Accelerated Career Templates
+    (https://intranet.tcsg.edu/teched/academic-affairs/accelerated-career/: more than 20 ''SB2 Pathway'' technical-certificate
+    pathway templates, each marked approved or proposed; whether an instrument makes them binding is not shown, and a mix of ''Proposed''
+    files makes them not a clean in-force set: owner decision); General Education Areas and General Education Courses lists (general
+    education, out); Academic Calendar Parameters (term dates, general); Probe Notices, Information Change Tickets and the Probe
+    Process chart, IFCC guidelines and minutes (internal curriculum process, not read); Work Ethic Modules (instructional material);
+    Articulation Agreements and Prior Learning Assessment pages (agreements are stubs by type, and credit transfer is corpus 4);
+    Healthcare Initiatives, Public Safety, GOLD and Advanced & Emerging Technology division pages linked from https://www.tcsg.edu/technical-education/
+    (programme information pages, not read); the ''Admissions Cut Scores'' attachment (6.2.1p2, an admissions placement table:
+    general). The ''Secondary Initiatives'' page (https://www.tcsg.edu/sei/) lists Dual Enrollment, Dual Achievement and College
+    and Career Academies as program pages (dual credit is corpus 4).'
+- text: 'GaDOE CTAE pages (fetched 2026-12-04), not seeded: the Career Clusters and Pathways Guide (18 pages, a list of pathways
+    and course numbers) and the Industry Certified Programs lists (HVACR and the lists behind short links), which are recognition
+    and guidance lists with no instrument shown making them binding (the plan calls the pathways GaDOE''s and TCSG''s, and rule
+    160-4-2 lists state-funded courses: owner decision whether a designation list is to be seeded); the Georgia HB 402 Booklet
+    (a 2-page explanation of a workers'' compensation statute for work-based learning employers, guidance and not the law); the
+    Dual Enrollment Brochure and the Articulation Agreements link (an agreement or a brochure, not an instrument; dual credit is
+    corpus 4); the Economic Development Partnership Designees and Partnership Designation files and the CTAE Reports Perkins V
+    site (data); GaDOE''s Georgia Career Pipeline and gawbl.org (outside sites, not fetched). The Standards and Guidelines for
+    Work-Based Learning and the Georgia Career Related Education Manual that Rule 160-4-3-.14 names were not found on any page
+    fetched.'
+- text: 'Executive orders: the Governor''s orders for 2019 to 2026 (the yearly index pages under https://gov.georgia.gov/executive-action/executive-orders,
+    fetched 2026-12-04) were searched by title for education, workforce, career, technical, talent, school, college, apprenticeship
+    and vocational. Every hit is an appointment (members of the State Board of the Technical College System of Georgia, the Career
+    and Technical Education Advisory Commission, the Agricultural Education Advisory Commission, the State Workforce Development
+    Board and others), a property transfer or demolition at a technical college, a bond approval or a flag order. None is an instrument
+    that governs CTE, so none is seeded; the index is watched. The Executive Order Archives page (earlier governors) was not read.'
+- text: 'Hosts that were reached but gave nothing to seed: https://www.legis.ga.gov/ (an empty Angular shell, 1.5 KB), the GaDOE
+    page https://gadoe.org/ctae/ and its subpages (links only, read), https://gadoe.org/state-board/ (board members, links to meeting
+    pages, minutes and decisions: not CTE instruments). Two guessed GaDOE urls answered 404 (https://gadoe.org/Career-Technical-and-Agricultural-Education/Pages/default.aspx
+    and https://gadoe.org/state-board-of-education/); they were not retried and a 404 is not a withdrawal.'

@@ -1,0 +1,2042 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>GA R&amp;R - GAC - Subject 160-5-2 FISCAL SERVICES DIVISION</title>
+		<link href="/_files/main.css" media="all" rel="Stylesheet" type="text/css" />
+		<link href="/_files/print.css" media="print" rel="Stylesheet" type="text/css" />		
+		<script type="text/javascript" src="/_files/jquery-1.12.4.min.js"></script>
+		<script type="text/javascript">
+		//<![CDATA[
+
+			$(document).ready(function(){
+				$("#History-parent").click(function(){
+					$("#History-Childs").toggle();
+					if ($('#History-parent img').hasClass('expand'))
+					{
+						$('#History-parent img').addClass('collapse');
+						$('#History-parent img').removeClass('expand');
+						$('#History-parent img').attr('src', '/images/expcoll_right.png');
+					}
+					else
+					{
+						$('#History-parent img').removeClass('collapse');
+						$('#History-parent img').addClass('expand');
+						$('#History-parent img').attr('src', '/images/expcoll_down.png');
+					}
+				});
+				$("#History-Childs").hide();
+				
+				var tocnode=document.getElementById('toc-children');
+				if (tocnode != null)
+				{
+					if(tocnode.childNodes.length != 0)
+					{
+						document.getElementById("doc-content").style.width="72%";
+					}
+					else
+					{
+						document.getElementById('toc').style.display="none";
+					}
+				}
+			});
+
+			function fnchecks(){
+				try {
+					var ch=document.getElementById("section").value;
+					ch = ch.replace(/\s/g, "");
+					document.getElementById("section").value=ch;
+					var m1= ch.match(/^\d+\b/);
+					if(m1==null){
+						alert("Rule number must begin with numeric value:\nTo browse Department enter its number: Example- Type 40 for browsing department no. 40\nTo Browse Chapter 40-1 Type: 40-1\nTo Browse Subject Type: 40-1-1\nTo browse Rule 40-1-1-.01 section Type: 40-1-1-.01");
+						return false;
+					}
+					return true;
+				}
+				catch (err) {}
+			}
+			
+			function fncheckqts(){
+				try {
+					var ch=document.getElementById("query").value.trim();
+					document.getElementById("query").value = ch;
+					if (ch == "" || ch == "Search GA R&R....") {
+						alert("Please enter a search query");
+						return false;
+					}
+					return true;
+				}
+				catch (err) {}
+			}
+
+			(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+				(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+				m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+			})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+			ga('create', 'UA-63619955-1', 'auto');
+			ga('send', 'pageview');
+
+			function fnsetRDVal(id)
+			{
+				if (id=="y")
+				{
+					document.getElementById("y").value="yes"
+					document.getElementById("n").value=""
+				}
+				else
+				{
+					document.getElementById("n").value="no"
+					document.getElementById("y").value=""
+				}
+			}
+
+		//]]>			
+		</script>
+	</head>
+	<body>
+			<div id="header" class="noprint">
+				<div class="container">
+					<div class="content">
+						<div id="logo">
+							<a href="/" title="Home"><img alt="Rules and Regulations of the State of Georgia" src="/images/ga_rulesreg.gif" /></a>
+						</div>
+						<div id="links">
+							<a href="/" class="constant">Home</a> |
+							<a href="/gac/" class="constant">Browse</a> |
+							<a href="/help.aspx" class="constant">Help</a> |
+							<a href="https://sos.ga.gov/" target="_blank" class="constant">Go to Georgia SOS</a> |
+							<a href="/Download_pdf.aspx" class="constant">Download</a>
+						</div>
+					</div>
+				</div>
+				<div class="sidebar">
+					<div id="full-text-search">
+						<form class="searchform" action="/search.aspx" method="get" onsubmit="javascript:return fncheckqts();">
+							<span class="searchHierarchy" style="margin-right:10px;" >
+								Hierarchy Search:&nbsp;
+								<input onclick="fnsetRDVal(id);" id="y" checked="checked" type="radio" name="hierarchysearch" value="yes" />&nbsp;Y
+								<input onclick="fnsetRDVal(id);" id="n" type="radio" name="hierarchysearch" value="" />&nbsp;N
+							</span>
+							<input id="query" name="query" class="searchfield" value="Search GA R&R...." type="text"
+								onfocus="if (this.value == 'Search GA R&R....') {this.value = '';}"
+								onblur="if (this.value == '') {this.value = 'Search GA R&R....';}" />
+							<input type="hidden" name="searchvalue" value="Subject 160-5-2 FISCAL SERVICES DIVISION" />
+							<input class="searchbutton" value="Go" type="submit" />
+						</form>
+					</div>
+					<div id="searchcitation">
+						<a href="/help.aspx#searching" target="_blank">Search tips</a>
+						<form class="searchform" action="/search.aspx" method="get" onsubmit="javascript:return fnchecks();">
+							<input id="section" name="section" class="searchfield" value="Go to Citation...." type="text"
+								onfocus="if (this.value == 'Go to Citation....') {this.value = '';}" 
+								onblur="if (this.value == '') {this.value = 'Go to Citation....';}" />
+							<input class="searchbutton" value="Go" type="submit" />
+						</form>
+					</div>
+				</div>
+				
+<div id="infobar">&nbsp;<a href="javascript:;" accesskey="r" Name="Route" title="Route" class="quickkey"><em class="mnemonic">R</em>oute</a>: <ul class="breadcrumb">
+<li><a href="/gac/" name="GAC" title="GAC">GA R&amp;R</a></li>
+<li>&raquo; <a href="/gac/160" title="160">Department 160</a></li>
+<li>&raquo; <a href="/gac/160-5" title="160-5">Chapter 160-5</a></li>
+<li>&raquo; Subject 160-5-2</li>
+</ul>
+</div>
+</div><div id="doc" class="container">
+<div id="doc-content" class="content">
+<h1><span class="header">Subject 160-5-2 FISCAL SERVICES DIVISION</span></h1>
+<h2><a rel="nofollow" href="/gac/160-5-2-.01" rel="nofollow" name="160-5-2-.01" title="160-5-2-.01">Rule 160-5-2-.01 Repealed</a></h2>
+<h2><a rel="nofollow" href="/gac/160-5-2-.02" rel="nofollow" name="160-5-2-.02" title="160-5-2-.02">Rule 160-5-2-.02 Withholding of Funds from Local Units of Administration</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Requirements. </B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> If a local unit of administration fails
+				to comply with provisions of law, rules, regulations, or terms of any contract
+				with the state board, the state board may at its discretion withhold all or
+				part of the state-contributed Quality Basic Education program funds allotted to
+				that local unit until full compliance is met by the local unit.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(1)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> In the absence of federal regulations
+				specifying procedures for withholding federal funds, the state board shall
+				adhere to these rules when authorized to withhold federal funds.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(2)">(2)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Prehearing procedure.
+				</B>Before the state superintendent of schools informs the Georgia Board of
+				Education that a local unit of administration is in noncompliance with any law,
+				rules, regulations, standards, requirements or the terms of any contract for
+				purposes of withholding state funds or federal funds, where applicable, the
+				following procedures shall be followed: 
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(2)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				The state school superintendent or designee shall inform the local unit of
+				administration of the specific areas of noncompliance.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(2)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The local unit of administration shall
+				have 30 calendar days from the date of notification to submit evidence of
+				resolution to the department.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(2)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				If the noncompliance issue is not resolved by the end of the 30 days, the state
+				school superintendent or designee shall so inform the local unit of
+				administration that a recommendation to withhold will be forwarded to the State
+				Board of Education with the specific areas of noncompliance of the particular
+				local unit of administration noted.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(2)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The state school superintendent shall
+				inform the state board when any local unit of administration fails to comply
+				with any provisions of law, rules, regulations, or terms of any contract with
+				the state board if the noncompliance issue is not resolved, and shall recommend
+				that the state board withhold state funds totally or in part until the local
+				unit of administration complies.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(2)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Should the state board exercise its
+				discretion to withhold a portion or all of the state QBE funds from the local
+				unit of administration, the board, through the state school superintendent's
+				office, shall inform the local unit of administration of the board's intention
+				to withhold funds at least 30 days prior to the intended date of withholding
+				funds.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(2)(f)">(f)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The local unit of
+				administration shall be informed in writing of the areas of noncompliance and
+				which fund are going to be withheld. The letter shall also state that the local
+				unit of administration is entitled to a hearing on the matter according to the
+				provisions of paragraph (3) of this rule, provided the local unit of
+				administration requests a hearing within 30 calendar days of receipt of the
+				notification.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(2)(g)">(g)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Should the board
+				of the local unit of administration invoke the appeals procedure, no funds
+				shall be withheld until all appeals have been exhausted.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(3)">(3)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Hearing procedure. </B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(3)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The State Board of Education assumes
+				original jurisdiction in matters of this nature. The vice chairperson for
+				appeals or a hearing officer employed by the state board shall be responsible
+				for conducting hearings before the state board and shall acquaint the members
+				of the state board with the matter to be considered.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(3)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The local unit of administration shall
+				submit within 30 calendar days a written request to the state school
+				superintendent that a hearing be held before the Georgia Board of Education.
+				The request shall distinctly specify the question in dispute and the reasons
+				for the dispute.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(3)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Upon receipt
+				of the request for a hearing, the state school superintendent shall determine
+				whether the request is in proper form for hearing by the state board. The state
+				school superintendent may procure the assistance of the Georgia Attorney
+				General and the State of Georgia, Department of Law in making this
+				determination. If the appeal is found to be in proper form for hearing, it
+				shall be docketed and placed on the calendar for hearing before the state board
+				at the earliest practical time, and the claimant shall be notified by mail of
+				the time and place of hearing.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(3)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				At the hearing, all witnesses shall be sworn in by the vice chairperson or any
+				member of the board or its attorney. The state board shall cause the testimony
+				and other evidence to be transcribed by a court reporter or other appropriate
+				means. All witnesses sworn and testifying shall be subject to reasonable
+				cross-examination, but the strict rules of evidence prevailing in courts of law
+				shall not be applicable to hearings before the state board.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(3)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Following action by the board, the vice
+				chairperson for appeals or the hearing officer shall draft the ruling of the
+				state board and furnish copies to the claimant.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(3)(f)">(f)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The State Board of Education shall render
+				its decision within 25 calendar days from the date of the first board meeting
+				following the date of the hearing or 10 days after the hearing when funds are
+				being withheld pursuant to provisions of the Individuals with Disabilities
+				Education Act (IDEA).</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(4)">(4)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Noncompliance with rules. </B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(4)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Failure to comply with any of the
+				provisions of these rules relating to a hearing will be grounds for dismissal
+				of the hearing.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(4)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> If the local
+				unit of administration feels aggrieved by the final decision of the state board
+				following such hearing, the local unit of administration shall have the right
+				to obtain judicial review of such decision in accordance with the requirements
+				of O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm66LDQmBc3TcSlnXXB35%2fh4edYH4zuqPebhW3YVFkBPsLfGQYMJ7Dwf6TQFoGRxU9w%3d%3d" target="_newtab">20-2-243</a>.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.02(5)">(5)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Separability. </B>The provisions
+				of this rule are hereby declared to be separable, and the invalidation of any
+				sentence, section or part hereof shall not affect or invalidate any other
+				sentence, section or part thereof.</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/160-5-2-.03" rel="nofollow" name="160-5-2-.03" title="160-5-2-.03">Rule 160-5-2-.03 Repealed</a></h2>
+<h2><a rel="nofollow" href="/gac/160-5-2-.04" rel="nofollow" name="160-5-2-.04" title="160-5-2-.04">Rule 160-5-2-.04 Repealed</a></h2>
+<h2><a rel="nofollow" href="/gac/160-5-2-.05" rel="nofollow" name="160-5-2-.05" title="160-5-2-.05">Rule 160-5-2-.05 Experience for Salary Purposes</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>DEFINITIONS.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Career, Technical, and Agricultural
+				Education (CTAE) -</B>program of study featuring concentrations developed to
+				provide students rigorous core elements, performance standards, and skills
+				necessary after high school graduation to go straight into the workforce or
+				postsecondary educational programs. (This may include programs such as
+				agriculture, construction, business and computer, culinary arts, healthcare
+				science, transportation and others.)</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Certified Personnel
+				</B>-individuals trained in education who hold Teaching (T), Leadership (L),
+				Service (S), Technical Specialist (TS), or Permit (P) certification issued by
+				the Georgia Professional Standards Commission.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Charter school </B>- a public
+				school that is operating under the terms of a charter, including, but not
+				limited to, charter schools authorized by the Georgia Charter School Commission
+				and charter schools not operating under a local board of education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Clear Renewable Certificate
+				</B>- the certificate issued by the Georgia Professional Standards
+				Commission which indicates all Special Georgia Requirements and other
+				conditions have been met.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Creditable Year of Experience </B>- a year of experience that meets
+				the requirements of this rule.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(f)">(f)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Georgia Department of Education (GaDOE) </B>- the state agency charged
+				with the fiscal and administrative management of certain aspects of K-12 public
+				education, including the implementation of federal and state mandates. Such
+				management is subject to supervision and oversight by the State Board of
+				Education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(g)">(g)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Georgia
+				Professional Standards Commission (PSC) </B>- the state agency created by
+				O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm%2fPk8Rt2VJLM6kidBSqqA64YU1R9Py0cj%2fwGnAJj7HWo%2fuzcehEKoxAVGDbRiNUePw%3d%3d" target="_newtab">20-2-983</a> and authorized to assume
+				full responsibility for the certification, preparation and conduct of
+				certified, licensed or permitted personnel employed in Georgia, and the
+				development and administration of teacher certification testing.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(h)">(h)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Governor's Office of Student
+				Achievement (GOSA) </B>- the state agency mandated by O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm2JcJIWGMei84CRVShYx44362gRuyzdtMt87b5hCRCa3TrV0ocYJ6dJLml%2fsetmDTA%3d%3d" target="_newtab">20-14-26</a> to create a uniform
+				performance-based accountability system for K-12 public schools that
+				incorporates both state and federal mandates, including student and school
+				performance standards.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Investing in Educational Excellence (IE2) - </B>local education agency
+				that contracts for flexibility, and accountability that allows LEAs to request
+				increased flexibility from certain state laws, rules, and regulations in
+				exchange for increased accountability and defined consequences through a
+				contractual agreement with the State Board of Education under O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm3E7eHz9LlnTU%2bVawdSuQLIGVWr2rt3LLaAEejo%2fV5cHHnryLLuQK8%2fs8qIEwtaqzA%3d%3d" target="_newtab">20-2-80</a>.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(j)">(j)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Leadership Position </B>- a
+				position in which an individual has the authority and/or responsibility, in a
+				supervisory role, for LUA approved educational programs and/or personnel
+				required to hold certification for their assigned job as determined by Georgia
+				Professional Standards Commission (PSC).</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(k)">(k)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Local Educational Agency (LEA)
+				</B>- local school system pursuant to local board of education control and
+				management.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(l)">(l)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Local Unit of
+				Administration (LUA) </B>- a local education agency or a regional
+				educational service agency.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(m)">(m)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Recognized Accrediting Agency </B>- an entity, recognized by the U.S.
+				Department of Education (US ED), responsible for granting accreditation to
+				public and private schools and school districts throughout the United States,
+				or the Georgia Accrediting Commission (GAC).</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(n)">(n)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Regional Educational Service
+				Agencies (RESAs) </B>- an agency established under O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNmz7j9iIWa8xGZg8JZ9jtcIQny4Jxjk0hoQm9Y5kFF5XgY5HFamXBLEihn%2b08LGkS%2bQ%3d%3d" target="_newtab">20-2-270</a> to provide shared
+				services to improve the effectiveness of educational programs and services of
+				LEAs and to provide direct instructional programs to selected public school
+				students.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(o)">(o)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Salary Schedule
+				Categories BT and T </B>- The two categories on the State Salary Schedule
+				referred to as BT and T that correspond to the certified personnel's
+				certificate title held. Placement in the BT category is determined by
+				certificate titles where content requirements have been completed for the field
+				but pedagogy requirements have not been completed, with the exception of
+				Special Georgia Requirements. An example of an educator who would be placed on
+				the BT category of the State Salary Schedule would be a teacher who had a
+				Bachelor's degree in Math (met content requirement) but had not yet completed
+				their teacher preparation program through either a college or any of the
+				alternate routes (not met pedagogy requirement). All other certificate titles
+				issued by the PSC shall be paid according to the T category of the State Salary
+				Schedule. Certified personnel holding at least one category T certificate title
+				are paid according to the T category. It should be noted that the "B" in the BT
+				column was the letter used to represent the former "provisional" certificate
+				title that is not currently used.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(p)">(p)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Salary Step </B>- The column on
+				the State Salary Schedule that corresponds to certified personnel's creditable
+				years of experience.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(q)">(q)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>State Board of Education (SBOE) </B>- constitutional authority which
+				defines education policy for public K-12 education agencies in Georgia.
+				</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(r)">(r)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>State Salary Schedule
+				</B>- the document developed pursuant to O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm%2bu3kImKTfbQTrmbL65Nd%2bryBuUUg0SVR2THvwuZ9in7Kmm4AgU8KqkUOZquQ9Egtw%3d%3d" target="_newtab">20-2-212</a> that details the minimum
+				state salary for certified personnel that has been approved by the State Board
+				of Education and funded by the Georgia General Assembly.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(1)(s)">(s)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>State Supplement </B>- any
+				salary enhancement or stipend that certified personnel are to receive by state
+				law or State Board of Education rule in addition to the salary the certified
+				personnel are entitled to receive as set by the State Salary Schedule.
+				</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(2)">(2)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>
+				RESPONSIBILITY FOR VERIFYING AND AWARDING EXPERIENCE.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(2)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> LUAs are responsible for evaluating,
+				verifying, documenting and awarding experience for placement of certified
+				personnel on the State Salary Schedule in accordance with this rule. The LUA
+				may require the employee to submit any documentation the LUA deems necessary to
+				verify, evaluate, and award employee experience. The chairperson of the local
+				board of education shall verify and document the experience of the district
+				superintendent. The chairperson of the Regional Educational Service Agency
+				(RESA) board of control shall verify and document the experience of the RESA
+				director.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(2)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Employees may contest
+				the LUA, evaluation, verification and award of experience under the provisions
+				of O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm91g%2fZSwnazpgCsx%2bGqCY%2b3OGRa9W4gftbi7T7HmVD%2bLiCTBf6cst0fkCUsUBnykHg%3d%3d" target="_newtab">20-2-1160</a>.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(2)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> LUAs shall adopt policies to provide for
+				the consistent identification and definitions of certified positions and how
+				such definitions are applied to employees. The policy must be consistent with
+				reporting requirements established by GaDOE.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(3)">(3)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>REQUIREMENTS FOR VERIFYING AND
+				AWARDING EXPERIENCE.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(3)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The LUA shall
+				place each employee holding a renewable certificate or non-renewable
+				certificate on the State Salary Schedule that corresponds to the employee's
+				creditable years of experience.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(3)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Certified personnel shall earn one creditable year of experience for each year
+				in which the employee worked full time in a position listed in paragraph
+				(4)(a), (4)(b), and (4)(c) of this rule.
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(3)(b)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				For the purpose of crediting years of experience for work in an LUA, a full
+				time year is defined as a minimum of 63% of the LUA defined school year for
+				certified personnel.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(3)(b)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> For the
+				purpose of crediting years of experience in a college or university, full time
+				is defined as teaching 15 quarter hours each quarter for three consecutive
+				quarters or nine semester hours each semester for two consecutive semesters or
+				holding a fulltime contract for a professional position from the
+				institution.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(3)(b)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> For the purpose of
+				crediting years of experience for all other prior service listed in paragraph
+				(4)(c) of this rule as eligible experience that is not service in an LUA,
+				charter school, school operating under an IE2 partnership contract, college or
+				university, full time shall have the meaning as defined by the LUA.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(3)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Certified personnel shall earn
+				one creditable year of experience for each period the certified personnel's
+				prior half-time experience met all of the following conditions: 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(3)(c)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The employee worked in an LUA, charter
+				school, or school operating under an IE2 partnership contract.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(3)(c)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The employee worked at least the
+				equivalent of 63% of full-time employment in two consecutive academic years.
+				The equivalent of 63% of full-time employment may be composed of the sum of the
+				number of full-time days plus the number of half-time days (half-time day
+				equates to 50 - 99% of the LUA defined workday.)</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(3)(c)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The combination of full-time and half-time
+				experience shall have been earned during a period of continuous, uninterrupted
+				service, either within the same academic year or in consecutive
+				years.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(3)(c)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The employee was under
+				contract for service if the experience was earned in an LUA. The employee need
+				not have been under contract for service if the experience was earned in a
+				charter school or school operating under an IE2 partnership contract.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(3)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Certified personnel shall not
+				earn creditable years of experience for any half-time experience that does not
+				meet the requirements of paragraph (3)(c).</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(3)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> No more than one creditable year of
+				experience shall be earned or attributed during any 12-month period, unless
+				provided by law or this rule.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(3)(f)">(f)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Creditable years of experience earned during one school year shall be credited
+				at the beginning of the next contracted school year.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(3)(g)">(g)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Notwithstanding any other provisions of
+				this rule, certified personnel shall not earn a creditable year of experience
+				for any year the employee received an unsatisfactory performance evaluation as
+				determined by the evaluation system approved by GaDOE or an LUA.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)">(4)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>REQUIREMENTS FOR
+				PLACEMENT ON THE STATE SALARY SCHEDULE.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Under any of the following conditions,
+				each LUA shall recognize experience in a professional position for which a
+				state-issued certificate or a state/national license is required. (In all
+				conditions listed, the individual held a valid, in-field state education
+				certificate or state/national professional license related to the field of
+				employment and was under contract during the period in which the experience was
+				earned.)
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(a)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving in a professional position
+				in an LUA in the United States.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(a)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Serving in a professional position in a private elementary, middle, or high
+				school that was accredited by a recognized accrediting agency at the time the
+				experience was earned.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(a)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving
+				as a teacher or educational administrator in a foreign country, provided the
+				individual held a U.S. equivalent of a bachelor's degree or higher and held
+				educator credentials or other legal authorization for teaching in the foreign
+				country during the time the experience was earned.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(a)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving in a professional position in
+				kindergarten, prekindergarten, or Head Start programs provided they are under
+				the legal jurisdiction of an LUA, the state department of education or was
+				accredited by a recognized accrediting agency at the time the experience was
+				earned.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(a)5.">5.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Teaching elementary and
+				secondary school subjects and vocational subjects to children or to adults,
+				including veterans, provided the teaching was on a full-time basis and was
+				under the direction of an LUA, the state department of education, or any other
+				state agency authorized to provide educational services to children in grades
+				prekindergarten through 12<SUP>th</SUP> grade or authorized to
+				teach elementary and secondary subjects to adults.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(a)6.">6.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving in a professional position in a
+				clinical situation or in any special education center, including speech,
+				reading, hearing, and psychological education centers.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(a)7.">7.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving as a professional librarian in a
+				bookmobile, public library, Department of Defense library, or public school
+				library shall be counted as experience for media specialists.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(a)8.">8.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving in a professional position in the
+				U.S. Department of Education or in a state department of education. </td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(a)9.">9.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving in a professional position in the
+				Georgia Professional Standards Commission or Professional Practices Commission
+				in Georgia or in their counterparts in any other state.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(a)10.">10.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving in a professional position, such
+				as teacher, social worker, psychologist, counselor, media specialist, nurse or
+				administrator, in any government agency authorized to provide services to
+				children in grades prekindergarten through twelfth grade or in a private entity
+				sponsored by the U.S. or a state department of education provided the
+				individual was under contract at the time the experience was earned.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(a)11.">11.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving a full-time, year-long internship
+				sponsored cooperatively by an institution of higher education and an LUA or in
+				conjunction with an approved staff development program.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(a)12.">12.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving as a full-time cooperative
+				extension service agent may be used for a maximum of three years' creditable
+				years of experience provided the experience is earned after July 1,
+				1995.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Under any of
+				the following conditions, each LUA shall recognize experience in a professional
+				position for which a certificate or state/national license is not required,
+				provided that the individual held a degree from a college/university accredited
+				by a recognized accrediting agency when the experience was earned. 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(b)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving in a professional position in a
+				college/university accredited by a recognized accrediting agency; e.g., as a
+				teacher, counselor, librarian, dean, president, provided the experience was
+				full-time and the individual held academic/professional rank or the equivalent
+				such as instructor, assistant professor, associate professor, professor.
+				Individuals receiving experience credit shall have held a master's degree, at a
+				minimum, and/or shall have been on a tenured track when the experience was
+				earned.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(b)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving in a teaching,
+				supervisory, or leadership position in schools under the direction of the
+				Technical College System of Georgia, provided the experience was full-time and
+				the individual held academic/professional rank or the equivalent.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(b)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Teaching in the Peace Corps.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(b)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving in a professional position in the
+				U.S. Department of Education or in a state department of education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(b)5.">5.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving in a professional position in a
+				private elementary, middle, or high school that was accredited by a recognized
+				accrediting agency at the time the experience was earned.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(b)6.">6.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving in any LUA in a professional
+				leadership position that does not require a certificate, such as school
+				business manager, school personnel director, school facilities
+				director/planner; school/community coordinator.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(b)7.">7.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving full-time as a food service
+				director, manager/supervisor in a public or private organization, including,
+				but not limited to, administrative experience in the Child Nutrition Program in
+				the U.S. Department of Agriculture and the American Dietetic Association
+				approved internship, provided the internship was taken after the degree was
+				earned.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(b)8.">8.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving in a
+				professional position in the Georgia Professional Standards Commission or
+				Professional Practices Commission in Georgia or in their counterparts in any
+				other state.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(b)9.">9.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving in a
+				professional position in private industry that is job-related to the position
+				the individual is entering in the LUA. In this case, a maximum of three years'
+				credit shall be granted for experience earned after July 1, 1995, and the
+				individual shall be placed on the State Salary Schedule at the appropriate step
+				to reflect three years of creditable experience. Years of Creditable Experience
+				3, Salary Step 1.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Under any of the following limited conditions, each LUA shall recognize
+				experience for which a degree is not required. 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(c)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serving on active duty in the Armed Forces
+				of the United States. Service in the Reserves shall not be counted unless the
+				individual is called to active duty. 
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(c)1.(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> A
+				maximum of three years' credit shall be allowed for military service according
+				to the following schedule: 
+				<P>8 full months = 1 year </P>
+<P>20 full months = 2 years</P>
+<P> 32 full months = 3 years</P>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(c)1.(ii)">(ii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Six months of active military service
+				combined with two or more months of teaching experience in an LUA shall be
+				counted as a full year for granting creditable years of experience, provided
+				the military service interrupts continuous teaching or prevents entrance into
+				teaching immediately following college graduation.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(c)1.(iii)">(iii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> A maximum of three creditable years of
+				experience shall be granted for military service unless teaching experience was
+				a part of military duty, or unless otherwise required by law.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(c)1.(iv)">(iv)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Three years of military experience shall
+				place an individual on the State Salary Schedule at the appropriate step
+				representing three years of experience. Other creditable experience beyond this
+				military experience shall be counted from this step.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(c)1.(v)">(v)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Fewer than three years of creditable
+				military experience shall place the individual on State Salary Schedule at the
+				appropriate step representing less than three years creditable service. In this
+				case, after a year of creditable experience in a Georgia LUA, the individual
+				shall move on the State Salary Schedule to the appropriate step representing
+				three years of creditable service.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(c)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> An LUA shall grant creditable years of
+				experience for work in a vocational field included in Career, Technical, and
+				Agricultural Education (CTAE). 
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(c)2.(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> A maximum
+				of three years' work experience in vocational fields is acceptable for salary
+				purposes provided that it is beyond the first two years of work experience
+				required to receive certification from the PSC. i.e., to receive three years'
+				experience credit, the individual must have a minimum of five years' work
+				experience.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(c)2.(ii)">(ii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Three years of
+				creditable work experience shall place the individual on the State Salary
+				Schedule on the appropriate step to represent three years of creditable
+				service. All other creditable experience for such an individual shall be
+				counted from this step.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(c)2.(iii)">(iii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Fewer
+				than three years of creditable work experience shall place the individual on
+				State Salary Schedule at the appropriate step representing less than three
+				years creditable service. In the latter case, after a year of creditable
+				experience in a Georgia LUA, the individual shall move to State Salary Schedule
+				step representing three years of creditable service.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each LUA shall NOT recognize
+				the following experience for advancement on the State Salary Schedule: 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(d)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Experience as a cooperative extension
+				service agent earned prior to July 1, 1995.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(d)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Supply/substitute teaching.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(d)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Clerical or nonprofessional experience in
+				an education institution.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(d)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Service as a member of a board of education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(d)5.">5.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Experience in private elementary, middle
+				or secondary schools not holding accreditation from a recognized accrediting
+				agency.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(d)6.">6.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Experience in a
+				college/university not holding accreditation from a recognized accrediting
+				agency.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(d)7.">7.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Experience in any
+				college/university as an adjunct faculty member, graduate assistant, athletic
+				coach (without teaching responsibilities), or office staff member.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(d)8.">8.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Occupational experience required for the
+				issuance of a teaching certificate.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(d)9.">9.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Experience as a teacher aide,
+				paraprofessional, or teaching assistant.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each LUA shall place educators on the
+				State Salary Schedule according to the following requirements: 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(e)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> An individual holding a category T
+				certificate and having zero years of experience shall be placed on Salary Step
+				E. After one year of creditable experience in a Georgia LUA, that individual
+				shall be advanced (i.e., skip years one and two) to Salary Step 1 as if he or
+				she had three years of creditable experience.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(e)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> An individual holding a category T
+				certificate and having one or two years of experience that was not earned in a
+				Georgia LUA shall be placed on Salary Step E until a year of experience has
+				been earned in a Georgia LUA, at which time the individual shall be advanced to
+				Salary Step 1 (three years of creditable experience) on the State Salary
+				Schedule.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(e)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> An individual holding
+				a category T certificate and having three or more years of experience who has
+				not taught previously in a Georgia LUA, shall be placed on the Salary Step that
+				corresponds to the individual's years of creditable experience; e.g., an
+				individual with three years of creditable experience not in a Georgia LUA shall
+				be placed on Salary Step 1; an individual with four years of creditable
+				experience shall be placed on Salary Step 2, etc.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(e)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> If an employee holding a category BT
+				certificate has zero, one, or two creditable years of experience, the employee
+				shall be placed on Salary Step E and shall not advance on the State Salary
+				Schedule until the employee earns three creditable years of experience or
+				obtains a clear renewable certificate.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(f)">(f)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> From Salary Step 1, each certified
+				personnel shall advance one step on the State Salary Schedule for each year of
+				creditable experience earned.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(g)">(g)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Notwithstanding any other provisions of this rule, on and after July 1, 2010,
+				and until such date as may be determined by the State Board of Education that
+				mathematics, science, or both are no longer areas in which there is an
+				insufficient supply of teachers, a secondary (grades 6-12) teacher in a local
+				school system who is or becomes certified in mathematics or science by the PSC
+				and teaches secondary mathematics or science any portion of the work day shall
+				be moved to the Salary Step on the State Salary Schedule that is applicable to
+				a teacher with six creditable years of experience subject to appropriation by
+				the Georgia General Assembly. From such Salary Step, the teacher shall be
+				attributed one additional creditable year of experience for each creditable
+				year of experience the teacher earns for the next five years. After five years,
+				such teacher may continue to be attributed one additional creditable year of
+				experience for each creditable year of experience earned if he or she meets or
+				exceeds student achievement criteria in mathematics or science as established
+				by GOSA. If such teacher does not meet or exceed the student achievement
+				criteria in mathematics or science as established by GOSA after five years, or
+				any year thereafter, such teacher shall be moved to the Salary Step applicable
+				to the actual number of creditable years of experience that the teacher
+				accumulated.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(h)">(h)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> On and after July
+				1, 2010 the LUA shall pay a supplement of $1000.00, subject to appropriation by
+				the General Assembly, per endorsement to individuals who hold a PSC teaching
+				certificate grades K-5 with endorsement in mathematics, science or both for
+				each year such endorsement is in effect up to a maximum of five
+				years.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> After five years, such
+				individual shall continue to receive the $1000.00, subject to appropriation by
+				the General Assembly, supplement provided he or she meets or exceeds student
+				achievement criteria established by the Governor's Office of Student
+				Achievement (GOSA).</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(j)">(j)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Upon
+				expiration of five years or any year thereafter, that the individual does not
+				meet or exceed student achievement as required the LUA shall cease payment of
+				the supplement.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(k)">(k)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> An individual
+				holding a renewable or non-renewable leadership certificate issued on and after
+				July 1, 2010 shall only be placed on the salary level of the State Salary
+				Schedule attributed to the leadership degree if the individual is employed by
+				the LUA and serves in a leadership position. This shall not apply, regardless
+				of whether or not the individual is in a leadership position, to the following:
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(k)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> An educator who possessed a leadership
+				degree prior to July 1, 2010 or</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(k)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				An educator who possessed:
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(k)2.(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> A master's
+				level leadership degree prior to July 1, 2012;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(k)2.(ii)">(ii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> A specialist level leadership degree
+				prior to July 1, 2013; or</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(k)2.(iii)">(iii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> A
+				doctoral level leadership degree prior to July 1, 2014, As long as the
+				individual was enrolled in such leadership preparation program on or before
+				April 1, 2009.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(l)">(l)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each LUA shall pay to full and half time
+				certified employees the salary prescribed by the State Salary Schedule adopted
+				annually by the State Board of Education.
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(l)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Each LUA shall pay certified personnel based on the validity date of the
+				individual's certificate within the contract year.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(l)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Unless otherwise specified in this rule,
+				each LUA shall pay individuals holding at least one valid professional
+				certificate in any field the professional salary at the certificate level held,
+				regardless of the field of assignment, provided that a valid certificate is
+				held in the field of assignment. Certificate validity, type and level are
+				determined by the PSC.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(m)">(m)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each LUA shall pay to 11 and 12 month
+				employed certified personnel and to superintendents and RESA directors at least
+				the daily rate based on the state minimum salary schedule in effect for the
+				preceding fiscal year for the number of days worked beyond the LUA defined
+				school year.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(n)">(n)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> In accordance with
+				state law, Each LUA may supplement the minimum salaries of certified personnel.
+				In determining the amount of local supplement, the LUA may take into
+				consideration the nature of duties to be performed, the responsibility of the
+				position held, the subject matter or grades taught, and experience and
+				performance of the employee whose salary is being supplemented. In any fiscal
+				year in which such personnel receive an increase under the State Salary
+				Schedule, the LUA shall not decrease any local supplement for such personnel
+				below the local supplement received in the immediately preceding fiscal year
+				unless the LUA has conducted at least two public hearings regarding the
+				decrease and followed hearing requirements as specified in O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm%2bu3kImKTfbQTrmbL65Nd%2bryBuUUg0SVR2THvwuZ9in7Kmm4AgU8KqkUOZquQ9Egtw%3d%3d" target="_newtab">20-2-212</a>.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(o)">(o)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> In accordance with state law, each LUA
+				shall pay state supplements to specified personnel listed on the state schedule
+				of minimum salaries, subject to appropriation by the General
+				Assembly.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.05(4)(p)">(p)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each LUA shall pay
+				beginning classroom teachers the first salary payment for the number of days
+				worked at the end of the first month of the school year in which service is
+				rendered.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/160-5-2-.06" rel="nofollow" name="160-5-2-.06" title="160-5-2-.06">Rule 160-5-2-.06 Residential Facility Grant</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>PURPOSE.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> This rule is designed to provide grants
+				to local units of administration and facilities serving eligible children, as
+				defined in this Rule. Under the law, the local unit of administration of the
+				school district in which such child is present shall be responsible for the
+				provision of all educational programs, including special education and related
+				services, at no charge as long as the child is physically present in the school
+				district.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(2)">(2)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>DEFINITIONS.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(2)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Direct
+				costs</B> - all costs incurred for activities directly associated with the
+				education of eligible children, including salaries, wages and benefits for
+				teachers and paraprofessionals; costs for instructional materials and supplies;
+				costs associated with classroom-related activities and equipment; and any other
+				appropriate instructional expenses.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(2)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>DHS or DBHDD-contracted
+				facility</B> - a facility that is contracted by the Department of Human
+				Services (DHS) or the Department of Behavioral Health and Developmental
+				Disabilities (DBHDD) to serve clients placed by DHS or DBHDD. This includes
+				public and private facilities for which DHS or DBHDD contracts on a
+				client-by-client basis for a residential placement for an individual
+				client.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(2)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>DJJ-contracted
+				facility</B> - a facility that is contracted by the Department of Juvenile
+				Justice(DJJ) to serve clients placed by DJJ. This includes public and private
+				facilities for which DJJ contracts on a client-by-client basis for a
+				residential placement for an individual client.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(2)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Eligible child</B> - a child in
+				the physical or legal custody of DJJ, DBHDD or DHS or any of its divisions, or
+				in a placement operated by DHS or DBHDD, or in a facility or placement paid for
+				by DJJ or DHS or any of its divisions, or DBHDD; or placed in a psychiatric
+				residential treatment facility by his or her parent or legal guardian pursuant
+				to a physician's order, if such child is not a home study, private school, or
+				out-of-state student and who is physically present within the geographical area
+				served by a local unit of administration for any length of time. While the
+				child is enrolled in the local school system in which the DHS, DBHDD- or
+				DJJ-contracted facility is located, the child is placed in the DHS, DBHDD or
+				DJJ-operated or contracted facility and is unable to leave that facility. 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(2)(d)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> A child is considered to be in the
+				physical or legal custody of DJJ or DHS or any of its divisions if custody has
+				been awarded either temporarily or permanently by court order or by voluntary
+				agreement, or if the child has been admitted or placed according to an
+				individualized treatment or service plan of DHS.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(2)(d)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> No child or youth in the custody of the
+				Department of Corrections or the DJJ and confined in a Youth Detention Center
+				as a result of a sentence imposed by a court shall be eligible for enrollment
+				in the educational programs of the local unit of administration of the school
+				district where such child or youth is being held.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(2)(d)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Parentally placed Georgia public school
+				students are eligible for education services from the local school system in
+				which the psychiatric residential treatment facility is located.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(2)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Indirect costs</B> -
+				costs incurred for administration, plant operations and maintenance, food
+				services, transportation, instructional support including media centers,
+				teacher training, and student support such as nurses and guidance
+				counselors.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(2)(f)">(f)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Local unit of
+				administration</B> - all local school systems, boards of control of regional
+				educational service agencies established pursuant to O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm60KbLcyhVe%2bh9nd5w7OLF4hV1GNAIxj55GPqrHzK3tgAA2m1yDxILMGp8jLrBJZHA%3d%3d" target="_newtab">20-2-272</a>, and any other local or
+				regional public education agencies established pursuant to law.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(2)(g)">(g)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Memorandum of Understanding</B>
+				- a document negotiated in good faith that contains mutual promises,
+				agreements, covenants and benefits, as well as the relevant duties and
+				obligations of the two parties involved: the residential facility and the local
+				unit of administration/local school system.. The agreement provides for
+				collaborative procedures between the two agencies to ensure that the
+				educational requirements for students placed by DHS and DJJ pursuant to
+				O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm8kwZcgEh9So85F9%2fcu9WLlNaBacSLFugdnUZFjM41qnq%2f0x1qiw7m7G7FX712a36w%3d%3d" target="_newtab">20-2-133</a> are met while the
+				students are receiving educational services at the residential
+				facility.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)">(3)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>REQUIREMENTS</B>. 
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The State
+				Board shall have the authority to provide grant funds, if appropriated by the
+				General Assembly, for the difference between the actual state funds received
+				for that eligible child pursuant to O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm97FKNrrdmXjtPZPBlFKUcKmlDRn2trLmVv6uVdUuq6GyY%2bw%2bouqBDpBStGVoXyc5w%3d%3d" target="_newtab">20-2-161</a>, and the reasonable and
+				necessary expenses incurred in educating that eligible child. The State Board
+				shall distribute the funds based upon the appropriation made by the General
+				Assembly in an equitable manner.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local units of administration or
+				facilities in receipt of these grant funds shall ensure adherence to and
+				implementation of the provisions set forth in this rule and the executed
+				Memorandum of Understanding (MOU).</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local units of administration and the
+				residential treatment facility that is located within the boundaries of the LEA
+				shall enter into a MOU that will be reviewed and renewed at least every two
+				years.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The Georgia Department
+				of Education shall develop a sample MOU that will be placed on the GaDOE
+				website.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> If an MOU other than
+				that developed by the GaDOE is used, it must include the following
+				requirements, which are listed in the sample MOU: 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Regular and Special Education
+				Personnel;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> IEP
+				Implementation;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> IEP
+				Meetings;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Special Education
+				Monitoring and Complaints;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)5.">5.</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Student Information and Data Entry;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)6.">6.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Records;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)7.">7.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Assessments;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)8.">8.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Georgia's Single Statewide Accountability
+				System;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)9.">9.</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Non-Discrimination;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)10.">10.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Grant
+				Funding;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)11.">11.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Timeframe of Grant
+				Distribution;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)12.">12.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Expenditure
+				Controls;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)13.">13.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Transition to Public
+				School;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)14.">14.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Title I;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)15.">15.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Out-of-State Students;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)16.">16.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Term;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)17.">17.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Renewals;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)18.">18.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Termination;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)19.">19.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Point of Contact;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)20.">20.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Notices;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)21.">21.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Amendments;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)22.">22.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> No Agency;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)23.">23.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Indemnification, Litigation, and
+				Settlement;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)24.">24.</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Severability;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)25.">25.</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Assignment;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)26.">26.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Governing Law;
+				and</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(e)27.">27.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Counterparts.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(f)">(f)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Application Process. 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(f)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Applicants seeking a grant under this rule
+				shall submit an application at a time that the Georgia Department of Education
+				shall specify in the application instructions.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(f)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Applicants shall submit all parts of the
+				application and attest to a list of assurances.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(f)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Residential facility applicants shall
+				secure the signature of the superintendent, or designee, of the local unit of
+				administration within which they are located. The local unit of administration
+				shall either sign off on the application or document in writing the reasons for
+				which it is not signing off on the application within 30 days after the
+				residential facility has submitted the application to it for
+				signature.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(g)">(g)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Reasonable and Necessary Expenses.
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(g)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> All
+				direct and indirect costs that have been expended during the current fiscal
+				year, and for which the residential facility or local unit of administration
+				has documentation, including receipts and/or invoices, shall be eligible for
+				consideration for reimbursement if the costs exceed the allocation under
+				O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm97FKNrrdmXjtPZPBlFKUcKmlDRn2trLmVv6uVdUuq6GyY%2bw%2bouqBDpBStGVoXyc5w%3d%3d" target="_newtab">20-2-161</a> and will not be covered
+				by another applicable federal law.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(3)(g)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> All direct and indirect costs that have
+				not yet been incurred or expended during the current fiscal year, but that the
+				residential facility or local unit of administration can demonstrate it will
+				incur and has a demonstrated need in order to educate its eligible children may
+				be eligible for reimbursement. In addition, these costs must be in excess of
+				any allocation under O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm97FKNrrdmXjtPZPBlFKUcKmlDRn2trLmVv6uVdUuq6GyY%2bw%2bouqBDpBStGVoXyc5w%3d%3d" target="_newtab">20-2-161</a> or any allocation covered
+				by an applicable federal law.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(4)">(4)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>LOCAL BOARDS OF EDUCATION HELD
+				HARMLESS.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(4)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Under the law, local
+				boards of education shall be held harmless by the state from expending local
+				funds for educating eligible children; provided, however, that this shall only
+				apply to children who are unable to leave the facility in which they have been
+				placed.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.06(4)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Children who reside at
+				the facility but who are able to transition to and attend the appropriate
+				school within the school system shall receive the local fair share of QBE
+				funding similar to any other child attending a public school. This occurs once
+				a student is stepped down within the DHS system and in accordance with the
+				decision making authority of either the student's IEP team or, if the student
+				is not a student with a disability, by the teacher(s) and caseworker(s) most
+				familiar with the student.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/160-5-2-.07 to 160-5-2-.10" name="160-5-2-.07 to 160-5-2-.10" title="160-5-2-.07 to 160-5-2-.10">Rule 160-5-2-.07 to 160-5-2-.10 Reserved</a></h2>
+<h2><a rel="nofollow" href="/gac/160-5-2-.11" rel="nofollow" name="160-5-2-.11" title="160-5-2-.11">Rule 160-5-2-.11 Repealed</a></h2>
+<h2><a rel="nofollow" href="/gac/160-5-2-.12 to 160-5-2-.19" name="160-5-2-.12 to 160-5-2-.19" title="160-5-2-.12 to 160-5-2-.19">Rule 160-5-2-.12 to 160-5-2-.19 Reserved</a></h2>
+<h2><a rel="nofollow" href="/gac/160-5-2-.20" rel="nofollow" name="160-5-2-.20" title="160-5-2-.20">Rule 160-5-2-.20 Repealed</a></h2>
+<h2><a rel="nofollow" href="/gac/160-5-2-.21" rel="nofollow" name="160-5-2-.21" title="160-5-2-.21">Rule 160-5-2-.21 Annual Financial and Budget Reports</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.21(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>REQUIREMENTS.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.21(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local units of administration shall
+				submit an annual financial and budget report to the Georgia Department of
+				Education.
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.21(1)(a)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The annual financial and budget
+				report shall be submitted by a date prescribed by the Department unless an
+				extension is granted.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.21(1)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each local unit of administration shall
+				prepare its annual financial report by fund, revenue source, function, program,
+				object, and facility/school/program code for each school and program within the
+				unit, conforming to the format provided by the Department.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.21(1)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each local unit of administration shall
+				prepare its budget report by fund, revenue source, function, program, object
+				and facility/school/program code for each school and program within the unit,
+				conforming to the format provided by the Department. 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.21(1)(c)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> School budget information shall be
+				reported for information purposes only and shall not be binding on local units
+				of administration, unless required by certain federal or state grant
+				requirements.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.21(1)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each
+				local board of education shall provide information regarding each school site's
+				average class size by grade.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.21(1)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Each local unit of administration shall comply with procedures prescribed in
+				the <I>Financial Management for Georgia Local Units of
+				Administration</I> for the preparation of the annual financial and budget
+				reports, and shall comply with procedures prescribed by the Department for and
+				average class size reports.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.21(1)(f)">(f)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Each local unit of administration's and each school's average class size by
+				grade, financial and budget data shall be reported to members of the school
+				council and general public through the Office of Student Achievement's report
+				card.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.21(1)(g)">(g)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The local board of
+				education shall raise and apply the required amount of local five
+				mills.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.21(1)(h)">(h)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The Department will
+				provide all financial and budgetary information for each school district, state
+				charter school, and each school within each school system, as provided by each
+				local unit of administration, on its public facing website, to provide
+				transparency of financial information to the greatest extent practicable. 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.21(1)(h)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> In addition to the information required by
+				this Rule, the Department will provide certain analyses of data and links to
+				other disclosures as prescribed by law.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.21(1)(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each school district, state charter
+				school, and each school within each school system will provide a link on their
+				public facing websites to the Department's public facing website in which the
+				financial and budgetary information is disclosed.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/160-5-2-.22" rel="nofollow" name="160-5-2-.22" title="160-5-2-.22">Rule 160-5-2-.22 Reserved</a></h2>
+<h2><a rel="nofollow" href="/gac/160-5-2-.23" rel="nofollow" name="160-5-2-.23" title="160-5-2-.23">Rule 160-5-2-.23 Financial Management for Georgia Local Units of Administration</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.23(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Requirements. 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.23(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local units of administration shall
+				comply with procedures prescribed in the <I>Financial Management for
+				Georgia Local Units of Administration</I>, copies of which are available
+				from the department.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.23(1)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local
+				units of administration shall adhere to generally accepted governmental
+				accounting principles.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/160-5-2-.24 to 160-5-2-.49" name="160-5-2-.24 to 160-5-2-.49" title="160-5-2-.24 to 160-5-2-.49">Rule 160-5-2-.24 to 160-5-2-.49 Reserved</a></h2>
+<h2><a rel="nofollow" href="/gac/160-5-2-.50" rel="nofollow" name="160-5-2-.50" title="160-5-2-.50">Rule 160-5-2-.50 Certified/Classified Personnel Information</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.50(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Requirements. </B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.50(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local units of administration shall
+				comply with the department's <I>Certified/Classified Personnel Information
+				(CPI) Guidelines and Documentation </I>as posted on the department's
+				website. In compliance with the guidelines and time lines published by the
+				department, local units of administration shall report for each employee in
+				electronic form all information specified in the <I>Certified/Classified
+				Personnel Information (CPI) Guidelines and Documentation. </I></td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-2-.50(1)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The Georgia Department of Education shall
+				maintain the confidentiality of each employee's Social Security
+				number.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</div>
+				<div id="toc" class="sidebar noprint">
+					<ul id="toc-children" class="children"><li><a rel="nofollow" href="/gac/160-5-2-.01" rel="nofollow" name="160-5-2-.01" title="160-5-2-.01">Rule 160-5-2-.01 Repealed</a></li><li><a rel="nofollow" href="/gac/160-5-2-.02" rel="nofollow" name="160-5-2-.02" title="160-5-2-.02">Rule 160-5-2-.02 Withholding of Funds from Local Units of Administration</a></li><li><a rel="nofollow" href="/gac/160-5-2-.03" rel="nofollow" name="160-5-2-.03" title="160-5-2-.03">Rule 160-5-2-.03 Repealed</a></li><li><a rel="nofollow" href="/gac/160-5-2-.04" rel="nofollow" name="160-5-2-.04" title="160-5-2-.04">Rule 160-5-2-.04 Repealed</a></li><li><a rel="nofollow" href="/gac/160-5-2-.05" rel="nofollow" name="160-5-2-.05" title="160-5-2-.05">Rule 160-5-2-.05 Experience for Salary Purposes</a></li><li><a rel="nofollow" href="/gac/160-5-2-.06" rel="nofollow" name="160-5-2-.06" title="160-5-2-.06">Rule 160-5-2-.06 Residential Facility Grant</a></li><li><a rel="nofollow" href="/gac/160-5-2-.07 to 160-5-2-.10" name="160-5-2-.07 to 160-5-2-.10" title="160-5-2-.07 to 160-5-2-.10">Rule 160-5-2-.07 to 160-5-2-.10 Reserved</a></li><li><a rel="nofollow" href="/gac/160-5-2-.11" rel="nofollow" name="160-5-2-.11" title="160-5-2-.11">Rule 160-5-2-.11 Repealed</a></li><li><a rel="nofollow" href="/gac/160-5-2-.12 to 160-5-2-.19" name="160-5-2-.12 to 160-5-2-.19" title="160-5-2-.12 to 160-5-2-.19">Rule 160-5-2-.12 to 160-5-2-.19 Reserved</a></li><li><a rel="nofollow" href="/gac/160-5-2-.20" rel="nofollow" name="160-5-2-.20" title="160-5-2-.20">Rule 160-5-2-.20 Repealed</a></li><li><a rel="nofollow" href="/gac/160-5-2-.21" rel="nofollow" name="160-5-2-.21" title="160-5-2-.21">Rule 160-5-2-.21 Annual Financial and Budget Reports</a></li><li><a rel="nofollow" href="/gac/160-5-2-.22" rel="nofollow" name="160-5-2-.22" title="160-5-2-.22">Rule 160-5-2-.22 Reserved</a></li><li><a rel="nofollow" href="/gac/160-5-2-.23" rel="nofollow" name="160-5-2-.23" title="160-5-2-.23">Rule 160-5-2-.23 Financial Management for Georgia Local Units of Administration</a></li><li><a rel="nofollow" href="/gac/160-5-2-.24 to 160-5-2-.49" name="160-5-2-.24 to 160-5-2-.49" title="160-5-2-.24 to 160-5-2-.49">Rule 160-5-2-.24 to 160-5-2-.49 Reserved</a></li><li><a rel="nofollow" href="/gac/160-5-2-.50" rel="nofollow" name="160-5-2-.50" title="160-5-2-.50">Rule 160-5-2-.50 Certified/Classified Personnel Information</a></li></ul>
+				</div>
+			</div>
+			<div id="footer" class="noprint">
+				<span class="footer">Copyright &copy; 2026 Fastcase, Inc - All rights reserved.</span> |
+				<a href="mailto:support@fastcase.com?subject=Rules and Regulations of the State of Georgia">Email Us</a> | 844-838-0769
+			</div>
+	</body>
+</html>

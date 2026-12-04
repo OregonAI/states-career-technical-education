@@ -1,0 +1,1703 @@
+# Florida seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Florida files Perkins inside its WIOA combined plan ('Florida PYs 2026-2027 (Mod)', type C), so the plan's four Perkins nodes (a to d;
+# the SDPL form and the budget table are inside d) come from the DOL WIOA State Plan Portal, one entry each. Prompts the state pasted into
+# its answer are left out (see each document's note).
+# The Florida Statutes urls are the Legislature's Online Sunshine section pages (a page per section). Where a section mixes career
+# education with general education law, the entry is a subsection slice (section_start, section_end_before: lines of the page's text that begin with
+# the given label); the rest of the section is left out.
+# Florida Administrative Code rules are stubs: flrules.org publishes the text of a rule only as a legacy Word (.doc) file.
+# Blocked: fldoe.org (the Department of Education's site) answered the Fetcher with HTTP 403; its pages are stubs or left out with that reason.
+# Terms added to cte_terms in _meta/domain.yml (Florida's own words for CTE, which its sections use instead of "career and technical education"): career education, workforce education, career center, career certificate, career and professional academy, work-based learning, career teacher.
+sources:
+  - id: fl-perkins-plan-a
+    sha256: "c4dc9513e346b3a9bab274220f8605f1f6f07471175c368a871b966ccc7ec38b"
+    url: https://wioaplans.dol.gov/node/688106
+    format: html
+    citation: Florida PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, a. Plan Development
+      and Consultation
+    title: a. Plan Development and Consultation
+    identity_text: 'Plan: Florida PYs 2026-2027 (Mod)'
+    doc_type: perkins_plan
+    jurisdiction: florida
+    issuing_body: Florida Department of Education (FDOE), Division of Career and Adult Education, for the State Board of Education
+      (secondary and postsecondary CTE fall under its governance, plan A.2); Perkins V section (VII) of the WIOA combined plan
+      'Florida PYs 2026-2027 (Mod)', as published on the U.S. Department of Labor's WIOA State Plan Portal
+    tags:
+      - governance
+      - combined-plan
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+      - level-middle-grades
+    recheck: quarterly
+    why_relevant: 'Block II.A: how the State plan was developed with stakeholders (the 2019 committee structure, working groups,
+      focus groups and surveys, and the 2024-26 review), the objections process of other state agencies, and the public notices,
+      hearings and comment summaries.'
+    currency_note: Read from the DOL WIOA State Plan Portal node for this block, fetched through the Fetcher on 2026-12-04 (200,
+      text/html). The plan is 'Florida PYs 2026-2027 (Mod)', a 2 Year Modification, combined plan type C (portal page https://wioaplans.dol.gov/node/585221,
+      which the portal's home page lists under Florida with the 2016, 2018, 2020, 2022 and 2024 editions). The page prints no approval
+      status, so whether the Departments have approved the modification is UNVERIFIED. Older Florida editions are replaced and
+      not kept (spec, Perkins plans 3). CareerSource Florida also posts the combined plan as a PDF (not compared line by line with
+      the portal); the portal is the playbook's source and is the one mirrored. The federal Plan Guide prompts the state pasted
+      into its answer in bold are left out paragraph by paragraph (spec, Perkins plans 2).
+  - id: fl-perkins-plan-b
+    sha256: "58eac63bce9012a559eca23a5e629cc7752ef6ec53b862fbadb556eda0d8283f"
+    url: https://wioaplans.dol.gov/node/688391
+    format: html
+    citation: Florida PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, b. Program
+      Administration and Implementation
+    title: b. Program Administration and Implementation
+    identity_text: 'Plan: Florida PYs 2026-2027 (Mod)'
+    doc_type: perkins_plan
+    jurisdiction: florida
+    issuing_body: Florida Department of Education (FDOE), Division of Career and Adult Education, for the State Board of Education
+      (secondary and postsecondary CTE fall under its governance, plan A.2); Perkins V section (VII) of the WIOA combined plan
+      'Florida PYs 2026-2027 (Mod)', as published on the U.S. Department of Labor's WIOA State Plan Portal
+    tags:
+      - governance
+      - funding
+      - program-approval
+      - programs-of-study
+      - accountability
+      - educators
+      - special-populations
+      - career-advising
+      - combined-plan
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+      - level-middle-grades
+    recheck: quarterly
+    why_relevant: 'Block II.B: the State''s vision and strategic goals, the CTE programs and programs of study, the process and
+      criteria for approving local applications and programs of study, the local application templates for secondary and postsecondary
+      eligible recipients and the comprehensive local needs assessment template the State attaches, size, scope and quality, strategies
+      for special populations, and preparing teachers and faculty. The plan''s largest block; it is one portal node and is kept
+      whole.'
+    currency_note: Read from the DOL WIOA State Plan Portal node for this block, fetched through the Fetcher on 2026-12-04 (200,
+      text/html). The plan is 'Florida PYs 2026-2027 (Mod)', a 2 Year Modification, combined plan type C (portal page https://wioaplans.dol.gov/node/585221,
+      which the portal's home page lists under Florida with the 2016, 2018, 2020, 2022 and 2024 editions). The page prints no approval
+      status, so whether the Departments have approved the modification is UNVERIFIED. Older Florida editions are replaced and
+      not kept (spec, Perkins plans 3). CareerSource Florida also posts the combined plan as a PDF (not compared line by line with
+      the portal); the portal is the playbook's source and is the one mirrored. The federal Plan Guide prompts the state pasted
+      into its answer in bold are left out paragraph by paragraph (spec, Perkins plans 2).
+  - id: fl-perkins-plan-c
+    sha256: "6d2afc46cff596a4221f5ee9217ea723c919478ff4ce64bce485059e468c4ca4"
+    url: https://wioaplans.dol.gov/node/688676
+    format: html
+    citation: Florida PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, c. Fiscal
+      Responsibility
+    title: c. Fiscal Responsibility
+    identity_text: 'Plan: Florida PYs 2026-2027 (Mod)'
+    doc_type: perkins_plan
+    jurisdiction: florida
+    issuing_body: Florida Department of Education (FDOE), Division of Career and Adult Education, for the State Board of Education
+      (secondary and postsecondary CTE fall under its governance, plan A.2); Perkins V section (VII) of the WIOA combined plan
+      'Florida PYs 2026-2027 (Mod)', as published on the U.S. Department of Labor's WIOA State Plan Portal
+    tags:
+      - funding
+      - combined-plan
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+      - level-middle-grades
+    recheck: quarterly
+    why_relevant: 'Block II.C: the criteria for approving eligible recipients, how Perkins funds are distributed to secondary and
+      postsecondary recipients, the reserve fund awards (Rural Innovation Grants, Department of Juvenile Justice, the Florida School
+      for the Deaf and Blind, developmental research schools, Florida Virtual School), and the fiscal effort per student.'
+    currency_note: Read from the DOL WIOA State Plan Portal node for this block, fetched through the Fetcher on 2026-12-04 (200,
+      text/html). The plan is 'Florida PYs 2026-2027 (Mod)', a 2 Year Modification, combined plan type C (portal page https://wioaplans.dol.gov/node/585221,
+      which the portal's home page lists under Florida with the 2016, 2018, 2020, 2022 and 2024 editions). The page prints no approval
+      status, so whether the Departments have approved the modification is UNVERIFIED. Older Florida editions are replaced and
+      not kept (spec, Perkins plans 3). CareerSource Florida also posts the combined plan as a PDF (not compared line by line with
+      the portal); the portal is the playbook's source and is the one mirrored. The federal Plan Guide prompts the state pasted
+      into its answer in bold are left out paragraph by paragraph (spec, Perkins plans 2).
+  - id: fl-perkins-plan-d
+    sha256: "9dbe0fed5bb5a23a6a96122d52398563de50bc6c585052bf411f7a76f9893917"
+    url: https://wioaplans.dol.gov/node/688961
+    format: html
+    citation: Florida PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, d. Accountability
+      for Results
+    title: d. Accountability for Results
+    identity_text: 'Plan: Florida PYs 2026-2027 (Mod)'
+    doc_type: perkins_plan
+    jurisdiction: florida
+    issuing_body: Florida Department of Education (FDOE), Division of Career and Adult Education, for the State Board of Education
+      (secondary and postsecondary CTE fall under its governance, plan A.2); Perkins V section (VII) of the WIOA combined plan
+      'Florida PYs 2026-2027 (Mod)', as published on the U.S. Department of Labor's WIOA State Plan Portal
+    tags:
+      - accountability
+      - special-populations
+      - funding
+      - combined-plan
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+      - level-middle-grades
+    recheck: quarterly
+    why_relevant: 'Block II.D: the program quality indicator the State uses, the core indicators of performance with numerators
+      and denominators, the State determined performance levels form for FY 2023 to FY 2026 (FY 2026 pending public comment and
+      approval), the procedure for setting levels, the public comments and FDOE responses (2019 and 2026), the strategy to close
+      performance gaps, and the FY 2025-26 Perkins V budget table.'
+    currency_note: Read from the DOL WIOA State Plan Portal node for this block, fetched through the Fetcher on 2026-12-04 (200,
+      text/html). The plan is 'Florida PYs 2026-2027 (Mod)', a 2 Year Modification, combined plan type C (portal page https://wioaplans.dol.gov/node/585221,
+      which the portal's home page lists under Florida with the 2016, 2018, 2020, 2022 and 2024 editions). The page prints no approval
+      status, so whether the Departments have approved the modification is UNVERIFIED. Older Florida editions are replaced and
+      not kept (spec, Perkins plans 3). CareerSource Florida also posts the combined plan as a PDF (not compared line by line with
+      the portal); the portal is the playbook's source and is the one mirrored. The federal Plan Guide prompts the state pasted
+      into its answer in bold are left out paragraph by paragraph (spec, Perkins plans 2).
+  - id: fl-perkins-plan-portal
+    url: https://perkins.ed.gov/
+    format: html
+    citation: Florida Perkins V State Plan, cover page, assurances and certifications, as filed in the Perkins Web Portal
+    title: 'Florida Perkins V State Plan: cover page, assurances and certifications as filed in the Perkins Web Portal'
+    doc_type: perkins_plan
+    jurisdiction: florida
+    issuing_body: Florida Department of Education; filed with the U.S. Department of Education, Office of Career, Technical, and
+      Adult Education
+    tags:
+      - governance
+      - accountability
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+      - level-middle-grades
+    recheck: quarterly
+    stub: true
+    stub_reason: 'These parts of a Perkins V plan submission are filed in ED''s Perkins Web Portal. The portal''s public page,
+      fetched through the Fetcher on 2026-12-04 (https://perkins.ed.gov/, 200), opens on ''Log On'' with a sign-in notice and has
+      no plan content. The portal''s Perkins blocks (a to d) hold no cover page or assurances. A stub until the portal exports
+      are obtained (spec, Perkins plans 4; #11).'
+    why_relevant: The cover page and assurances are required parts of the plan submission (federal Plan Guide) that Florida does
+      not publish in the combined plan.
+  - id: fl-fs-1001-44
+    sha256: "2303b0555a20dffd5c28574407537b57711d0dd927d0a7765099bf595f9f3238"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1001/Sections/1001.44.html
+    format: html
+    citation: s. 1001.44, Florida Statutes (2026)
+    title: 1001.44 Career centers
+    identity_text: Career centers
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - governance
+      - program-approval
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    why_relevant: Lets a district school board establish or acquire a career center after the Department of Education approves
+      (two or more contiguous districts may do so together), and defines a career center as an institution offering terminal courses
+      of a technical nature and courses for out-of-school youth and adults, under the district school board and a director. Rule
+      6A-6.0578 sets the approval and recognition process that implements it.
+  - id: fl-fs-1002-34
+    sha256: "cf27f4ce867beba2e9e50f75590566f65ebed5e51b5708857e9b3e76556399da"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1002/Sections/1002.34.html
+    format: html
+    citation: s. 1002.34, Florida Statutes (2026)
+    title: 1002.34 Charter technical career centers
+    identity_text: Charter technical career centers
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - governance
+      - program-approval
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    why_relevant: Authorises charter technical career centers (a new school or a converted school district or Florida College System
+      institution program) for workforce preparation and technical education, and sets their purpose, definitions and operating
+      requirements. The charter technical career center is one of Florida's CTE provider types; rule 6A-6.07861 holds its model
+      application forms.
+  - id: fl-fs-1003-4203
+    sha256: "05829e673b8e1edf59ee0bfb7cb5579c6e8630bedfb2ada6b264bb00108faf43"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1003/Sections/1003.4203.html
+    format: html
+    citation: s. 1003.4203, Florida Statutes (2026)
+    title: 1003.4203 Digital materials, CAPE Digital Tool certificates, CAPE industry certifications, and technical assistance
+    identity_text: Digital materials, CAPE Digital Tool certificates, CAPE industry certifications, and technical assistance
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - credentials
+      - program-approval
+      - level-secondary
+      - level-middle-grades
+    recheck: monthly
+    why_relevant: Requires each district school board to make digital materials, CAPE Digital Tool certificates and CAPE industry
+      certifications available to students in prekindergarten through grade 12, with the department identifying the certificates
+      in the CAPE Industry Certification Funding List (ss. 1003.492 and 1008.44).
+  - id: fl-fs-1003-491
+    sha256: "60061bcfe00920d8394b7015d336b6ede4533ad6a21a690f545dae8c3347237a"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1003/Sections/1003.491.html
+    format: html
+    citation: s. 1003.491, Florida Statutes (2026)
+    title: 1003.491 Florida Career and Professional Education Act
+    identity_text: Florida Career and Professional Education Act
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - governance
+      - program-approval
+      - programs-of-study
+      - accountability
+      - credentials
+      - level-secondary
+      - level-middle-grades
+    recheck: monthly
+    why_relevant: 'The Act''s statewide planning partnership between business and education: each school district''s strategic
+      3-year plan for career and professional academies and career-themed courses, the State Board of Education''s review of proposed
+      core secondary courses, and the Commissioner of Education''s annual review of K-12 and postsecondary career and technical
+      education offerings (subsection (5)) that rule 6A-10.0342 implements.'
+  - id: fl-fs-1003-492
+    sha256: "585a28604d3ab2128f36517dd650d6730bf84dabb35243c94bfcf0a0b43c31fb"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1003/Sections/1003.492.html
+    format: html
+    citation: s. 1003.492, Florida Statutes (2026)
+    title: 1003.492 Industry-certified career education programs
+    identity_text: Industry-certified career education programs
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - credentials
+      - programs-of-study
+      - level-secondary
+      - level-middle-grades
+    recheck: monthly
+    why_relevant: Requires secondary career-themed courses and career and professional academies to be coordinated with industry,
+      defines industry certification by reference to the Master Credentials List (s. 445.004(4)), and has the Department of Education
+      collect performance data in industry-certified career education programs.
+  - id: fl-fs-1003-493
+    sha256: "a3ecf267885ae36b72c8c47d82a2cb8d9f811ed3bcaea09ec0b935e927a9326f"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1003/Sections/1003.493.html
+    format: html
+    citation: s. 1003.493, Florida Statutes (2026)
+    title: 1003.493 Career and professional academies and career-themed courses
+    identity_text: Career and professional academies and career-themed courses
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - programs-of-study
+      - program-approval
+      - credentials
+      - level-secondary
+      - level-middle-grades
+    recheck: monthly
+    why_relevant: Defines a career and professional academy and a career-themed course (a course that leads to an industry certification
+      on the CAPE Industry Certification Funding List) and sets the requirements an academy or course must meet.
+  - id: fl-fs-1003-4935
+    sha256: "ab8b72b97f7745c602750aba43ff6460f50912c81a7395edba36867e9c3780af"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1003/Sections/1003.4935.html
+    format: html
+    citation: s. 1003.4935, Florida Statutes (2026)
+    title: 1003.4935 Middle grades career and professional academy courses and career-themed courses
+    identity_text: Middle grades career and professional academy courses and career-themed courses
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - programs-of-study
+      - credentials
+      - level-middle-grades
+    recheck: monthly
+    why_relevant: Requires each district school board to plan a career and professional academy or career-themed course in at least
+      one middle school, aligned with a high school academy or course and with local industry partnerships.
+  - id: fl-fs-1003-4282-7
+    sha256: "75d992f6af13d6d5a822857685af01063a6889516b3e31150615d88ecd14c8a4"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1003/Sections/1003.4282.html
+    format: html
+    citation: s. 1003.4282(7), Florida Statutes (2026)
+    title: 1003.4282(7) Career education courses that satisfy high school credit requirements
+    identity_text: CAREER EDUCATION COURSES THAT SATISFY HIGH SCHOOL CREDIT REQUIREMENTS
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - programs-of-study
+      - credentials
+      - level-secondary
+    recheck: monthly
+    slice:
+      section_start: (7) CAREER EDUCATION COURSES THAT SATISFY HIGH SCHOOL CREDIT REQUIREMENTS.
+      section_end_before: (8) STUDENTS WITH DISABILITIES.
+    why_relevant: 'Subsection (7) of the standard high school diploma section: which career education courses, equivalent, applied
+      or integrated, satisfy the English, mathematics, science and social studies credits, and what the courses must teach. The
+      rest of s. 1003.4282 is general graduation law (docs/spec.md, Out: general education law).'
+  - id: fl-fs-1003-4282-9-10
+    sha256: "75d992f6af13d6d5a822857685af01063a6889516b3e31150615d88ecd14c8a4"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1003/Sections/1003.4282.html
+    format: html
+    citation: s. 1003.4282(9)-(10), Florida Statutes (2026)
+    title: '1003.4282(9)-(10) Career and technical education graduation pathway option; career and technical education credit'
+    identity_text: CAREER AND TECHNICAL EDUCATION GRADUATION PATHWAY OPTION
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - programs-of-study
+      - credentials
+      - level-secondary
+    recheck: monthly
+    slice:
+      section_start: (9) CAREER AND TECHNICAL EDUCATION GRADUATION PATHWAY OPTION.
+      section_end_before: (11)
+    why_relevant: 'Subsections (9) and (10) of the standard high school diploma section: the career and technical education graduation
+      pathway option (a student''s eligibility to complete an alternative pathway to the standard diploma through CTE) and the
+      workgroup the Department of Education convenes on CTE credit. The rest of s. 1003.4282 is general graduation law (docs/spec.md,
+      Out: general education law).'
+  - id: fl-fs-1004-91
+    sha256: "c263fe99c4577bd80aec92bedda1e59a9ef39336e4600810a0effb15190dad42"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1004/Sections/1004.91.html
+    format: html
+    citation: s. 1004.91, Florida Statutes (2026)
+    title: 1004.91 Requirements for career education program basic skills
+    identity_text: Requirements for career education program basic skills
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - program-approval
+      - accountability
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    why_relevant: Directs the State Board of Education to adopt standards of basic skill mastery for completing certificate career
+      education programs, requires an entry-level examination within the first six weeks of programs of 450 hours or more, and
+      lists exemptions. Rule 6A-10.040 implements it.
+  - id: fl-fs-1004-92
+    sha256: "a5cf6964128b1ff969e728bf6e20668b21be6a2f2464f74eb10a5272002cd0e5"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1004/Sections/1004.92.html
+    format: html
+    citation: s. 1004.92, Florida Statutes (2026)
+    title: 1004.92 Purpose and responsibilities for career education
+    identity_text: Purpose and responsibilities for career education
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - governance
+      - program-approval
+      - accountability
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    why_relevant: States the purpose of career education and what school boards, career centers and Florida College System institutions
+      are accountable for in career education (including student completion, placement and retention rates and employer satisfaction),
+      and what the Department of Education is accountable for, including program standards and industry-driven benchmarks updated
+      every 3 years. Rule 6A-6.0571 is adopted under it.
+  - id: fl-fs-1007-233
+    sha256: "d7937a72e6f71b32c88cfb4c01e2fd58874e4a2b74b38eb5d46fb7cc178d6586"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1007/Sections/1007.233.html
+    format: html
+    citation: s. 1007.233, Florida Statutes (2026)
+    title: 1007.233 Career pathways agreements
+    identity_text: Career pathways agreements
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - credit-transfer
+      - programs-of-study
+      - level-postsecondary
+    recheck: monthly
+    why_relevant: Requires each career center and Florida College System institution with overlapping service areas to submit an
+      annual regional career pathways agreement that guarantees college credit toward an aligned associate degree for graduates
+      of a career center certificate program.
+  - id: fl-fs-1007-331
+    sha256: "5ec170bc05c291797b1f81e652f1c30461ee7b082944b1c9e8e5ba97482bff35"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1007/Sections/1007.331.html
+    format: html
+    citation: s. 1007.331, Florida Statutes (2026)
+    title: 1007.331 Site-determined associate in applied science and associate in science degree access
+    identity_text: Site-determined associate in applied science and associate in science degree access
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - program-approval
+      - governance
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    why_relevant: 'Requires a career center that offers associate in applied science or associate in science degrees to keep an
+      open-door admission policy for associate-level and workforce education programs, and sets the State Board of Education approval
+      process (notice of intent to the Division of Career and Adult Education, objections or alternative proposals from Florida
+      College System institutions, and the proposal). Rule 6A-14.096 implements it. The boundary with applied-baccalaureate authorization
+      (corpus 3) is noted for the owner: this section approves career centers'' associate-level workforce degrees.'
+  - id: fl-fs-1008-40
+    sha256: "439c899bb10bf056d2dc48baf39a4b46eab20e9c64f0189c9384eca233deb7ef"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1008/Sections/1008.40.html
+    format: html
+    citation: s. 1008.40, Florida Statutes (2026)
+    title: 1008.40 Workforce Development Information System
+    identity_text: Workforce Development Information System
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - accountability
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    why_relevant: Directs the Department of Education to design and run the Workforce Development Information System that collects
+      workforce education data, including the Comprehensive Local Needs Assessments that federal law requires, without further
+      data collection from local educational agencies.
+  - id: fl-fs-1008-41
+    sha256: "928d13103b1daf96897fb1b990ed9bd224bc76e29c9b70abb316164d2870adf9"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1008/Sections/1008.41.html
+    format: html
+    citation: s. 1008.41, Florida Statutes (2026)
+    title: 1008.41 Workforce education; management information system
+    identity_text: Workforce education; management information system
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - accountability
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    why_relevant: Directs the Commissioner of Education to coordinate uniform program structures, definitions and management information
+      systems for workforce education, including individual student reporting and placement data.
+  - id: fl-fs-1008-42
+    sha256: "5d6acdfb128d13d66b1c68bc28d21bfd5e58fab2ccad68f822fc8c80550acea8"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1008/Sections/1008.42.html
+    format: html
+    citation: s. 1008.42, Florida Statutes (2026)
+    title: 1008.42 Public information on career education programs
+    identity_text: Public information on career education programs
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - accountability
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    why_relevant: Requires the Department of Education to publish placement rates and average quarterly earnings for students who
+      complete career certificate and career degree programs. Rule 6A-10.0341 sets the student follow-up requirements that implement
+      it.
+  - id: fl-fs-1008-43
+    sha256: "031bc0196fc5b7c33abece592bf0c5b6cb9d050ded7bfc613a040f0bf6d37d97"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1008/Sections/1008.43.html
+    format: html
+    citation: s. 1008.43, Florida Statutes (2026)
+    title: 1008.43 Career program reporting requirements
+    identity_text: Career program reporting requirements
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - accountability
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    why_relevant: Requires the Department of Education to develop performance measures (enrollment, completion, placement, earnings)
+      for career education programs, directs the State Board of Education to adopt procedures for reviewing programs whose performance
+      falls short, and requires an annual statewide report.
+  - id: fl-fs-1008-44
+    sha256: "e9f83ca3aad4bbc1bcbb743da25a391405775e0c04da3a5efa43a8089f4e06d8"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1008/Sections/1008.44.html
+    format: html
+    citation: s. 1008.44, Florida Statutes (2026)
+    title: 1008.44 CAPE Industry Certification Funding List
+    identity_text: CAPE Industry Certification Funding List
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - credentials
+      - funding
+      - program-approval
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    why_relevant: Directs the State Board of Education to adopt the CAPE Industry Certification Funding List at least annually,
+      from the Master Credentials List, and makes the list the basis for performance funding to school districts and Florida College
+      System institutions (ss. 1011.80 and 1011.81). Rule 6A-6.0576 adopts the list. The list itself is held as a stub.
+  - id: fl-fs-1009-22
+    sha256: "b357a8f097f38819388cdaa2c3226fab5a9a35737167c8ced4443fbc5a5861b1"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1009/Sections/1009.22.html
+    format: html
+    citation: s. 1009.22, Florida Statutes (2026)
+    title: 1009.22 Workforce education postsecondary student fees
+    identity_text: Workforce education postsecondary student fees
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - funding
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    why_relevant: Sets the fees charged to students in workforce education programs (including programs leading to associate in
+      applied science and associate in science degrees under s. 1007.331), the nonresident fee, and an optional separate financial
+      aid fee whose use rule 6A-20.036 governs.
+  - id: fl-fs-1011-80
+    sha256: "e4a33074a6128f44c32579eed5f33d4381c8d6c0842181a718110b289c32af48"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/Sections/1011.80.html
+    format: html
+    citation: s. 1011.80, Florida Statutes (2026)
+    title: 1011.80 Funds for operation of workforce education programs
+    identity_text: Funds for operation of workforce education programs
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - funding
+      - accountability
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    why_relevant: 'Defines workforce education programs and sets how the state funds them: funding by cost categories and performance
+      output and outcome measures, base and performance funding set by the Legislature, full-time equivalent reporting by discipline,
+      and the State Board of Education''s duty to phase out programs that do not align with labor market demand. The section also
+      covers adult general education within workforce education (docs/spec.md assigns Title II adult education to corpus 2); the
+      section is mirrored whole because its funding model is one provision.'
+  - id: fl-fs-1011-801
+    sha256: "ee169ba0899b438575b88b4192c6060ae52aa2d1e335498d2a79f7d37f110af0"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/Sections/1011.801.html
+    format: html
+    citation: s. 1011.801, Florida Statutes (2026)
+    title: 1011.801 Workforce Development Capitalization Incentive Grant Program
+    identity_text: Workforce Development Capitalization Incentive Grant Program
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - funding
+      - programs-of-study
+      - level-secondary
+    recheck: monthly
+    why_relevant: Creates grants to school districts, charter schools and Florida College System institutions for the costs of
+      creating or expanding career and technical education programs that lead to industry certifications on the CAPE Industry Certification
+      Funding List.
+  - id: fl-fs-1011-62-1c
+    sha256: "8328c5cd2adf62951e8935730c0fe85cbaff5c5b30a2c0ffd31643f78f659dcb"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/Sections/1011.62.html
+    format: html
+    citation: s. 1011.62(1)(c), Florida Statutes (2026)
+    title: 1011.62(1)(c) Determination of programs (cost factors, including secondary career education programs)
+    identity_text: Secondary career education programs
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - funding
+      - level-secondary
+    recheck: monthly
+    slice:
+      section_start: '(c) Determination of programs.'
+      section_end_before: '(d) Funding model for exceptional student education programs.'
+    why_relevant: 'Paragraph (1)(c) of the section on funds for operation of schools: the program cost factors the General Appropriations Act sets, including the rule that the cost factor for secondary career education programs must exceed the cost factor for basic programs in grades 9 through 12. The paragraph is mirrored whole, so it also lists the basic, exceptional student and ESOL programs it names. The rest of s. 1011.62 is general K-12 finance (docs/spec.md, Out).'
+  - id: fl-fs-1011-62-1j
+    sha256: "8328c5cd2adf62951e8935730c0fe85cbaff5c5b30a2c0ffd31643f78f659dcb"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/Sections/1011.62.html
+    format: html
+    citation: s. 1011.62(1)(j), Florida Statutes (2026)
+    title: 1011.62(1)(j) Instruction in exploratory career education
+    identity_text: Instruction in exploratory career education
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - funding
+      - level-middle-grades
+      - level-secondary
+    recheck: monthly
+    slice:
+      section_start: '(j) Instruction in exploratory career education.'
+      section_end_before: '(k) Study hall.'
+    why_relevant: 'Paragraph (1)(j) of the section on funds for operation of schools: a student in grades 7 through 12 enrolled for more than four semesters in exploratory career education is not counted as a full-time equivalent student for that instruction. The rest of s. 1011.62 is general K-12 finance (docs/spec.md, Out).'
+  - id: fl-fs-1011-62-17f
+    sha256: "8328c5cd2adf62951e8935730c0fe85cbaff5c5b30a2c0ffd31643f78f659dcb"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/Sections/1011.62.html
+    format: html
+    citation: s. 1011.62(17)(f), Florida Statutes (2026)
+    title: '1011.62(17)(f) Academic acceleration options supplement: CAPE Digital Tool and industry certifications'
+    identity_text: CAPE Industry Certification Funding List
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - funding
+      - credentials
+      - level-secondary
+    recheck: monthly
+    slice:
+      section_start: '(f)1. A value of 0.025 is assigned to each student who earns a CAPE Digital Tool certificate'
+      section_end_before: '(g) Bonuses awarded under this subsection'
+    why_relevant: 'Paragraph (17)(f) of the section on funds for operation of schools: the FEFP values assigned to a student who earns a CAPE Digital Tool certificate, completes a career-themed course with a CAPE Basic industry certification, completes a CAPE Pathways program or earns a CAPE Acceleration certification, and the teacher bonuses that follow. Rule 6A-6.0576 implements it (Law Implemented 1011.62(17)). The rest of s. 1011.62 is general K-12 finance (docs/spec.md, Out).'
+  - id: fl-fs-1011-81-2
+    sha256: "a971f76b4a5d8b5c761a46229e5a7b0cebd4db7ba35a52737498fadead964601"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/Sections/1011.81.html
+    format: html
+    citation: s. 1011.81(2), Florida Statutes (2026)
+    title: 1011.81(2) Performance funding for industry certifications for Florida College System institutions
+    identity_text: Performance funding for industry certifications
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - funding
+      - credentials
+      - level-postsecondary
+    recheck: monthly
+    slice:
+      section_start: '(2) Performance funding for industry certifications'
+      section_end_before: '(3) None of the funds'
+    why_relevant: 'Subsection (2) of the Florida College System Program Fund section: performance funding of $1,000 for each postsecondary industry certification on the CAPE Industry Certification Funding List that a student earns, and the department’s annual report. The rest of s. 1011.81 is general college finance (docs/spec.md, Out).'
+  - id: fl-fs-1012-39-1c
+    sha256: "1a7395c157e57cf5cd9fbc68780487884f4c76da84da26d34607a6618f8c0319"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1012/Sections/1012.39.html
+    format: html
+    citation: s. 1012.39(1)(c), Florida Statutes (2026)
+    title: 1012.39(1)(c) Part-time and full-time nondegreed teachers of career programs
+    identity_text: Part-time and full-time nondegreed teachers of career programs
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - educators
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    slice:
+      section_start: (c) Part-time and full-time nondegreed teachers of career programs.
+      section_end_before: (d) Part-time, nondegreed teachers of fine and performing arts.
+    why_relevant: 'Paragraph (1)(c) of the section on employing substitute, adult education and nondegreed teachers: the qualifications
+      a district school board must set for part-time and full-time nondegreed teachers of career and technical education courses
+      (fingerprints, three years of occupational experience, professional education training, industry certification). The rest
+      of s. 1012.39 is general personnel law (docs/spec.md, Out: general education law).'
+  - id: fl-fs-1012-43
+    sha256: "e1b624ec4262cc31cd4d9452afd0ad70d5ae45a8444acdf370c911234aa8ccf0"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1012/Sections/1012.43.html
+    format: html
+    citation: s. 1012.43, Florida Statutes (2026)
+    title: 1012.43 Career teachers
+    identity_text: Career teachers
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - educators
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    why_relevant: Gives career teachers and other teachers who qualify on nonacademic preparation the same contractual rights as
+      other instructional personnel with equivalent certificates, and bars assigning them to teach a regular academic field of
+      the K-12 program.
+  - id: fl-fs-446-0915
+    sha256: "b63c5d6ce2bb8e9053dc0676857d0d0e23c17f3b5eb5d2361e56a4e86881815a"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0446/Sections/0446.0915.html
+    format: html
+    citation: s. 446.0915, Florida Statutes (2026)
+    title: 446.0915 Work-based learning opportunities
+    identity_text: Work-based learning opportunities
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - work-based-learning
+      - level-secondary
+      - level-postsecondary
+    recheck: monthly
+    why_relevant: 'Defines a work-based learning opportunity, sets the criteria it must meet, requires each district school board
+      to give every grade 9 to 12 student access to at least one, and directs the State Board of Education to adopt rules with
+      uniform minimum standards. Rule 6A-6.05732 (workers'' compensation premium reimbursement) rests on this definition. Chapter
+      446''s apprenticeship provisions are not mirrored (docs/spec.md, Out: apprenticeship law).'
+  - id: fl-fac-6a-6-0571
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30954269&file=6A-6.0571.doc
+    format: doc
+    citation: Rule 6A-6.0571, Florida Administrative Code (effective 6/17/2026)
+    title: 6A-6.0571 Career and Technical Education and Adult General Education Standards and Industry-Driven Benchmarks
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - governance
+      - program-approval
+      - programs-of-study
+      - credentials
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+      - level-middle-grades
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30954269&file=6A-6.0571.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=SPECIAL%20PROGRAMS%20I&ID=6A-6.0571) prints only the
+      history notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only),
+      and no unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30954269&file=6A-6.0571.doc,
+      200, application/msword; the file''s first line prints ''6A-6.0571 Career and Technical Education and Adult General Education
+      Standards and Industr''.'
+    why_relevant: Adopts the CTE and adult general education programs, standards and industry-driven benchmarks as the curriculum
+      frameworks the Commissioner publishes (the career clusters), under ss. 1004.92 and 1003.4282. The frameworks it incorporates
+      by reference are not mirrored (left_out).
+  - id: fl-fac-6a-6-05732
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=25778834&file=6A-6.05732.doc
+    format: doc
+    citation: Rule 6A-6.05732, Florida Administrative Code (effective 5/3/2022)
+    title: 6A-6.05732 Reimbursement for Workers’ Compensation Insurance Premiums
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - funding
+      - work-based-learning
+      - level-secondary
+      - level-postsecondary
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=25778834&file=6A-6.05732.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=SPECIAL%20PROGRAMS%20I&ID=6A-6.05732) prints only the
+      history notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only),
+      and no unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=25778834&file=6A-6.05732.doc,
+      200, application/msword; the file''s first line prints ''6A-6.05732 Reimbursement for Workers''.'
+    why_relevant: Lets an employer be reimbursed for the increase in its workers' compensation premium attributable to students
+      in work-based learning opportunities (s. 446.0915), on requests an educational institution submits to the Department of Education.
+  - id: fl-fac-6a-6-0575
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=31566436&file=6A-6.0575.doc
+    format: doc
+    citation: Rule 6A-6.0575, Florida Administrative Code (effective 11/17/2026)
+    title: 6A-6.0575 Clock Hour Dual Enrollment for School and District Accountability
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - credit-transfer
+      - accountability
+      - credentials
+      - level-secondary
+      - level-postsecondary
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=31566436&file=6A-6.0575.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=SPECIAL%20PROGRAMS%20I&ID=6A-6.0575) prints only the
+      history notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only),
+      and no unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=31566436&file=6A-6.0575.doc,
+      200, application/msword; the file''s first line prints ''6A-6.0575 Clock Hour Dual Enrollment for School and District Accountability.''.'
+    why_relevant: Sets the procedures, course requirements and reporting for clock hour career dual enrollment courses counted
+      in school and district grades, and adopts the clock hour career dual enrollment course list.
+  - id: fl-fac-6a-6-0576
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=31464780&file=6A-6.0576.doc
+    format: doc
+    citation: Rule 6A-6.0576, Florida Administrative Code (effective 10/20/2026)
+    title: 6A-6.0576 CAPE Industry Certification Funding List
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - credentials
+      - funding
+      - program-approval
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=31464780&file=6A-6.0576.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=SPECIAL%20PROGRAMS%20I&ID=6A-6.0576) prints only the
+      history notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only),
+      and no unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=31464780&file=6A-6.0576.doc,
+      200, application/msword; the file''s first line prints ''6A-6.0576 CAPE Industry Certification Funding List.''.'
+    why_relevant: Sets the procedures and timelines for the industry certification process and adopts the CAPE Industry Certification
+      Funding List (s. 1008.44), the list that decides industry certification funding for school districts and Florida College
+      System institutions.
+  - id: fl-fac-6a-6-0577
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=28445946&file=6A-6.0577.doc
+    format: doc
+    citation: Rule 6A-6.0577, Florida Administrative Code (effective 7/2/2024)
+    title: 6A-6.0577 Career Dual Enrollment Courses for Florida Education Finance Program Calculation
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - credit-transfer
+      - funding
+      - level-secondary
+      - level-postsecondary
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=28445946&file=6A-6.0577.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=SPECIAL%20PROGRAMS%20I&ID=6A-6.0577) prints only the
+      history notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only),
+      and no unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=28445946&file=6A-6.0577.doc,
+      200, application/msword; the file''s first line prints ''6A-6.0577 Career Dual Enrollment Courses for Florida Education Finance
+      Program Calculation''.'
+    why_relevant: Sets how a district asks the Division of Career and Adult Education to approve career dual enrollment courses
+      for funding in the Florida Education Finance Program (s. 1011.62(1)(i)2.), tied to the CAPE Industry Certification Funding
+      List.
+  - id: fl-fac-6a-6-0578
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30850285&file=6A-6.0578.doc
+    format: doc
+    citation: Rule 6A-6.0578, Florida Administrative Code (effective 5/21/2026)
+    title: 6A-6.0578 Approval and Recognition Process for District Postsecondary Career Centers
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - governance
+      - program-approval
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30850285&file=6A-6.0578.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=SPECIAL%20PROGRAMS%20I&ID=6A-6.0578) prints only the
+      history notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only),
+      and no unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30850285&file=6A-6.0578.doc,
+      200, application/msword; the file''s first line prints ''6A-6.0578 Approval and Recognition Process for District Postsecondary
+      Career Centers.''.'
+    why_relevant: Sets the conditions and process by which a school district's school is recognised as a postsecondary career center
+      under s. 1001.44 (multiple career certificate or applied technology diploma programs on State Board frameworks, accreditation
+      by a recognised body).
+  - id: fl-fac-6a-6-07861
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=20742982&file=6A-6.07861.doc
+    format: doc
+    citation: Rule 6A-6.07861, Florida Administrative Code (effective 8/21/2018)
+    title: 6A-6.07861 Model Forms for Charter Technical Career Center Applicants and Sponsors
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - program-approval
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=20742982&file=6A-6.07861.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=SPECIAL%20PROGRAMS%20I&ID=6A-6.07861) prints only the
+      history notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only),
+      and no unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=20742982&file=6A-6.07861.doc,
+      200, application/msword; the file''s first line prints ''6A-6.07861 Model Forms for Charter Technical Career Center Applicants
+      and Sponsors.''.'
+    why_relevant: Requires persons applying to open a charter technical career center (s. 1002.34) to use the Department of Education's
+      model application, Form CTCCAPP1, which the rule incorporates by reference.
+  - id: fl-fac-6a-1-09442
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=28013811&file=6A-1.09442.doc
+    format: doc
+    citation: Rule 6A-1.09442, Florida Administrative Code (effective 2/20/2024)
+    title: 6A-1.09442 Process and Minimum Standards for the Award of High School Credit for Career and Technical Student Organization
+      Participation
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - credit-transfer
+      - programs-of-study
+      - work-based-learning
+      - level-secondary
+      - level-middle-grades
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=28013811&file=6A-1.09442.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=FINANCE%20AND%20ADMINISTRATION&ID=6A-1.09442) prints
+      only the history notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx
+      only), and no unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=28013811&file=6A-1.09442.doc,
+      200, application/msword; the file''s first line prints ''6A-1.09442 Process and Minimum Standards for the Award of High School
+      Credit for Career an''.'
+    why_relevant: Sets the process and minimum standards by which a school district awards high school credit for participation
+      in a career and technical student organization, in grades 6 through 12.
+  - id: fl-fac-6a-4-044
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=17621037&file=6A-4.044.doc
+    format: doc
+    citation: Rule 6A-4.044, Florida Administrative Code (effective 6/23/2016)
+    title: 6A-4.044 Specialization Requirements for Certification in Local Director of Career and Technical Education - Career
+      and Technical Administrative Class
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - educators
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=17621037&file=6A-4.044.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=CERTIFICATION&ID=6A-4.044) prints only the history
+      notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only), and no
+      unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=17621037&file=6A-4.044.doc,
+      200, application/msword; the file''s first line prints ''6A-4.044 Specialization Requirements for Certification in Local
+      Director of Career and Tec''.'
+    why_relevant: Specialization requirements for certification as a Local Director of Career and Technical Education (Career and
+      Technical Administrative Class).
+  - id: fl-fac-6a-4-054
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=17621134&file=6A-4.054.doc
+    format: doc
+    citation: Rule 6A-4.054, Florida Administrative Code (effective 6/23/2016)
+    title: 6A-4.054 Specialization Requirements for Certification in Agriculture (Grades 6-12) - Degreed Career and Technical Class
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - educators
+      - level-secondary
+      - level-postsecondary
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=17621134&file=6A-4.054.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=CERTIFICATION&ID=6A-4.054) prints only the history
+      notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only), and no
+      unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=17621134&file=6A-4.054.doc,
+      200, application/msword; the file''s first line prints ''6A-4.054 Specialization Requirements for Certification in Agriculture
+      (Grades 6-12) ''.'
+    why_relevant: Specialization requirements for certification in Agriculture, grades 6-12 (Degreed Career and Technical Class).
+  - id: fl-fac-6a-4-056
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=17621231&file=6A-4.056.doc
+    format: doc
+    citation: Rule 6A-4.056, Florida Administrative Code (effective 6/23/2016)
+    title: 6A-4.056 Specialization Requirements for Certification in Business Education (Grades 6-12) - Degreed Career and Technical
+      Class
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - educators
+      - level-secondary
+      - level-postsecondary
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=17621231&file=6A-4.056.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=CERTIFICATION&ID=6A-4.056) prints only the history
+      notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only), and no
+      unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=17621231&file=6A-4.056.doc,
+      200, application/msword; the file''s first line prints ''6A-4.056 Specialization Requirements for Certification in Business
+      Education (Grades 6-12)''.'
+    why_relevant: Specialization requirements for certification in Business Education, grades 6-12 (Degreed Career and Technical
+      Class).
+  - id: fl-fac-6a-4-058
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=1059548&file=6A-4.058.doc
+    format: doc
+    citation: Rule 6A-4.058, Florida Administrative Code (effective 7/17/2000)
+    title: 6A-4.058 Specialization Requirements for Certification in Family and Consumer Science (Grades 6-12) - Degreed Career
+      and Technical Class
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - educators
+      - level-secondary
+      - level-postsecondary
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=1059548&file=6A-4.058.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=CERTIFICATION&ID=6A-4.058) prints only the history
+      notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only), and no
+      unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=1059548&file=6A-4.058.doc,
+      200, application/msword; the file''s first line prints ''6A-4.058 Specialization Requirements for Certification in Family
+      and Consumer Science (Gra''.'
+    why_relevant: Specialization requirements for certification in Family and Consumer Science, grades 6-12 (Degreed Career and
+      Technical Class).
+  - id: fl-fac-6a-4-060
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=1059645&file=6A-4.060.doc
+    format: doc
+    citation: Rule 6A-4.060, Florida Administrative Code (effective 4/17/2002)
+    title: 6A-4.060 Specialization Requirements for Certification in Engineering and Technology Education (Grades 6-12) - Degreed
+      Career and Technical Class
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - educators
+      - level-secondary
+      - level-postsecondary
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=1059645&file=6A-4.060.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=CERTIFICATION&ID=6A-4.060) prints only the history
+      notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only), and no
+      unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=1059645&file=6A-4.060.doc,
+      200, application/msword; the file''s first line prints ''6A-4.060 Specialization Requirements for Certification in Engineering
+      and Technology Educa''.'
+    why_relevant: Specialization requirements for certification in Engineering and Technology Education, grades 6-12 (Degreed Career
+      and Technical Class).
+  - id: fl-fac-6a-4-062
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=1059742&file=6A-4.062.doc
+    format: doc
+    citation: Rule 6A-4.062, Florida Administrative Code (effective 7/17/2000)
+    title: 6A-4.062 Specialization Requirements for Certification in Marketing (Grades 6-12) - Degreed Career and Technical Class
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - educators
+      - level-secondary
+      - level-postsecondary
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=1059742&file=6A-4.062.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=CERTIFICATION&ID=6A-4.062) prints only the history
+      notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only), and no
+      unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=1059742&file=6A-4.062.doc,
+      200, application/msword; the file''s first line prints ''6A-4.062 Specialization Requirements for Certification in Marketing
+      (Grades 6-12) ''.'
+    why_relevant: Specialization requirements for certification in Marketing, grades 6-12 (Degreed Career and Technical Class).
+  - id: fl-fac-6a-10-0246
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=31487963&file=6A-10.0246.doc
+    format: doc
+    citation: Rule 6A-10.0246, Florida Administrative Code (effective 10/29/2026)
+    title: 6A-10.0246 District Postsecondary Career and Technical Education Admission Requirements
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - program-approval
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=31487963&file=6A-10.0246.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=MISCELLANEOUS&ID=6A-10.0246) prints only the history
+      notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only), and no
+      unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=31487963&file=6A-10.0246.doc,
+      200, application/msword; the file''s first line prints ''6A-10.0246 District Postsecondary Career and Technical Education
+      Admission Requirements.''.'
+    why_relevant: Sets minimum admission requirements for postsecondary programs offered by district school boards or charter technical
+      career centers, including site-determined associate in applied science and associate in science degree programs.
+  - id: fl-fac-6a-10-0341
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=8770078&file=6A-10.0341.doc
+    format: doc
+    citation: Rule 6A-10.0341, Florida Administrative Code (effective 6/22/2010)
+    title: 6A-10.0341 Career Education Student Follow-Up Requirements
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - accountability
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=8770078&file=6A-10.0341.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=MISCELLANEOUS&ID=6A-10.0341) prints only the history
+      notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only), and no
+      unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=8770078&file=6A-10.0341.doc,
+      200, application/msword; the file''s first line prints ''6A-10.0341 Career Education Student Follow-Up Requirements.''.'
+    why_relevant: Sets how school districts, independent career schools, Florida colleges and community colleges determine a postsecondary
+      career education student's placement status (the follow-up that s. 1008.42(1) requires).
+  - id: fl-fac-6a-10-0342
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30954657&file=6A-10.0342.doc
+    format: doc
+    citation: Rule 6A-10.0342, Florida Administrative Code (effective 6/17/2026)
+    title: 6A-10.0342 Career and Technical Education Program Quality Audit
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - accountability
+      - program-approval
+      - level-secondary
+      - level-postsecondary
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30954657&file=6A-10.0342.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=MISCELLANEOUS&ID=6A-10.0342) prints only the history
+      notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only), and no
+      unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30954657&file=6A-10.0342.doc,
+      200, application/msword; the file''s first line prints ''6A-10.0342 Career and Technical Education Program Quality Audit.''.'
+    why_relevant: Sets the procedures, targets and timelines for reviewing secondary and postsecondary career and technical education
+      programs under s. 1003.491(5), the CTE program quality targets, and the required actions for programs that miss them.
+  - id: fl-fac-6a-10-0382
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=31215199&file=6A-10.0382.doc
+    format: doc
+    citation: Rule 6A-10.0382, Florida Administrative Code (effective 8/25/2026)
+    title: 6A-10.0382 Enrollment and Reporting for School Districts for Students in Career Certificate and Applied Technology Diploma
+      Programs
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - funding
+      - accountability
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=31215199&file=6A-10.0382.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=MISCELLANEOUS&ID=6A-10.0382) prints only the history
+      notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only), and no
+      unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=31215199&file=6A-10.0382.doc,
+      200, application/msword; the file''s first line prints ''6A-10.0382 Enrollment and Reporting for School Districts for Students
+      in Career Certificat''.'
+    why_relevant: Sets how school districts enroll students and report instructional hours for postsecondary career certificate
+      and applied technology diploma programs, for the workload funding model in s. 1011.80.
+  - id: fl-fac-6a-10-040
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30279828&file=6A-10.040.doc
+    format: doc
+    citation: Rule 6A-10.040, Florida Administrative Code (effective 12/21/2025)
+    title: 6A-10.040 Basic Skills Requirements for Postsecondary Career Certificate and Applied Technology Diploma Programs
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - program-approval
+      - accountability
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30279828&file=6A-10.040.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=MISCELLANEOUS&ID=6A-10.040) prints only the history
+      notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only), and no
+      unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30279828&file=6A-10.040.doc,
+      200, application/msword; the file''s first line prints ''6A-10.040 Basic Skills Requirements for Postsecondary Career Certificate
+      and Applied Techn''.'
+    why_relevant: Sets the basic skills examination requirements for postsecondary career certificate and applied technology diploma
+      programs (the rule for s. 1004.91).
+  - id: fl-fac-6a-10-0401
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30611471&file=6A-10.0401.doc
+    format: doc
+    citation: Rule 6A-10.0401, Florida Administrative Code (effective 3/26/2026)
+    title: 6A-10.0401 Gold Standard Career Pathways Articulation Agreements
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - credit-transfer
+      - credentials
+      - level-postsecondary
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30611471&file=6A-10.0401.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=MISCELLANEOUS&ID=6A-10.0401) prints only the history
+      notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only), and no
+      unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=30611471&file=6A-10.0401.doc,
+      200, application/msword; the file''s first line prints ''6A-10.0401 Gold Standard Career Pathways Articulation Agreements.''.'
+    why_relevant: Establishes the Gold Standard Career Pathways Articulation Agreements, which guarantee college credit toward
+      associate degrees for industry certifications (ss. 1007.23(1) and 1008.44(4)(c)).
+  - id: fl-fac-6a-14-096
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=28447013&file=6A-14.096.doc
+    format: doc
+    citation: Rule 6A-14.096, Florida Administrative Code (effective 7/2/2024)
+    title: 6A-14.096 Site Determined Associate in Applied Science and Associate in Science Degree Access
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - program-approval
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=28447013&file=6A-14.096.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=COMMUNITY%20COLLEGES&ID=6A-14.096) prints only the
+      history notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx only),
+      and no unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=28447013&file=6A-14.096.doc,
+      200, application/msword; the file''s first line prints ''6A-14.096 Site Determined Associate in Applied Science and Associate
+      in Science Degree Acc''.'
+    why_relevant: Implements a uniform submission, approval and compliance process for associate in applied science and associate
+      in science degree programs offered by school district career centers and charter career centers (s. 1007.331).
+  - id: fl-fac-6a-20-036
+    url: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=18159581&file=6A-20.036.doc
+    format: doc
+    citation: Rule 6A-20.036, Florida Administrative Code (effective 10/30/2016)
+    title: 6A-20.036 District Workforce Education Student Financial Aid Fee
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Department of Education, Division 6A)
+    tags:
+      - funding
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    stub: true
+    stub_reason: 'The text of this rule is published on flrules.org only as a legacy Word (.doc) file: the rule''s own chapter
+      page links the latest version as https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=18159581&file=6A-20.036.doc,
+      and its detail page (https://www.flrules.org/gateway/RuleNo.asp?title=STUDENT%20FINANCIAL%20ASSISTANCE&ID=6A-20.036) prints
+      only the history notes and references. A legacy .doc stays a stub (.claude/rules/documents.md; the toolkit reader takes .docx
+      only), and no unofficial copy is used in its place. Fetched through the Fetcher on 2026-12-04: https://www.flrules.org/gateway/readFile.asp?sid=0&type=1&tid=18159581&file=6A-20.036.doc,
+      200, application/msword; the file''s first line prints ''6A-20.036 District Workforce Education Student Financial Aid Fee.''.'
+    why_relevant: 'Governs the optional financial aid fee charged in workforce education (s. 1009.22): the district''s separate
+      workforce education student financial aid trust fund and how it is spent.'
+  - id: fl-cape-industry-certification-funding-list
+    url: http://flrules.org/Gateway/reference.asp?No=Ref-20024
+    format: xlsx
+    citation: CAPE Industry Certification Funding List (Reference Ref-20024, incorporated by Rule 6A-6.0576(19)(a), Florida Administrative Code)
+    title: 2026-27 CAPE Industry Certification Funding List
+    doc_type: procedure
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Division 6A), as incorporated by Rule 6A-6.0576
+    tags:
+      - credentials
+      - funding
+      - program-approval
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    stub: true
+    stub_reason: 'Rule 6A-6.0576 (fetched 2026-12-04 from flrules.org, 200) prints this address in paragraph (19) as the place the list is incorporated by reference, and the reference page (fetched 2026-12-04, 200) links the adopted file as a spreadsheet (''2026-27 CAPE Industry Certification Funding List CLEAN 6A-6.0576.xlsx'', fetched 2026-12-04 through the Fetcher, 200, Microsoft Excel 2007+ workbook). This corpus has no spreadsheet reader (the toolkit sniffs the bytes as xlsx and the ingester would refuse it), so the list is held as a stub. A designation list made binding by the rule. The fldoe.org page the rule prints only for Forms FCAPE-03 and FCAPE-04 is not the list''s address and was not used.'
+    why_relevant: 'The list of industry certifications that decides performance funding for school districts and Florida College System institutions (s. 1008.44) and defines career-themed courses (s. 1003.493); the rule adopts it effective October 2026.'
+  - id: fl-secondary-cte-program-certification-linkage-list
+    url: http://flrules.org/Gateway/reference.asp?No=Ref-20020
+    format: xlsx
+    citation: Secondary Career and Technical Education Program to Industry Certification Linkage List (Reference Ref-20020, incorporated by Rule 6A-6.0576(19)(i), Florida Administrative Code)
+    title: 2026-27 Secondary Career and Technical Education Program to Industry Certification Linkage List
+    doc_type: procedure
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Division 6A), as incorporated by Rule 6A-6.0576
+    tags:
+      - credentials
+      - funding
+      - programs-of-study
+      - level-secondary
+    recheck: monthly
+    stub: true
+    stub_reason: 'Rule 6A-6.0576 (fetched 2026-12-04 from flrules.org, 200) prints this address in paragraph (19) as the place the list is incorporated by reference, and the reference page (fetched 2026-12-04, 200) links the adopted file as a spreadsheet (''2026-27 Secondary CTE Program to Industry Certification Linkage List CLEAN 6A-6.0576.xlsx'', fetched 2026-12-04 through the Fetcher, 200, Microsoft Excel 2007+ workbook). This corpus has no spreadsheet reader (the toolkit sniffs the bytes as xlsx and the ingester would refuse it), so the list is held as a stub. A designation list made binding by the rule. The fldoe.org page the rule prints only for Forms FCAPE-03 and FCAPE-04 is not the list''s address and was not used.'
+    why_relevant: 'Links each secondary career and technical education program to the industry certifications that count for it; rule 6A-6.0576(11) uses it to decide which students are CAPE Pathways completers (value 0.3 in the FEFP calculation).'
+  - id: fl-secondary-cte-programs-courses-dual-enrollment-substitutions-list
+    url: http://flrules.org/Gateway/reference.asp?No=Ref-20019
+    format: xlsx
+    citation: Secondary Career and Technical Education Programs and Associated Courses with Dual Enrollment Course Substitutions (Reference Ref-20019, incorporated by Rule 6A-6.0576(19)(j), Florida Administrative Code)
+    title: 2026-27 Secondary Career and Technical Education Programs and Associated Courses with Dual Enrollment Course Substitutions
+    doc_type: procedure
+    jurisdiction: florida
+    issuing_body: Florida State Board of Education (Florida Administrative Code, Division 6A), as incorporated by Rule 6A-6.0576
+    tags:
+      - programs-of-study
+      - credit-transfer
+      - funding
+      - level-secondary
+      - level-postsecondary
+    recheck: monthly
+    stub: true
+    stub_reason: 'Rule 6A-6.0576 (fetched 2026-12-04 from flrules.org, 200) prints this address in paragraph (19) as the place the list is incorporated by reference, and the reference page (fetched 2026-12-04, 200) links the adopted file as a spreadsheet (''2026-27 Secondary CTE Programs and Courses with Dual Enrollment Course Substitutions CLEAN 6A-6.0576.xlsx'', fetched 2026-12-04 through the Fetcher, 200, Microsoft Excel 2007+ workbook). This corpus has no spreadsheet reader (the toolkit sniffs the bytes as xlsx and the ingester would refuse it), so the list is held as a stub. A designation list made binding by the rule. The fldoe.org page the rule prints only for Forms FCAPE-03 and FCAPE-04 is not the list''s address and was not used.'
+    why_relevant: 'Lists each secondary career and technical education program with its course sequence and the dual enrollment courses that may be substituted; rule 6A-6.0576 defines a CTE Concentrator and a CAPE Pathways completer by it.'
+  - id: fl-career-dual-enrollment-course-list
+    url: https://www.fldoe.org/academics/career-adult-edu/cape-secondary/resources.stml
+    format: html
+    citation: List of approved career dual enrollment courses eligible for additional full-time student membership in the FEFP
+      (Rule 6A-6.0577, Florida Administrative Code)
+    title: Approved career dual enrollment courses list
+    doc_type: procedure
+    jurisdiction: florida
+    issuing_body: Florida Department of Education, Division of Career and Adult Education
+    tags:
+      - credit-transfer
+      - funding
+      - level-secondary
+      - level-postsecondary
+    recheck: monthly
+    stub: true
+    stub_reason: 'A designation list made binding: rule 6A-6.0577(2) says the list of approved career dual enrollment courses is
+      posted at this address, and a course on it earns additional funding. fldoe.org refused the Fetcher with HTTP 403 on 2026-12-04
+      for https://www.fldoe.org/academics/career-adult-edu/perkins/ and for http://fldoe.org/academics/career-adult-edu/cape-secondary/resources.stml
+      (the same path on the host without ''www''); this exact address (with ''www'') was not requested, since the same site had refused twice. The corpus does not retry, use another client or a cached
+      copy, or read the file from another host (spec, Corpus rules 6, 9).'
+    why_relevant: Decides which career dual enrollment courses generate FEFP funding (rule 6A-6.0577).
+  - id: fl-form-ctcc-application
+    url: http://www.fldoe.org/academics/career-adult-edu/career-adult-edu-technical-assistance-.stml
+    format: html
+    citation: Form CTCCAPP1, Model Florida Charter Technical Career Center Application (incorporated by Rule 6A-6.07861, Florida
+      Administrative Code)
+    title: Model Florida Charter Technical Career Center Application (Form CTCCAPP1)
+    doc_type: procedure
+    jurisdiction: florida
+    issuing_body: Florida Department of Education, Division of Career and Adult Education
+    tags:
+      - program-approval
+      - level-secondary
+      - level-postsecondary
+      - level-adult
+    recheck: monthly
+    stub: true
+    stub_reason: 'A form or blank template for applicants to fill in (spec, Out: forms and blank templates are stubs). Rule 6A-6.07861
+      prints this address for the form. It was not requested: the host fldoe.org refused the Fetcher with 403 on the other addresses
+      requested the same day.'
+    why_relevant: The application a charter technical career center applicant must use (rule 6A-6.07861; s. 1002.34).
+  - id: watch-fl-careersource-reports
+    url: https://careersourceflorida.com/about-us/reports-and-publications/
+    format: html
+    citation: CareerSource Florida, Reports and Publications
+    title: CareerSource Florida Reports and Publications
+    doc_type: perkins_plan
+    jurisdiction: florida
+    issuing_body: CareerSource Florida, Inc. (State Workforce Development Board)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: Where the state workforce board posts the WIOA combined plan (a PDF of the same plan the DOL portal prints).
+      A new plan edition shows up here, ahead of the portal.
+  - id: watch-fl-fs-ch1001
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1001/1001ContentsIndex.html
+    format: html
+    citation: Florida Statutes, chapter 1001 (Early Learning-20 Governance), contents
+    title: Chapter 1001 Early Learning-20 Governance
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Online Sunshine)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The part index of chapter 1001: a new or renumbered section on career or workforce education shows up here (every
+      CTE section of the chapter is seeded or left out).'
+  - id: watch-fl-fs-ch1002
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1002/1002ContentsIndex.html
+    format: html
+    citation: Florida Statutes, chapter 1002 (Student And Parental Rights And Educational Choices), contents
+    title: Chapter 1002 Student And Parental Rights And Educational Choices
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Online Sunshine)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The part index of chapter 1002: a new or renumbered section on career or workforce education shows up here (every
+      CTE section of the chapter is seeded or left out).'
+  - id: watch-fl-fs-ch1003
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1003/1003ContentsIndex.html
+    format: html
+    citation: Florida Statutes, chapter 1003 (Public K-12 Education), contents
+    title: Chapter 1003 Public K-12 Education
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Online Sunshine)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The part index of chapter 1003: a new or renumbered section on career or workforce education shows up here (every
+      CTE section of the chapter is seeded or left out).'
+  - id: watch-fl-fs-ch1004
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1004/1004ContentsIndex.html
+    format: html
+    citation: Florida Statutes, chapter 1004 (Public Postsecondary Education), contents
+    title: Chapter 1004 Public Postsecondary Education
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Online Sunshine)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The part index of chapter 1004: a new or renumbered section on career or workforce education shows up here (every
+      CTE section of the chapter is seeded or left out).'
+  - id: watch-fl-fs-ch1007
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1007/1007ContentsIndex.html
+    format: html
+    citation: Florida Statutes, chapter 1007 (Articulation And Access), contents
+    title: Chapter 1007 Articulation And Access
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Online Sunshine)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The part index of chapter 1007: a new or renumbered section on career or workforce education shows up here (every
+      CTE section of the chapter is seeded or left out).'
+  - id: watch-fl-fs-ch1008
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1008/1008ContentsIndex.html
+    format: html
+    citation: Florida Statutes, chapter 1008 (Assessment And Accountability), contents
+    title: Chapter 1008 Assessment And Accountability
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Online Sunshine)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The part index of chapter 1008: a new or renumbered section on career or workforce education shows up here (every
+      CTE section of the chapter is seeded or left out).'
+  - id: watch-fl-fs-ch1009
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1009/1009ContentsIndex.html
+    format: html
+    citation: Florida Statutes, chapter 1009 (Educational Scholarships, Fees, And Financial Assistance), contents
+    title: Chapter 1009 Educational Scholarships, Fees, And Financial Assistance
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Online Sunshine)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The part index of chapter 1009: a new or renumbered section on career or workforce education shows up here (every
+      CTE section of the chapter is seeded or left out).'
+  - id: watch-fl-fs-ch1011
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/1011ContentsIndex.html
+    format: html
+    citation: Florida Statutes, chapter 1011 (Planning And Budgeting), contents
+    title: Chapter 1011 Planning And Budgeting
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Online Sunshine)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The part index of chapter 1011: a new or renumbered section on career or workforce education shows up here (every
+      CTE section of the chapter is seeded or left out).'
+  - id: watch-fl-fs-ch1012
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1012/1012ContentsIndex.html
+    format: html
+    citation: Florida Statutes, chapter 1012 (Personnel), contents
+    title: Chapter 1012 Personnel
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Online Sunshine)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The part index of chapter 1012: a new or renumbered section on career or workforce education shows up here (every
+      CTE section of the chapter is seeded or left out).'
+  - id: watch-fl-fac-6a-1
+    url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=6A-1
+    format: html
+    citation: 'Florida Administrative Code, chapter 6A-1: rule list'
+    title: Chapter 6A-1 Finance and Administration
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida Department of State, Florida Administrative Code (flrules.org)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The rule list of chapter 6A-1 with each rule''s latest version and effective date: a new, amended or repealed
+      CTE rule shows up here.'
+  - id: watch-fl-fac-6a-4
+    url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=6A-4
+    format: html
+    citation: 'Florida Administrative Code, chapter 6A-4: rule list'
+    title: Chapter 6A-4 Certification
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida Department of State, Florida Administrative Code (flrules.org)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The rule list of chapter 6A-4 with each rule''s latest version and effective date: a new, amended or repealed
+      CTE rule shows up here.'
+  - id: watch-fl-fac-6a-6
+    url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=6A-6
+    format: html
+    citation: 'Florida Administrative Code, chapter 6A-6: rule list'
+    title: Chapter 6A-6 Special Programs I
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida Department of State, Florida Administrative Code (flrules.org)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The rule list of chapter 6A-6 with each rule''s latest version and effective date: a new, amended or repealed
+      CTE rule shows up here.'
+  - id: watch-fl-fac-6a-10
+    url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=6A-10
+    format: html
+    citation: 'Florida Administrative Code, chapter 6A-10: rule list'
+    title: Chapter 6A-10 Miscellaneous
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida Department of State, Florida Administrative Code (flrules.org)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The rule list of chapter 6A-10 with each rule''s latest version and effective date: a new, amended or repealed
+      CTE rule shows up here.'
+  - id: watch-fl-fs-ch446
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0446/0446ContentsIndex.html
+    format: html
+    citation: Florida Statutes, chapter 446 (Job Training), contents
+    title: Chapter 446 Job Training
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Online Sunshine)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The index of chapter 446: a new or renumbered section on work-based learning shows up here (s. 446.0915 is seeded; the chapter''s apprenticeship sections are left out).'
+  - id: watch-fl-fac-6a-14
+    url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=6A-14
+    format: html
+    citation: 'Florida Administrative Code, chapter 6A-14: rule list'
+    title: Chapter 6A-14 Community Colleges
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida Department of State, Florida Administrative Code (flrules.org)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The rule list of chapter 6A-14 with each rule''s latest version and effective date: a new, amended or repealed
+      CTE rule shows up here.'
+  - id: watch-fl-fac-6a-20
+    url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=6A-20
+    format: html
+    citation: 'Florida Administrative Code, chapter 6A-20: rule list'
+    title: Chapter 6A-20 Student Financial Assistance
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida Department of State, Florida Administrative Code (flrules.org)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The rule list of chapter 6A-20 with each rule''s latest version and effective date: a new, amended or repealed
+      CTE rule shows up here.'
+  - id: watch-fl-fac-division-6a
+    url: https://www.flrules.org/gateway/Division.asp?DivID=195
+    format: html
+    citation: 'Florida Administrative Code, Division 6A (State Board of Education): chapter list'
+    title: Division 6A State Board of Education
+    doc_type: rule
+    jurisdiction: florida
+    issuing_body: Florida Department of State, Florida Administrative Code (flrules.org)
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The chapter list of the State Board of Education''s rules: a new chapter on career or technical education shows
+      up here.'
+  - id: watch-fl-governor-executive-orders
+    url: https://www.flgov.com/eog/news/executive-orders
+    format: html
+    citation: Executive Office of the Governor, Executive Orders
+    title: Executive Orders
+    doc_type: executive_order
+    jurisdiction: florida
+    issuing_body: Executive Office of the Governor of Florida
+    tags:
+      - governance
+    recheck: monthly
+    watch_only: true
+    why_relevant: 'The Governor''s executive order index: an order on career, technical or workforce education would show up here
+      (none was found; see left_out).'
+left_out:
+  - text: 'Perkins plan, FLDOE''s own page: https://www.fldoe.org/academics/career-adult-edu/perkins/ (the ticket''s lead for the
+      Perkins page) was refused by the Fetcher with HTTP 403 on 2026-12-04, so it is not watched and nothing from fldoe.org is
+      mirrored: the Division of Career and Adult Education''s Perkins, program-approval, curriculum-framework and technical-assistance
+      pages are all unreached. The plan itself is read from the DOL WIOA State Plan Portal (see the plan entries'' currency_note).'
+  - text: 'Perkins plan, the PDF copy: CareerSource Florida posts the same plan as a 697-page PDF (https://careersourceflorida.com/wp-content/uploads/2026/01/WIOA-Combined-Plan-Two-Year-Modification.pdf,
+      listed on its Reports and Publications page; fetched 2026-12-04, 200). It is not mirrored: the DOL portal is the playbook''s
+      source for a combined plan''s Perkins sections, and the two were not compared line by line. The page is watched.'
+  - text: 'Perkins plan, DOL WIOA State Plan Portal, other nodes of ''Florida PYs 2026-2027 (Mod)'' (https://wioaplans.dol.gov/node/585221):
+      the plan''s other sections (I to VI, VIII to X) are WIOA Title I, Title II, Wagner-Peyser and partner-program text and are
+      out (next item). Its Perkins section has four nodes (a to d), all seeded. The SDPL form and the budget table are inside block
+      d.'
+  - text: 'Perkins plan, older editions: the portal''s Florida editions for 2016, 2018, 2020 (PYs 2020-2023), 2022 (Mod) and 2024
+      (PYs 2024-2027) are replaced by the 2026 modification and not kept (spec, Perkins plans 3).'
+  - text: 'Perkins plan, the rest of the combined plan (Sections I to VI and VIII to X: economic analysis, WIOA Title I-B, Wagner-Peyser,
+      Title II adult education, vocational rehabilitation, TANF, SNAP E&T, TAA, JVSG, UI, SCSEP and CSBG partner programs): WIOA
+      Title I is in no corpus, Title II goes to corpus 2, and the other programs are not CTE (docs/spec.md, Out). The executive
+      summary''s mention of Perkins V (Section I) is not a Perkins instrument.'
+  - text: 'CTE curriculum frameworks (one per career cluster, ''Effective June 2026'') that Rule 6A-6.0571 incorporates by reference,
+      and the frameworks'' hosting at fldoe.org: stay out until counsel answers #11 (Florida''s copyright statute; ticket ''Known
+      access notes''; docs/spec.md, Corpus rules 9). The rule''s other incorporated documents (CAPE list, forms) are stubs or left
+      out as their entries say.'
+  - text: 'Rule 6A-6.0576(19) also incorporates the 2026-27 Master Credentials List (Ref-20025; the CareerSource Florida list that s. 445.004 makes the state''s credential list, left out below with s. 445.004) and Forms FCAPE-02 (Ref-20026), FCAPE-03 (Ref-14696), FCAPE-04 (Ref-15914), FCAPE-05 (Ref-16711) and FCAPE-06 (Ref-16712). The three incorporated designation lists (funding, linkage, course substitutions) are stubs; the credentials list and the forms were not fetched or seeded in this build: a gap, not a judgement that they are out.'
+  - text: 'Statutes, adult education and scholarships: ss. 1004.93 (Adult general education), 1004.933 (Graduation Alternative
+      to Traditional Education), 1004.98 (Workforce literacy programs) and 1011.804 (GATE Startup Grant Program) concern adult
+      basic education and high school credentials, which are WIOA Title II and go to corpus 2; s. 1004.935 (Adults with Disabilities
+      Workforce Education Program) is a private-school scholarship. Also out: s. 1004.94 (Adult literacy, WIOA Title II) and s. 1004.96
+      (Community education grants; no CTE term in its text).'
+  - text: 'Statutes, student aid to be held by corpus 5: ss. 1009.505 (Florida Public Postsecondary Career Education Student Assistance
+      Grant), 1009.536 (Florida Gold Seal Vocational Scholars), 1009.77 (Florida Work Experience Program), 1009.771 (Workforce
+      education partnership programs of state universities), 1009.895 (Open Door Grant Program) and 1009.26 (fee waivers), and
+      rule 6A-20.0071 (the Career Education Student Assistance Grant).'
+  - text: 'Statutes and rules, dual and articulated credit that applies beyond CTE (corpus 4): ss. 1007.27 (Articulated acceleration
+      mechanisms) and 1007.271 (Dual enrollment programs, which contains the career dual enrollment provisions), and rules 6A-14.064
+      and 6A-10.0244 (statewide award of uniform postsecondary credit for specified training and experience). The CTE-only rules
+      6A-6.0575, 6A-6.0577 and 6A-10.0401 are seeded.'
+  - text: 'Statutes and rules, apprenticeship (in no corpus, docs/spec.md, Out): s. 1011.802 (Florida Pathways to Career Opportunities
+      Grant Program, grants for apprenticeship and preapprenticeship programs) and its rule 6A-20.046, s. 1012.555 and rule 6A-5.067
+      (Teacher Apprenticeship Program), chapter 446 apart from s. 446.0915, and chapters 6A-23 and 6A-24 (Apprenticeship Programs;
+      State Apprenticeship Council).'
+  - text: 'Statutes, workforce board law: s. 445.004 (CareerSource Florida, Inc., and the Master Credentials List that ss. 1003.492
+      and 1008.44 cite) belongs to the WIOA Title I state board statute, which is in no corpus. Its credential list is not seeded;
+      ss. 1008.44 and 1003.492 refer to it.'
+  - text: 'Statutes, general education law with CTE provisions inside it: the CTE-specific paragraphs of ss. 1011.62 (1)(c), (1)(j)
+      and (17)(f) and 1011.81(2) are seeded as slices; the rest of those two sections is general finance law (docs/spec.md, Out).
+      Not cut: s. 1011.905, ss. 1008.22 and 1008.34 (assessment and school grades, where industry certifications are one item in a list
+      of measures; s. 1008.34 read in full on 2026-12-04, no CTE-specific subsection), s. 1003.33 and s. 1003.4156 (general middle
+      grades promotion), s. 1003.4282 outside subsections (7), (9) and (10), s. 1003.4295 (acceleration options; career academy
+      courses and industry certification appear in a list in subsection (1); corpus 4 holds acceleration), s. 1012.39 outside
+      paragraph (1)(c), s. 1002.20, s. 1002.31, s. 1002.33 (charter schools) and ss. 1003.02, 1003.51 and 1003.52. Those not named as read
+      were judged from the CTE term scan of the chapter, not re-read for a slice.'
+  - text: 'Statutes, general definitions and governance sections that mention career education among everything else: ss. 1003.01,
+      1004.02 and 1012.01 (definitions; s. 1004.02 defines career certificate and career education programs), s. 1004.65 (Florida
+      College System institution mission), s. 1001.03 and 1001.10 (State Board and Commissioner powers), ss. 1001.42, 1001.43 and
+      1001.452 (district school board powers and advisory councils), ss. 1001.60, 1001.64 and 1001.66 (Florida College System),
+      s. 1004.013, s. 1004.096 and s. 1004.0981 (credit for military and law enforcement training), s. 1012.993 (Interstate Teacher
+      Mobility Compact), s. 1006.75 and s. 1006.751 (student career services). None is CTE-specific as a whole.'
+  - text: 'Statutes, other sections found by the CTE term scan of chapters 1001 to 1012 and judged outside CTE: ss. 1002.345, 1002.394,
+      1002.395, 1002.995, 1003.451, 1003.5716, 1003.5717, 1004.071, 1004.88, 1004.6495, 1006.695, 1007.25, 1007.2616, 1008.30,
+      1009.21, 1009.23, 1009.40, 1009.43, 1009.46, 1009.53, 1009.532, 1012.38. Each mentions a CTE term in passing or concerns
+      another subject (scholarships, military, charter finance, general education); none is a CTE instrument.'
+  - text: 'Rules, in chapters 6A-1, 6A-4, 6A-5, 6A-6, 6A-10, 6A-14 and 6A-20 and judged outside CTE or already held by a sibling
+      corpus: 6A-4.004 (educator certificates of every class; its CTE class is one of many), 6A-1.09412 (K-12 course requirements),
+      6A-1.0081 (charter school financial statements), 6A-6.014, 6A-6.0200 and 6A-10.0381 (adult general education, corpus 2),
+      6A-6.0652, 6A-10.0245 (credit for a foster-youth workforce internship), 6A-10.0351 and 6A-10.0352 (nursing education incentive
+      funds), 6A-10.041 (substitution for students with disabilities), 6A-14.030 (postsecondary instructional unit definitions
+      for every award), 6A-14.076 and 6A-14.095.'
+  - text: 'Rules, repealed (not in force): 6A-6.055, 6A-6.065, 6A-6.077, 6A-6.0573, 6A-6.05731, 6A-6.0574 and the other rules marked
+      ''(Repealed)'' on the chapter pages of 6A-1, 6A-4, 6A-5, 6A-6, 6A-10, 6A-14 and 6A-20 (spec, Corpus rules 8). The row-by-row
+      read of those chapter pages is in the build report.'
+  - text: 'Rules, the text: every Florida Administrative Code rule seeded here is a stub because flrules.org serves rule text only
+      as a legacy Word (.doc) file (see each entry''s stub_reason). Whether a PDF or HTML rendering exists at another official
+      address was not looked for: the corpus reads a rule from where the official index links it. The owner may ask the Department
+      of State or the Legislature''s Joint Administrative Procedures Committee for an HTML or .docx source, or approve a toolkit
+      change (a legacy .doc reader).'
+  - text: 'Rule 6A-6.0571''s incorporated career-cluster frameworks, rule 6A-10.0342''s CTE program quality targets (printed in
+      the rule itself, so not separate) and the Pathways grant notice (https://www.fldoe.org/pathwaysgrant, printed in rule 6A-20.046):
+      not requested, since fldoe.org refuses the Fetcher.'
+  - text: 'Executive orders: none found in force on career or technical education. The Governor''s index (https://www.flgov.com/eog/news/executive-orders,
+      fetched 2026-12-04) lists only titles (''extends Executive Order 26-31 re: a named person'', ''calls for Special Election'',
+      ''assigns the 7th circuit'') and its keyword search for ''career'', ''workforce'', ''technical'' and ''vocational'' (the
+      page''s own search form, fetched 2026-12-04) returned no results; titles that name a subject would show up there. A CTE order
+      whose title does not say so cannot be found this way: UNVERIFIED. The index is watched.'
+  - text: 'State Board of Education and Florida College System board policy: the State Board acts in Florida by rule (Division
+      6A), seeded or left out above; its meeting materials and the Division of Career and Adult Education''s procedures and technical
+      assistance (program approval, CTE program quality audit guidance, the Perkins local application instructions) are published
+      at fldoe.org, which refused the Fetcher with 403. No board policy or procedure was reached, so none is seeded: a gap, not
+      an absence.'
+  - text: Florida's CTE program approval for the career centers and Florida colleges outside the rules above (district CTE program
+      approval is done through the Course Code Directory and the curriculum frameworks on fldoe.org; the district postsecondary
+      program approval 'Program Approval' forms) was not reachable for the same reason.
