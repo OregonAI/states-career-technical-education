@@ -1,0 +1,60 @@
+# New Mexico seed list: one stub and the record of what could not be reached. No document, no watch page.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# What was fetched, 2026-12-04: ONE address, the ticket's lead (#54) for the 2024-2028 Perkins V state plan PDF on the PED
+# host webnew.ped.state.nm.us, requested twice through the Fetcher (src/ingest.py make_fetcher), once and then once more
+# because the ticket says to retry an outage. Both requests ended in ConnectTimeout after about 130 s (the Fetcher's own
+# 120 s timeout): the host is unreachable from here, there was no refusal, challenge or HTTP status. No byte of any New
+# Mexico source was returned, so no title, citation, date or address below is copied from fetched bytes. The one url
+# is the ticket's lead. The stub's id, title and citation are neutral and name no edition: the lead's file name suggests 2024-2028 but no
+# fetched byte confirms it (the ticket marks the edition UNVERIFIED and mentions a possible revision after OCTAE feedback).
+# Every other New Mexico instrument (statutes, administrative code, executive orders, board and agency policy, program-approval
+# procedures, index pages; whatever instruments exist are unconfirmed, nothing was fetched) was not looked for: the
+# only addresses available are the one lead, and no page was fetched whose markup prints an official address for any of
+# them. Requesting a host root or a pattern-built address would be a guess (waves 2 and 4), so the build stops here; left_out
+# lists what the owner must supply. The Perkins plan is Perkins-only per the ticket's lead (UNVERIFIED), so its source of
+# record is the eligible agency's own file, not the DOL WIOA portal.
+# No scope term was added to _meta/domain.yml.
+sources:
+- id: nm-perkins-plan
+  url: https://webnew.ped.state.nm.us/wp-content/uploads/2024/09/NM-Perkins-V-4-Year-State-Plan_2024-2028_FinalApproved_9.23.24.pdf
+  format: pdf
+  citation: 'New Mexico Perkins V State Plan (edition in force not identified: the eligible agency''s file was not readable)'
+  title: New Mexico Perkins V State Plan (current edition; text not read)
+  doc_type: perkins_plan
+  jurisdiction: new-mexico
+  issuing_body: 'New Mexico Public Education Department, the eligible agency (UNVERIFIED, ticket #54 says the PED College
+    and Career Readiness Bureau administers CTE)'
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'Host unreachable: the Fetcher''s two requests to webnew.ped.state.nm.us on 2026-12-04 (the ticket''s lead address)
+    both ended in ConnectTimeout after about 130 s, with no HTTP response. No refusal or challenge was seen, so this is an
+    outage or a network block from this machine, not a decision of the publisher. The file was never read: whether it is
+    the current approved plan, whether it is one PDF, whether the 2024 combined WIOA plan lists Perkins (ticket: it does
+    not) and whether a revision after OCTAE feedback exists are all UNVERIFIED. Retry from another network, then cut the plan at
+    the Plan Guide''s blocks with src/perkins_pdf.py as Alaska does.'
+  why_relevant: 'The state''s Perkins V plan is the first instrument the playbook (#23) asks for. Perkins-only per the ticket''s lead,
+    so the eligible agency''s own file is the source of record (spec, Perkins plans 4).'
+left_out:
+- text: 'Not reached: the PED host webnew.ped.state.nm.us timed out on both requests (2026-12-04), so no PED page, plan page,
+    handbook library, any board rule or policy page, or CTE page could be read, and none of their addresses
+    is printed in any fetched byte. The PED plan page and the PED CTE page (the watch pages) are left out for that reason.'
+- text: 'New Mexico statutes on CTE (unconfirmed which statutes apply; nothing was fetched): no official
+    address was available without guessing. The owner must supply the official statute address (and, if the Legislature''s
+    site is not the source of record, say so); then each section is checked against the inclusion test and the CTE term list.'
+- text: 'New Mexico Administrative Code CTE rules (unconfirmed which titles apply; nothing was fetched): no
+    official address available without guessing. The owner must supply the official NMAC address.'
+- text: 'Executive orders of the Governor in force on CTE: no official address available without guessing, and no order was
+    seen. Not searched.'
+- text: 'Board and agency CTE policy (which bodies issue it is unconfirmed), and program-approval procedures made binding by
+    an instrument: not reached (see the PED line); the owner must supply the official policy and handbook library addresses.'
+- text: 'Designation lists made binding (course, CIP or credential lists): none seen; not searched.'
+- text: 'The DOL WIOA State Plan Portal: the ticket says New Mexico''s 2024 WIOA plan is combined without Perkins and has no
+    2026 node (UNVERIFIED, from the lead). No portal address for New Mexico was printed in a fetched byte, so the portal was not requested.'
