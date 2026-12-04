@@ -1,6 +1,10 @@
 """Seam: src.dol_portal, the readers of a Perkins block on the DOL WIOA State Plan Portal that the state modules share.
-The pages are real bytes: the committed snapshots in `_meta/snapshots/` (fetched 2026-11-19 to 2026-12-03), and the
-expected text is the committed `.txt` beside each, which the readers each state used before they were shared produced."""
+The pages are real bytes: the committed snapshots in `_meta/snapshots/` (fetched 2026-11-19 to 2026-12-03). Where a test
+compares with the committed `.txt` beside a snapshot, that document is what the shared readers derive from it; it is the
+text the state readers produced before they were shared only where the shared readers changed nothing (not for
+mn-perkins-plan-a and -b, which #87 corrects). These tests read the snapshots directly, so a yearly re-fetch that changes
+a page has them fail until the expected lines are looked at again (docs/spec.md, Perkins plans 3); the tests that add a
+paragraph to a page use the committed copy in `tests/fixtures/shared/`."""
 from pathlib import Path
 
 import pytest
@@ -87,3 +91,40 @@ def test_the_guides_item_titles_pasted_with_their_label_are_still_left_out():
     assert not [l for l in al if l.startswith(("2. Implementing Career and Technical", "3. Meeting the Needs"))]
     mn = lines_of("mn-perkins-plan-b", bold_italic=True)
     assert not [l for l in mn if l.startswith(("2. Implementing Career and Technical", "3. Meeting the Needs"))]
+
+
+# ---- the edges of the prompt rule: Minnesota's block a (the committed fixture, real bytes) with one paragraph added ----
+
+FIXTURE = Path(__file__).resolve().parent / "fixtures" / "shared" / "dol-portal-mn-a.html"
+ANSWER = b'<div  class="plan-answer__value plan-answer__value--not-empty">'
+
+
+def with_paragraph(html: str, **rule) -> list[str]:
+    """The lines of block a's answer with `html` as its first paragraph (every word used below is a run of the portal's
+    prompt, `... Describe how the State plan was developed in consultation with the stakeholders ...`)."""
+    raw = FIXTURE.read_bytes().replace(ANSWER, ANSWER + html.encode(), 1)
+    return dol_portal.portal_to_text(raw, prompt=dol_portal.OverlapPrompt(**rule)).splitlines()
+
+
+@pytest.mark.parametrize("words, dropped", [("plan was developed in", False), ("plan was developed in consultation", True),
+                                            ("plan was developed in consultation with", True)])
+def test_a_run_of_the_prompt_is_dropped_from_five_words_and_a_shorter_one_could_be_the_states_own(words, dropped):
+    assert (words in with_paragraph(f"<p>{words}</p>", bold_italic=True)) is not dropped
+
+
+def test_a_bold_line_with_a_full_stop_is_a_sentence_and_not_a_heading():
+    line = "plan was developed in consultation with the stakeholders."
+    assert line not in with_paragraph(f"<p><strong>{line}</strong></p>")
+    assert "plan was developed in consultation with the stakeholders" in with_paragraph(
+        "<p><strong>plan was developed in consultation with the stakeholders</strong></p>")
+
+
+def test_a_plain_line_that_repeats_the_prompt_is_not_a_heading_whatever_its_length():
+    assert "plan was developed in consultation with the stakeholders" not in with_paragraph(
+        "<p>plan was developed in consultation with the stakeholders</p>")
+
+
+def test_only_a_state_that_names_bold_italics_as_its_prompt_mark_drops_a_paragraph_set_in_them():
+    own = "<p><strong><em>Our own words set in bold italics.</em></strong></p>"
+    assert "Our own words set in bold italics." not in with_paragraph(own, bold_italic=True)
+    assert "Our own words set in bold italics." in with_paragraph(own)

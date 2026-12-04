@@ -130,3 +130,24 @@ def test_the_end_of_file_marker_runs_a_line_cut_to_the_last_line():
     _, stop = perkins_pdf.cut_lines(lines, {"section_start": "C. Fiscal Responsibility", "section_end_before": "<end of file>"},
                                     end_of_file="<end of file>")
     assert stop == len(lines)
+
+
+def test_an_element_a_few_points_off_a_flagged_line_is_part_of_the_line_and_one_further_off_is_not():
+    els = perkins_pdf.elements(PAGE_36_XML)
+    flag = blue_italic(perkins_pdf.fontspecs(PAGE_36_XML))
+    first = next(e for e in els if flag(e))
+    line = perkins_pdf.flagged_lines(els, flag)[0]
+    own = lambda off, text: first._replace(top=first.top + off, left=first.left + 900, inner=text, text=text)
+    lines = perkins_pdf.flagged_lines(els + [own(4, "FOUR"), own(3, "THREE"), own(6, "SIX")], flag)
+    assert lines[0] == f"{line} FOUR THREE"
+
+
+def test_only_the_flagged_pieces_of_a_line_are_the_prompt_when_the_states_own_text_shares_its_line():
+    els = perkins_pdf.elements(PAGE_36_XML)
+    flag = blue_italic(perkins_pdf.fontspecs(PAGE_36_XML))
+    first = next(e for e in els if flag(e))
+    line = perkins_pdf.flagged_lines(els, flag)[0]
+    plain = first._replace(left=first.left + 900, inner="the state's own words", text="the state's own words")
+    assert not flag(plain)
+    assert perkins_pdf.flagged_lines(els + [plain], flag)[0] == f"{line} the state's own words"
+    assert perkins_pdf.flagged_lines(els + [plain], flag, only_flagged=True)[0] == line
