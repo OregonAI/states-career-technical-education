@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Part 106. Rule Governing Career-Ready Pathways to Diploma - Code of Arkansas Rules</title>
+    <link rel="preload" as="script" type="text/javascript" href="/js/site.min.js?v=4FwCtJj3uarGGTOwGhZDMWNPV6AiMtrpCSL7pct4ZTk" importance="high" />
+    <link rel="preload" as="image" type="image/avif" href="/img/mainpage_header_base.avif" />
+    <link rel="stylesheet" href="/lib/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="/css/ej2/bootstrap5.css?v=XXBtA1Sk8_qdSDncftxzp2sKuO0Fb45XANE1hgnxG3U" />
+    <link rel="stylesheet" href="/lib/adminlte/css/adminlte.min.css?v=rhU0oslUDWrWDxTY4JxI2a2OdRtG7YSf3v5zcRbcySE">
+    <link rel="stylesheet" href="/css/site.min.css?v=BBzoOlPWH4QAIG3G-zX5sQ_JArwew_lpRbPQgwyrBfI" />
+    <script src="/js/jquery/dist/jquery.min.js"></script>
+    <script src="/js/jquery-dirty/dist/jquery.dirty.js"></script>
+    <script src="/js/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="/js/jquery-validation/dist/additional-methods.min.js"></script>
+    <script src="/js/site.min.js?v=4FwCtJj3uarGGTOwGhZDMWNPV6AiMtrpCSL7pct4ZTk"></script>
+</head>
+<body>
+    <noscript b-fz4f12buib>
+        <div b-fz4f12buib class="errormessage" aria-hidden="true" style="text-align:center; padding-left:5px; padding-right:5px;">For full functionality of this site it is necessary to enable JavaScript. <a b-fz4f12buib href="https://enablejavascript.co/" target="_blank" style="text-decoration:underline;" rel="noopener noreferrer">Find out how.</a></div>
+    </noscript>
+    <header b-fz4f12buib role="banner" id="headerBanner">
+        <div b-fz4f12buib id="siteHeading">
+            <a b-fz4f12buib id="logo" href="/"><picture b-fz4f12buib>
+                    <source srcset="/img/seal_of_arkansas.avif" type="image/avif" width="43" height="43" />
+                    <source srcset="/img/seal_of_arkansas.png" type="image/png" width="43" height="43" />
+                    <img src="/img/seal_of_arkansas.gif" alt="Seal of Arkansas" width="43" height="43" />
+                </picture></a>
+            Code of Arkansas Rules
+        </div>
+        <div b-fz4f12buib id="topNav">
+            <a b-fz4f12buib href="/Rules/Search">Search</a> |
+            <a b-fz4f12buib href="/Rules/Emergency">Emergency Rules</a> |
+            <a b-fz4f12buib href="/Home/Contact">Contact</a>
+        </div>
+    </header>
+	<div b-fz4f12buib class="row" id="quickSearchBar">
+        <div role="search">
+    <form id="formQuickSearch" action="/Rules/RuleQuickSearch" method="get">
+        <b id="quickHeading">QUICK FIND</b>&nbsp;<div class="mobileBreak"><br /></div>
+        <label for="titleNumber">Title:</label><input type="text" name="titleNumber" id="titleNumber" placeholder=" " maxlength="2" required="true" pattern="[1-9][0-9]*" /><div class="mobileBreak"><br /></div>
+        <label for="chapterNumber">Chapter:</label><input type="text" name="chapterNumber" id="chapterNumber" placeholder=" " maxlength="6" width="2" pattern="[A-z][A-z]*" style="text-transform:uppercase;" /><div class="mobileBreak"><br /></div>
+        <label for="subChapterLetter">Subchapter:</label><input type="text" name="subChapterLetter" id="subChapterLetter" placeholder=" " maxlength="3" width="3" pattern="[A-z]*" style="text-transform:uppercase;" /><div class="mobileBreak"><br /></div>
+        <label for="partNumber">Part:</label><input type="text" name="partNumber" id="partNumber" placeholder=" " maxlength="4" width="3" pattern="[1-9][0-9]*" style="width:45px;" /><div class="mobileBreak"><br /></div>
+        <label for="subPartNumber">Subpart:</label><input type="text" name="subPartNumber" id="subPartNumber" placeholder=" " maxlength="3" width="2" pattern="[Aa]*[1-9][0-9]*" /><div class="mobileBreak"><br /></div>
+        <label for="sectionNumber">Section:</label><input type="text" name="sectionNumber" id="sectionNumber" placeholder=" " maxlength="4" width="2" pattern="[1-9][0-9]*" /><div class="mobileBreak"><br /></div>
+        <label for="appendixNumber">Appendix:</label><input type="text" name="appendixNumber" id="appendixNumber" placeholder=" " maxlength="4" width="2" pattern="[A-z][0-9]*" /><div class="mobileBreak"><br /></div>
+        <input type="submit" value="Go" />
+    </form>
+</div>
+
+    </div>
+    <div b-fz4f12buib class="row">
+        <div b-fz4f12buib id="sliderToggle">&raquo;</div>
+        <div b-fz4f12buib id="navWrapper">
+            <div b-fz4f12buib id="navHeader"></div>
+            <nav b-fz4f12buib id="mainNav" role="navigation">
+                
+<div id="navLinks"></div>
+<script type="text/javascript">
+	var CodeTreeViewJson = null;
+	$(document).ready(function () {
+		var dataUrl = "/Home/GetRulesTreeViewData?levelType=TITLE";
+		try {
+			if (window.Promise) {
+				fetch(dataUrl).then(function (response) {
+					response.text().then(function (responseText) {
+						//sectionData.innerHTML = response;
+						CodeTreeViewJson = JSON.parse(responseText);
+						//console.log(CodeTreeViewJson);
+						outputNavLinks(CodeTreeViewJson, 'navLinks', '6-47-67-1305-0-0');
+						//let qsTitleID = qsParams.titleID;
+						//if (qsTitleID) {
+							//expandCurrentNavigation('6-47-67-1305', 'part');
+						//}
+					})
+				});
+			}
+			else {
+				var xmlHttp = null;
+				xmlHttp = new XMLHttpRequest();
+				xmlHttp.async = false;
+				xmlHttp.open("GET", dataUrl, false);
+				xmlHttp.send(null);
+				CodeTreeViewJson = JSON.parse(xmlHttp.responseText);
+				outputNavLinks(CodeTreeViewJson);
+			}
+		}
+		catch (error) {
+			console.error(error);
+		}
+	});
+
+</script>
+
+            </nav>
+            <div b-fz4f12buib id="navFooter"></div>
+        </div>
+        <main b-fz4f12buib role="main" id="mainContent">
+            <style>  #partData6-47-67-1305 { background-color:#296282 !important; }  #partData6-47-67-1305 > a { filter:invert(1); font-weight:bold; }  #docxContent { padding: 25px 20px 20px 20px; }  #docxContent p, #docxContent span { font-family: Tahoma,Arial; font-size: 12pt; line-height: 1.81; }  #documenteditor_container_panel { height: unset; }  @media print { #docxContent { border: unset; height: unset; overflow: unset; } }</style>
+<script src="/js/RulesViewerV2.js?v=gESusxcLb38LNSjPwPFCfyEziApn1Ixz8hUJrEOtmZs"></script>
+
+			<div id="breadcrumbNav">
+				<a href="/"><img src="/img/home_18x14_blue.svg" width="20" height="20" alt="Homepage" style="margin-top:-3px;" /></a> /&nbsp;
+				<a href="?levelType=title&titleID=6&chapterID=&subChapterID=&partID=&subPartID=&sectionID=">Title 6</a>
+ &nbsp;/&nbsp; 					<a href="?levelType=chapter&titleID=6&chapterID=47&subChapterID=&partID=&subPartID=&sectionID=">Chapter I</a>
+ &nbsp;/&nbsp; 					<a href="?levelType=subchapter&titleID=6&chapterID=47&subChapterID=67&partID=&subPartID=&sectionID=">Subchapter D</a>
+ &nbsp;/&nbsp; 					<a href="?levelType=part&titleID=6&chapterID=47&subChapterID=67&partID=1305&subPartID=&sectionID=">Part 106</a>
+				<div id="prevnextLinks">
+						<a href="?levelType=section&titleID=6&chapterID=47&subChapterID=67&partID=1286&subPartID=8071&sectionID=53133"><b><img src="/img/arrow_left_circle.svg" width="25" height="25" alt="left arrow" style="margin-top:-3px;" /> PREVIOUS</b></a>
+						<a style="float:right;" href="?levelType=subpart&titleID=6&chapterID=47&subChapterID=67&partID=1305&subPartID=8279&sectionID="><b>NEXT <img src="/img/arrow_right_circle.svg" width="25" height="25" alt="right arrow" style="margin-left:-3px; margin-top:-3px;" /></b></a>
+				</div>
+			</div>
+			<h1>Part 106. Rule Governing Career-Ready Pathways to Diploma</h1>
+			<div id="RuleContent" class="card-body">
+				<ul class="nav nav-tabs" id="rules-tabs-section-tab" role="tablist">
+					<!--<li class="nav-item">
+					<a class="nav-link" id="rules-tabs-general-tab" data-toggle="pill" href="#rules-tabs-general" role="tab" aria-controls="rules-tabs-general" aria-selected="true">General Info</a>
+					</li>-->
+					<li class="nav-item">
+						<a class="nav-link" id="rules-tabs-notes-tab" data-toggle="pill" href="#rules-tabs-notes" role="tab" aria-controls="rules-tabs-notes" aria-selected="false">Notes</a>
+					</li>
+				</ul>
+				<div class="tab-content" id="rules-tabs-tabContent">
+
+					<!--<div class="tab-pane fade" id="rules-tabs-general" role="tabpanel" aria-labelledby="rules-tabs-section-general-tab">
+					Section Details
+					</div>-->
+					<div class="tab-pane fade" id="rules-tabs-notes" role="tabpanel" aria-labelledby="rules-tabs-section-notes-tab">
+						<!--Section Notes-->
+						<div class="container mt-2" style="padding-left:15px;">
+										<div class="row" style="padding-top:15px;">
+											<label class="col-lg-3">
+												<b>Codification Notes:</b>
+											</label>
+											<div class="col-lg-9">
+												This part as promulgated prior to codification into the Code of Arkansas Rules provided as follows:<br/><br/>"1.0 REGULATORY AUTHORITY AND PURPOSE<br/>1.1 This rule is enacted pursuant to the State Board of Education’s authority contained in Arkansas Code §§ 6-11-105, 6-15-2907, 6-15-2911, and 6-16-1801 et seq. for the purpose of establishing guidelines for the implementation of career-ready pathways to a high school diploma."
+											</div>
+										</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+
+
+        </main>
+    </div>
+
+    <footer b-fz4f12buib class="border-top footer">
+        <div b-fz4f12buib class="row">
+            <div b-fz4f12buib class="col-md-12">
+                <div b-fz4f12buib id="footerLogoTitle">
+                    <picture b-fz4f12buib>
+                        <source b-fz4f12buib srcset="/img/seal_footer-logo_grey.avif" type="image/avif" width="40" height="40">
+                        <source b-fz4f12buib srcset="/img/seal_footer-logo_grey.png" type="image/png" width="40" height="40">
+                        <img b-fz4f12buib id="footerLogo" src="/Images/seal_footer-logo_grey.gif" alt="Seal of Arkansas" loading="lazy" fetchpriority="low" width="40" height="40">
+                    </picture>
+                    Code of Arkansas Rules
+                </div>
+                <div b-fz4f12buib>
+                    Pursuant to Arkansas Code § 25-15-218, the Code of Arkansas Rules is a codification of the general and permanent rules of Arkansas agencies.  This online searchable database constitutes the official version of the Code of Arkansas Rules and became effective on January 1, 2025.  It is updated on a weekly basis and may not reflect recent rulemaking. Please check with the <a b-fz4f12buib href="https://portal.arkansas.gov/agencies/" target="_blank">respective agency</a> for information on recent rulemaking.<br b-fz4f12buib /><br b-fz4f12buib />
+                    <b b-fz4f12buib>DISCLAIMER:</b> The inclusion of a rule in the Code of Arkansas Rules shall not be construed to represent an expression that the rule is consistent with state or federal law or legislative intent.<br b-fz4f12buib /><br b-fz4f12buib />
+                </div>
+                <p b-fz4f12buib style="color:#C0C0C0;">
+                    <a b-fz4f12buib href="/Rules/Search">Search</a> |
+                    <a b-fz4f12buib href="/Rules/Emergency">Emergency Rules</a> |
+                    <a b-fz4f12buib href="/Home/Contact">Contact</a>
+                </p>
+                <p b-fz4f12buib>
+                    <b b-fz4f12buib>Last Updated: 11/30/2026 5:13:39 AM</b>
+                </p>
+                &copy; 2026 - Arkansas State Government<br b-fz4f12buib /><br b-fz4f12buib />
+            </div>
+        </div>
+    </footer>
+    <!-- REQUIRED SCRIPTS -->
+    <ejs-scripts b-fz4f12buib></ejs-scripts>
+    
+	<script>
+
+		document.addEventListener("DOMContentLoaded", function () {
+
+			var tabContent = document.getElementById('rules-tabs-content-tab');
+			if (tabContent) {
+				tabContent.onclick = function (e) {
+					e.preventDefault();
+					var tabPaneID = tabContent.getAttribute('aria-controls');
+					var tabPanes = document.getElementsByClassName('tab-pane');
+					for (i = 0; i < tabPanes.length; i++) {
+						tabPanes[i].style.display = "none";
+						var tabPanesID = '#' + tabPanes[i].id;
+						$(tabPanesID).removeClass('active').removeClass('show');
+					}
+					var navLinks = document.getElementsByClassName('nav-link');
+					for (j = 0; j < navLinks.length; j++) {
+						var navLinkID = '#' + navLinks[j].id;
+						$(navLinkID).removeClass('active');
+					}
+					var tabPane = document.getElementById(tabPaneID);
+					tabPane.style.display = "block";
+					$('#' + tabPane.id).addClass('show');
+					$('#rules-tabs-content-tab').addClass('active');
+				}
+			}
+
+			var tabNotes = document.getElementById('rules-tabs-notes-tab');
+			if (tabNotes) {
+				tabNotes.onclick = function (e) {
+					e.preventDefault();
+					var tabPaneID = tabNotes.getAttribute('aria-controls');
+					var tabPanes = document.getElementsByClassName('tab-pane');
+					for (i = 0; i < tabPanes.length; i++) {
+						tabPanes[i].style.display = "none";
+						var tabPanesID = '#' + tabPanes[i].id;
+						$(tabPanesID).removeClass('active').removeClass('show');
+					}
+					var navLinks = document.getElementsByClassName('nav-link');
+					for (j = 0; j < navLinks.length; j++) {
+						var navLinkID = '#' + navLinks[j].id;
+						$(navLinkID).removeClass('active');
+					}
+					var tabPane = document.getElementById(tabPaneID);
+					tabPane.style.display = "block";
+					$('#' + tabPane.id).addClass('show');
+					$('#rules-tabs-notes-tab').addClass('active');
+				}
+			}
+
+			//getLevelDetails('part', '1305');
+
+$("#rules-tabs-notes-tab").click();		});
+	</script>
+
+    <style>
+        /* Safari 10.1 to current */
+        @media not all and (min-resolution:.001dpcm) {
+            @media {
+                #formQuickSearch input[type="text"] {
+                    height: 18px;
+                }
+            }
+        }
+    </style>
+
+</body>
+</html>
