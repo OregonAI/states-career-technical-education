@@ -1,0 +1,49 @@
+# New York seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# NO DOCUMENT IS HELD. The only address the ticket (#55) gives is NYSED's Perkins overview page. The Fetcher (src/ingest.py make_fetcher) was
+# asked for it once on 2026-12-04 and refused it before any byte was read: 'TLS chain incomplete (server omits its intermediate)'; the
+# toolkit's remedy is a reviewed chain supplement at _meta/tls-chain/www.nysed.gov.pem (ADR-0012), which this repo does not have and a state
+# PR does not add. No other client, transport or host was tried. No page was fetched in this run, so no address, title, citation or date
+# below was read from bytes; the plan stub's title and citation are neutral and undated, the issuing body is the host only, and the caveats are in its stub_reason.
+# New York files Perkins alone (WIOA 2024 is combined without Perkins, per the ticket), so the plan would be cut from NYSED's own PDF, not
+# from the DOL WIOA portal; the portal was not asked (its address is not printed by the ticket or by any fetched page).
+# Statutes (Education Law, Labor Law), rules (8 NYCRR, Regents Rules) and Regents or Commissioner policy are not listed: naming them needs
+# their official addresses, none of which the ticket or a fetched page prints, and an address built from a pattern is a guess. See left_out.
+# No index page is watched: a watched page that cannot be fetched would fail every drift run. No scope term was added to _meta/domain.yml.
+sources:
+- id: ny-perkins-plan
+  url: https://www.nysed.gov/career-technical-education/perkins-overview
+  format: html
+  citation: New York State Perkins V Plan
+  title: New York State Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: new-york
+  issuing_body: www.nysed.gov
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  stub: true
+  stub_reason: 'www.nysed.gov could not be fetched through the Fetcher on 2026-12-04: the request for the Perkins overview page the ticket
+    names was refused with ''TLS chain incomplete (server omits its intermediate)''. The toolkit''s remedy is a reviewed chain supplement
+    (_meta/tls-chain/www.nysed.gov.pem, ADR-0012), which is not part of a state PR, so nothing was read from the host and no workaround
+    was tried. The url is that overview page, from the ticket, not the plan file: the plan PDF''s address (the ticket names only a file
+    name, final-revised-perkins-v-new-york-states-four-year-plan.pdf, and a title from search snippets) is printed in no byte fetched in
+    this run. Title and citation are neutral and undated on purpose: the ticket''s search-snippet title (a 2025 revised edition) is unverified and was not read from bytes; the issuing body is named by host only because the ticket marks the Perkins eligible agency UNVERIFIED. The format is html because the url is the overview page; it becomes pdf with the plan file''s address once that is read. A stub until the owner decides on the chain supplement.'
+  why_relevant: The state's current Perkins V plan, the document the corpus holds for every state. Cut at the Plan Guide blocks once
+    the host can be fetched.
+left_out:
+- text: 'The Perkins overview page (the url of ny-perkins-plan) as a watch_only entry: it could
+    not be fetched (TLS chain incomplete), so no baseline exists and every drift run would fail on it. Add it as watch-ny-perkins-overview
+    once the owner supplies _meta/tls-chain/www.nysed.gov.pem.'
+- text: 'Every other New York instrument (Education Law and Labor Law sections on career and technical education, 8 NYCRR and Regents Rules,
+    Regents and Commissioner policy, program-approval and registration procedures, any executive order, designation lists): none is
+    seeded. Finding them needs official addresses that no fetched byte printed in this run: the ticket gives only the NYSED page and the
+    regents.nysed.gov host (same TLS failure per the ticket; not requested here, since a host root is a guessed address). The owner must supply
+    either the chain supplement (so NYSED''s CTE pages can be read and their links followed) or the official addresses of the statute,
+    rule and policy hosts. Nothing was requested from the Senate, Legislative Retrieval, Westlaw (NYCRR) or any other host, because
+    each address would have been a guess.'
