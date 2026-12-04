@@ -6,12 +6,10 @@ from __future__ import annotations
 
 import html as html_mod
 import re
-import subprocess
-import tempfile
 from html.parser import HTMLParser
-from pathlib import Path
 
-from src.ingest_common import _LIGATURES, _squash
+from src import perkins_pdf
+from src.ingest_common import _squash
 from src.states import UNHANDLED
 
 
@@ -205,29 +203,14 @@ _PLAN_IDENTITY = "KANSAS STATE PLAN"
 _MARKER = re.compile(r"\(?[0-9A-Za-z]{1,3}[.)]?")
 
 
-def _key(line: str) -> str:
-    return re.sub(r"\W+", "", line.translate(str.maketrans(_LIGATURES))).casefold()
+_key = perkins_pdf.key
 
 
 def _prompt_lines(raw: bytes) -> dict[int, list[str]]:
     """{page: [key of each prompt line]} read from `pdftohtml -xml`."""
-    with tempfile.TemporaryDirectory() as tmp:                 # pdftohtml cannot read standard input
-        pdf = Path(tmp) / "plan.pdf"
-        pdf.write_bytes(raw)
-        xml = subprocess.run(["pdftohtml", "-xml", "-i", "-stdout", str(pdf)], capture_output=True,
-                             check=True).stdout.decode("utf-8", "replace")
-    pages: dict[int, list[tuple[int, int, bool, str]]] = {}
-    page = 0
-    for m in re.finditer(r'<page number="(\d+)"|<text top="(\d+)" left="(\d+)"[^>]*>(.*?)</text>', xml, flags=re.S):
-        if m.group(1):
-            page = int(m.group(1))
-            continue
-        text = html_mod.unescape(re.sub(r"<[^>]+>", "", m.group(4)))
-        if text.strip():
-            bold_italic = "<i><b>" in m.group(4) or "<b><i>" in m.group(4)
-            pages.setdefault(page, []).append((int(m.group(2)), int(m.group(3)), bold_italic, text.strip()))
     out: dict[int, list[str]] = {}
-    for number, elements in pages.items():
+    for number, els in perkins_pdf.by_page(perkins_pdf.elements(perkins_pdf.pdftohtml_xml(raw))).items():
+        elements = [(e.top, e.left, "<i><b>" in e.inner or "<b><i>" in e.inner, e.text.strip()) for e in els if e.text.strip()]
         done: list[int] = []
         for top, _, _, _ in sorted(elements):
             if any(abs(top - t) <= 4 for t in done):
@@ -243,20 +226,9 @@ def _prompt_lines(raw: bytes) -> dict[int, list[str]]:
 def _layout(raw: bytes, doc_type: str) -> list[str]:
     """The PDF's pages as `pdftotext -layout` prints them (ligature glyphs written as letters). A plan has the Guide's
     prompt lines removed."""
-    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
-                          check=True).stdout.decode("utf-8", "replace").translate(str.maketrans(_LIGATURES))
-    pages = text.split("\f")
-    if len(pages) > 1 and not pages[-1].strip():
-        pages.pop()
-    for number, keys in (_prompt_lines(raw).items() if doc_type == "perkins_plan" else ()):
-        lines = pages[number - 1].split("\n")
-        for key in keys:
-            at = next((i for i, l in enumerate(lines) if _key(l) == key), None)
-            if at is None:
-                raise ValueError(f"prompt line {key[:50]!r} (page {number}) is not found in the layout text: the PDF's "
-                                 f"layout changed, and the Guide's wording would stay in the document")
-            del lines[at]
-        pages[number - 1] = "\n".join(lines)
+    pages = perkins_pdf.layout_pages(raw)
+    if doc_type == "perkins_plan":
+        perkins_pdf.remove_prompt_lines(pages, _prompt_lines(raw).items())
     return pages
 
 
@@ -273,13 +245,7 @@ def pdf_slice_to_text(raw: bytes, slice_: dict, doc_type: str) -> str:
         raise ValueError(f"PDF is not the {what}: {phrase!r} is not printed in it")
     text = "\n".join(line.rstrip() for line in "\n".join(pages).split("\n"))
     text = re.sub(r"\n{3,}", "\n\n", text)
-    start = text.find(slice_["section_start"])
-    if start < 0:
-        raise ValueError(f"section_start {slice_['section_start']!r} is not printed in the PDF")
-    stop = text.find(slice_["section_end_before"], start + len(slice_["section_start"]))
-    if stop < 0:
-        raise ValueError(f"section_end_before {slice_['section_end_before']!r} is not printed after the section start "
-                         f"{slice_['section_start']!r}")
+    start, stop = perkins_pdf.cut_between(text, slice_["section_start"], slice_["section_end_before"])
     return text[start:stop].strip("\n").rstrip() + "\n"      # the next heading's indentation is not this section's
 
 

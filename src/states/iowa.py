@@ -3,25 +3,15 @@ Legislature's Iowa Code and Administrative Code PDFs. Whole PDFs are the shared 
 described in src/states/__init__.py."""
 from __future__ import annotations
 
-import html as html_mod
 import re
-import subprocess
-import tempfile
-from pathlib import Path
 
-from src.ingest_common import _LIGATURES, _squash
+from src import perkins_pdf
+from src.ingest_common import _squash
 from src.ingest_common import _MONTHS
 from src.states import UNHANDLED
 
 
-def _pages(raw: bytes) -> list[str]:
-    """The PDF's pages as `pdftotext -layout` prints them, ligature glyphs written as their letters."""
-    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
-                          check=True).stdout.decode("utf-8", "replace").translate(str.maketrans(_LIGATURES))
-    pages = text.split("\f")
-    if len(pages) > 1 and not pages[-1].strip():
-        pages.pop()
-    return pages
+_pages = perkins_pdf.layout_pages      # the PDF's pages as `pdftotext -layout` prints them
 
 
 def _join(pages: list[str]) -> str:
@@ -37,15 +27,9 @@ END_OF_FILE = "[end of file]"      # a `section_end_before` that means the cut r
 
 
 def _cut(text: str, slice_: dict) -> str:
-    start = text.find(slice_["section_start"])
-    if start < 0:
-        raise ValueError(f"section_start {slice_['section_start']!r} is not printed in the PDF")
+    start, stop = perkins_pdf.cut_between(text, slice_["section_start"], slice_["section_end_before"], END_OF_FILE)
     if slice_["section_end_before"] == END_OF_FILE:
         return text[start:].strip() + "\n"
-    stop = text.find(slice_["section_end_before"], start + len(slice_["section_start"]))
-    if stop < 0:
-        raise ValueError(f"section_end_before {slice_['section_end_before']!r} is not printed after the section start "
-                         f"{slice_['section_start']!r}")
     return text[start:stop].rstrip() + "\n"
 
 
@@ -72,44 +56,21 @@ _GUIDE_FAMILY = "FQWRUN+Arial"
 _LEFT_BEHIND = re.compile(r"\(Section \d+\([a-z]\)[^)\n]*\) of Perkins V\)|\bSee Text Box \d")
 
 
-def _key(line: str) -> str:
-    """A line's letters and digits, for matching the same line read by pdftotext and by pdftohtml."""
-    return re.sub(r"\W+", "", line.translate(str.maketrans(_LIGATURES))).casefold()
+_key = perkins_pdf.key
 
 
 def _prompt_lines(raw: bytes) -> list[tuple[int, list[str]]]:
     """(page, keys) for every visual line that has a bold element in the Plan Guide's prompt colour, the whole line
     (a prompt's number may be a separate element of the same line)."""
-    with tempfile.TemporaryDirectory() as tmp:                 # pdftohtml cannot read standard input
-        pdf = Path(tmp) / "plan.pdf"
-        pdf.write_bytes(raw)
-        xml = subprocess.run(["pdftohtml", "-xml", "-i", "-stdout", str(pdf)], capture_output=True,
-                             check=True).stdout.decode("utf-8", "replace")
-    return _prompt_lines_from_xml(xml)
+    return _prompt_lines_from_xml(perkins_pdf.pdftohtml_xml(raw))
 
 
 def _prompt_lines_from_xml(xml: str) -> list[tuple[int, list[str]]]:
-    colored = {m.group(1) for m in re.finditer(r'<fontspec id="(\d+)" [^>]*family="([^"]*)" color="([^"]*)"', xml)
-               if m.group(3) == _PROMPT_COLOR or m.group(2) == _GUIDE_FAMILY}
-    pages: dict[int, list[tuple[int, int, bool, str]]] = {}
-    page = 0
-    for m in re.finditer(r'<page number="(\d+)"|<text top="(\d+)" left="(\d+)"[^>]*font="(\d+)">(.*?)</text>', xml, flags=re.S):
-        if m.group(1):
-            page = int(m.group(1))
-            continue
-        text = html_mod.unescape(re.sub(r"<[^>]+>", "", m.group(5)))
-        pages.setdefault(page, []).append((int(m.group(2)), int(m.group(3)),
-                                           m.group(4) in colored and "<b>" in m.group(5) and bool(text.strip()), text))
+    colored = {i for i, f in perkins_pdf.fontspecs(xml).items() if f["color"] == _PROMPT_COLOR or f["family"] == _GUIDE_FAMILY}
+    flagged = lambda e: e.font in colored and "<b>" in e.inner and bool(e.text.strip())
     out = []
-    for number, elements in sorted(pages.items()):
-        keys, seen = [], []
-        for top, _, is_prompt, _ in elements:
-            if not is_prompt or any(abs(top - t) <= 4 for t in seen):
-                continue
-            line = " ".join(" ".join(t for tp, _, _, t in sorted(elements, key=lambda e: e[1]) if abs(tp - top) <= 4).split())
-            seen.append(top)
-            if _key(line):
-                keys.append(_key(line))
+    for number, els in perkins_pdf.by_page(perkins_pdf.elements(xml)).items():
+        keys = [_key(line) for line in perkins_pdf.flagged_lines(els, flagged) if _key(line)]
         if keys:
             out.append((number, keys))
     return out
@@ -117,17 +78,7 @@ def _prompt_lines_from_xml(xml: str) -> list[tuple[int, list[str]]]:
 
 def _plan_layout(raw: bytes) -> str:
     """The plan's layout text with every prompt line removed."""
-    pages = _pages(raw)
-    for number, keys in _prompt_lines(raw):
-        lines = pages[number - 1].split("\n")
-        for key in keys:
-            at = next((i for i, l in enumerate(lines) if _key(l) == key), None)
-            if at is None:
-                raise ValueError(f"prompt line {key[:50]!r} (page {number}) is not found in the layout text: the PDF's "
-                                 f"layout changed, and the Guide's wording would stay in the document")
-            del lines[at]
-        pages[number - 1] = "\n".join(lines)
-    return _join(pages)
+    return _join(perkins_pdf.remove_prompt_lines(_pages(raw), _prompt_lines(raw)))
 
 
 _PLAN_IDENTITY = "Iowa\u2019s State Plan for Perkins V (2025-2029)"

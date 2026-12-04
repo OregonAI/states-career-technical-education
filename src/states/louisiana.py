@@ -3,13 +3,9 @@ Administrative Code's Parts) and whole PDFs are the shared readers' (`corpus_too
 Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
-import html as html_mod
 import re
-import subprocess
-import tempfile
-from pathlib import Path
 
-from src.ingest_common import _LIGATURES
+from src import perkins_pdf
 
 # LCTCS's plan PDF prints the federal Plan Guide's prompts in italics, as whole printed lines (the number or letter
 # that opens a prompt, and the full stop that closes one, are set upright), above each of the state's answers in
@@ -54,44 +50,22 @@ def _norm(line: str) -> str:
     return " ".join(line.split())
 
 
-def _key(line: str) -> str:
-    """A line's letters and digits, for matching the same line read by pdftotext and by pdftohtml."""
-    return re.sub(r"\W+", "", line.translate(str.maketrans(_LIGATURES))).casefold()
+_key = perkins_pdf.key
 
 
 def _pdf_pages(raw: bytes) -> list[list[str]]:
     """The PDF as `pdftotext -layout` prints it: for each page its printed lines, trailing space removed and ligature
     glyphs written as their letters."""
-    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
-                          check=True).stdout.decode("utf-8", "replace").translate(str.maketrans(_LIGATURES))
-    pages = text.split("\f")
-    if len(pages) > 1 and not pages[-1].strip():
-        pages.pop()
-    return [[line.rstrip() for line in page.split("\n")] for page in pages]
+    return [[line.rstrip() for line in page.split("\n")] for page in perkins_pdf.layout_pages(raw)]
 
 
 def _prompt_keys(raw: bytes) -> dict[int, list[str]]:
     """{page: keys of the visual lines the PDF sets as the Guide's prompts}: a line that has an italic element and
     whose upright elements are only an enumerator or punctuation, and is not one of the state's own italic lines."""
-    with tempfile.TemporaryDirectory() as tmp:                 # pdftohtml cannot read standard input
-        pdf = Path(tmp) / "plan.pdf"
-        pdf.write_bytes(raw)
-        xml = subprocess.run(["pdftohtml", "-xml", "-i", "-stdout", str(pdf)], capture_output=True,
-                             check=True).stdout.decode("utf-8", "replace")
     keep = {_key(l) for l in _STATE_ITALIC_LINES}
-    elements: dict[int, list[tuple[float, int, bool, str]]] = {}      # (vertical centre, left, italic, text)
-    page = 0
-    for m in re.finditer(r'<page number="(\d+)"|<text top="(\d+)" left="(\d+)" width="\d+" height="(\d+)"[^>]*>(.*?)</text>',
-                         xml, flags=re.S):
-        if m.group(1):
-            page = int(m.group(1))
-            continue
-        text = html_mod.unescape(re.sub(r"<[^>]+>", "", m.group(5)))
-        if text.strip():
-            elements.setdefault(page, []).append((int(m.group(2)) + int(m.group(4)) / 2, int(m.group(3)),
-                                                  "<i>" in m.group(5), text.strip()))
     out: dict[int, list[str]] = {}
-    for number, els in sorted(elements.items()):
+    for number, page_els in perkins_pdf.by_page(perkins_pdf.elements(perkins_pdf.pdftohtml_xml(raw))).items():
+        els = [(e.top + e.height / 2, e.left, "<i>" in e.inner, e.text.strip()) for e in page_els if e.text.strip()]
         centres: list[float] = []
         for centre, _, _, _ in sorted(els):
             if not any(abs(centre - c) <= 7 for c in centres):         # one printed line is within half a line's height
@@ -110,17 +84,10 @@ def _prompt_keys(raw: bytes) -> dict[int, list[str]]:
 
 def _without_prompts(raw: bytes, pages: list[list[str]]) -> list[list[str]]:
     budget = next((n for n, page in enumerate(pages, 1) if any(_norm(l) == _BUDGET_HEADING for l in page)), None)
-    pages = [list(p) for p in pages]
-    for number, keys in _prompt_keys(raw).items():
-        if budget is not None and number >= budget:
-            continue
-        for key in keys:
-            at = next((i for i, l in enumerate(pages[number - 1]) if _key(l) == key), None)
-            if at is None:
-                raise ValueError(f"prompt line {key[:50]!r} (page {number}) is not found in the layout text: the PDF's "
-                                 f"layout changed, and the Guide's wording would stay in the document")
-            del pages[number - 1][at]
-    return pages
+    texts = ["\n".join(page) for page in pages]
+    perkins_pdf.remove_prompt_lines(texts, [(number, keys) for number, keys in _prompt_keys(raw).items()
+                                            if budget is None or number < budget])
+    return [text.split("\n") for text in texts]
 
 
 def _find(lines: list[str], marker: str, after: int = 0) -> int:
@@ -162,13 +129,7 @@ def pdf_slice(raw: bytes, slice_: dict, doc_type: str) -> str:
     lines = [l for page in pages for l in page + [""]]
     if doc_type == "perkins_plan":
         lines = _without_upright_prompts(lines)
-    start = _find(lines, slice_["section_start"])
-    if start < 0:
-        raise ValueError(f"section_start {slice_['section_start']!r} is not printed in the PDF")
-    stop = len(lines) if slice_["section_end_before"] == _END_OF_FILE else _find(lines, slice_["section_end_before"], start + 1)
-    if stop < 0:
-        raise ValueError(f"section_end_before {slice_['section_end_before']!r} is not printed after the section start "
-                         f"{slice_['section_start']!r}")
+    start, stop = perkins_pdf.cut_lines(lines, slice_, _END_OF_FILE)
     block = "\n".join(lines[start:stop])
     return re.sub(r"\n{3,}", "\n\n", block).strip("\n") + "\n"
 

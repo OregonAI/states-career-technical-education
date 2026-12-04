@@ -35,7 +35,7 @@ def _head(tree) -> list[str]:
     return head
 
 
-def portal_to_text(raw: bytes, prompt=None, glue: hr.Glue | None = None) -> str:
+def portal_to_text(raw: bytes, prompt=None) -> str:
     """One node of a plan on the portal: the plan and section names and the node's heading the page prints above it,
     then the state's own narrative (`div.plan-answer__value`). The federal Plan Guide's prompt (`div.plan-description`)
     is printed by the portal apart from the answer and is not read. `prompt(tree, answer)` returns the state's rule for
@@ -45,7 +45,7 @@ def portal_to_text(raw: bytes, prompt=None, glue: hr.Glue | None = None) -> str:
     if answer is None:
         raise ValueError("the page has no plan answer (div.plan-answer__value): not a portal plan node, or its layout changed")
     skip, trim = prompt(tree, answer) if prompt else ((lambda n: False), (lambda line: line))
-    return "\n".join(_head(tree) + hr.render(answer, skip, trim, glue)) + "\n"
+    return "\n".join(_head(tree) + hr.render(answer, skip, trim)) + "\n"
 
 
 # ---- the prompt filter: text the state pasted from the portal's own prompt ----------------------------------
@@ -59,12 +59,12 @@ _GAP_WORDS = 2          # the state changed up to this many words in a row (a fo
 _RUN_WORDS = 3          # a run that resumes after such a change is at least this long
 
 
-def _segments(node, single_letter_words: bool) -> list[str]:
+def _segments(node) -> list[str]:
     """The words of each block of `node` for comparing it with the prompt: one string per paragraph or list
     item, case, punctuation and spacing ignored, and a typed list marker (`1.`, `b.`) at the start of a block
-    ignored, because the portal numbers the prompt's lists itself and the state typed its own numbers. Unless
-    `single_letter_words`, a one-letter word (`a`, `(c)`) is ignored throughout, on both sides, because the state typed
-    the prompt's sub-item letters inline."""
+    ignored, because the portal numbers the prompt's lists itself and the state typed its own numbers; a one-letter
+    word (`a`, `(c)`) is ignored throughout, on both sides, because a state may type the prompt's sub-item letters
+    inline."""
     def raw_text(n):
         out = []
         for c in n.children:
@@ -77,8 +77,7 @@ def _segments(node, single_letter_words: bool) -> list[str]:
     segs = []
     for seg in raw_text(node).split(_GAP):
         seg = _MARKER.sub("", _squash(seg))
-        words = re.sub(r"[^a-z0-9 ]", " ", seg).split()
-        seg = " ".join(words if single_letter_words else [w for w in words if len(w) > 1 or w.isdigit()])
+        seg = " ".join(w for w in re.sub(r"[^a-z0-9 ]", " ", seg).split() if len(w) > 1 or w.isdigit())
         if seg:
             segs.append(seg)
     return segs
@@ -94,7 +93,7 @@ def _in_prompt(seg: str, prompt_text: str, prompt_segs: list[str]) -> bool:
 
 
 def _words(text: str) -> list[str]:
-    """The words of a line as `_segments` counts them without single-letter words."""
+    """The words of a line as `_segments` counts them."""
     return [w for w in re.sub(r"[^a-z0-9 ]", " ", _squash(text)).split() if len(w) > 1 or w.isdigit()]
 
 
@@ -151,26 +150,24 @@ def _all_bold_italic(node) -> bool:
 
 @dataclass(frozen=True)
 class OverlapPrompt:
-    """A state's rule for the Plan Guide's prompt pasted into its answer: a paragraph or list item is dropped when its
-    words are a run of the portal's own prompt (or all but a word or two of one of its blocks). Where the states differ:
-    `single_letter_words` keeps one-letter words in the comparison (Alabama and Georgia typed the prompt's sub-item
-    letters inline and ignore them); `cut_lead` cuts a pasted prompt of twelve words or more from the head of a
-    paragraph and keeps the state's words after it (Alabama, Georgia); `bold_italic` also drops a paragraph set wholly
-    in bold italics, the mark Minnesota used for a prompt (60 of its 61 such paragraphs repeat the portal's prompt)."""
-    single_letter_words: bool = False
-    cut_lead: bool = False
+    """The rule for the Plan Guide's prompt pasted into a state's answer: a paragraph or list item is dropped when its
+    words are a run of the portal's own prompt (or all but a word or two of one of its blocks), and a paragraph that
+    begins with a run of twelve words or more of the prompt has the run cut and the state's words after it kept. A
+    paragraph with a short line of its own among prompt lines is kept whole. The one thing the states differ on:
+    `bold_italic` also drops a paragraph set wholly in bold italics, the mark Minnesota used for a pasted prompt (60 of
+    its 61 such paragraphs repeat the portal's prompt, and the 61st is from another part of the Plan Guide)."""
     bold_italic: bool = False
 
     def __call__(self, tree, answer):
         prompt = hr.find(tree, lambda n: "plan-description" in n.classes)
-        prompt_segs = _segments(prompt, self.single_letter_words) if prompt is not None else []
+        prompt_segs = _segments(prompt) if prompt is not None else []
         prompt_text = " ".join(prompt_segs)
         prompt_words = prompt_text.split()
 
         def is_prompt(n):
             if n.tag not in ("p", "li"):
                 return False
-            segs = _segments(n, self.single_letter_words)
+            segs = _segments(n)
             if self.bold_italic and n.tag == "p" and segs and _all_bold_italic(n):
                 return True
             # every line of a paragraph is a block of its own: a short one ("Secondary", typed by the state after a line
@@ -178,10 +175,9 @@ class OverlapPrompt:
             if segs and all(len(seg.split()) >= _MIN_WORDS and _in_prompt(seg, prompt_text, prompt_segs) for seg in segs):
                 return True
             words = " ".join(segs).split()
-            return self.cut_lead and len(words) >= _LEAD_WORDS and _lead_run(words, prompt_words) == len(words)
+            return len(words) >= _LEAD_WORDS and _lead_run(words, prompt_words) == len(words)
 
-        trim = (lambda line: _cut_lead(line, prompt_words)) if self.cut_lead else (lambda line: line)
-        return is_prompt, trim
+        return is_prompt, (lambda line: _cut_lead(line, prompt_words))
 
 
 # ---- the page title and the answer as a stream of lines ---------------------------------------------------

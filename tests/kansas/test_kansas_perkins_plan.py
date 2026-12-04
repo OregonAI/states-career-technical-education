@@ -131,8 +131,8 @@ def test_a_line_that_mixes_bold_italic_prompt_words_with_the_states_plain_words_
            '<text top="120" left="300">and the State answered it in March</text>'
            '<text top="140" left="50">The State answered in full.</text>'
            '</page></pdf2xml>')
+    from src import perkins_pdf
     from src.states import kansas
-    monkeypatch.setattr(kansas.subprocess, "run",
-                        lambda *a, **k: type("R", (), {"stdout": xml.encode()})())
+    monkeypatch.setattr(perkins_pdf, "pdftohtml_xml", lambda raw: xml)
     keys = kansas._prompt_lines(b"%PDF")
     assert keys == {2: [kansas._key("Describe the consultation process")]}

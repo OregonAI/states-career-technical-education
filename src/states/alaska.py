@@ -6,11 +6,9 @@ from __future__ import annotations
 
 import html as html_mod
 import re
-import subprocess
-import tempfile
-from pathlib import Path
 
-from src.ingest_common import _LIGATURES, _MONTHS as _MONTH_NAMES, MIN_PDF_WORDS, _squash
+from src import perkins_pdf
+from src.ingest_common import _MONTHS as _MONTH_NAMES, MIN_PDF_WORDS, _squash
 from src.states import UNHANDLED
 
 
@@ -185,9 +183,7 @@ _ITEM_TITLES = ("1. State\u2019s Vision for Education and Workforce Development"
 _GUIDE_TABLES = "Table 1: Checklist of Items Required in Perkins V State Plans"
 
 
-def _key(line: str) -> str:
-    """A line's letters and digits, for matching the same line read by pdftotext and by pdftohtml."""
-    return re.sub(r"\W+", "", line.translate(str.maketrans(_LIGATURES))).casefold()
+_key = perkins_pdf.key
 
 
 def _prompt_lines(raw: bytes) -> list[tuple[int, list[str]]]:
@@ -195,37 +191,16 @@ def _prompt_lines(raw: bytes) -> list[tuple[int, list[str]]]:
     and italic, with every element of the page within a few points of its top. A block heading (`A. Plan
     Development and Consultation`) and the four numbered item titles of block B are the guide's headings, not its
     prompts, and stay."""
-    with tempfile.TemporaryDirectory() as tmp:                 # pdftohtml cannot read standard input
-        pdf = Path(tmp) / "plan.pdf"
-        pdf.write_bytes(raw)
-        xml = subprocess.run(["pdftohtml", "-xml", "-i", "-stdout", str(pdf)], capture_output=True,
-                             check=True).stdout.decode("utf-8", "replace")
-    return _prompt_lines_from_xml(xml)
+    return _prompt_lines_from_xml(perkins_pdf.pdftohtml_xml(raw))
 
 
 def _prompt_lines_from_xml(xml: str) -> list[tuple[int, list[str]]]:
-    blue = set(re.findall(r'<fontspec id="(\d+)"[^>]*color="' + _GUIDE_BLUE + '"', xml))
-    pages: dict[int, list[tuple[int, int, bool, str]]] = {}
-    page = 0
-    for m in re.finditer(r'<page number="(\d+)"|<text top="(\d+)" left="(\d+)"[^>]*font="(\d+)">(.*?)</text>', xml, flags=re.S):
-        if m.group(1):
-            page = int(m.group(1))
-            continue
-        text = html_mod.unescape(re.sub(r"<[^>]+>", "", m.group(5)))
-        pages.setdefault(page, []).append((int(m.group(2)), int(m.group(3)),
-                                           m.group(4) in blue and "<i>" in m.group(5) and bool(text.strip()), text))
+    blue = {i for i, f in perkins_pdf.fontspecs(xml).items() if f["color"] == _GUIDE_BLUE}
+    flagged = lambda e: e.font in blue and "<i>" in e.inner and bool(e.text.strip())
     out = []
-    for number, elements in sorted(pages.items()):
-        keys, seen = [], []
-        for top, _, is_blue, _ in elements:
-            if not is_blue or any(abs(top - t) <= 4 for t in seen):       # one line, however many blue elements
-                continue
-            line = " ".join(" ".join(t for tp, _, _, t in sorted(elements, key=lambda e: e[1]) if abs(tp - top) <= 4).split())
-            seen.append(top)
-            if _BLOCK_HEADING.match(line) or _squash(line) in map(_squash, _ITEM_TITLES):
-                continue
-            if _key(line):
-                keys.append(_key(line))
+    for number, els in perkins_pdf.by_page(perkins_pdf.elements(xml)).items():
+        keys = [_key(line) for line in perkins_pdf.flagged_lines(els, flagged)
+                if not (_BLOCK_HEADING.match(line) or _squash(line) in map(_squash, _ITEM_TITLES)) and _key(line)]
         if keys:
             out.append((number, keys))
     return out
@@ -234,11 +209,7 @@ def _prompt_lines_from_xml(xml: str) -> list[tuple[int, list[str]]]:
 def _plan_layout(raw: bytes) -> list[str]:
     """The PDF's pages as `pdftotext -layout` prints them, with the prompt lines removed, after the checks that the
     file is the plan and that every page without a text layer is a page this entry knows is a picture."""
-    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
-                          check=True).stdout.decode("utf-8", "replace").translate(str.maketrans(_LIGATURES))
-    pages = text.split("\f")
-    if len(pages) > 1 and not pages[-1].strip():
-        pages.pop()
+    pages = perkins_pdf.layout_pages(raw)
     empty = [n for n, page in enumerate(pages, 1) if not page.split()]
     if unknown := [n for n in empty if n not in _PLAN_BLANK_PAGES]:
         raise ValueError(f"PDF page(s) {', '.join(map(str, unknown))} have no text layer (a scan or a figure the "
@@ -250,16 +221,7 @@ def _plan_layout(raw: bytes) -> list[str]:
         raise ValueError("PDF has no text layer (a scan): needs OCR, make the entry a stub")
     if _squash(_PLAN_IDENTITY) not in _squash(" ".join(pages)):
         raise ValueError(f"PDF is not the Alaska Perkins V plan: {_PLAN_IDENTITY!r} is not printed in it")
-    for number, keys in _prompt_lines(raw):
-        lines = pages[number - 1].split("\n")
-        for key in keys:
-            at = next((i for i, l in enumerate(lines) if _key(l) == key), None)
-            if at is None:
-                raise ValueError(f"prompt line {key[:50]!r} (page {number}) is not found in the layout text: the "
-                                 f"PDF's layout changed, and the Guide's wording would stay in the document")
-            del lines[at]
-        pages[number - 1] = "\n".join(lines)
-    return pages
+    return perkins_pdf.remove_prompt_lines(pages, _prompt_lines(raw))
 
 
 def plan_pdf_to_text(raw: bytes, slice_: dict) -> str:
@@ -270,13 +232,7 @@ def plan_pdf_to_text(raw: bytes, slice_: dict) -> str:
     text = "\n".join(_plan_layout(raw))
     text = "\n".join(line.rstrip() for line in text.split("\n"))
     text = re.sub(r"\n{3,}", "\n\n", text)
-    start = text.find(slice_["section_start"])
-    if start < 0:
-        raise ValueError(f"section_start {slice_['section_start']!r} is not printed in the PDF")
-    stop = text.find(slice_["section_end_before"], start + len(slice_["section_start"]))
-    if stop < 0:
-        raise ValueError(f"section_end_before {slice_['section_end_before']!r} is not printed after the section start "
-                         f"{slice_['section_start']!r}")
+    start, stop = perkins_pdf.cut_between(text, slice_["section_start"], slice_["section_end_before"])
     block = text[start:stop]
     if (tables := block.find(_GUIDE_TABLES)) >= 0:
         block = block[:tables]

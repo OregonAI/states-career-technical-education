@@ -13,8 +13,6 @@ Georgia's statutes and TCSG policies are stubs and nothing here reads them.
 """
 from __future__ import annotations
 
-import re
-
 from src import dol_portal
 from src.html_reader import BLOCK, SKIP, TABLE_PARTS, Node, find, parse
 from src.ingest_common import _squash
@@ -28,7 +26,7 @@ def dol_to_text(raw: bytes) -> str:
     prompt (`div.plan-description`) is left out (docs/spec.md, Perkins plans 2), and so is any paragraph or list item
     of the narrative that repeats it; a pasted prompt run at the head of a paragraph is cut and Georgia's words kept.
     Georgia typed the prompt's sub-item letters inline, so one-letter words are not compared."""
-    return dol_portal.portal_to_text(raw, dol_portal.OverlapPrompt(cut_lead=True))
+    return dol_portal.portal_to_text(raw, dol_portal.OverlapPrompt())
 
 
 # ---- Rules and Regulations of the State of Georgia (rules.sos.ga.gov) ------------------------------------

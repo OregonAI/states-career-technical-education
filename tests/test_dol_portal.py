@@ -35,7 +35,7 @@ def test_a_page_without_a_plan_answer_is_refused():
 
 def test_a_prompt_rule_drops_the_prompt_the_state_pasted_and_keeps_the_states_own_words():
     with_prompt = dol_portal.portal_to_text(page("mn-perkins-plan-c"))
-    text = dol_portal.portal_to_text(page("mn-perkins-plan-c"), prompt=dol_portal.OverlapPrompt(single_letter_words=True, bold_italic=True))
+    text = dol_portal.portal_to_text(page("mn-perkins-plan-c"), prompt=dol_portal.OverlapPrompt(bold_italic=True))
     assert "Describe the criteria and process for how the eligible agency will approve eligible recipients" in with_prompt
     assert "Describe the criteria and process for how the eligible agency will approve eligible recipients" not in text
     assert text == committed("mn-perkins-plan-c")
@@ -51,7 +51,7 @@ def test_a_short_line_of_the_states_own_text_is_not_dropped_with_the_prompt_line
     `Programs of study`. Each line is shorter than five words and both are words of the portal's prompt, so the pair was
     taken for a pasted prompt and left out of the committed document."""
     text = dol_portal.portal_to_text(page("mn-perkins-plan-b"),
-                                     prompt=dol_portal.OverlapPrompt(single_letter_words=True, bold_italic=True))
+                                     prompt=dol_portal.OverlapPrompt(bold_italic=True))
     lines = text.splitlines()
     at = lines.index("- Career pathways")
     assert lines[at:at + 4] == ["- Career pathways", "  - Programs of study", "- Career preparation",
@@ -60,5 +60,5 @@ def test_a_short_line_of_the_states_own_text_is_not_dropped_with_the_prompt_line
 
 def test_a_numbered_item_of_the_states_keeps_its_number_from_the_portals_list_start():
     text = dol_portal.portal_to_text(page("mn-perkins-plan-a"),
-                                     prompt=dol_portal.OverlapPrompt(single_letter_words=True, bold_italic=True))
+                                     prompt=dol_portal.OverlapPrompt(bold_italic=True))
     assert "2. State Leadership: the secondary/postsecondary split of state leadership funds" in text

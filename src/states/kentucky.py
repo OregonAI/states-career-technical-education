@@ -6,11 +6,9 @@ from __future__ import annotations
 
 import html as html_mod
 import re
-import subprocess
-import tempfile
-from pathlib import Path
 
-from src.ingest_common import _LIGATURES, MIN_PDF_WORDS, _squash
+from src import perkins_pdf
+from src.ingest_common import MIN_PDF_WORDS, _squash
 
 
 def _squash_line(s: str) -> str:
@@ -128,21 +126,15 @@ _PROMPT_GAP = 31            # points between the tops of two lines of one paragr
                             # faces the PDF mixes; the blank line that ends a paragraph makes it at least 40)
 
 
-def _key(line: str) -> str:
-    """A line's letters and digits, for matching the same line read by pdftotext and by pdftohtml."""
-    return re.sub(r"\W+", "", line.translate(str.maketrans(_LIGATURES))).casefold()
+_key = perkins_pdf.key
 
 
-def _visual_lines(page_xml: str) -> list[tuple[int, list[tuple[bool, str]]]]:
+def _visual_lines(page_elements) -> list[tuple[int, list[tuple[bool, str]]]]:
     """(top, [(is_bold, text)] left to right) for each visual line of a pdftohtml page. Elements are one line when their
     vertical extents overlap by more than half of the smaller (a label set in a smaller face sits a few points lower
     than the text beside it)."""
-    elements = []
-    for m in re.finditer(r'<text top="(\d+)" left="(\d+)" width="\d+" height="(\d+)"[^>]*>(.*?)</text>', page_xml, flags=re.S):
-        text = html_mod.unescape(re.sub(r"<[^>]+>", "", m.group(4)))
-        if text.strip():
-            elements.append((int(m.group(1)), int(m.group(2)), int(m.group(3)),
-                             bool(re.fullmatch(r"\s*<b>.*</b>\s*", m.group(4), flags=re.S)), text))
+    elements = [(e.top, e.left, e.height, bool(re.fullmatch(r"\s*<b>.*</b>\s*", e.inner, flags=re.S)), e.text)
+                for e in page_elements if e.text.strip()]
     rows: list[list] = []
     for e in sorted(elements):
         if rows:
@@ -165,14 +157,12 @@ def _is_heading(text: str, after_title: bool) -> bool:
 
 def _prompt_lines_from_xml(xml: str, first_page: int, last_page: int) -> list[tuple[int, list[str]]]:
     """(page, keys of the prompt lines) for the pages first_page..last_page (1-based)."""
-    parts = re.split(r'<page number="(\d+)"', xml)[1:]
     out, run_open, after_title = [], False, False
-    for i in range(0, len(parts), 2):
-        number = int(parts[i])
+    for number, page_elements in perkins_pdf.by_page(perkins_pdf.elements(xml)).items():
         if not first_page <= number <= last_page:
             continue
         rows = []
-        for top, els in _visual_lines(parts[i + 1]):
+        for top, els in _visual_lines(page_elements):
             text = " ".join("".join(t for _, t in els).split())
             if re.fullmatch(r"\d{1,3}", text) or not _key(text):   # the printed page number; a stray dash that
                 continue                                              # pdftohtml sets on a row of its own
@@ -211,11 +201,7 @@ def _paragraph_of_bold(rows, n: int) -> int:
 
 def _plan_layout(raw: bytes) -> list[str]:
     """The PDF's pages as `pdftotext -layout` prints them, with the Plan Guide's prompt lines removed from section II."""
-    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
-                          check=True).stdout.decode("utf-8", "replace").translate(str.maketrans(_LIGATURES))
-    pages = text.split("\f")
-    if len(pages) > 1 and not pages[-1].strip():
-        pages.pop()
+    pages = perkins_pdf.layout_pages(raw)
     if empty := [n for n, page in enumerate(pages, 1) if not page.split()]:
         raise ValueError(f"PDF page(s) {', '.join(map(str, empty))} have no text layer (a scan or a figure): needs OCR "
                          f"or a look, not a silent gap")
@@ -228,28 +214,11 @@ def _plan_layout(raw: bytes) -> list[str]:
         return pages
     last = next((n - 1 for n, page in enumerate(pages, 1) if n > first and re.search(r"^\s*III\.\s+ASSURANCES", page, flags=re.M)),
                 len(pages))
-    with tempfile.TemporaryDirectory() as tmp:        # pdftohtml cannot read standard input
-        pdf = Path(tmp) / "plan.pdf"
-        pdf.write_bytes(raw)
-        xml = subprocess.run(["pdftohtml", "-xml", "-i", "-stdout", str(pdf)], capture_output=True,
-                             check=True).stdout.decode("utf-8", "replace")
-    for number, keys in _prompt_lines_from_xml(xml, first, last):
-        page_lines = pages[number - 1].split("\n")
-        at = 0
-        for key in keys:
-            found = next((i for i in range(at, len(page_lines)) if _key(page_lines[i]) == key), None)
-            if found is None:
-                raise ValueError(f"prompt line {key[:50]!r} (page {number}) is not found in the layout text: the "
-                                 f"PDF's layout changed, and the Guide's wording would stay in the document")
-            del page_lines[found]
-            at = found
-        pages[number - 1] = "\n".join(page_lines)
+    xml = perkins_pdf.pdftohtml_xml(raw)
+    perkins_pdf.remove_prompt_lines(pages, _prompt_lines_from_xml(xml, first, last), ordered=True)
     return pages
 
 
-# Shared defect (reported, not fixed here: this state's PR holds new files only): `_key`, `_plan_layout`, `_prompt_lines_from_xml`,
-# the pdftohtml call and `plan_pdf_to_text` repeat src/states/alaska.py's Perkins plan PDF cutter (only Alaska's _GUIDE_TABLES
-# cut differs). src/CLAUDE.md puts cleanup two states need in ingest_common.py; that move needs its own PR.
 def plan_pdf_to_text(raw: bytes, slice_: dict) -> str:
     """The lines from the first printed `section_start` to the line before the first `section_end_before` after it
     (both printed in `pdftotext -layout`), with form feeds, trailing space and runs of blank lines treated as the
@@ -257,13 +226,7 @@ def plan_pdf_to_text(raw: bytes, slice_: dict) -> str:
     text = "\n".join(_plan_layout(raw))
     text = "\n".join(line.rstrip() for line in text.split("\n"))
     text = re.sub(r"\n{3,}", "\n\n", text)
-    start = text.find(slice_["section_start"])
-    if start < 0:
-        raise ValueError(f"section_start {slice_['section_start']!r} is not printed in the PDF")
-    stop = text.find(slice_["section_end_before"], start + len(slice_["section_start"]))
-    if stop < 0:
-        raise ValueError(f"section_end_before {slice_['section_end_before']!r} is not printed after the section start "
-                         f"{slice_['section_start']!r}")
+    start, stop = perkins_pdf.cut_between(text, slice_["section_start"], slice_["section_end_before"])
     return text[start:stop].strip("\n") + "\n"
 
 

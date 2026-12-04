@@ -24,10 +24,9 @@ def dol_to_text(raw: bytes) -> str:
     """One node of a plan on the WIOA State Plan Portal (the shared reader, `src.dol_portal`): the plan and section
     names and the node's heading the page prints above it, then the state's own narrative. The federal Plan Guide's
     prompt (`div.plan-description`) is left out (docs/spec.md, Perkins plans 2), and so is any paragraph or list
-    item of the narrative that repeats it. Alabama typed the prompt's sub-item letters inline (`single_letter_words`
-    off, so one-letter words are not compared) and a paragraph may begin with the prompt and go on with Alabama's own
-    words: the run is cut and the rest kept (`cut_lead`)."""
-    return dol_portal.portal_to_text(raw, dol_portal.OverlapPrompt(cut_lead=True))
+    item of the narrative that repeats it; a pasted prompt run at the head of a paragraph is cut and Alabama's words
+    kept. Alabama typed the prompt's sub-item letters inline, so one-letter words are not compared."""
+    return dol_portal.portal_to_text(raw, dol_portal.OverlapPrompt())
 
 
 # ---- a PDF that is one section of a procedure ----------------------------------------------------------

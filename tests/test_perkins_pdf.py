@@ -1,0 +1,132 @@
+"""Seam: src.perkins_pdf, what the states that cut a Perkins V plan out of one PDF share: the printed lines of
+`pdftotext -layout`, the font styling `pdftohtml -xml` reports, the removal of the Plan Guide's prompt lines, and the cut.
+Fixtures are real bytes: Alaska's DEED plan (pages 33 to 41, with the prompts in blue italics) and its `pdftohtml -xml`
+of page 36, copied unchanged; the shared EIS memo PDF."""
+from pathlib import Path
+
+import pytest
+
+from src import perkins_pdf
+
+FIX = Path(__file__).resolve().parent / "fixtures"
+PLAN = (FIX / "alaska" / "perkins-plan-pages.pdf").read_bytes()
+PAGE_36_XML = (FIX / "alaska" / "perkins-plan-page-36.xml").read_text(encoding="utf-8")
+
+
+def test_a_key_is_a_lines_letters_and_digits_so_pdftotext_and_pdftohtml_lines_match():
+    assert perkins_pdf.key("a. include a proposal for such an alternative formula; and") == "aincludeaproposalforsuchanalternativeformulaand"
+    assert perkins_pdf.key("conﬁgured  Plan") == perkins_pdf.key("configured plan")
+
+
+def test_the_layout_pages_are_the_pdf_pages_as_pdftotext_prints_them():
+    pages = perkins_pdf.layout_pages(PLAN)
+    assert len(pages) == 9
+    assert "\f" not in "".join(pages)
+    assert pages[6].split("\n")[0].strip() == "B. Program Administration and Implementation"
+    assert pages[-1].split("\n")[0].strip() == "C. Fiscal Responsibility"
+
+
+def test_the_elements_of_the_xml_carry_their_page_position_font_and_text():
+    els = perkins_pdf.elements(PAGE_36_XML)
+    first = els[4]
+    assert (first.page, first.top, first.left, first.font) == (36, 107, 81, "1")
+    assert first.text.startswith("In Alaska, charter schools are authorized as part of local school districts")
+
+
+def test_the_fonts_of_the_xml_give_each_ones_family_and_colour():
+    fonts = perkins_pdf.fontspecs(PAGE_36_XML)
+    assert fonts["3"] == {"family": "BXNGLG+Calibri", "color": "#2e5395"}
+    assert fonts["0"]["color"] == "#000000"
+
+
+def blue_italic(fonts):
+    return lambda e: fonts[e.font]["color"] == "#2e5395" and "<i>" in e.inner and bool(e.text.strip())
+
+
+def test_a_flagged_line_is_every_piece_of_text_within_a_few_points_of_the_first_flagged_ones_top():
+    els = perkins_pdf.elements(PAGE_36_XML)
+    lines = perkins_pdf.flagged_lines(els, blue_italic(perkins_pdf.fontspecs(PAGE_36_XML)))
+    assert lines.count("a. include a proposal for such an alternative formula; and") == 2
+
+
+def test_a_line_is_flagged_once_however_many_flagged_elements_it_has():
+    els = perkins_pdf.elements(PAGE_36_XML)
+    flag = blue_italic(perkins_pdf.fontspecs(PAGE_36_XML))
+    lines = perkins_pdf.flagged_lines(els, flag)
+    assert sum(1 for e in els if flag(e)) > len(lines)
+
+
+def test_prompt_lines_are_removed_from_the_layout_text_by_their_keys():
+    pages = perkins_pdf.layout_pages(PLAN)
+    line = next(l for l in pages[6].split("\n") if "Program Administration" in l)
+    out = perkins_pdf.remove_prompt_lines(list(pages), [(7, [perkins_pdf.key(line)])])
+    assert line not in out[6].split("\n") and len(out[6].split("\n")) == len(pages[6].split("\n")) - 1
+    assert out[:6] == pages[:6] and out[7:] == pages[7:]
+
+
+def test_a_prompt_line_the_layout_text_does_not_print_is_refused():
+    with pytest.raises(ValueError, match="prompt line 'thislineisnotthere' .*page 7.* not found in the layout text"):
+        perkins_pdf.remove_prompt_lines(perkins_pdf.layout_pages(PLAN), [(7, ["thislineisnotthere"])])
+
+
+def test_with_ordered_keys_each_is_searched_for_below_the_one_before():
+    pages = ["alpha\nbeta\nalpha\ngamma"]
+    assert perkins_pdf.remove_prompt_lines(list(pages), [(1, ["alpha", "alpha"])]) == ["beta\ngamma"]
+    with pytest.raises(ValueError, match="not found"):
+        perkins_pdf.remove_prompt_lines(list(pages), [(1, ["gamma", "alpha"])], ordered=True)
+
+
+LAYOUT = "\n".join(perkins_pdf.layout_pages(PLAN))
+
+
+def test_a_cut_runs_from_the_start_marker_to_the_first_end_marker_after_it():
+    start, stop = perkins_pdf.cut_between(LAYOUT, "B. Program Administration and Implementation\n", "C. Fiscal Responsibility\n")
+    assert LAYOUT[start:stop].startswith("B. Program Administration and Implementation\n")
+    assert "C. Fiscal Responsibility" not in LAYOUT[start:stop] and LAYOUT[stop:].lstrip().startswith("C. Fiscal Responsibility")
+
+
+def test_the_end_of_file_marker_runs_the_cut_to_the_last_character():
+    start, stop = perkins_pdf.cut_between(LAYOUT, "C. Fiscal Responsibility\n", "[end of file]", end_of_file="[end of file]")
+    assert stop == len(LAYOUT) and start < stop
+
+
+def test_a_marker_that_is_not_printed_is_refused():
+    with pytest.raises(ValueError, match="section_start 'Z. Nothing' is not printed in the PDF"):
+        perkins_pdf.cut_between(LAYOUT, "Z. Nothing", "C. Fiscal Responsibility")
+    with pytest.raises(ValueError, match="section_end_before 'D. Accountability' is not printed after the section start"):
+        perkins_pdf.cut_between(LAYOUT, "B. Program Administration and Implementation", "D. Accountability")
+
+
+def test_an_end_marker_is_only_looked_for_after_the_start_marker():
+    with pytest.raises(ValueError, match="not printed after"):
+        perkins_pdf.cut_between(LAYOUT, "C. Fiscal Responsibility", "Strengthening Career and Technical Education")
+
+
+def test_a_line_marker_is_a_whole_printed_line_with_spacing_and_case_ignored():
+    lines = LAYOUT.split("\n")
+    start, stop = perkins_pdf.cut_lines(lines, {"section_start": "b.  program administration AND implementation",
+                                                "section_end_before": "C. Fiscal Responsibility"})
+    assert lines[start].strip() == "B. Program Administration and Implementation"
+    assert lines[stop].strip() == "C. Fiscal Responsibility"
+
+
+def test_a_line_that_only_begins_with_the_marker_is_not_the_marker():
+    with pytest.raises(ValueError, match="section_start 'B. Program Administration' is not printed in the PDF"):
+        perkins_pdf.cut_lines(LAYOUT.split("\n"), {"section_start": "B. Program Administration",
+                                                   "section_end_before": "C. Fiscal Responsibility"})
+
+
+def test_a_line_marker_may_span_lines_and_blank_lines_between_them_are_ignored():
+    lines = LAYOUT.split("\n")
+    i = next(n for n, l in enumerate(lines) if l.strip() == "B. Program Administration and Implementation")
+    nxt = next(l.strip() for l in lines[i + 1:] if l.strip())
+    start, _ = perkins_pdf.cut_lines(lines, {"section_start": f"B. Program Administration and Implementation\n{nxt}",
+                                             "section_end_before": "C. Fiscal Responsibility"})
+    assert start == i
+
+
+def test_the_end_of_file_marker_runs_a_line_cut_to_the_last_line():
+    lines = LAYOUT.split("\n")
+    _, stop = perkins_pdf.cut_lines(lines, {"section_start": "C. Fiscal Responsibility", "section_end_before": "<end of file>"},
+                                    end_of_file="<end of file>")
+    assert stop == len(lines)

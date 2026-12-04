@@ -6,7 +6,6 @@ from __future__ import annotations
 import html as html_mod
 import json
 import re
-from html.parser import HTMLParser
 
 from src import dol_portal
 from src.ingest_common import _EFFECTIVE_LABEL, _MONTHS, _squash, pdf_to_text

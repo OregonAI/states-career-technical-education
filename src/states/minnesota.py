@@ -82,7 +82,7 @@ def dol_to_text(raw: bytes) -> str:
     paragraph is the prompt when its words are a run of the portal's prompt (or all but a word or two of one of its
     blocks), or when the whole paragraph is bold italic, the state's mark for a pasted prompt (a prompt the portal's
     own block does not print, from another part of the Plan Guide, is found that way)."""
-    return dol_portal.portal_to_text(raw, dol_portal.OverlapPrompt(single_letter_words=True, bold_italic=True), _GLUE)
+    return dol_portal.portal_to_text(raw, dol_portal.OverlapPrompt(bold_italic=True))
 
 
 # ---- hooks (see src/states/__init__.py) -----------------------------------------------------------

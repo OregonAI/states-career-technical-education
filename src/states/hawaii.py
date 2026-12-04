@@ -4,14 +4,11 @@ text, with the identity checks and printed dates for them. Whole PDFs are the sh
 Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
-import html as html_mod
 import re
 from html.parser import HTMLParser
-import subprocess
-import tempfile
-from pathlib import Path
 
-from src.ingest_common import _LIGATURES, _squash
+from src import perkins_pdf
+from src.ingest_common import _squash
 from src.states import UNHANDLED
 
 # Appendix E reproduces the federal Plan Guide's questions, each printed in bold italics above the state's answer
@@ -26,18 +23,8 @@ END_OF_FILE = "(end of file)"      # a `section_end_before` that means: the rest
 _RUNNING_HEADER = "Hawai\u02bbi State CTE Plan (Perkins V)"       # printed at the top of most plan pages
 
 
-def _key(line: str) -> str:
-    """A line's letters and digits, for matching the same line read by pdftotext and by pdftohtml."""
-    return re.sub(r"\W+", "", line.translate(str.maketrans(_LIGATURES))).casefold()
-
-
-def _pdf_pages(raw: bytes) -> list[str]:
-    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
-                          check=True).stdout.decode("utf-8", "replace").translate(str.maketrans(_LIGATURES))
-    pages = text.split("\f")
-    if len(pages) > 1 and not pages[-1].strip():
-        pages.pop()
-    return pages
+_key = perkins_pdf.key
+_pdf_pages = perkins_pdf.layout_pages      # the PDF's pages as `pdftotext -layout` prints them
 
 
 def _appendix_e_pages(pages: list[str]) -> range:
@@ -56,33 +43,13 @@ def _appendix_e_pages(pages: list[str]) -> range:
 
 def _prompt_lines(raw: bytes, wanted: range) -> dict[int, list[str]]:
     """{page: [keys]} for every visual line of the pages in `wanted` that has an element in bold italics."""
-    with tempfile.TemporaryDirectory() as tmp:                 # pdftohtml cannot read standard input
-        pdf = Path(tmp) / "plan.pdf"
-        pdf.write_bytes(raw)
-        xml = subprocess.run(["pdftohtml", "-xml", "-i", "-stdout", str(pdf)], capture_output=True,
-                             check=True).stdout.decode("utf-8", "replace")
-    pages: dict[int, list[tuple[int, int, bool, str]]] = {}
-    page = 0
-    for m in re.finditer(r'<page number="(\d+)"|<text top="(\d+)" left="(\d+)"[^>]*>(.*?)</text>', xml, flags=re.S):
-        if m.group(1):
-            page = int(m.group(1))
-            continue
-        if page not in wanted:
-            continue
-        text = html_mod.unescape(re.sub(r"<[^>]+>", "", m.group(4)))
-        prompt = "<i>" in m.group(4) and "<b>" in m.group(4) and bool(text.strip())
-        pages.setdefault(page, []).append((int(m.group(2)), int(m.group(3)), prompt, text))
+    flagged = lambda e: "<i>" in e.inner and "<b>" in e.inner and bool(e.text.strip())
     out: dict[int, list[str]] = {}
-    for number, elements in pages.items():
-        seen: list[int] = []
-        for top, _, prompt, _ in elements:
-            if not prompt or any(abs(top - t) <= 4 for t in seen):      # one line, however many elements it has
-                continue
-            seen.append(top)
-            line = " ".join(" ".join(t for tp, _, _, t in sorted(elements, key=lambda e: e[1])
-                                     if abs(tp - top) <= 4).split())
-            if _key(line):
-                out.setdefault(number, []).append(_key(line))
+    for number, els in perkins_pdf.by_page(perkins_pdf.elements(perkins_pdf.pdftohtml_xml(raw))).items():
+        if number in wanted:
+            for line in perkins_pdf.flagged_lines(els, flagged):
+                if _key(line):
+                    out.setdefault(number, []).append(_key(line))
     return out
 
 
@@ -95,15 +62,7 @@ def _plan_pages(raw: bytes) -> list[str]:
                          f"OCR or a look, not a silent gap")
     if _squash(_PLAN_IDENTITY) not in _squash(" ".join(pages)):
         raise ValueError(f"PDF is not the Hawai\u02bbi State CTE Plan: {_PLAN_IDENTITY!r} is not printed in it")
-    for number, keys in _prompt_lines(raw, _appendix_e_pages(pages)).items():
-        lines = pages[number - 1].split("\n")
-        for key in keys:
-            at = next((i for i, l in enumerate(lines) if _key(l) == key), None)
-            if at is None:
-                raise ValueError(f"prompt line {key[:50]!r} (page {number}) is not found in the layout text: the "
-                                 f"PDF's layout changed, and the Guide's wording would stay in the document")
-            del lines[at]
-        pages[number - 1] = "\n".join(lines)
+    perkins_pdf.remove_prompt_lines(pages, _prompt_lines(raw, _appendix_e_pages(pages)).items())
     return pages
 
 
@@ -123,16 +82,7 @@ def rule_pdf_to_text(raw: bytes, slice_: dict) -> str:
 
 def _cut(pages: list[str], slice_: dict, spanned_pages_need_text: bool = False) -> str:
     text = "\n".join(pages)
-    start = text.find(slice_["section_start"])
-    if start < 0:
-        raise ValueError(f"section_start {slice_['section_start']!r} is not printed in the PDF")
-    if slice_["section_end_before"] == END_OF_FILE:
-        stop = len(text)
-    else:
-        stop = text.find(slice_["section_end_before"], start + len(slice_["section_start"]))
-        if stop < 0:
-            raise ValueError(f"section_end_before {slice_['section_end_before']!r} is not printed after the "
-                             f"section start {slice_['section_start']!r}")
+    start, stop = perkins_pdf.cut_between(text, slice_["section_start"], slice_["section_end_before"], END_OF_FILE)
     if spanned_pages_need_text:
         offsets = [sum(len(p) + 1 for p in pages[:n]) for n in range(len(pages) + 1)]
         first = max(n for n in range(len(pages)) if offsets[n] <= start)
