@@ -1,0 +1,902 @@
+# Colorado seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-03; no drift run was made.
+# Colorado files Perkins alone (Perkins-only plan; the 2024-2027 WIOA combined plan on the DOL portal lists no Perkins), so its plan is cut from
+# CCCS's own PDF (cteincolorado.org, 185 pages, saved 2024-03-06). The SBCCOE, staffed by the Colorado Community College System (CCCS), is the
+# eligible agency for secondary and postsecondary CTE alike; CDE is not.
+# Plan slices (slice: section_start, section_end_before) are printed lines of `pdftotext -layout` output of the file at `url`, compared whole line
+# by line without regard to spacing; a marker of two or three lines is that many consecutive printed lines, and the marker [end of file] runs a
+# slice to the last page. The state's to_text hook cuts from the first section_start to the line before the next section_end_before after it,
+# and leaves out the federal Plan Guide's prompts, which the PDF sets in bold italic above each answer in section II (the four numbered item
+# titles of II.B stay). Appendix C (the local application template) and D2 (the needs assessment worksheets) are stubs: forms.
+# Statutes: the General Assembly links only to LexisNexis, whose pages are script shells with no text (fetched 2026-12-03), so the Career and Technical Act is a stub
+# and the other cited sections are left out. Rules: the Secretary of State's CCR host answered 500; 8 CCR 1504-2 is the copy CCCS posts. Blocked: CDE (HTTP 403, Cloudflare).
+# CCCS policies and procedures are read from the <main> element of cccs.edu pages.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
+sources:
+- id: co-perkins-plan-cover
+  sha256: "63fc283f358372a56cd11c104c7f18c07498d89c821f81920308fa4f8491cd2f"
+  url: https://cteincolorado.org/wp-content/uploads/2024/03/2Draft-Plan-Edits-CA-6March.pdf
+  format: pdf
+  citation: Colorado Perkins V State Plan, 2024-28 (CCCS PDF 2Draft-Plan-Edits-CA-6March.pdf, saved 2024-03-06), title page, table of
+    contents, glossary and introduction
+  title: Colorado Perkins V State Plan
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), staff to the State Board for Community Colleges and Occupational Education
+    (SBCCOE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Colorado Perkins V State Plan
+
+      Strengthening Career and Technical Education for the 21st Century Act'
+    section_end_before: 'Narrative Descriptions
+
+      A. Plan Development and Consultation'
+  why_relevant: The plan's title page, table of contents, glossary (which defines program approval, size, scope and quality, concentrator,
+    completer and the other terms the plan and the handbook use) and introduction, which says the SBCCOE is statutorily charged (C.R.S.
+    23-60-301 and 23-60-303) with approval of all Colorado CTE programs. Colorado files Perkins alone (Perkins-only plan; the 2024-2027
+    WIOA combined plan on the DOL portal lists no Perkins), so the plan is cut from CCCS's own PDF.
+- id: co-perkins-plan-a
+  sha256: "63fc283f358372a56cd11c104c7f18c07498d89c821f81920308fa4f8491cd2f"
+  url: https://cteincolorado.org/wp-content/uploads/2024/03/2Draft-Plan-Edits-CA-6March.pdf
+  format: pdf
+  citation: Colorado Perkins V State Plan, 2024-28 (CCCS PDF 2Draft-Plan-Edits-CA-6March.pdf, saved 2024-03-06), II.A Plan Development
+    and Consultation
+  title: A. Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), staff to the State Board for Community Colleges and Occupational Education
+    (SBCCOE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Narrative Descriptions
+
+      A. Plan Development and Consultation'
+    section_end_before: B. Program Administration and Implementation
+  why_relevant: 'Plan Guide block II.A: how CCCS consulted stakeholders, the Perkins V section 122(e) consultation on reserved funds,
+    and the January 2024 public hearings. Colorado files Perkins alone (Perkins-only plan; the 2024-2027 WIOA combined plan on the DOL
+    portal lists no Perkins), so the plan is cut from CCCS''s own PDF.'
+- id: co-perkins-plan-b
+  sha256: "63fc283f358372a56cd11c104c7f18c07498d89c821f81920308fa4f8491cd2f"
+  url: https://cteincolorado.org/wp-content/uploads/2024/03/2Draft-Plan-Edits-CA-6March.pdf
+  format: pdf
+  citation: Colorado Perkins V State Plan, 2024-28 (CCCS PDF 2Draft-Plan-Edits-CA-6March.pdf, saved 2024-03-06), II.B Program Administration
+    and Implementation
+  title: B. Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), staff to the State Board for Community Colleges and Occupational Education
+    (SBCCOE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: B. Program Administration and Implementation
+    section_end_before: C. Fiscal Responsibility
+  why_relevant: 'Plan Guide block II.B (items 1 to 4): the State''s vision and strategic goals, how CTE programs and programs of study
+    are approved and supported, the local application and needs assessment, the size, scope and quality definition, services for special
+    populations, and recruitment and preparation of CTE teachers and faculty. Colorado files Perkins alone (Perkins-only plan; the 2024-2027
+    WIOA combined plan on the DOL portal lists no Perkins), so the plan is cut from CCCS''s own PDF.'
+- id: co-perkins-plan-c
+  sha256: "63fc283f358372a56cd11c104c7f18c07498d89c821f81920308fa4f8491cd2f"
+  url: https://cteincolorado.org/wp-content/uploads/2024/03/2Draft-Plan-Edits-CA-6March.pdf
+  format: pdf
+  citation: Colorado Perkins V State Plan, 2024-28 (CCCS PDF 2Draft-Plan-Edits-CA-6March.pdf, saved 2024-03-06), II.C Fiscal Responsibility
+  title: C. Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), staff to the State Board for Community Colleges and Occupational Education
+    (SBCCOE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - funding
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: C. Fiscal Responsibility
+    section_end_before: D. Accountability for Results
+  why_relevant: 'Plan Guide block II.C: how eligible recipients are approved for funds, the split of Perkins funds (5% state administration,
+    10% leadership, 85% local, 60/40 postsecondary and secondary, reserve fund and innovation grants), the allocation formulas and the
+    fiscal effort baseline. Colorado files Perkins alone (Perkins-only plan; the 2024-2027 WIOA combined plan on the DOL portal lists
+    no Perkins), so the plan is cut from CCCS''s own PDF.'
+- id: co-perkins-plan-d
+  sha256: "63fc283f358372a56cd11c104c7f18c07498d89c821f81920308fa4f8491cd2f"
+  url: https://cteincolorado.org/wp-content/uploads/2024/03/2Draft-Plan-Edits-CA-6March.pdf
+  format: pdf
+  citation: Colorado Perkins V State Plan, 2024-28 (CCCS PDF 2Draft-Plan-Edits-CA-6March.pdf, saved 2024-03-06), II.D Accountability
+    for Results
+  title: D. Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), staff to the State Board for Community Colleges and Occupational Education
+    (SBCCOE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: D. Accountability for Results
+    section_end_before: Appendix A - Colorado’s Work-Based Learning Continuum
+  why_relevant: 'Plan Guide block II.D: the program quality indicator Colorado uses, the State determined levels of performance, the
+    public comment procedure and how performance gaps are addressed. It ends with the plan''s list of appendices. Colorado files Perkins
+    alone (Perkins-only plan; the 2024-2027 WIOA combined plan on the DOL portal lists no Perkins), so the plan is cut from CCCS''s
+    own PDF.'
+- id: co-perkins-plan-app-a
+  sha256: "63fc283f358372a56cd11c104c7f18c07498d89c821f81920308fa4f8491cd2f"
+  url: https://cteincolorado.org/wp-content/uploads/2024/03/2Draft-Plan-Edits-CA-6March.pdf
+  format: pdf
+  citation: Colorado Perkins V State Plan, 2024-28 (CCCS PDF 2Draft-Plan-Edits-CA-6March.pdf, saved 2024-03-06), Appendix A
+  title: Appendix A - Colorado’s Work-Based Learning Continuum
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), staff to the State Board for Community Colleges and Occupational Education
+    (SBCCOE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: Appendix A - Colorado’s Work-Based Learning Continuum
+    section_end_before: 'Colorado Career Cluster Model updated March 2023
+
+      Appendix B - Colorado’s Career Cluster Model'
+  why_relevant: 'Appendix A: Colorado''s work-based learning continuum (learning about work, through work and at work), the framework
+    the plan and the handbook use to define work-based learning. Colorado files Perkins alone (Perkins-only plan; the 2024-2027 WIOA
+    combined plan on the DOL portal lists no Perkins), so the plan is cut from CCCS''s own PDF.'
+- id: co-perkins-plan-app-b
+  sha256: "63fc283f358372a56cd11c104c7f18c07498d89c821f81920308fa4f8491cd2f"
+  url: https://cteincolorado.org/wp-content/uploads/2024/03/2Draft-Plan-Edits-CA-6March.pdf
+  format: pdf
+  citation: Colorado Perkins V State Plan, 2024-28 (CCCS PDF 2Draft-Plan-Edits-CA-6March.pdf, saved 2024-03-06), Appendix B
+  title: Appendix B - Colorado’s Career Cluster Model
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), staff to the State Board for Community Colleges and Occupational Education
+    (SBCCOE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Colorado Career Cluster Model updated March 2023
+
+      Appendix B - Colorado’s Career Cluster Model'
+    section_end_before: Appendix C - Colorado Perkins Local Application
+  why_relevant: 'Appendix B: Colorado''s Career Cluster Model (updated March 2023), the clusters and pathways under which Colorado approves
+    CTE programs. Colorado files Perkins alone (Perkins-only plan; the 2024-2027 WIOA combined plan on the DOL portal lists no Perkins),
+    so the plan is cut from CCCS''s own PDF.'
+- id: co-perkins-plan-app-d1
+  sha256: "63fc283f358372a56cd11c104c7f18c07498d89c821f81920308fa4f8491cd2f"
+  url: https://cteincolorado.org/wp-content/uploads/2024/03/2Draft-Plan-Edits-CA-6March.pdf
+  format: pdf
+  citation: Colorado Perkins V State Plan, 2024-28 (CCCS PDF 2Draft-Plan-Edits-CA-6March.pdf, saved 2024-03-06), Appendix D1
+  title: Appendix D1 - Comprehensive Local Needs Assessment (CLNA)
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), staff to the State Board for Community Colleges and Occupational Education
+    (SBCCOE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - programs-of-study
+  - special-populations
+  - work-based-learning
+  - educators
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Colorado Career & Technical
+
+      Education
+
+      Appendix D1 - Comprehensive Local Needs Assessment (CLNA)'
+    section_end_before: Appendix D2 - Comprehensive Local Needs Assessment (CLNA)
+  why_relevant: 'Appendix D1: the Regional Needs Assessment Handbook (revised 2021) that the plan appends: the comprehensive local needs
+    assessment process, its seven elements, the required stakeholders and the regional meeting steps. Colorado files Perkins alone (Perkins-only
+    plan; the 2024-2027 WIOA combined plan on the DOL portal lists no Perkins), so the plan is cut from CCCS''s own PDF.'
+- id: co-perkins-plan-app-d3
+  sha256: "63fc283f358372a56cd11c104c7f18c07498d89c821f81920308fa4f8491cd2f"
+  url: https://cteincolorado.org/wp-content/uploads/2024/03/2Draft-Plan-Edits-CA-6March.pdf
+  format: pdf
+  citation: Colorado Perkins V State Plan, 2024-28 (CCCS PDF 2Draft-Plan-Edits-CA-6March.pdf, saved 2024-03-06), Appendix D3
+  title: Appendix - D3 Comprehensive Local Needs Assessment (CLNA)
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), staff to the State Board for Community Colleges and Occupational Education
+    (SBCCOE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - programs-of-study
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Colorado Career & Technical
+
+      Education
+
+      Appendix - D3 Comprehensive Local Needs Assessment (CLNA)'
+    section_end_before: Appendix E - 2023-2024 Secondary Performance Metric Definitions (Perkins FY 2024-2025)
+  why_relevant: 'Appendix D3: the Regional Needs Assessment Resource Guide (revised 2023) that the plan appends: glossary, what the
+    law says, tools for public input, and labor market information tables by economic development region. Colorado files Perkins alone
+    (Perkins-only plan; the 2024-2027 WIOA combined plan on the DOL portal lists no Perkins), so the plan is cut from CCCS''s own PDF.'
+- id: co-perkins-plan-app-e
+  sha256: "63fc283f358372a56cd11c104c7f18c07498d89c821f81920308fa4f8491cd2f"
+  url: https://cteincolorado.org/wp-content/uploads/2024/03/2Draft-Plan-Edits-CA-6March.pdf
+  format: pdf
+  citation: Colorado Perkins V State Plan, 2024-28 (CCCS PDF 2Draft-Plan-Edits-CA-6March.pdf, saved 2024-03-06), Appendix E
+  title: Appendix E - 2023-2024 Secondary Performance Metric Definitions (Perkins FY 2024-2025)
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), staff to the State Board for Community Colleges and Occupational Education
+    (SBCCOE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: Appendix E - 2023-2024 Secondary Performance Metric Definitions (Perkins FY 2024-2025)
+    section_end_before: Appendix F - 2023-2024 Postsecondary Perkins Performance Metric Definitions (Perkins FY 2024-2025)
+  why_relevant: 'Appendix E: the 2023-2024 secondary Perkins performance metric definitions (Perkins fiscal year 2024-2025), with numerators
+    and denominators. Colorado files Perkins alone (Perkins-only plan; the 2024-2027 WIOA combined plan on the DOL portal lists no Perkins),
+    so the plan is cut from CCCS''s own PDF.'
+- id: co-perkins-plan-app-f
+  sha256: "63fc283f358372a56cd11c104c7f18c07498d89c821f81920308fa4f8491cd2f"
+  url: https://cteincolorado.org/wp-content/uploads/2024/03/2Draft-Plan-Edits-CA-6March.pdf
+  format: pdf
+  citation: Colorado Perkins V State Plan, 2024-28 (CCCS PDF 2Draft-Plan-Edits-CA-6March.pdf, saved 2024-03-06), Appendix F
+  title: Appendix F - 2023-2024 Postsecondary Perkins Performance Metric Definitions (Perkins FY 2024-2025)
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), staff to the State Board for Community Colleges and Occupational Education
+    (SBCCOE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: Appendix F - 2023-2024 Postsecondary Perkins Performance Metric Definitions (Perkins FY 2024-2025)
+    section_end_before: Appendix G - Responses to Public Comments
+  why_relevant: 'Appendix F: the 2023-2024 postsecondary Perkins performance metric definitions (Perkins fiscal year 2024-2025), with
+    numerators and denominators. Colorado files Perkins alone (Perkins-only plan; the 2024-2027 WIOA combined plan on the DOL portal
+    lists no Perkins), so the plan is cut from CCCS''s own PDF.'
+- id: co-perkins-plan-app-g
+  sha256: "63fc283f358372a56cd11c104c7f18c07498d89c821f81920308fa4f8491cd2f"
+  url: https://cteincolorado.org/wp-content/uploads/2024/03/2Draft-Plan-Edits-CA-6March.pdf
+  format: pdf
+  citation: Colorado Perkins V State Plan, 2024-28 (CCCS PDF 2Draft-Plan-Edits-CA-6March.pdf, saved 2024-03-06), Appendix G
+  title: Appendix G - Responses to Public Comments
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), staff to the State Board for Community Colleges and Occupational Education
+    (SBCCOE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: Appendix G - Responses to Public Comments
+    section_end_before: '[end of file]'
+  why_relevant: 'Appendix G: CCCS''s responses to the comments received on the state plan and the performance indicator targets, and
+    the Watershed Advisors analysis the appendix ends with. Colorado files Perkins alone (Perkins-only plan; the 2024-2027 WIOA combined
+    plan on the DOL portal lists no Perkins), so the plan is cut from CCCS''s own PDF.'
+- id: co-perkins-plan-app-c
+  url: https://cteincolorado.org/wp-content/uploads/2024/03/2Draft-Plan-Edits-CA-6March.pdf
+  format: pdf
+  citation: Colorado Perkins V State Plan, 2024-28 (CCCS PDF 2Draft-Plan-Edits-CA-6March.pdf, saved 2024-03-06), Appendix C
+  title: Appendix C - Colorado Perkins Local Application
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), staff to the State Board for Community Colleges and Occupational Education
+    (SBCCOE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template for a district or institution to fill in (spec, Out: forms and blank templates are kept as
+    stubs; Corpus rules 6). Appendix C (pages 67 to 75 of the PDF) is the Perkins local application template: it lists the sections
+    of the new application, asks the questions recipients answer, prints the project budget table and ends with the general assurances
+    recipients check and sign. Its pages also carry the draft''s margin comments (for example ''Commented [CV(1]: Local application
+    is for 4 years (§134(a))''), 46 of them on pages 67 to 75, which are drafting notes and not the state''s plan text. The text layer
+    of those pages was read on 2026-12-03; no document is written from it.'
+  slice:
+    section_start: Appendix C - Colorado Perkins Local Application
+    section_end_before: 'Colorado Career & Technical
+
+      Education
+
+      Appendix D1 - Comprehensive Local Needs Assessment (CLNA)'
+  why_relevant: The local application template that Perkins V section 122(d)(4)(F) (plan item II.B.2.f) requires the plan to include
+    and that every eligible recipient must submit; Colorado includes it as Appendix C of the plan.
+- id: co-perkins-plan-app-d2
+  url: https://cteincolorado.org/wp-content/uploads/2024/03/2Draft-Plan-Edits-CA-6March.pdf
+  format: pdf
+  citation: Colorado Perkins V State Plan, 2024-28 (CCCS PDF 2Draft-Plan-Edits-CA-6March.pdf, saved 2024-03-06), Appendix D2
+  title: Appendix D2 - Comprehensive Local Needs Assessment (CLNA)
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), staff to the State Board for Community Colleges and Occupational Education
+    (SBCCOE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A set of blank worksheets and forms for local and regional partners to fill in (spec, Out: forms and blank templates
+    are kept as stubs; Corpus rules 6). Appendix D2 (pages 111 to 146 of the PDF) is the stakeholder worksheets, the stakeholder verification
+    forms, the seven element worksheets, the results document and its signature page, and the supplement worksheet; apart from a one-page
+    introduction listing them, every page is a form. The text layer of those pages was read on 2026-12-03; no document is written from
+    it.'
+  slice:
+    section_start: Appendix D2 - Comprehensive Local Needs Assessment (CLNA)
+    section_end_before: 'Colorado Career & Technical
+
+      Education
+
+      Appendix - D3 Comprehensive Local Needs Assessment (CLNA)'
+  why_relevant: The comprehensive local needs assessment worksheets (Perkins V section 134(c)) that recipients complete; the plan includes
+    the template as Appendix D2 (plan item II.B.2.g).
+- id: co-perkins-plan-portal
+  url: https://perkins.ed.gov/
+  format: html
+  citation: Colorado Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the Perkins Web
+    Portal
+  title: 'Colorado Perkins V State Plan: cover page, assurances and certifications, and budget as filed in the Perkins Web Portal'
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), staff to the State Board for Community Colleges and Occupational Education
+    (SBCCOE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan submission are filed in ED''s Perkins Web Portal, a log-in system (spec, Perkins plans
+    4; issue #11). CCCS''s posted PDF prints neither the portal''s cover page nor its assurances and certifications nor the budget form
+    (its section on the fiscal plan is narrative); the portal''s public address (perkins.ed.gov) was fetched through the Fetcher on 2026-12-03 and
+    answered HTTP 200 with a 12,584-byte page titled ''Log On'', a sign-in page with no plan content. A stub until the portal exports are obtained.'
+  why_relevant: The cover page, assurances and certifications and the budget as filed are required parts of the plan submission (federal
+    Plan Guide) that CCCS does not post.
+- id: co-8-ccr-1504-2
+  sha256: "c5832b3c3f4dbf7b42d81f967d8599db2aa897ef19f1999ed580e561be11b6ce"
+  url: https://cteincolorado.org/wp-content/uploads/2026/08/CTA-Rules-FINAL-08.01.26.pdf
+  format: pdf
+  citation: 8 CCR 1504-2
+  title: Rules for the Administration of the Career and Technical Act
+  doc_type: rule
+  jurisdiction: colorado
+  issuing_body: State Board for Community Colleges and Occupational Education, Department of Higher Education
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - educators
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  identity_text: RULES FOR THE ADMINISTRATION OF THE CAREER AND TECHNICAL ACT
+  why_relevant: 'The SBCCOE''s rules for reimbursing school districts, BOCES and charter schools under the Career and Technical Act:
+    approved programs, designated career and technical schools, instructor credentials, eligible costs, reporting, audits and appeals.
+    Section 1.0 incorporates the CTE Administrators'' Handbook by reference. Taken from the copy CCCS posts at cteincolorado.org (the
+    Secretary of State''s CCR host answered 500 on 2026-12-03); the file is the Code of Colorado Regulations PDF and prints its history
+    through ''Sections 1, 2.13, 6.2 eff. 08/01/2026''.'
+- id: co-cte-administrators-handbook
+  sha256: "59de5ed86cf4b5ca20eb619b5de3fa1b0d32e6f3db21bc89737dd08874ea91d3"
+  url: https://cteincolorado.org/wp-content/uploads/2026/07/Administrators-Handbook-2026_27.pdf
+  format: pdf
+  citation: CTE Administrators' Handbook, 2026-27 (CCCS PDF, created 2026-07-01)
+  title: CTE Administrators' Handbook, 2026-27
+  doc_type: procedure
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), Colorado CTE (cteincolorado.org)
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - educators
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-middle-grades
+  recheck: quarterly
+  identity_text: The CTE Administrators’ Handbook has been developed to be the main and trusted source of information
+  why_relevant: 'The handbook says that ''school districts and colleges are expected to adhere to the policies and procedures discussed
+    in this handbook for audit compliance purposes'', and 8 CCR 1504-2 section 1.0 incorporates it by reference: program approval, credentialing,
+    data reporting, CTA reimbursement and Perkins grant requirements. This is the newest edition CCCS posts; the rule names the 2025-26
+    edition (see the left-out notes).'
+- id: co-cte-secondary-pathways-2026-27
+  sha256: "af06db3a549c1bce37c3f1741e856994764e69048cbe43f4ccb5b713006ee531"
+  url: https://cteincolorado.org/wp-content/uploads/2026/09/2026-27-Secondary-Pathways-Updated-August-2026.pdf
+  format: pdf
+  citation: 2026/2027 Secondary Pathways for Colorado Career & Technical Education (revised July 2026)
+  title: 2026/2027 Secondary Pathways for Colorado Career & Technical Education
+  doc_type: procedure
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), Colorado CTE (cteincolorado.org)
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  identity_text: Secondary Pathways for Colorado
+  why_relevant: The list of state-approved secondary pathways, state course names and descriptions and the industry credentials available
+    in each, which the handbook makes the reference for program approval ('districts and schools are responsible for reviewing the pathways
+    document'; a state course sunset is announced in it).
+- id: co-dcts-approved-schools
+  sha256: "0b6d7d5792877610f45c330d337557f83247a303b5149fcbbd86479b9c5fd093"
+  url: https://cteincolorado.org/funding/cta/designated-career-and-technical-schools-dcts/
+  format: html
+  citation: Approved Designated Career and Technical Schools (DCTS), 8 CCR 1504-2 section 2.10
+  title: Designated Career and Technical Schools (DCTS)
+  doc_type: procedure
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), Colorado CTE (cteincolorado.org)
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The SBCCOE-approved designated career and technical schools with their expiration dates (fifteen schools, all June 30,
+    2030 on 2026-12-03), under the definition in 8 CCR 1504-2 section 2.10 that the page quotes.
+- id: co-cccs-bp-2-40
+  sha256: "2337d05a7daefdfc70b965a48e6b6759fae4ffa839acfb13a79a9e3bf4171715"
+  url: https://cccs.edu/about/governance/policies-procedures/bp-2-40-colorado-community-college-system-role-and-mission/
+  format: html
+  citation: BP 2-40
+  title: Colorado Community College System Role and Mission
+  doc_type: policy
+  jurisdiction: colorado
+  issuing_body: State Board for Community Colleges and Occupational Education
+  tags:
+  - governance
+  - program-approval
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  why_relevant: 'The Board''s statement of the system''s mission and objectives: programs ''to fill the occupational needs of youth
+    and adults in career and technical fields'' and the technical, career and workforce development Bachelor of Applied Science degrees.
+    The system''s role in CTE; its applied-baccalaureate provisions belong to the sibling corpus on program approval, and the policy
+    is held whole.'
+- id: co-cccs-bp-9-30
+  sha256: "887d0b441d8aaa65eee1f72e12d3252e68c24b712bf8239c50e3dd72d90c9fa7"
+  url: https://cccs.edu/about/governance/policies-procedures/bp-9-30-approval-of-academic-programs/
+  format: html
+  citation: BP 9-30
+  title: Approval of Academic Programs
+  doc_type: policy
+  jurisdiction: colorado
+  issuing_body: State Board for Community Colleges and Occupational Education
+  tags:
+  - program-approval
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The Board's requirement that 'all secondary career and technical education programs must have the approval of the Board,
+    in order to receive federal and state career and technical education funding', and that all postsecondary certificate and degree
+    programs in the system be Board approved. Held whole, as its CTE sentence is a quarter of its text.
+- id: co-cccs-sp-9-30c
+  sha256: "8adecfada52ae0bc0b3125bd878fe7e51d4535e7fc7d7ded7d89e91a8a830c79"
+  url: https://cccs.edu/about/governance/policies-procedures/sp-9-30c-certificates/
+  format: html
+  citation: SP 9-30c
+  title: Certificates
+  doc_type: procedure
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System
+  tags:
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The system procedure that sets the CTE certificate program approval process and the minimum size and scope of a certificate
+    program (two CTE courses, or one five-credit CTE course). Its last paragraph on non-CTE certificates is part of the same page and
+    is held with it.
+- id: co-cccs-bp-9-72
+  sha256: "78bd45d8dc8f3b008e6e250dbd76f7fbc34c04c62f379a196e2daac92ea9a180"
+  url: https://cccs.edu/about/governance/policies-procedures/bp-9-72-transfer-of-credits-from-area-technical-colleges/
+  format: html
+  citation: BP 9-72
+  title: Transfer of Credits from Area Technical Colleges
+  doc_type: policy
+  jurisdiction: colorado
+  issuing_body: State Board for Community Colleges and Occupational Education
+  tags:
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The Board's policy that system institutions accept all postsecondary career and technical credit from the three Area
+    Technical Colleges (implementing C.R.S. 23-60-802); it does not apply to secondary credits.
+- id: co-cccs-sp-9-72
+  sha256: "29ed5631e8fc68480e2048214f2c65cecad7c54825dca43a0fbdc0b2a20e4f64"
+  url: https://cccs.edu/about/governance/policies-procedures/sp-9-72-transfer-of-credits-from-area-technical-colleges/
+  format: html
+  citation: SP 9-72
+  title: Transfer of Credits from Area Technical Colleges
+  doc_type: procedure
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System
+  tags:
+  - credit-transfer
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The procedure under BP 9-72: transfer of CTE credits with a grade of C or better from the Area Technical Colleges,
+    the 45-credit statewide articulation agreement and the A.A.S. degrees that combine their CTE coursework with system general education.'
+- id: co-cccs-bp-9-73
+  sha256: "9731a32ad95e58d0fa74454e537a52035414d680215f94a7adadfbc3e67c9461"
+  url: https://cccs.edu/about/governance/policies-procedures/bp-9-73-monitoring-of-federal-and-state-cte-programs/
+  format: html
+  citation: BP 9-73
+  title: Monitoring of Federal and State CTE Programs
+  doc_type: policy
+  jurisdiction: colorado
+  issuing_body: State Board for Community Colleges and Occupational Education
+  tags:
+  - accountability
+  - funding
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The Board's policy that CCCS monitor 5% of the eligible subrecipients each year for compliance with Perkins, the Career
+    and Technical Act, CTE programs and civil rights requirements.
+- id: co-cccs-sp-9-73a
+  sha256: "deafbb5b2e004457159951b9c8e702fa1ad3969f2cc556d1f2a67ff14877351f"
+  url: https://cccs.edu/about/governance/policies-procedures/sp-9-73a-monitoring-of-federal-and-state-cte-programs/
+  format: html
+  citation: SP 9-73a
+  title: Monitoring of Federal and State CTE Programs
+  doc_type: procedure
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The procedure under BP 9-73: how institutions are selected for Perkins and Career and Technical Act monitoring, the
+    audit types and the review of single audits.'
+- id: co-crs-23-8
+  url: https://advance.lexis.com/documentpage/?pdmfid=1000516&crid=75f8aeac-0e10-4a63-b935-0ec148efdb8b&pdistocdocslideraccess=true&config=014FJAAyNGJkY2Y4Zi1mNjgyLTRkN2YtYmE4OS03NTYzNzYzOTg0OGEKAFBvZENhdGFsb2d592qv2Kywlf8caKqYROP5&pddocfullpath=%2fshared%2fdocument%2fstatutes-legislation%2furn%3acontentItem%3a6C45-6VD3-RRW2-536T-00008-00&pdcomponentid=234177&pdtocnodeidentifier=AAXAACAABAATAABAAD&ecomp=t2vckkk&prid=6b377135-b0eb-4f85-a5d8-d22b8282bcaa
+  format: html
+  citation: C.R.S. 23-8-101 et seq.
+  title: Career and Technical Act
+  doc_type: statute
+  jurisdiction: colorado
+  issuing_body: Colorado General Assembly (C.R.S. published by the Office of Legislative Legal Services; text served by LexisNexis)
+  tags:
+  - funding
+  - program-approval
+  - governance
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The Colorado General Assembly's page for the Colorado Revised Statutes (leg.colorado.gov/laws/colorado-revised-statutes)
+    links only to LexisNexis, and the Office of Legislative Legal Services pages link nothing else. The LexisNexis address, fetched
+    through the Fetcher on 2026-12-03, answered HTTP 200 with a 3,714-byte page of JavaScript (a browser fingerprint script that redirects
+    to an application page); the same was returned for the document address that the CTE site's Career and Technical Act page links
+    (4,606 bytes), a page that the CTE site itself labels 'Requires CAPTCHA verification to view'. Neither has statute text, and no
+    browser, other client or unofficial copy was used (spec, Corpus rules 2 and 6).
+  why_relevant: 'The Career and Technical Act (formerly the Colorado Vocational Act of 1970; C.R.S. title 23, article 8): state assistance
+    to school districts operating CTE programs approved by the SBCCOE, which 8 CCR 1504-2 administers.'
+- id: co-dcts-application
+  url: https://cteincolorado.org/wp-content/uploads/2025/12/DCTS_application_for_eligibility-2019.pdf
+  format: pdf
+  citation: CCCS, Application for Eligibility as a Designated Career and Technical School (DCTS)
+  title: Application for Eligibility as a Designated Career and Technical School (DCTS)
+  doc_type: procedure
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), Colorado CTE (cteincolorado.org)
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template for an applicant to fill in (spec, Out: forms and blank templates are kept as stubs; Corpus
+    rules 6). The page''s link (cteincolorado.org/designated-career-and-technical-schools-dcts/dcts_application_for_eligibility-2019/)
+    was fetched through the Fetcher on 2026-12-03 and redirected to this 2-page PDF, whose first page was read: ''Application for Eligibility
+    As a Designated Career and Technical School (DCTS)'', blanks for the district and school, and the required criteria that refer to
+    section 4.0 of 8 CCR 1504-2. No document is written from it.'
+  why_relevant: The form a school submits by April 1 of its expiration year to be designated; the designation list is held as co-dcts-approved-schools.
+- id: co-postsecondary-credential-application-initial
+  url: https://cteincolorado.org/wp-content/uploads/2026/10/InitialCredentialApplication-12-20-13-1.docx
+  format: docx
+  citation: CCCS, Initial Credential Application (postsecondary CTE credential)
+  title: Initial Credential Application
+  doc_type: procedure
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), Colorado CTE (cteincolorado.org)
+  tags:
+  - educators
+  - credentials
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template for an applicant to fill in (spec, Out: forms and blank templates are kept as stubs; Corpus
+    rules 6). Linked from the CTE site''s Credentialing Officers page as one of ''the forms required to be submitted when you are applying
+    for a postsecondary credential''. The link was not fetched, because a form is a stub by type; the criteria it applies are in the
+    handbook (co-cte-administrators-handbook, section 4.1).'
+  why_relevant: The application a postsecondary CTE instructor files with the college's credentialing officer.
+- id: co-postsecondary-credential-application-renewal
+  url: https://cteincolorado.org/wp-content/uploads/2026/10/RenewalCredentialApplication-12-20-13.docx
+  format: docx
+  citation: CCCS, Renewal Credential Application (postsecondary CTE credential)
+  title: Renewal Credential Application
+  doc_type: procedure
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), Colorado CTE (cteincolorado.org)
+  tags:
+  - educators
+  - credentials
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template for an applicant to fill in (spec, Out: forms and blank templates are kept as stubs; Corpus
+    rules 6). Linked from the CTE site''s Credentialing Officers page beside the initial application. The link was not fetched, because
+    a form is a stub by type.'
+  why_relevant: The application a postsecondary CTE instructor files to renew a credential.
+- id: watch-co-cte-vision
+  url: https://cteincolorado.org/cte-vision/
+  format: html
+  citation: Colorado CTE, CTE Vision page (state plan link)
+  title: CTE VISION
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), Colorado CTE (cteincolorado.org)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The plan page of record: links the 2024-28 Colorado State Perkins Plan PDF, its executive summary and the CTE strategic
+    plan documents. A new plan or revision shows up here first.'
+- id: watch-co-perkins
+  url: https://cteincolorado.org/funding/perkins/
+  format: html
+  citation: Colorado CTE, Perkins page
+  title: Perkins
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), Colorado CTE (cteincolorado.org)
+  tags:
+  - funding
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The Perkins grant page and menu (performance, innovation grants, local application, needs assessment, federal grant
+    guidance, training).
+- id: watch-co-dol-wioa-plan
+  url: https://wioaplans.dol.gov/node/451916
+  format: html
+  citation: DOL WIOA State Plan Portal, Colorado PYs 2024-2027 (combined plan)
+  title: Colorado PYs 2024-2027
+  doc_type: perkins_plan
+  jurisdiction: colorado
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: Colorado's WIOA combined plan lists TANF, TAA, JVSG and SCSEP as partner programs and no Perkins on 2026-12-03. If a
+    later Colorado plan on the portal adds Perkins, its Perkins sections become the source of record (spec, Perkins plans 4).
+- id: watch-co-cta
+  url: https://cteincolorado.org/funding/cta/
+  format: html
+  citation: Colorado CTE, Career and Technical Act (CTA) page
+  title: Career and Technical Act (CTA)
+  doc_type: rule
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), Colorado CTE (cteincolorado.org)
+  tags:
+  - funding
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The Career and Technical Act page: links the statute (LexisNexis) and the SBCCOE rules PDF (8 CCR 1504-2); its menu
+    holds CTA distribution, CTA training and the DCTS list.'
+- id: watch-co-handbook
+  url: https://cteincolorado.org/about-us/administrators-handbook/
+  format: html
+  citation: Colorado CTE, Administrator's Handbook page
+  title: Administrator's Handbook
+  doc_type: procedure
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), Colorado CTE (cteincolorado.org)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: Lists the current handbook edition and the previous ones; a new edition shows up here.
+- id: watch-co-high-school-pathways
+  url: https://cteincolorado.org/program-approval/high-school-pathways/
+  format: html
+  citation: Colorado CTE, High School Pathways & Program Approval page
+  title: High School Pathways & Program Approval
+  doc_type: procedure
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), Colorado CTE (cteincolorado.org)
+  tags:
+  - program-approval
+  recheck: quarterly
+  watch_only: true
+  why_relevant: Links the current Secondary Pathways PDF and the cluster grid, and describes the steps for entering a program approval.
+- id: watch-co-postsecondary-approval
+  url: https://cteincolorado.org/program-approval/postsecondary/
+  format: html
+  citation: Colorado CTE, Postsecondary Program Approval page
+  title: Postsecondary Program Approval
+  doc_type: procedure
+  jurisdiction: colorado
+  issuing_body: Colorado Community College System (CCCS), Colorado CTE (cteincolorado.org)
+  tags:
+  - program-approval
+  recheck: quarterly
+  watch_only: true
+  why_relevant: Describes the postsecondary program approval steps in the CTE Gateway and links the Dean and Faculty Vault for the system's
+    curriculum management.
+- id: watch-co-cccs-policies
+  url: https://cccs.edu/about/governance/policies-procedures/
+  format: html
+  citation: CCCS, Board Policies and System Procedures index
+  title: Board Policies & System Procedures
+  doc_type: policy
+  jurisdiction: colorado
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The index of the SBCCOE''s policies (BP) and the system procedures (SP) by series: a new or renamed CTE policy shows
+    up here.'
+- id: watch-co-governor-orders
+  url: https://www.colorado.gov/governor/executive-orders
+  format: html
+  citation: Office of the Governor, Executive Orders index
+  title: Executive Orders
+  doc_type: executive_order
+  jurisdiction: colorado
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The Governor's executive orders by year (2019 to 2026 on 2026-12-03); an order on CTE would appear here.
+- id: watch-co-crs
+  url: https://leg.colorado.gov/laws/colorado-revised-statutes
+  format: html
+  citation: Colorado General Assembly, Colorado Revised Statutes page
+  title: Colorado Revised Statutes
+  doc_type: statute
+  jurisdiction: colorado
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The General Assembly's page for the C.R.S., which links only to LexisNexis on 2026-12-03.
+- id: co-eo-d-2026-022
+  url: https://drive.google.com/file/d/1mph8DwEG_CThtnTmzHp4nNP7lDwisP7v/view?usp=sharing
+  format: pdf
+  citation: D 2026 022
+  title: Establishing a High-Quality Cybersecurity Pathway from Colorado's High Schools into College, Careers, and Service
+  doc_type: executive_order
+  jurisdiction: colorado
+  issuing_body: Governor of Colorado
+  tags:
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The Governor''s executive-order index for 2026 lists this order, dated 10/20/2026, and links this Google Drive address.
+    The address was fetched through the Fetcher on 2026-12-03 and answered HTTP 200 with a Google Drive viewer page titled ''D 2026 022
+    Establishing a High-Quality Cybersecurity Pathway.pdf - Google Drive'', whose text is only ''Loading... Sign in''; the order''s
+    text was not served, so it was not read and no document is written. No other client or copy was used. Whether the order is CTE
+    (it names a pathway from high schools into college and careers) is not decided; the owner may read it and decide.'
+  why_relevant: A 2026 executive order on a high-school-to-college-and-career pathway; kept as a stub because its text could not be read.
+left_out:
+- text: "C.R.S. 23-60-301 and 23-60-303 (the SBCCOE's approval of CTE programs and acceptance of congressional acts, as the state plan's introduction and BP 9-73 cite them), 23-60-304 (postsecondary CTE instructor credentials, as the CTE site's credentialing page and the handbook cite it) and 23-60-802 (transfer of Area Technical College credits, as BP 9-72 and SP 9-72 cite it): cited by the instruments held, but no official text host serves them (the General Assembly links only to LexisNexis, whose pages return a script shell with no text on 2026-12-03). BP 9-73 prints one caption, 'C.R.S. § 23-60-303, Acceptance of Congressional Acts'; no fetched page printed a caption for the other three, and no fetched page links an address for any of the four sections (the Career and Technical Act, C.R.S. 23-8-101 et seq., is a stub because the CTE site's page for it links an address and 8 CCR 1504-2 prints its name). A stub carries the instrument's own link, and the only address for 23-60-303 would be the General Assembly's statutes page, which is already a watched page (watch-co-crs) and cannot be a second entry, so 23-60-303 is not a stub. Whether to stub the four sections under that page's address is for the owner."
+- text: 'Colorado''s WIOA combined plan on the DOL portal (wioaplans.dol.gov/node/451916): it lists TANF, TAA, JVSG and SCSEP as partner
+    programs and ''Perkins'' does not appear in it (read 2026-12-03), so it has no Perkins sections to cut; it is watched (watch-co-dol-wioa-plan)
+    in case a later plan adds them.'
+- text: 'The CTE site''s other plan documents (the plan''s executive summary and the CTE strategic plan documents): the plan and its
+    appendices are held; the strategic documents are reports and not an instrument that binds anyone (inclusion test, domain.yml).'
+- text: 'Colorado Department of Education CTE pages (cde.state.co.us/cdeprof/cte_generalinfo): the Fetcher received HTTP 403 and a Cloudflare
+    managed challenge on 2026-12-03, through its curl fallback as well; nothing was fetched and nothing was tried beyond that. CDE''s
+    CTE material that binds districts is the CCCS handbook and the SBCCOE rules held here; a page of CDE''s own cannot be listed until
+    the host answers.'
+- text: 'Colorado Secretary of State''s Code of Colorado Regulations host (coloradosos.gov/CCR): its index pages answered HTTP 500 to
+    one request each on 2026-12-03, not retried. 8 CCR 1504-2 is held from the CCCS-posted copy of the CCR PDF; the SBCCOE''s other
+    rules in 8 CCR 1504 were not read from any host, so whether they hold CTE material is not decided; this is an open question for
+    the owner.'
+- text: 'The Career and Technical Education Administrators'' Handbook, 2025-26 edition and earlier editions (cteincolorado.org lists
+    them on the handbook page): 8 CCR 1504-2 section 1.0 names the 2025-26 edition for incorporation, but the 2026-27 edition is the
+    newest CCCS posts and the spec holds the newest edition; the earlier editions are history, not seeded. The owner may want the 2025-26
+    edition added because the rule incorporates it by name.'
+- text: 'The cluster grid and the 2024-2025 and earlier Secondary Pathways PDFs on the program approval page: the pathways document
+    held (2026/2027) is the one in force; the grid is a chart of the same clusters, and the earlier editions are superseded.'
+- text: 'The CTE Gateway, Dean and Faculty Vault and other login-protected CCCS systems that the program approval pages link: log-in
+    systems, not documents.'
+- text: 'The CTA distribution, CTA training, Perkins performance, innovation grants, local application, needs assessment and federal
+    grant guidance pages of the CTE site: notices, training announcements and application instructions that restate the plan and the
+    handbook; no instrument beyond those held.'
+- text: 'CCCS system policies and procedures on postsecondary matters that are not CTE-specific: they fail the inclusion test; the CTE-specific
+    ones are held (BP 2-40, BP 9-30, SP 9-30c, BP 9-72, SP 9-72, BP 9-73, SP 9-73a).'
+- text: 'The other CCCS board policies and procedures in the 9-series and 2-series that mention CTE only in passing (35 CCCS policy
+    pages were fetched on 2026-12-03 and read for the inclusion test; the ones not seeded are general academic or administrative policy
+    whose CTE mention is incidental): not held; the policies index is watched (watch-co-cccs-policies).'
+- text: 'Executive orders of the Governor of Colorado (the colorado.gov/governor/executive-orders index lists 2019 to 2026; the eight yearly index pages were fetched on 2026-12-03 and read for titles that name career and technical education, CTE, the workforce or apprenticeship; every order links a Google Drive viewer, which serves a page shell and no order text, so no order was read). Held as a stub: D 2026 022 (a cybersecurity pathway from high schools into college and careers), whose scope could be CTE. Not seeded, judged on their titles alone: D 2022 027 and D 2023 016 (apprenticeships and work-based learning for the state workforce, and promoting work-based learning to employers; D 2023 016 supersedes D 2022 027): apprenticeship law and registration are in no corpus (domain.yml, out_of_scope), their obligated party is state agencies as employers, and none of their text was read, so an owner who reads them may add either; D 2022 015 (skills-based hiring for the state workforce), D 2022 034 (licensing opportunities) and the 2020 and 2021 workforce orders (COVID-19 suspensions of statutes for the health and home-health workforce) are not CTE. The governor.colorado.gov host timed out on 2026-12-03 and the www.colorado.gov host of the same office answered; that URL was not linked from a fetched page, and the owner should confirm that route. The index is watched (watch-co-governor-orders).'
+- text: 'The Colorado Community College System''s institution-level CTE web pages, college catalogs and course lists: each college''s
+    own, below the system level; not a state or system instrument.'
+- text: 'The Colorado Department of Education''s school-level CTE guidance (Individual Career and Academic Plans, Career Development
+    Incentive Program, Concurrent Enrollment, Postsecondary and Workforce Readiness): programs run by CDE, whose host is blocked; their
+    inclusion is for the owner once the host answers.'
