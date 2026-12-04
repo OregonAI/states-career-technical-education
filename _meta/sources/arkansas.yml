@@ -1,0 +1,1014 @@
+# Arkansas seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-03; no drift run was made.
+# Arkansas's plan on the DOL WIOA portal is the combined plan 'Arkansas PYs 2026-2027 (Mod)', which lists Perkins and holds the four Perkins
+# blocks II.A to II.D (the 2024-2027 plan lists no Perkins); the Perkins-only plan file the state entered into on July 1, 2025 is posted on the
+# DCTE site, whose host (dcte.ade.arkansas.gov, like dese.ade.arkansas.gov and ade.arkansas.gov) the Fetcher refuses: 'TLS chain incomplete
+# (server omits its intermediate)'. Those are stubs; nothing was done to get past the refusal.
+# The Code of Arkansas Rules (codeofarrules.arkansas.gov) is the Secretary of State's official codification. Its pages are one section each and
+# its menu is loaded as data; a part is one document, whose snapshot bundles the part page, the data listing its subparts and sections and every
+# section page (src/states/arkansas.py `snapshot`). The Arkansas Code is on LexisNexis's script-loaded site, which serves no text: statutes are stubs.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms, except the two Workforce Pell
+# documents (the plan and the alternative LMI procedure), which are in under the spec Boundaries row 'Workforce Pell program approval | Here'.
+sources:
+- id: ar-perkins-plan-a
+  sha256: ec1db25656e0bb5eae34efd28fa8c1abc248dfce40ac7c2063931a871832b86e
+  url: https://wioaplans.dol.gov/node/688076
+  format: html
+  citation: Arkansas PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, a. Plan Development
+    and Consultation
+  title: a. Plan Development and Consultation
+  identity_text: 'Plan: Arkansas PYs 2026-2027 (Mod)'
+  doc_type: perkins_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Department of Education (ADE), Division of Career and Technical Education; filed in the WIOA Combined
+    State Plan 'Arkansas PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - accountability
+  - special-populations
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'Block II.A of the Plan Guide: how the Arkansas Department of Education consulted stakeholders and took public
+    comment on the Perkins V plan folded into the 2026-2027 WIOA combined plan modification.'
+- id: ar-perkins-plan-b
+  sha256: b6fcad2b6c4ea449a7b6a8afc7ed85ed5f0dece11cb403903469e596d56fad97
+  url: https://wioaplans.dol.gov/node/688361
+  format: html
+  citation: Arkansas PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, b. Program
+    Administration and Implementation
+  title: b. Program Administration and Implementation
+  identity_text: 'Plan: Arkansas PYs 2026-2027 (Mod)'
+  doc_type: perkins_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Department of Education (ADE), Division of Career and Technical Education; filed in the WIOA Combined
+    State Plan 'Arkansas PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'Block II.B: how the state administers and implements CTE: programs of study, program approval and quality, work-based
+    learning, credentials, special populations, teacher recruitment and the state leadership uses of funds.'
+- id: ar-perkins-plan-c
+  sha256: 45773ba19f91544587605cf1bd83e921eded91926a8f4a8a2c710130590fadd8
+  url: https://wioaplans.dol.gov/node/688646
+  format: html
+  citation: Arkansas PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, c. Fiscal
+    Responsibility
+  title: c. Fiscal Responsibility
+  identity_text: 'Plan: Arkansas PYs 2026-2027 (Mod)'
+  doc_type: perkins_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Department of Education (ADE), Division of Career and Technical Education; filed in the WIOA Combined
+    State Plan 'Arkansas PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - accountability
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'Block II.C: how the state distributes Perkins funds, the reserve, the local formula and the fiscal effort and
+    supplement-not-supplant requirements.'
+- id: ar-perkins-plan-d
+  sha256: ddfec51799f8c482938b08b603bb45c2183a35e3fdcf6114666555084c901ada
+  url: https://wioaplans.dol.gov/node/688931
+  format: html
+  citation: Arkansas PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, d. Accountability
+    for Results
+  title: d. Accountability for Results
+  identity_text: 'Plan: Arkansas PYs 2026-2027 (Mod)'
+  doc_type: perkins_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Department of Education (ADE), Division of Career and Technical Education; filed in the WIOA Combined
+    State Plan 'Arkansas PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - special-populations
+  - credentials
+  - work-based-learning
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'Block II.D: the state determined performance levels and how the state holds eligible recipients accountable for
+    the Perkins V core indicators.'
+- id: ar-perkins-plan-portal
+  url: https://perkins.ed.gov/
+  format: html
+  citation: Arkansas Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the Perkins
+    Web Portal
+  title: 'Arkansas Perkins V State Plan: cover page, assurances and certifications, and budget as filed in the Perkins Web Portal'
+  doc_type: perkins_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Department of Education; filed with the U.S. Department of Education, Office of Career, Technical, and
+    Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan are filed in ED''s Perkins Web Portal and are not on the DOL WIOA portal. The portal''s
+    page (https://perkins.ed.gov/), fetched through the Fetcher on 2026-12-03, is a log-on page with no plan content; the 2026-2027
+    modification on the DOL portal prints the plan only in its Perkins blocks II.A to II.D. A stub until the portal exports are
+    obtained (spec, Perkins plans 4; #11).'
+  why_relevant: Cover page, assurances and certifications and the budget are required parts of the plan submission (federal Plan
+    Guide) that Arkansas does not publish on the DOL portal.
+- id: ar-perkins-plan-dcte
+  url: https://dcte.ade.arkansas.gov/Page/PerkinsAndAccountability
+  format: html
+  citation: Arkansas Perkins V State Plan (the plan the state entered into on July 1, 2025) and the State Determined Performance
+    Levels, Division of Career and Technical Education Perkins and Accountability page
+  title: Perkins and Accountability (Division of Career and Technical Education)
+  doc_type: perkins_plan
+  jurisdiction: arkansas
+  issuing_body: Arkansas Department of Education, Division of Career and Technical Education (DCTE)
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The host dcte.ade.arkansas.gov refused an honest fetch on 2026-12-03: the toolkit Fetcher stopped with ''TLS chain
+    incomplete (server omits its intermediate)'' and offered only a reviewed chain supplement at _meta/tls-chain/dcte.ade.arkansas.gov.pem
+    (ADR-0012), which this repo does not hold and this build did not add or work around. ADE memo CTE-24-006 names this page as holding the
+    proposed State Determined Performance Levels (SDPLs); that the plan itself is posted on the division''s website is stated by 6 CAR pt.
+    300 (''posted on the division''s website''). A stub until the owner reviews a chain supplement for
+    the host.'
+  why_relevant: The Perkins-only plan file (the plan Arkansas entered into on July 1, 2025) and the state determined performance
+    levels are posted on this DCTE page; the DOL portal modification holds the plan's Perkins blocks II.A to II.D only.
+- id: ar-perkins-plan-index
+  url: https://wioaplans.dol.gov/node/585191
+  format: html
+  citation: Arkansas PYs 2026-2027 (Mod), WIOA State Plan Portal plan page
+  title: 'Arkansas PYs 2026-2027 (Mod): plan page on the WIOA State Plan Portal'
+  doc_type: perkins_plan
+  jurisdiction: arkansas
+  issuing_body: U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - combined-plan
+  recheck: monthly
+  watch_only: true
+  why_relevant: The plan page that lists the Perkins blocks (nodes 688076, 688361, 688646, 688931). A change here (a new Mod, a
+    new edition, a new block) raises a review of the seed list.
+- id: ar-car-6-pt-300
+  sha256: 3c70d6c8196fe97dd3b073a5876b9a712193611f1fcd79c69ceed6dd848ce955
+  url: https://codeofarrules.arkansas.gov/Rules/Rule?levelType=part&titleID=6&chapterID=153&subChapterID=196&partID=734&subPartID=&sectionID=
+  format: html
+  citation: 6 CAR pt. 300
+  title: Part 300. Career and Technical Education Rules
+  doc_type: rule
+  jurisdiction: arkansas
+  issuing_body: Arkansas Department of Education, Division of Career and Technical Education (Code of Arkansas Rules, Title 6,
+    Chapter II, Subchapter A)
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - educators
+  - work-based-learning
+  - credentials
+  - funding
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-middle-grades
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The rules of the Division of Career and Technical Education: definitions (concentrator, completer, CTE participant,
+    special populations), CTE programs of study and modified programs, equipment, facilities and safety, secondary technical career
+    centers, CTE teacher licensure and training, work-based learning and program approval to meet federal requirements (annual
+    tiered support, on-site visits, methods of administration). The whole part is CTE (Chapter II, Subchapter A), taken whole.'
+- id: ar-car-6-pt-501
+  sha256: b4d75b983bc58179984503388674aa001ecbe929cbe47b953c7e62555654934a
+  url: https://codeofarrules.arkansas.gov/Rules/Rule?levelType=part&titleID=6&chapterID=104&subChapterID=136&partID=1114&subPartID=&sectionID=
+  format: html
+  citation: 6 CAR pt. 501
+  title: Part 501. Rules for Secondary Technical Centers
+  doc_type: rule
+  jurisdiction: arkansas
+  issuing_body: Arkansas Department of Commerce, Office of Skills Development (Code of Arkansas Rules, Title 6, Chapter XIV, Subchapter
+    A)
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - educators
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  why_relevant: Approval, funding, reporting and operation of secondary technical centers, where high school CTE students take
+    occupation-specific technical programs, with their concurrent credit and instructor qualifications. The whole part is about
+    those centers, taken whole.
+- id: ar-car-6-pt-106
+  sha256: 43b41e105a7eba6f6c449b23c91daadb6f680ea6e46139e85c110f9b6dd52f74
+  url: https://codeofarrules.arkansas.gov/Rules/Rule?levelType=part&titleID=6&chapterID=47&subChapterID=67&partID=1305&subPartID=&sectionID=
+  format: html
+  citation: 6 CAR pt. 106
+  title: Part 106. Rule Governing Career-Ready Pathways to Diploma
+  doc_type: rule
+  jurisdiction: arkansas
+  issuing_body: Arkansas Department of Education, Division of Elementary and Secondary Education (Code of Arkansas Rules, Title
+    6, Chapter I, Subchapter D)
+  tags:
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - career-advising
+  - accountability
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The career-ready pathway to a high school diploma: a sequence of career and technical education courses in a program
+    of study, career awareness and exploration in grades six through eight, work-based learning workers'' compensation reimbursement
+    and the collection of student outcomes. The whole part is CTE pathway law, taken whole.'
+- id: ar-car-6-pt-368
+  sha256: "90f0130f7db1fd0f62f87486ce7830b11caa0491676ebdf294cd575c98754ba1"
+  url: https://codeofarrules.arkansas.gov/Rules/Rule?levelType=part&titleID=6&chapterID=56&subChapterID=75&partID=298&subPartID=&sectionID=
+  format: html
+  citation: 6 CAR pt. 368
+  title: Part 368. Criteria for Establishment of Technical Institutes
+  doc_type: rule
+  jurisdiction: arkansas
+  issuing_body: Arkansas Department of Education, Division of Higher Education (Code of Arkansas Rules, Title 6, Chapter IV, Subchapter
+    A)
+  tags:
+  - program-approval
+  - educators
+  - programs-of-study
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: Defines technical education and the criteria (programs, faculty, facilities, advisory committees) for a postsecondary
+    technical institute, with the AAS occupational curriculum guide and the minimum standards for technical instructional personnel.
+- id: watch-ar-car-6-ch-153-sub-196
+  url: https://codeofarrules.arkansas.gov/Home/GetRulesTreeViewData?levelType=PART&titleID=6&chapterID=153&subchapterID=196&partID=&subpartID=
+  format: json
+  citation: 6 CAR Chapter II, Subchapter A (parts 300 to 302), list of parts as the Code of Arkansas Rules serves it
+  title: 'Code of Arkansas Rules, Title 6, Chapter II, Subchapter A (parts 300 to 302): list of parts'
+  doc_type: rule
+  jurisdiction: arkansas
+  issuing_body: Arkansas Secretary of State, Code of Arkansas Rules
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The list of parts in this subchapter of Title 6 (Education). The site's pages are script-loaded shells; this is
+    the data its own menu loads. A part added, renamed or repealed here raises a review of the seed list.
+- id: watch-ar-car-6-ch-104-sub-136
+  url: https://codeofarrules.arkansas.gov/Home/GetRulesTreeViewData?levelType=PART&titleID=6&chapterID=104&subchapterID=136&partID=&subpartID=
+  format: json
+  citation: 6 CAR Chapter XIV, Subchapter A (parts 500 and 501), list of parts as the Code of Arkansas Rules serves it
+  title: 'Code of Arkansas Rules, Title 6, Chapter XIV, Subchapter A (parts 500 and 501): list of parts'
+  doc_type: rule
+  jurisdiction: arkansas
+  issuing_body: Arkansas Secretary of State, Code of Arkansas Rules
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The list of parts in this subchapter of Title 6 (Education). The site's pages are script-loaded shells; this is
+    the data its own menu loads. A part added, renamed or repealed here raises a review of the seed list.
+- id: watch-ar-car-6-ch-56-sub-75
+  url: https://codeofarrules.arkansas.gov/Home/GetRulesTreeViewData?levelType=PART&titleID=6&chapterID=56&subchapterID=75&partID=&subpartID=
+  format: json
+  citation: 6 CAR Chapter IV, Subchapter A (parts 360 to 375), list of parts as the Code of Arkansas Rules serves it
+  title: 'Code of Arkansas Rules, Title 6, Chapter IV, Subchapter A (parts 360 to 375): list of parts'
+  doc_type: rule
+  jurisdiction: arkansas
+  issuing_body: Arkansas Secretary of State, Code of Arkansas Rules
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The list of parts in this subchapter of Title 6 (Education). The site's pages are script-loaded shells; this is
+    the data its own menu loads. A part added, renamed or repealed here raises a review of the seed list.
+- id: watch-ar-car-6-ch-47-sub-67
+  url: https://codeofarrules.arkansas.gov/Home/GetRulesTreeViewData?levelType=PART&titleID=6&chapterID=47&subchapterID=67&partID=&subpartID=
+  format: json
+  citation: 6 CAR Chapter I, Subchapter D (parts 90 to 108), list of parts as the Code of Arkansas Rules serves it
+  title: 'Code of Arkansas Rules, Title 6, Chapter I, Subchapter D (parts 90 to 108): list of parts'
+  doc_type: rule
+  jurisdiction: arkansas
+  issuing_body: Arkansas Secretary of State, Code of Arkansas Rules
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The list of parts in this subchapter of Title 6 (Education). The site's pages are script-loaded shells; this is
+    the data its own menu loads. A part added, renamed or repealed here raises a review of the seed list.
+- id: ar-eo-23-16
+  url: https://governor.arkansas.gov/wp-content/uploads/EO-23-16-Chief-Workforce-Cabinet28.pdf
+  format: pdf
+  citation: Executive Order 23-16
+  title: Executive Order to Create the Governor's Workforce Cabinet and the Chief Workforce Officer
+  doc_type: executive_order
+  jurisdiction: arkansas
+  issuing_body: Governor of Arkansas
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  stub: true
+  stub_reason: The signed order (3 pages, fetched through the Fetcher on 2026-12-03) is a scan with no text layer, and the repo
+    has no OCR (a scanned PDF is a stub). The Governor's page https://governor.arkansas.gov/executive_orders/executive-order-to-create-the-governors-workforce-cabinet-and-the-chief-workforce-officer/
+    prints the order's body as a web page, but not the order's number ('EO 23-16' printed at the head of the scan, read from the
+    page image), its greeting, or its paragraph numbers (the lists lose them), so it is not the instrument's own text. The owner
+    may decide to seed the web page instead.
+  why_relevant: Creates the Governor's Workforce Cabinet and Chief Workforce Officer to coordinate career and technical education
+    and workforce development across the six state agencies that provide or coordinate it ('in full force and effect until amended
+    or rescinded'; no amendment or rescission was found in the Governor's executive-order list, pages 1 to 10, read 2026-12-03).
+- id: ar-dcte-policies-procedures
+  url: https://dcte.ade.arkansas.gov/
+  format: html
+  citation: 'Division of Career and Technical Education policies and procedures (6 CAR pt. 300 codification notes: ''Policies and
+    Procedures will be approved by the State Board of Education'')'
+  title: 'Division of Career and Technical Education website: policies and procedures'
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Department of Education, Division of Career and Technical Education (DCTE); approved by the State Board
+    of Education
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The host dcte.ade.arkansas.gov refused an honest fetch on 2026-12-03: ''TLS chain incomplete (server omits its
+    intermediate)'', with only a reviewed chain supplement (_meta/tls-chain/dcte.ade.arkansas.gov.pem, ADR-0012) offered, which
+    this repo does not hold. The site is the companion to the Part 300 rules (its codification notes say content of the former
+    operational guide is on the site). The ADE host dese.ade.arkansas.gov and ade.arkansas.gov refuse the same way. A stub until
+    a chain supplement is reviewed.'
+  why_relevant: The Division's CTE policies and procedures, which the codification notes of 6 CAR pt. 300 say are approved by the
+    State Board of Education, and the program standards and guides on the DCTE website.
+- id: ar-adhe-perkins-handbook-1
+  sha256: 4e83f136aeafb24dc356a13c0f94d2637ca2fed5cc26fa45c61833916f654495
+  url: https://perkins.adhe.edu/wp-content/uploads/Sec-1-Governance.pdf
+  format: pdf
+  citation: ADHE Perkins Handbook, Section 1 Governance
+  title: Section 1 Governance
+  identity_text: Section 1 GOVERNANCE
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education (ADHE), Perkins Department
+  tags:
+  - governance
+  - funding
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'Program governance: the federal act, the eligible agency for postsecondary Perkins and who carries out its duties.
+    The handbook is the state''s postsecondary Perkins operating procedure for the colleges that receive Perkins funds.'
+- id: ar-adhe-perkins-handbook-3
+  sha256: e6aaf9d0f293de12cf557b760bbaae2e6a2160bbcc0a3bf704e3a8a9e57a76c6
+  url: https://perkins.adhe.edu/wp-content/uploads/Sec-3-CNA.pdf
+  format: pdf
+  citation: ADHE Perkins Handbook, Section 3 CNA
+  title: Section 3 CNA
+  identity_text: Comprehensive Needs Assessment
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education (ADHE), Perkins Department
+  tags:
+  - accountability
+  - programs-of-study
+  - special-populations
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The comprehensive local needs assessment every postsecondary eligible recipient must complete (Perkins V sec. 134(c)).
+    The handbook is the state's postsecondary Perkins operating procedure for the colleges that receive Perkins funds.
+- id: ar-adhe-perkins-handbook-4
+  sha256: 518cc74b10b087658bb46610847beb64d7ece588067fa9eddbe0ff12317bfd35
+  url: https://perkins.adhe.edu/wp-content/uploads/Sec-4-Stakeholder-Consultation.pdf
+  format: pdf
+  citation: ADHE Perkins Handbook, Section 4 Stakeholder Consultation
+  title: Section 4 Stakeholder Consultation
+  identity_text: Stakeholder Consultation
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education (ADHE), Perkins Department
+  tags:
+  - governance
+  - accountability
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The stakeholder consultation a recipient must hold for its needs assessment and local application (sec. 134(d)).
+    The handbook is the state's postsecondary Perkins operating procedure for the colleges that receive Perkins funds.
+- id: ar-adhe-perkins-handbook-5
+  sha256: 9ba1a36c71b0caf99a41c0c1ae555f388f14f643ee5dd190fde4778792524f45
+  url: https://perkins.adhe.edu/wp-content/uploads/Sec-5-Local-Application-Local-Use-of-Funds.pdf
+  format: pdf
+  citation: ADHE Perkins Handbook, Section 5 Local Application & Local Use of Funds
+  title: Section 5 Local Application & Local Use of Funds
+  identity_text: Local Application
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education (ADHE), Perkins Department
+  tags:
+  - funding
+  - programs-of-study
+  - special-populations
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The local application and the required and permissible local uses of funds (sec. 134, 135). The handbook is the
+    state's postsecondary Perkins operating procedure for the colleges that receive Perkins funds.
+- id: ar-adhe-perkins-handbook-6
+  sha256: 81dd531094e9533948a93a97e4474388f8343cf79824f2a7465c2b60dd8a8832
+  url: https://perkins.adhe.edu/wp-content/uploads/Sec-6-Annual-Plan.pdf
+  format: pdf
+  citation: ADHE Perkins Handbook, Section 6 Annual Plan
+  title: Section 6 Annual Plan
+  identity_text: Annual Plan
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education (ADHE), Perkins Department
+  tags:
+  - funding
+  - accountability
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: How grant awards are announced and the annual plan a recipient files for its Perkins funds. The handbook is the
+    state's postsecondary Perkins operating procedure for the colleges that receive Perkins funds.
+- id: ar-adhe-perkins-handbook-7
+  sha256: 4f126747828adccd671d5ed1eb544186d76c8899f9a3c7a55602f864077db384
+  url: https://perkins.adhe.edu/wp-content/uploads/Sec-7-Sec-113-Accountability.pdf
+  format: pdf
+  citation: ADHE Perkins Handbook, Section 7 Accountability
+  title: Section 7 Accountability
+  identity_text: Accountability
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education (ADHE), Perkins Department
+  tags:
+  - accountability
+  - special-populations
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The postsecondary core indicators, local performance targets and program improvement (sec. 113). The handbook is
+    the state's postsecondary Perkins operating procedure for the colleges that receive Perkins funds.
+- id: ar-adhe-perkins-handbook-8
+  sha256: c7bd58a29e297e54da53e4f6a68a16c156873aedf39da505b60baa81eaa0ac95
+  url: https://perkins.adhe.edu/wp-content/uploads/Sec-8-Fiscal.pdf
+  format: pdf
+  citation: ADHE Perkins Handbook, Section 8 Fiscal
+  title: Section 8 Fiscal
+  identity_text: Financial Management
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education (ADHE), Perkins Department
+  tags:
+  - funding
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'Financial management of Perkins funds: federal authorizations, allowable costs, supplement-not-supplant, equipment
+    and reporting. The handbook is the state''s postsecondary Perkins operating procedure for the colleges that receive Perkins
+    funds.'
+- id: ar-adhe-perkins-handbook-9a
+  sha256: 8e2e05202bf9be68bfdaf80057012156199c49c9b26b0f924b0bb06a9d3f0854
+  url: https://perkins.adhe.edu/wp-content/uploads/Sec-9a-Definitions.pdf
+  format: pdf
+  citation: ADHE Perkins Handbook, Section 9a Definitions
+  title: Section 9a Definitions
+  identity_text: PERKINS DEFINITONS
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education (ADHE), Perkins Department
+  tags:
+  - accountability
+  - special-populations
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The definitions of the Perkins core indicators and terms the handbook uses (the source prints 'DEFINITONS'). The
+    handbook is the state's postsecondary Perkins operating procedure for the colleges that receive Perkins funds.
+- id: ar-adhe-perkins-handbook-9b
+  sha256: f0ded525651f8b841f4c06fb0402f4b88ad77f892199416e593b3f80523e3a05
+  url: https://perkins.adhe.edu/wp-content/uploads/Sec-9b-PV-FAQ.pdf
+  format: pdf
+  citation: ADHE Perkins Handbook, Section 9b PV FAQ
+  title: Section 9b PV FAQ
+  identity_text: Perkins V FAQ
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education (ADHE), Perkins Department
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: Frequently asked questions on Perkins V as the postsecondary eligible agency answers them. The handbook is the
+    state's postsecondary Perkins operating procedure for the colleges that receive Perkins funds.
+- id: ar-adhe-perkins-annual-cycle
+  sha256: c5474711fb937e01416f8829d0a34e31565bb91c7e3e518632446fc8b74604d9
+  url: https://perkins.adhe.edu/wp-content/uploads/Perkins-Annual-Cycle-PYE26.docx
+  format: docx
+  citation: ADHE Perkins Handbook, Section 2 Perkins Annual Cycle (PYE26)
+  title: Perkins Annual Cycle
+  identity_text: Perkins Annual Cycle (PYE26)
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education (ADHE), Perkins Department
+  tags:
+  - funding
+  - accountability
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The program-year timeline of the postsecondary Perkins annual cycle (consortia agreements, local application, annual
+    plan, reports) for program year PYE26, which replaces the handbook's PYE24 timeline.
+- id: ar-adhe-perkins-guidance-pg-001
+  sha256: 9c02ad0d7983e624c33f34b20a97f9a71a7050a43324e6964f23995275849682
+  url: https://perkins.adhe.edu/wp-content/uploads/PG-001-TSA-Purchase.pdf
+  format: pdf
+  citation: ADHE Perkins Guidance PG-001 (July 1, 2020)
+  title: Purchase and Reimbursement of Technical Skills Assessments for Students
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education (ADHE), Perkins Department
+  tags:
+  - funding
+  - credentials
+  - accountability
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: State guidance PG-001 to postsecondary Perkins recipients (the Guidance page of the ADHE Perkins site), dated July
+    1, 2020.
+- id: ar-adhe-perkins-guidance-pg-002
+  sha256: 32c6fa64ce044d95e90670f7795167fb525db0c1340c1f1550b1c2f57f0e78d9
+  url: https://perkins.adhe.edu/wp-content/uploads/PG-002-TSA-Documentation-and-Reporting.pdf
+  format: pdf
+  citation: ADHE Perkins Guidance PG-002 (July 1, 2020)
+  title: TECHNICAL SKILLS ASSESSMENT DOCUMENTATION AND REPORTING
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education (ADHE), Perkins Department
+  tags:
+  - accountability
+  - credentials
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: State guidance PG-002 to postsecondary Perkins recipients (the Guidance page of the ADHE Perkins site), dated July
+    1, 2020.
+- id: ar-adhe-perkins-guidance-pg-003
+  sha256: 9d86b5cedfdd39e78f429b639d459c778fc9b9fde74e070791a761ce4a1a49f3
+  url: https://perkins.adhe.edu/wp-content/uploads/PG-003-SpPops-Documentation-and-Reporting.pdf
+  format: pdf
+  citation: ADHE Perkins Guidance PG-003 (July 1, 2020)
+  title: SPECIAL POPULATIONS DOCUMENTATION AND REPORTING
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education (ADHE), Perkins Department
+  tags:
+  - special-populations
+  - accountability
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: State guidance PG-003 to postsecondary Perkins recipients (the Guidance page of the ADHE Perkins site), dated July
+    1, 2020.
+- id: ar-adhe-perkins-guidance-pg-004
+  sha256: 8cd63fca2e218a91c7770fa51224c69c5477e93c688d0ed7002396144754c2b4
+  url: https://perkins.adhe.edu/wp-content/uploads/PG-004-Indirect-Cost-Rates.pdf
+  format: pdf
+  citation: ADHE Perkins Guidance PG-004 (July 1, 2020)
+  title: ESTABLISHING AN INDIRECT COST RATE
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education (ADHE), Perkins Department
+  tags:
+  - funding
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: State guidance PG-004 to postsecondary Perkins recipients (the Guidance page of the ADHE Perkins site), dated July
+    1, 2020.
+- id: ar-adhe-perkins-guidance-pg-005
+  sha256: 2cf7cb5e7ccd8f7ccc4b46c5094dc45283c53acda55b15d12fb59c79609c7cb5
+  url: https://perkins.adhe.edu/wp-content/uploads/PG-005-Advertising-Public-Relations.pdf
+  format: pdf
+  citation: ADHE Perkins Guidance PG-005 (July 1, 2020)
+  title: ADVERTISING/RECRUITMENT CAMPAIGNS
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education (ADHE), Perkins Department
+  tags:
+  - funding
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: State guidance PG-005 to postsecondary Perkins recipients (the Guidance page of the ADHE Perkins site), dated July
+    1, 2020.
+- id: ar-adhe-perkins-guidance-pg-006
+  sha256: 357b87cd085488cfbcc20328e504ce42fe03afb82900220fa090ca469cc862e6
+  url: https://perkins.adhe.edu/wp-content/uploads/PG-006-Secondary-Students.pdf
+  format: pdf
+  citation: ADHE Perkins Guidance PG-006 (July 1, 2020)
+  title: FUNDING ACTIVITIES FOR SECONDARY STUDENTS
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education (ADHE), Perkins Department
+  tags:
+  - funding
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: State guidance PG-006 to postsecondary Perkins recipients (the Guidance page of the ADHE Perkins site), dated July
+    1, 2020.
+- id: ar-adhe-coop-aas-guidelines
+  sha256: 7fcf962f2d2e3578fbfc40019d7e0c1e57f62573f654597b1accd458e6ed58fb
+  url: https://adhe.edu/File/01_-_GUIDELINES_FOR_COOPERATIVE_ASSOCIATE_OF_APPLIED_SCIENCE_DEGREE_PROGRAMS_AND_TRANSFER_COURSES_BETWEEN_A_COLLEGE.pdf
+  format: pdf
+  citation: 'ADHE Current Policies, Two-Year Colleges: Cooperative Associate Degree Program Guidelines'
+  title: Guidelines for Cooperative Associate of Applied Science Degree Programs and Transfer Courses Between a College/University
+    and a Technical Institute or a Comprehensive Lifelong Learning Center
+  doc_type: policy
+  jurisdiction: arkansas
+  issuing_body: Arkansas State Board of Higher Education, published by the Arkansas Division of Higher Education
+  tags:
+  - program-approval
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'Binds a joint or articulated associate of applied science program between a college and a postsecondary institution
+    under the State Board for Vocational Education: the memorandum of understanding the State Board of Higher Education must approve.'
+- id: ar-adhe-technical-college-reporting
+  sha256: "c55b33c1bedba997ca9e48b2f434e0593027c8cd78f85e790f41dac9d213a25a"
+  url: https://adhe.edu/File/02_-_HIGHER_EDUCATION_REPORTING_POLICIES_FOR_ARKANSAS_TECHNICAL_COLLEGES_-_2.pdf
+  format: pdf
+  citation: 'ADHE Current Policies, Two-Year Colleges: Higher Education Reporting Policies for Arkansas Technical Colleges'
+  title: Higher Education Reporting Policies for Arkansas Technical Colleges
+  doc_type: policy
+  jurisdiction: arkansas
+  issuing_body: Arkansas State Board of Higher Education, published by the Arkansas Division of Higher Education
+  tags:
+  - accountability
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: Extends the state's higher education data reporting (AHEIS) to the technical colleges and defines what they report,
+    including cooperative vocational programs and vocational credit; it uses the CTE term 'vocational' only in those data-element definitions (the owner decides whether that meets the inclusion test).
+- id: ar-adhe-workforce-pell-plan
+  sha256: 86f61b78627921b02e5af6322a8878fc1826f5e698262e4254d4493c48fad319
+  url: https://adhe.edu/File/AR WFP Implementation Plan.pdf
+  format: pdf
+  citation: State of Arkansas Workforce Pell Implementation Plan (approved by the Arkansas Workforce Development Board on 5.21.26)
+  title: State of Arkansas Workforce Pell Implementation Plan
+  doc_type: policy
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education, on behalf of the Governor's Office; approved by the Arkansas Workforce Development
+    Board
+  tags:
+  - program-approval
+  - credentials
+  - accountability
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  why_relevant: 'How Arkansas approves eligible workforce programs for Workforce Pell (34 CFR 690.93 to 690.95): the 5-Star Occupational
+    Demand method, employer validation, credential quality and the completion and placement thresholds (spec, Boundaries: Workforce
+    Pell program approval is here).'
+- id: ar-adhe-workforce-pell-alt-lmi
+  sha256: 5acb720de8c24d28a21363353af8a79a280e4bfcf4bdc7afa3a737ae845f07da
+  url: https://adhe.edu/File/WFP_ Alternative LMI.pdf
+  format: pdf
+  citation: 'Arkansas Workforce Pell: Alternative Labor Market Information Consideration'
+  title: Alternative Labor Market Information Consideration
+  identity_text: Alternative Labor Market Information Consideration
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education and Arkansas Department of Commerce
+  tags:
+  - program-approval
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  why_relevant: 'The procedure by which an institution asks for a training program to be considered for Workforce Pell when its
+    occupation does not meet the demand ratings: the documented need that ADHE and the Department of Commerce review.'
+- id: ar-adhe-workforce-pell-application
+  url: https://adhe.edu/File/WFP Program Application AR Fillable.pdf
+  format: pdf
+  citation: Arkansas Workforce Pell Program Application (fillable form)
+  title: WFP Program Application AR Fillable
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education
+  tags:
+  - program-approval
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  stub: true
+  stub_reason: A fillable application form, which is out by type (forms and blank templates are stubs; spec, Scope). Not fetched.
+  why_relevant: The form an institution files to have a program approved for Workforce Pell, named on the ADHE Workforce Pell page.
+- id: ar-adhe-workforce-pell-demand-list
+  url: https://adhe.edu/File/AR WFP High Wage or In Demand List AY 26-27 Updated 6.3.26.xlsx
+  format: xlsx
+  citation: Arkansas Workforce Pell High Wage or In Demand List, AY 26-27 (updated 6.3.26)
+  title: AR WFP High Wage or In Demand List AY 26-27 Updated 6.3.26
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education and Arkansas Department of Commerce
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  stub: true
+  stub_reason: A designation list the Workforce Pell plan makes binding (a program must align to an occupation on it), published
+    only as an Excel workbook; the repo reads no .xlsx source. Not fetched.
+  why_relevant: The list of high-wage or in-demand occupations that Workforce Pell programs must align with for academic year 2026-27.
+- id: watch-ar-adhe-perkins-handbook
+  url: https://perkins.adhe.edu/handbook/
+  format: html
+  citation: 'ADHE Perkins site: Handbook page'
+  title: 'ADHE Perkins site: Handbook page'
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The page that lists the handbook sections (ten PDFs, two marked updated July 2023). A section added, replaced or
+    removed raises a review of the seed list.
+- id: watch-ar-adhe-perkins-guidance
+  url: https://perkins.adhe.edu/guidance/
+  format: html
+  citation: 'ADHE Perkins site: Guidance page'
+  title: 'ADHE Perkins site: Guidance page'
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The page that lists the Perkins guidance PG-001 to PG-006 and the federal and EDGAR guidance links. A guidance
+    document added or replaced raises a review of the seed list.
+- id: watch-ar-adhe-perkins-reference
+  url: https://perkins.adhe.edu/reference/
+  format: html
+  citation: 'ADHE Perkins site: Reference page'
+  title: 'ADHE Perkins site: Reference page'
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The page that lists the annual cycle, compliance and monitoring documents, templates and forms. A new edition of
+    the annual cycle or monitoring procedure raises a review of the seed list.
+- id: watch-ar-adhe-policies-two-year
+  url: https://adhe.edu/data-publications/current-policies-two-year-colleges
+  format: html
+  citation: 'ADHE Current Policies: Two-Year Colleges page'
+  title: 'ADHE Current Policies: Two-Year Colleges page'
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The index of board policies for the two-year colleges and technical colleges (six policies read 2026-12-03). A
+    policy added or revised raises a review of the seed list.
+- id: watch-ar-adhe-workforce-pell
+  url: https://adhe.edu/institutions/workforce-pell
+  format: html
+  citation: ADHE Workforce Pell page
+  title: ADHE Workforce Pell page
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The page that lists the Workforce Pell implementation plan, the demand list, the alternative labor market procedure
+    and the application. A new plan, list or procedure raises a review of the seed list.
+- id: watch-ar-adhe-policies-index
+  url: https://adhe.edu/data-publications/higher-education-policies
+  format: html
+  citation: ADHE Higher Education Policies page
+  title: ADHE Higher Education Policies page
+  doc_type: procedure
+  jurisdiction: arkansas
+  issuing_body: Arkansas Division of Higher Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The index of the Higher Education Coordinating Board policy book and the policy pages (board and fiscal, academic
+    affairs, two-year colleges, financial aid, pending policies and rules).
+- id: ar-ark-code-6-51-303
+  url: http://www.lexisnexis.com/hottopics/arcode/
+  format: html
+  citation: Ark. Code Ann. § 6-51-303
+  title: Arkansas Code § 6-51-303 (authority for the rules for secondary technical centers)
+  doc_type: statute
+  jurisdiction: arkansas
+  issuing_body: Arkansas General Assembly (Arkansas Code of 1987 Annotated, LexisNexis)
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The Arkansas Code's official host is LexisNexis (linked from the Bureau of Legislative Research's Arkansas Law page,
+    fetched 2026-12-03). The link (http://www.lexisnexis.com/hottopics/arcode/) answers with a ~3.7 KB cookie-check script page
+    (advance.lexis.com/container?config=...) that holds no statute text, and the repo reads no script-loaded sites. No unofficial
+    copy is used. The citation is printed in the Code of Arkansas Rules as the authority for 6 CAR pt. 501.
+  why_relevant: A CTE statute the Arkansas rules cite as their authority (6 CAR pt. 501); the title is the citation, since the
+    Code's own chapter titles were not readable. The rest of Titles 6 and 25's CTE provisions could not be listed from an official
+    page (see left_out).
+- id: ar-ark-code-6-51-202
+  url: http://www.lexisnexis.com/hottopics/arcode/
+  format: html
+  citation: Ark. Code Ann. § 6-51-202
+  title: Arkansas Code § 6-51-202 (authority for the criteria for establishment of technical institutes)
+  doc_type: statute
+  jurisdiction: arkansas
+  issuing_body: Arkansas General Assembly (Arkansas Code of 1987 Annotated, LexisNexis)
+  tags:
+  - governance
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The Arkansas Code's official host is LexisNexis (linked from the Bureau of Legislative Research's Arkansas Law page,
+    fetched 2026-12-03). The link (http://www.lexisnexis.com/hottopics/arcode/) answers with a ~3.7 KB cookie-check script page
+    (advance.lexis.com/container?config=...) that holds no statute text, and the repo reads no script-loaded sites. No unofficial
+    copy is used. The citation is printed in the Code of Arkansas Rules as the authority for 6 CAR pt. 368.
+  why_relevant: A CTE statute the Arkansas rules cite as their authority (6 CAR pt. 368); the title is the citation, since the
+    Code's own chapter titles were not readable. The rest of Titles 6 and 25's CTE provisions could not be listed from an official
+    page (see left_out).
+- id: ar-ark-code-6-16-1801
+  url: http://www.lexisnexis.com/hottopics/arcode/
+  format: html
+  citation: Ark. Code Ann. § 6-16-1801 et seq.
+  title: Arkansas Code § 6-16-1801 et seq. (career-ready pathways)
+  doc_type: statute
+  jurisdiction: arkansas
+  issuing_body: Arkansas General Assembly (Arkansas Code of 1987 Annotated, LexisNexis)
+  tags:
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: The Arkansas Code's official host is LexisNexis (linked from the Bureau of Legislative Research's Arkansas Law page,
+    fetched 2026-12-03). The link (http://www.lexisnexis.com/hottopics/arcode/) answers with a ~3.7 KB cookie-check script page
+    (advance.lexis.com/container?config=...) that holds no statute text, and the repo reads no script-loaded sites. No unofficial
+    copy is used. The citation is printed in the Code of Arkansas Rules as the authority for 6 CAR pt. 106 (its codification note
+    and its section 106-106 authority § 6-16-1803).
+  why_relevant: A CTE statute the Arkansas rules cite as their authority (6 CAR pt. 106 (its codification note and its section
+    106-106 authority § 6-16-1803)); the title is the citation, since the Code's own chapter titles were not readable. The rest
+    of Titles 6 and 25's CTE provisions could not be listed from an official page (see left_out).
+- id: ar-ark-code-25-30-107
+  url: http://www.lexisnexis.com/hottopics/arcode/
+  format: html
+  citation: Ark. Code Ann. § 25-30-107
+  title: Arkansas Code § 25-30-107 (authority for the Career and Technical Education Rules)
+  doc_type: statute
+  jurisdiction: arkansas
+  issuing_body: Arkansas General Assembly (Arkansas Code of 1987 Annotated, LexisNexis)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The Arkansas Code's official host is LexisNexis (linked from the Bureau of Legislative Research's Arkansas Law page,
+    fetched 2026-12-03). The link (http://www.lexisnexis.com/hottopics/arcode/) answers with a ~3.7 KB cookie-check script page
+    (advance.lexis.com/container?config=...) that holds no statute text, and the repo reads no script-loaded sites. No unofficial
+    copy is used. The citation is printed in the Code of Arkansas Rules as the authority for every section of 6 CAR pt. 300.
+  why_relevant: A CTE statute the Arkansas rules cite as their authority (every section of 6 CAR pt. 300); the title is the citation,
+    since the Code's own chapter titles were not readable. The rest of Titles 6 and 25's CTE provisions could not be listed from
+    an official page (see left_out).
+left_out:
+- text: 'Arkansas Perkins plan attachments cited by the held blocks II.B to II.D: Appendix F (approved pathways), Appendix G (industry-recognized
+    certifications), Appendix H (Comprehensive Local Needs Assessment template), Appendices I and J (2025-2026 allocations to each eligible
+    recipient under sections 131 and 132) and Appendix K (reserve fund grant applications), and the State Determined Performance Levels
+    document in plan Section V. The held blocks only cite them. The portal node pages fetched for the blocks (nodes 688076, 688361, 688646
+    and 688931) carry no link to any of them (the only outside links of block b are the log-in addresses arc.arkansas.gov/perkins/portal/home and
+    clna-dcte.ade.arkansas.gov/login, not fetched: a log-in page is a wall), and no page read on the DCTE host (refused, see stub ar-perkins-plan-dcte) or
+    elsewhere was found to hold them, so none could be seeded or stubbed with a url. Appendix G is a candidate for the credential
+    designation-list corpus if it is found; the others are plan attachments (forms, templates, allocation tables).'
+- text: 'Arkansas Code (all titles): the official Code is on LexisNexis''s script-loaded site, which serves no text, so the CTE
+    statutes could not be listed from an official index. The four citations the Code of Arkansas Rules print as authority for the
+    seeded parts are stubs; any other CTE chapter (secondary and postsecondary career and technical education, the Division of
+    Career and Technical Education, the Career Education and Workforce Development Board, the LEARNS Act''s pathways provisions,
+    Acts of the General Assembly) is not named by any page read and is a lead for the owner. Acts of the General Assembly on arkleg.state.ar.us
+    amend many sections and are not the codification, so none was seeded.'
+- text: 'Authorities cited by 6 CAR pt. 106 beyond § 6-16-1801 et seq. (§§ 6-11-105, 6-15-2907, 6-15-2911): general State Board
+    of Education, curriculum and school-district provisions, not CTE chapters.'
+- text: '6 CAR pt. 301 Rule Governing the Arkansas Adult Diploma Program (Title 6, Chapter II, in the Division of Career and Technical
+    Education''s chapter): adult education, owned by corpus 2 (WIOA Title II adult education); its Appendix A is repealed.'
+- text: '6 CAR pt. 302 Rules for Administering the Arkansas High Technology Scholarship Program: a scholarship paid to students,
+    owned by corpus 5 (student aid).'
+- text: '6 CAR pt. 500 Rules for the Construction Industry Craft Training Education Program: repealed June 7, 2025 (the part page
+    prints ''History: Repealed June 7, 2025''); not in force.'
+- text: '6 CAR pt. 94 Rules Governing College and Career Readiness Planning Programs: postsecondary preparatory programs and placement
+    tests; its sections 94-101 to 94-109 (titles read) use no CTE term.'
+- text: '6 CAR pt. 364 Rules Governing Activities in Private Career Schools in Arkansas, pt. 367 Institutional and Program Certification,
+    pt. 374 Uniform Course Credit, pts. 390 to 408 (scholarship and loan programs, including pt. 403 Arkansas Workforce Challenge
+    Scholarship): titles read only. Private-school regulation and program certification are academic program approval (corpus 3);
+    uniform course credit is corpus 4; scholarships are student aid (corpus 5).'
+- text: '6 CAR pt. 445 Arkansas Existing Workforce Training Act of 1995 and pt. 446 (Department of Commerce, Chapter XI): customized
+    training for employers, in no corpus. Pts. 460 to 463 (Division of Workforce Services: community based education centers, GED
+    test policies, Adult Education Program Policies, Adult Education State Funding Formula): adult education, corpus 2. Chapter
+    XIII (Arkansas Rehabilitation Services) was not read: vocational rehabilitation is not CTE as Perkins V defines it.'
+- text: '6 CAR Title 6 Chapter I (Division of Elementary and Secondary Education) other than pt. 106: about 100 parts listed by
+    title (accreditation standards pt. 61, educator licensure pt. 180, qualified teacher requirements pt. 182, school counseling
+    pt. 248, course choice pt. 108, distance and digital learning pt. 93, grading and course credit pt. 96, and others) are general
+    education law; their CTE-specific provisions (for example the CTE endorsements in pt. 300 subpart 6) were not cut as section
+    slices because the parts'' sections were not read. A lead for the owner: the CTE provisions of pts. 61, 96, 180 and 182.'
+- text: 'Code of Arkansas Rules titles other than 6 (for example Title 17 professions, Title 11 labor): not walked. The site''s
+    search is a form posted by script and the Fetcher issues only GET requests; no rule outside Title 6 is known to govern CTE.'
+- text: '6 CAR Title 6 Chapter IV (Division of Higher Education) other than pt. 368: parts 360 to 375 and 390 to 408 were listed
+    by title; none other uses a CTE term in its title (productivity funding for two-year colleges pt. 362, general education core
+    pt. 365, establishment of branch campuses and similar are institutional and academic policy).'
+- text: 'Executive orders on the Governor''s list (pages 1 to 10 read, 76 orders and proclamations read by title on 2026-12-03):
+    the Governor''s L.E.A.R.N.S. order (literacy, school safety, an annual audit of the state''s career pathways, workforce apprenticeships
+    and work-based learning funding) uses ''career pathways'' and ''work-based learning'' only in a general education order and
+    none of the CTE terms of domain.yml, so it is left out for the owner to judge; the order to limit government overreach and
+    improve education, the order on the Division of Workforce Services unemployment insurance program, emergency and disaster orders
+    and proclamations are not CTE. EO 23-16 is a stub.'
+- text: 'Arkansas Workforce Development Board packet of 2026-05-21 (dws.arkansas.gov), the source of the ''new Perkins V plan as
+    of July 1, 2025'' statement and of the WIOA PY 26-27 modification''s public comment summary: board minutes and a packet of
+    agenda papers, not an instrument. ADE Commissioner''s Memo CTE-24-006 (April 24, 2024, public comment on the State Determined
+    Performance Levels, comment to May 20, 2024): an informational notice, not an instrument in force.'
+- text: 'Arkansas Perkins V plan, Perkins-only file and State Determined Performance Levels (DCTE Perkins and Accountability page):
+    stub ar-perkins-plan-dcte. The 2026-2027 WIOA modification''s Perkins blocks (II.A to II.D) are held; the modification''s page
+    on the DOL portal marks ''Some content in this area is under revision'', so the blocks may change. The 2024-2027 plan on the
+    portal (node 451906) lists no Perkins partner program and is not seeded.'
+- text: 'ADHE Perkins site, Handbook page: Section 2 Perkins Annual Cycle (PYE24) PDF (updated July 2023) is superseded by the
+    Perkins Annual Cycle (PYE26) Word file on the Reference page, which is seeded. All other handbook sections (1 and 3 to 9b)
+    are seeded.'
+- text: 'ADHE Perkins site, Reference page: forms, templates and tools are stubs or out by type and were not seeded: Template-Local
+    Application, Template-Comprehensive Needs Assessment and Stakeholder Consultation, Consortium MOU Sample, Indirect Cost Rate
+    Agreement Sample, Inventory Log, PAR Sample, Position Description, Improvement Plan Checklist, Program Improvement Process,
+    Desk Review Form PYE26, Supplemental Review Form PYE26, Supplemental Monitoring Risk Analysis PYE26, Perkins Compliance Review
+    Checklist PYE26, the programs-of-study templates (POS Articulation Agreement, POS Career Clusters, POS Equivalent Courses,
+    POS Sample, POS Template) and the Demand Occupations list (Excel). The federal Perkins V Act (Law), Coordinating Perkins &
+    WIOA, the Employability Skills Framework, Ensuring PoS & Pathways Quality, Managing Stakeholder Engagement, the NAPE special
+    populations pamphlet, Guide for Local Leaders (ACTE) and PV Tools for Local Leaders are federal or third-party materials, USDOL
+    Apprenticeships is apprenticeship material (in no corpus), and the tutorial videos and tutorial text (Sections 134, 135 and
+    113) are training aids.'
+- text: 'ADHE Perkins site, Accountability page: the 2020-2025 Results and Targets workbook and the 2023 concentrators by gender,
+    race and special populations tables are self-reported data reports, out by scope. Guidance page: Federal Guidance, EDGAR and
+    Grant Guidance and State Guidance links are federal documents; the six PG documents are seeded. Home page: special projects
+    (Career Development, Poverty Simulations, Gap Equity, Microsoft Imagine Academy, Go2Knowledge, Facilitating Career Development)
+    are training offerings.'
+- text: 'ADHE Current Policies, Two-Year Colleges: College and Program Admission and Student Ability to Benefit for Arkansas Technical
+    Colleges (05), Criteria for the Establishment of a Community College District (03), Criteria for Comprehensiveness for Community
+    Colleges (04) and Two-Year College Service Areas (06): policy 05 was read and prints no CTE term of domain.yml (''technical
+    college system'', ''occupational objectives'' are not on the list); 03, 04 and 06 were read by title only and are institutional
+    policy for community colleges; a lead for the owner, who may add the term ''technical college'' to cte_terms. Policies 01 and
+    02 are seeded.'
+- text: 'ADHE Current Policies, Academic Affairs and Board and Fiscal Policies, the Higher Education Coordinating Board Policy
+    Book (2025, 2024, 2018) and the Pending Policies and Rules page: academic program approval, certification, transfer, concurrent
+    enrollment and general policy, owned by corpora 3 and 4 or general higher education law; not read beyond their titles. The
+    Higher Education Policies page is watched.'
+- text: 'ADHE Workforce Pell page: the Executive Summary of the Implementation Plan (the first pages of the seeded Full Plan, a
+    duplicate), the Calculation of a Federal Pell Grant for an Eligible Workforce Program (an ED document: federal) and the Arkansas
+    Workforce Challenge Scholarship and Federal Workforce Pell Grant Comparison (student aid, corpus 5) are left out; the application
+    form and the demand list are stubs. The Arkansas Workforce Challenge page and the Career Pathways Initiative (arpathways.com,
+    a student support program) were not read: student aid or student services, corpus 5.'
+- text: 'ADHE Private Career Education page (resources/private-career-education), the Arkansas Higher Education Coordinating Board
+    and Arkansas Career Education and Workforce Development Board pages: not read. The Board''s approval role appears in 6 CAR
+    pt. 368 (a stub) and pt. 501; its policies, if any, are not on a page read.'
+- text: 'Arkansas Department of Education pages (dese.ade.arkansas.gov, ade.arkansas.gov, dcte.ade.arkansas.gov): not read, because
+    the Fetcher refuses the hosts'' TLS chain. State Board of Education CTE policy, the DCTE program standards, the secondary program
+    approval procedures and any ADE CTE rules not in the Code of Arkansas Rules are therefore unlisted; the DCTE site is the stub
+    ar-dcte-policies-procedures.'

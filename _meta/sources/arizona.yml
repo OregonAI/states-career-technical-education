@@ -1,0 +1,802 @@
+# Arizona seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url of a statute below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-03; no drift run was made.
+# The one exception is the Perkins plan stub, whose url comes from issue #26's lead because azed.gov refused the Fetcher (HTTP 403, Cloudflare managed challenge,
+# curl fallback also refused, 2026-12-03): see its stub_reason. Nothing else was done to get past the refusal. The azed.gov CTE grants page is not a watch entry:
+# its title would have come from no byte, so it is a left_out item instead.
+# Blocked on 2026-12-03 (HTTP 403, Cloudflare managed challenge): www.azed.gov, azsbe.az.gov, azsos.gov, apps.azsos.gov. So Arizona's Perkins plan, the State Board of
+# Education rules (Arizona Administrative Code) and the Board's and Department's policy and procedure pages are not in the corpus as documents (stub, or left_out below).
+# Arizona's statutes are the Legislature's per-section pages (https://www.azleg.gov/ars/15/<section>.htm), one entry per section: the pages are one section each, so a
+# chapter or article is not one entry. The pages' <p> paragraphs are the text; the page head (title, creation date) is not. A section slice (slice: section_start,
+# section_end_before) is a pair of paragraph prefixes printed on the page: the state's to_text hook keeps the heading, the nearest preceding lead-in paragraph that
+# ends in a colon at a shallower outline level, and the paragraphs from the one opening section_start to the one before the first opening section_end_before (A.R.S. 15-203(A)(24) and 15-1283(B)(3)).
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
+sources:
+- id: az-ars-15-781
+  sha256: "cbd5bf71b046b0894b779f1488a568d938d9c336c0c0c968edb26be97d1527d1"
+  url: https://www.azleg.gov/ars/15/00781.htm
+  format: html
+  citation: A.R.S. 15-781
+  title: 'A.R.S. 15-781: Definitions'
+  identity_text: Definitions
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: The definitions of Article 5 (career and technical education and vocational education, program standards, training
+    provider, vocational and technical preparation). Article 5 is the state's basic CTE statute; this is where its terms are fixed
+    (grades nine through twelve).
+- id: az-ars-15-781-02
+  sha256: "2f54cc3c8374d2804a1295c3a0a20a36267ddfdcdd8d6f79405b17cf785f06dd"
+  url: https://www.azleg.gov/ars/15/00781-02.htm
+  format: html
+  citation: A.R.S. 15-781.02
+  title: 'A.R.S. 15-781.02: Meetings; majority required for validation; travel expenses; immunity'
+  identity_text: Meetings; majority required for validation; travel expenses; immunity
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: Requires the State Board of Education to hold four regular meetings a year for the purposes of providing career
+    and technical education and vocational education, and sets how the board acts.
+- id: az-ars-15-782
+  sha256: "b2953164dbec67c7b2f1416b29af3541fa1c5dc5bc9ce313fc1d2e234e4fde79"
+  url: https://www.azleg.gov/ars/15/00782.htm
+  format: html
+  citation: A.R.S. 15-782
+  title: 'A.R.S. 15-782: Career and technical education and vocational education'
+  identity_text: Career and technical education and vocational education
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: Lets a school with satisfactory facilities and equipment apply to the State Board of Education to be designated
+    to maintain a CTE department, and names the program areas.
+- id: az-ars-15-782-01
+  sha256: "03c56da8058ea5c81c5b6ea19dbfbc6a2b4592cc45d69793feef87d047b43158"
+  url: https://www.azleg.gov/ars/15/00782-01.htm
+  format: html
+  citation: A.R.S. 15-782.01
+  title: 'A.R.S. 15-782.01: Instructors; specialized teaching certificate; qualifications; rules; definition'
+  identity_text: Instructors; specialized teaching certificate; qualifications; rules; definition
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: The State Board of Education issues a specialized standard teaching certificate in STEM or career and technical
+    education to a person with subject expertise and five years of work experience, and adopts rules for it.
+- id: az-ars-15-782-02
+  sha256: "73325b370fbbb8cd64afc3b330287558f6ebbe86ee9a43e21ba52cc27e9abdca"
+  url: https://www.azleg.gov/ars/15/00782-02.htm
+  format: html
+  citation: A.R.S. 15-782.02
+  title: 'A.R.S. 15-782.02: Career and technical education and vocational education programs; fingerprint clearance card; expanded
+    hours; tuition'
+  identity_text: Career and technical education and vocational education programs; fingerprint clearance card; expanded hours;
+    tuition
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - governance
+  - funding
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Career technical education districts' adult programs (Title IV participation, who may attend during school hours,
+    fingerprint clearance), the complaint route to the state board of vocational education, extended-year funding, and CTED course
+    credit at the postsecondary level.
+- id: az-ars-15-783
+  sha256: "f3cbeba7e9b848226800226a136b77bc9e9e587ac730c3da568fd30b7db6ef8a"
+  url: https://www.azleg.gov/ars/15/00783.htm
+  format: html
+  citation: A.R.S. 15-783
+  title: 'A.R.S. 15-783: Evaluation of career and technical education and vocational education programs'
+  identity_text: Evaluation of career and technical education and vocational education programs
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - accountability
+  - level-secondary
+  recheck: monthly
+  why_relevant: Each school district governing board self-evaluates its CTE programs annually with business, industry or labor,
+    in the manner the State Board prescribes, and reports the results to the Department of Education.
+- id: az-ars-15-784
+  sha256: "c99da2ae0cb742aa4111639a228a88fd3c783ea6ed724f13b502a633687c4df4"
+  url: https://www.azleg.gov/ars/15/00784.htm
+  format: html
+  citation: A.R.S. 15-784
+  title: 'A.R.S. 15-784: Vocational education; acceptance of congressional acts; appropriation; distribution of federal monies'
+  identity_text: Vocational education; acceptance of congressional acts; appropriation; distribution of federal monies
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: The state accepts the federal vocational education acts, including the Carl D. Perkins acts; makes the State Board
+    of Education the state board of vocational education for them; makes the State Treasurer custodian; and requires at least
+    fifteen percent of the monies to go to community college districts.
+- id: az-ars-15-785
+  sha256: "f9fa715f25f8549247c655c39890c58847f8cf24f2b8c55514655c3433af1f9c"
+  url: https://www.azleg.gov/ars/15/00785.htm
+  format: html
+  citation: A.R.S. 15-785
+  title: 'A.R.S. 15-785: Career and technical education and vocational education schools; expenses; allocations from federal funds'
+  identity_text: Career and technical education and vocational education schools; expenses; allocations from federal funds
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: School districts organizing CTE schools or classes under the federal acts are eligible for allocations of up to
+    seventy-five per cent of expenditures from federal funds and the State Board's appropriation.
+- id: az-ars-15-786
+  sha256: "aa81c5135985d8f23e21f120cf87936a6ebe1bcabc33936c8a28b57bdf59e5ac"
+  url: https://www.azleg.gov/ars/15/00786.htm
+  format: html
+  citation: A.R.S. 15-786
+  title: 'A.R.S. 15-786: Acceptance of gifts or grants; fund; unexpended monies'
+  identity_text: Acceptance of gifts or grants; fund; unexpended monies
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: The State Board of Education may accept gifts and grants and holds them in the career and technical education
+    and vocational education fund.
+- id: az-ars-15-787
+  sha256: "304908b30f29c959b50c76a8751b5304c0009409ff6c1a58670ccd66bb65a204"
+  url: https://www.azleg.gov/ars/15/00787.htm
+  format: html
+  citation: A.R.S. 15-787
+  title: 'A.R.S. 15-787: Eligibility; allocation; plan'
+  identity_text: Eligibility; allocation; plan
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: Sets eligibility for State Board allocations (a district's CTE must meet minimum standards the state board of
+    vocational education approves) and requires the State Board to develop a state plan for career and technical education and
+    vocational education that distributes the funds.
+- id: az-ars-15-788
+  sha256: "8771d86ac7334596306d21ba07b0137d91a2192828ccea407c92d6a9880bb509"
+  url: https://www.azleg.gov/ars/15/00788.htm
+  format: html
+  citation: A.R.S. 15-788
+  title: 'A.R.S. 15-788: Exemption from certain requirements; exception'
+  identity_text: Exemption from certain requirements; exception
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - work-based-learning
+  - level-secondary
+  recheck: monthly
+  why_relevant: Exempts buildings, structures and alterations constructed by vocational education students from competitive bidding
+    rules, with conditions.
+- id: az-ars-15-789
+  sha256: "98a6a2b9f594c12fdab2e0738359e042ec65649443eee3a2dda4591ae31b3053"
+  url: https://www.azleg.gov/ars/15/00789.htm
+  format: html
+  citation: A.R.S. 15-789
+  title: 'A.R.S. 15-789: Contracting and cooperative arrangements for career and technical education and vocational education;
+    advisory committee'
+  identity_text: Contracting and cooperative arrangements for career and technical education and vocational education; advisory
+    committee
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: Lets school districts and community college districts contract, apply for CTE monies jointly, and own joint vocational
+    and technical centers; requires a joint advisory committee with industry members.
+- id: az-ars-15-790
+  sha256: "5d5932dc28fbe38094b093a4d8986bca119a88ee3c79c1e0ff6cf7b0b7b93539"
+  url: https://www.azleg.gov/ars/15/00790.htm
+  format: html
+  citation: A.R.S. 15-790
+  title: 'A.R.S. 15-790: Primary responsibility of school districts, career technical education districts, community college districts
+    and universities'
+  identity_text: Primary responsibility of school districts, career technical education districts, community college districts
+    and universities
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Assigns primary responsibility for CTE among school districts (career exploration and entry-level), career technical
+    education districts (preparation programs), community college districts (postsecondary and adult) and universities (research).
+- id: az-ars-15-791
+  sha256: "bd776002dbdda48eb2881a6e11203a745301ee68dec729deb361e559d0c4263b"
+  url: https://www.azleg.gov/ars/15/00791.htm
+  format: html
+  citation: A.R.S. 15-791
+  title: 'A.R.S. 15-791: Arizona agricultural youth organization special plate fund'
+  identity_text: Arizona agricultural youth organization special plate fund
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - funding
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: The State Board of Education, acting as the state board for vocational and technological education, administers
+    the Arizona agricultural youth organization special plate fund and allocates it to student career and technical education
+    organizations in agricultural education.
+- id: az-ars-15-391
+  sha256: "e295196ed886dd04a2bd3713c6e8c5af2b63434d865a53d94b0e131ab174ea84"
+  url: https://www.azleg.gov/ars/15/00391.htm
+  format: html
+  citation: A.R.S. 15-391
+  title: 'A.R.S. 15-391: Definitions'
+  identity_text: Definitions
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The definitions of Article 6, Career Technical Education Districts: career technical education board, district
+    and program, and the conditions a course must meet to be a district course (approval by the Department of Education''s career
+    and technical education division, a certified instructor, a passing score of at least sixty percent on a skills assessment,
+    laboratory, field or work-based instruction).'
+- id: az-ars-15-392
+  sha256: "c1c8395b5c1e182b8a5aeefa1e0ecac39337d55a1ebe27452cb84510f934ee97"
+  url: https://www.azleg.gov/ars/15/00392.htm
+  format: html
+  citation: A.R.S. 15-392
+  title: 'A.R.S. 15-392: Formation of career technical education districts'
+  identity_text: Formation of career technical education districts
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'How school districts form a career technical education district: a study and plan filed with the State Board
+    of Education, the board''s determination that the plan meets the requirements, and the election of the qualified electors.'
+- id: az-ars-15-393
+  sha256: "0bf27b06022b15c0e99fc864057da558714988535d30bfceed251f5a427c0641"
+  url: https://www.azleg.gov/ars/15/00393.htm
+  format: html
+  citation: A.R.S. 15-393
+  title: 'A.R.S. 15-393: Career technical education district governing board; report; definitions'
+  identity_text: Career technical education district governing board; report; definitions
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - governance
+  - funding
+  - accountability
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'The career technical education district governing board: management and control of the district (the content
+    and quality of courses and the quality of teachers), its powers, duties and reports, and the definitions the section uses.
+    The longest CTED section.'
+- id: az-ars-15-393-01
+  sha256: "c5e78545bd1870b3bde0eb99bed965cfa5ca1fa196fa51dc52a19d2b4b99366b"
+  url: https://www.azleg.gov/ars/15/00393-01.htm
+  format: html
+  citation: A.R.S. 15-393.01
+  title: 'A.R.S. 15-393.01: Career technical education districts; annual report; performance and accountability'
+  identity_text: Career technical education districts; annual report; performance and accountability
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - accountability
+  - level-secondary
+  recheck: monthly
+  why_relevant: Career technical education districts in the Department of Education's annual achievement profiles, with the performance
+    indicators the profiles must include (graduation and program completion rates, assessments, postgraduation employment, enrollment
+    and military service) and the districts' performance audits.
+- id: az-ars-15-394
+  sha256: "46567be2f9a43e76bcecf89855d5140d549b8fb6bda01bca6fdd1c71d707628e"
+  url: https://www.azleg.gov/ars/15/00394.htm
+  format: html
+  citation: A.R.S. 15-394
+  title: 'A.R.S. 15-394: Preservation of years of employment'
+  identity_text: Preservation of years of employment
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: Preserves a teacher's years of employment on a move between a school district and a career technical education
+    district.
+- id: az-ars-15-395
+  sha256: "87dbe7257b1d79a9bf87b401e10ee23badbdecd828e03a52c1032cf58a852751"
+  url: https://www.azleg.gov/ars/15/00395.htm
+  format: html
+  citation: A.R.S. 15-395
+  title: 'A.R.S. 15-395: Enlarging career technical education districts'
+  identity_text: Enlarging career technical education districts
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: How a school district is added to an existing career technical education district.
+- id: az-ars-15-395-01
+  sha256: "ce92c5fe1a15743ad0d475c09a4e91e223d9a73c6f26e0f073f2334da57e810d"
+  url: https://www.azleg.gov/ars/15/00395-01.htm
+  format: html
+  citation: A.R.S. 15-395.01
+  title: 'A.R.S. 15-395.01: Reducing the size of career technical education districts'
+  identity_text: Reducing the size of career technical education districts
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: How a school district withdraws from a career technical education district (reducing its size).
+- id: az-ars-15-396
+  sha256: "8e48b9e3a61793e09122a2fd618fc9c1e263349f5963ec2fdc31b217d7887d00"
+  url: https://www.azleg.gov/ars/15/00396.htm
+  format: html
+  citation: A.R.S. 15-396
+  title: 'A.R.S. 15-396: Dissolution of career technical education districts'
+  identity_text: Dissolution of career technical education districts
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: How a career technical education district is dissolved.
+- id: az-ars-15-397
+  sha256: "b08018a3fff1f643193651e18d25ce66193f516c075a2a19a7748f128613242c"
+  url: https://www.azleg.gov/ars/15/00397.htm
+  format: html
+  citation: A.R.S. 15-397
+  title: 'A.R.S. 15-397: Effect of unification or consolidation of participating school districts'
+  identity_text: Effect of unification or consolidation of participating school districts
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: A successor district of a unification or consolidation continues to participate in the career technical education
+    district.
+- id: az-ars-15-398
+  sha256: "52e0fb771d52f692c215e4e5ab59f056e9a66dfb5e1eecd07fe43f6dc46ad25d"
+  url: https://www.azleg.gov/ars/15/00398.htm
+  format: html
+  citation: A.R.S. 15-398
+  title: 'A.R.S. 15-398: Career technical education districts; associate degrees; requirements; reports; definitions'
+  identity_text: Career technical education districts; associate degrees; requirements; reports; definitions
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - program-approval
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: Lets a career technical education district offer associate degrees only for programs on the in-demand regional
+    education list, with accreditation and licensure requirements, the criteria the district board must weigh, notice to a nearby
+    public university or community college, and a report. Kept whole here as CTED law; applied-baccalaureate authorization stays
+    with the academic program approval corpus.
+- id: az-ars-15-185-01
+  sha256: "44a31b9f0dbb2dd8fef4599f777ccb55c08313bb6043206fa94b6af5726c252b"
+  url: https://www.azleg.gov/ars/15/00185-01.htm
+  format: html
+  citation: A.R.S. 15-185.01
+  title: 'A.R.S. 15-185.01: Charter school pupils attending career technical education districts; average daily membership calculation'
+  identity_text: Charter school pupils attending career technical education districts; average daily membership calculation
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: Average daily membership of a charter school pupil who also attends a career technical education district.
+- id: az-ars-15-910-01
+  sha256: "77c6544d505dfae41e520e7b0bd8e28430a030964962778ce8249be80980964b"
+  url: https://www.azleg.gov/ars/15/00910-01.htm
+  format: html
+  citation: A.R.S. 15-910.01
+  title: 'A.R.S. 15-910.01: School district budgets; career and technical education and vocational education center expenses'
+  identity_text: School district budgets; career and technical education and vocational education center expenses
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: A school district's budget for the expenses of a jointly owned and operated career and technical education and
+    vocational education center.
+- id: az-ars-15-943-02
+  sha256: "e88e39d34584f19f61b9e37c485a011501f0f121d56066565025748b32925491"
+  url: https://www.azleg.gov/ars/15/00943-02.htm
+  format: html
+  citation: A.R.S. 15-943.02
+  title: 'A.R.S. 15-943.02: Base support level for career technical education districts'
+  identity_text: Base support level for career technical education districts
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: The base support level for career technical education districts (the weight per ninth-through-twelfth-grade student).
+- id: az-ars-15-947-01
+  sha256: "fcd062f9e18287dd0cb74b6154981ebdd4f002a7244b1bbfa49879fb04a439ad"
+  url: https://www.azleg.gov/ars/15/00947-01.htm
+  format: html
+  citation: A.R.S. 15-947.01
+  title: 'A.R.S. 15-947.01: Revenue control limit; general budget limit; total capital budget limit for career technical education
+    districts'
+  identity_text: Revenue control limit; general budget limit; total capital budget limit for career technical education districts
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: The revenue control limit, general budget limit and total capital budget limit for career technical education
+    districts.
+- id: az-ars-15-962-01
+  sha256: "752a389bb05746622207822cc5f3ba0fadedf07b1ad93863ba9349798d5d3066"
+  url: https://www.azleg.gov/ars/15/00962-01.htm
+  format: html
+  citation: A.R.S. 15-962.01
+  title: 'A.R.S. 15-962.01: District additional assistance allocation for career technical education districts'
+  identity_text: District additional assistance allocation for career technical education districts
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: District additional assistance for a career technical education district.
+- id: az-ars-15-1231
+  sha256: "110a4d87c71333778aba3c080402e302ce4e2cfe50854c6bdefc0359d2928305"
+  url: https://www.azleg.gov/ars/15/01231.htm
+  format: html
+  citation: A.R.S. 15-1231
+  title: 'A.R.S. 15-1231: Career and technical education projects fund; use of monies; requirements'
+  identity_text: Career and technical education projects fund; use of monies; requirements
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - funding
+  - work-based-learning
+  - level-secondary
+  recheck: monthly
+  why_relevant: The school district's permanent career and technical education projects fund (proceeds of sales of items made
+    and services provided by CTE programs) and its permitted uses.
+- id: az-ars-15-1452
+  sha256: "37c28a01fa3c89a22acca1acf7b6417f9716f8ba8c1e38701b787715b439d23b"
+  url: https://www.azleg.gov/ars/15/01452.htm
+  format: html
+  citation: A.R.S. 15-1452
+  title: 'A.R.S. 15-1452: Evaluation of vocational and technological education programs'
+  identity_text: Evaluation of vocational and technological education programs
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - accountability
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: A community college district board evaluates its vocational and technological education programs once every five
+    years with business, industry and labor.
+- id: az-ars-15-249-15
+  sha256: "598a4e8b611d607ac226fb3c94921b2d020d66a9cba8def64c2c44b046a82d1f"
+  url: https://www.azleg.gov/ars/15/00249-15.htm
+  format: html
+  citation: A.R.S. 15-249.15
+  title: 'A.R.S. 15-249.15: Arizona industry credentials incentive program; distributions; report; fund'
+  identity_text: Arizona industry credentials incentive program; distributions; report; fund
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - credentials
+  - funding
+  - accountability
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The Arizona industry credentials incentive program: awards to districts, charter schools and career technical
+    education districts for graduates who earn an industry credential through a CTE course or program, with the in-demand list
+    from the Office of Economic Opportunity.'
+- id: az-ars-15-1265
+  sha256: "1aa097783dd31006044a5dc0c1e61782fcdbf505930644e513513749b1d2157d"
+  url: https://www.azleg.gov/ars/15/01265.htm
+  format: html
+  citation: A.R.S. 15-1265
+  title: 'A.R.S. 15-1265: Industry-recognized certification and licensure reimbursement fund; exemption; qualifications'
+  identity_text: Industry-recognized certification and licensure reimbursement fund; exemption; qualifications
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - credentials
+  - funding
+  - special-populations
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The industry-recognized certification and licensure reimbursement fund: exam costs for low-income students who
+    pass an exam related to a CTE program.'
+- id: az-ars-15-1283
+  sha256: "8d51241f0ba6a36e5b44f1f4207fae9ee35d5354c6546d7b678ed8b0213f978a"
+  url: https://www.azleg.gov/ars/15/01283.htm
+  format: html
+  citation: A.R.S. 15-1283(B)(3)
+  title: 'A.R.S. 15-1283: Career training and workforce program; grants; rules (paragraph B.3)'
+  identity_text: Career training and workforce program; grants; rules
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: '(a) Developing or expanding career and technical education programs that are tied'
+    section_end_before: 4. Procedures that will allow the department
+  why_relevant: 'The allowable uses of the Department of Education''s career training and workforce grants to school districts,
+    charter schools and career technical education districts (paragraph B.3, (a) to (h)). Three of them are CTE law: developing
+    or expanding CTE programs tied to high-wage, high-demand careers (a), CTE programs that prepare students to become classroom
+    teachers (b), and funding for ninth graders who persist to complete four-year CTE programs offered under 15-393 (h). The
+    slice is the whole list, (a) to (h), under its lead-in, so the three keep their context; the rest of 15-1283 and all of
+    15-1282 (the fund) are a general grade-nine at-risk grant program and are left out (spec, Scope: CTE-specific provisions of
+    general law, cut as slices).'
+- id: az-ars-15-1831
+  sha256: "b9b7c25a589353d38607929249e0d505295d1dd1fc399c99eaf577f7ecfd2739"
+  url: https://www.azleg.gov/ars/15/01831.htm
+  format: html
+  citation: A.R.S. 15-1831
+  title: 'A.R.S. 15-1831: Information on persons who have completed vocational programs; definitions'
+  identity_text: Information on persons who have completed vocational programs; definitions
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - accountability
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: The center for vocational education at an Arizona Board of Regents university publishes placement rates and average
+    salaries of persons completing vocational programs of community college districts and private vocational programs.
+- id: az-ars-15-203
+  sha256: "1b9727e2839e8313846a2a98fd272fbbb7c31715ff87b1eef32c0f131bfdc27a"
+  url: https://www.azleg.gov/ars/15/00203.htm
+  format: html
+  citation: A.R.S. 15-203(A)(24)
+  title: 'A.R.S. 15-203: Powers and duties; definition (paragraph A.24)'
+  identity_text: Powers and duties; definition
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: 'Arizona Legislature (Arizona Revised Statutes, as published on the Legislature''s website; page author: Arizona
+    Legislative Council)'
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 24. For purposes of federal law
+    section_end_before: 25. Develop and maintain
+  why_relevant: 'Of the State Board of Education''s general powers and duties, only paragraph 24 is CTE law: for purposes of federal
+    law the board serves as the state board for vocational and technological education and meets at least four times a year solely
+    for that purpose. The rest of 15-203 is general education law and is left out (spec, Scope: general education law, cut as
+    slices).'
+- id: az-perkins-plan
+  url: https://www.azed.gov/sites/default/files/2025/05/2025-2028-Perkins-Plan-Final.pdf
+  format: pdf
+  citation: 'Arizona Perkins V State Plan (edition in force not identified: the eligible agency''s files were not readable)'
+  title: Arizona Perkins V State Plan (current edition; text not read)
+  doc_type: perkins_plan
+  jurisdiction: arizona
+  issuing_body: Arizona State Board of Education, acting as the state board of vocational education (A.R.S. 15-784(B)); administered
+    by the Arizona Department of Education, Career and Technical Education Division
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The Arizona Department of Education''s host (www.azed.gov) refused the Fetcher: the CTE grants page (https://www.azed.gov/cte/grants)
+    and this PDF url each answered HTTP 403 with a Cloudflare managed challenge on 2026-12-03, after the Fetcher fell back to
+    its curl transport (ADR-0018), as did the State Board''s host azsbe.az.gov. Nothing else was tried (no retry, other client,
+    other User-Agent, proxy or cache). The plan''s title, edition and url are therefore NOT confirmed from bytes: this entry''s
+    url is the candidate that issue #26 and docs/research/06 name (sources there disagree on the edition: 2024-27, 2025-28, 2026-28),
+    and the entry is a placeholder for the owner to confirm or replace. A.R.S. 15-787(C), read in this run, requires the State
+    Board of Education to develop a state plan for career and technical education. Arizona''s 2024 WIOA combined plan is said
+    (06) to list no Perkins partner program, so the source of record would be the eligible agency''s own file (spec, Perkins plans
+    4); the WIOA portal''s plan search answered with an access-request page (bot gate) and was not worked around.'
+  why_relevant: The current Perkins V state plan is the central instrument of a state's CTE governance. Arizona's is held only
+    as a stub until azed.gov can be fetched honestly or the owner supplies the file.
+- id: watch-az-ars-title-15
+  url: https://www.azleg.gov/arsDetail/?title=15
+  format: html
+  citation: Arizona Revised Statutes, Title 15 (Education), section index
+  title: Arizona Revised Statutes, Title 15 (Education), section index
+  doc_type: statute
+  jurisdiction: arizona
+  issuing_body: Arizona Legislature (Arizona Revised Statutes, as published on the Legislature's website)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The official index of Title 15, the title of every statute seeded here: Chapter 3 Article 6 (career technical
+    education districts), Chapter 7 Article 5 (career and technical education and vocational education) and the finance and community
+    college sections listed in the seed. A new or repealed section shows here (the page is about 330 KB; its section rows are
+    what is watched).'
+- id: watch-az-governor-executive-orders
+  url: https://azgovernor.gov/executive-orders
+  format: html
+  citation: Executive Orders (Office of the Arizona Governor)
+  title: Executive Orders (Office of the Arizona Governor)
+  doc_type: executive_order
+  jurisdiction: arizona
+  issuing_body: Office of the Arizona Governor
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Governor's list of executive orders (five pages of 11, 11, 11, 11 and 6 orders, 2023 to 2026). None of the 50 titles listed on 2026-12-03
+    is a CTE order, so none is seeded; a new order on CTE or on the workforce cabinet's CTE duties would show here.
+left_out:
+- text: 'The Department of Education''s CTE grants page (https://www.azed.gov/cte/grants), where issue #26 says the eligible agency
+    posts its Perkins plan. It answered HTTP 403 (Cloudflare managed challenge) to the Fetcher on 2026-12-03, so no title or
+    content was read and it is not a watch entry (a drift run would meet the same refusal, and its title would come from no byte).
+    The plan stub (az-perkins-plan) carries the same host''s lead url; the plan page is unwatched in fact.'
+- text: 'Arizona Administrative Code (rules). The State Board of Education''s rules, including the rules the statutes call for
+    on the specialized CTE teaching certificate (A.R.S. 15-782.01(B)) and on complaints to the state board of vocational education
+    (15-782.02(C)), are published by the Secretary of State. Its hosts refused the Fetcher on 2026-12-03: apps.azsos.gov (the
+    Title 7 chapter file) and azsos.gov (the code page) each answered HTTP 403 with a Cloudflare managed challenge, so no rule''s
+    number, title or text was read. No fetched byte names a specific rule number, so no stub could be written without inventing
+    a citation: the rules are an open item for the owner, not a decision that there are none.'
+- text: State Board of Education and State Board of Vocational Education policy, and Department of Education CTE procedures (handbooks,
+    program-approval and CTE course approval guidance, the CTE course and program lists). The Board's host azsbe.az.gov and the
+    Department's host www.azed.gov each answered HTTP 403 (Cloudflare managed challenge) on 2026-12-03, so no policy, procedure
+    or designation list could be identified or read. A.R.S. 15-391 (read) says a CTED course is approved by the Department's career
+    and technical education division, and 15-787 (read) refers to minimum standards the state board of vocational education approves;
+    the instruments that carry them are not identified.
+- text: A.R.S. 15-781.01. The Legislature's page https://www.azleg.gov/ars/15/00781-01.htm answered HTTP 404 on 2026-12-03 and
+    the Title 15 index does not list a section 15-781.01 between 15-781 and 15-781.02. A 404 is not proof of withdrawal; the index
+    of record shows no such row, so there is nothing to seed.
+- text: 'Title 15 sections read in this run and left out. A.R.S. 15-1282 (career training and workforce fund): prints no CTE
+    term. (15-1283, the grant program, is seeded as a slice of paragraph B.3, its allowable uses.) 15-1464 and 15-1472 (community college STEM and workforce aid, workforce development accounts):
+    print none of the CTE terms. 15-701.01 (high school graduation requirements, 12,569 characters of text) prints none of the CTE terms.
+    15-707 (college and career readiness program for at-risk students): ''vocational'' appears only as a possible outcome. 15-217,
+    15-217.01 and 15-217.02 (adult education and workforce development performance measures and the continuing high school and
+    workforce training program): adult education owned by the sibling corpus 2; 15-217.02 paragraph 8 prints career technical
+    education instruction but the section is the program''s, not CTE law. 15-1898 (academic and vocational credit for current
+    and former military members): credit for prior learning, left to the sibling corpus 4 because the section is general (it
+    requires community colleges and universities to award academic or vocational credit toward degrees and vocational certificates
+    alike, and prints ''vocational'' as one of two kinds of credit, not as CTE law). Alaska kept its military-credit policy here
+    because that policy sat under its technical and vocational education program (AS 23.15.820); no Arizona CTE statute carries
+    this one. The owner may decide it belongs here.'
+- text: A.R.S. 15-203 beyond paragraph 24. The State Board of Education's general powers and duties (20,558 characters) are general
+    education law; only paragraph 24 (state board for vocational and technological education) is seeded, as a slice. Paragraph
+    24 holds every CTE-term hit in the section.
+- text: 'Title 15 as a whole. Only the Article 5 and Article 6 rows of the official index (15-781 to 15-791 and 15-391 to 15-398,
+    every row of each reconciled above: each is seeded; 15-781.01 is absent from the index) and the other rows whose index title
+    prints career and technical education, career technical education districts, vocational, industry credentials or career training
+    were read. The body text of the other Title 15 sections was not searched, so a CTE paragraph inside a general section (as
+    15-203(A)(24) is) may exist elsewhere in Title 15, and Arizona statutes in other titles (for example Title 41 on the Workforce
+    Arizona Council and Title 32 on private postsecondary vocational program licensing, which 15-1831 cites) were not read.'
+- text: 'Executive orders. The Governor''s list (azgovernor.gov/executive-orders, pages 0 to 4, 50 orders from January 2, 2023
+    to October 13, 2026, read on 2026-12-03) has no order on CTE. Executive Order 2024-04 (Creating the Governor''s Talent Ready
+    AZ Workforce Cabinet) was read in full on its own page: it is a workforce-development order that prints none of the CTE terms
+    and names no education agency among its cabinet members, so it is out (WIOA Title I and workforce programs are in no corpus).
+    Orders of earlier governors were not located on that site and are not reconciled.'
+- text: 'Perkins plan: the DOL WIOA State Plan Portal. Its plan search (https://wioaplans.dol.gov/plan-search) answered 200 with
+    an access-request page for anonymous users (''Due to increased bot traffic ... must request access'') on 2026-12-03 and was
+    not worked around, so whether Arizona''s WIOA combined plan lists Perkins was not checked; docs/research/06 says it does not.
+    ED''s State Plans page (octae.ed.gov, fetched 2026-12-03) links no Arizona plan and describes its Perkins State Plans and
+    Data Explorer as covering FY 2020-24 only; the Explorer is a script-loaded application and was not read.'
+- text: 'Community college and university system policy. Arizona has no single community college system board in this seed: the
+    State Board of Education is the state board for vocational education (A.R.S. 15-784(B)), and the community college districts
+    are governed by their own district boards (instruments of individual colleges and districts are out). The host https://www.azcommunitycolleges.edu
+    did not resolve (DNS) on 2026-12-03 and no other site was guessed at.'
+- text: 'Private postsecondary vocational program licensing (Title 32, Board for Private Postsecondary Education), named in A.R.S.
+    15-1831 and 15-790: not read, and owned by the sibling corpus for academic program approval or by no corpus (licensing of
+    private institutions).'

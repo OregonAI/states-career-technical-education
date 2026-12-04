@@ -1,0 +1,641 @@
+# California seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-03, with one exception: the urls of the three statute stubs ca-ec-12053, ca-ec-53070 and ca-ec-88827
+# are the Legislature's standard leginfo section addresses, built by the curator from the section numbers the Federal Perkins V State Plan cites, because no fetched page links them (each stub_reason says so). No drift run was made.
+# California files Perkins alone (cover Items G and H: 'No' to a WIOA combined plan), so its plan is the Department of Education's own Word file, not a DOL portal section. That file cannot be cut at the Plan Guide's
+# blocks by this ingester (the shared reader ignores a slice for a Word file), so the plan is a stub with that reason (see its stub_reason and the build report).
+# Blocked: leginfo.legislature.ca.gov (every Education Code address) and govt.westlaw.com (the California Code of Regulations) answered a Cloudflare managed challenge, so statutes are stubs and no rule is seeded; eight pages of
+# www.cde.ca.gov answered a Radware captcha page. None was retried or reached any other way. See left_out.
+# The Commission on Teacher Credentialing's leaflets are html pages whose article is read between the page title and the 'Last Updated' line (src/states/california.py); its host is served by the toolkit's curl transport after a
+# Cloudflare challenge to the Python client (ADR-0018).
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
+sources:
+- id: ca-perkins-plan
+  url: https://www.cde.ca.gov/ci/ct/gi/documents/cwpjacapr24item01att01.docx
+  format: docx
+  citation: California Federal Perkins V State Plan, FY 2024-27 (posted by the California Department of Education, April 2024)
+  title: Federal Perkins V State Plan
+  doc_type: perkins_plan
+  issuing_body: California State Board of Education, in collaboration with the Board of Governors of the California Community
+    Colleges; posted by the California Department of Education, which the cover page names as the eligible agency submitting
+    the plan
+  tags:
+  - governance
+  - funding
+  - accountability
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  stub: true
+  stub_reason: 'California files Perkins alone (cover Items G and H: ''No'' to a WIOA combined plan), so the source of record
+    is the eligible agency''s own file: the one Word file the Department of Education links as ''Federal Perkins V State Plan
+    (DOCX)'' from https://www.cde.ca.gov/ci/ct/pk/. It was fetched through the Fetcher on 2026-12-03 (HTTP 200, a Word file
+    of 339,940 bytes) and read in full through the toolkit''s Word reader (about 57,000 words, 2,903 lines). It is not ingested
+    because this repo''s ingester cannot cut it as the spec requires. The spec''s unit is one document per Plan Guide block
+    with the federal prompt wording left out (spec, Perkins plans 1 and 2); the file marks the blocks (I. Cover Page; II.
+    Narrative Descriptions: Introduction and Preview, A to D; III. Assurances; IV. Budget; V. State Determined Performance
+    Levels; Appendices A to E) and prints each federal prompt, then ''Response:'', then the state''s answer. The shared reader
+    in src/states/__init__.py (to_text) returns the whole file for a Word source and ignores `slice`, and a state module has
+    no hook on that path, so only the whole 57,000-word file could be committed, and with every federal prompt in it. That
+    is a defect in shared code, recorded in the build report and not edited in this state''s PR. A stub until a Word slice
+    path exists. The file is also the pre-submission draft: cover Item I reads ''This section will be updated once the Governor''s
+    signature is obtained'' and the date line reads ''Date: TBD''. An approved final copy was not found on the Department''s
+    page.'
+  why_relevant: 'California''s federal Perkins V State Plan for FY 2024-27 as the Department of Education posts it (April
+    2024): plan development and consultation, program administration and implementation (programs of study, program approval,
+    work-based learning, educators, special populations), fiscal responsibility, accountability and the state determined levels
+    of performance, with appendices.'
+  jurisdiction: california
+  recheck: quarterly
+- id: ca-perkins-plan-portal
+  url: https://perkins.ed.gov/
+  format: html
+  citation: California Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the
+    Perkins Web Portal
+  title: 'California Perkins V State Plan: cover page, assurances and certifications, and budget as filed in the Perkins Web
+    Portal'
+  doc_type: perkins_plan
+  issuing_body: California Department of Education; filed with the U.S. Department of Education, Office of Career, Technical,
+    and Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan submission are filed in ED''s Perkins Web Portal. The portal''s public page,
+    fetched through the Fetcher on 2026-12-03, is a ''Log On'' page (''Please login below'') with no plan content. The Department
+    of Education''s posted plan (ca-perkins-plan) carries a pre-submission cover page, assurances and budget form with the
+    Governor''s signature and the date still ''TBD''; the cover page, assurances and budget as filed are not published. A
+    stub until the portal exports are obtained (spec, Perkins plans 4; #11).'
+  why_relevant: The cover page, assurances and certifications and the budget are required parts of the plan submission (federal
+    Plan Guide) that California does not publish in filed form.
+  jurisdiction: california
+  recheck: quarterly
+- id: ca-cte-state-plan-2023
+  sha256: "fe709a260015740e5b2325496cac10e202ed9c23bc21cd8feb2a5a52a50d6f76"
+  url: https://www.cde.ca.gov/ci/ct/gi/documents/adoptedcacteplan2023.pdf
+  format: pdf
+  citation: 'California State Plan for Career Technical Education (CTE): A Vision for Equity and Excellence in CTE (adopted
+    March 10, 2023)'
+  title: California State Plan for Career Technical Education (CTE)
+  identity_text: California State Plan for Career Technical Education
+  doc_type: policy
+  issuing_body: California Workforce Pathways Joint Advisory Committee (the State Board of Education and the Board of Governors
+    of the California Community Colleges), with staff of the California Department of Education and the California Community
+    Colleges Chancellor's Office
+  tags:
+  - governance
+  - programs-of-study
+  - work-based-learning
+  - accountability
+  - funding
+  - special-populations
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'The state-level strategic plan the Department of Education''s Perkins page links beside the federal plan
+    (''guidance to CTE interest holders on strengthening, aligning, and innovating CTE efforts''): its vision, key priorities
+    and themes, goals and strategies for years 1 to 3, long-term areas of focus, and the Joint Advisory Committee''s Guiding
+    Policy Principles and Essential Elements of a High-Quality College and Career Pathway.'
+  currency_note: 27 pages, every page with a text layer. The cover prints 'Adopted on March 10, 2023' and does not name the
+    adopting body; the Federal Perkins V State Plan says the plan was written by staff of the Department of Education and
+    the Chancellor's Office under the Joint Advisory Committee, and the plan's own text says it 'was developed under the purview
+    of the CWPJAC'. The issuing body here is read from those two sentences.
+  jurisdiction: california
+  recheck: quarterly
+- id: ca-ctc-cl-888
+  sha256: "d05edf30b41b7f84dac213a24946ce6b99c71c69476bcefc71722afa8f75148c"
+  url: https://www.ctc.ca.gov/credentials/leaflets/cl-888/
+  format: html
+  citation: Commission on Teacher Credentialing, Credential Leaflet CL-888
+  title: Designated Subjects Career Technical Education Teaching Credential Based on SB 1104 – Issued on or after January
+    1, 2009
+  identity_text: Designated Subjects (CL-888)
+  doc_type: policy
+  issuing_body: California Commission on Teacher Credentialing
+  tags:
+  - educators
+  - level-secondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'The Commission''s published requirements for the Designated Subjects Career Technical Education Teaching
+    Credential, the credential that authorizes teaching career technical, trade or vocational courses in grades twelve and
+    below and in classes organized primarily for adults: the 15 industry sectors, the three-year preliminary and five-year
+    clear requirements, work experience, program sponsors and National Board routes.'
+  jurisdiction: california
+  recheck: quarterly
+- id: ca-ctc-cl-786
+  sha256: "3d610fb538db507a77a0a9679304d235d82b1956290f972ed1fb5682bf194160"
+  url: https://www.ctc.ca.gov/credentials/leaflets/cl-786/
+  format: html
+  citation: Commission on Teacher Credentialing, Credential Leaflet CL-786
+  title: Designated Subjects Career Technical Education 30-Day Substitute Teaching Permit (CL-786)
+  doc_type: policy
+  issuing_body: California Commission on Teacher Credentialing
+  tags:
+  - educators
+  - level-secondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: The Commission's published requirements for the emergency permit that lets a person with three years of industry-sector
+    work experience substitute for up to 30 days in a program of technical, trade or vocational education.
+  jurisdiction: california
+  recheck: quarterly
+- id: ca-ctc-cl-895
+  sha256: "629f484324caec622f9480c84482f5303da3812e85295dab0f95b84b9977c2cd"
+  url: https://www.ctc.ca.gov/credentials/leaflets/cl-895/
+  format: html
+  citation: Commission on Teacher Credentialing, Credential Leaflet CL-895
+  title: Business and Industry Partnership Teacher Authorization (CL-895)
+  doc_type: policy
+  issuing_body: California Commission on Teacher Credentialing
+  tags:
+  - educators
+  - level-secondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: The Commission's published requirements for the Business and Industry Partnership Teacher Authorization, which
+    allows the holder to teach in career technical, trade or vocational courses in grades twelve and below and in classes
+    organized primarily for adults.
+  jurisdiction: california
+  recheck: quarterly
+- id: ca-cccco-perkins-manual
+  sha256: "8cdcad0da472cf85e7d8340e6f6f435cf08dc030cd02c2d1cd8dd5655503b574"
+  url: https://www.cccco.edu/-/media/CCCCO-Website/docs/manuals-guides/2025perkinsmanual15a11y.pdf
+  format: pdf
+  citation: 'California Community Colleges Chancellor''s Office, 2025 Monitoring and Technical Assistance Manual: California
+    Postsecondary Perkins V (A11Y 5/13/25)'
+  title: 2025 Monitoring and Technical Assistance Manual
+  identity_text: 2025 MONITORING AND TECHNICAL ASSISTANCE MANUAL
+  doc_type: procedure
+  issuing_body: California Community Colleges Chancellor's Office, Workforce and Economic Development Division
+  tags:
+  - funding
+  - accountability
+  - special-populations
+  - level-postsecondary
+  why_relevant: 'The Chancellor''s Office''s procedure for monitoring community college districts that receive Perkins V funds
+    and giving them technical assistance: risk-based selection, the core indicators, self-assessment, site visits, corrective
+    action plans, equipment and inventory, and the required and permissive local uses of funds. It states that district policies
+    ''must comply with this manual''.'
+  jurisdiction: california
+  recheck: quarterly
+  no_text_pages:
+  - 2
+  - 4
+  - 44
+  currency_note: 46 pages; pages 2, 4 and 44 are blank pages with no text layer (rendered and viewed as images 2026-12-03; page 44 shows
+    only a faint vertical edge line), listed in no_text_pages. The cover prints 'A11Y 5/13/25'.
+- id: ca-cccco-perkins-pd-handbook
+  sha256: "38cdc38be5d37b89f6bdcdc57805358f63c6add83b4b4885b3a4856e36d04f4a"
+  url: https://www.cccco.edu/wp-content/uploads/2026/09/perkins-v-project-directors-handbook-a11y.pdf
+  format: pdf
+  citation: California Community Colleges Chancellor's Office, Perkins V Project Director's Handbook (last updated September
+    2026)
+  title: Perkins V Project Director's Handbook
+  identity_text: Perkins V Project Director
+  doc_type: procedure
+  issuing_body: California Community Colleges Chancellor's Office, Workforce and Economic Development Division
+  tags:
+  - governance
+  - funding
+  - accountability
+  - programs-of-study
+  - level-postsecondary
+  why_relevant: 'The Chancellor''s Office''s handbook for the Perkins V project directors of community college districts:
+    the eligible agency and recipients in California, the state plan, district local applications and the comprehensive local
+    needs assessment, spending and reporting, core indicators and improvement plans, allocation of funds, and state-level
+    and local uses of funds.'
+  jurisdiction: california
+  recheck: quarterly
+- id: ca-cccco-wed-25-80
+  sha256: "3c09f9eeeaaaa204f29e3a63525372671864b039f0cd9a25cc75b7b545841ea4"
+  url: https://www.cccco.edu/-/media/CCCCO-Website/docs/memo/wed-25-80-perkins-2026-27-clna-guidance-memo-and-framework-a11y.pdf
+  format: pdf
+  citation: California Community Colleges Chancellor's Office, memorandum WED 25-80 (November 24, 2025)
+  title: Perkins FY 2026-27 Comprehensive Local Needs Assessment Guidance Memorandum
+  identity_text: WED 25-80
+  doc_type: procedure
+  issuing_body: California Community Colleges Chancellor's Office, Workforce and Economic Development Division
+  tags:
+  - accountability
+  - funding
+  - level-postsecondary
+  why_relevant: The Chancellor's Office memorandum on the FY 2026-27 comprehensive local needs assessment (CLNA) that each
+    of the 72 community college districts must complete and submit through NOVA with its Perkins local application, with the
+    CLNA Framework.
+  jurisdiction: california
+  recheck: quarterly
+- id: ca-cccco-wed-26-34
+  sha256: "87296837301d53d6b449643b6202074756c2460cdf2dd20c1ac6df6c202405a0"
+  url: https://www.cccco.edu/-/media/CCCCO-Website/docs/memo/wed-26-34-perkins-v-fy-2026-27-local-application-and-clna-guidance-a11y.pdf
+  format: pdf
+  citation: California Community Colleges Chancellor's Office, memorandum WED 26-34 (May 4, 2026)
+  title: Perkins V FY 2026-27 Local Application and Comprehensive Local Needs Assessment Guidance
+  identity_text: WED 26-34
+  doc_type: procedure
+  issuing_body: California Community Colleges Chancellor's Office, Workforce and Economic Development Division
+  tags:
+  - funding
+  - accountability
+  - level-postsecondary
+  why_relevant: 'The Chancellor''s Office memorandum on the FY 2026-27 Perkins V local application and CLNA: what the local
+    application consists of, the certification and submission deadline, review by regional monitors, and the headcount basis
+    of district allocations.'
+  jurisdiction: california
+  recheck: quarterly
+- id: ca-ec-12053
+  url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=12053
+  format: html
+  citation: Cal. Educ. Code, section 12053 (as cited by the Federal Perkins V State Plan)
+  title: Education Code section 12053 (heading not read at the official site)
+  doc_type: statute
+  issuing_body: California Legislature; published at the Legislative Counsel's leginfo.legislature.ca.gov
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  stub: true
+  stub_reason: 'The Legislature''s leginfo page for section 12053, requested through the Fetcher on 2026-12-03, was refused:
+    HTTP 403 with a Cloudflare managed challenge (cf-mitigated), to the Python client and again to the toolkit''s curl transport
+    under the same honest User-Agent (ADR-0018). The host refused every leginfo address requested in this run (this section
+    and the Education Code Part 28 chapter 9 index); no other client, agent string, proxy or cache was tried. The citation
+    is copied from the Federal Perkins V State Plan''s text (''EC Section 12053'' or ''EC 12053''); the section''s heading
+    and text were not read. The url is the Legislature''s standard section address for section 12053, built by the curator from that section number; it was not copied from any page the Fetcher returned.'
+  why_relevant: The statute the Federal Perkins V State Plan says designates the State Board of Education as the sole state
+    agency responsible for the administration or supervision of federal CTE programs and requires the State Board and the
+    Board of Governors to enter a memorandum of understanding (an advisory committee, shared planning, and delegation to the
+    Board of Governors of community college vocational programs). Whether the section is wholly CTE law is not confirmed until
+    the text is read.
+  jurisdiction: california
+  recheck: quarterly
+- id: ca-ec-53070
+  url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=53070
+  format: html
+  citation: Cal. Educ. Code, section 53070 (as cited by the Federal Perkins V State Plan)
+  title: Education Code section 53070 (heading not read at the official site)
+  doc_type: statute
+  issuing_body: California Legislature; published at the Legislative Counsel's leginfo.legislature.ca.gov
+  tags:
+  - funding
+  - level-secondary
+  - level-middle-grades
+  stub: true
+  stub_reason: 'The Legislature''s leginfo page for section 53070, requested through the Fetcher on 2026-12-03, was refused:
+    HTTP 403 with a Cloudflare managed challenge (cf-mitigated), to the Python client and again to the toolkit''s curl transport
+    under the same honest User-Agent (ADR-0018). The host refused every leginfo address requested in this run (this section
+    and the Education Code Part 28 chapter 9 index); no other client, agent string, proxy or cache was tried. The citation
+    is copied from the Federal Perkins V State Plan''s text (''EC Section 53070'' or ''EC 53070''); the section''s heading
+    and text were not read. The url is the Legislature''s standard section address for section 53070, built by the curator from that section number; it was not copied from any page the Fetcher returned.'
+  why_relevant: The statute the Federal Perkins V State Plan says established the Career Technical Education Incentive Grant
+    Program (CTEIG) as a recurring state-funded CTE program, amended by the Budget Act of 2021 (AB 130). Whether the section
+    is wholly CTE law is not confirmed until the text is read.
+  jurisdiction: california
+  recheck: quarterly
+- id: ca-ec-88827
+  url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=88827
+  format: html
+  citation: Cal. Educ. Code, section 88827 (as cited by the Federal Perkins V State Plan)
+  title: Education Code section 88827 (heading not read at the official site)
+  doc_type: statute
+  issuing_body: California Legislature; published at the Legislative Counsel's leginfo.legislature.ca.gov
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'The Legislature''s leginfo page for section 88827, requested through the Fetcher on 2026-12-03, was refused:
+    HTTP 403 with a Cloudflare managed challenge (cf-mitigated), to the Python client and again to the toolkit''s curl transport
+    under the same honest User-Agent (ADR-0018). The host refused every leginfo address requested in this run (this section
+    and the Education Code Part 28 chapter 9 index); no other client, agent string, proxy or cache was tried. The citation
+    is copied from the Federal Perkins V State Plan''s text (''EC Section 88827'' or ''EC 88827''); the section''s heading
+    and text were not read. The url is the Legislature''s standard section address for section 88827, built by the curator from that section number; it was not copied from any page the Fetcher returned.'
+  why_relevant: The statute the Federal Perkins V State Plan says established the K-12 component of the Strong Workforce Program
+    (K-12 SWP), annual CTE funding to strengthen career pathways from secondary to postsecondary education, administered by
+    the Chancellor's Office with the Department of Education. Whether the section is wholly CTE law is not confirmed until
+    the text is read.
+  jurisdiction: california
+  recheck: quarterly
+- id: ca-form-cde-perkins-intent-to-apply
+  url: https://www.cde.ca.gov/ci/ct/pk/documents/perkinsapplyform.pdf
+  format: pdf
+  citation: California Department of Education, Intent to Apply Form-Perkins (revised Aug-2024)
+  title: Intent to Apply
+  doc_type: procedure
+  issuing_body: California Department of Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A blank form: out by type (spec, Out: kept as stubs). Fetched through the Fetcher on 2026-12-03 (a PDF form
+    with fields for the LEA name, CDS code and signatures, to be emailed to the Perkins office by January 31). The page that
+    links it says a new or returning LEA must submit it before January 31 to be considered for funding beginning the following
+    July.'
+  why_relevant: The form a new or returning local educational agency must submit before January 31 to apply for Perkins funds
+    beginning the following July.
+  jurisdiction: california
+  recheck: quarterly
+- id: ca-form-cde-perkins-self-assessment
+  url: https://www.cde.ca.gov/ci/ct/pk/documents/perkinsvselfassess.docx
+  format: docx
+  citation: California Department of Education, Perkins V Local Educational Agency (LEA) Self-Assessment (posted December
+    2026)
+  title: Perkins V Local Educational Agency (LEA) Self-Assessment
+  doc_type: procedure
+  issuing_body: California Department of Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  stub: true
+  stub_reason: 'A blank questionnaire: out by type (spec, Out: kept as stubs). Fetched through the Fetcher on 2026-12-03 (a
+    Word file of Yes/No compliance questions with a sample-evidence column; it says it ''is for internal reflection only and
+    is not collected''). The page that links it calls it the tool used with the Federal Program Monitoring CTE instrument.'
+  why_relevant: The self-assessment tool aligned to the Department's Federal Program Monitoring CTE instrument, listed on
+    the Perkins page.
+  jurisdiction: california
+  recheck: quarterly
+- id: ca-form-cccco-perkins-travel
+  url: https://www.cccco.edu/-/media/CCCCO-Website/docs/perkins/perkins-v-out-of-state-travel-authorization-form-a11y.pdf
+  format: pdf
+  citation: California Community Colleges Chancellor's Office, Perkins Out-of-State Travel Request Authorization Form
+  title: Perkins Out-of-State Travel Request Authorization Form
+  doc_type: procedure
+  issuing_body: California Community Colleges Chancellor's Office, Workforce and Economic Development Division
+  tags:
+  - funding
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A form: out by type (spec, Out: kept as stubs). Listed on the Chancellor''s Office Perkins V page under that
+    name; its title and address are copied from that page. The form itself was not fetched.'
+  why_relevant: The authorization form a Perkins-funded community college district uses to request out-of-state travel, listed
+    on the Chancellor's Office page.
+  jurisdiction: california
+  recheck: quarterly
+- id: ca-form-cccco-clna-framework
+  url: https://www.cccco.edu/-/media/CCCCO-Website/docs/perkins/perkinsclnaframework202627002a11y.pdf
+  format: pdf
+  citation: California Community Colleges Chancellor's Office, Perkins V CLNA Reporting Framework for California Community
+    Colleges Template (FY 2026-27)
+  title: Perkins V CLNA Reporting Framework for California Community Colleges Template
+  doc_type: procedure
+  issuing_body: California Community Colleges Chancellor's Office, Workforce and Economic Development Division
+  tags:
+  - accountability
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A template: out by type (spec, Out: kept as stubs). Listed on the Chancellor''s Office Perkins V page under
+    that name, and the memorandum WED 25-80 (seeded) says it is attached to it: that PDF''s text, which is mirrored, prints a ''REPORTING FRAMEWORK'' section. The template''s own file was not fetched; its title and address are copied from the page.'
+  why_relevant: The reporting template each district completes for its comprehensive local needs assessment, listed on the
+    Chancellor's Office page.
+  jurisdiction: california
+  recheck: quarterly
+- id: watch-ca-cde-perkins
+  url: https://www.cde.ca.gov/ci/ct/pk/
+  format: html
+  citation: California Department of Education, Perkins (Career Technical Education) page
+  title: Perkins
+  doc_type: perkins_plan
+  issuing_body: California Department of Education
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: 'The plan page of record: lists the Federal Perkins V State Plan (DOCX), the California State Plan for CTE
+    (PDF), the Intent to Apply form, the self-assessment, monitoring and fiscal pages and the yearly allocation pages. A new
+    or approved plan shows up here first.'
+  jurisdiction: california
+  recheck: quarterly
+- id: watch-ca-cccco-perkins
+  url: https://www.cccco.edu/About-Us/Chancellors-Office/Divisions/Workforce-and-Economic-Development/Career-Education-Practices
+  format: html
+  citation: California Community Colleges Chancellor's Office, Strengthening Career and Technical Education for the 21st Century
+    Act (Perkins V) page
+  title: Strengthening Career and Technical Education for the 21st Century Act (Perkins V)
+  doc_type: procedure
+  issuing_body: California Community Colleges Chancellor's Office, Workforce and Economic Development Division
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: 'The Chancellor''s Office Perkins V page: the manual, handbook, memoranda, templates and forms for community
+    college districts (every link reconciled in left_out, a stub or a seed entry). A new memorandum or manual edition shows
+    up here first.'
+  jurisdiction: california
+  recheck: quarterly
+- id: watch-ca-ctc-leaflets
+  url: https://www.ctc.ca.gov/credentials/leaflets
+  format: html
+  citation: Commission on Teacher Credentialing, Applications, Forms, and Leaflets page
+  title: Applications, Forms, and Leaflets
+  doc_type: policy
+  issuing_body: California Commission on Teacher Credentialing
+  tags:
+  - educators
+  watch_only: true
+  why_relevant: The index of the Commission's credential leaflets, among them the Designated Subjects Career Technical Education
+    credential leaflets (CL-888, CL-786, CL-895); a new or renumbered CTE leaflet shows up here.
+  jurisdiction: california
+  recheck: quarterly
+- id: ca-ec-div-7-title-3-part-54-5
+  url: https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=EDC&division=7.&title=3.&part=54.5.&chapter=&article=
+  format: html
+  citation: Cal. Educ. Code, Division 7, Title 3, Part 54.5 (linked as 'Strong Workforce Program Education Code' by the Chancellor's
+    Office)
+  title: 'Education Code Division 7, Title 3, Part 54.5: Strong Workforce Program (heading not read at the official site)'
+  doc_type: statute
+  issuing_body: California Legislature; published at the Legislative Counsel's leginfo.legislature.ca.gov
+  tags:
+  - funding
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'The Legislature''s leginfo page for this part, requested through the Fetcher on 2026-12-03 at the address
+    the Chancellor''s Office''s Strong Workforce Program page links, was refused: HTTP 403 with a Cloudflare managed challenge
+    (cf-mitigated), to the Python client and again to the toolkit''s curl transport under the same honest User-Agent (ADR-0018);
+    no other client, agent string, proxy or cache was tried. Its citation is copied from that link (division 7, title 3, part
+    54.5); the part''s heading, its sections and their text were not read.'
+  why_relevant: 'The Strong Workforce Program statute the Chancellor''s Office links from its program page: the recurring
+    state investment in community college career technical education (CTE), regional consortia and the program''s seven areas.
+    Whether every section of the part is CTE law is not confirmed until the text is read.'
+  jurisdiction: california
+  recheck: quarterly
+- id: watch-ca-cccco-cte-state-plan
+  url: https://www.cccco.edu/About-Us/Chancellors-Office/Divisions/Workforce-and-Economic-Development/cte-state-plan
+  format: html
+  citation: California Community Colleges Chancellor's Office, Career Technical Education (CTE) State Plan page
+  title: Career Technical Education (CTE) State Plan
+  doc_type: policy
+  issuing_body: California Community Colleges Chancellor's Office, Workforce and Economic Development Division
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: The Chancellor's Office page that links its copy of the California State Plan for CTE (PDF); a new edition
+    of the state plan shows up here.
+  jurisdiction: california
+  recheck: quarterly
+- id: watch-ca-cccco-swp
+  url: https://www.cccco.edu/About-Us/Chancellors-Office/Divisions/Workforce-and-Economic-Development/Strong-Workforce-Program
+  format: html
+  citation: California Community Colleges Chancellor's Office, Strong Workforce Program (SWP) page
+  title: Strong Workforce Program (SWP)
+  doc_type: procedure
+  issuing_body: California Community Colleges Chancellor's Office, Workforce and Economic Development Division
+  tags:
+  - funding
+  - level-postsecondary
+  watch_only: true
+  why_relevant: 'The Strong Workforce Program page: the Education Code link, legislative reports, regional plans and the program''s
+    guidance; a new program guide or guidelines document shows up here.'
+  jurisdiction: california
+  recheck: quarterly
+- id: watch-ca-cccco-k12-swp
+  url: https://www.cccco.edu/About-Us/Chancellors-Office/Divisions/Workforce-and-Economic-Development/K12-Strong-Workforce
+  format: html
+  citation: California Community Colleges Chancellor's Office, K12 Strong Workforce Program (K12 SWP) page
+  title: K12 Strong Workforce Program (K12 SWP)
+  doc_type: procedure
+  issuing_body: California Community Colleges Chancellor's Office, Workforce and Economic Development Division
+  tags:
+  - funding
+  - level-secondary
+  watch_only: true
+  why_relevant: 'The K12 Strong Workforce Program page: its overview and the memoranda on requests for applications, awards
+    and apportionment of funds; a new program guide or request for applications shows up here.'
+  jurisdiction: california
+  recheck: quarterly
+left_out:
+- text: 'Executive order: Executive Order N-11-23 (August 31, 2023), the Master Plan for Career Education order, which the Federal Perkins V State
+    Plan cites for its text (https://www.gov.ca.gov/wp-content/uploads/2023/08/8.31.23-Career-Education-Executive-Order.pdf, fetched through the
+    Fetcher on 2026-12-03, HTTP 200, a 4.8 MB PDF whose text layer is the product of a scan: ''Paper Capture Plug-in'', with recognition errors
+    such as ''lmmunotherapy'' and ''$1 .7 billion''). It orders the State Board of Education President, the Labor and Workforce Development Agency
+    Secretary, GO-Biz and the Department of Rehabilitation to develop and submit to the Governor''s Office, on or before October 1, 2024, a proposed
+    Master Plan on Career Education that aligns the State''s career pathway programs, and the California Department of Human Resources to review
+    degree requirements. It does use terms on the CTE list in _meta/domain.yml: its text prints ''career pathway programs'' (''California''s recent investments to strengthen career
+    pathway programs include'') and ''California Youth Apprenticeships'' (which contains ''youth apprenticeship''), so the inclusion test is met on terms. It is left out of this
+    list on other grounds, for the owner to decide: it covers career education across K-12, the community colleges, CSU and UC (a cross-system order, not CTE law as such), its dated
+    deadlines have passed, and its text layer is the product of a scan (recognition errors) and may not be fit to mirror verbatim. A decision for the owner: seed it or leave it out. No other executive order on CTE was found; the Governor''s
+    site was not searched.'
+- text: 'Perkins plan, WIOA: the Federal Perkins V State Plan''s cover page answers ''No'' to submitting as part of a WIOA combined State Plan
+    (Items G and H), so there are no Perkins sections to cut from the DOL WIOA State Plan Portal; the portal was not read in this run. The ticket''s
+    lead says the 2024 portal plan lists Perkins as a partner program and has no Perkins section: UNVERIFIED here.'
+- text: 'Perkins plan, other copies: the Chancellor''s Office hosts its own copy of the California State Plan for CTE (the ''View the California
+    State Plan for Career Technical Education (CTE) (PDF)'' link on https://www.cccco.edu/About-Us/Chancellors-Office/Divisions/Workforce-and-Economic-Development/cte-state-plan,
+    a file named ...stateplanforcareertechnicaleducation2023v2a11y...). The Department of Education''s copy (ca-cte-state-plan-2023) is the one
+    seeded. The Chancellor''s Office copy was then fetched through the Fetcher on 2026-12-03 (HTTP 200, a 3.6 MB PDF, final address https://www.cccco.edu/wp-content/uploads/2023/11/cccco-california-state-plan-for-career-technical-education-2023-v2-a11y-00384.pdf, prints ''A11Y 10/19/23'' and no adoption date) and compared with the seeded copy: the two are the same plan, with the same sections and tables, but not word for word. The Chancellor''s Office copy is differently paginated and carries footnotes in a different place, and its text differs in places, for example ''Chancellor''s Office Vision 2030'' where the Department''s copy prints ''Vision for Success'', ''California''s desire is to have an overall statewide CTE system'' where it prints ''California will create an overall statewide CTE system'', and the Department''s sentences ''as a set these efforts are currently perceived by the field as disjointed'' and ''CTE continues to operate as an educational alternative rather than as a mainstream and core educational component'', which the Chancellor''s Office copy does not print. It is not known from the bytes which copy is the later edition: the Department''s file prints ''Adopted on March 10, 2023'' (PDF dated October 6, 2023); the Chancellor''s Office file is a later-dated accessible (A11Y) reissue (October 19, 2023; modified November 16, 2023) that prints no adoption date. Not seeded: the Chancellor''s Office copy was not mirrored. A decision for the owner: whether the Chancellor''s Office reissue is the plan''s newest edition (then seed it, or replace the Department''s copy), or the Department''s adopted copy stands.'
+- text: 'CTE statutes: https://leginfo.legislature.ca.gov, the Legislative Counsel''s site and the only official text of the Education Code, refused
+    every address requested in this run (the Education Code Part 28 chapter 9 index, sections 12053, 53070 and 88827, and Division 7 Title 3 Part
+    54.5): HTTP 403 with a Cloudflare managed challenge, to the Python client and to the toolkit''s curl transport. No other client, agent string,
+    proxy, cache or copy of the Code was used. So no index of California''s CTE statutes (secondary: the Career Technical Education Incentive
+    Grant, regional occupational centers and programs, work experience education, graduation and a-g provisions that name CTE; postsecondary:
+    the Strong Workforce Program, community college CTE faculty and program provisions) could be read, and the statutes seeded as stubs are only
+    those a fetched official document cites: Education Code sections 12053, 53070 and 88827 (cited by the Federal Perkins V State Plan) and Division
+    7, Title 3, Part 54.5 (linked by the Chancellor''s Office Strong Workforce Program page). Every other Education Code CTE provision is unlisted,
+    not judged out. The Federal Perkins V State Plan also cites sections 48800, 76004 (dual enrolment: general dual credit, corpus 4) and 87360
+    (community college faculty hiring criteria, general), which are not CTE-specific by that description and are not seeded.'
+- text: 'CTE rules: California Code of Regulations Title 5 (State Board of Education and Board of Governors rules) is published at https://govt.westlaw.com/calregs;
+    its index page, requested through the Fetcher on 2026-12-03, was refused: HTTP 403 with a Cloudflare managed challenge, to the Python client
+    and the curl transport. No rule was identified from an official index, and none is seeded. The Federal Perkins V State Plan cites Title 5
+    section 55002 (local curriculum approval, applicable to all community college curriculum, not CTE-specific) and the Chancellor''s Office''s
+    Program and Course Approval Handbook; no CTE-specific rule division was read. Title 5''s rules on Designated Subjects credentials (Commission
+    on Teacher Credentialing) are likewise unread.'
+- text: 'Program approval: the Chancellor''s Office''s Program and Course Approval Handbook, which the Federal Perkins V State Plan says CTE programs
+    must meet, was not fetched. It governs approval of all credit programs and courses of the community colleges, not CTE alone, so by the spec''s
+    boundary (academic program approval to corpus 3) it is not seeded here; the plan''s description of the CTE program approval steps is in the
+    plan (ca-perkins-plan, a stub for now). A decision for the owner if a CTE-only extract is wanted.'
+- text: 'State Board of Education and Board of Governors CTE policy: the State Board''s pages are on www.cde.ca.gov, whose pages (apart from the
+    Perkins page) answered with a Radware captcha page (see the next item), so no board CTE policy or item was read. The memorandum of understanding
+    between the State Board and the Board of Governors that Education Code section 12053 requires (an agreement: kept as a stub by type) was not
+    found. The Board of Governors'' policy pages at cccco.edu were not searched.'
+- text: 'cde.ca.gov: eight pages requested through the Fetcher on 2026-12-03 returned HTTP 200 with a 15 KB Radware bot-manager captcha page (''Radware
+    Captcha Page'', redirect to validate.perfdrive.com) instead of the page: https://www.cde.ca.gov/ci/ct/ (Career Technical Education), /ci/ct/rp/
+    (ROCP), /ci/ct/sf/ (Standards & Framework), /ci/ct/gi/ (General Information, the folder of the two plan documents), /re/lr/ (Laws & Regulations),
+    /ci/ct/sf/ctepathcodes.asp (CTE pathway definitions and coding guidance), /ci/ct/pk/perkinsallowables.asp (Perkins allowable and non-allowable
+    expenditures) and /ci/ct/pk/leaselfassess.asp (Perkins V Self-Assessment Guidance). The Perkins page (/ci/ct/pk/), requested first, answered
+    normally. Nothing was done to get past the captcha, and no page was requested twice. The documents (PDF and Word files) at cde.ca.gov answered
+    normally. The CDE''s CTE home, ROCP, standards, laws and coding-guidance pages are therefore unread and are not watch pages; their instruments
+    (ROCP and work experience education rules, the CTE pathway code list that may be binding on LEA reporting) are unlisted, not judged out.'
+- text: 'CTE Model Curriculum Standards: https://www.cde.ca.gov/ci/ct/sf/documents/ctestandards.pdf (a PDF the Fetcher returned on 2026-12-03,
+    135,000 words) is ''California Career Technical Education Model Curriculum Standards, Grades Seven Through Twelve, Adopted by the California
+    State Board of Education, May, 2005''. The Federal Perkins V State Plan names the ''2013 SBE-adopted California CTE Model Curriculum Standards
+    (CTEMCS)'' as the current standards, so this file is a replaced edition and, as only the current instrument is held (spec, In force only),
+    it is not seeded. The address of the 2013 edition could not be found because the standards page (/ci/ct/sf/) is blocked by the captcha above.
+    A guessed address for the CTE framework (/ci/ct/sf/documents/ctecafw.pdf) returned HTTP 404, from which nothing is concluded.'
+- text: 'cde.ca.gov Perkins page rows (https://www.cde.ca.gov/ci/ct/pk/, watched as watch-ca-cde-perkins), each reconciled: Federal Perkins V
+    State Plan (DOCX): stub ca-perkins-plan. California State Plan for CTE (PDF): document ca-cte-state-plan-2023. Intent to Apply (PDF): stub
+    ca-form-cde-perkins-intent-to-apply. Self-Assessment Tool (DOCX): stub ca-form-cde-perkins-self-assessment. Self-Assessment Guidance page
+    and CTE pathway definitions and coding guidance: refused by the captcha (see the cde.ca.gov item). Perkins allowable and non-allowable expenditures:
+    refused by the captcha. Program Grant Management System logon (www3.cde.ca.gov/pgms/logon.aspx, two links): a login page for grant applications,
+    not fetched. Education Department General Administrative Regulations (ecfr.gov title 34, two links): federal law, not this corpus. CSAM, the
+    California School Accounting Manual 2024 (PDF, ../../../fg/ac/sa/documents/csam2024complete.pdf): the accounting manual for all school funds,
+    general school finance, not fetched. Compliance Monitoring (/ta/cr), the 2026-27 LEAs selected for Cycle A onsite review and Cycle C online
+    review pages, the final allocations pages for fiscal years 2020-2021 to 2026-2027 (/fg/fo/r17/perkins20result.asp to perkins26result.asp),
+    the Federal Waiver Request page (/re/lr/wr/federalwaiver.asp), the Perkins forms and files, timeline, resources, special populations, postsecondary
+    status data, legislative report and contacts pages (forms.asp, timeline.asp, resources.asp, pops.asp, ctedatacollection.asp, legreport.asp,
+    contacts.asp), the CALPADS calendar and the mailing-list addresses: not requested. They are on the host whose other pages answered with a
+    captcha; they are lists of LEAs and yearly allocations, forms and information pages, not instruments of the kinds in scope, as far as the
+    page''s own descriptions say, and none was read.'
+- text: 'Chancellor''s Office Perkins V page rows (https://www.cccco.edu/About-Us/Chancellors-Office/Divisions/Workforce-and-Economic-Development/Career-Education-Practices,
+    watched as watch-ca-cccco-perkins), each reconciled: Perkins V Project Director''s Handbook (PDF): document ca-cccco-perkins-pd-handbook.
+    2025 Monitoring and Technical Assistance Manual (PDF): document ca-cccco-perkins-manual. WED 26-34 and the FY 2026-27 CLNA guidance memorandum
+    (WED 25-80): documents ca-cccco-wed-26-34 and ca-cccco-wed-25-80. Perkins Out-of-State Travel Request Authorization Form and the CLNA Reporting
+    Framework Template: stubs ca-form-cccco-perkins-travel and ca-form-cccco-clna-framework. Appendix C: Key Questions to Ask (PDF): printed in the WED 25-80 PDF (document ca-cccco-wed-25-80), whose pages also carry the CLNA Reporting Framework; the separate file was not fetched. The Perkins V NOVA Step by Step Headcount Certification Process (March 13, 2024) and FY 2026-27 Perkins Headcount Certification in NOVA (memorandum WED 26-04): not fetched; a user guide and a notice for a data system and its certification window, no instrument of the kinds in scope found by title. A decision for the owner for
+    WED 26-04, which is the same kind of memorandum as the two seeded. Perkins CTE Core Indicator Reports (datamart.cccco.edu) and the online
+    Perkins Local Application (nova.cccco.edu): data and application systems, not documents. 2025-26 California Community Colleges Compendium
+    of Allocations and Resources: an allocations compendium for all community college funds, not CTE-specific. Introduction to the California
+    Postsecondary Perkins V Manual webinar (slides, FAQs and a Zoom recording, May 2025), CCCAOE Spring 2026 Perkins pre-conference presentation
+    and its answer key, CCCAOE Fall 2026 presentation: training presentations, not instruments. MOA at-a-glance and California Postsecondary Methods
+    of Administration (MOA) 2025 Biennial Report: a civil rights compliance summary and report, not a CTE instrument. Regional Collaboration and
+    Coordination Grant (PDF, a request for applications for 2026-2031): a grant solicitation, not fetched. The federal Perkins V Act texts (govinfo
+    COMPS-3096, congress.gov PLAW-115publ224 and the Senate committee report): federal law, in federal-reference. Perkins IV page and Archived
+    Memos and Additional Resources: replaced or archived material. Search Memos and Official Documents: a general index of the Chancellor''s Office.'
+- text: 'Strong Workforce Program and K12 Strong Workforce Program pages (watched as watch-ca-cccco-swp and watch-ca-cccco-k12-swp; requested
+    through the Fetcher on 2026-12-03, HTTP 200): rows reconciled by group. The Education Code link: stub ca-ec-div-7-title-3-part-54-5. Strong
+    Workforce Program Legislative Reports 2020-2022, 2022-2023 and 2023-2024, the Overview presentation, the project plan development presentation,
+    the planning guide (November 2020) and the seven regional consortium plans (Bay Area, Central Valley Mother Lode, Inland Empire/Desert, Los
+    Angeles, North Far North, Orange County, San Diego and Imperial, South Central Coast): reports, presentations and regional plans of consortia,
+    not instruments; the regional plans are instruments of individual consortia. The SWP FAQ, base allocations and incentive funds, CTE LaunchBoard,
+    task force recommendations and archive pages, login pages (Vision Resource Center, NOVA), webinar recordings and the Labor Market Information
+    library: not fetched, information, data and training pages. K12 SWP: the K12 Overview page (/K12-Strong-Workforce/Program-Overview) not fetched;
+    the Round 7 request-for-applications memorandum (ESLEI 24-46), intent-to-award memoranda (WEDD 25-03, ESLEI 24-10, ESLEI 24-21), apportionment
+    and close-out memoranda (WED 25-14, WEDD 25-04, ESLEI 24-04, ESLEI 24-39) and the Pathway Coordinator distribution process (October 5, 2023),
+    the bidder''s conference presentation and the registration, Zoom and YouTube links: round-by-round grant notices and trainings, not fetched. Also by name, the same kind of round-by-round notice, listed on the page and not fetched: the Request for Application Release memoranda for Round Five (August 26, 2022) and Round 6 (August 25, 2023), the 2022-2023 Intent to Award (January 9, 2023), the Round Six and Round Six B Intent to Award memoranda (February 5 and April 16, 2024), the Round Seven Intent to Award (WEDD 25-03, January 29, 2025), the Fiscal Agent Close Out of Round Two (December 5, 2022) and the Pathway Coordinator and Technical Assistance Provider memorandum on the return of Year Two allocations (November 29, 2022).
+    The one-time request-for-applications memorandum (ESLEI 24-46) is the nearest to a procedure; a decision for the owner whether to seed it.
+    WEDD Memos (the Chancellor''s Office''s workforce memorandum index) and the other divisions'' pages (Apprenticeship Programs: in no corpus;
+    California Adult Education Program: adult education under WIOA Title II, corpus 2; Contract Education: customized training, in no corpus;
+    Nursing and Allied Health, Education Sector, Advisory Committee (EWDAC), Technical Assistance Providers, Regional Consortium Chairs, Regional
+    Monitors, Special Projects, Program Updates, Regional Sector Investments and Grant Opportunities): not requested.'
+- text: 'Commission on Teacher Credentialing leaflets page (https://www.ctc.ca.gov/credentials/leaflets, watched as watch-ca-ctc-leaflets; requested
+    through the Fetcher on 2026-12-03, HTTP 200; the toolkit used its curl transport after a Cloudflare challenge to the Python client and curl
+    was served): its 81 distinct leaflet addresses, each reconciled. Seeded: CL-888 (Designated Subjects Career Technical Education Teaching Credential),
+    CL-786 (Designated Subjects Career Technical Education 30-Day Substitute Teaching Permit) and CL-895 (Business and Industry Partnership Teacher
+    Authorization). Read and left out: CL-700 Designated Subjects Supervision and Coordination Credentials (0 uses of a CTE term in its text;
+    it applies to all designated subjects programs). Not read, left out because the leaflet''s title names no CTE term and the subject is general
+    teacher licensure or adult education (general education law and teacher licensure, except CTE-specific provisions; adult education under WIOA
+    Title II is corpus 2): CL-697b (Designated Subjects Adult Education Teaching Credentials) and CL-699 (Designated Subjects Special Subjects
+    Teaching Credentials), and the other 75 leaflets: AL-3, CL-380, 402a, 494, 501, 504, 505b (Career Substitute Emergency Teaching Permit: ''career''
+    here is the person''s career), 505d, 505p, 529, 533o-CLAD-BL, 533o-LIB, 533o-RSP, 535, 537, 560, 560c, 561, 561c, 562, 568, 574, 574c, 603,
+    606, 606c, 610, 621, 621a, 622, 623, 625, 627, 628b, 628c, 629, 635, 659, 667, 674m, 674s, 707b, 718, 828, 760GE, 892, 772, 797, 808, 808c,
+    808ca, 812, 818, 824, 834, 840, 852, 856, 858, 870, 871, 872, 879, 889, 890, 891, 893, 898, 900, 901, 902, 909, 910, 912 and 914. Index rows
+    that only say a leaflet ''has been replaced by'' another (CL-533o, 620a, 697a, 698a, 740, 760, 765 and 880) link to the replacement leaflet
+    and are not seeded. The leaflets summarise requirements set by the Education Code and Title 5, which could not be read (see above); the leaflet''s
+    authority statement (''as outlined below'') is its own, and whether the Commission treats a leaflet as binding is a question for the owner
+    (these three are typed policy).'
+- text: 'Eligible agency: the Federal Perkins V State Plan names the Department of Education as the eligible agency on its cover (Item B reads
+    ''(State Board of Education)'' beside ''California Department of Education''); Education Code section 12053, as the plan describes it, designates
+    the State Board of Education. The seed list names the Department as the issuer of the plan and does not decide the question.'
