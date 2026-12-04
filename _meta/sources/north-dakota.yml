@@ -1,0 +1,1515 @@
+# North Dakota seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Nothing was refused or blocked: every request returned 200. Hosts contacted: www.cte.nd.gov and ndlegis.gov, and also www.legis.nd.gov
+# (the address AreaCenterGuidelines.pdf prints for the Century Code; discovery requests for the Century Code index and chapter PDFs
+# only, all redirected to ndlegis.gov, where the ingester fetches).
+# Statutes are the Legislature's Century Code chapter PDFs (ndlegis.gov/cencode/<name>.pdf). The addresses are the ones the Century Code
+# index page prints for each chapter; no address was built from a pattern, so no chapter was requested that the index does not list.
+# A section is one entry (a section slice of a chapter PDF) unless the whole chapter is CTE law (15-20.1, 15-20.2).
+# The Administrative Code has no CTE title; see left_out. Policies and procedures are the PDFs the Department's own pages link.
+# Plan slices (slice: section_start, section_end_before) are strings printed in the text of the file at `url`. The plan's Plan Guide
+# prompts (set in the export's bold 17 pt face) are removed by the shared Perkins reader; the state's answers and the Department's
+# bold responses to public comments stay. Statute slices are cut at the printed section heading; '[end of file]' marks the end.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
+sources:
+- id: nd-perkins-plan-cover
+  sha256: "91d06f7307b1b55c95399b8dbe6b48070a4d658b90e48c578d9988acf94c0922"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/ND_State_Perkins_Plan.pdf
+  format: pdf
+  citation: North Dakota Perkins V State Plan, Year 1 (FY 2026), review form and Cover Page
+  title: Cover Page
+  identity_text: PERKINS V STATE PLAN FOR YEAR 1
+  doc_type: perkins_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education (the eligible agency), administered by the North Dakota
+    Department of Career and Technical Education; filed with the U.S. Department of Education, Office of Career, Technical, and
+    Adult Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: U.S. Department of Education
+    section_end_before: 'State Plan, Program Year 2026–2027
+
+      North Dakota
+
+      Narrative Descriptions – Plan Development and Consultation'
+  why_relevant: 'North Dakota files Perkins alone (cover item G, ''Submitting Perkins V State Plan as Part of a WIOA Combined State
+    Plan - Subsequent Years'', has ''No'' selected on the rendered page 2), so the source of record is the State Board''s own file:
+    one 43-page PDF, a Perkins portal export (PDFsharp, created 2026-05-19), cut at the export''s own section headings (spec, Perkins
+    plans 1, 4). The file''s first page is the U.S. Department of Education''s review form for ''PERKINS V STATE PLAN FOR YEAR
+    1, FY 2026 (July 1, 2026 – September 30, 2027)'': each of eight parts (cover page, narrative descriptions, statutory assurances,
+    EDGAR certifications, other forms, budget, and the secondary and postsecondary state determined performance levels) is marked
+    approved by a named reviewer on 04/16/2026 and the lines for the Program Administration and Accountability Branch Chief and
+    the Division Director are blank. Then the cover page: eligible agency (the State Board), the authorized representative and
+    the person responsible for the narrative and the budget. Item F selects ''Annual Revisions, covering PY 2026-27 – Narrative
+    Items'' and item G ''No'' (radio buttons are drawn, not text: read from the rendered page 2).'
+- id: nd-perkins-plan-a
+  sha256: "91d06f7307b1b55c95399b8dbe6b48070a4d658b90e48c578d9988acf94c0922"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/ND_State_Perkins_Plan.pdf
+  format: pdf
+  citation: North Dakota Perkins V State Plan, Year 1 (FY 2026), Narrative Descriptions, Plan Development and Consultation (Plan
+    Guide II.A)
+  title: Narrative Descriptions – Plan Development and Consultation
+  identity_text: PERKINS V STATE PLAN FOR YEAR 1
+  doc_type: perkins_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education (the eligible agency), administered by the North Dakota
+    Department of Career and Technical Education; filed with the U.S. Department of Education, Office of Career, Technical, and
+    Adult Education
+  tags:
+  - governance
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'State Plan, Program Year 2026–2027
+
+      North Dakota
+
+      Narrative Descriptions – Plan Development and Consultation'
+    section_end_before: 'State Plan, Program Year 2026–2027
+
+      North Dakota
+
+      Narrative Descriptions – Program Administration and Implementation'
+  why_relevant: 'How the plan was developed with the stakeholders section 122(c) names, the State''s 65 percent secondary and 35
+    percent postsecondary funding split, and the public-comment record: the 2019 comments and the Department''s responses and the
+    2024 comment on the performance levels. The Department''s responses are the State''s own text.'
+- id: nd-perkins-plan-b
+  sha256: "91d06f7307b1b55c95399b8dbe6b48070a4d658b90e48c578d9988acf94c0922"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/ND_State_Perkins_Plan.pdf
+  format: pdf
+  citation: North Dakota Perkins V State Plan, Year 1 (FY 2026), Narrative Descriptions, Program Administration and Implementation
+    (Plan Guide II.B)
+  title: Narrative Descriptions – Program Administration and Implementation
+  identity_text: PERKINS V STATE PLAN FOR YEAR 1
+  doc_type: perkins_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education (the eligible agency), administered by the North Dakota
+    Department of Career and Technical Education; filed with the U.S. Department of Education, Office of Career, Technical, and
+    Adult Education
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - career-advising
+  - educators
+  - special-populations
+  - credentials
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'State Plan, Program Year 2026–2027
+
+      North Dakota
+
+      Narrative Descriptions – Program Administration and Implementation'
+    section_end_before: 'State Plan, Program Year 2026–2027
+
+      North Dakota
+
+      Narrative Descriptions – Fiscal Responsibility'
+  why_relevant: The State Board's vision and Student Outcome Goals, programs of study and the process to approve programs (five-year
+    review and risk-based monitoring), the size, scope and quality definitions, the local application and comprehensive local needs
+    assessment, special populations and the preparation of teachers and faculty.
+- id: nd-perkins-plan-c
+  sha256: "91d06f7307b1b55c95399b8dbe6b48070a4d658b90e48c578d9988acf94c0922"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/ND_State_Perkins_Plan.pdf
+  format: pdf
+  citation: North Dakota Perkins V State Plan, Year 1 (FY 2026), Narrative Descriptions, Fiscal Responsibility (Plan Guide II.C)
+  title: Narrative Descriptions – Fiscal Responsibility
+  identity_text: PERKINS V STATE PLAN FOR YEAR 1
+  doc_type: perkins_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education (the eligible agency), administered by the North Dakota
+    Department of Career and Technical Education; filed with the U.S. Department of Education, Office of Career, Technical, and
+    Adult Education
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'State Plan, Program Year 2026–2027
+
+      North Dakota
+
+      Narrative Descriptions – Fiscal Responsibility'
+    section_end_before: 'State Plan, Program Year 2026–2027
+
+      North Dakota
+
+      Narrative Descriptions – Accountability for Results'
+  why_relevant: How the State approves eligible recipients and distributes funds between secondary and postsecondary (65 and 35
+    percent) and among consortia, adjusts the formula data, and sets its fiscal-effort baseline.
+- id: nd-perkins-plan-d
+  sha256: "91d06f7307b1b55c95399b8dbe6b48070a4d658b90e48c578d9988acf94c0922"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/ND_State_Perkins_Plan.pdf
+  format: pdf
+  citation: North Dakota Perkins V State Plan, Year 1 (FY 2026), Narrative Descriptions, Accountability for Results (Plan Guide
+    II.D)
+  title: Narrative Descriptions – Accountability for Results
+  identity_text: PERKINS V STATE PLAN FOR YEAR 1
+  doc_type: perkins_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education (the eligible agency), administered by the North Dakota
+    Department of Career and Technical Education; filed with the U.S. Department of Education, Office of Career, Technical, and
+    Adult Education
+  tags:
+  - accountability
+  - work-based-learning
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'State Plan, Program Year 2026–2027
+
+      North Dakota
+
+      Narrative Descriptions – Accountability for Results'
+    section_end_before: 'State Plan, Program Year 2026–2027
+
+      North Dakota
+
+      Statutory Assurances'
+  why_relevant: The secondary program quality indicator (work-based learning, with the State's definition, its 40-hour guidance,
+    the required documentation and the numerator and denominator), the procedure for setting the state determined levels of performance,
+    the response to public comment and how performance gaps are addressed. The file's page 36 has no text.
+- id: nd-perkins-plan-other-forms
+  sha256: "91d06f7307b1b55c95399b8dbe6b48070a4d658b90e48c578d9988acf94c0922"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/ND_State_Perkins_Plan.pdf
+  format: pdf
+  citation: North Dakota Perkins V State Plan, Year 1 (FY 2026), Other Forms (General Education Provisions Act section 427)
+  title: Other Forms
+  identity_text: PERKINS V STATE PLAN FOR YEAR 1
+  doc_type: perkins_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education (the eligible agency), administered by the North Dakota
+    Department of Career and Technical Education; filed with the U.S. Department of Education, Office of Career, Technical, and
+    Adult Education
+  tags:
+  - special-populations
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'State Plan, Program Year 2026–2027
+
+      North Dakota
+
+      Other Forms'
+    section_end_before: North Dakota Budget
+  why_relevant: The section 427 assurance and the narrative pages where the State says its plan meets it (Perkins plan section
+    II.B items 1.b, 1.d and 2.c.iv).
+- id: nd-perkins-plan-budget
+  sha256: "91d06f7307b1b55c95399b8dbe6b48070a4d658b90e48c578d9988acf94c0922"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/ND_State_Perkins_Plan.pdf
+  format: pdf
+  citation: North Dakota Perkins V State Plan, Year 1 (FY 2026), Budget (Perkins V allocation, PY 2026-27)
+  title: North Dakota Budget
+  identity_text: PERKINS V STATE PLAN FOR YEAR 1
+  doc_type: perkins_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education (the eligible agency), administered by the North Dakota
+    Department of Career and Technical Education; filed with the U.S. Department of Education, Office of Career, Technical, and
+    Adult Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: North Dakota Budget
+    section_end_before: North Dakota State Determined Performance Levels - Secondary
+  why_relevant: 'The budget as filed: the $5,909,176 allocation, state administration and leadership, the reserve, and the secondary
+    and postsecondary split of the allocation to eligible recipients, with the state match.'
+- id: nd-perkins-plan-sdpl-secondary
+  sha256: "91d06f7307b1b55c95399b8dbe6b48070a4d658b90e48c578d9988acf94c0922"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/ND_State_Perkins_Plan.pdf
+  format: pdf
+  citation: North Dakota Perkins V State Plan, Year 1 (FY 2026), State Determined Performance Levels, Secondary
+  title: North Dakota State Determined Performance Levels - Secondary
+  identity_text: PERKINS V STATE PLAN FOR YEAR 1
+  doc_type: perkins_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education (the eligible agency), administered by the North Dakota
+    Department of Career and Technical Education; filed with the U.S. Department of Education, Office of Career, Technical, and
+    Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: North Dakota State Determined Performance Levels - Secondary
+    section_end_before: North Dakota State Determined Performance Levels - Postsecondary
+  why_relevant: The baseline and the state determined levels for the secondary core indicators 1S1 to 5S3 as filed in the portal,
+    which include the work-based learning level at 2 percent growth per year the Board adopted after the 2024 public comment.
+- id: nd-perkins-plan-sdpl-postsecondary
+  sha256: "91d06f7307b1b55c95399b8dbe6b48070a4d658b90e48c578d9988acf94c0922"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/ND_State_Perkins_Plan.pdf
+  format: pdf
+  citation: North Dakota Perkins V State Plan, Year 1 (FY 2026), State Determined Performance Levels, Postsecondary
+  title: North Dakota State Determined Performance Levels - Postsecondary
+  identity_text: PERKINS V STATE PLAN FOR YEAR 1
+  doc_type: perkins_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education (the eligible agency), administered by the North Dakota
+    Department of Career and Technical Education; filed with the U.S. Department of Education, Office of Career, Technical, and
+    Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: North Dakota State Determined Performance Levels - Postsecondary
+    section_end_before: 'State Plan, Program Year 2026–2027
+
+      North Dakota
+
+      State Plan Certification'
+  why_relevant: The baseline and the state determined levels for the postsecondary core indicators 1P1 to 3P1 as filed in the portal.
+- id: nd-ndcc-15-20-1
+  sha256: "12dfd4a514aec49ba816e4ee08f0c38cd307adef14f7700150dbae977aa84ad4"
+  url: https://ndlegis.gov/cencode/t15c20-1.pdf
+  format: pdf
+  citation: N.D.C.C. ch. 15-20.1
+  title: Career and Technical Education
+  doc_type: statute
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Legislative Assembly (Legislative Council publishes the Century Code)
+  tags:
+  - governance
+  - funding
+  - educators
+  - career-advising
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The State''s career and technical education chapter: the State Board for Career and Technical Education (the Perkins
+    eligible agency), its director, its powers and duties (federal acts, funds, teacher qualifications and certification), reimbursement
+    of approved schools, annual approval of an area center''s curriculum, and the career advisor certificate. The whole chapter
+    is taken (spec, Corpus rules 4). Sections 15-20.1-08 to 15-20.1-10, 15-20.1-12 to 15-20.1-16 and 15-20.1-17 to 15-20.1-20
+    are printed as repealed and stay in the chapter''s text; sections 15-20.1-16.2 (science, technology, engineering and mathematics
+    grants), 15-20.1-22 (grants for innovation) and 15-20.1-23 (elementary student entrepreneurship) are in force, use no CTE term
+    and come with the chapter as out-of-scope sections recorded in left_out.'
+- id: nd-ndcc-15-20-2
+  sha256: "96b4a28c3d0c333e50daed06aa6787490725b6e5a1e70f6a0666168bff7cb87f"
+  url: https://ndlegis.gov/cencode/t15c20-2.pdf
+  format: pdf
+  citation: N.D.C.C. ch. 15-20.2
+  title: Area Career and Technology Centers
+  doc_type: statute
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Legislative Assembly (Legislative Council publishes the Century Code)
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'Area career and technology centers: the State Board''s approval of a center''s plan, center boards, the participating
+    districts'' assessments, distribution of state funds, joining and withdrawing, and the rules the State Board makes for centers.
+    The whole chapter is CTE law.'
+- id: nd-ndcc-15-1-14-23
+  sha256: "91b5a0f34d17d71ff5e013b16ea7d44dacaf761d6999403fcbab919856afb7bb"
+  url: https://ndlegis.gov/cencode/t15-1c14.pdf
+  format: pdf
+  citation: N.D.C.C. §§ 15.1-14-23 to 15.1-14-32
+  title: 'Area career and technology center directors: evaluation, dismissal and nonrenewal'
+  identity_text: Area career and technology center - Director - Evaluation
+  doc_type: statute
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Legislative Assembly (Legislative Council publishes the Century Code)
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 15.1-14-23. Area career and technology center - Director - Evaluation.
+    section_end_before: '[end of file]'
+  why_relevant: 'Sections 15.1-14-23 to 15.1-14-32, the last ten sections of the administrators chapter, which are all about the
+    director of an area career and technology center (evaluation, grounds for dismissal, discharge, suspension, nonrenewal). Cut
+    as a section slice of chapter 15.1-14 (spec, Out: general education law).'
+- id: nd-ndcc-15-10-57
+  sha256: "235b41245e2fcabae740c8fd2b9386d56000d119881f7fa1a1aa4071fd884b69"
+  url: https://ndlegis.gov/cencode/t15c10.pdf
+  format: pdf
+  citation: N.D.C.C. § 15-10-57
+  title: Unified workforce, vocational, and technical education program system
+  doc_type: statute
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Legislative Assembly (Legislative Council publishes the Century Code)
+  tags:
+  - governance
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 15-10-57. Unified workforce, vocational, and technical education program system.
+    section_end_before: 15-10-58. Workforce education advisory council
+  why_relevant: 'The State Board of Higher Education''s duty to maintain a unified system of workforce training, vocational and
+    technical education programs at the institutions it controls and to revise offerings to the state''s workforce needs. One section
+    cut from chapter 15-10 (spec, Out: general education law).'
+- id: nd-ndcc-15-10-75
+  sha256: "235b41245e2fcabae740c8fd2b9386d56000d119881f7fa1a1aa4071fd884b69"
+  url: https://ndlegis.gov/cencode/t15c10.pdf
+  format: pdf
+  citation: N.D.C.C. § 15-10-75
+  title: Workforce education innovation program
+  doc_type: statute
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Legislative Assembly (Legislative Council publishes the Century Code)
+  tags:
+  - funding
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 15-10-75. Workforce education innovation program - Report to legislative
+    section_end_before: 15-10-76. Institutions of higher education
+  why_relevant: The State Board of Higher Education's awards to its institutions (except UND and NDSU) to create or enhance programs
+    that meet the workforce needs of business and industry, with the biennial report. One section cut from chapter 15-10.
+- id: nd-ndcc-12-46-25
+  sha256: "ab29a7eb5993ad752e294d9eb24a296b7f83e928a9912142dd0a25b8f85871ef"
+  url: https://ndlegis.gov/cencode/t12c46.pdf
+  format: pdf
+  citation: N.D.C.C. § 12-46-25
+  title: Youth correctional center career and technical education shop revolving fund
+  doc_type: statute
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Legislative Assembly (Legislative Council publishes the Century Code)
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 12-46-25. Youth correctional center career and technical education shop revolving
+    section_end_before: 12-46-26. Restrooms and shower rooms
+  why_relevant: The revolving fund the North Dakota Youth Correctional Center keeps at the Bank of North Dakota to buy parts and
+    supplies for students' career and technical education training projects (Perkins V's individuals in state institutions). One
+    section cut from chapter 12-46.
+- id: nd-ndcc-15-1-01-02
+  sha256: "093836e9e3ee3ecdea793724c33ae46aec7ab12acae0954e5dfe9d08114ac886"
+  url: https://ndlegis.gov/cencode/t15-1c01.pdf
+  format: pdf
+  citation: N.D.C.C. § 15.1-01-02
+  title: Joint meetings of the State Board of Public School Education, the State Board of Higher Education, the Education Standards
+    and Practices Board and the State Board for Career and Technical Education
+  identity_text: Joint meetings
+  doc_type: statute
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Legislative Assembly (Legislative Council publishes the Century Code)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 15.1-01-02. Joint meetings
+    section_end_before: 15.1-01-03. State board of public school education
+  why_relevant: The State Board for Career and Technical Education meets once a year with the three other education boards to
+    coordinate elementary and secondary, career and technical, and higher education programs (the section's own purposes 1 to 6).
+    One section cut from chapter 15.1-01. The Century Code index prints its name with the Board's name, a CTE term; the build first
+    left it out unread, and the chapter PDF fetched 2026-12-04 shows it is a duty of the Board.
+- id: nd-board-theory-of-action
+  sha256: "095a210f4d8fc7e3213675fe0b4f1c7491375372a4606a0234ce4c85213e7ec3"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Board%20Documents/Theory_of_Action_and_Board_Guardrails.pdf
+  format: pdf
+  citation: State Board for CTE, Theory of Action and Board Guardrails
+  title: Theory of Action and Board Guardrails
+  doc_type: policy
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The State Board's statement of how it expects access to quality programs, qualified educators and industry partnerships
+    to raise the number of CTE students and concentrators, and the five guardrails on its own operation. Linked from the Board's
+    About page as a Board document.
+- id: nd-board-student-outcome-goals
+  sha256: "d952249deb0ab072330712dc892875a2e4069db7ad552dfccc34cfea9e04aa26"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Board%20Documents/Board_Student_Outcome_Goals.pdf
+  format: pdf
+  citation: State Board for CTE, Board Student Outcome Goals (printed 11/4/2026)
+  title: Board Student Outcome Goals
+  doc_type: policy
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education
+  tags:
+  - accountability
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The three Student Outcome Goals the Board adopted (CTE concentrators, workforce-ready graduates, enrollment in
+    CTE courses and centers), their goal progress measures, and the Director Guardrails with progress measures. The Perkins plan
+    restates Goals 1 to 3 in its narrative.
+- id: nd-board-monitoring-calendar
+  sha256: "e71a051b2caeb3f5cd41732a65f351ed7264c8793a10e98618e133fde8c3fbc6"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Board%20Documents/MonitoringCalendar.pdf
+  format: pdf
+  citation: State Board for CTE, Monitoring Calendar 2023-2028
+  title: Monitoring Calendar
+  doc_type: policy
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education
+  tags:
+  - accountability
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The calendar by which the Board reviews each Student Outcome Goal, goal progress measure and Director Guardrail,
+    evaluates its Director and itself, and takes input from partner agencies. Linked from the Board''s About page as a Board document.
+    A grid: read as the PDF prints it.'
+- id: nd-secondary-program-approval-policy
+  sha256: "176a6920a5ff131e104d65379399d196d4b31aaca0cfdc9d0ad706e36487a1f0"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/Secondary_Program_Approval_Policy.pdf
+  format: pdf
+  citation: State Board for CTE, Secondary Program Approval Policy (approved February 24, 2025)
+  title: Secondary Program Approval Policy
+  doc_type: policy
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education
+  tags:
+  - program-approval
+  - educators
+  - career-advising
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The requirements for an approved secondary instructional program (credits, class size, certified teacher, curriculum,
+    student leadership, facilities, advisory committee, hands-on time, CTE center programs) and for an approved career development
+    program. The Secondary Program Funding Policy and the Area Center Guidelines make it the test for funding.
+- id: nd-secondary-program-funding-policy
+  sha256: "7f4c085901c19fcbfb3f50facdfbf367a1e16dd4503dce44acc8834f046124a3"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/Secondary_Funding_Policy_with_Appendix_2026.pdf
+  format: pdf
+  citation: State Board for CTE, Secondary Program Funding Policy (approved October 27, 2025) with Appendix I (approved March 1,
+    2026)
+  title: Secondary Program Funding Policy
+  doc_type: policy
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education
+  tags:
+  - funding
+  - program-approval
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'How the State funds secondary CTE programs and CTE centers: base, performance (concentrator and work-based learning
+    targets) and center access and operations allocations, funding for new, expanding, transferring and reinstated programs, the
+    annual expenditure report and audit, with Appendix I''s 2026-27 dollar amounts.'
+- id: nd-equipment-instructional-materials-policy
+  sha256: "fc8cd2ccd874b37aa1d3176900ab399a410fc24319e7f5ca86722a484b37ffc7"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/Equip_Instructional_Material_Policy.pdf
+  format: pdf
+  citation: State Board for CTE, Equipment and Instructional Materials Policies and Procedures (effective October 15, 2018)
+  title: Equipment and Instructional Materials Policies and Procedures
+  doc_type: policy
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: When equipment and instructional materials may be bought with State Board CTE funds and reimbursed, with the Budget
+    & Reimbursement Process.
+- id: nd-enrollment-data-policy
+  sha256: "18edf76d47e122017a132f2bdd9bf275a0fbff8293ba062317480ffdcfdba4a0"
+  url: https://www.cte.nd.gov/sites/default/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/DataPolicy.pdf
+  format: pdf
+  citation: ND CTE, Enrollment Data Policy
+  title: Enrollment Data Policy
+  doc_type: policy
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The rule that a district or institution that does not enter its federal accountability data completely and accurately
+    in STARS or the college data collection by the due date is ineligible for the next year's federal funding, and how eligibility
+    is reinstated. Linked as 'Enrollment Data Policy' on the Budgeting & Finance page and 'State Board Data Policy' on the Administration
+    page.
+- id: nd-secondary-licensing-policy
+  sha256: "5eb3ad75ba2591b93553509bac9e98f5cb243b3477928f4f25c6b726b7a087eb"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Educators/TeacherCert/Secondary_Licensing_Policy.pdf
+  format: pdf
+  citation: State Board for CTE, Secondary Licensing & Certification Policy (approved 4/28/2025, updated 8/1/2025)
+  title: Secondary Licensing & Certification Policy
+  doc_type: policy
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education
+  tags:
+  - educators
+  - career-advising
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The licensure options and requirements for secondary CTE teachers, administrators and career development staff
+    that the State Board sets, by program area (the State Board prescribes the qualifications and certification of CTE teachers
+    under N.D.C.C. 15-20.1-03).
+- id: nd-postsecondary-instructor-certification-standards
+  sha256: "4ee614c458eaf6bc932856faa18cec6a4bfc9233c83e35d597d85aa6ff63f15d"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Educators/TeacherCert/PS_CertStandards.pdf
+  format: pdf
+  citation: State Board for CTE, Postsecondary Instructor Certification Standards
+  title: Postsecondary Instructor Certification Standards
+  doc_type: policy
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education
+  tags:
+  - educators
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: Who must be certified, the education and industry certification required, the length of the credential and renewal
+    for postsecondary CTE instructors, and how a postsecondary instructor may seek secondary certification.
+- id: nd-consortium-policies
+  sha256: "b9eb03e556c431359851f07c0ec154dae52c85db22ca7517f530cbddce39d69d"
+  url: https://www.cte.nd.gov/sites/default/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/ConsortiumPolicies.pdf
+  format: pdf
+  citation: ND CTE, Carl D Perkins Consortium Policies and Procedures
+  title: Consortium Policies and Procedures
+  doc_type: policy
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: What the members of a Perkins consortium agree to (fiscal agent, manager, meetings, accountability data, no sub-granting).
+    Written under the 2006 Act and still linked from the Budgeting & Finance page; it says two meetings a year where the Perkins
+    V Procedural Methods say one (an owner question).
+- id: nd-area-center-guidelines
+  sha256: "b2379f330b73b0edff36cd4d247761638438d5e41ce772c62b5138fd343fb4bd"
+  url: https://www.cte.nd.gov/sites/www/files/documents/AreaCTCs/AreaCenterGuidelines.pdf
+  format: pdf
+  citation: 'ND CTE, Guidelines: Area Career and Technology Center (August 2025)'
+  title: Area Career and Technology Center Guidelines
+  identity_text: Area Career and Technology Centers in North Dakota Law
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Department''s guidelines for area centers under N.D.C.C. chapter 15-20.2: membership, center board, assessment
+    of member districts, director credential, budgeting, at least three approved programs, faculty and withdrawal. They tie a center''s
+    programs to the Program Approval Policy and its funding to the Funding Policy.'
+- id: nd-vision-visit-overview
+  sha256: "3a593c673984136a1f43719446493512a798d47f83bdbd0482445c2f64a1aba8"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Evaluations/Overview.pdf
+  format: pdf
+  citation: ND CTE, Team Vision Visit overview (printed 6/19/2026)
+  title: Team Vision Visit
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - accountability
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'How the Department reviews programs: a self-review every five years, an on-site review with commendations, recommendations
+    and violations, a written report in 30 days and a plan of action in 90 days, schools chosen by risk assessment. The Program
+    Vision Visits page says Perkins requires the visits.'
+- id: nd-standards-of-quality
+  sha256: "99f9c889eb0235850e6a1868f40b7ae72d773460460cee9393d8a8ca0f3fcafd"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Evaluations/Standards.pdf
+  format: pdf
+  citation: ND CTE, Standards of Quality for All Approved Programs at the Secondary and Postsecondary Level (printed 6/19/2026)
+  title: Standards of Quality
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - program-approval
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The Department's Standards of Quality (instructional organization, curriculum, personnel, enrollment, facilities,
+    advisory committees, student career development, CTSOs, work-based learning, and the rest) against which an approved program
+    is reviewed. The Perkins plan's quality definition says a quality CTE program meets the CTE standards.
+- id: nd-perkins-procedural-methods
+  sha256: "00648704cccb2b1ad47a4f671cb9db73378187a856dc795ccc31f09537829c02"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/PerkinsProcedureGuide.pdf
+  format: pdf
+  citation: ND CTE, Perkins V Procedural Methods (5/22/2020)
+  title: Procedural Methods
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The accounting, consortium, payment, amendment and equipment procedures that local recipients follow for Perkins
+    V funds.
+- id: nd-perkins-approved-local-uses
+  sha256: "e8bddcf4459263764f8475e0b10042467fcf8627a711133f985f8c64a5695fc1"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/PerkinsAllowableUseofFunds.pdf
+  format: pdf
+  citation: ND CTE, Approved Local Uses of Federal Perkins V Funds, Section 135
+  title: Approved Local Uses of Federal Perkins V Funds
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The Department's list of the required and permissible local uses of Perkins V funds, with its supplement-not-supplant
+    statement.
+- id: nd-perkins-allocations
+  sha256: "3e299401dcadf629bafdd838954efe30670004f9176b21217b38a57e8164cd7b"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/PerkinsAllocationTable.pdf
+  format: pdf
+  citation: ND CTE, FY2027 Carl D Perkins Allocations (consortiums)
+  title: Carl D Perkins Allocations
+  identity_text: CARL D PERKINS ALLOCATIONS
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The FY2027 annual plan amount for each Perkins consortium, with its fiscal agent and member schools (a designation
+    list that fixes who receives which allocation).
+- id: nd-cooperative-arrangements-guide
+  sha256: "a0e9d1a5f8d59302cd3e37cd64b0d94821dbf4469b4d153b81bf279132dae50f"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/CoopAgreementsGuide.pdf
+  format: pdf
+  citation: ND CTE, Cooperative Arrangements Procedures Guide (revised 11/5/2020)
+  title: Cooperative Arrangements Procedures Guide
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education
+  tags:
+  - funding
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The State Board's policy and procedures for sharing programs between schools and centers, including the incentive
+    for online and ITV delivery.
+- id: nd-fiscal-activity-schedule
+  sha256: "3fa79d94f0bef422596214e13c6b5b19a1ee6aaf680c7ed5cde0231510581605"
+  url: https://www.cte.nd.gov/sites/default/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/Activity_Schedule_Due_Dates.pdf
+  format: pdf
+  citation: ND CTE, Fiscal Activity Schedule (revised June 2026)
+  title: Fiscal Activity Schedule
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The yearly due dates for the Perkins annual plans and revised budgets, master teaching schedules, course outlines,
+    advisory minutes, the annual expenditure report, maintenance-of-effort data, the needs assessment, local applications and claims,
+    with the rule that missing a deadline forfeits funding. The Funding Policy links it.
+- id: nd-salary-percent-of-time-table
+  sha256: "1b3851f088e6c37066fb2e2c5acd852e32154478288c8a8c7a8ef9141ad6fabc"
+  url: https://www.cte.nd.gov/sites/default/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/SalaryPercentofTimeTable.pdf
+  format: pdf
+  citation: ND CTE, Percent of Time Table
+  title: Percent of Time Table
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The table that converts class periods taught into the percent of time of an instructor's salary reimbursed, with
+    its rule on a second preparation period.
+- id: nd-bus-route-reimbursement-procedure
+  sha256: "33064eb5de4be9cdf27220ff444390475f5f70250ca7e749b727b1b19b004233"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/Bus_Route_Reimbursement_Procedure.pdf
+  format: pdf
+  citation: State Board for CTE, Bus Route Reimbursement Funding Procedure
+  title: Bus Route Reimbursement Funding Procedure
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota State Board for Career and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  why_relevant: How the State reimburses the first year of a new bus route to an area career and technology center or a school
+    district's shared CTE program.
+- id: nd-wbl-guidance
+  sha256: "56a72c57412419864ef6a43446bc717dd97d1a17b351c73a2236d073d146fb44"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/WBL_Guidance.pdf
+  format: pdf
+  citation: ND CTE, Work-based Learning Guidance
+  title: Work-based Learning Guidance
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - work-based-learning
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The Department's definitions, hours, documentation and Career Ready Practices requirements for the work-based learning
+    that counts toward the secondary program quality indicator and the Funding Policy's work-based learning target. The Word copy
+    of the same guidance is left out as a duplicate.
+- id: nd-wbl-coordinator-endorsement
+  sha256: "4c68a744cacdaad970794186621514dde15674d8cdc2bd02238566b29f85b8c6"
+  url: https://www.cte.nd.gov/sites/www/files/documents/WBL/WBLEndorsement.pdf
+  format: pdf
+  citation: ND CTE, Work-based Learning Coordinator Endorsement
+  title: Work-based Learning Coordinator Endorsement
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - educators
+  - work-based-learning
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The endorsement that lets a trained coordinator be teacher of record for work-based learning experiences in every
+    program area.
+- id: nd-wbl-coordinator-endorsement-renewal
+  sha256: "39a97a13d81a53358412160172cd58ea14340cf6a5dade160517c35dc9490637"
+  url: https://www.cte.nd.gov/sites/default/files/documents/WBL/WBLEndorsementRenewal.pdf
+  format: pdf
+  citation: ND CTE, Work-based Learning Coordinator Endorsement Renewal
+  title: Work-based Learning Coordinator Endorsement Renewal
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - educators
+  - work-based-learning
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The provisional two-year endorsement and what a coordinator must show to renew it.
+- id: nd-size-scope-quality-definitions
+  sha256: "832cfedbb66f0340a552d6ae8b03da6b998df079e7f88005e4a8801edd0777ab"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/SizeScopeQualityDefinitions.pdf
+  format: pdf
+  citation: 'ND CTE, Perkins V: Size, Scope, Quality Definitions'
+  title: 'Perkins V: Size, Scope, Quality Definitions'
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - program-approval
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The Department's definitions of size, scope and quality that a secondary or postsecondary program must meet to
+    receive Perkins funds (section 135); the Program Approval Policy and the Funding Policy both refer to them.
+- id: nd-indicator-definitions
+  sha256: "5b04396af58f3172686d1b0d1da30ac5ef6ce0c12695644be954a410f5ac87fa"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/IndicatorDefinitions.pdf
+  format: pdf
+  citation: ND CTE, Perkins V Secondary and Postsecondary Measure Indicator Definitions
+  title: Secondary and Postsecondary Measure Indicator Definitions
+  identity_text: Perkins V Secondary Measure Indicator Definitions
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The definition, cohort, numerator and denominator of each Perkins V core and program quality indicator the State
+    reports. A table: read as the PDF prints it.'
+- id: nd-clna-application-guide
+  sha256: "32afda17e1b307684bdb43cc0db80bdb03b660269128c4ff47735e9ee9623bed"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/CLNA_and_Guidance.pdf
+  format: pdf
+  citation: ND CTE, Perkins V Comprehensive Local Needs Assessment and Application Guide
+  title: Comprehensive Local Needs Assessment and Application Guide
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The Department's guide and worksheet through which each eligible recipient completes the required comprehensive
+    local needs assessment and the local application. The Perkins plan (II.B.2.g) names the Department's CLNA guidelines.
+- id: nd-clna-requirement-overview
+  sha256: "8baf83f24c289c1c3b59267d1bd92a1db178dac4a2e19a81bef5db4df409ace5"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/CLNA_Guidance_Overview.pdf
+  format: pdf
+  citation: ND CTE, Perkins V Comprehensive Local Needs Assessment Requirement
+  title: Perkins V Comprehensive Local Needs Assessment Requirement
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The Department's two-page statement of the four required elements of the needs assessment and who supplies the
+    data.
+- id: nd-consortium-membership-change-requirements
+  sha256: "65d335e1359f1f5ff0d2e8e6143a2e915c5f20b699f88c29523cd2963d63b17c"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/PerkinsConsortiumMembershipChangeRequirements.pdf
+  format: pdf
+  citation: ND CTE, Carl D. Perkins Consortium Membership Change Requirements
+  title: Carl D. Perkins Consortium Membership Change Requirements
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The steps and the February 1 deadline for a district or college to join or leave a Perkins consortium.
+- id: nd-industry-certifications
+  sha256: "d9f981a0d9ca65fd145e496dfd0527c20363c8c2adebdc9f9e2860e8a080e0b3"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/IndustryCertsCredentials.pdf
+  format: pdf
+  citation: ND CTE, North Dakota Career and Technical Education Industry Certifications (printed 8/17/2026)
+  title: North Dakota Career and Technical Education Industry Certifications
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The list of industry certifications and credentials the Department recognizes, with the governing body, the MIS03
+    course code and the course each belongs to. Linked from the Perkins page under Resource Links. Whether the list is binding
+    is an owner question.
+- id: nd-area-center-members
+  sha256: "ed7b8718ee4a31e67df36311596a208a1a6edbf518428edc10f0e6424e437bef"
+  url: https://www.cte.nd.gov/sites/www/files/documents/AreaCTCs/Area_Center_Members.pdf
+  format: pdf
+  citation: 'ND CTE, Area Career and Technology Centers: member school districts and secondary programs offered 2026-27'
+  title: Area Career and Technology Centers
+  identity_text: Secondary Programs Offered 2026-27
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The Department's list of the area centers, the 137 member school districts of each and the secondary programs each
+    center offers in 2026-27 (chapter 15-20.2 and the Area Center Guidelines). Linked from the Administration page as 'List of
+    Area Centers and Member Schools'. Whether the list is binding is an owner question.
+- id: nd-emerging-technology-guidelines
+  sha256: "7d6f527a1b99eff272931c8f693e780532ad695b4976fb2ad14b54c7fe30da2f"
+  url: https://www.cte.nd.gov/sites/www/files/documents/Grant_Opportunities/GuidelinesEmergingTechnology.pdf
+  format: pdf
+  citation: ND CTE, Emerging Technology Guidelines and Policies (February 15, 2006, revised June 23, 2026)
+  title: Emerging Technology Guidelines and Policies
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - funding
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Department''s rules for the Emerging Technology program: allowed uses of funds, the 20 percent training cap,
+    approval of equipment and modules and the consortium requirements.'
+- id: nd-perkins-local-application-template
+  url: https://www.cte.nd.gov/sites/default/files/documents/Perkins/Perkins_Local_Application.pdf
+  format: pdf
+  citation: ND CTE, Perkins V Local Application Template
+  title: Perkins V Local Application Template
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A template known only by its link text (the file was not fetched or read in this run, so it is not confirmed blank); the spec keeps forms and blank templates as stubs (Corpus rules; _meta/CLAUDE.md). Linked on the
+    cte.nd.gov Perkins V State Plan page as 'Perkins V Local Application Template'; not fetched in this run.
+  why_relevant: The template the eligible agency requires of recipients under section 134(b); the plan (II.B.2.f) says the application
+    is collected in the BRP portal.
+- id: nd-perkins-consortium-agreement-form
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/PerkinsConsortiumAgreement.pdf
+  format: pdf
+  citation: ND CTE, Consortium Agreement Form
+  title: Consortium Agreement Form
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A agreement form known only by its link text (the file was not fetched or read in this run, so it is not confirmed blank); the spec keeps forms and blank templates as stubs (Corpus rules; _meta/CLAUDE.md). Linked
+    on the cte.nd.gov Perkins V State Plan page as 'Consortium Agreement Form'; not fetched in this run.
+  why_relevant: The form a Perkins consortium's members sign.
+- id: nd-perkins-consortium-change-form
+  url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/PerkinsConsortiumChangeForm.pdf
+  format: pdf
+  citation: ND CTE, Consortium Membership Change Form
+  title: Consortium Membership Change Form
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A form known only by its link text (the file was not fetched or read in this run, so it is not confirmed blank); the spec keeps forms and blank templates as stubs (Corpus rules; _meta/CLAUDE.md). Linked on the cte.nd.gov
+    Perkins V State Plan page as 'Consortium Membership Change Form'; not fetched in this run.
+  why_relevant: The form the Consortium Membership Change Requirements name as step 1.
+- id: nd-vision-visit-checklist
+  url: https://www.cte.nd.gov/sites/www/files/documents/Evaluations/Checklist.pdf
+  format: pdf
+  citation: ND CTE, Vision Visit Checklist (printed 6/19/2026)
+  title: Vision Visit Checklist
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A checklist of check boxes (read through the Fetcher on 2026-12-04: a list of rooms and materials a school prepares,
+    with its own check boxes, printed 6/19/2026); the spec keeps forms and blank templates as stubs.'
+  why_relevant: The school's checklist for a Team Vision Visit; the visit's procedure is nd-vision-visit-overview.
+- id: nd-new-program-approval-process
+  url: https://www.cte.nd.gov/sites/www/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/ProgramApprovalProcess.pdf
+  format: pdf
+  citation: ND CTE, New Program Approval Process (6/29/2022)
+  title: New Program Approval Process
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A one-page flowchart set as a picture: the PDF''s text layer holds only its title and the date ''6/29/2022'' (13
+    words); the steps (local application, the Department''s review of the CLNA, facilities, instructor plan, work-based learning,
+    course descriptions, leadership and budget form, the State Director''s concurrence, the Board''s decision) are in the image
+    (rendered and read 2026-12-04). This corpus has no OCR yet (src/CLAUDE.md), so a picture with no text is a stub.'
+  why_relevant: The Department's process for approving a new program, linked as 'Program Approval Process' next to the Program
+    Approval Policy.
+- id: nd-equipment-request-form-sfn-15263
+  url: https://www.cte.nd.gov/sites/www/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/Equip_Instructional_Material_15263.pdf
+  format: pdf
+  citation: ND CTE, Equipment and Instructional Materials Request (SFN 15263)
+  title: Equipment and Instructional Materials Request
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A request form (SFN 15263) known only by its link text (the file was not fetched or read in this run, so it is not confirmed blank); the spec keeps forms and blank templates as stubs (Corpus rules; _meta/CLAUDE.md).
+    Linked on the cte.nd.gov Budgeting & Finance page as 'Equipment and Instructional Materials, SFN 15263'; not fetched in this
+    run.
+  why_relevant: The form named by the Equipment and Instructional Materials Policies and Procedures.
+- id: nd-interim-reimbursement-form-sfn-15251
+  url: https://www.cte.nd.gov/sites/www/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/Request_Interim_Reimburs_15251.pdf
+  format: pdf
+  citation: ND CTE, Request for Interim Reimbursement (SFN 15251)
+  title: Request for Interim Reimbursement
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A request form (SFN 15251) known only by its link text (the file was not fetched or read in this run, so it is not confirmed blank); the spec keeps forms and blank templates as stubs (Corpus rules; _meta/CLAUDE.md).
+    Linked on the cte.nd.gov Budgeting & Finance page as 'Request for Interim Reimbursement, SFN 15251'; not fetched in this run.
+  why_relevant: The form the Perkins V Procedural Methods require for federal funds before a final reimbursement claim.
+- id: nd-licensing-renewal-application-sfn-61255
+  url: https://www.cte.nd.gov/sites/www/files/documents/Educators/TeacherCert/admin_ps_renewal_app_61255.pdf
+  format: pdf
+  citation: ND CTE, Five-Year Renewal Application (SFN 61255)
+  title: Five-Year Renewal Application
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - educators
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A application form (SFN 61255) known only by its link text (the file was not fetched or read in this run, so it is not confirmed blank); the spec keeps forms and blank templates as stubs (Corpus rules; _meta/CLAUDE.md).
+    Linked on the cte.nd.gov Teacher Licensing page as 'Five-Year Renewal Application, SFN 61255'; not fetched in this run.
+  why_relevant: The postsecondary instructor's five-year renewal application.
+- id: nd-marketing-minor-equivalency-sfn-58266
+  url: https://www.cte.nd.gov/sites/www/files/documents/Educators/TeacherCert/Marketing_Minor_Equivalency_Endorsement_58266.pdf
+  format: pdf
+  citation: ND CTE, Content Area Minor Equivalency Endorsement (SFN 58266)
+  title: Content Area Minor Equivalency Endorsement
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - educators
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A endorsement application (SFN 58266) known only by its link text (the file was not fetched or read in this run, so it is not confirmed blank); the spec keeps forms and blank templates as stubs (Corpus rules; _meta/CLAUDE.md).
+    Linked on the cte.nd.gov Teacher Licensing page as 'Content Area Minor Equivalency Endorsement, SFN 58266'; not fetched in
+    this run.
+  why_relevant: The Marketing Education minor equivalency endorsement application.
+- id: nd-occupational-work-experience-verification-sfn-50986
+  url: https://www.cte.nd.gov/sites/www/files/documents/Educators/TeacherCert/Occupational_Work_Experience_Verification_50986.pdf
+  format: pdf
+  citation: ND CTE, Occupational Work Experience Verification (SFN 50986)
+  title: Occupational Work Experience Verification
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - educators
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A verification form (SFN 50986) known only by its link text (the file was not fetched or read in this run, so it is not confirmed blank); the spec keeps forms and blank templates as stubs (Corpus rules; _meta/CLAUDE.md).
+    Linked on the cte.nd.gov Teacher Licensing page as 'Occupational Work Experience Verification, SFN 50986'; not fetched in this
+    run.
+  why_relevant: The form that verifies the work experience a licence requires.
+- id: nd-tutor-credential-application-sfn-59309
+  url: https://www.cte.nd.gov/sites/www/files/documents/Educators/TeacherCert/Special_Populations_Tutor_Credential_59309.pdf
+  format: pdf
+  citation: ND CTE, Tutor Credential Application (SFN 59309)
+  title: Tutor Credential Application
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - educators
+  - special-populations
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A application form (SFN 59309) known only by its link text (the file was not fetched or read in this run, so it is not confirmed blank); the spec keeps forms and blank templates as stubs (Corpus rules; _meta/CLAUDE.md).
+    Linked on the cte.nd.gov Teacher Licensing page as 'Tutor Credential Application, SFN 59309'; not fetched in this run.
+  why_relevant: The special populations tutor credential application.
+- id: nd-secondary-license-checklist
+  url: https://www.cte.nd.gov/sites/www/files/documents/Educators/TeacherCert/ChecklistSecondaryLicense.pdf
+  format: pdf
+  citation: ND CTE, Secondary Health Sciences and Trade, Industry & Technical Education License Checklist
+  title: Secondary License Checklist
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - educators
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A checklist known only by its link text (the file was not fetched or read in this run, so it is not confirmed blank); the spec keeps forms and blank templates as stubs (Corpus rules; _meta/CLAUDE.md). Linked on
+    the cte.nd.gov Teacher Licensing page as 'Secondary - Health Sciences and Trade, Industry & Technical Education License Checklist';
+    not fetched in this run.
+  why_relevant: The applicant's checklist for the secondary health sciences and trade, industry and technical licence.
+- id: nd-postsecondary-credential-checklist
+  url: https://www.cte.nd.gov/sites/default/files/documents/Educators/TeacherCert/ChecklistPostsecondaryCredential.pdf
+  format: pdf
+  citation: ND CTE, Postsecondary Health Sciences and Trade, Industry & Technical Education Licence Checklist
+  title: Postsecondary Credential Checklist
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - educators
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A checklist known only by its link text (the file was not fetched or read in this run, so it is not confirmed blank); the spec keeps forms and blank templates as stubs (Corpus rules; _meta/CLAUDE.md). Linked on
+    the cte.nd.gov Teacher Licensing page as 'Postsecondary - Health Sciences and Trade, Industry & Technical Education License
+    Checklist'; not fetched in this run.
+  why_relevant: The applicant's checklist for the postsecondary credential.
+- id: watch-nd-perkins-state-plan
+  url: https://www.cte.nd.gov/PerkinsStatePlan
+  format: html
+  citation: ND CTE, Perkins V State Plan page
+  title: Perkins V State Plan
+  doc_type: perkins_plan
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The plan page of record: the plan export, the SDPL revision files, the CLNA, local application and consortium
+    documents, and the resource links. A new plan or revision shows up here first.'
+- id: watch-nd-budgeting-finance
+  url: https://www.cte.nd.gov/budgeting-finance
+  format: html
+  citation: ND CTE, Budgeting & Finance page
+  title: Budgeting & Finance
+  doc_type: policy
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - funding
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The policy and procedure library for funding: the program approval and funding policies, consortium and equipment
+    policies, the BRP, forms and travel.'
+- id: watch-nd-teacher-licensing
+  url: https://www.cte.nd.gov/teacher-licensing
+  format: html
+  citation: ND CTE, Teacher Licensing page
+  title: Teacher Licensing
+  doc_type: policy
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - educators
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The State Board's licensing policy and postsecondary certification standards, the application forms and the credential
+    pathways.
+- id: watch-nd-program-vision-visits
+  url: https://www.cte.nd.gov/program-vision-visits
+  format: html
+  citation: ND CTE, Program Vision Visits page
+  title: Program Vision Visits
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - accountability
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The Vision Visit procedures, standards, checklist and the five-year schedule.
+- id: watch-nd-about-board
+  url: https://www.cte.nd.gov/about
+  format: html
+  citation: ND CTE, About page (State Board and Board Documents)
+  title: About
+  doc_type: policy
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: Lists the Board's members and its Board documents (Monitoring Calendar, Student Outcome Goals, Theory of Action
+    and Board Guardrails).
+- id: watch-nd-board-meetings
+  url: https://www.cte.nd.gov/cte-meetings
+  format: html
+  citation: ND CTE, CTE Meetings page (State Board meetings, packets and minutes)
+  title: CTE Meetings
+  doc_type: policy
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The Board's packets and minutes, where a policy's adoption or change is recorded (the Board's Policy and Procedure
+    Manual subcommittees meet in 2025 and 2026).
+- id: watch-nd-administration
+  url: https://www.cte.nd.gov/EducAdm
+  format: html
+  citation: ND CTE, Administration page
+  title: Administration
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: STARS reporting, Area Center Guidelines, civil rights compliance, grant opportunities and forms.
+- id: watch-nd-work-based-learning
+  url: https://www.cte.nd.gov/WBL
+  format: html
+  citation: ND CTE, Work-based Learning page
+  title: Work-based Learning
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - work-based-learning
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The work-based learning guidance, coordinator endorsement and grant documents.
+- id: watch-nd-standards-frameworks
+  url: https://www.cte.nd.gov/standards-frameworks-course-codes
+  format: html
+  citation: ND CTE, Standards, Frameworks & Course Codes page
+  title: Standards, Frameworks & Course Codes
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - programs-of-study
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The program-area standards and per-course frameworks the Department publishes (left out of the seed list, see left_out);
+    a change here is a question for the owner.
+- id: watch-nd-coordinated-plans-of-study
+  url: https://www.cte.nd.gov/coordinated-plans-study
+  format: html
+  citation: ND CTE, Coordinated Plans of Study page
+  title: Coordinated Plans of Study
+  doc_type: procedure
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Department of Career and Technical Education
+  tags:
+  - programs-of-study
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The yearly coordinated plans of study by program area (left out, see left_out).
+- id: watch-nd-century-code-index
+  url: https://ndlegis.gov/general-information/north-dakota-century-code/index.html
+  format: html
+  citation: North Dakota Legislative Branch, Century Code index
+  title: North Dakota Century Code
+  doc_type: statute
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Legislative Branch
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The Century Code's table of contents, which prints each chapter's PDF address; read for every chapter and section
+    name with a CTE term. A very large page (about 9.5 MB).
+- id: watch-nd-admin-code-index
+  url: https://ndlegis.gov/agency-rules/north-dakota-administrative-code/index.html
+  format: html
+  citation: North Dakota Legislative Branch, Administrative Code index
+  title: North Dakota Administrative Code
+  doc_type: rule
+  jurisdiction: north-dakota
+  issuing_body: North Dakota Legislative Branch
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The Administrative Code's table of contents. It has no title for the State Board for Career and Technical Education;
+    read for CTE terms in the Public Instruction, Education Standards and Practices and Public School Education titles.
+left_out:
+- text: 'Perkins plan file, parts of the 43-page export not seeded: page 37 (Statutory Assurances), page 38 (EDGAR Certifications)
+    and page 43 (State Plan Certification). Their wording is the federal Plan Guide''s own (six statutory assurances each ending
+    with its Perkins V citation, eight EDGAR certifications, one certification sentence), which spec, Perkins plans 2 leaves out;
+    what North Dakota adds is a signature block (PIN shown as ****, ''State Director/ ND Department of Career and Technical Education'',
+    04/30/2025 on pages 37 and 38; ''Wayde Sick'', 04/16/2026 on page 43). The same was decided for Alaska''s assurances. The owner
+    may add them as plan blocks. Everything else in the file is seeded: pages 1 to 3 (review form and cover page), 4 to 36 (the
+    four narrative sections), 39 (other forms), 40 (budget), 41 and 42 (performance levels).'
+- text: 'Perkins plan, editions: the plan page lists the 2020 plan (the cover still prints ''Date Governor was sent State Plan
+    for signature: 01/16/2020'' in item H), the ''Revision - State Determined Performance Levels (SDPL)'' files for FY2025-FY2028
+    and, as ''ND Perkins V State Plan'', the 2026 portal export seeded here, whose narrative sections carry the 2020 consultation
+    and the 2024 performance-level comment together (spec, Perkins plans 3: each year''s plan replaces the last under the same
+    ids). ''Proposed State Determined Performance Levels'' (ND_Proposed_SDPL.pdf, fetched 2026-12-04) is the 2024 proposal: its
+    work-based learning levels are 40.63, 44.63, 48.63 and 52.63 percent for FY2025 to FY2028 (4 percent growth), and the plan''s
+    own tables and its response to the one comment (block II.D) print 40.63, 42.63, 44.63 and 46.63 after the Board adopted 2 percent
+    growth, so the proposal is not the levels in force. ''Rationale'' (ND_SDPL_Board_Narrative.pdf, fetched 2026-12-04) is the
+    Department''s explanation of that same proposal (''Proposed State Determined Performance Levels 2024-2028'', work-based learning
+    at 4 percent growth), so it is left out with it.'
+- text: 'Perkins plan, WIOA: North Dakota files Perkins alone. Cover item G (submitting the plan as part of a WIOA combined state
+    plan) has ''No'' selected on the rendered page 2 of the export. The ticket''s lead that the 2024 and 2026 WIOA plans are Unified
+    was not re-checked: the DOL WIOA State Plan Portal was not contacted, because a Perkins-only plan comes from the eligible agency''s
+    own file (spec, Perkins plans 4). The plan''s parts held in ED''s log-in portal are in the export (page 1''s review form lists
+    all eight as approved on 04/16/2026); the branch chief''s and the division director''s lines are blank.'
+- text: 'Perkins page (cte.nd.gov/PerkinsStatePlan), rows reconciled one by one. Seeded: ''ND Perkins V State Plan'' (nine blocks
+    of the one PDF), ''CLNA Requirement Overview'', ''CLNA Guidance: Needs Assessment and Application Guide'', ''Perkins V Size/Scope/Quality
+    Definitions'', ''Secondary and Postsecondary Measure Indicator Definitions'', ''Consortium Membership Change Requirements'',
+    ''Industry Certifications - North Dakota CTE'' and ''Work-based Learning Guidance'' (PDF). Stubs: ''Perkins V Local Application
+    Template'', ''Consortium Agreement Form'', ''Consortium Membership Change Form''. Left out: ''Highlights of the ND Perkins
+    V State Plan'' (a summary, not the plan; spec: summaries are not instruments); ''Press Release: Strengthening Career and Technical
+    Education in the 21st Century (Perkins V) State Plan Open for Public Comment'' (a notice); ''State Leadership Permissible Uses
+    of Funds'' (Permissible_Use_of_Funds.pdf, fetched 2026-12-04: it prints section 124 of Perkins V, [20 U.S.C. 2344], which is
+    federal-reference''s); ''CLNA - Information for CTE Instructors and Counselors (2/9/2022 Memo)'', ''CLNA Report: Sample'',
+    ''Guidance: Utilizing the County/Regional Occupations Tool'' (a memo, a sample report and a dashboard user guide, not fetched);
+    ''CLNA Guided Tutorial'' (an mp4 video: no reader); ''Perkins V Innovation Grant'' (Perkins_V_Innovation_Grant.pdf, fetched
+    2026-12-04: the 2026-27 grant solicitation and application packet, not a standing policy); ''Perkins V Overview - Presentation''
+    (slides, not fetched); the national resources (''Introduction to the 2020 Nontraditional Occupations Crosswalk'' and its Excel
+    file at s3.amazonaws.com/PCRN, three ACTE documents at cte.careertech.org: other organisations'' documents on other hosts);
+    ''Proficiency Levels for Math and ELA for NDSA Only'' and ''Explanation Section of Insights.ND.gov'' (links to the Department
+    of Public Instruction''s pages); ''Work-based Learning Guidance'' in Word (WBL_Guidance.docx, the same guidance as the seeded
+    PDF); ''Hazardous Occupations Exemptions'' (HazardousExemptionsWBL.pdf, fetched 2026-12-04, headed ''Summary of Work Opportunities
+    for Students Age 16-17'': a summary of U.S. Department of Labor child-labor rules).'
+- text: 'Chapter 15-20.1 (taken whole), out-of-scope sections that come with it, printed in the chapter PDF fetched 2026-12-04 and
+    left in the document''s text: 15-20.1-16.2 (the department may accept gifts and grants for science, technology, engineering
+    and mathematics advancement grants, a continuing appropriation), 15-20.1-22 (grants for science, technology and innovation
+    projects and programs for kindergarten, elementary and high school students, to a teacher, school, district or institution
+    of higher education) and 15-20.1-23 (the elementary student entrepreneurship program: grants to school districts for entrepreneurship
+    education). None uses a CTE term from _meta/domain.yml; they are the Department''s duties, so they are recorded and not cut.
+    Sections 15-20.1-08 to 15-20.1-10, 15-20.1-12 to 15-20.1-16 and 15-20.1-17 to 15-20.1-20 print as repealed; 15-20.1-16.1
+    (gifts for the purposes of the chapter) is in force and in scope.'
+- text: 'Century Code, rows reconciled by reading the section names of the Legislature''s Century Code index (ndlegis.gov/general-information/north-dakota-century-code/index.html,
+    fetched 2026-12-04) for the CTE terms in _meta/domain.yml. Seeded: chapter 15-20.1 whole, chapter 15-20.2 whole, section 15.1-01-02 (joint
+    meetings of the education boards, whose name prints the State Board for Career and Technical Education; chapter 15.1-01 fetched
+    2026-12-04), sections 15.1-14-23
+    to 15.1-14-32, 15-10-57, 15-10-75 and 12-46-25. Left out: 15-20 (''Vocational Education and Rehabilitation [Repealed]'') and
+    15-21.2 (''Career Guidance and Development Programs [Repealed]''), repealed chapters; 15.1-27-28 and 15.1-27-28.1 (school district
+    transportation of career and technical education students: both printed as repealed, S.L. 2003 ch. 667 and S.L. 2025 ch. 196,
+    in chapter 15.1-27''s PDF fetched 2026-12-04); 15-10-58 (workforce education advisory council: printed as repealed, S.L. 2023
+    ch. 3); 15.1-21-02.4 (North Dakota career and technical education scholarship: student aid, corpus 5); 54-52-02.14 (participation
+    by employees of the State Board for Career and Technical Education in the retirement system: retirement benefits, not CTE);
+    40-57.2-01 (cities and counties may contract for industrial development surveys and for career and technical education surveys:
+    municipal); chapters 50-06.1, 65-05.1, 65-07.1 and section 50-06.4-09 (''vocational rehabilitation'', a disability and workers''
+    compensation service, not CTE); chapters 52-08.1 (Workforce 20/20 program) and 54-60.2 (workforce development grant for tribally
+    controlled community colleges) were not read: their names do not mention CTE and they are administered outside the State Board.
+    The scan is of section names only: a section that uses a CTE term in its text but not in its name was not found, and is UNVERIFIED.'
+- text: 'Administrative Code (ndlegis.gov/agency-rules/north-dakota-administrative-code/index.html, fetched 2026-12-04): no title
+    or article is named for career and technical education or for the State Board for Career and Technical Education, and no article
+    name carries a CTE term. Read in full for CTE terms and found none: 67-19-01 to 67-19-04 (accreditation and waivers) and 67-18-01
+    (displaced homemaker program). Not read: the other articles of titles 67, 67.1 and 68 (their names are not CTE), 67-17 (adult
+    education programs: corpus 2) and 32-06 (apprenticeships: apprenticeship law is in no corpus). The Board''s rules under chapter
+    15-20.1 are ''regulations'' made by the Director with the Board''s approval (15-20.1-01(4)); the policies and procedures below
+    are where they appear.'
+- text: 'Executive orders: none found. No page fetched in this run (cte.nd.gov, ndlegis.gov) prints the address of the Governor''s
+    executive order index, and a page not printed in a fetched page is a guessed address (wave 4 rule), so it was not requested.
+    The owner must supply the address if executive orders on CTE are to be searched.'
+- text: 'State Board policies: the Board''s page lists ''Procedure_Manual'' and ''Policy'' subcommittee meetings in 2025 and 2026
+    (CTE Meetings page), but no Policy and Procedure Manual is linked from the About page, the Budgeting & Finance page or the
+    Meetings page, so none is seeded: the Board policies seeded are those the pages link as PDFs. Board meeting packets (the 11-23-26
+    packet), meeting minutes (2026, archived minutes) and the minutes of the Capital Projects, Center for Distance Education Director,
+    Community Engagement, Director Evaluation, Funding, Guardrail, Policy, Procedure Manual and Survey subcommittees are records
+    of meetings, not instruments, and are not seeded; the Meetings page is watched. The board roster, staff directory and ''Career
+    and Technical Education Month'' items on the About page are not instruments.'
+- text: 'Budgeting & Finance page rows reconciled one by one. Seeded: Consortium Policies and Procedures, Enrollment Data Policy,
+    Equipment and Instructional Materials Policies and Procedures, Fiscal Activity Schedule, Program Approval Policy, Perkins -
+    Allocations - Annual Plans, Perkins - Approved Local Uses of Federal Perkins Funds, Perkins - Procedural Methods, Salary -
+    Percent of Time Table, Secondary Program Funding Policy, Bus Route Reimbursement Procedure, Cooperative Arrangements Guide.
+    Stubs: Equipment and Instructional Materials (SFN 15263), Request for Interim Reimbursement (SFN 15251), Program Approval Process
+    (flowchart picture). Left out: BRP login page (a log-in page); ''BRP Definitions'' (BRPDefinitions.pdf, fetched 2026-12-04:
+    a 2014 glossary of the terms on the Budget & Reimbursement Process screens, such as ''Deactivate'' and ''Edit'') and ''BRP
+    User Manual'' (a software user manual, not fetched); ''Bus Route Reimbursement Application'' and ''New Program/Expansion Funding
+    Application (SFN 15274)'' (online forms at cognitoforms.com, not requested); ''Cooperative Arrangements Worksheet'' (an Excel
+    worksheet: no reader); the travel rows (''Guidelines for Reimbursable Travel and Per Diem Expenditures'', ''In-State Travel
+    Reimbursement Rates'', ''Non-Employee Travel Reimbursement Claim'', ''Out-of-State Travel Rates'', ''Travel Expense Report'',
+    ''W-9''), which are state travel and vendor rules for any payee, not CTE.'
+- text: 'Teacher Licensing page rows reconciled one by one. Seeded: Secondary Licensing & Certification Policy and Postsecondary
+    Instructor Certification Standards. Stubs: Five-Year Renewal Application (SFN 61255), Content Area Minor Equivalency Endorsement
+    (SFN 58266), Occupational Work Experience Verification (SFN 50986), Tutor Credential Application (SFN 59309) and the two licence
+    checklists. Left out: the New and Provisional Application (SFN 61262), Renewal Application (SFN 51688), Information Technology
+    Endorsement Application and the other application links at cognitoforms.com (online forms, not requested); the Education Standards
+    and Practices Board link (another agency); the Valley City State University and Transition to Teaching links (university pages
+    on another host, and two meeting schedules); the page''s own text about the Marketing Education minor and the career development
+    credentials (the page is watched).'
+- text: 'Program Vision Visits page rows reconciled one by one. Seeded: ''Program Vision Visit Overview/Procedures'' and ''Standards
+    of Quality Definitions''. Stub: ''School Checklist''. Left out: ''5-Year Schedule'' (5YearSchedule.pdf, fetched 2026-12-04:
+    which schools are visited in which of five years: a list of schools by year, which sets no duty of the Board or a school. The Board''s
+    Monitoring Calendar, seeded as nd-board-monitoring-calendar, differs: it fixes the month in which the Board itself must review
+    each goal and guardrail and evaluate its Director, a duty the Board adopted. The line is a judgment, an owner question) and the ''2026-27 Program Vision Visit
+    Schedule'' dates on the page.'
+- text: 'Administration page rows reconciled one by one. Seeded: Area Career & Technology Center Guidelines, ''List of Area Centers
+    and Member Schools'', and (as Emerging Technology) ''Guidelines and Policies for Emerging Technology''; the ''State Board Data
+    Policy'' link is the seeded Enrollment Data Policy. Left out: STARS login page, ''Instructions for CTE Portion of STARS System''
+    (CTE_STARS_Instructions.pdf, fetched 2026-12-04: one page of data-entry steps in the Department of Public Instruction''s system),
+    ''CTE Courses Reportable in STARS'' (PDF fetched 2026-12-04 and Excel: a list of CTE course numbers marked ''Rev. June 2020'',
+    whose standing as a binding designation list is not shown: an owner question), ''CTE Data End of Year Email'', the FERPA excerpt
+    and link, ''Area CTCs and Member Schools Interactive Map'' and the sixteen centers'' own websites (colleges'' and districts''
+    pages); ''Federal Coronavirus Career and Technical Education Capital Projects Grant Guidance'', ''Work Based Learning Coordinator
+    Grant'', ''Sand Grant'', ''Special Populations Grant'', ''Students Preparing for Nontraditional Fields'', ''Grants for Innovation
+    (STEM) RFP'', ''Regional STEM Days for Students'' forms, ''STEM Innovation and Integration Matching Grant'' and the Perkins
+    V Innovation Grant (grant solicitations and application forms, mostly at cognitoforms.com, not seeded); the Emerging Technology
+    companions ''Current List of Schools and Consortia'' (consortiumschools.pdf, fetched 2026-12-04: the FY2025-26 membership list,
+    96 schools, a year behind), ''Core Concepts'', ''Program Executive Summary'', ''Module List'' and ''Training Form'' (not fetched;
+    the Guidelines are seeded); the NDCTEA constitution and award form (a professional association''s documents); the Civil Rights
+    Compliance text on the page (a summary of federal laws and an address).'
+- text: 'Standards, Frameworks and Curriculum (cte.nd.gov/standards-frameworks-course-codes and ''...-curriculum-explained'', fetched
+    2026-12-04): the program-area standards (about nineteen PDFs: Agricultural, Business, Career Development, Family & Consumer
+    Sciences, Health Sciences, Emergency Medical Services, Information Technology, Marketing, Technology Education, Emerging Technology,
+    Automated Manufacturing, Automotive Collision, Automotive Technology, Aviation, Building Trades, Electronics, Graphic Communications,
+    Power Sports and Welding) and about 130 per-course frameworks. The page says standards state what students are expected to
+    know and be able to do, and a framework extracts one class''s topics from a standard: curriculum content. The Secondary Program
+    Approval Policy requires a program''s curriculum to be ''based on state, national, or industry standards'' without naming these
+    documents, so they are left out. The owner may add the standards (and, if wished, the frameworks) as procedures; the page is
+    watched. Also left out: the MIS03 course codes (a link to the Department of Public Instruction), ''FACS Standards Process Questions'',
+    and the ''CTE Courses Not on Coordinated Plans of Study'', ''Explanation'' and yearly Coordinated Plans of Study PDFs for 2023
+    to 2026 (program-area course sequences; the 2026-27 set is watched).'
+- text: 'Work-based Learning page (cte.nd.gov/WBL, fetched 2026-12-04), rows other than the seeded ''Work-based Learning Guidance'',
+    ''WBL Coordinator Endorsement Information'' and ''Renewal Information'': ''Endorsed Work-based Learning Coordinators'' (a roster),
+    ''Work-based Learning Employer Toolkit'', ''Industry Leaders Playbook'', ''A Playbook for Employers in Every Sector'', ''WBL
+    Coordinator Job Description'' and ''Description'', ''Golden Path Solutions Flyer'', ''Work-based Learning in RUReady.ND.gov
+    Flyer'' (toolkits and flyers); ''WBL Frequently Asked Questions'' (WBL_FAQs.pdf, fetched 2026-12-04: three pages of answers
+    to students'' and employers'' questions); ''Career Ready Practices Course Guidance'' and the rubrics (not fetched); the external
+    links (YouTube, O*Net, ACTE, vendors, nd.gov Labor Market Information, the North Dakota Scholarship page).'
+- text: 'Other pages read for rows (fetched 2026-12-04) with nothing to seed: Educators (program-area, CTSO, career advisor and
+    career resource pages: its rows are the pages above, plus program advisory committee documents (''Program Advisory Committee
+    Members'' SFN 15256, ''Advisory Committee Guide'', ''Program of Work Template'': named in the Program Approval Policy, not
+    fetched, an owner question), and Special Populations & Nontraditional (links to other organisations and association forms).
+    The Perkins V definition of special populations on that page restates the federal definition.'
+- text: 'Postsecondary program approval: no instrument of the State Board for Career and Technical Education for approving postsecondary
+    CTE programs, and no Board policy for postsecondary funding, was found on the pages read. The postsecondary side appears in
+    this corpus as the postsecondary certification standards, N.D.C.C. 15-10-57 and 15-10-75 (State Board of Higher Education)
+    and the plan. Whether the North Dakota University System publishes program approval or postsecondary CTE policy outside these
+    pages was not searched: no address is printed in a fetched page.'
