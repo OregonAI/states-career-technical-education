@@ -1,0 +1,754 @@
+# Delaware seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Delaware files its Perkins V plan inside the WIOA combined plan, so its plan is the four Perkins narrative blocks (a to d) of the
+# 2026 modification on the DOL WIOA State Plan Portal (one document per Plan Guide block, spec Perkins plans 1), not a file of the
+# Department of Education: that host (education.delaware.gov) answers every request with a Cloudflare managed challenge (HTTP 403)
+# and no workaround was tried. The Delaware Administrative Code (regulations.delaware.gov) is a script-loaded shell the GET-only
+# Fetcher cannot read, so the two CTE rules the plan names are stubs.
+# The Delaware Code urls are the Code Online's chapter pages (delcode.delaware.gov/titleNN/cNNN/index.html), or its subchapter pages
+# where Title 14 chapter 1, 2, 10 or 12 is split into subchapters. A whole chapter is one entry only where every section is CTE law
+# (14 Del. C. ch. 26, 32, 47 and 86). Slices (slice: section_start, section_end_before) are strings printed in the state's to_text
+# text of the page: the hook cuts from the one line that opens section_start to the line before the first later line that opens
+# section_end_before, or to the last line when section_end_before is '<end of the page>'. A start that opens a section is its '§ n.'
+# heading; a paragraph slice starts at the paragraph's own text.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms ('vocational', 'career and technical
+# education', 'related technical instruction' appears only beside 'vocational technical').
+sources:
+- id: de-perkins-plan-a
+  sha256: "2c5df574fdcf3ffdf274c4689ff3523762c4b0e0f8ce3ecc9edc598ba1e6c7f7"
+  url: https://wioaplans.dol.gov/node/688096
+  format: html
+  citation: Delaware PYs 2026-2027 (Mod), Perkins V State Plan, block a. Plan Development and Consultation
+  title: 'Perkins Career and Technical Education Program: Plan Development and Consultation'
+  identity_text: Perkins Career and Technical Education Program - Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: delaware
+  issuing_body: 'Delaware State Board of Education (the Eligible Agency: SBE), with the Delaware Department of Education; filed
+    with the U.S. Department of Labor in the Delaware WIOA combined state plan'
+  tags:
+  - governance
+  - accountability
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'Block a of the Perkins V section of Delaware''s WIOA combined state plan, the 2026 modification ''Delaware PYs
+    2026-2027 (Mod)'' on the DOL WIOA State Plan Portal (the source of record for a combined plan, spec Perkins plans 4). Plan
+    Guide II.A: how the State Board of Education as eligible agency developed the plan with stakeholders, consultation with State
+    agencies on reserved funds, and the public comment period. One document per Plan Guide block (spec, Perkins plans 1); the portal''s
+    federal prompts are left out and the state''s answer is kept. The Title I, Title II, Title III, Title IV and other partner-program
+    sections of the same plan are not here (spec, Boundaries).'
+  currency_note: 'Read through the Fetcher on 2026-12-04: the portal node''s title is ''Delaware PYs 2026-2027 (Mod) - Perkins
+    Career and Technical Education Program - Plan Development and Consultation'' and the page marks the plan ''2 Year Modification''
+    (plan type Combined Plan). The answers restate the 2024 plan''s narrative (the portal links ''View corresponding narrative
+    from PYs 2024-2027''); the plan page does not show an approval status.'
+- id: de-perkins-plan-b
+  sha256: "8acf23ecad5dbc218642c5efadd0652a02d03a514f8e64bce2db8a930aa81162"
+  url: https://wioaplans.dol.gov/node/688381
+  format: html
+  citation: Delaware PYs 2026-2027 (Mod), Perkins V State Plan, block b. Program Administration and Implementation
+  title: 'Perkins Career and Technical Education Program: Program Administration and Implementation'
+  identity_text: Perkins Career and Technical Education Program - Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: delaware
+  issuing_body: 'Delaware State Board of Education (the Eligible Agency: SBE), with the Delaware Department of Education; filed
+    with the U.S. Department of Labor in the Delaware WIOA combined state plan'
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - credit-transfer
+  - credentials
+  - special-populations
+  - educators
+  - work-based-learning
+  - career-advising
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'Block b of the Perkins V section of Delaware''s WIOA combined state plan, the 2026 modification ''Delaware PYs
+    2026-2027 (Mod)'' on the DOL WIOA State Plan Portal. Plan Guide II.B: the State''s vision and career pathways system, how CTE
+    programs of study are planned and approved (it cites 14 DE Admin. Code 525 and 505), student advisement, special populations,
+    work-based learning, and teacher and faculty preparation (it cites 14 DE Admin. Code 1559). One document per Plan Guide block
+    (spec, Perkins plans 1); the portal''s federal prompts are left out and the state''s answer is kept. The Title I, Title II,
+    Title III, Title IV and other partner-program sections of the same plan are not here (spec, Boundaries).'
+  currency_note: 'Read through the Fetcher on 2026-12-04: the portal node''s title is ''Delaware PYs 2026-2027 (Mod) - Perkins
+    Career and Technical Education Program - Program Administration and Implementation'' and the page marks the plan ''2 Year Modification''
+    (plan type Combined Plan). The answers restate the 2024 plan''s narrative (the portal links ''View corresponding narrative
+    from PYs 2024-2027''); the plan page does not show an approval status.'
+- id: de-perkins-plan-c
+  sha256: "8c0ce88baa2991557b55f84cb58fe3257aea30e0cb864f7f960a577e3fb06399"
+  url: https://wioaplans.dol.gov/node/688666
+  format: html
+  citation: Delaware PYs 2026-2027 (Mod), Perkins V State Plan, block c. Fiscal Responsibility
+  title: 'Perkins Career and Technical Education Program: Fiscal Responsibility'
+  identity_text: Perkins Career and Technical Education Program - Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: delaware
+  issuing_body: 'Delaware State Board of Education (the Eligible Agency: SBE), with the Delaware Department of Education; filed
+    with the U.S. Department of Labor in the Delaware WIOA combined state plan'
+  tags:
+  - funding
+  - governance
+  - special-populations
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'Block c of the Perkins V section of Delaware''s WIOA combined state plan, the 2026 modification ''Delaware PYs
+    2026-2027 (Mod)'' on the DOL WIOA State Plan Portal. Plan Guide II.C: how funds are awarded (it cites the Career & Technical
+    Education Policies and Procedures), the distribution model (5% administration, 10% leadership, up to 15% reserve, the remainder
+    split 80% secondary and 20% postsecondary), consortia, and two tables of FY25 amounts for secondary local education agencies
+    and postsecondary institutions, and fiscal effort. One document per Plan Guide block (spec, Perkins plans 1); the portal''s
+    federal prompts are left out and the state''s answer is kept. The Title I, Title II, Title III, Title IV and other partner-program
+    sections of the same plan are not here (spec, Boundaries).'
+  currency_note: 'Read through the Fetcher on 2026-12-04: the portal node''s title is ''Delaware PYs 2026-2027 (Mod) - Perkins
+    Career and Technical Education Program - Fiscal Responsibility'' and the page marks the plan ''2 Year Modification'' (plan
+    type Combined Plan). The answers restate the 2024 plan''s narrative (the portal links ''View corresponding narrative from PYs
+    2024-2027''); the plan page does not show an approval status.'
+- id: de-perkins-plan-d
+  sha256: "4b68319b1e7367359f82f7af7e5d1c756184685a452044e153d33e50a6cd6ba8"
+  url: https://wioaplans.dol.gov/node/688951
+  format: html
+  citation: Delaware PYs 2026-2027 (Mod), Perkins V State Plan, block d. Accountability for Results
+  title: 'Perkins Career and Technical Education Program: Accountability for Results'
+  identity_text: Perkins Career and Technical Education Program - Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: delaware
+  issuing_body: 'Delaware State Board of Education (the Eligible Agency: SBE), with the Delaware Department of Education; filed
+    with the U.S. Department of Labor in the Delaware WIOA combined state plan'
+  tags:
+  - accountability
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'Block d of the Perkins V section of Delaware''s WIOA combined state plan, the 2026 modification ''Delaware PYs
+    2026-2027 (Mod)'' on the DOL WIOA State Plan Portal. Plan Guide II.D: the secondary program quality indicators and the postsecondary
+    CTE concentrator definition, how state determined levels of performance were set, and how the Department of Education monitors
+    and responds to local performance. One document per Plan Guide block (spec, Perkins plans 1); the portal''s federal prompts
+    are left out and the state''s answer is kept. The Title I, Title II, Title III, Title IV and other partner-program sections
+    of the same plan are not here (spec, Boundaries).'
+  currency_note: 'Read through the Fetcher on 2026-12-04: the portal node''s title is ''Delaware PYs 2026-2027 (Mod) - Perkins
+    Career and Technical Education Program - Accountability for Results'' and the page marks the plan ''2 Year Modification'' (plan
+    type Combined Plan). The answers restate the 2024 plan''s narrative (the portal links ''View corresponding narrative from PYs
+    2024-2027''); the plan page does not show an approval status.'
+- id: de-perkins-plan-portal
+  url: https://perkins.ed.gov/
+  format: html
+  citation: Delaware Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the Perkins
+    Web Portal
+  title: 'Delaware Perkins V State Plan: cover page, assurances and certifications, and budget as filed in the Perkins Web Portal'
+  doc_type: perkins_plan
+  jurisdiction: delaware
+  issuing_body: Delaware State Board of Education and Department of Education; filed with the U.S. Department of Education, Office
+    of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan submission are filed in ED''s Perkins Web Portal. The portal''s public address,
+    fetched through the Fetcher on 2026-12-04, answered 200 with a ''Log On'' page and no plan content. Delaware''s combined plan
+    on the DOL portal holds the narrative blocks (seeded as de-perkins-plan-a to de-perkins-plan-d) but not the cover page, assurances
+    and budget. A stub until the portal exports are obtained (spec, Perkins plans 4; #11).'
+  why_relevant: The cover page, assurances and certifications and the budget as filed are required parts of the plan submission
+    (federal Plan Guide) that the state does not publish in current form.
+- id: watch-de-wioa-plan
+  url: https://wioaplans.dol.gov/node/585211
+  format: html
+  citation: DOL WIOA State Plan Portal, Delaware PYs 2026-2027 (Mod)
+  title: Delaware PYs 2026-2027 (Mod)
+  doc_type: perkins_plan
+  jurisdiction: delaware
+  issuing_body: Delaware Workforce Development Board and Department of Labor (combined plan), filed on the U.S. Department of Labor's
+    WIOA State Plan Portal
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The plan page of record for Delaware''s combined plan: marked ''2 Year Modification'', plan type Combined Plan,
+    partner programs Perkins V and Jobs for Veterans State Grants. A new or approved plan, or a changed Perkins block (nodes 688096,
+    688381, 688666, 688951), shows up here first.'
+- id: de-14-c26
+  sha256: "b8fbc64454fe73af52c619d63d8545ad5e7a7c5305d7c3b33f835bf9b38f0cf0"
+  url: https://delcode.delaware.gov/title14/c026/index.html
+  format: html
+  citation: 14 Del. C. ch. 26
+  title: Chapter 26. Vocational School
+  doc_type: statute
+  jurisdiction: delaware
+  issuing_body: Delaware General Assembly (Delaware Code, as published on the Delaware Code Online)
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Chapter 26 of Title 14, taken whole (spec, Corpus rules 4): every section concerns the county vocational-technical
+    school districts. It sets their power to levy school taxes and the rate caps by county (2601), the warrant and tax rate (2602),
+    collection and deposit of the taxes (2603-2604), and the Sussex County Vocational-Technical High School District''s admission
+    lottery, preferences and limits on removal of students (2605). 2601(b) bars tuition for nonresident pupils and residence preferences
+    in admission.'
+  currency_note: Read from the Delaware Code Online page through the Fetcher on 2026-12-04. The page states that the code on the
+    site includes all acts enacted as of October 1, 2026 in its Title 14 PDF; the chapter page itself prints each section's history
+    note and no effective date.
+- id: de-14-c32
+  sha256: "bde08e1140d9abc63ed352a34787390bc44d4b512646e47049eff7e17512ff49"
+  url: https://delcode.delaware.gov/title14/c032/index.html
+  format: html
+  citation: 14 Del. C. ch. 32
+  title: Chapter 32. Vocational Youth Organizations
+  doc_type: statute
+  jurisdiction: delaware
+  issuing_body: Delaware General Assembly (Delaware Code, as published on the Delaware Code Online)
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Chapter 32 of Title 14, taken whole: four sections. The General Assembly''s purpose of encouraging youth to pursue
+    vocational and occupational education (3201), the Department of Education as administrator (3202), the annual Vocational Youth
+    Organization Fund (3203) and the Department''s grants to vocational organizations that are an integral part of instruction
+    in agriculture, business and office occupations, distributive education, home economics and trade and industrial education
+    (3204).'
+  currency_note: Read from the Delaware Code Online page through the Fetcher on 2026-12-04. The page states that the code on the
+    site includes all acts enacted as of October 1, 2026 in its Title 14 PDF; the chapter page itself prints each section's history
+    note and no effective date.
+- id: de-14-c33-3308
+  sha256: "423b7492bbd0cab289110905a91076d51c744aa4321ad75caf64d6a7724dc968"
+  url: https://delcode.delaware.gov/title14/c033/index.html
+  format: html
+  citation: 14 Del. C. §§ 3308-3310
+  title: '§§ 3308-3310: Vocational education (Chapter 33, Vocational Education and Vocational Rehabilitation)'
+  identity_text: Acceptance of federal vocational education acts
+  doc_type: statute
+  jurisdiction: delaware
+  issuing_body: Delaware General Assembly (Delaware Code, as published on the Delaware Code Online)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  slice:
+    section_start: § 3308.
+    section_end_before: <end of the page>
+  recheck: monthly
+  why_relevant: 'The vocational education sections of Chapter 33: the State accepts the benefits of the federal Perkins Act and
+    the State Treasurer is custodian of the funds (3308), the Department of Labor''s cooperation with the U.S. Office of Education
+    (3309), and the State Board of Education as the ''eligible agency'' and sole agency for supervision of administration of career
+    and technical education, with ''career and technical education'' meaning ''vocational-technical education'' (3310). Sections
+    3301 to 3307 of the same chapter are about vocational rehabilitation and are not here (see left_out).'
+  currency_note: Read from the Delaware Code Online page through the Fetcher on 2026-12-04. The page states that the code on the
+    site includes all acts enacted as of October 1, 2026 in its Title 14 PDF; the chapter page itself prints each section's history
+    note and no effective date.
+- id: de-14-c35-3501
+  sha256: "030438f082d1f8d3d5c00bc281d9556217720489a0e39790e19ba42350500eb4"
+  url: https://delcode.delaware.gov/title14/c035/index.html
+  format: html
+  citation: 14 Del. C. §§ 3501-3503
+  title: '§§ 3501-3503: Part-time schools or classes for employed minors (Chapter 35, Part-Time Schools and Classes)'
+  identity_text: Part-time schools or classes for children having employment certificates
+  doc_type: statute
+  jurisdiction: delaware
+  issuing_body: Delaware General Assembly (Delaware Code, as published on the Delaware Code Online)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  slice:
+    section_start: § 3501.
+    section_end_before: § 3504.
+  recheck: monthly
+  why_relevant: 'The first three sections of Chapter 35: every school board with 15 or more employed children aged 12 to 16 must
+    keep part-time schools and classes in general civic or vocational subjects (3501), the district''s reimbursement for teacher
+    salaries from federal and state funds for the promotion of vocational education (3502), and excusal from establishing them
+    on petition to the State Director for Vocational Education (3503). Sections 3504 to 3515 are child labor and attendance provisions
+    and are not here (see left_out).'
+  currency_note: Read from the Delaware Code Online page through the Fetcher on 2026-12-04. The page states that the code on the
+    site includes all acts enacted as of October 1, 2026 in its Title 14 PDF; the chapter page itself prints each section's history
+    note and no effective date.
+- id: de-14-c47
+  sha256: "05e473a9950a0f22b0ea70752ec87aaa87e991d0616c209029f287828fe35ad9"
+  url: https://delcode.delaware.gov/title14/c047/index.html
+  format: html
+  citation: 14 Del. C. ch. 47
+  title: Chapter 47. Teacher Academies [For application of this chapter, see 84 Del. Laws, c. 524, § 2]
+  doc_type: statute
+  jurisdiction: delaware
+  issuing_body: Delaware General Assembly (Delaware Code, as published on the Delaware Code Online)
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - credit-transfer
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Chapter 47 of Title 14, taken whole: teacher academies are defined as a career and technical education program
+    of study offered in public schools (4701). The Department of Education sets statewide standards and approves each local education
+    agency''s teacher academy curriculum, offers articulation agreements, value-added credits (dual enrollment, work-based learning,
+    certification assessments) and a work-based learning immersion option, and publishes an annual report (4702).'
+  currency_note: Read from the Delaware Code Online page through the Fetcher on 2026-12-04. The page states that the code on the
+    site includes all acts enacted as of October 1, 2026 in its Title 14 PDF; the chapter page itself prints each section's history
+    note and no effective date.
+- id: de-14-c86
+  sha256: "a04deea49b8959408201afd26323105c444c13faadb6c927d85a64ef26145949"
+  url: https://delcode.delaware.gov/title14/c086/index.html
+  format: html
+  citation: 14 Del. C. ch. 86
+  title: Chapter 86. Delaware Advisory Council on Career and Technical Education
+  doc_type: statute
+  jurisdiction: delaware
+  issuing_body: Delaware General Assembly (Delaware Code, as published on the Delaware Code Online)
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'Chapter 86 of Title 14, taken whole: the Delaware Advisory Council on Career and Technical Education (DACCTE),
+    its purpose of advising the Governor, General Assembly, Secretary of Education and State Board on career and technical education
+    (8601), membership (8602), duties and responsibilities (8603), compliance with federal and state legislation (8604), reimbursement,
+    staff, meetings, school monitoring (8608) and annual report (8609).'
+  currency_note: Read from the Delaware Code Online page through the Fetcher on 2026-12-04. The page states that the code on the
+    site includes all acts enacted as of October 1, 2026 in its Title 14 PDF; the chapter page itself prints each section's history
+    note and no effective date.
+- id: de-14-104-14
+  sha256: "4435b3d06788a8dccbc926ccdcd00016c3b251f9fe5857fa1604c71d5cb38746"
+  url: https://delcode.delaware.gov/title14/c001/sc01/index.html
+  format: html
+  citation: 14 Del. C. § 104(b)(14)
+  title: '§ 104(b)(14): State Board of Education as the Perkins eligible agency'
+  identity_text: serve as the State Board for Vocational-Technical Education
+  doc_type: statute
+  jurisdiction: delaware
+  issuing_body: Delaware General Assembly (Delaware Code, as published on the Delaware Code Online)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  slice:
+    section_start: (14) Under Chapter 33 of this title, serve as the State Board for Vocational-Technical Education
+    section_end_before: (c) (1) The Department, through the Secretary, shall provide reasonable staff support
+  recheck: monthly
+  why_relevant: 'One paragraph of the State Board of Education''s powers and duties: under Chapter 33 it serves as the State Board
+    for Vocational-Technical Education (Career and Technical Education) and as the ''eligible agency'' and sole agency responsible
+    for the supervision of administration of career and technical education for purposes of the federal Perkins Act. The rest of
+    § 104, the Board''s general powers, is general education law and is not here.'
+  currency_note: Read from the Delaware Code Online page through the Fetcher on 2026-12-04. The page states that the code on the
+    site includes all acts enacted as of October 1, 2026 in its Title 14 PDF; the chapter page itself prints each section's history
+    note and no effective date.
+- id: de-14-205
+  sha256: "c3b765cb2fda47b1a69b56cc0343cbfc3d7663817d558697a37261f88b2cd773"
+  url: https://delcode.delaware.gov/title14/c002/sc01/index.html
+  format: html
+  citation: 14 Del. C. § 205
+  title: § 205. Vocational-technical centers, or schools.
+  doc_type: statute
+  jurisdiction: delaware
+  issuing_body: Delaware General Assembly (Delaware Code, as published on the Delaware Code Online)
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  slice:
+    section_start: § 205.
+    section_end_before: § 206.
+  recheck: monthly
+  why_relevant: The Department of Education, with the State Board's approval, may establish vocational-technical centers or schools.
+    One sentence; the only section of Chapter 2 about them.
+  currency_note: Read from the Delaware Code Online page through the Fetcher on 2026-12-04. The page states that the code on the
+    site includes all acts enacted as of October 1, 2026 in its Title 14 PDF; the chapter page itself prints each section's history
+    note and no effective date.
+- id: de-14-1029
+  sha256: "b8b8011e3c4cb3331b2af6d976674619a16137e020b89bc25d1a33266183c0da"
+  url: https://delcode.delaware.gov/title14/c010/sc02/index.html
+  format: html
+  citation: 14 Del. C. § 1029
+  title: § 1029. Vocational-technical school districts; school boards.
+  doc_type: statute
+  jurisdiction: delaware
+  issuing_body: Delaware General Assembly (Delaware Code, as published on the Delaware Code Online)
+  tags:
+  - governance
+  - level-secondary
+  slice:
+    section_start: § 1029.
+    section_end_before: <end of the page>
+  recheck: monthly
+  why_relevant: 'How vocational-technical school districts are operated and governed: each reorganized vocational-technical school
+    district has a vocational-technical school board with authority to administer and supervise all the district''s vocational-technical
+    centers or schools. The other sections of Chapter 10 on district boundaries, consolidation and board appointments are not here
+    (see left_out).'
+  currency_note: Read from the Delaware Code Online page through the Fetcher on 2026-12-04. The page states that the code on the
+    site includes all acts enacted as of October 1, 2026 in its Title 14 PDF; the chapter page itself prints each section's history
+    note and no effective date.
+- id: de-14-1210-e
+  sha256: "03ac68967301665b0e261f220406ea7517e1b695af0900148c1d8bbbe8e96f62"
+  url: https://delcode.delaware.gov/title14/c012/sc02/index.html
+  format: html
+  citation: 14 Del. C. § 1210(e)
+  title: '§ 1210(e): Initial license for a skilled and technical sciences area'
+  identity_text: skilled and technical sciences
+  doc_type: statute
+  jurisdiction: delaware
+  issuing_body: Delaware General Assembly (Delaware Code, as published on the Delaware Code Online)
+  tags:
+  - educators
+  - level-secondary
+  slice:
+    section_start: (e) Notwithstanding subsections (a) and (c) of this section, an initial license may be issued for a period of
+      up to 6 years
+    section_end_before: (f) Notwithstanding subsection (a) of this section, an initial license may be issued
+  recheck: monthly
+  why_relevant: 'The one CTE-specific provision of the Tier One initial licensure section: an initial license may be issued for
+    up to 6 years to applicants in a vocational trade and industry (''skilled and technical sciences'' or ''STS'') area to complete
+    the college-level coursework required for certification. The rest of § 1210 is general teacher licensure and is not here (spec,
+    Scope: general education law).'
+  currency_note: Read from the Delaware Code Online page through the Fetcher on 2026-12-04. The page states that the code on the
+    site includes all acts enacted as of October 1, 2026 in its Title 14 PDF; the chapter page itself prints each section's history
+    note and no effective date.
+- id: de-14-1703-g-j
+  sha256: "9d16916880c03e9e5bbc4235c4ae01801aa8799cf1183f7c57838740542f7297"
+  url: https://delcode.delaware.gov/title14/c017/index.html
+  format: html
+  citation: 14 Del. C. § 1703(g)-(j)
+  title: '§ 1703(g)-(j): Occupational-vocational units'
+  identity_text: An occupational-vocational unit for financing purposes
+  doc_type: statute
+  jurisdiction: delaware
+  issuing_body: Delaware General Assembly (Delaware Code, as published on the Delaware Code Online)
+  tags:
+  - funding
+  - program-approval
+  - level-secondary
+  slice:
+    section_start: (g) An occupational-vocational unit for financing purposes
+    section_end_before: (k) In the case of children at the pre-kindergarten ages who are partially deaf
+  recheck: monthly
+  why_relevant: 'The CTE paragraphs of the unit-of-pupils section: the occupational-vocational unit for financing purposes (27,000
+    pupil minutes a week; 1 unit per 30 students in the three county vocational-technical districts) (g), pupils in a vocational
+    or occupational education program approved annually by the Department counted for vocational units (h), the deduction from
+    a comprehensive high school''s regular units (i), and the additional 15 days for an occupational-vocational teacher (j). The
+    rest of § 1703, the general unit count, is not here.'
+  currency_note: Read from the Delaware Code Online page through the Fetcher on 2026-12-04. The page states that the code on the
+    site includes all acts enacted as of October 1, 2026 in its Title 14 PDF; the chapter page itself prints each section's history
+    note and no effective date.
+- id: de-14-1706
+  sha256: "9d16916880c03e9e5bbc4235c4ae01801aa8799cf1183f7c57838740542f7297"
+  url: https://delcode.delaware.gov/title14/c017/index.html
+  format: html
+  citation: 14 Del. C. § 1706
+  title: § 1706. Determination of amount of Division II appropriation.
+  doc_type: statute
+  jurisdiction: delaware
+  issuing_body: Delaware General Assembly (Delaware Code, as published on the Delaware Code Online)
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  slice:
+    section_start: § 1706.
+    section_end_before: § 1707.
+  recheck: monthly
+  why_relevant: 'Division II funds per unit: the second and third paragraphs set the Division II funds for each occupational-vocational
+    unit at 1, 2 or 3 times the non-occupational-vocational amount, require at least 90% to be spent on State-approved occupational-vocational
+    courses and programs at the generating school with line item accounts and random State Auditor audits, and allow a waiver of
+    the 90% requirement with the approval of the Executive Director of the Delaware Advisory Council on Career and Vocational Education,
+    the Secretary of Education and the Controller General. The first paragraph (uniform Division II funding for every unit) is
+    part of the section and is kept.'
+  currency_note: Read from the Delaware Code Online page through the Fetcher on 2026-12-04. The page states that the code on the
+    site includes all acts enacted as of October 1, 2026 in its Title 14 PDF; the chapter page itself prints each section's history
+    note and no effective date.
+- id: de-19-205
+  sha256: "48595071adba6097c9bdcb30af6b62782a6021590aa1c81e1ba25cfb2d488e71"
+  url: https://delcode.delaware.gov/title19/c002/index.html
+  format: html
+  citation: 19 Del. C. § 205
+  title: § 205. Apprenticeship and Training Fund.
+  doc_type: statute
+  jurisdiction: delaware
+  issuing_body: Delaware General Assembly (Delaware Code, as published on the Delaware Code Online)
+  tags:
+  - funding
+  - work-based-learning
+  - level-adult
+  slice:
+    section_start: § 205.
+    section_end_before: <end of the page>
+  recheck: monthly
+  why_relevant: 'The Department of Labor allocates the Apprenticeship and Training Fund each year to the adult divisions of the
+    three county-wide vocational technical school districts (New Castle County Vocational Technical, POLYTECH and Sussex County
+    Vocational Technical) to support the related technical instruction of registered apprenticeship programs and pre-apprenticeship
+    programs, with fixed shares. Held as the college-side funding of related instruction (spec, Scope: out); the rest of Chapter
+    2, State Apprentices, is apprenticeship law and is not here (see left_out).'
+  currency_note: Read through the Fetcher on 2026-12-04 from the Delaware Code Online page for Title 19 chapter 2 (the page prints
+    each section's history note and no effective date). § 205 is the last section of the chapter page.
+- id: watch-de-delcode-title14
+  url: https://delcode.delaware.gov/title14/index.html
+  format: html
+  citation: Delaware Code Online, Title 14 Education, table of chapters
+  title: Title 14 Education
+  doc_type: statute
+  jurisdiction: delaware
+  issuing_body: Delaware General Assembly (Delaware Code, as published on the Delaware Code Online)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The chapter list of Title 14 (Chapters 1 to 94), read on 2026-12-04: a new or repealed chapter on career and technical
+    education, vocational schools or teacher academies would show up here (every chapter whose text uses a CTE term is reconciled
+    in the seeded entries or in left_out).'
+- id: de-14-admin-525
+  url: https://regulations.delaware.gov/AdminCode/title14/500/525.shtml
+  format: html
+  citation: 14 DE Admin. Code 525
+  title: 14 DE Admin. Code 525, the Delaware administrative code governing career and technical education (title not obtained)
+  doc_type: rule
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education, on action of the State Board of Education (Delaware Administrative Code, Title
+    14)
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The page is a script-loaded shell. The Fetcher''s GET of the address, and of the same address ending .pdf (a guessed address: no fetched page links it; the probe is disclosed, not repeated), each
+    answered 200 with the same 2,709-byte page (an Angular application with no regulation text in its bytes); the application loads
+    the regulation text from a separate JSON service with POST requests (found in its script), which the corpus Fetcher, a GET-only
+    client, does not make and which this build did not make by another client. No other official address for the text was found:
+    education.delaware.gov answered every request with a Cloudflare managed challenge (HTTP 403). The rule''s own title and the
+    section numbers inside it were not read. The citation comes from the plan''s block b, which names it as ''the Delaware administrative
+    code governing CTE'' (14 DE Admin. Code 525).'
+  why_relevant: 'The plan''s block b says CTE programs of study are planned and approved according to this rule and that local
+    education agencies seek approval under it: the state''s program-approval rule for secondary CTE.'
+- id: de-14-admin-1559
+  url: https://regulations.delaware.gov/AdminCode/title14/1500/1559.shtml
+  format: html
+  citation: 14 DE Admin. Code 1559
+  title: 14 DE Admin. Code 1559, Delaware administrative code for Skilled and Technical Sciences
+  doc_type: rule
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education, on action of the Professional Standards Board and the State Board of Education
+    (Delaware Administrative Code, Title 14)
+  tags:
+  - educators
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The page is the same script-loaded shell as the one served for 14 DE Admin. Code 525: the Fetcher''s GET answered
+    200 with an identical 2,709-byte page that holds no regulation text, because the application loads the text from a separate
+    JSON service with POST requests, which the corpus Fetcher does not make. No other official address for the text was found.
+    The rule''s own text was not read; the name ''Skilled and Technical Sciences'' and the number come from the plan''s block b
+    (''Delaware administrative code for Skilled and Technical Sciences (see 14 DE Admin. Code 1559)''). The issuing bodies named
+    here are not read from the rule: UNVERIFIED.'
+  why_relevant: 'The plan''s block b names this rule as the route by which industry professionals become CTE teachers (teacher
+    and faculty preparation): CTE educator licensure.'
+- id: de-cte-policies-procedures
+  url: https://k12de.sharepoint.com/:f:/s/DOEPublic/EkeT76Jd_jJIifbfBxwvC-EBjEt1_xdgQ0KrmIWnawvhvg?e=vbqp71
+  format: html
+  citation: Delaware Department of Education, Career & Technical Education Policies and Procedures
+  title: Career & Technical Education Policies and Procedures
+  doc_type: procedure
+  jurisdiction: delaware
+  issuing_body: Delaware Department of Education, Career and Technical Education Office
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The plan''s blocks b and c say local education agencies seek CTE program of study approval, apply for funds
+    and are monitored ''in the Career & Technical Education Policies and Procedures'' and link that title to this SharePoint folder
+    (blocks a and d link the same folder only with plain ''here'' links, for meetings, a survey and public comments; block b also
+    names a ''Work-Based Learning Policies and Procedures'' and a ''Delaware CTE Program of Study Application'' and block c a
+    ''CTE Fiscal and Accountability Policies and Procedures'', each linked to the same folder: see left_out).
+    The Fetcher''s GET of the link on 2026-12-04 answered 200 with a folder page whose embedded listing names ten items under ''DE
+    Perkins V State Plan Materials FY2427 / Published Materials'' (a policy brief, a labor market brief, Perkins V data by LEA,
+    the Act, proposed performance levels, Spanish and Haitian Creole translations, dated 2024-02-23): none is a document titled
+    Career & Technical Education Policies and Procedures. A GET of the one candidate file (the proposed performance levels) answered
+    with a Microsoft sign-in page, so the files are not public through that host, and nothing further was tried. The instrument
+    the plan describes is not at the link the plan gives. Whether an instrument makes it binding is not stated in anything read:
+    UNVERIFIED.'
+  why_relevant: 'The plan names this document as the process for CTE program of study approval, student advisement and remedial
+    program approval, local applications and fiscal and accountability policy: the state''s procedure for secondary and postsecondary
+    CTE.'
+- id: de-eo-2025-01
+  sha256: "5e158718ba3171aa44adaee1f9175c67805d6c53aa5dfa92559b82a5d216b5f9"
+  url: https://governor.delaware.gov/wp-content/uploads/sites/219/2025/01/executive-order-01.pdf
+  format: pdf
+  citation: Executive Order Number One (Governor Matthew Meyer, January 21, 2025)
+  title: Committing to Increasing Youth Apprenticeships and Earn-and-Learn Opportunities
+  identity_text: 'EXECUTIVE ORDER NUMBER ONE TO: HEADS OF ALL STATE DEPARTMENTS AND AGENCIES RE: COMMITTING TO INCREASING YOUTH
+    APPRENTICESHIPS AND EARN-AND- LEARN OPPORTUNITIES'
+  doc_type: executive_order
+  jurisdiction: delaware
+  issuing_body: Governor of Delaware
+  tags:
+  - governance
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'Establishes a Working Group (with the Secretary of Education, a vocational-technical school district representative,
+    Delaware Pathways and Delaware Technical Community College), led by the Department of Education, to expand youth apprenticeship
+    and work-based learning programs between state agencies, local education agencies and postsecondary institutions, and to report
+    to the Governor within 30 days of its first meeting. Paragraph 9 dissolves the Working Group the day after the report is submitted
+    unless reconstituted by a further order; the Governor''s list read on 2026-12-04 shows no later order doing so (UNVERIFIED
+    whether the order is still operative: the owner decides).'
+  currency_note: Read through the Fetcher on 2026-12-04 from the PDF the order's page on governor.delaware.gov links. The PDF's
+    text layer was made by character recognition and carries its errors as printed (for example 'trammg', 'ofregistered', and list
+    letters read as digits); it is mirrored as extracted. The order prints 'APPROVED this 21st day of January, 2025' and no effective
+    date.
+- id: de-eo-markell-61
+  url: https://archives.delaware.gov/executive-orders/governor-jack-markell/
+  format: html
+  citation: Executive Order Number 61 (Governor Jack Markell, August 11, 2016)
+  title: Establishing A Delaware Pathways Steering Committee
+  doc_type: executive_order
+  jurisdiction: delaware
+  issuing_body: Governor of Delaware
+  tags:
+  - governance
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The Delaware Public Archives'' list of Governor Markell''s orders (fetched through the Fetcher on 2026-12-04) has
+    the row ''61 Establishing A Delaware Pathways Steering Committee, August 11, 2016'', but its number link points to the file
+    Markell_EO62.pdf, which the Fetcher returned as Executive Order Number Sixty-Two (the Every Student Succeeds Act Advisory Committee),
+    not order 61. The order''s own file was not found at any link on the list or on the news release the row links. No guessed
+    address was fetched. Whether the order is still in force is not stated in anything read: UNVERIFIED.'
+  why_relevant: Creates the Delaware Pathways Steering Committee for the Pathways to Prosperity career pathways initiative that
+    the Perkins plan's block b builds on (the plan cites Delaware Pathways).
+- id: watch-de-governor-eos
+  url: https://governor.delaware.gov/executive-orders/
+  format: html
+  citation: Office of the Governor, Executive Orders
+  title: Executive Orders
+  doc_type: executive_order
+  jurisdiction: delaware
+  issuing_body: Governor of Delaware
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The Governor's list of executive orders, newest first (Orders 1 to 28 of 2025 and 2026 on its two pages, read on
+    2026-12-04); a new order about CTE, youth apprenticeship or the workforce board would appear here.
+left_out:
+- text: 'Perkins plan, replaced edition: ''Delaware PYs 2024-2027'' (https://wioaplans.dol.gov/node/451926, fetched 2026-12-04;
+    the portal''s 2024 combined plan) is replaced by the 2026 modification seeded here under the same ids (spec, Perkins plans
+    3: each year''s plan replaces the last). Its Perkins narrative is linked from each 2026 block (''View corresponding narrative
+    from PYs 2024-2027'', for block a node 543701).'
+- text: 'Perkins plan, other sections of the 2026 modification (https://wioaplans.dol.gov/node/585211): the Title I, Title II (adult
+    education), Title III, Title IV (vocational rehabilitation) and Jobs for Veterans State Grants sections and the common assurances
+    are other programs'' sections (spec, Boundaries; domain.yml out_of_scope). The plan page lists the Perkins section as node
+    590341 (heading page 588346); its four narrative blocks are the seeded entries.'
+- text: 'Perkins plan, named procedures with no document of their own: block b names a ''Work-Based Learning Policies and Procedures''
+    (in one link together with the CTE Policies and Procedures) and a ''Delaware CTE Program of Study Application'' (twice), and
+    block c a ''CTE Fiscal and Accountability Policies and Procedures''. Every one of these links the same SharePoint folder as
+    de-cte-policies-procedures, whose ten listed items include none of them and whose one file asked for a sign-in, so no separate
+    address for any of the three was found and none can be seeded or stubbed with a true title and citation of its own. They are
+    recorded here, with the stub de-cte-policies-procedures, as the plan''s references to instruments not published at the link given.'
+- text: 'Perkins plan, links inside the narrative: each block''s ''here'' links (the combined plan, public comment records, stakeholder
+    meeting material, the Department''s State Board page) and the plan''s other references (Delaware Pathways at delawarepathways.org,
+    the Office of Work-Based Learning at dowbl.org, the Workforce Development Board''s strategic plan, eDEPS, the CAEL credit-for-prior-learning
+    booklet, ARTC) are not instruments of the CTE system or are outside this corpus; they were not fetched except the SharePoint
+    folder (see de-cte-policies-procedures). The links'' targets are not part of the portal text and are not in the documents.'
+- text: 'Education Department site: education.delaware.gov (a CTE page address, www.education.delaware.gov/educators/cte/, that the build guessed: the ticket gives no
+    URL, and nothing from it is in the seed list; and https://education.delaware.gov/community/governance/state-board-of-education/,
+    which the plan links) answered every request on 2026-12-04, with and without the curl transport, with a Cloudflare managed
+    challenge (HTTP 403). The Department''s CTE page, its CTE policies and the State Board''s page could therefore not be read;
+    no index page of that host is seeded as watch-only because its bytes cannot be fetched. No other client or address was tried.'
+- text: 'Administrative Code index: regulations.delaware.gov/AdminCode/title14/ (the Delaware Administrative Code, Title 14) is
+    a script-loaded shell (the same 2,709-byte page for every address on the host); its regulation list is loaded by script, so
+    it cannot be reconciled row by row and a watch-only entry would watch a page that never changes. The rules the plan names are
+    14 DE Admin. Code 525 and 1559 (stubs), 505, 507, 545 and 922 to 929, and 19 DE Admin. Code 1101. Apart from 525 and 1559 they
+    were not found to be CTE rules: 505 (High school graduation: the plan says the student must complete a three-credit career
+    pathway), 507 (student success planning), 545 (school counseling) and 922 to 929 (children with disabilities) are general education
+    rules whose CTE-specific parts, if any, could not be cut because their text could not be read; 19 DE Admin. Code 1101 (registered
+    apprenticeship training requirements) is apprenticeship law (spec, Scope: out). No State Board of Education policy library
+    for CTE was found: the Board acts by regulation, and its page is on the blocked host.'
+- text: 'Delaware Code, Title 14 chapters whose text uses a CTE term only in passing (Title 14 read whole as the Delaware Code
+    Online PDF on 2026-12-04 and every hit reconciled): Chapter 1 (the other sections: 106 and 124A on school profiles and board
+    composition, 152A, 155 and 164A on general accountability and course offerings), Chapter 2 sections 208 and 209 (board members),
+    Chapter 4 and 4A (school choice enrollment: vocational-technical districts named among districts), Chapter 5 (charter school
+    funding: transportation and construction), Chapter 6, 7, 13 (salaries, working conditions: 1321(h) lets vocational agriculture
+    teachers be employed 12 months), 15, 16, 18, 19, 20 (finance and construction for ''vocational-technical school districts''
+    as a kind of district), Chapter 10 sections 1002 to 1009, 1026 to 1028, 1064 to 1066 (reorganization, consolidation and board
+    appointments of vocational-technical districts: general district law), Chapter 17 other sections (1702, 1707, 1717:
+    general school finance), Chapter 31 and 31A (special education), Chapter 41 (safety), Chapter 43, 72, 81A (data privacy), 83
+    (eye protection in vocational shops) and 90C. They name vocational-technical districts as a kind of school district and are
+    general education law (spec, Scope), not CTE law.'
+- text: 'Delaware Code, Title 14 Chapter 12 other sections and Chapter 82 (Interstate Teacher Mobility Compact, sections 8222 and
+    8223 define and apply a ''career and technical education license''): general teacher licensure and a licensing compact; their
+    CTE-specific paragraphs (8222(4), 8223(e)) were not cut as slices in this list. The owner may add them.'
+- text: 'Delaware Code, Title 14 Chapters 45 (Grow Your Own Educator Program) and 46 (Delaware Educator Apprenticeship Program):
+    teacher recruitment programs that name teacher academies and apprenticeship in passing (4503, 4506, 4507, 4602); Chapter 46
+    is apprenticeship law (spec, Scope: out). Chapter 34 sections 3416, 3418, 3433 to 3438 and 3463 (loans and scholarships for
+    students in high need fields and teacher academy graduates): student aid (corpus 5).'
+- text: 'Delaware Code, Title 14 Chapter 33 sections 3301 to 3307: vocational rehabilitation (the Department of Labor''s Division
+    of Vocational Rehabilitation, WIOA Title IV), not CTE; sections 3308 to 3310 are seeded. Chapter 35 sections 3504 to 3515:
+    part-time school attendance, child labor certificates and penalties, not CTE; sections 3501 to 3503 are seeded.'
+- text: 'Delaware Code, Title 14 Chapter 85 (Private Business and Trade Schools) and Part VI Chapter 91 (Delaware Technical and
+    Community College, administrative provisions): Chapter 85 licenses private business and trade schools (postsecondary authorization,
+    corpus 3); it names ''Vocational'' in 8501 (a federal publication title) and 8505 (a division name) and exempts apprenticeship
+    and training programs run by employers and unions in 8529; Chapter 91 prints none of the CTE terms (the college''s statute
+    does not use them).'
+- text: 'Delaware Code, Title 29 (State Government): section 8512 (Council on Apprenticeship and Training, which includes the Director
+    of Career and Technical Education) and the Division of Vocational Rehabilitation sections are apprenticeship law and vocational
+    rehabilitation (spec, Scope: out); the school construction and bond fund sections that name vocational-technical districts
+    (about 19791 to 19849 and 25585 to 25616 of the PDF''s text) are general finance. Title 19 Chapter 2 other sections (State
+    Apprentices) are apprenticeship law (spec, Scope: out); Title 19 section 205 is seeded.'
+- text: 'Executive orders, Governor Meyer (the Governor''s list, Orders 1 to 28, read 2026-12-04): Executive Order 10 (May 27,
+    2025, Establishing the Office of Workforce Development and Reestablishing the Workforce Development Board) is a WIOA governance
+    order that, among its designations, names the Department of Education as the Performance Accountability and Customer Information
+    Agency for the Strengthening Career and Technical Education for the 21st Century Act; Executive Order 13 amends it for WIOA
+    Titles I and III. They are WIOA Title I workforce-board orders (domain.yml out_of_scope); the owner may decide to add Order
+    10 for its Perkins designation. Order 27 (occupational licensing) and the other 24 orders are not about CTE.'
+- text: 'Executive orders, earlier governors (the Delaware Public Archives'' lists for Governors Carney, 2017 to 2025, and Markell,
+    2009 to 2017, read by title on 2026-12-04): the orders whose titles name education, workforce or training are Carney 35 and
+    36 (the Workforce Development Board) and 43 (Rapid Workforce Training and Redeployment Initiative), Markell 51 (Establishment
+    of the Workforce Development Board) and 15 (a STEM Council): WIOA workforce orders (out) or STEM, not CTE. Markell 61 is a
+    stub (de-eo-markell-61). The archive''s lists for the other governors were not read.'
+- text: 'State Board of Education and Department of Education CTE publications held in the SharePoint folder the plan links (a
+    CTE policy brief, a labor market policy brief, Perkins V data by local education agency and participation, the Perkins V Act,
+    the ''Proposed Perkins V Indicator Performance Levels and Actual Performance FY2020-FY2027'', translations): policy briefs
+    and data are not instruments; the Act is federal (in federal-reference); the proposed performance levels are a proposal posted
+    for public comment on 2024-02-23, and the file itself could not be read (it answered with a sign-in page). Named from the folder
+    listing only.'
+- text: 'Delaware Technical Community College (www.dtcc.edu, policies.dtcc.edu and the Workforce Development Policy Guide, fetched
+    2026-12-04): the college''s administrative policies (policy site) and its workforce development guide (customized training
+    and continuing education) are instruments of an individual college and customized employer training (spec, Scope: out). The
+    Board of Trustees'' own policies were not looked for apart from them.'
+- text: 'Delaware Advisory Council on Career and Technical Education (DACCTE) reports and minutes, the Delaware Pathways initiative
+    and the Office of Work-Based Learning: advisory and program bodies whose publications are on the blocked education.delaware.gov
+    host, delawarepathways.org or dowbl.org; reports and minutes are not instruments (spec, Out) and were not fetched.'
