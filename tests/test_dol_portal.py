@@ -62,3 +62,28 @@ def test_a_numbered_item_of_the_states_keeps_its_number_from_the_portals_list_st
     text = dol_portal.portal_to_text(page("mn-perkins-plan-a"),
                                      prompt=dol_portal.OverlapPrompt(bold_italic=True))
     assert "2. State Leadership: the secondary/postsecondary split of state leadership funds" in text
+
+
+def lines_of(sid, **rule):
+    return dol_portal.portal_to_text(page(sid), prompt=dol_portal.OverlapPrompt(**rule)).splitlines()
+
+
+def test_a_heading_the_state_set_in_bold_is_kept_though_its_words_are_a_title_of_the_plan_guide():
+    """Alabama's block b sets `Required Uses of State Leadership Funds` (the title of the Guide's Text Box 2) in bold
+    and underline over its own paragraph; Minnesota's sets `Meeting the Needs of Special Populations` (the Guide's B.3) in
+    bold. Each is six words of the portal's prompt, and was dropped with it for being five words or more."""
+    al = lines_of("al-perkins-plan-b")
+    at = al.index("Required Uses of State Leadership Funds")
+    assert al[at + 1].startswith("The use of state leadership funds will be used to support")
+    mn = lines_of("mn-perkins-plan-b", bold_italic=True)
+    at = mn.index("Meeting the Needs of Special Populations")
+    assert mn[at + 1].startswith("MDE's Equity Statement follows:")
+
+
+def test_the_guides_item_titles_pasted_with_their_label_are_still_left_out():
+    """The same pages paste the Guide's own item titles in bold, each with its number (`2. Implementing Career ...`).
+    A typed label is the Guide's, so those stay out: only the state's unlabelled heading is kept."""
+    al = lines_of("al-perkins-plan-b")
+    assert not [l for l in al if l.startswith(("2. Implementing Career and Technical", "3. Meeting the Needs"))]
+    mn = lines_of("mn-perkins-plan-b", bold_italic=True)
+    assert not [l for l in mn if l.startswith(("2. Implementing Career and Technical", "3. Meeting the Needs"))]

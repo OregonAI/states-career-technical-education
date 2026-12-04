@@ -148,12 +148,39 @@ def _all_bold_italic(node) -> bool:
     return bool(node.text().strip()) and covered(node, False, False)
 
 
+def _set_in(node, tags) -> bool:
+    """True when every word of `node` sits inside one of `tags`."""
+    def covered(n, inside):
+        for c in n.children:
+            if isinstance(c, str):
+                if c.strip() and not inside:
+                    return False
+            elif c.tag not in hr.SKIP and not covered(c, inside or c.tag in tags):
+                return False
+        return True
+    return bool(node.text().strip()) and covered(node, False)
+
+
+_HEADING_END = (".", ";", "?", "!")
+
+
+def _is_heading(n, segs: list[str]) -> bool:
+    """A paragraph that is only a heading the state set: one short line, wholly in bold or underline, with no typed
+    list marker and no closing full stop. The Guide's pasted item titles carry their label (`2. Implementing ...`) and its
+    prompts are sentences, so neither is taken for a heading; whether its words repeat the Guide's title is not asked
+    (a state heads its answer with the title it answers)."""
+    text = n.text()
+    return (n.tag == "p" and len(segs) == 1 and len(text.split()) < _LEAD_WORDS and not _MARKER.match(text)
+            and not text.endswith(_HEADING_END) and _set_in(n, {"strong", "b", "u"}))
+
+
 @dataclass(frozen=True)
 class OverlapPrompt:
     """The rule for the Plan Guide's prompt pasted into a state's answer: a paragraph or list item is dropped when its
     words are a run of the portal's own prompt (or all but a word or two of one of its blocks), and a paragraph that
     begins with a run of twelve words or more of the prompt has the run cut and the state's words after it kept. A
-    paragraph with a short line of its own among prompt lines is kept whole. The one thing the states differ on:
+    paragraph with a short line of its own among prompt lines is kept whole, and so is a paragraph that is only a heading
+    the state set (`_is_heading`). The one thing the states differ on:
     `bold_italic` also drops a paragraph set wholly in bold italics, the mark Minnesota used for a pasted prompt (60 of
     its 61 such paragraphs repeat the portal's prompt, and the 61st is from another part of the Plan Guide)."""
     bold_italic: bool = False
@@ -170,6 +197,8 @@ class OverlapPrompt:
             segs = _segments(n)
             if self.bold_italic and n.tag == "p" and segs and _all_bold_italic(n):
                 return True
+            if _is_heading(n, segs):
+                return False
             # every line of a paragraph is a block of its own: a short one ("Secondary", typed by the state after a line
             # break under a pasted prompt) is the state's own heading, not a run of the prompt, so it keeps the paragraph
             if segs and all(len(seg.split()) >= _MIN_WORDS and _in_prompt(seg, prompt_text, prompt_segs) for seg in segs):
