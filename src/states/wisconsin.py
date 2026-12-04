@@ -8,6 +8,7 @@ import re
 import subprocess
 from html.parser import HTMLParser
 
+from src import perkins_pdf
 from src.ingest_common import _LIGATURES, _squash
 from src.states import UNHANDLED
 
@@ -246,14 +247,8 @@ def cut(lines: list[str], start: str, end_before: str) -> list[str]:
 
 
 def _layout_pages(raw: bytes) -> list[list[str]]:
-    """The lines of each page, as the shared reader reads a single-column PDF (`pdftotext -layout`, trailing
-    spaces removed, ligature glyphs written as their letters)."""
-    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
-                          check=True).stdout.decode("utf-8", "replace").translate(str.maketrans(_LIGATURES))
-    pages = text.split("\f")
-    if len(pages) > 1 and not pages[-1].strip():
-        pages.pop()
-    return [[l.rstrip() for l in page.split("\n")] for page in pages]
+    """The lines of each page of the shared reader's `layout_pages` (`src.perkins_pdf`), trailing spaces removed."""
+    return [[l.rstrip() for l in page.split("\n")] for page in perkins_pdf.layout_pages(raw)]
 
 
 def _cut_pages(raw: bytes, start: str, end_before: str) -> list[str]:

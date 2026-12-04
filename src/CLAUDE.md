@@ -5,9 +5,16 @@
 - **Use the toolkit's primitives:** `Fetcher` for fetching, `record_snapshot` for snapshots and hashes,
   `write_document` for documents. `ingest.py` shows the shared flow.
 - **One module per state: `src/states/<state>.py`**, found by name (no registry to edit). It defines only the
-  hooks the state needs (the contract is in `src/states/__init__.py`). It imports from `ingest_common` and
+  hooks the state needs (the contract is in `src/states/__init__.py`). It imports from the shared modules and
   the toolkit (`corpus_toolkit.docx_to_text` for Word), never from another state or `ingest.py`; cleanup two states need moves to
-  `ingest_common.py`. PDFs and Word files are shared; there is no OCR yet, so a scanned PDF is a stub.
+  a shared module beside `ingest_common.py`. PDFs and Word files are shared; there is no OCR yet, so a scanned PDF is a stub.
+- **Shared readers (#87), one copy each; a state passes in only what its source differs on:**
+  `ingest_common.py` (whole PDFs, dates, identity text); `html_reader.py` (the HTML tree: `parse`, `find`, `render`);
+  `dol_portal.py` (a Perkins block on the DOL WIOA State Plan Portal: `portal_to_text` with the state's prompt rule,
+  `portal_blocks_to_text`); `perkins_pdf.py` (a Perkins plan cut from one PDF: layout pages, `pdftohtml` elements,
+  `remove_prompt_lines`, `cut_between`, `cut_lines`; the state keeps its rule for which line is a Guide prompt).
+  A fix to one of these reaches every state that uses it, so re-derive them all (compare every document with its
+  committed `.txt`) and list each document whose text changes.
 - **Fetch honestly, with states-government-it's toolkit rules:** the toolkit's User-Agent and per-host rate
   limit, as shipped, plus its curl transport on a challenge (ADR-0018), all through `ingest.make_fetcher`.
   A host that still refuses is an error to report, and the entry becomes a stub.

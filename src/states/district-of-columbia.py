@@ -6,9 +6,8 @@ from __future__ import annotations
 import html as html_mod
 import re
 import subprocess
-import tempfile
-from pathlib import Path
 
+from src import perkins_pdf
 from src.ingest_common import _LIGATURES, _MONTHS as _MONTH_NAMES, MIN_PDF_WORDS, _squash
 from src.states import UNHANDLED
 
@@ -84,47 +83,23 @@ _GUIDE_COLOURS = ("#94122e", "#980000")
 END_OF_FILE = "<end of file>"
 
 
-def _key(line: str) -> str:
-    """A line's letters and digits, for matching the same line read by pdftotext and by pdftohtml."""
-    return re.sub(r"\W+", "", line.translate(str.maketrans(_LIGATURES))).casefold()
+_key = perkins_pdf.key
 
 
 def _prompt_lines(raw: bytes) -> list[tuple[int, list[str]]]:
     """(page, keys) for every visual line of the Plan Guide's prompts."""
-    with tempfile.TemporaryDirectory() as tmp:                 # pdftohtml cannot read standard input
-        pdf = Path(tmp) / "plan.pdf"
-        pdf.write_bytes(raw)
-        xml = subprocess.run(["pdftohtml", "-xml", "-i", "-stdout", str(pdf)], capture_output=True,
-                             check=True).stdout.decode("utf-8", "replace")
-    return _prompt_lines_from_xml(xml)
+    return _prompt_lines_from_xml(perkins_pdf.pdftohtml_xml(raw))
 
 
 def _prompt_lines_from_xml(xml: str) -> list[tuple[int, list[str]]]:
     """A visual line is a prompt line when any element of it is set in a Guide colour; the whole line is then keyed
     (its Guide-coloured elements within a few points of its top: an element of the state's own text printed on the same
     line, as under Text Box 4 on page 51, is not part of the prompt)."""
-    guide = set()
-    for m in re.finditer(r'<fontspec id="(\d+)"[^>]*color="([^"]*)"', xml):
-        if m.group(2).lower() in _GUIDE_COLOURS:
-            guide.add(m.group(1))
-    pages: dict[int, list[tuple[int, int, bool, str]]] = {}
-    page = 0
-    for m in re.finditer(r'<page number="(\d+)"|<text top="(\d+)" left="(\d+)"[^>]*font="(\d+)">(.*?)</text>', xml, flags=re.S):
-        if m.group(1):
-            page = int(m.group(1))
-            continue
-        text = html_mod.unescape(re.sub(r"<[^>]+>", "", m.group(5)))
-        pages.setdefault(page, []).append((int(m.group(2)), int(m.group(3)), m.group(4) in guide and bool(text.strip()), text))
+    guide = {i for i, f in perkins_pdf.fontspecs(xml).items() if f["color"].lower() in _GUIDE_COLOURS}
+    flagged = lambda e: e.font in guide and bool(e.text.strip())
     out = []
-    for number, elements in sorted(pages.items()):
-        keys, seen = [], []
-        for top, _, is_guide, _ in elements:
-            if not is_guide or any(abs(top - t) <= 4 for t in seen):
-                continue
-            seen.append(top)
-            line = " ".join(" ".join(t for tp, _, g, t in sorted(elements, key=lambda e: e[1]) if g and abs(tp - top) <= 4).split())
-            if _key(line):
-                keys.append(_key(line))
+    for number, els in perkins_pdf.by_page(perkins_pdf.elements(xml)).items():
+        keys = [_key(line) for line in perkins_pdf.flagged_lines(els, flagged, only_flagged=True) if _key(line)]
         if keys:
             out.append((number, keys))
     return out
@@ -139,11 +114,7 @@ def _raw_page(raw: bytes, number: int) -> str:
 def _plan_pages(raw: bytes) -> list[str]:
     """The PDF's pages as `pdftotext -layout` prints them, with the prompt lines removed, after the checks that the
     file is the plan and has a text layer."""
-    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
-                          check=True).stdout.decode("utf-8", "replace").translate(str.maketrans(_LIGATURES))
-    pages = text.split("\f")
-    if len(pages) > 1 and not pages[-1].strip():
-        pages.pop()
+    pages = perkins_pdf.layout_pages(raw)
     if len(" ".join(pages).split()) < MIN_PDF_WORDS:
         raise ValueError("PDF has no text layer (a scan): needs OCR, make the entry a stub")
     if _squash(_PLAN_IDENTITY) not in _squash(" ".join(pages)):
@@ -154,36 +125,9 @@ def _plan_pages(raw: bytes) -> list[str]:
             # A prompt printed on the same lines as a text box (PDF page 51, under Text Box 4) is interleaved with the
             # box's lines by the layout reading: that page is read in content-stream order, where the prompt is a line
             # of its own.
-            lines = _raw_page(raw, number).split("\n")
-        for key in keys:
-            at = next((i for i, l in enumerate(lines) if _key(l) == key), None)
-            if at is None:
-                raise ValueError(f"prompt line {key[:50]!r} (page {number}) is not found in the layout text: the "
-                                 f"PDF's layout changed, and the Guide's wording would stay in the document")
-            del lines[at]
-        pages[number - 1] = "\n".join(lines)
+            pages[number - 1] = _raw_page(raw, number)
+        perkins_pdf.remove_prompt_lines(pages, [(number, keys)])
     return pages
-
-
-def _find_marker(lines: list[str], marker: str, begin: int) -> int | None:
-    """The index of the first line at or after `begin` where the marker's printed lines (blank lines between them
-    ignored) are the lines of the text, spacing and case ignored: a whole line, so a table-of-contents row that begins
-    with the same words is not a heading."""
-    want = [_squash(l) for l in marker.split("\n") if l.strip()]
-    for i in range(begin, len(lines)):
-        if _squash(lines[i]) != want[0]:
-            continue
-        j, ok = i, True
-        for w in want[1:]:
-            j += 1
-            while j < len(lines) and not lines[j].strip():
-                j += 1
-            if j >= len(lines) or _squash(lines[j]) != w:
-                ok = False
-                break
-        if ok:
-            return i
-    return None
 
 
 _BOX_HEAD = re.compile(r"^Text Box \d+: \S")
@@ -236,16 +180,7 @@ def plan_pdf_to_text(raw: bytes, slice_: dict) -> str:
     with form feeds, trailing space and runs of blank lines treated as the shared PDF reader treats them."""
     text = "\n".join(_plan_pages(raw))
     lines = [l.rstrip() for l in text.split("\n")]
-    start = _find_marker(lines, slice_["section_start"], 0)
-    if start is None:
-        raise ValueError(f"section_start {slice_['section_start']!r} is not printed in the PDF as a whole line")
-    if slice_["section_end_before"] == END_OF_FILE:
-        stop = len(lines)
-    else:
-        stop = _find_marker(lines, slice_["section_end_before"], start + 1)
-        if stop is None:
-            raise ValueError(f"section_end_before {slice_['section_end_before']!r} is not printed after the section "
-                             f"start {slice_['section_start']!r}")
+    start, stop = perkins_pdf.cut_lines(lines, slice_, END_OF_FILE)
     block = re.sub(r"\n{3,}", "\n\n", "\n".join(_drop_text_boxes(lines[start:stop]))).strip("\n")
     return block + "\n"
 

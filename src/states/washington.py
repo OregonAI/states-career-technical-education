@@ -227,6 +227,7 @@ def _element(page: str, open_pattern: str) -> str | None:
 
 _ENUMERATOR = re.compile(r"^(?:(?:\(\s*[A-Za-z0-9]{1,3}\.?\s*\)|\b[A-Za-z0-9]{1,3}\.)\s*)+")
 _SHINGLE = 5                        # words
+_SENTENCES = re.compile(r"(?<=[.?!])\s+")
 _OWN_HEADING = re.compile(r"^(?:\d\.\s+)?[A-Z]\S*(?:\s+\S+){0,9}$")   # "Implementing Career and Technical Education Programs": the state's outline
 
 
@@ -252,7 +253,8 @@ def _is_pasted_prompt(line: str, prompt_words: str, prompt_shingles: set) -> boo
     """True when the state pasted the Plan Guide's prompt (the page's `div.plan-description`) into its answer: the line is
     a stretch of that prompt, or most of its five-word runs are the prompt's (so a reworded item number such as `(c)(i)` or
     `2.Provide` does not hide it). A short outline heading (`Implementing Career and Technical Education Programs`)
-    is the state's own structure and stays; so does anything the state wrote that shares few runs with the prompt."""
+    is the state's own structure and stays; so does anything the state wrote that shares few runs with the prompt, and so does a line that has a sentence of its
+    own after or before the prompt's (`... in total. Exiter: Not enrolled in the CTC system ...`)."""
     if (_OWN_HEADING.match(line) and not re.search(r"[.;:,]$", line)
             and (line[:1].isdigit() or not _ENUMERATOR.match(line))):
         return False
@@ -262,6 +264,8 @@ def _is_pasted_prompt(line: str, prompt_words: str, prompt_shingles: set) -> boo
     runs = _shingles(_words(line))
     if len(runs) < 6:
         return False
+    if any((own := _shingles(_words(sentence))) and not own & prompt_shingles for sentence in _SENTENCES.split(line)):
+        return False                    # a sentence of five words or more with no run of the prompt is the state's own
     share = sum(r in prompt_shingles for r in runs) / len(runs)
     numbered = bool(_ENUMERATOR.match(line)) or (line.startswith("(") and line[1:2].isupper())
     return share >= (0.35 if numbered else 0.65)

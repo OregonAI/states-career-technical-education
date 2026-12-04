@@ -3,26 +3,15 @@
 is a whole PDF, which the shared reader handles (`ingest_common`). Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
-import html as html_mod
 import re
-import subprocess
-import tempfile
-from pathlib import Path
 
-from src.ingest_common import _LIGATURES
+from src import perkins_pdf
 
 _PLAN_FILE = "Illinois Perkins V State Plan"
 END_OF_FILE = "[end of the file]"      # a slice's section_end_before for a block that runs to the last page
 
 
-def _pages(raw: bytes) -> list[str]:
-    """The PDF's pages as `pdftotext -layout` prints them (ligature glyphs written as their letters)."""
-    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
-                          check=True).stdout.decode("utf-8", "replace").translate(str.maketrans(_LIGATURES))
-    pages = text.split("\f")
-    if len(pages) > 1 and not pages[-1].strip():
-        pages.pop()
-    return pages
+_pages = perkins_pdf.layout_pages      # the PDF's pages as `pdftotext -layout` prints them
 
 
 # ISBE's PDF prints the federal Plan Guide's prompts in italic (TimesNewRomanPS-ItalicMT, not bold) above each of the
@@ -32,21 +21,14 @@ def _pages(raw: bytes) -> list[str]:
 _MARKER = re.compile(r"[^\w\s]{1,3}|o|\(?[a-z]{1,3}[.)]|\(?\d{1,2}[.)]|\([ivx]{1,4}\)")
 
 
-def _key(line: str) -> str:
-    """A line's letters and digits, for matching the same line read by pdftotext and by pdftohtml."""
-    return re.sub(r"\W+", "", line.translate(str.maketrans(_LIGATURES))).casefold()
+_key = perkins_pdf.key
 
 
 def _prompt_lines(raw: bytes) -> list[tuple[int, list[str]]]:
     """(page, keys) for every visual line of the page whose elements are all italic and none bold."""
-    with tempfile.TemporaryDirectory() as tmp:                 # pdftohtml cannot read standard input
-        pdf = Path(tmp) / "plan.pdf"
-        pdf.write_bytes(raw)
-        xml = subprocess.run(["pdftohtml", "-xml", "-i", "-stdout", str(pdf)], capture_output=True,
-                             check=True).stdout.decode("utf-8", "replace")
-    out, page, elements = [], 0, {}
+    out = []
 
-    def flush():
+    def flush(page, elements):
         """Two kinds of prompt. (1) A cluster of italic lines with no line of the state's own text between them,
         which cites a Guide item (`State Plan Guide II.A.1.`): italic lines that cite none (the state's own bulleted
         indicator definitions) are the state's text and stay. (2) Two prompts are set in the body font: the paragraph
@@ -90,31 +72,18 @@ def _prompt_lines(raw: bytes) -> list[tuple[int, list[str]]]:
             keys.extend(para)
         if keys:
             out.append((page, keys))
-        elements.clear()
 
-    for m in re.finditer(r'<page number="(\d+)"|<text top="(\d+)" left="(\d+)"[^>]*>(.*?)</text>', xml, flags=re.S):
-        if m.group(1):
-            flush()
-            page = int(m.group(1))
-            continue
-        top, left, inner = int(m.group(2)), int(m.group(3)), m.group(4)
-        text = html_mod.unescape(re.sub(r"<[^>]+>", "", inner))
-        at = next((t for t in elements if abs(t - top) <= 4), top)
-        elements.setdefault(at, []).append((left, text, "<i>" in inner and "<b>" not in inner))
-    flush()
+    for number, els in perkins_pdf.by_page(perkins_pdf.elements(perkins_pdf.pdftohtml_xml(raw))).items():
+        elements = {}
+        for e in els:
+            at = next((t for t in elements if abs(t - e.top) <= 4), e.top)
+            elements.setdefault(at, []).append((e.left, e.text, "<i>" in e.inner and "<b>" not in e.inner))
+        flush(number, elements)
     return out
 
 
 def _without_prompts(raw: bytes, pages: list[str]) -> list[str]:
-    for number, keys in _prompt_lines(raw):
-        lines = pages[number - 1].split("\n")
-        for key in keys:
-            at = next((i for i, l in enumerate(lines) if _key(l) == key), None)
-            if at is None:
-                raise ValueError(f"prompt line {key[:50]!r} (page {number}) is not found in the layout text: the "
-                                 f"PDF's layout changed, and the Guide's wording would stay in the document")
-            del lines[at]
-        pages[number - 1] = "\n".join(lines)
+    perkins_pdf.remove_prompt_lines(pages, _prompt_lines(raw))
     if left := [" ".join(l.split()) for page in pages for l in page.split("\n") if re.search(r"Guide\s+II\b", l)]:
         raise ValueError(f"the Plan Guide's citation {left[0][:60]!r} is still printed after the prompts were taken out "
                          f"({len(left)} line(s)): the PDF's styling changed, and the Guide's wording would stay in the document")
@@ -129,16 +98,7 @@ def _cut(pages: list[str], slice_: dict) -> str:
     clean = ["\n".join(line.rstrip() for line in page.split("\n")) for page in pages]
     text = "\n".join(clean)
     starts = [sum(len(p) + 1 for p in clean[:i]) for i in range(len(clean))]      # offset of each page in `text`
-    start = text.find(slice_["section_start"])
-    if start < 0:
-        raise ValueError(f"section_start {slice_['section_start']!r} is not printed in the PDF")
-    if slice_["section_end_before"] == END_OF_FILE:
-        stop = len(text)
-    else:
-        stop = text.find(slice_["section_end_before"], start + len(slice_["section_start"]))
-        if stop < 0:
-            raise ValueError(f"section_end_before {slice_['section_end_before']!r} is not printed after the "
-                             f"section start {slice_['section_start']!r}")
+    start, stop = perkins_pdf.cut_between(text, slice_["section_start"], slice_["section_end_before"], END_OF_FILE)
     first = max(i for i, at in enumerate(starts) if at <= start)
     last = max(i for i, at in enumerate(starts) if at <= max(stop - 1, start))
     if empty := [i + 1 for i in range(first, last + 1) if not clean[i].split()]:

@@ -1,0 +1,130 @@
+"""Seam: src.dol_portal, the readers of a Perkins block on the DOL WIOA State Plan Portal that the state modules share.
+The pages are real bytes: the committed snapshots in `_meta/snapshots/` (fetched 2026-11-19 to 2026-12-03). Where a test
+compares with the committed `.txt` beside a snapshot, that document is what the shared readers derive from it; it is the
+text the state readers produced before they were shared only where the shared readers changed nothing (not for
+mn-perkins-plan-a and -b, which #87 corrects). These tests read the snapshots directly, so a yearly re-fetch that changes
+a page has them fail until the expected lines are looked at again (docs/spec.md, Perkins plans 3); the tests that add a
+paragraph to a page use the committed copy in `tests/fixtures/shared/`."""
+from pathlib import Path
+
+import pytest
+
+from src import dol_portal
+
+SNAPSHOTS = Path(__file__).resolve().parent.parent / "_meta" / "snapshots"
+
+
+def page(sid):
+    return (SNAPSHOTS / f"{sid}.html").read_bytes()
+
+
+def committed(sid):
+    return (SNAPSHOTS / f"{sid}.txt").read_text(encoding="utf-8")
+
+
+def test_without_a_prompt_rule_every_word_of_the_answer_is_kept():
+    assert dol_portal.portal_to_text(page("ar-perkins-plan-a")) == committed("ar-perkins-plan-a")
+
+
+def test_a_block_is_the_names_the_page_prints_then_the_states_narrative():
+    lines = dol_portal.portal_to_text(page("ar-perkins-plan-a")).splitlines()
+    assert lines[:4] == ["Plan: Arkansas PYs 2026-2027 (Mod)", "Section: Perkins Career and Technical Education Program",
+                         "Narrative: a.", "a. Plan Development and Consultation"]
+
+
+def test_a_page_without_a_plan_answer_is_refused():
+    with pytest.raises(ValueError, match="plan answer"):
+        dol_portal.portal_to_text(b"<html><body><h1>Access denied</h1></body></html>")
+
+
+def test_a_prompt_rule_drops_the_prompt_the_state_pasted_and_keeps_the_states_own_words():
+    with_prompt = dol_portal.portal_to_text(page("mn-perkins-plan-c"))
+    text = dol_portal.portal_to_text(page("mn-perkins-plan-c"), prompt=dol_portal.OverlapPrompt(bold_italic=True))
+    assert "Describe the criteria and process for how the eligible agency will approve eligible recipients" in with_prompt
+    assert "Describe the criteria and process for how the eligible agency will approve eligible recipients" not in text
+    assert text == committed("mn-perkins-plan-c")
+
+
+@pytest.mark.parametrize("sid", ["de-perkins-plan-b", "de-perkins-plan-c", "de-perkins-plan-d", "id-perkins-plan-a"])
+def test_the_stream_reader_reads_the_answer_as_lines_with_the_page_title_first(sid):
+    assert dol_portal.portal_blocks_to_text(page(sid)) == committed(sid)
+
+
+def test_a_short_line_of_the_states_own_text_is_not_dropped_with_the_prompt_lines_around_it():
+    """Minnesota's block b lists its five strategic directions in an item `Career pathways` whose sub-item is
+    `Programs of study`. Each line is shorter than five words and both are words of the portal's prompt, so the pair was
+    taken for a pasted prompt and left out of the committed document."""
+    text = dol_portal.portal_to_text(page("mn-perkins-plan-b"),
+                                     prompt=dol_portal.OverlapPrompt(bold_italic=True))
+    lines = text.splitlines()
+    at = lines.index("- Career pathways")
+    assert lines[at:at + 4] == ["- Career pathways", "  - Programs of study", "- Career preparation",
+                                "  - Work-based learning (WBL)"]
+
+
+def test_a_numbered_item_of_the_states_keeps_its_number_from_the_portals_list_start():
+    text = dol_portal.portal_to_text(page("mn-perkins-plan-a"),
+                                     prompt=dol_portal.OverlapPrompt(bold_italic=True))
+    assert "2. State Leadership: the secondary/postsecondary split of state leadership funds" in text
+
+
+def lines_of(sid, **rule):
+    return dol_portal.portal_to_text(page(sid), prompt=dol_portal.OverlapPrompt(**rule)).splitlines()
+
+
+def test_a_heading_the_state_set_in_bold_is_kept_though_its_words_are_a_title_of_the_plan_guide():
+    """Alabama's block b sets `Required Uses of State Leadership Funds` (the title of the Guide's Text Box 2) in bold
+    and underline over its own paragraph; Minnesota's sets `Meeting the Needs of Special Populations` (the Guide's B.3) in
+    bold. Each is six words of the portal's prompt, and was dropped with it for being five words or more."""
+    al = lines_of("al-perkins-plan-b")
+    at = al.index("Required Uses of State Leadership Funds")
+    assert al[at + 1].startswith("The use of state leadership funds will be used to support")
+    mn = lines_of("mn-perkins-plan-b", bold_italic=True)
+    at = mn.index("Meeting the Needs of Special Populations")
+    assert mn[at + 1].startswith("MDE's Equity Statement follows:")
+
+
+def test_the_guides_item_titles_pasted_with_their_label_are_still_left_out():
+    """The same pages paste the Guide's own item titles in bold, each with its number (`2. Implementing Career ...`).
+    A typed label is the Guide's, so those stay out: only the state's unlabelled heading is kept."""
+    al = lines_of("al-perkins-plan-b")
+    assert not [l for l in al if l.startswith(("2. Implementing Career and Technical", "3. Meeting the Needs"))]
+    mn = lines_of("mn-perkins-plan-b", bold_italic=True)
+    assert not [l for l in mn if l.startswith(("2. Implementing Career and Technical", "3. Meeting the Needs"))]
+
+
+# ---- the edges of the prompt rule: Minnesota's block a (the committed fixture, real bytes) with one paragraph added ----
+
+FIXTURE = Path(__file__).resolve().parent / "fixtures" / "shared" / "dol-portal-mn-a.html"
+ANSWER = b'<div  class="plan-answer__value plan-answer__value--not-empty">'
+
+
+def with_paragraph(html: str, **rule) -> list[str]:
+    """The lines of block a's answer with `html` as its first paragraph (every word used below is a run of the portal's
+    prompt, `... Describe how the State plan was developed in consultation with the stakeholders ...`)."""
+    raw = FIXTURE.read_bytes().replace(ANSWER, ANSWER + html.encode(), 1)
+    return dol_portal.portal_to_text(raw, prompt=dol_portal.OverlapPrompt(**rule)).splitlines()
+
+
+@pytest.mark.parametrize("words, dropped", [("plan was developed in", False), ("plan was developed in consultation", True),
+                                            ("plan was developed in consultation with", True)])
+def test_a_run_of_the_prompt_is_dropped_from_five_words_and_a_shorter_one_could_be_the_states_own(words, dropped):
+    assert (words in with_paragraph(f"<p>{words}</p>", bold_italic=True)) is not dropped
+
+
+def test_a_bold_line_with_a_full_stop_is_a_sentence_and_not_a_heading():
+    line = "plan was developed in consultation with the stakeholders."
+    assert line not in with_paragraph(f"<p><strong>{line}</strong></p>")
+    assert "plan was developed in consultation with the stakeholders" in with_paragraph(
+        "<p><strong>plan was developed in consultation with the stakeholders</strong></p>")
+
+
+def test_a_plain_line_that_repeats_the_prompt_is_not_a_heading_whatever_its_length():
+    assert "plan was developed in consultation with the stakeholders" not in with_paragraph(
+        "<p>plan was developed in consultation with the stakeholders</p>")
+
+
+def test_only_a_state_that_names_bold_italics_as_its_prompt_mark_drops_a_paragraph_set_in_them():
+    own = "<p><strong><em>Our own words set in bold italics.</em></strong></p>"
+    assert "Our own words set in bold italics." not in with_paragraph(own, bold_italic=True)
+    assert "Our own words set in bold italics." in with_paragraph(own)

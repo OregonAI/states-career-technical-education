@@ -261,3 +261,16 @@ def test_a_guide_item_the_current_guide_dropped_but_the_state_still_pasted_is_le
     page = DOL_FULL.replace(b"<p style=\"font-weight: bold; \">Introduction</p>",
                             b"<p style=\"font-weight: bold; \">Introduction</p><p>" + item.encode() + b"</p>", 1)
     assert item not in dol(page)
+
+
+def test_a_numbered_line_that_mixes_a_guide_sentence_with_a_sentence_of_the_states_own_is_kept():
+    """Block II.D's definition of an exiter: its `(ii)` item is the Guide's own (the CTE concentrator's second leg),
+    and the state ended it with a sentence of its own, `Exiter: Not enrolled in the CTC system ...`. The whole paragraph
+    was left out as a numbered prompt; a line with a sentence the prompt does not contain is the state's to keep."""
+    snapshot = (ROOT / "_meta" / "snapshots" / "wa-perkins-plan-ii-d.html").read_bytes()
+    lines = dol(snapshot).splitlines()
+    exiter = [l for l in lines if "Not enrolled in the CTC system the following year" in l]
+    assert exiter == ["(ii) completed such a program if the program encompasses fewer than 12 credits or the equivalent "
+                      "in total. Exiter: Not enrolled in the CTC system the following year excluding enrollments in "
+                      "baccalaureate programs."]
+    assert not any(l.startswith("(i) earned at least 12 credits") for l in lines)      # the Guide's alone: still left out

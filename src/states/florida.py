@@ -7,6 +7,8 @@ import html as html_mod
 import re
 from html.parser import HTMLParser
 
+from src import dol_portal
+from src.html_reader import SKIP, Node, find_all
 from src.ingest_common import _squash
 
 
@@ -79,219 +81,9 @@ def fs_html_to_text(raw: bytes, slice_: dict | None = None) -> str:
             raise ValueError(f"section_end_before {slice_['section_end_before']!r} is not printed after the section start")
         lines = lines[start:stop]
     return "\n".join(lines) + "\n"
-# ---- the reader: HTML to a tree, a tree to lines -----------------------------------------------
-
-_VOID = {"br", "img", "hr", "meta", "link", "input", "col", "source", "wbr", "area", "base", "embed", "param", "track"}
-_SKIP = {"script", "style", "head", "title", "noscript", "template", "svg", "scribe-shadow", "iframe", "select"}
-_BLOCK = {"p", "div", "section", "header", "footer", "main", "article", "aside", "nav", "blockquote", "figure",
-          "figcaption", "h1", "h2", "h3", "h4", "h5", "h6", "dl", "dt", "dd", "pre", "address", "details", "summary"}
-_TABLE_PARTS = {"thead", "tbody", "tfoot"}
-_BREAKS = {"br", "ul", "ol", "li", "table", "tr", "td", "th", "caption"}
-
-
-class _Node:
-    __slots__ = ("tag", "attrs", "children")
-
-    def __init__(self, tag, attrs):
-        self.tag, self.attrs, self.children = tag, dict(attrs), []
-
-    @property
-    def classes(self) -> set:
-        return set((self.attrs.get("class") or "").split())
-
-    def text(self, skip=lambda n: False) -> str:
-        out = []
-        for c in self.children:
-            if isinstance(c, str):
-                out.append(c)
-            elif c.tag not in _SKIP and not skip(c):
-                gap = " " if c.tag in _BLOCK | _BREAKS else ""
-                out.append(gap + c.text(skip) + gap)
-        return " ".join("".join(out).split())
-
-
-class _TreeBuilder(HTMLParser):
-    """A forgiving tree: a stray end tag is ignored, an end tag closes everything open inside it, and a new
-    <p>, <li>, <td>, <th> or <tr> closes the open one of its kind (HTML's implied end tags). A fragment (a cut
-    out of a page) parses too: what is still open at the end is closed there."""
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.root = _Node("#root", {})
-        self.stack = [self.root]
-
-    def _close_open(self, tag, boundary):
-        for i in range(len(self.stack) - 1, 0, -1):
-            t = self.stack[i].tag
-            if t == tag:
-                del self.stack[i:]
-                return
-            if t in boundary:
-                return
-
-    def handle_starttag(self, tag, attrs):
-        if tag == "li":
-            self._close_open("li", {"ul", "ol"})
-        elif tag in ("td", "th"):
-            self._close_open("td", {"table", "tr"})
-            self._close_open("th", {"table", "tr"})
-        elif tag == "tr":
-            self._close_open("tr", {"table"})
-        elif tag == "p" or tag in _BLOCK | {"ul", "ol", "table"}:
-            if self.stack[-1].tag == "p":
-                self.stack.pop()
-        node = _Node(tag, attrs)
-        self.stack[-1].children.append(node)
-        if tag not in _VOID:
-            self.stack.append(node)
-
-    def handle_startendtag(self, tag, attrs):
-        node = _Node(tag, attrs)
-        self.stack[-1].children.append(node)
-
-    def handle_endtag(self, tag):
-        for i in range(len(self.stack) - 1, 0, -1):
-            if self.stack[i].tag == tag:
-                del self.stack[i:]
-                return
-
-    def handle_data(self, data):
-        self.stack[-1].children.append(data)
-
-
-def _parse(raw: bytes) -> _Node:
-    m = re.search(rb"charset=[\"']?([\w-]+)", raw[:4096])
-    tb = _TreeBuilder()
-    tb.feed(raw.decode(m.group(1).decode() if m else "utf-8", errors="replace"))
-    tb.close()
-    return tb.root
-
-
-def _find(node, pred):
-    """The first node, in document order, for which `pred` is true."""
-    for c in node.children:
-        if isinstance(c, _Node):
-            if pred(c):
-                return c
-            if (found := _find(c, pred)) is not None:
-                return found
-    return None
-
-
-def _find_all(node, pred):
-    out = []
-    for c in node.children:
-        if isinstance(c, _Node):
-            if pred(c):
-                out.append(c)
-            out.extend(_find_all(c, pred))
-    return out
-
-
-class _Writer:
-    """Renders a tree to lines, one per block (paragraph, heading, list item, table row). `skip(node)` drops a
-    node and what is in it. A list item's marker is written at the start of its first line (`- ` in a bullet
-    list, `n. ` in a numbered one); a table row is one line, its cells joined by ` | `. `trim(line)` rewrites
-    each line of the main writer before its marker is added (a table cell is not trimmed)."""
-
-    def __init__(self, skip=lambda n: False, trim=lambda line: line):
-        self.skip, self.trim, self.lines, self.cur = skip, trim, [], []
-        self.marker, self.depth = None, 0
-
-    def flush(self):
-        line = self.trim(" ".join("".join(self.cur).split()))
-        self.cur = []
-        if line:
-            if self.marker:
-                line = self.marker + line
-                self.marker = None
-            self.lines.append("  " * max(self.depth - 1, 0) + line)
-
-    def walk(self, node):
-        for c in node.children:
-            if isinstance(c, str):
-                self.cur.append(c)
-            elif c.tag in _SKIP or self.skip(c):
-                continue
-            else:
-                self.element(c)
-
-    def element(self, n):
-        tag = n.tag
-        if tag == "br":
-            self.flush()
-        elif tag == "img":
-            if (n.attrs.get("alt") or "").strip():
-                self.flush()
-                self.cur.append("[Image: " + n.attrs["alt"].strip() + "]")
-                self.flush()
-        elif tag == "table":
-            self.flush()
-            self.table(n)
-        elif tag in ("ul", "ol"):
-            self.flush()
-            self.depth += 1
-            counter = 0
-            for li in n.children:
-                if isinstance(li, _Node) and li.tag == "li" and not self.skip(li):
-                    counter += 1
-                    self.flush()
-                    self.marker = f"{counter}. " if tag == "ol" else "- "
-                    self.walk(li)
-                    self.flush()
-                    self.marker = None
-                elif isinstance(li, _Node) and li.tag not in _SKIP and not self.skip(li):
-                    self.element(li)
-            self.depth -= 1
-            self.flush()
-        elif tag == "li":                              # a list item outside any list: a bullet
-            self.flush()
-            self.marker = "- "
-            self.walk(n)
-            self.flush()
-        elif tag in _BLOCK:
-            self.flush()
-            self.walk(n)
-            self.flush()
-        else:
-            self.walk(n)
-
-    def table(self, t):
-        for part in t.children:
-            if not isinstance(part, _Node) or part.tag in _SKIP or self.skip(part):
-                continue
-            if part.tag == "caption":
-                self.flush()
-                self.walk(part)
-                self.flush()
-            elif part.tag == "tr":
-                self.row(part)
-            elif part.tag in _TABLE_PARTS:
-                for tr in part.children:
-                    if isinstance(tr, _Node) and tr.tag == "tr" and not self.skip(tr):
-                        self.row(tr)
-
-    def row(self, tr):
-        cells = []
-        for cell in tr.children:
-            if isinstance(cell, _Node) and cell.tag in ("td", "th") and not self.skip(cell):
-                w = _Writer(self.skip)
-                w.walk(cell)
-                w.flush()
-                cells.append(" ".join(w.lines))
-        if any(cells):
-            self.lines.append(" | ".join(cells))
-
-
-def _render(node, skip=lambda n: False, trim=lambda line: line) -> list[str]:
-    w = _Writer(skip, trim)
-    w.walk(node)
-    w.flush()
-    return w.lines
-
 
 # ---- the Perkins V plan: one node of the plan on the DOL WIOA State Plan Portal --------------------------------------
-# (the reader above is the HTML tree and writer the Alabama module also needs; a state module may not import another)
+# (the HTML tree reader is the shared one, `src/html_reader.py`; the portal reader is `src/dol_portal.py`, issue #87)
 
 # Florida pastes the federal Plan Guide's prompts into its answer, each a paragraph set wholly in bold and opening with
 # the item's label (`A.1.`, `B.2.c.iv.`); a sub-item of a prompt (`a. each eligible recipient ...`, `ii. will not ...`)
@@ -317,7 +109,7 @@ def _wholly_bold(n) -> bool:
                     return True
             elif c.tag in ("strong", "b"):
                 continue
-            elif c.tag not in _SKIP and bare(c):
+            elif c.tag not in SKIP and bare(c):
                 return True
         return False
     return not bare(n)
@@ -328,7 +120,7 @@ def _prompt_nodes(answer) -> set[int]:
     that are Plan Guide prompt text."""
     drop, prev_prompt = set(), False
     for n in answer.children:
-        if not isinstance(n, _Node) or n.tag in _SKIP:
+        if not isinstance(n, Node) or n.tag in SKIP:
             continue
         txt = n.text()
         hit = False
@@ -341,32 +133,26 @@ def _prompt_nodes(answer) -> set[int]:
             drop.add(id(n))
         if txt:
             prev_prompt = hit
-    for p in _find_all(answer, lambda n: n.tag == "p"):          # a prompt set after the state's text, past a line break
+    for p in find_all(answer, lambda n: n.tag == "p"):          # a prompt set after the state's text, past a line break
         for prev, n in zip(p.children, p.children[1:]):
-            if isinstance(prev, _Node) and prev.tag == "br" and isinstance(n, _Node) and n.tag in ("strong", "b") \
+            if isinstance(prev, Node) and prev.tag == "br" and isinstance(n, Node) and n.tag in ("strong", "b") \
                     and _ITEM_LABEL.match(n.text()):
                 drop.add(id(n))
     return drop
 
 
-def dol_to_text(raw: bytes) -> str:
-    """One node of the plan on the portal: the plan and section names and the node heading the page prints, then the
-    state's own narrative (`div.plan-answer__value`) one line per paragraph, list item ('- ' or 'n. ') and table row
-    (cells joined by ' | '). The Plan Guide's prompt text, which the state pasted into its answer in bold, is left out
-    paragraph by paragraph (docs/spec.md, Perkins plans 2)."""
-    tree = _parse(raw)
-    answer = _find(tree, lambda n: "plan-answer__value" in n.classes)
-    if answer is None:
-        raise ValueError("the page has no plan answer (div.plan-answer__value): not a portal plan node, or its layout changed")
+def _prompt_rule(tree, answer):
+    """Florida's rule for a prompt pasted into the answer, as `(skip, trim)` for the shared reader."""
     drop = _prompt_nodes(answer)
-    badge = lambda n: "plan-badge" in n.classes
-    head = [t.text(badge) for t in _find_all(tree, lambda n: n.tag == "h4" and "plan-title" in n.classes)]
-    title = _find(tree, lambda n: n.tag == "h1" and "page-title" in n.classes)
-    if title is not None:
-        head.append(title.text())
-    if (node_heading := _find(tree, lambda n: n.tag == "h3")) is not None:
-        head.append(node_heading.text())
-    return "\n".join(head + _render(answer, lambda n: id(n) in drop)) + "\n"
+    return (lambda n: id(n) in drop), (lambda line: line)
+
+
+def dol_to_text(raw: bytes) -> str:
+    """One node of the plan on the portal (the shared reader, `src.dol_portal`): the plan and section names and the node
+    heading the page prints, then the state's own narrative (`div.plan-answer__value`) one line per paragraph, list item
+    ('- ' or 'n. ') and table row (cells joined by ' | '). The Plan Guide's prompt text, which the state pasted into its
+    answer in bold, is left out paragraph by paragraph (docs/spec.md, Perkins plans 2)."""
+    return dol_portal.portal_to_text(raw, _prompt_rule)
 
 
 _FS_CITE = re.compile(r"s\. (\d+\.\d+)((?:\(\w+\))*)(?:-\((\w+)\))?, Florida Statutes \(\d{4}\)")

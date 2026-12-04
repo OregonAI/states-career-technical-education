@@ -14,7 +14,7 @@ issuing_body: Washington Workforce Training and Education Coordinating Board (th
 source_url: https://wioaplans.dol.gov/node/689176
 source_format: html
 retrieved: '2026-11-19'
-source_sha256: 46d0b566beccd8b4e4593eaa42cf3ae010b130992b9f3925f57c7500229a77f6
+source_sha256: c9ba49bf4605d3c7378b8b9dedecee15d9937c986c2a0e7d5e323a58656508e9
 effective_date: null
 source_version: PYs 2026-2027 (Mod)
 status: current
@@ -105,6 +105,7 @@ The proposed targets reflect our review of data provided by research and data se
 We have established our SDPLs beyond the two-year averages in support of improving student success, progression, and career mobility.
 Definitions:
 CTE Concentrator: At the postsecondary level, a student is an eligible recipient who has:
+(ii) completed such a program if the program encompasses fewer than 12 credits or the equivalent in total. Exiter: Not enrolled in the CTC system the following year excluding enrollments in baccalaureate programs.
 Postsecondary Indicators
 Indicator/Definition from Perkins 1P1 Post College: The percentage of CTE concentrators who, during the second quarter after program completion, remain enrolled in postsecondary education, are in advanced training, military service, or a service program that receives assistance under title I of the National and Community Service Act of 1990 (42 U.S.C. 12511 et seq.), are volunteers as described in section 5(a) of the Peace Corps Act (22 U.S.C. 20 2504(a)), or are placed or retained in employment.
 41.5%Numerator: Cohort that has received a postsecondary credential and is an exiter as well as one of the following: in the L&I apprenticeship completers or active files, enrolled in Bachelor Program in our CTC system, found in post-secondary (National Student Clearinghouse) outside of our CTC system, or employed.Denominator: CTE Concentrator Cohort

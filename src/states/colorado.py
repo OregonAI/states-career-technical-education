@@ -3,14 +3,11 @@
 dates for them. PDFs (whole) are the shared reader's (`ingest_common`). Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
-import html as html_mod
 import re
-import subprocess
-import tempfile
 from html.parser import HTMLParser
-from pathlib import Path
 
-from src.ingest_common import _LIGATURES, MIN_PDF_WORDS, _squash
+from src import perkins_pdf
+from src.ingest_common import MIN_PDF_WORDS, _squash
 from src.states import UNHANDLED
 
 
@@ -193,41 +190,17 @@ _FIRST_APPENDIX = "Appendix A - Colorado\u2019s Work-Based Learning Continuum"
 END_OF_FILE = "[end of file]"          # a slice's section_end_before that runs the block to the last page
 
 
-def _key(line: str) -> str:
-    """A line's letters and digits, for matching the same line read by pdftotext and by pdftohtml."""
-    return re.sub(r"\W+", "", line.translate(str.maketrans(_LIGATURES))).casefold()
+_key = perkins_pdf.key
 
 
 def _prompt_keys(raw: bytes) -> list[tuple[int, list[str]]]:
     """(page, keys) for every visual line of the Plan Guide's prompts: a line with a bold-italic element, whose
     elements are all within a few points of its top. The four item titles are not prompts."""
-    with tempfile.TemporaryDirectory() as tmp:                 # pdftohtml cannot read standard input
-        pdf = Path(tmp) / "plan.pdf"
-        pdf.write_bytes(raw)
-        xml = subprocess.run(["pdftohtml", "-xml", "-i", "-stdout", str(pdf)], capture_output=True,
-                             check=True).stdout.decode("utf-8", "replace")
+    flagged = lambda e: "<i>" in e.inner and "<b>" in e.inner and bool(e.text.strip())
     out = []
-    page = 0
-    pages: dict[int, list[tuple[int, int, bool, str]]] = {}
-    for m in re.finditer(r'<page number="(\d+)"|<text top="(\d+)" left="(\d+)"[^>]*>(.*?)</text>', xml, flags=re.S):
-        if m.group(1):
-            page = int(m.group(1))
-            continue
-        inner = m.group(4)
-        text = html_mod.unescape(re.sub(r"<[^>]+>", "", inner))
-        pages.setdefault(page, []).append((int(m.group(2)), int(m.group(3)),
-                                           "<i>" in inner and "<b>" in inner and bool(text.strip()), text))
-    for number, elements in sorted(pages.items()):
-        keys, seen = [], []
-        for top, _, styled, _ in elements:
-            if not styled or any(abs(top - t) <= 4 for t in seen):
-                continue
-            seen.append(top)
-            line = " ".join(" ".join(t for tp, _, _, t in sorted(elements, key=lambda e: e[1]) if abs(tp - top) <= 4).split())
-            if _squash(re.sub(r"^\d+\.\s*", "", line)) in map(_squash, _ITEM_TITLES):
-                continue
-            if _key(line):
-                keys.append(_key(line))
+    for number, els in perkins_pdf.by_page(perkins_pdf.elements(perkins_pdf.pdftohtml_xml(raw))).items():
+        keys = [_key(line) for line in perkins_pdf.flagged_lines(els, flagged)
+                if _squash(re.sub(r"^\d+\.\s*", "", line)) not in map(_squash, _ITEM_TITLES) and _key(line)]
         if keys:
             out.append((number, keys))
     return out
@@ -236,11 +209,7 @@ def _prompt_keys(raw: bytes) -> list[tuple[int, list[str]]]:
 def _plan_pages(raw: bytes) -> list[str]:
     """The PDF's pages as `pdftotext -layout` prints them, with the prompt lines removed, after the checks that the
     file is the plan and that no page lacks a text layer."""
-    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
-                          check=True).stdout.decode("utf-8", "replace").translate(str.maketrans(_LIGATURES))
-    pages = text.split("\f")
-    if len(pages) > 1 and not pages[-1].strip():
-        pages.pop()
+    pages = perkins_pdf.layout_pages(raw)
     if empty := [n for n, page in enumerate(pages, 1) if not page.split()]:
         raise ValueError(f"PDF page(s) {', '.join(map(str, empty))} have no text layer (a scan or a figure): needs OCR "
                          f"or a look, not a silent gap")
@@ -255,54 +224,22 @@ def _plan_pages(raw: bytes) -> list[str]:
                   if _squash("Narrative Descriptions") in [_squash(l) for l in page.split("\n")]), None)
     app = next((n for n, page in enumerate(pages, 1)
                 if _squash(_FIRST_APPENDIX) in [_squash(l) for l in page.split("\n")]), None)
-    if (app is None or first is None) and any(n for n, _ in _prompt_keys(raw)):
+    prompts = _prompt_keys(raw)
+    if (app is None or first is None) and any(n for n, _ in prompts):
         raise ValueError(f"'Narrative Descriptions' or {_FIRST_APPENDIX!r} is not printed as a line of its own: the "
                          f"PDF's layout changed, and the narrative's bounds are not known")
-    for number, keys in _prompt_keys(raw):
-        if (first is not None and number < first) or (app is not None and number >= app):
-            continue
-        plines = pages[number - 1].split("\n")
-        for key in keys:
-            at = next((i for i, l in enumerate(plines) if _key(l) == key), None)
-            if at is None:
-                raise ValueError(f"prompt line {key[:50]!r} (page {number}) is not found in the layout text: the "
-                                 f"PDF's layout changed, and the Guide's wording would stay in the document")
-            del plines[at]
-        pages[number - 1] = "\n".join(plines)
-    return pages
-
-
-def _find(squashed: list[str], marker: str, start: int) -> int | None:
-    """Index of the first run of consecutive non-empty lines from `start` that equals the marker's lines, comparing
-    whitespace-insensitively (a marker may span several printed lines)."""
-    want = [_squash(l) for l in marker.split("\n") if l.strip()]
-    for i in range(start, len(squashed) - len(want) + 1):
-        if squashed[i:i + len(want)] == want:
-            return i
-    return None
+    return perkins_pdf.remove_prompt_lines(
+        pages, [(number, keys) for number, keys in prompts
+                if not ((first is not None and number < first) or (app is not None and number >= app))])
 
 
 def plan_pdf_to_text(raw: bytes, slice_: dict) -> str:
     """The lines from the first printed `section_start` to the line before the first `section_end_before` after it
     (printed lines of `pdftotext -layout`, whole lines compared without regard to spacing, either may span several
     lines), blank edges removed. `section_end_before` of END_OF_FILE runs the block to the end of the file."""
-    text = "\n".join(_plan_pages(raw))
-    lines = [l.rstrip() for l in text.split("\n")]
-    idx = [i for i, l in enumerate(lines) if l.strip()]            # positions of non-empty lines
-    squashed = [_squash(lines[i]) for i in idx]
-    a = _find(squashed, slice_["section_start"], 0)
-    if a is None:
-        raise ValueError(f"section_start {slice_['section_start']!r} is not printed in the PDF")
-    if slice_["section_end_before"] == END_OF_FILE:
-        stop = len(lines)
-    else:
-        b = _find(squashed, slice_["section_end_before"], a + len([l for l in slice_["section_start"].split("\n") if l.strip()]))
-        if b is None:
-            raise ValueError(f"section_end_before {slice_['section_end_before']!r} is not printed after the section "
-                             f"start {slice_['section_start']!r}")
-        stop = idx[b]
-    block = "\n".join(lines[idx[a]:stop])
-    return re.sub(r"\n{3,}", "\n\n", block).strip("\n") + "\n"
+    lines = [l.rstrip() for l in "\n".join(_plan_pages(raw)).split("\n")]
+    start, stop = perkins_pdf.cut_lines(lines, slice_, END_OF_FILE)
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(lines[start:stop])).strip("\n") + "\n"
 
 
 # ---- hooks (see src/states/__init__.py) ----------------------------------------
