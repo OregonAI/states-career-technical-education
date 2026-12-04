@@ -1,0 +1,1206 @@
+# Illinois seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04, or (the two
+# Public Act urls and the two form urls) from an address printed in bytes it returned that day; no drift run was made.
+# Illinois files Perkins alone (its plan says the WIOA Unified Plan is submitted separately), so the plan is cut from ISBE's own PDFs, not
+# from the DOL WIOA portal. ISBE posts the plan as one 89-page PDF and its appendices as one 399-page PDF.
+# Plan slices (slice: section_start, section_end_before) are strings printed in `pdftotext -layout` output of the file at `url`; a marker
+# ending in a newline is the whole printed line (the layout keeps the heading's own spacing, e.g. `IV.    Program Administration ...`), and a
+# multi-line marker is two printed lines. The state's to_text hook cuts at the first occurrence of section_start and stops before the next
+# section_end_before; the one block that runs to the last page ends at the sentinel `[end of the file]`. In the plan file the federal Plan
+# Guide's prompts (italic, and in two places body font ending in a `(State Plan Guide II...)` citation) are left out line by line.
+# Statutes, rules and the Governor's orders: none is held as a document (Public Acts 104-0249 and 104-0250 and the Public Community College Act are stubs). The General Assembly's host (www.ilga.gov) refused the Fetcher on every request
+# ('TLS chain incomplete'; the toolkit's remedy is a reviewed chain supplement the owner would have to add, ADR-0012), and no fetched
+# page printed an address for the Illinois Compiled Statutes or the Administrative Code sections it cites that was not on that host. See left_out.
+# ICCB's own site (www2.iccb.org and www.iccb.org addresses the plan and ISBE print) answered 404 on every request; its System Rules Manual is a stub, the rest see left_out.
+# Stubs: ilga.gov (refusal), the ICCB rules (404), forms and templates, and one workbook. No scope term was added to _meta/domain.yml: every entry relies on
+# terms already in cte_terms.
+sources:
+- id: il-perkins-plan-cover
+  sha256: "ae6524f3ebe8a9115d4384683e279993d2425f62846849ac7dda324c745221e3"
+  url: https://www.isbe.net/Documents/Perkins-Plan-FY2025-2028.pdf
+  format: pdf
+  citation: Illinois Perkins V State Plan, State Fiscal Years 2025-28 (July 1, 2024-June 30, 2028), title page, table of contents,
+    I. Introduction and II. State's Vision and Goals for Education and Workforce Development
+  title: 'Illinois Perkins V State Plan, SFY 2025-28: title page, introduction, and State''s vision and goals'
+  identity_text: Illinois Perkins V State Plan
+  doc_type: perkins_plan
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education and Illinois Community College Board, the eligible agencies named on the plan's
+    title page; filed with the U.S. Department of Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Illinois Perkins V State Plan
+
+      '
+    section_end_before: 'III. Plan Development and Consultation
+
+      '
+  why_relevant: 'Illinois files Perkins alone (its plan says the WIOA Unified Plan is submitted separately), so the source of record
+    is ISBE''s own file, one 89-page PDF (spec, Perkins plans 1, 4). ISBE''s plan is organised in its own sections I to X, each
+    answering Plan Guide items it cites, so the file is cut at the Plan Guide''s blocks (II.A to II.D) by those cites. The title
+    page (State Fiscal Years 2025-28; ISBE and ICCB), the table of contents, I. Introduction (the primary CTE delivery system:
+    ISBE oversees secondary CTE through 56 regional Education for Employment systems, ICCB coordinates postsecondary CTE at 48
+    colleges) and II. State''s Vision and Goals (vision, mission, the equity tenet and six goals), which answers Plan Guide II.B.1.b.
+    The Guide''s prompt wording is left out.'
+- id: il-perkins-plan-a
+  sha256: "ae6524f3ebe8a9115d4384683e279993d2425f62846849ac7dda324c745221e3"
+  url: https://www.isbe.net/Documents/Perkins-Plan-FY2025-2028.pdf
+  format: pdf
+  citation: Illinois Perkins V State Plan, State Fiscal Years 2025-28 (July 1, 2024-June 30, 2028), III. Plan Development and Consultation
+    (Plan Guide II.A)
+  title: III. Plan Development and Consultation
+  identity_text: III. Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education and Illinois Community College Board, the eligible agencies named on the plan's
+    title page; filed with the U.S. Department of Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'III. Plan Development and Consultation
+
+      '
+    section_end_before: 'IV.    Program Administration and Implementation of CTE Programs
+
+      '
+  why_relevant: 'Illinois files Perkins alone (its plan says the WIOA Unified Plan is submitted separately), so the source of record
+    is ISBE''s own file, one 89-page PDF (spec, Perkins plans 1, 4). ISBE''s plan is organised in its own sections I to X, each
+    answering Plan Guide items it cites, so the file is cut at the Plan Guide''s blocks (II.A to II.D) by those cites. Block II.A:
+    stakeholder engagement, opportunities for public comment, and the notice of objections. The Guide''s prompt wording is left
+    out.'
+- id: il-perkins-plan-b
+  sha256: "ae6524f3ebe8a9115d4384683e279993d2425f62846849ac7dda324c745221e3"
+  url: https://www.isbe.net/Documents/Perkins-Plan-FY2025-2028.pdf
+  format: pdf
+  citation: Illinois Perkins V State Plan, State Fiscal Years 2025-28 (July 1, 2024-June 30, 2028), IV. Program Administration
+    and Implementation of CTE Programs through VIII. System Communication and Collaboration (Plan Guide II.B)
+  title: IV. Program Administration and Implementation of CTE Programs, with V to VIII
+  identity_text: IV.    Program Administration and Implementation of CTE Programs
+  doc_type: perkins_plan
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education and Illinois Community College Board, the eligible agencies named on the plan's
+    title page; filed with the U.S. Department of Education
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - educators
+  - special-populations
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'IV.    Program Administration and Implementation of CTE Programs
+
+      '
+    section_end_before: 'IX. Funding
+
+      '
+  why_relevant: Illinois files Perkins alone (its plan says the WIOA Unified Plan is submitted separately), so the source of record
+    is ISBE's own file, one 89-page PDF (spec, Perkins plans 1, 4). ISBE's plan is organised in its own sections I to X, each answering
+    Plan Guide items it cites, so the file is cut at the Plan Guide's blocks (II.A to II.D) by those cites. Block II.B, in the
+    plan's sections IV (program administration, CTE program implementation and approval, size, scope and quality, program of study
+    approval, the comprehensive local needs assessment, the local application, dual credit, work-based learning), V (preparing
+    teachers and faculty), VI (special populations), VII (alignment with the workforce system) and VIII (system communication and
+    collaboration). The Guide's prompt wording is left out.
+- id: il-perkins-plan-c
+  sha256: "ae6524f3ebe8a9115d4384683e279993d2425f62846849ac7dda324c745221e3"
+  url: https://www.isbe.net/Documents/Perkins-Plan-FY2025-2028.pdf
+  format: pdf
+  citation: Illinois Perkins V State Plan, State Fiscal Years 2025-28 (July 1, 2024-June 30, 2028), IX. Funding (Plan Guide II.C)
+  title: IX. Funding
+  identity_text: IX. Funding
+  doc_type: perkins_plan
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education and Illinois Community College Board, the eligible agencies named on the plan's
+    title page; filed with the U.S. Department of Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'IX. Funding
+
+      '
+    section_end_before: 'X. Accountability for Results
+
+      '
+  why_relevant: 'Illinois files Perkins alone (its plan says the WIOA Unified Plan is submitted separately), so the source of record
+    is ISBE''s own file, one 89-page PDF (spec, Perkins plans 1, 4). ISBE''s plan is organised in its own sections I to X, each
+    answering Plan Guide items it cites, so the file is cut at the Plan Guide''s blocks (II.A to II.D) by those cites. Block II.C:
+    funding for secondary schools and for postsecondary institutions, fiscal maintenance of effort, and State leadership and reserve
+    funding. The Guide''s prompt wording is left out.'
+- id: il-perkins-plan-d
+  sha256: "ae6524f3ebe8a9115d4384683e279993d2425f62846849ac7dda324c745221e3"
+  url: https://www.isbe.net/Documents/Perkins-Plan-FY2025-2028.pdf
+  format: pdf
+  citation: Illinois Perkins V State Plan, State Fiscal Years 2025-28 (July 1, 2024-June 30, 2028), X. Accountability for Results
+    (Plan Guide II.D)
+  title: X. Accountability for Results
+  identity_text: X. Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education and Illinois Community College Board, the eligible agencies named on the plan's
+    title page; filed with the U.S. Department of Education
+  tags:
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'X. Accountability for Results
+
+      '
+    section_end_before: '[end of the file]'
+  why_relevant: 'Illinois files Perkins alone (its plan says the WIOA Unified Plan is submitted separately), so the source of record
+    is ISBE''s own file, one 89-page PDF (spec, Perkins plans 1, 4). ISBE''s plan is organised in its own sections I to X, each
+    answering Plan Guide items it cites, so the file is cut at the Plan Guide''s blocks (II.A to II.D) by those cites. Block II.D,
+    the plan''s last section, to the last page of the file: the secondary and postsecondary state-determined levels of performance,
+    considerations for them, and continuous quality improvement (PDF pages 76 to 89). The Guide''s prompt wording is left out.'
+- id: il-perkins-plan-app-d
+  sha256: "5b8754a70b1497a9f83f5a58e23b9fd59d92f0fe8976021d148e6538f3eca525"
+  url: https://www.isbe.net/Documents/Il-Perkins-V-Appendicies.pdf
+  format: pdf
+  citation: Illinois Perkins V State Plan, State Fiscal Years 2025-28 (July 1, 2024-June 30, 2028), Appendix D
+  title: 'Appendix D: Secondary Instructional Programs that are Currently Undergoing Evaluation'
+  identity_text: 'Appendix D: Secondary Instructional Programs that are Currently Undergoing Evaluation'
+  doc_type: perkins_plan
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education and Illinois Community College Board, the eligible agencies named on the plan's
+    title page; filed with the U.S. Department of Education
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Appendix D: Secondary Instructional Programs that are
+
+      Currently Undergoing Evaluation'
+    section_end_before: 'Appendix E: ISBE Program Approval Process and Program
+
+      Quality Review'
+  why_relevant: 'ISBE posts the plan''s appendices as one 399-page PDF (linked from its Perkins page by `#page=` anchors); this
+    document is one appendix, cut at the appendix title pages. The SFY 2021 CIP changes crosswalk: for each secondary instructional
+    program (by career cluster and CIP code) ISBE''s action after its review, maintain, new or retired.'
+- id: il-perkins-plan-app-k
+  sha256: "5b8754a70b1497a9f83f5a58e23b9fd59d92f0fe8976021d148e6538f3eca525"
+  url: https://www.isbe.net/Documents/Il-Perkins-V-Appendicies.pdf
+  format: pdf
+  citation: Illinois Perkins V State Plan, State Fiscal Years 2025-28 (July 1, 2024-June 30, 2028), Appendix K
+  title: 'Appendix K: College and Career Pathway Endorsements (CCPE)'
+  identity_text: 'Appendix K: College and Career Pathway Endorsements (CCPE)'
+  doc_type: perkins_plan
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education and Illinois Community College Board, the eligible agencies named on the plan's
+    title page; filed with the U.S. Department of Education
+  tags:
+  - programs-of-study
+  - work-based-learning
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Appendix K: College and Career Pathway Endorsements
+
+      (CCPE)'
+    section_end_before: 'Appendix L: Special Populations as Defined in Perkins V'
+  why_relevant: ISBE posts the plan's appendices as one 399-page PDF (linked from its Perkins page by `#page=` anchors); this document
+    is one appendix, cut at the appendix title pages. The recommended technical and essential employability competencies for the
+    College and Career Pathway Endorsements (January 2022), the endorsement framework the plan builds its programs of study around.
+- id: il-perkins-plan-app-m
+  sha256: "5b8754a70b1497a9f83f5a58e23b9fd59d92f0fe8976021d148e6538f3eca525"
+  url: https://www.isbe.net/Documents/Il-Perkins-V-Appendicies.pdf
+  format: pdf
+  citation: Illinois Perkins V State Plan, State Fiscal Years 2025-28 (July 1, 2024-June 30, 2028), Appendix M
+  title: 'Appendix M: Postsecondary and Career Expectations (PaCE) framework'
+  identity_text: 'Appendix M: Postsecondary and Career Expectations (PaCE) framework'
+  doc_type: perkins_plan
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education and Illinois Community College Board, the eligible agencies named on the plan's
+    title page; filed with the U.S. Department of Education
+  tags:
+  - career-advising
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Appendix M: Postsecondary and Career Expectations
+
+      (PaCE) framework'
+    section_end_before: 'Appendix N: IL Community College Districts'
+  why_relevant: 'ISBE posts the plan''s appendices as one 399-page PDF (linked from its Perkins page by `#page=` anchors); this
+    document is one appendix, cut at the appendix title pages. The Postsecondary and Career Expectations (PaCE) framework: what
+    a student should be exposed to or supported to do from the end of 6th grade to the end of 12th grade to prepare for postsecondary
+    education and a career.'
+- id: il-iccb-program-approval-manual
+  sha256: "5b8754a70b1497a9f83f5a58e23b9fd59d92f0fe8976021d148e6538f3eca525"
+  url: https://www.isbe.net/Documents/Il-Perkins-V-Appendicies.pdf
+  format: pdf
+  citation: ICCB Program Approval Manual, July 2023 (Appendix F of the Illinois Perkins V State Plan, SFY 2025-28)
+  title: Illinois Community College Board Program Approval Manual, July 2023
+  identity_text: 'Appendix F: ICCB Program Approval Process'
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board; reproduced in the plan filed by ISBE and ICCB
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 'Appendix F: ICCB Program Approval Process
+
+      '
+    section_end_before: 'Appendix G: Secondary Local Needs Assessment and
+
+      '
+  why_relevant: ISBE posts the plan's appendices as one 399-page PDF (linked from its Perkins page by `#page=` anchors); this document
+    is one appendix, cut at the appendix title pages. Appendix F is the ICCB Program Approval Manual of July 2023 (105 pages),
+    the process by which ICCB approves community college CTE programs; the plan names it as ICCB's program approval process. It
+    is held whole, so it carries Chapter 1 (Baccalaureate/Transfer Education, the approval of academic transfer degrees and
+    the General Education Core Curriculum), which is outside this corpus (spec, Inclusion test) and belongs to the postsecondary
+    academic-transfer corpus; Chapters 2 (Career & Technical Education), 3 (the ICCB Curriculum Master File & CIP List) and 4 (Other Curricular Considerations)
+    are the CTE parts. It is a procedure; no rule printed in the fetched bytes was read that makes it binding, so the owner decides whether it stays
+    here.
+- id: il-perkins-plan-exec-summary
+  sha256: "ca3d1687018729455ac1e8af4388fca887622a3642fe10c108666ee7fc950729"
+  url: https://www.isbe.net/Documents/Exec-summary-Governors-office.pdf
+  format: pdf
+  citation: 'Executive Summary of the Illinois Perkins V FY 2025-28 State Plan (ISBE link text: U.S. Department of Education Plan
+    Approval)'
+  title: Executive Summary of the Illinois Perkins V FY 2025-28 State Plan
+  doc_type: perkins_plan
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education and Illinois Community College Board, the eligible agencies named on the plan's
+    title page; filed with the U.S. Department of Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: A five-page summary of the plan's goals and revisions with the secondary and postsecondary performance levels (its
+    second page is dated 5-10-2024), which ISBE's Perkins page links as 'U.S. Department of Education Plan Approval'. It is the
+    state's own document filed with the plan; it does not itself print an approval.
+- id: il-isbe-cte-licensing-guidance
+  sha256: "4428bc34128b301042a3c224c20da80e0cd67b9e63ebeceaac6e0b1db9ca5144"
+  url: https://www.isbe.net/Documents/CTE-Lic-Endorsements-Guidance.pdf
+  format: pdf
+  citation: ISBE CTE and Innovation Department, ISBE CTE Licensing and Endorsements (Updated 8/6/24)
+  title: ISBE CTE Licensing and Endorsements
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: ISBE's guide to the licences and endorsements that qualify a teacher to deliver each CTE pathway; its first page
+    says CTE pathway approval for federal and state grant funding requires a Professional Educator License endorsed in a CTE area
+    or an Educator License with Stipulations for CTE. It cites 23 Illinois Administrative Code sections 1.737 and 1.738, whose
+    text is not in this corpus (see left_out). Binding force rests on those rules; the owner decides.
+- id: il-isbe-teacher-of-record-workplace-experience
+  sha256: "1c575150a793a6694c774b899129b691cbc9db556a1ebfb4fcfc5a0ac62bdf52"
+  url: https://www.isbe.net/Documents/Teacher-of-Record-Workplace-Experience-Courses.pdf
+  format: pdf
+  citation: ISBE, CTE Designated Workplace Experience Coursework (May 2026)
+  title: 'CTE Designated Workplace Experience Coursework: Determining Teacher of Record Qualifications for Group 5 Workplace Experience
+    Courses'
+  identity_text: Determining Teacher of Record Qualifications for Group 5 Workplace Experience Courses
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - educators
+  - work-based-learning
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: Two pages on who may be the teacher of record for Group 5 CTE Workplace Experience courses (the work-based learning
+    designation in ELIS), which the file ties to 23 Illinois Administrative Code section 27.500 and to eligibility for state and
+    federal CTE funding.
+- id: il-isbe-work-based-learning-manual
+  sha256: "0d81857693931dbb0c2f17ab3d2bd1d6b51776d8357bc66c67a79b4963f0b154"
+  url: https://www.isbe.net/Documents/Work-Based-Learning-Manual.pdf
+  format: pdf
+  citation: 'ISBE, Work-Based Learning Manual: Career and Technical Education (June 2025)'
+  title: Work-Based Learning Manual
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - work-based-learning
+  - career-advising
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: ISBE's 91-page manual on creating and improving work-based learning for K-12 students, from career awareness through
+    the Career Development Experience, with its legal and funding considerations. It is guidance; no instrument that makes it binding
+    was read.
+- id: il-isbe-program-of-study-expectations-tool
+  sha256: "3e6b95d1e3b06d5ffbbb40ce33a7094042fd478037b43a3edd003707adf70a69"
+  url: https://www.isbe.net/Documents/ISBE-Prog-Study-Expectations-Toolkit.pdf
+  format: pdf
+  citation: ISBE, Illinois CTE Secondary Program of Study Expectations Tool
+  title: Illinois CTE Secondary Program of Study Expectations Tool
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: ISBE's nine quality components (the state's size, scope and quality criteria) against which a secondary program
+    of study is submitted for ISBE's approval. Appendix E of the plan reproduces it (99.9% the same words), so Appendix E is not
+    held separately (see left_out).
+- id: il-isbe-program-of-study-submission-faq
+  sha256: "30d42ef9e9069e2407266cce9f5f9777411f5c30ccd0aa22b1332d429e9e42c0"
+  url: https://www.isbe.net/Documents/Prog-Study-Submission-FAQs.pdf
+  format: pdf
+  citation: ISBE, Illinois CTE Secondary Program of Study Submission FAQ
+  title: Illinois CTE Secondary Program of Study Submission FAQ
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: ISBE's answers on how an EFE system submits a secondary program of study for review (the submission form is a stub).
+- id: il-isbe-cte-program-alignment-sy25
+  sha256: "e523fcdb8beb384c7d3ce61be15ec40e96b364364e02802673c48ed6f72f59e7"
+  url: https://www.isbe.net/Documents/SY25-CTE-Prog-Alignment.pdf
+  format: pdf
+  citation: ISBE, New CTE Program Structure for SY 2024-25 (linked as CTE Program Alignment for School Year 2024-2025)
+  title: New CTE Program Structure for SY 2024-25
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - accountability
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s new program structure for school year 2024-25: a concentrator completes two courses in groups 2-5 within
+    a program, each program is a set of CIPs, and the SY 2025 matrices follow it.'
+- id: il-isbe-matrix-sy25-agriculture-environmental-systems
+  sha256: "510cb29d1c43b750144528b14cfe4a6680998d66ca79d6e743510573b88eefd3"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Agriculture-Environ-Systems.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Agriculture and Environmental Systems'
+  title: Career Programs in Agriculture and Environmental Systems (SY 2025 CTE program matrix)
+  identity_text: Career Programs in Agriculture and Environmental Systems
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Agriculture and Environmental Systems career program, one of the 19 program matrices
+    listed on its Programs of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure
+    that qualify a teacher for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure;
+    no rule that makes them binding was read.'
+- id: il-isbe-matrix-sy25-arts-communication
+  sha256: "cfb3b36991c5adbfaf494c5c99dd1bfa30db0cd1fffa753f62f9ca0ccf43a05c"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Arts-Comm.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Arts and Communication'
+  title: Arts and Communications Career Program (SY 2025 CTE program matrix)
+  identity_text: Arts and Communications Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Arts and Communication career program, one of the 19 program matrices listed on
+    its Programs of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure that qualify
+    a teacher for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure; no rule
+    that makes them binding was read.'
+- id: il-isbe-matrix-sy25-business-systems
+  sha256: "e607671d804cf98a46933714ddfa3b10f57ace3d9a7dd6f92461ee3bf81dc0ad"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Business-Systems.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Business Systems'
+  title: Business Systems Career Program (SY 2025 CTE program matrix)
+  identity_text: Business Systems Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Business Systems career program, one of the 19 program matrices listed on its Programs
+    of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure that qualify a teacher
+    for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure; no rule that makes
+    them binding was read.'
+- id: il-isbe-matrix-sy25-computer-information-sciences
+  sha256: "a6a0b48bbe7ab755d299895788cd4608fd99f6ced539820c52c27c20b1982931"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Comp-Info-Sciences.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Computer and Information Sciences'
+  title: Computer and Information Sciences Career Program (SY 2025 CTE program matrix)
+  identity_text: Computer and Information Sciences Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Computer and Information Sciences career program, one of the 19 program matrices
+    listed on its Programs of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure
+    that qualify a teacher for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure;
+    no rule that makes them binding was read.'
+- id: il-isbe-matrix-sy25-construction-design
+  sha256: "22916adfa37bd987b07d1dcb390ea85887bd2fbcc6d713a7aa0b1fbc2fd2922f"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Const-Design.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Construction and Design'
+  title: Construction and Design Career Program (SY 2025 CTE program matrix)
+  identity_text: Construction and Design Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Construction and Design career program, one of the 19 program matrices listed on
+    its Programs of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure that qualify
+    a teacher for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure; no rule
+    that makes them binding was read.'
+- id: il-isbe-matrix-sy25-culinary-arts
+  sha256: "781b933bd392f66139175b61d8c9ef818d4acd66c232b3d2dc02c24b6fc6c2ae"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Culinary-Arts.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Culinary Arts'
+  title: Culinary Arts Career Program (SY 2025 CTE program matrix)
+  identity_text: Culinary Arts Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Culinary Arts career program, one of the 19 program matrices listed on its Programs
+    of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure that qualify a teacher
+    for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure; no rule that makes
+    them binding was read.'
+- id: il-isbe-matrix-sy25-education-professions
+  sha256: "f4479449614568d64517b28ef86037cfc9ba546dd752925e3ddbfa8b598c0202"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Education-Prof.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Education Professions'
+  title: Education Professions Career Program (SY 2025 CTE program matrix)
+  identity_text: Education Professions Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Education Professions career program, one of the 19 program matrices listed on
+    its Programs of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure that qualify
+    a teacher for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure; no rule
+    that makes them binding was read.'
+- id: il-isbe-matrix-sy25-engineering-energy-systems
+  sha256: "ee731f59b6b0d81016d6a27e9f9f2c341c57a8d7016bbce41ee766bd5c931e7a"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Engineering-Energy-Systems.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Engineering and Energy Systems'
+  title: Engineering and Energy Systems Career Program (SY 2025 CTE program matrix)
+  identity_text: Engineering and Energy Systems Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Engineering and Energy Systems career program, one of the 19 program matrices listed
+    on its Programs of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure that qualify
+    a teacher for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure; no rule
+    that makes them binding was read.'
+- id: il-isbe-matrix-sy25-family-human-services
+  sha256: "3e74f681519707c89fdd576a92018cb3c5f7c321a2aa2af00141c79c6930116c"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Family-Human-Services.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix at its School Year 2024-2025 (SY 2025) address: Family and Human Services (the file prints 2023-2024)'
+  title: Family and Human Services Career Program (SY 2025 CTE program matrix)
+  identity_text: Family and Human Services Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The file ISBE serves at its SY 2025 address for the Family and Human Services career program, one of the 19 program matrices listed
+    on its Programs of Study page (it prints the 2023-2024 program year and ''Updated 4/25/2024'' on every page; the other 18 print 2024-25): the program''s CIP codes, the CTE courses in them and the endorsements and licensure that qualify
+    a teacher for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure; no rule
+    that makes them binding was read.'
+- id: il-isbe-matrix-sy25-finance-systems
+  sha256: "5225862035d3092c8d15f2187a9878624b209b87d7c7f4399b517855bf0921fb"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Finance-Systems.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Finance Systems'
+  title: Finance Systems Career Program (SY 2025 CTE program matrix)
+  identity_text: Finance Systems Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Finance Systems career program, one of the 19 program matrices listed on its Programs
+    of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure that qualify a teacher
+    for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure; no rule that makes
+    them binding was read.'
+- id: il-isbe-matrix-sy25-health-professions
+  sha256: "ed5e8deef057d35d1ee662179bf75a3b7cc70294dbf7e156171b8f4b81ed338d"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Health-Prof.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Health Professions'
+  title: Health Professions Career Program (SY 2025 CTE program matrix)
+  identity_text: Health Professions Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Health Professions career program, one of the 19 program matrices listed on its
+    Programs of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure that qualify a
+    teacher for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure; no rule that
+    makes them binding was read.'
+- id: il-isbe-matrix-sy25-law-public-safety
+  sha256: "089a732c64bae9f25ec33c04fdb31230db1bbadece5b279054cc2715cd878ca9"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Law-Public-Safety.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Law and Public Safety'
+  title: Law and Public Safety Career Program (SY 2025 CTE program matrix)
+  identity_text: Law and Public Safety Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Law and Public Safety career program, one of the 19 program matrices listed on
+    its Programs of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure that qualify
+    a teacher for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure; no rule
+    that makes them binding was read.'
+- id: il-isbe-matrix-sy25-legal-professions
+  sha256: "4f2ef5abf3ff187708fbddebbb6340c1df3b802d4d4bdcf37264280a385c28a0"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Legal-Prof.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Legal Professions'
+  title: Legal Professions Career Program (SY 2025 CTE program matrix)
+  identity_text: Legal Professions Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Legal Professions career program, one of the 19 program matrices listed on its
+    Programs of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure that qualify a
+    teacher for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure; no rule that
+    makes them binding was read.'
+- id: il-isbe-matrix-sy25-manufacturing-systems
+  sha256: "3ab647499d66f32ebad4d2262a382a56632449588a02654ebfe3d5ac6c0197fd"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Manufacturing-Systems.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Manufacturing Systems'
+  title: Manufacturing Systems Career Program (SY 2025 CTE program matrix)
+  identity_text: Manufacturing Systems Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Manufacturing Systems career program, one of the 19 program matrices listed on
+    its Programs of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure that qualify
+    a teacher for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure; no rule
+    that makes them binding was read.'
+- id: il-isbe-matrix-sy25-marketing
+  sha256: "05bd14ebe63950e4c5ed594116e06fd5709c6387f74c4f7b0a27bb431eca9ea8"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Marketing.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Marketing'
+  title: Marketing Career Program (SY 2025 CTE program matrix)
+  identity_text: Marketing Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Marketing career program, one of the 19 program matrices listed on its Programs
+    of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure that qualify a teacher
+    for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure; no rule that makes
+    them binding was read.'
+- id: il-isbe-matrix-sy25-military-public-service
+  sha256: "5d814969d8c615ab383aab151facf3bf97614faf236e4841ba8f0d5d71953040"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Military-Public-Service.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Military and Public Service'
+  title: Military and Public Service Career Program (SY 2025 CTE program matrix)
+  identity_text: Military and Public Service Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Military and Public Service career program, one of the 19 program matrices listed
+    on its Programs of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure that qualify
+    a teacher for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure; no rule
+    that makes them binding was read.'
+- id: il-isbe-matrix-sy25-personal-services
+  sha256: "abfb8bd66081948e0bc38743c5be8cf3fa210f8e31fa2a46e27ccdee3c2ba6aa"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Personal-Services.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Personal Services'
+  title: Personal Services Career Program (SY 2025 CTE program matrix)
+  identity_text: Personal Services Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Personal Services career program, one of the 19 program matrices listed on its
+    Programs of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure that qualify a
+    teacher for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure; no rule that
+    makes them binding was read.'
+- id: il-isbe-matrix-sy25-tourism-management
+  sha256: "bcdf700f75e5bc075c6804708a3fc8e6ef92a3b152401eea3cd0b2ab5b1a26af"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Tourism-Management.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Tourism Management'
+  title: Tourism Management Career Program (SY 2025 CTE program matrix)
+  identity_text: Tourism Management Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Tourism Management career program, one of the 19 program matrices listed on its
+    Programs of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure that qualify a
+    teacher for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure; no rule that
+    makes them binding was read.'
+- id: il-isbe-matrix-sy25-transportation-distribution
+  sha256: "3e8c494a690629f4da4e6b6f08e73ea8c815277e0fea2155560a392aa1aa42b2"
+  url: https://www.isbe.net/Documents/SY25-Matrix-Trans-Dist.pdf
+  format: pdf
+  citation: 'ISBE, CTE Program Matrix for School Year 2024-2025 (SY 2025): Transportation And Distribution'
+  title: Transportation and Distribution Career Program (SY 2025 CTE program matrix)
+  identity_text: Transportation and Distribution Career Program
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s SY 2025 matrix for the Transportation And Distribution career program, one of the 19 program matrices
+    listed on its Programs of Study page: the program''s CIP codes, the CTE courses in them and the endorsements and licensure
+    that qualify a teacher for them. ISBE''s program structure document says the SY 2025 matrices follow its new program structure;
+    no rule that makes them binding was read.'
+- id: il-isbe-irc-running-list
+  sha256: "6b4388913ee5b68773ff8a5161aec45d25f283b732b655699a6d2c872b1a43d8"
+  url: https://www.isbe.net/Documents/Cred-Running-List.pdf
+  format: pdf
+  citation: ISBE, Industry-Recognized Credentials Running List, cover page (July 2023)
+  title: Industry-Recognized Credentials Running List (cover page)
+  identity_text: Industry-Recognized Credentials Running List
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - credentials
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'ISBE''s one-page cover for its list of recommended industry-recognized credentials: the three-part definition
+    of an industry-recognized credential, the career areas of the list and its sole-source rule. The list itself is a workbook
+    (stub il-isbe-irc-list-xlsx).'
+- id: il-perkins-plan-app-g
+  url: https://www.isbe.net/Documents/Il-Perkins-V-Appendicies.pdf#page=142
+  format: pdf
+  citation: Illinois Perkins V State Plan, State Fiscal Years 2025-28 (July 1, 2024-June 30, 2028), Appendix G
+  title: 'Appendix G: Secondary Local Needs Assessment and CLNA Templates; Secondary Comprehensive Needs Assessment'
+  doc_type: perkins_plan
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education and Illinois Community College Board, the eligible agencies named on the plan's
+    title page; filed with the U.S. Department of Education
+  tags:
+  - accountability
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  stub: true
+  stub_reason: 'forms and blank templates stay stubs (spec, Out: kept as stubs): the appendix is the applicant-completed template
+    or application the plan attaches (the secondary comprehensive local needs assessment (CLNA) template and its guidance (23 pages,
+    about 5,300 words)). The completion guidance in G and H is prose the owner may want held; the owner decides.'
+  why_relevant: The plan attaches the secondary comprehensive local needs assessment (CLNA) template and its guidance (23 pages,
+    about 5,300 words).
+- id: il-perkins-plan-app-h
+  url: https://www.isbe.net/Documents/Il-Perkins-V-Appendicies.pdf#page=165
+  format: pdf
+  citation: Illinois Perkins V State Plan, State Fiscal Years 2025-28 (July 1, 2024-June 30, 2028), Appendix H
+  title: 'Appendix H: Post Secondary Comprehensive Needs Assessment Template and Guidelines'
+  doc_type: perkins_plan
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education and Illinois Community College Board, the eligible agencies named on the plan's
+    title page; filed with the U.S. Department of Education
+  tags:
+  - accountability
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  stub: true
+  stub_reason: 'forms and blank templates stay stubs (spec, Out: kept as stubs): the appendix is the applicant-completed template
+    or application the plan attaches (the postsecondary comprehensive local needs assessment template and guidelines (22 pages,
+    about 4,700 words)). The completion guidance in G and H is prose the owner may want held; the owner decides.'
+  why_relevant: The plan attaches the postsecondary comprehensive local needs assessment template and guidelines (22 pages, about
+    4,700 words).
+- id: il-perkins-plan-app-i
+  url: https://www.isbe.net/Documents/Il-Perkins-V-Appendicies.pdf#page=187
+  format: pdf
+  citation: Illinois Perkins V State Plan, State Fiscal Years 2025-28 (July 1, 2024-June 30, 2028), Appendix I
+  title: 'Appendix I: Secondary Local Application'
+  doc_type: perkins_plan
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education and Illinois Community College Board, the eligible agencies named on the plan's
+    title page; filed with the U.S. Department of Education
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  stub: true
+  stub_reason: 'forms and blank templates stay stubs (spec, Out: kept as stubs): the appendix is the applicant-completed template
+    or application the plan attaches (the secondary local application (a one-page title page in the appendices file)). The completion
+    guidance in G and H is prose the owner may want held; the owner decides.'
+  why_relevant: The plan attaches the secondary local application (a one-page title page in the appendices file).
+- id: il-perkins-plan-app-j
+  sha256: "5b8754a70b1497a9f83f5a58e23b9fd59d92f0fe8976021d148e6538f3eca525"
+  url: https://www.isbe.net/Documents/Il-Perkins-V-Appendicies.pdf
+  format: pdf
+  citation: Illinois Perkins V State Plan, State Fiscal Years 2025-28 (July 1, 2024-June 30, 2028), Appendix J
+  title: 'Appendix J: Post Secondary Local Application'
+  identity_text: 'Appendix J: Post Secondary Local Application'
+  doc_type: perkins_plan
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education and Illinois Community College Board, the eligible agencies named on the plan's
+    title page; filed with the U.S. Department of Education
+  tags:
+  - funding
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Appendix J: Post Secondary Local Application
+
+      '
+    section_end_before: 'Appendix K: College and Career Pathway Endorsements
+
+      '
+  why_relevant: 'ISBE posts the plan''s appendices as one 399-page PDF (linked from its Perkins page by `#page=` anchors); this document
+    is one appendix, cut at the appendix title pages. Appendix J is the Illinois Postsecondary Perkins Local Application Guidelines
+    for FY2025-2028 (118 pages): the procedure by which each community college applies for Perkins funds (the application completion
+    process, the comprehensive local needs assessment, programs of study, budget, annual work plan, reporting, monitoring, WIOA requirements
+    and internal controls), with the application''s forms and templates printed inside it. The guidelines are prose that sets obligations
+    for the colleges, so the whole appendix is held, forms included, rather than split at the blank forms.'
+- id: il-isbe-irc-list-xlsx
+  url: https://www.isbe.net/_layouts/Download.aspx?SourceUrl=https://www.isbe.net/Documents/IRC-list.xlsx
+  format: xlsx
+  citation: ISBE, Industry-Recognized Credentials Running List, workbook
+  title: Industry Recognized Credentials (IRCs) list (IRC-list.xlsx)
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - credentials
+  - level-secondary
+  - level-middle-grades
+  stub: true
+  stub_reason: An Excel workbook (fetched 2026-12-04 as a 66,947-byte .xlsx, tabs by career area); this corpus reads no spreadsheet
+    (the toolkit lists xlsx among formats it does not read).
+  why_relevant: The credential list itself, by career area, linked from ISBE's CTE page as 'Industry Recognized Credentials (IRCs)'.
+- id: il-isbe-form-73-23
+  url: https://www.isbe.net/Documents/73-23-cte-lic-cte-prov.pdf
+  format: pdf
+  citation: ISBE Form 73-23 (CTE licence application)
+  title: ISBE Form 73-23
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  stub: true
+  stub_reason: 'forms and blank templates stay stubs (spec, Out: kept as stubs): the form for a CTE Educator License with Stipulations
+    (linked on ISBE''s CTE educator page; not fetched).'
+  why_relevant: The work-experience form an applicant completes for a CTE-ELS licence.
+- id: il-isbe-program-of-study-submission-form
+  url: https://www.isbe.net/Documents/ISBE-Prog-Study-App-Form.pdf
+  format: pdf
+  citation: ISBE, Illinois CTE Secondary Program of Study Submission Form
+  title: Illinois CTE Secondary Program of Study Submission Form
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  - level-middle-grades
+  stub: true
+  stub_reason: 'forms and blank templates stay stubs (spec, Out: kept as stubs): the fillable form an EFE system submits to ISBE
+    (linked on ISBE''s Programs of Study page; not fetched).'
+  why_relevant: The submission form for ISBE's program of study review.
+- id: il-pa-104-0249
+  url: https://www.ilga.gov/Legislation/PublicActs/View/104-0249
+  format: html
+  citation: Public Act 104-0249
+  title: Public Act 104-0249
+  doc_type: statute
+  jurisdiction: illinois
+  issuing_body: Illinois General Assembly
+  tags:
+  - career-advising
+  - work-based-learning
+  - level-secondary
+  stub: true
+  stub_reason: 'Refused: www.ilga.gov (the General Assembly''s host) failed TLS verification for the Fetcher (''TLS chain incomplete
+    (server omits its intermediate)''; the toolkit''s remedy is a reviewed chain supplement at _meta/tls-chain/www.ilga.gov.pem,
+    ADR-0012, which this repo does not have). No workaround was tried.'
+  why_relevant: ISBE's CTE page says that in accordance with Public Act 104-0249 ISBE released the Career and Technical Education
+    Opportunity List, which lets companies and organizations apply to appear on ISBE's website as approved providers of externships,
+    internships or volunteer opportunities for high school students in CTE pathways. The act's own text was not read.
+- id: il-pa-104-0250
+  url: https://www.ilga.gov/Legislation/PublicActs/View/104-0250
+  format: html
+  citation: Public Act 104-0250
+  title: Public Act 104-0250
+  doc_type: statute
+  jurisdiction: illinois
+  issuing_body: Illinois General Assembly
+  tags:
+  - work-based-learning
+  - level-secondary
+  stub: true
+  stub_reason: 'Refused: www.ilga.gov (the General Assembly''s host) failed TLS verification for the Fetcher (''TLS chain incomplete
+    (server omits its intermediate)''; the toolkit''s remedy is a reviewed chain supplement at _meta/tls-chain/www.ilga.gov.pem,
+    ADR-0012, which this repo does not have). No workaround was tried.'
+  why_relevant: ISBE's CTE page says Public Act 104-0250 requires school districts to update their attendance policies to let students
+    take part in supervised conferences, competitions and work-based learning and have it counted in required clock hours. The
+    act's own text was not read.
+- id: il-pcca
+  url: http://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1150&ChapterID=18
+  format: html
+  citation: Illinois Public Community College Act
+  title: Illinois Public Community College Act
+  doc_type: statute
+  jurisdiction: illinois
+  issuing_body: Illinois General Assembly
+  tags:
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Refused: www.ilga.gov (the General Assembly''s host) failed TLS verification for the Fetcher on the one request made to
+    this address (''TLS chain incomplete (server omits its intermediate)''; the toolkit''s remedy is a reviewed chain supplement at
+    _meta/tls-chain/www.ilga.gov.pem, ADR-0012, which this repo does not have). No workaround was tried.'
+  why_relevant: The plan's Appendix F (the ICCB Program Approval Manual) links this address, as the link text 'Illinois Public Community
+    College Act', for the statute under which ICCB approves community college programs, which includes its CTE programs. The act's own
+    text was not read, and which of its sections are CTE has not been decided.
+- id: il-iccb-system-rules-manual
+  url: https://www.iccb.org/iccb/wp-content/pdfs/manuals/ICCB_SystemRules_Manual.pdf
+  format: pdf
+  citation: Administrative Rules of the Illinois Community College Board
+  title: Administrative Rules of the Illinois Community College Board
+  doc_type: rule
+  jurisdiction: illinois
+  issuing_body: Illinois Community College Board
+  tags:
+  - program-approval
+  - governance
+  - level-postsecondary
+  stub: true
+  stub_reason: 'Not found at the printed address: www.iccb.org answered HTTP 404 on the one request made to it. A 404 is not a withdrawal
+    (docs/research/06): ICCB appears to have moved its site, and no fetched page prints the new address. The address is printed
+    in the plan''s Appendix F, which links it as ''Administrative Rules of the Illinois Community College Board''.'
+  why_relevant: The plan's Appendix F (the ICCB Program Approval Manual) tells college staff to be familiar with sections of these
+    rules; the rules are the ICCB's own board rules, of which the CTE sections have not been identified because the text was not read.
+- id: watch-il-isbe-perkins
+  url: https://www.isbe.net/perkins
+  format: html
+  citation: ISBE Perkins V page
+  title: ISBE Perkins V page
+  doc_type: perkins_plan
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - governance
+  - accountability
+  watch_only: true
+  why_relevant: The page that links the approved plan, the appendices (by page anchor) and the executive summary, and also the
+    earlier plans and public-comment items (fetched 2026-12-04).
+- id: watch-il-isbe-cte
+  url: https://www.isbe.net/Pages/Career-Technical-Education.aspx
+  format: html
+  citation: ISBE Career and Technical Education page
+  title: ISBE Career and Technical Education page
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: 'ISBE''s CTE home page: news items, licensing and credentials resources, funding documents, annual reports and
+    the links to the pages below (fetched 2026-12-04).'
+- id: watch-il-isbe-cte-programs-of-study
+  url: https://www.isbe.net/Pages/CTEProgStudy.aspx
+  format: html
+  citation: ISBE CTE Programs of Study page
+  title: ISBE CTE Programs of Study page
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  watch_only: true
+  why_relevant: Lists the program matrices (SY 2025 and SY 2024 sets), the model programs of study, the submission process documents
+    and the alignment document (fetched 2026-12-04).
+- id: watch-il-isbe-cte-work-based-learning
+  url: https://www.isbe.net/Pages/CTE-Work-Based-Learning.aspx
+  format: html
+  citation: ISBE CTE Work-Based Learning page
+  title: ISBE CTE Work-Based Learning page
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - work-based-learning
+  watch_only: true
+  why_relevant: Links the Work-Based Learning Manual and ISBE's work-based learning educator resources (fetched 2026-12-04).
+- id: watch-il-isbe-cte-educator
+  url: https://www.isbe.net/Pages/career-technical-educator.aspx
+  format: html
+  citation: ISBE CTE educator licensure page
+  title: ISBE CTE educator licensure page
+  doc_type: procedure
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - educators
+  watch_only: true
+  why_relevant: Links ISBE's CTE licensing and endorsement guidance, the CTE licence form 73-23 and the application and renewal
+    guides (fetched 2026-12-04).
+left_out:
+- text: 'Illinois statutes and administrative rules (the School Code, the Public Community College Act, 23 Illinois Administrative
+    Code Parts 1 and 27 and any ICCB rule): none is seeded. Every address printed in fetched bytes for them is on www.ilga.gov,
+    and that host refused the Fetcher on all three requests made (the two Public Act pages ISBE links, and the Public Community
+    College Act address printed in the plan appendices, stubbed as il-pcca)
+    with ''TLS chain incomplete (server omits its intermediate)''; the toolkit''s remedy is a reviewed chain supplement at _meta/tls-chain/www.ilga.gov.pem
+    (ADR-0012), which this repo does not have, and no workaround was tried. The Public Community College Act is stubbed (il-pcca), and so are Public Acts 104-0249 and 104-0250. Other instruments the fetched files cite and that would be
+    sliced from there once the owner decides: 23 Ill. Adm. Code 1.737 and 1.738 (CTE educator work experience and the work-based
+    learning designation, cited in the ISBE licensing guidance and the teacher of record file), 23 Ill. Adm. Code 27.500 (assignability,
+    cited in the teacher of record file), 105 ILCS 5/27-610 (substituting apprenticeship or CTE courses for graduation requirements,
+    cited in the course substitution fact sheet), 105 ILCS 5/2-3.175, 105 ILCS 5/10-19.05 (attendance credit for work-based learning,
+    cited in the STEAM Absence guidance), 105 ILCS 5/27-22 and 5/27-22.05 (cited in the matrices), the Postsecondary and Workforce
+    Readiness Act, and the Dual Credit Quality Act (named in the plan). No section number
+    or address for the Postsecondary and Workforce Readiness Act or the Dual Credit Quality Act was printed in the fetched bytes.'
+- text: 'Illinois Grant Accountability and Transparency Act (address printed in the plan: https://ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3559&ChapterID=7):
+    a general grants-administration act the plan cites for the programmatic risk assessment; not CTE under the inclusion test,
+    and on the refusing host. The ILCS and Administrative Code addresses printed in the ISBE Work-Based Learning Manual (child
+    labor, health professions practice acts, 68 and 77 Ill. Adm. Code sections) are general or other-subject law, and on the same
+    host.'
+- text: 'Executive orders: no Governor''s order index was found in the fetched bytes (the Governor''s site is not linked from them).
+    Executive Order 2019-03 (Strengthening the State''s Commitment to Workforce Development and Job Creation, issued January 16,
+    2019), reproduced as plan Appendix B, was read from page images (pages 8 and 9 of the appendices file have no text layer):
+    it directs the Department of Commerce and Economic Opportunity to report on targeted growth industries and on alignment of
+    workforce resources, and uses no CTE term (spec, Inclusion test); it is out, and as a scan it could not be mirrored here anyway.'
+- text: 'Plan Appendix A (Crosswalk of Illinois'' State Perkins Plan to the U.S. Department of Education State Plan Guide, appendices
+    PDF pages 1 to 6): the left column is the federal Plan Guide''s own item wording, left out of every state document (spec, Perkins
+    plans 2), and the right column is page references into the plan; the item-by-item crosswalk is _meta/perkins-crosswalk.yml''s
+    job (spec, Build order 4).'
+- text: 'Plan Appendix C (Education for Employment System, pages 10 and 11) and Appendix N (IL Community College Districts, pages
+    329 and 330): a title page and one page each whose content is a map or list set as a picture (55 and 6 words of text layer;
+    page 330 has none). Nothing to mirror as text; the plan''s own text names the 56 EFE systems and the 39 districts.'
+- text: 'Plan Appendix E (ISBE Program Approval Process and Program Quality Review, pages 19 to 36): its pages 21 to 36 are the
+    Illinois CTE Secondary Program of Study Expectations Tool, 99.9% the same words as the standalone file ISBE posts (compared
+    2026-12-04, 4,157 against 4,165 words), which is held as il-isbe-program-of-study-expectations-tool (spec, Perkins plans 6:
+    an appendix that reproduces another instrument points to that instrument''s document).'
+- text: 'Plan Appendix L (Special Populations as Defined in Perkins V, pages 323 to 325) and ISBE''s ''Special Populations Definitions''
+    file (Special-Populations-Definitions.pdf, 4 pages, read): both restate the definitions in Perkins V section 3, which are federal
+    text (federal-reference holds Perkins V; spec, Out).'
+- text: 'Plan Appendices O (Stakeholder Feedback on the FY21-24 plan, pages 331 to 376), P (Feedback Responses for the proposed
+    FY25-28 plan: emails, survey responses and formal feedback, pages 377 to 391), Q (Objections and Corresponding Responses, pages
+    392 to 394) and R (Quality Indicators Survey Responses, pages 395 to 399): the public-comment record, mostly third parties''
+    submissions with the agencies'' replies; not the state''s own governing text. Names in it are public record and would be committed
+    as printed if the owner wants them held.'
+- text: 'The plan''s cover page, assurances, certifications and budget forms: filed in the U.S. Department of Education''s log-in
+    portal (spec, Perkins plans 4) and printed in none of the fetched bytes, so no stub with an address can be written.'
+- text: 'The 2025-28 plan''s draft (Perkins-Plan-Draft-FY-2025-2028.pdf) and the public-comment form and webinar linked on ISBE''s
+    Perkins page; the 2020-24 plan and its appendices (Perkins-Plan.pdf, PerkinsVAppendices.pdf, and the 2020 plan PDF on iccb.org),
+    the transition plan and its appendices, the Governor''s letter and approval file for the 2020 plan, the press release, the
+    COVID-19 fiscal waiver, the May 20, 2021 program memo, the 2023 Forum file and the earlier webinars and presentations, all
+    linked lower on the same page: superseded by the approved SFY 2025-28 plan, drafts, or not instruments (spec, In force only;
+    links listed by text, files not fetched). The page''s 2021 postsecondary and 2023 secondary performance-indicator revision
+    notices (Perf-Indicators-changes-state-plan-pc.pdf was fetched and read: a March 20 to April 21, 2023 public comment notice
+    on proposed revised secondary levels 2S1, 2S2, 4S1 and 5S3) are notices of proposed changes to the superseded 2020-24 plan.'
+- text: 'ISBE Policy page (https://www.isbe.net/Pages/Policy.aspx, fetched and read): it carries the notice ''This page has been
+    archived. The content on this page may no longer be in effect'' and lists no rule or policy; not seeded or watched.'
+- text: 'The Illinois WIOA Unified Plan: the plan states that the WIOA Unified Plan is submitted separately and the ticket''s lead
+    says the DOL portal plan has no Perkins section; the portal was not fetched in this run and no Perkins sections exist to cut.
+    Not seeded.'
+- text: 'ICCB''s own pages and files, all printed in fetched bytes and all answering 404 on the single request made to each: https://www2.iccb.org/cte/
+    (ISBE''s ''Visit ICCB CTE'' link), https://www2.iccb.org/cte/perkins-v-state-plan/ and https://www.iccb.org/cte/?page_id=123
+    and https://www.iccb.org/cte/programs-of-study/illinois-programs-of-study-expectations-tool/ (printed in the plan or its appendices),
+    and the ICCB System Rules Manual address (stubbed as il-iccb-system-rules-manual, printed 21
+    times in the appendices file). A 404 is not a withdrawal (docs/research/06): ICCB appears to have moved its site, and the new
+    address is not printed in the fetched bytes. ICCB''s rules (stubbed as il-iccb-system-rules-manual), its CTE page and its program
+    review manuals are therefore not seeded (its Perkins postsecondary guidelines are held from plan Appendix J, il-perkins-plan-app-j); the owner should supply the new ICCB address. The ICCB Program Approval Manual of
+    July 2023 is held from the plan''s Appendix F (il-iccb-program-approval-manual).'
+- text: 'ISBE''s CTE funding documents (CTE-State-Funding-FAQ.pdf, read: a 2023 FAQ about a ''proposed new formula'' phased in
+    from FY 2025; CTE-Funding-Formula-Update-June-2023, CTE-Funding-Update.pdf of 11/2/2023 and FY-2025-State-CTE-Funding-Formula-Presentation.pdf:
+    presentations). Proposals and slide decks, not an instrument in force; the statute that sets the state CTE funding formula
+    was not reachable (see the first item).'
+- text: 'ISBE guidance on statutes whose text is not held: Illinois High School Course Substitution Policy Fact Sheet (Graduation-Requirement-Substitution-policy.pdf,
+    2 pages, read; explains 105 ILCS 5/27-610) and STEAM Absence Exemption guidance (STEAM-Absence-Exemption-March-2026.pdf, 3
+    pages, read; explains 105 ILCS 5/10-19.05 and Public Act 104-0250): fact sheets that summarise a statute rather than bind anyone
+    themselves. The owner may promote them as procedures.'
+- text: 'Other ISBE CTE-page and CTE-educator-page files, listed by link text and left out: the FY23, FY24 and FY25 Career and
+    Technical Education Annual Reports (self-reported narrative reports, spec Out); the Perkins Measures dashboards (Power BI links);
+    the Area Career Center and EFE directories and boundary maps; the monthly CTE newsletters; the Seal of Biliteracy, Workplace
+    Readiness Week, Secondary Civil Rights Review, NCHE and Advance CTE, and Special Populations presentation files; the Industry
+    Recognized Credentials FAQs and Quick Guide to documenting credentials (read: help text for the SIS credential reporting);
+    ''Which CTE License is right for you?'' (Becoming-CTE-Endorsed.pdf, a one-page flyer, read), the CTE licensing presentation
+    slides, the ELS application instructions (CTE-ELS-App-Helpful-Info.pdf, read: step-by-step application help) and the ELS renewal
+    tips; the CTE Opportunity List application form (a Microsoft form, Public Act 104-0249); the Work-Based Learning page''s overview,
+    legal-consideration, partnership and webinar PDFs (listed on the page, not fetched) and its CTSO and Career Development Experience
+    Toolkit links. Guidance, presentations, reports, lists or forms that restate or support the held instruments.'
+- text: 'The 11 ISBE model programs of study (Accounting, Agribusiness, Business Management, Construction, Cybersecurity, Education,
+    Engineering, Graphic Communications, Machining, Marketing and Nursing), the ''Illinois State Course System'' training presentation,
+    and the 13 program matrices for school year 2023-2024 (Matrix-AFNR.pdf and the others on the Programs of Study page): the page
+    describes the models as exemplars for guidance; the SY 2024 matrices are the earlier set, which the same page replaces with
+    the SY 2025 matrices that are held (spec, In force only). Not fetched.'
+- text: 'Illinois''s separate sources not found in the fetched bytes for these categories: a board-level CTE policy (ISBE''s page
+    lists none; the State Board''s rules are on the refusing host), a CTE program-approval rule, and a CTE designation list other
+    than the SY 2025 matrices and the credentials list. Index pages for statutes, rules and executive orders are therefore not
+    watched.'

@@ -1,0 +1,930 @@
+# District of Columbia seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# The District files Perkins alone (Perkins-only plan: OSSE's own PDF is the source of record; the DOL WIOA portal's District plans print no Perkins section).
+# The D.C. Code urls are the D.C. Law Library's section pages (code.dccouncil.gov). A section is one entry; a paragraph or subsection of a long section is a slice
+# (section_start, section_end_before: the printed beginning of the first paragraph, and of the first paragraph after the slice). Chapter 10A (adult technical
+# career training) is held section by section because the Law Library's chapter page lists titles only. The DCMR (www.dcregs.dc.gov) serves rule text only by form postback,
+# so its CTE chapter is a stub. Honoured content signals: code.dccouncil.gov's robots.txt prints `Content-signal: search=yes,ai-train=no` (this corpus is for reference and retrieval, never training); www.dcregs.dc.gov and osse.dc.gov print no content signal (dcregs' robots.txt only disallows the meta-externalagent crawler).
+# Plan slices (slice: section_start, section_end_before) are whole printed lines of `pdftotext -layout` output of the file at `url` (two or more lines
+# separated by a newline; case and spacing ignored; a table-of-contents row that merely begins with the same words is not a match). The state's to_text hook cuts
+# from the first match of section_start to the line before the first match of section_end_before after it; the end `<end of file>` means the last line of the file.
+# The federal Plan Guide's prompt wording, which the PDF sets in dark red, is removed line by line (docs/spec.md, Perkins plans 2). The Guide's 'Text Box N:' quotations of Perkins V (black like the state's text) are removed by their printed heading and closing line (`_drop_text_boxes` in the state module); the page's number and running header stay.
+# One CTE term was added to _meta/domain.yml (cte_terms): "adult technical career training", which D.C. Code chapter 10A uses.
+sources:
+- id: dc-perkins-plan-cover
+  sha256: "b7ea55625d5d431bf3b2f2b29eeba90e986d504ad1baa9206235a881dfe06b11"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), title page, table of contents and I. Cover Page
+  title: I. COVER PAGE
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  currency_note: Read from the plan PDF that OSSE's CTE State Plan page links as 'CTE State Plan' (fetched through the Fetcher on 2026-12-04; 233 PDF pages, 'Page N of 230' footers; title page 'May 10,
+    2024'; the Secretary of Education's approval letter of July 9, 2024 is bound at the end). The plan covers FY 2024-27. The 2024 and 2026-27 (Mod) WIOA plans on the DOL portal print no Perkins section,
+    so this PDF is the plan of record (spec, Perkins plans 4).
+  slice:
+    section_start: 'DISTRICT OF COLUMBIA
+
+      CAREER AND TECHNICAL
+
+      EDUCATION STATE PLAN'
+    section_end_before: Overview of Perkins V and the State Plan
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'The title page (May 10, 2024; OSSE, Postsecondary and Career Education Division, Career and Technical Education Department), the table of contents and the federal cover page: the eligible
+    agency (OSSE), the State Director of Career and Technical Education, the plan type (a new state plan for FY 2024-27, not part of a WIOA combined plan) and the Governor''s joint signatory authority.
+    Check boxes survive only as the characters pdftotext reads.'
+- id: dc-perkins-plan-overview
+  sha256: "b7ea55625d5d431bf3b2f2b29eeba90e986d504ad1baa9206235a881dfe06b11"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), Overview of Perkins V and the State Plan
+  title: Overview of Perkins V and the State Plan
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  currency_note: Read from the plan PDF that OSSE's CTE State Plan page links as 'CTE State Plan' (fetched through the Fetcher on 2026-12-04; 233 PDF pages, 'Page N of 230' footers; title page 'May 10,
+    2024'; the Secretary of Education's approval letter of July 9, 2024 is bound at the end). The plan covers FY 2024-27. The 2024 and 2026-27 (Mod) WIOA plans on the DOL portal print no Perkins section,
+    so this PDF is the plan of record (spec, Perkins plans 4).
+  slice:
+    section_start: Overview of Perkins V and the State Plan
+    section_end_before: 'NARRATIVE DESCRIPTIONS
+
+      Plan Development and Consultation'
+  tags:
+  - governance
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'OSSE''s own overview, ahead of the Plan Guide''s blocks: what Perkins V requires and the 2024-2028 vision for CTE in the District, including OSSE''s role as eligible agency, graduation
+    and attainment data, and the goals and strategies the later blocks answer.'
+- id: dc-perkins-plan-a
+  sha256: "b7ea55625d5d431bf3b2f2b29eeba90e986d504ad1baa9206235a881dfe06b11"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), II.A Plan Development and Consultation
+  title: Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  currency_note: Read from the plan PDF that OSSE's CTE State Plan page links as 'CTE State Plan' (fetched through the Fetcher on 2026-12-04; 233 PDF pages, 'Page N of 230' footers; title page 'May 10,
+    2024'; the Secretary of Education's approval letter of July 9, 2024 is bound at the end). The plan covers FY 2024-27. The 2024 and 2026-27 (Mod) WIOA plans on the DOL portal print no Perkins section,
+    so this PDF is the plan of record (spec, Perkins plans 4).
+  slice:
+    section_start: 'NARRATIVE DESCRIPTIONS
+
+      Plan Development and Consultation'
+    section_end_before: Program Administration and Implementation
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'Block II.A: how OSSE developed the plan with stakeholders from mid-2023 (the August 2023 kickoff and four working groups, LEA and postsecondary representatives, industry and community members),
+    the consultation with other District agencies, the opportunity for public comment, and a description of CTE in the District. The Guide''s Text Box 1 (the statutory consultation requirements) is printed
+    inside it by the state.'
+- id: dc-perkins-plan-b
+  sha256: "b7ea55625d5d431bf3b2f2b29eeba90e986d504ad1baa9206235a881dfe06b11"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), II.B Program Administration and Implementation
+  title: Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  currency_note: Read from the plan PDF that OSSE's CTE State Plan page links as 'CTE State Plan' (fetched through the Fetcher on 2026-12-04; 233 PDF pages, 'Page N of 230' footers; title page 'May 10,
+    2024'; the Secretary of Education's approval letter of July 9, 2024 is bound at the end). The plan covers FY 2024-27. The 2024 and 2026-27 (Mod) WIOA plans on the DOL portal print no Perkins section,
+    so this PDF is the plan of record (spec, Perkins plans 4).
+  slice:
+    section_start: Program Administration and Implementation
+    section_end_before: Fiscal Responsibility
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'Block II.B, the largest: the state''s vision for education and workforce development, use of State leadership funds, the programs of study supported (the State-approved programs of study),
+    the process and criteria for approving locally developed programs of study, work-based learning, dual enrollment, the Advanced Technical Center, the local application and comprehensive local needs assessment,
+    the definition of size, scope and quality, strategies for special populations, and the recruitment and preparation of CTE teachers and faculty.'
+- id: dc-perkins-plan-c
+  sha256: "b7ea55625d5d431bf3b2f2b29eeba90e986d504ad1baa9206235a881dfe06b11"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), II.C Fiscal Responsibility
+  title: Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  currency_note: Read from the plan PDF that OSSE's CTE State Plan page links as 'CTE State Plan' (fetched through the Fetcher on 2026-12-04; 233 PDF pages, 'Page N of 230' footers; title page 'May 10,
+    2024'; the Secretary of Education's approval letter of July 9, 2024 is bound at the end). The plan covers FY 2024-27. The 2024 and 2026-27 (Mod) WIOA plans on the DOL portal print no Perkins section,
+    so this PDF is the plan of record (spec, Perkins plans 4).
+  slice:
+    section_start: Fiscal Responsibility
+    section_end_before: Accountability for Results
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'Block II.C: the criteria and process for approving eligible recipients, the distribution of funds between secondary and postsecondary CTE (85 percent and 15 percent) and among consortia,
+    the reserve, the specific dollar allocations for the upcoming year, the fiscal effort baseline and the waiver questions.'
+- id: dc-perkins-plan-d
+  sha256: "b7ea55625d5d431bf3b2f2b29eeba90e986d504ad1baa9206235a881dfe06b11"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), II.D Accountability for Results
+  title: Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  currency_note: Read from the plan PDF that OSSE's CTE State Plan page links as 'CTE State Plan' (fetched through the Fetcher on 2026-12-04; 233 PDF pages, 'Page N of 230' footers; title page 'May 10,
+    2024'; the Secretary of Education's approval letter of July 9, 2024 is bound at the end). The plan covers FY 2024-27. The 2024 and 2026-27 (Mod) WIOA plans on the DOL portal print no Perkins section,
+    so this PDF is the plan of record (spec, Perkins plans 4).
+  slice:
+    section_start: Accountability for Results
+    section_end_before: III. Assurances, Certificates, and Other Forms
+  tags:
+  - accountability
+  - credentials
+  - credit-transfer
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'Block II.D: the program quality indicator the District selected (work-based learning, with the credential and postsecondary-credit alternatives), the procedure and public comment for setting
+    State determined levels of performance, the written response to comments and how disparities and gaps in performance will be addressed.'
+- id: dc-perkins-plan-sdpl
+  sha256: "b7ea55625d5d431bf3b2f2b29eeba90e986d504ad1baa9206235a881dfe06b11"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), V.B State Determined Performance Levels (SDPL) Form
+  title: 'B: State Determined Performance Levels (SDPL) Form'
+  identity_text: State Determined Performance Levels (SDPL) Form
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  currency_note: Read from the plan PDF that OSSE's CTE State Plan page links as 'CTE State Plan' (fetched through the Fetcher on 2026-12-04; 233 PDF pages, 'Page N of 230' footers; title page 'May 10,
+    2024'; the Secretary of Education's approval letter of July 9, 2024 is bound at the end). The plan covers FY 2024-27. The 2024 and 2026-27 (Mod) WIOA plans on the DOL portal print no Perkins section,
+    so this PDF is the plan of record (spec, Perkins plans 4).
+  slice:
+    section_start: 'B: State Determined Performance Levels (SDPL) Form'
+    section_end_before: Appendix A
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: The District's State determined performance levels for each secondary and postsecondary core indicator, by year, as entered on the federal SDPL form (the Guide's section V.A overview and
+    instructions, Text Box 8 and Table 3 are the Guide's wording and are left out, see left_out).
+- id: dc-perkins-plan-app-a
+  sha256: "b7ea55625d5d431bf3b2f2b29eeba90e986d504ad1baa9206235a881dfe06b11"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), Appendix A
+  title: 'Appendix A: Career and Technical Education State Approved Programs of Study'
+  identity_text: Career and Technical Education State Approved Programs of Study
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  currency_note: Read from the plan PDF that OSSE's CTE State Plan page links as 'CTE State Plan' (fetched through the Fetcher on 2026-12-04; 233 PDF pages, 'Page N of 230' footers; title page 'May 10,
+    2024'; the Secretary of Education's approval letter of July 9, 2024 is bound at the end). The plan covers FY 2024-27. The 2024 and 2026-27 (Mod) WIOA plans on the DOL portal print no Perkins section,
+    so this PDF is the plan of record (spec, Perkins plans 4).
+  slice:
+    section_start: Appendix A
+    section_end_before: Appendix B
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'The matrix of the State-approved programs of study by career cluster, with the courses of each: the designation of programs that LEAs and institutions must offer to use Perkins funds (the
+    plan says approval of a program of study is the eligibility threshold).'
+- id: dc-perkins-plan-app-c
+  sha256: "b7ea55625d5d431bf3b2f2b29eeba90e986d504ad1baa9206235a881dfe06b11"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), Appendix C
+  title: 'Appendix C: Secondary Local Application'
+  identity_text: Secondary Local Application
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  currency_note: Read from the plan PDF that OSSE's CTE State Plan page links as 'CTE State Plan' (fetched through the Fetcher on 2026-12-04; 233 PDF pages, 'Page N of 230' footers; title page 'May 10,
+    2024'; the Secretary of Education's approval letter of July 9, 2024 is bound at the end). The plan covers FY 2024-27. The 2024 and 2026-27 (Mod) WIOA plans on the DOL portal print no Perkins section,
+    so this PDF is the plan of record (spec, Perkins plans 4).
+  slice:
+    section_start: Appendix C
+    section_end_before: Appendix D
+  tags:
+  - funding
+  - accountability
+  - programs-of-study
+  - work-based-learning
+  - special-populations
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'The secondary local application for Perkins funds that the plan includes as the local application template (Guide question under section 134(b)): background, SMART goals, and sections 1
+    to 7 (industry advisory council, aligning offerings with workforce needs, programs of study, equitable access, career guidance, quality instruction, program performance and fiscal responsibility). It
+    is a template with instructions and blanks to fill, held because the plan prints it as an appendix.'
+- id: dc-perkins-plan-app-d
+  sha256: "b7ea55625d5d431bf3b2f2b29eeba90e986d504ad1baa9206235a881dfe06b11"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), Appendix D
+  title: 'Appendix D: Postsecondary Local Application'
+  identity_text: Postsecondary Local Application
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  currency_note: Read from the plan PDF that OSSE's CTE State Plan page links as 'CTE State Plan' (fetched through the Fetcher on 2026-12-04; 233 PDF pages, 'Page N of 230' footers; title page 'May 10,
+    2024'; the Secretary of Education's approval letter of July 9, 2024 is bound at the end). The plan covers FY 2024-27. The 2024 and 2026-27 (Mod) WIOA plans on the DOL portal print no Perkins section,
+    so this PDF is the plan of record (spec, Perkins plans 4).
+  slice:
+    section_start: Appendix D
+    section_end_before: Appendix E
+  tags:
+  - funding
+  - accountability
+  - programs-of-study
+  - work-based-learning
+  - special-populations
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'The postsecondary local application for Perkins funds that the plan includes as the local application template: the postsecondary counterpart of Appendix C, with the same sections 1 to
+    7. A template with instructions and blanks to fill.'
+- id: dc-perkins-plan-app-e
+  sha256: "b7ea55625d5d431bf3b2f2b29eeba90e986d504ad1baa9206235a881dfe06b11"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), Appendix E
+  title: 'Appendix E: Secondary Career and Technical Education Comprehensive Needs Assessment'
+  identity_text: Secondary Career and Technical Education Comprehensive Needs Assessment
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  currency_note: Read from the plan PDF that OSSE's CTE State Plan page links as 'CTE State Plan' (fetched through the Fetcher on 2026-12-04; 233 PDF pages, 'Page N of 230' footers; title page 'May 10,
+    2024'; the Secretary of Education's approval letter of July 9, 2024 is bound at the end). The plan covers FY 2024-27. The 2024 and 2026-27 (Mod) WIOA plans on the DOL portal print no Perkins section,
+    so this PDF is the plan of record (spec, Perkins plans 4).
+  slice:
+    section_start: Appendix E
+    section_end_before: Appendix F
+  tags:
+  - accountability
+  - programs-of-study
+  - special-populations
+  - educators
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'The secondary comprehensive local needs assessment template that the plan includes (Guide question under section 134(c)): assembling a stakeholder team, programs of study, labor market
+    alignment, equity and access, program performance and professional development. A template with instructions and blanks to fill.'
+- id: dc-perkins-plan-app-f
+  sha256: "b7ea55625d5d431bf3b2f2b29eeba90e986d504ad1baa9206235a881dfe06b11"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), Appendix F
+  title: 'Appendix F: Postsecondary Career and Technical Education Comprehensive Needs Assessment'
+  identity_text: Postsecondary Career and Technical Education Comprehensive Needs Assessment
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  currency_note: Read from the plan PDF that OSSE's CTE State Plan page links as 'CTE State Plan' (fetched through the Fetcher on 2026-12-04; 233 PDF pages, 'Page N of 230' footers; title page 'May 10,
+    2024'; the Secretary of Education's approval letter of July 9, 2024 is bound at the end). The plan covers FY 2024-27. The 2024 and 2026-27 (Mod) WIOA plans on the DOL portal print no Perkins section,
+    so this PDF is the plan of record (spec, Perkins plans 4).
+  slice:
+    section_start: Appendix F
+    section_end_before: Appendix G
+  tags:
+  - accountability
+  - programs-of-study
+  - special-populations
+  - educators
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'The postsecondary comprehensive local needs assessment template that the plan includes: the postsecondary counterpart of Appendix E. A template with instructions and blanks to fill.'
+- id: dc-perkins-plan-app-g
+  sha256: "b7ea55625d5d431bf3b2f2b29eeba90e986d504ad1baa9206235a881dfe06b11"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), Appendix G
+  title: 'Appendix G: SDPL Public Comment Announcement'
+  identity_text: NOTICE OF PUBLIC COMMENT PERIOD
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  currency_note: Read from the plan PDF that OSSE's CTE State Plan page links as 'CTE State Plan' (fetched through the Fetcher on 2026-12-04; 233 PDF pages, 'Page N of 230' footers; title page 'May 10,
+    2024'; the Secretary of Education's approval letter of July 9, 2024 is bound at the end). The plan covers FY 2024-27. The 2024 and 2026-27 (Mod) WIOA plans on the DOL portal print no Perkins section,
+    so this PDF is the plan of record (spec, Perkins plans 4).
+  slice:
+    section_start: Appendix G
+    section_end_before: Appendix H
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: OSSE's notice of the public comment period on the proposed State determined performance levels (section 113(b)(3)(B) of Perkins V), the evidence of the public comment the plan relies on.
+- id: dc-perkins-plan-app-h
+  sha256: "b7ea55625d5d431bf3b2f2b29eeba90e986d504ad1baa9206235a881dfe06b11"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), Appendix H
+  title: 'Appendix H: SDPL Form with Benchmark Explanations for Public Comment'
+  identity_text: NOTICE OF PUBLIC COMMENT PERIOD
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  currency_note: Read from the plan PDF that OSSE's CTE State Plan page links as 'CTE State Plan' (fetched through the Fetcher on 2026-12-04; 233 PDF pages, 'Page N of 230' footers; title page 'May 10,
+    2024'; the Secretary of Education's approval letter of July 9, 2024 is bound at the end). The plan covers FY 2024-27. The 2024 and 2026-27 (Mod) WIOA plans on the DOL portal print no Perkins section,
+    so this PDF is the plan of record (spec, Perkins plans 4).
+  slice:
+    section_start: Appendix H
+    section_end_before: Appendix I
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'The notice and the SDPL form with benchmark explanations that OSSE published for public comment: the proposed levels for each core indicator and the reasons for them.'
+- id: dc-perkins-plan-approval-letter
+  sha256: "b7ea55625d5d431bf3b2f2b29eeba90e986d504ad1baa9206235a881dfe06b11"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), approval letter of the U.S. Secretary of Education, July
+    9, 2024
+  title: Letter from the Secretary of Education approving the plan (July 9, 2024)
+  identity_text: I am pleased to approve District of Columbia
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  currency_note: Read from the plan PDF that OSSE's CTE State Plan page links as 'CTE State Plan' (fetched through the Fetcher on 2026-12-04; 233 PDF pages, 'Page N of 230' footers; title page 'May 10,
+    2024'; the Secretary of Education's approval letter of July 9, 2024 is bound at the end). The plan covers FY 2024-27. The 2024 and 2026-27 (Mod) WIOA plans on the DOL portal print no Perkins section,
+    so this PDF is the plan of record (spec, Perkins plans 4).
+  slice:
+    section_start: THE SECRETARY OF EDUCATION
+    section_end_before: <end of file>
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'The U.S. Secretary of Education''s approval of the District''s new four-year state plan for FY 2024-2027 (July 9, 2024), bound at the end of OSSE''s PDF: the evidence that the plan is in
+    force, and the reminder that approval is not a civil rights determination (Methods of Administration).'
+- id: dc-perkins-plan-app-b
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), Appendix B
+  title: 'Appendix B: Example Course-level Standards Package'
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  stub: true
+  stub_reason: 'PDF page 94 prints only the divider ''Appendix B'' and PDF pages 95 to 116 (printed ''Page 94'' to ''Page 115'' of 230) have no text layer beyond the running page header: each of those 22
+    pages is one page image (pdfimages lists one 1005x1301 JPEG on every one of them; page 95 viewed 2026-12-04 is the cover of a ''Culinary Arts Program of Study Standards'' package, 2024-2028). This corpus
+    has no OCR yet (src/CLAUDE.md), so an image-only appendix is a stub.'
+  slice:
+    section_start: Appendix B
+    section_end_before: Appendix C
+  tags:
+  - programs-of-study
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'The plan''s example of the course-level standards package OSSE requires for each state-approved program of study (here, Culinary Arts: Program of Study Standards).'
+- id: dc-perkins-plan-app-i
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
+  format: pdf
+  citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), Appendix I
+  title: 'Appendix I: Signed Letter of Support from the Mayor'
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education (OSSE), the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  stub: true
+  stub_reason: 'PDF page 231 (''Page 230 of 230'') is a picture of the signed letter and has no text layer beyond the running page header (page viewed 2026-12-04: a letter dated May 10, 2024 from the Mayor
+    to the Secretary of Education). This corpus has no OCR yet (src/CLAUDE.md), so an image-only page is a stub.'
+  slice:
+    section_start: Appendix I
+    section_end_before: THE SECRETARY OF EDUCATION
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: The Mayor's letter of May 10, 2024 supporting the plan and submitting it to the Secretary of Education (the Governor's joint signature the cover page refers to).
+- id: dc-perkins-plan-portal
+  url: https://perkins.ed.gov/
+  format: html
+  citation: District of Columbia Perkins V State Plan, assurances and certifications, and current budget, as filed in the Perkins Web Portal
+  title: 'District of Columbia Perkins V State Plan: assurances and certifications, and budget as filed in the Perkins Web Portal'
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  recheck: quarterly
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan submission are filed in ED''s Perkins Web Portal. The portal''s public address, fetched through the Fetcher on 2026-12-04, returned its ''Log On'' page (''CLICK
+    HERE TO LOG IN'', Login.gov or ED account required) with no plan content. A stub until the portal exports are obtained (spec, Perkins plans 4; #11).'
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: The signed assurances and certifications and the budget as filed are required parts of the plan submission (federal Plan Guide) that OSSE's PDF prints only as the Guide's unsigned wording
+    (check boxes empty) and a FY 2025 budget form.
+- id: dc-dcmr-5-a70
+  url: https://www.dcregs.dc.gov/Common/DCMR/RuleList.aspx?ChapterNum=5-A70
+  format: html
+  citation: 5-A DCMR chapter 70 (§§ 7000 to 7099)
+  title: Career and Technical Education Grants
+  doc_type: rule
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The District''s official rule text (DCRegs, the Office of Documents) is served only through ASP.NET form postbacks: the chapter''s rule list and each section''s page (SectionList.aspx?SectionNumber=5-A7000,
+    fetched through the Fetcher on 2026-12-04) return the section heading, authority, source and the notice table, and ''View Text'' is a javascript __doPostBack link, not a url. One GET therefore returns
+    no rule text, and the Fetcher makes no POST. No unofficial copy is used in its place.'
+  tags:
+  - funding
+  - accountability
+  - program-approval
+  - level-secondary
+  why_relevant: 'OSSE''s rules for the CTE grant program and fund that D.C. Code §§ 38-2611 and 38-2612 require: general provisions, the fund, application requirements, grant award notification, accountability
+    and reporting, termination or remedial procedures and definitions (7 sections, effective 12/19/2014, final rulemaking at 61 DCR 12775).'
+- id: dc-osse-form-pos-template
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/Program%20of%20Study%20Template.docx
+  format: docx
+  citation: OSSE, Program of Study Template
+  title: Program of Study Template
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template for an LEA or school to fill in (spec, Out: forms and blank templates are kept as stubs; Corpus rules 6). Fetched through the Fetcher on 2026-12-04 and read: an
+    empty table (LEA Name and Program of Study blanks, grade 9 to 12 course grids).'
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  why_relevant: Listed on OSSE's Carl D. Perkins Application Forms page as a form LEAs complete for Perkins funding and program approval.
+- id: dc-osse-form-principal-attestation
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/Perkins%20Principal%20Attestation_0.docx
+  format: docx
+  citation: OSSE, Perkins Principal Attestation
+  title: Perkins Principal Attestation
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template for an LEA or school to fill in (spec, Out: forms and blank templates are kept as stubs; Corpus rules 6). Fetched through the Fetcher on 2026-12-04 and read: a Perkins
+    sub-recipient school principal attestation statement with a signature line.'
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  why_relevant: Listed on OSSE's Carl D. Perkins Application Forms page as a form LEAs complete for Perkins funding and program approval.
+- id: dc-osse-form-cte-program-matrix
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20Program%20Matrix.docx
+  format: docx
+  citation: OSSE, CTE Program Matrix
+  title: CTE Program Matrix
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template for an LEA or school to fill in (spec, Out: forms and blank templates are kept as stubs; Corpus rules 6). Fetched through the Fetcher on 2026-12-04 and read: the
+    Course Description Chart table with empty cells for an LEA to fill.'
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  why_relevant: Listed on OSSE's Carl D. Perkins Application Forms page as a form LEAs complete for Perkins funding and program approval.
+- id: dc-osse-form-program-availability
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/GY%2018-19%20Program%20Availability.xlsx
+  format: xlsx
+  citation: OSSE, GY 18-19 Program Availability
+  title: GY 18-19 Program Availability
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template for an LEA or school to fill in (spec, Out: forms and blank templates are kept as stubs; Corpus rules 6). Fetched through the Fetcher on 2026-12-04 and read: a spreadsheet
+    with instructions and an empty data table by career cluster and school (an Excel file, which this corpus does not read).'
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  why_relevant: Listed on OSSE's Carl D. Perkins Application Forms page as a form LEAs complete for Perkins funding and program approval.
+- id: dc-osse-form-course-sequence-chart
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20Course%20Sequence%20Chart.xlsx
+  format: xlsx
+  citation: OSSE, CTE Course Sequence Chart
+  title: CTE Course Sequence Chart
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template for an LEA or school to fill in (spec, Out: forms and blank templates are kept as stubs; Corpus rules 6). Fetched through the Fetcher on 2026-12-04 and read: a spreadsheet
+    template of career clusters, course levels and school sites with blank cells (an Excel file, which this corpus does not read).'
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  why_relevant: Listed on OSSE's Carl D. Perkins Application Forms page as a form LEAs complete for Perkins funding and program approval.
+- id: dc-code-38-2611
+  sha256: "dd4bc018fba554bed7b87f7ff139f6e9e055813f53e379cf0ea1f6924a250abf"
+  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-2611
+  format: html
+  citation: D.C. Code § 38-2611
+  title: CTE grant program
+  doc_type: statute
+  jurisdiction: district-of-columbia
+  issuing_body: Council of the District of Columbia (D.C. Code)
+  recheck: quarterly
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  why_relevant: Establishes the District's own CTE grant program, administered by OSSE, to give DCPS and public charter schools supplemental funds for CTE programs, over and above formula, federal and other
+    funds.
+- id: dc-code-38-2612
+  sha256: "9dedfe36125f3f3ed176675e2e2daa0ad008032c083d8141f1491ed875381cd4"
+  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-2612
+  format: html
+  citation: D.C. Code § 38-2612
+  title: CTE Grant Program Fund
+  doc_type: statute
+  jurisdiction: district-of-columbia
+  issuing_body: Council of the District of Columbia (D.C. Code)
+  recheck: quarterly
+  tags:
+  - funding
+  - level-secondary
+  why_relevant: Establishes the CTE Grant Program Fund that pays for the CTE grant program, with its sources, the 5 percent limit on administrative costs and its non-reverting status.
+- id: dc-code-38-2612-01
+  sha256: "acfc4923956bc1c48608f2b59a77a8d3383222b60ab1577bf8f832703a9d1126"
+  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-2612.01
+  format: html
+  citation: D.C. Code § 38-2612.01
+  title: CTE and dual enrollment reporting
+  doc_type: statute
+  jurisdiction: district-of-columbia
+  issuing_body: Council of the District of Columbia (D.C. Code)
+  recheck: quarterly
+  tags:
+  - accountability
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - level-secondary
+  why_relevant: Requires OSSE to publish each March 1 the CTE enrollment, work-based learning, industry credential, college credit, graduation and postsecondary enrollment figures of CTE concentrators,
+    and defines CTE concentrator, CTE pathway and Advanced Technical Center.
+- id: dc-code-38-2612-02
+  sha256: "6ebda60936792c0c39c2bf3cc8eca97f1207d008c5b3769f4fddf9c1431a184a"
+  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-2612.02
+  format: html
+  citation: D.C. Code § 38-2612.02
+  title: Advanced Technical Centers Fund
+  doc_type: statute
+  jurisdiction: district-of-columbia
+  issuing_body: Council of the District of Columbia (D.C. Code)
+  recheck: quarterly
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  why_relevant: Establishes the special fund that pays OSSE's cost of operating the Advanced Technical Centers, the OSSE-operated open-enrollment CTE centers for DCPS and charter high school students (the
+    definition is in § 38-2612.01(d)(1)).
+- id: dc-code-38-2602-b-21
+  sha256: "67e70d8b1e2ac38e6a0dddf32344b1408224a4d2b64a385019b930c69fac2c0e"
+  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-2602
+  format: html
+  citation: D.C. Code § 38-2602(b)(21)
+  title: 'Responsibilities (paragraph (21): the CTE grant program and fund)'
+  identity_text: § 38–2602. Responsibilities.
+  doc_type: statute
+  jurisdiction: district-of-columbia
+  issuing_body: Council of the District of Columbia (D.C. Code)
+  recheck: quarterly
+  slice:
+    section_start: (21) Implement and administer the CTE grant program
+    section_end_before: (22) Administer the Healthy Schools Fund
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  why_relevant: Makes OSSE the agency that implements and administers the CTE grant program and the CTE Grant Program Fund. Paragraph (21) of OSSE's list of responsibilities, cut as a section slice from
+    § 38-2602 (the rest of the section is general state-agency law).
+- id: dc-code-38-2602-b-29
+  sha256: "67e70d8b1e2ac38e6a0dddf32344b1408224a4d2b64a385019b930c69fac2c0e"
+  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-2602
+  format: html
+  citation: D.C. Code § 38-2602(b)(29)
+  title: 'Responsibilities (paragraph (29): grants for career and postsecondary education opportunities)'
+  identity_text: § 38–2602. Responsibilities.
+  doc_type: statute
+  jurisdiction: district-of-columbia
+  issuing_body: Council of the District of Columbia (D.C. Code)
+  recheck: quarterly
+  slice:
+    section_start: (29) Have the authority to issue grants
+    section_end_before: (29A) Have the authority to increase access
+  tags:
+  - funding
+  - governance
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  why_relevant: Gives OSSE authority to issue grants to schools, LEAs, institutions of higher education and nonprofits to increase access to postsecondary and career education opportunities, including programs
+    implementing career and technical education. Paragraph (29), cut as a section slice from § 38-2602 (its dual enrollment and test preparation items stay with it, as printed).
+- id: dc-code-38-2608-f
+  sha256: "77d873c24814bbacf0bf16daad3719726715efed10f3d437c6b0502ecae95064"
+  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-2608
+  format: html
+  citation: D.C. Code § 38-2608(f)
+  title: 'Supervision of adult education program (subsection (f): 24-hour vocational education programs)'
+  identity_text: § 38–2608. Supervision of adult education program.
+  doc_type: statute
+  jurisdiction: district-of-columbia
+  issuing_body: Council of the District of Columbia (D.C. Code)
+  recheck: quarterly
+  slice:
+    section_start: (f) OSSE shall provide funding for all costs associated with the 24-hour vocational
+    section_end_before: (g) OSSE shall deem valid all diplomas
+  tags:
+  - funding
+  - governance
+  - educators
+  - level-secondary
+  - level-adult
+  why_relevant: Requires OSSE to fund all costs of the 24-hour vocational education programs at Phelps, Cardozo and Roosevelt high schools, including two career technical educators at Cardozo and Phelps.
+    Subsection (f), cut as a section slice from § 38-2608 (the rest is adult education and literacy, which corpus 2 owns).
+- id: dc-code-38-1011-01
+  sha256: "e77ea3e017ce089d1600717f4e8e702900bbf4a75a7a86d7c7a8ce43b82317b9"
+  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-1011.01
+  format: html
+  citation: D.C. Code § 38-1011.01
+  title: Establishment of evening, weekend, and summer adult technical career training program
+  doc_type: statute
+  jurisdiction: district-of-columbia
+  issuing_body: Council of the District of Columbia (D.C. Code)
+  recheck: quarterly
+  tags:
+  - governance
+  - funding
+  - level-adult
+  why_relevant: 'Chapter 10A (Adult Technical Career Training) in full: the Mayor''s evening, weekend and summer adult technical career training program at Phelps, Cardozo and Roosevelt high schools. Adult
+    CTE; uses the term ''adult technical career training'', added to cte_terms.'
+- id: dc-code-38-1011-03
+  sha256: "310d55b246c3623527465edcc9ab56ba5e2d0646cb151aa347a919dda3d20365"
+  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-1011.03
+  format: html
+  citation: D.C. Code § 38-1011.03
+  title: Instructional expertise in implementation of the Program
+  doc_type: statute
+  jurisdiction: district-of-columbia
+  issuing_body: Council of the District of Columbia (D.C. Code)
+  recheck: quarterly
+  tags:
+  - governance
+  - level-adult
+  why_relevant: 'Chapter 10A: the Mayor selects the trade associations, unions and other groups certified to provide adult technical career training, and UDC works with the Hospitality Public Charter High
+    School to open it for night, weekend and summer classes.'
+- id: dc-code-38-1011-04
+  sha256: "d4cb17528eb46893568ccd3bf4659bad2c83ead3aeebf5dd72cffb6cf1ac9c73"
+  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-1011.04
+  format: html
+  citation: D.C. Code § 38-1011.04
+  title: Sources of funding
+  doc_type: statute
+  jurisdiction: district-of-columbia
+  issuing_body: Council of the District of Columbia (D.C. Code)
+  recheck: quarterly
+  tags:
+  - funding
+  - level-adult
+  why_relevant: 'Chapter 10A: the Mayor applies for Workforce Investment Act and Carl D. Perkins Career and Technical Education Act funds for the program, and providers qualify by competitive proposals
+    matched to District employment needs.'
+- id: dc-code-38-1011-05
+  sha256: "6c536e7fc5019b69b60d7f1676e200575c8a23e9c1c47d9aee37c6eea821be3e"
+  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-1011.05
+  format: html
+  citation: D.C. Code § 38-1011.05
+  title: Rules
+  doc_type: statute
+  jurisdiction: district-of-columbia
+  issuing_body: Council of the District of Columbia (D.C. Code)
+  recheck: quarterly
+  tags:
+  - governance
+  - level-adult
+  why_relevant: 'Chapter 10A: the Mayor may issue rules to implement the adult technical career training chapter, subject to a 30-day Council review.'
+- id: dc-osse-cte-course-pos-closure-guide
+  sha256: "48697ea5e68e71dcb0bee136ad83957c25d28dd88c39fb8293e3b12eb546b1d1"
+  url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20Course-POS%20Closure%20Guidance.pdf
+  format: pdf
+  citation: OSSE State Office of Career and Technical Education, Career and Technical Education Course/Program of Study Closure Guide (February and March 2018)
+  title: Career and Technical Education Course/Program of Study Closure Guide
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  issuing_body: Office of the State Superintendent of Education, State Office of Career and Technical Education
+  recheck: quarterly
+  tags:
+  - program-approval
+  - programs-of-study
+  - governance
+  - funding
+  - level-secondary
+  why_relevant: 'OSSE''s procedure for an LEA that closes a CTE course or program of study: only at the end of a school year, with transition plans; the evaluation questions, the notices to OSSE (10 days)
+    and to parents (30 days), and the closeout of Perkins and locally funded equipment (inventory log 45 days before closure). Still listed on OSSE''s Perkins page; whether OSSE still applies it under Perkins
+    V is UNVERIFIED.'
+  currency_note: A 4-page PDF whose pages are footed 'March 2018' and 'February 2018'. It is the one of OSSE's 2012-2018 administration documents listed on the Perkins forms page that sets a rule with no
+    end date of its own (the others are year-bound or Perkins IV five-year documents, see left_out). Whether it is still applied is UNVERIFIED.
+- id: watch-dc-osse-cte-state-plan-page
+  url: https://osse.dc.gov/publication/cte-state-plan
+  format: html
+  citation: OSSE, CTE State Plan
+  title: 'OSSE: CTE State Plan page'
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  recheck: quarterly
+  watch_only: true
+  tags:
+  - governance
+  why_relevant: 'The plan page of record: one link, the ''CTE State Plan'' PDF (dated Friday, May 10, 2024). A new plan, a restated plan or an approved revision shows up here first.'
+- id: watch-dc-osse-perkins-application-forms-page
+  url: https://osse.dc.gov/publication/carl-d-perkins-application-forms
+  format: html
+  citation: OSSE, Carl D. Perkins Application Forms
+  title: 'OSSE: Carl D. Perkins Application Forms page'
+  doc_type: procedure
+  jurisdiction: district-of-columbia
+  recheck: quarterly
+  watch_only: true
+  tags:
+  - governance
+  why_relevant: 'OSSE''s index of the CTE state plan, administration documents (policies and procedures manual, priorities, closure guidance), finance, assessment and program forms and performance reports.
+    Every row is reconciled in the seed list: a document, a stub or a left_out item.'
+- id: watch-dc-wioa-plan-2026-27-mod
+  url: https://wioaplans.dol.gov/node/585216
+  format: html
+  citation: DOL WIOA State Plan Portal, District of Columbia PYs 2026-2027 (Mod)
+  title: 'DOL WIOA State Plan Portal: District of Columbia PYs 2026-2027 (Mod)'
+  doc_type: perkins_plan
+  jurisdiction: district-of-columbia
+  recheck: quarterly
+  watch_only: true
+  tags:
+  - governance
+  why_relevant: The District's current WIOA plan node. It prints no Perkins partner program today; a Perkins section appearing here would put the plan of record in the DOL portal (spec, Perkins plans 4).
+- id: watch-dc-code-title-38-ch-26
+  url: https://code.dccouncil.gov/us/dc/council/code/titles/38/chapters/26
+  format: html
+  citation: D.C. Code title 38, chapter 26
+  title: 'D.C. Law Library: Title 38, Chapter 26, Office of the State Superintendent of Education'
+  doc_type: statute
+  jurisdiction: district-of-columbia
+  recheck: quarterly
+  watch_only: true
+  tags:
+  - governance
+  why_relevant: The chapter that holds the CTE grant program, fund, reporting and Advanced Technical Centers Fund sections (§§ 38-2611 to 38-2612.02) and OSSE's responsibilities; a new CTE section appears
+    in its list.
+- id: watch-dc-code-title-38-ch-10a
+  url: https://code.dccouncil.gov/us/dc/council/code/titles/38/chapters/10A
+  format: html
+  citation: D.C. Code title 38, chapter 10A
+  title: 'D.C. Law Library: Title 38, Chapter 10A, Adult Technical Career Training'
+  doc_type: statute
+  jurisdiction: district-of-columbia
+  recheck: quarterly
+  watch_only: true
+  tags:
+  - governance
+  why_relevant: The adult technical career training chapter (§§ 38-1011.01 to 38-1011.05, § 38-1011.02 repealed).
+- id: watch-dc-dcmr-5-a-chapters
+  url: https://www.dcregs.dc.gov/Common/DCMR/ChapterList.aspx?subtitleNum=5-A
+  format: html
+  citation: 5-A DCMR chapter list
+  title: 'DCRegs: Title 5-A DCMR, Office of the State Superintendent of Education, chapter list'
+  doc_type: rule
+  jurisdiction: district-of-columbia
+  recheck: quarterly
+  watch_only: true
+  tags:
+  - governance
+  why_relevant: 'OSSE''s rule chapters (chapter 70, Career and Technical Education Grants, among them): a new CTE chapter appears in this list.'
+left_out:
+- text: 'Perkins plan file (233-page PDF), parts not seeded as documents. Section III (Assurances, Certificates, and Other Forms, PDF pages 68 and 69): the federal Plan Guide''s own text (the statutory
+    assurances, the EDGAR certifications, the list of other forms) with every check box empty and no wording the District wrote; spec, Perkins plans 2 leaves the Guide''s wording out and federal-reference
+    owns the statute; the filed assurances are the stub dc-perkins-plan-portal. Section IV (Budget, PDF pages 70 to 72): the Guide''s line instructions and a one-year budget form for FY 2025 (Perkins allocation
+    $5,909,176); it is a figure set for a year that ended on 2025-09-30, not text in force (spec, Corpus rules 8), and the budget as filed is in the same stub. Section V.A (Overview and Instructions, with
+    the Guide''s Text Box 8 and Table 3, PDF pages 73 to 78): the Guide''s wording; the District''s SDPL form that follows is seeded as dc-perkins-plan-sdpl. The owner may add any of them.'
+- text: 'Perkins plan: the Guide''s ''Text Box'' quotations of Perkins V (Text Boxes 1 to 7, inside blocks II.A, II.B and II.D) are left out of their documents, each from its printed ''Text Box N:'' heading
+    to its closing line (the statute is in federal-reference; spec, Perkins plans 2). The PDF sets them in black, so the cut is by heading and shape, and it refuses a box whose last line does not close
+    like a statute quotation. Text Box 8 and Table 3 are in section V.A, which is not seeded (see the Section V.A item above).'
+- text: 'WIOA: the DOL portal''s District of Columbia PYs 2024-2027 plan (node 451931, fetched through the Fetcher on 2026-12-04) is a Unified Plan whose ''Combined Plan Partner Program(s)'' block lists
+    Perkins V among ten partner programs, but section VII (Program-Specific Requirements for Combined State Plan Partner Programs) holds only the performance indicator appendix and no Perkins section; the
+    PYs 2026-2027 (Mod) plan (node 585216) lists no partner program and does not print ''Perkins''. So the District files Perkins alone and there are no Perkins sections to cut from the portal. Its Title
+    I and II sections are out of this corpus (WIOA Title I in no corpus; Title II to corpus 2).'
+- text: 'OSSE Carl D. Perkins Application Forms page, rows left out. ''CTE Policies and Procedures Manual 2012-17'' (33-page PDF, ''Guidance for Carl D. Perkins Grant Recipients 2012-2017'', written for
+    the Carl D. Perkins Act of 2006, Perkins IV): its own period ended in 2017 and Perkins V replaced the Act it implements; OSSE still lists it. ''Perkins Grant Size, Scope and Quality'' (one page, July
+    2017) and ''CTE Priorities'' (two pages, March 2018) and ''CTE Multi-Year Priorities Chart'' (one page, years 2018-19 to 2023-24): Perkins IV-era documents; the 2024 plan gives its own definition of
+    size, scope and quality (block II.B) and the chart''s years have ended. ''GY 17-18 Allowable and Unallowable Costs'' (2 pages) and ''GY 18-19 SOCTE Perkins Allowability Charts'' (14 pages): grant-year
+    documents (the 2024 plan still refers to ''the OSSE SOCTE Perkins Allowable and Nonallowable Expenses Guidelines'' without naming a year). ''GY 17-18 Industry Assessments'' and ''GY 18-19 Industry Assessments''
+    (12-page credential lists by career sector; the two urls serve identical bytes, the same MD5 hash): year-bound lists, and the plan''s current list of credentials is in Appendix A. Currency of each is
+    UNVERIFIED because OSSE does not say; the owner may add any of them as procedure documents.'
+- text: 'OSSE Perkins page, rows left out: ''2017-18 Consolidated Annual Report (CAR)'' and ''2016-17 Consolidated Annual Report (CAR)'' (the statewide annual performance reports): self-reported CAR reports,
+    out by the spec. The page''s other rows are seeded or stubbed (CTE State Plan; Closure Guidance; Program of Study Template, Perkins Principal Attestation, GY 18-19 Program Availability, CTE Course Sequence
+    Chart and CTE Program Matrix as form stubs).'
+- text: 'OSSE''s ''Career and Technical Education (CTE)'' service page (https://osse.dc.gov/service/career-and-technical-education-cte, linked from OSSE''s College & Career page): the Fetcher received HTTP
+    403 on 2026-12-04 and no other client or retry was tried, so its rows (any program-approval process, state-approved program lists or policies it links) are not reconciled. It is the first page to try
+    again when access is arranged.'
+- text: 'DCMR: only title 5-A chapter 70 (CTE Grants) is seeded, as a stub, because section text is served by form postback. The other 5-A chapters that could hold CTE-specific provisions (5-A16 credentials
+    for teachers and school administrators, 5-A22 graduation, 5-A24 dual enrollment, 5-A81 postsecondary non-degree schools) were listed on the chapter list but their sections could not be read for the
+    same reason; dual enrollment goes to corpus 4 and graduation and educator licensure are general education law (spec, Out). Title 5-A lists 5-A1 to 5-A84 (with gaps) on the chapter list the watch entry
+    follows.'
+- text: 'D.C. Code, title 38, reviewed by chapter: chapters 1B, 7B, 10A, 11, 12, 12A, 18A, 26, 26A and 29 were read from the Law Library''s chapter pages and the sections that print a CTE term were read. Left
+    out: § 38-1011.02 (repealed, Targeted Program areas); § 38-2601.02 (OSSE definitions: it defines ''CTE grant program'' and ''Fund'' by reference to §§ 38-2611 and 38-2612, which are seeded, and the
+    section is otherwise general); title 38 chapter 11, subchapter II (§§ 38-1121 to 38-1125, Washington Technical Institute and its Board of Vocational Education) because the Code''s own note on § 38-1122
+    says the Vocational Board was abolished by § 38-1202.08 when the University of the District of Columbia''s trustees first met, so these are not in force in practice; § 38-1202.06(2)(A) (UDC trustees
+    establish a ''vocational and technical education'' component: historical); § 38-752.02 (a definition of post-secondary institution that lists ''vocational school'': general); § 38-2905 (the Uniform
+    Per Student Funding Formula, which prints no CTE term); § 38-2652(a)(1) (the State Board of Education''s power to advise the State Superintendent on educational matters, whose only CTE term is
+    ''vocational'' in a list of school types: general board law that applies to all programs, domain.yml inclusion test). The Law Library has no working text search (its search url returned 404), so chapters not listed here were not read; other titles of the Code
+    were not searched.'
+- text: 'Executive orders: the Office of the Secretary''s Administrative Issuances page lists Mayor''s Orders 2005 to 2010 only and points 2011 onward to DCRegs, whose lists work by form postback; no Mayor''s
+    Order on CTE was found, and none could be searched for.'
+- text: 'State Board of Education: the Resolutions & Publications page (https://sboe.dc.gov/page/resolutions-publications) holds its resolutions tracker and publications list in embedded Airtable tables
+    that the page''s HTML does not contain, and the College, Career, and Life Readiness Committee page prints no instrument. No SBOE resolution or policy on CTE was found, and the embedded tables were not
+    fetched from the third-party host.'
+- text: Perkins plan appendices C to F (the local application and comprehensive local needs assessment templates, 23 to 31 PDF pages each) are seeded as plan appendices although they are blank-template
+    workbooks with instructions, because the plan prints them as its appendices and Alaska's plan appendices were seeded the same way; the owner may turn them into stubs.

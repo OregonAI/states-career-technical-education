@@ -1,0 +1,829 @@
+# Iowa seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Iowa files Perkins alone (Perkins-only plan; the Department posts it as one 55-page PDF), so the plan is cut from the Department's own file,
+# not from the DOL WIOA portal. The Iowa Code and the Administrative Code are the Legislature's PDFs; the Code chapter 256 PDF is one file, cut
+# at section headings for the CTE statute (part 2, 256.125 - 256.137). Every address was printed in a page or PDF fetched in this run
+# (the Department's pages, the 256.11 PDF and the chapter 256 PDF, the Accreditation Guide, the RPP technical-assistance PDF, and the rule and chapter files the Legislature's PDFs link); none was guessed.
+# Plan and statute slices (slice: section_start, section_end_before) are strings printed in `pdftotext -layout` output of the file at `url`
+# (for the plan, after the Plan Guide's prompt lines are removed); the state's to_text hook cuts at the first occurrence of section_start and stops
+# before the next section_end_before; the one value "[end of file]" means the last line of the file. A marker ending in a newline is a whole printed line.
+# No scope term was added to _meta/domain.yml: every document relies on terms already in cte_terms (Iowa Code 256.161 uses none and is left out).
+sources:
+- id: ia-perkins-plan-cover
+  sha256: "ef9d3b5fb1843ad83d870d49b7e240252dcac77a947e61b643f38e7671e93c23"
+  url: https://educate.iowa.gov/media/5786/download?inline
+  format: pdf
+  citation: Iowa Perkins V State Plan 2025-2029 (Updated March 2026), title page and contents
+  title: Iowa’s State Plan for Perkins V (2025-2029) – Updated
+  doc_type: perkins_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education, the eligible agency (State Board of Education on the title page); filed with the U.S.
+    Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  identity_text: 2025-2029 Plan – Updated
+  slice:
+    section_start: 'PERKINS V
+
+      '
+    section_end_before: 'Narrative Descriptions
+
+      '
+  why_relevant: 'The title page (Iowa''s State Plan for the Strengthening Career and Technical Education for the 21st Century Act, Updated
+    March 2026; the Department, the State Board of Education members, the Bureau of CTE and Postsecondary Readiness) and the contents
+    list of the plan. Iowa files Perkins alone: the Department''s own 55-page PDF, linked as ''Iowa 4-year Perkins State Plan'' from
+    its Perkins V page, is the source of record (spec, Perkins plans 4). The file''s own contents list is Narrative Descriptions (A
+    to D), Budget and State Determined Performance Levels; this entry is cut at those printed blocks (spec, Perkins plans 1). The federal
+    Plan Guide''s prompt wording, set in bold grey above each answer, is left out by the ingester''s hook.'
+- id: ia-perkins-plan-a
+  sha256: "ef9d3b5fb1843ad83d870d49b7e240252dcac77a947e61b643f38e7671e93c23"
+  url: https://educate.iowa.gov/media/5786/download?inline
+  format: pdf
+  citation: Iowa Perkins V State Plan 2025-2029 (Updated March 2026), I.A Plan Development and Consultation
+  title: A. Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education, the eligible agency (State Board of Education on the title page); filed with the U.S.
+    Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Narrative Descriptions
+
+      '
+    section_end_before: 'B. Program Administration and Implementation
+
+      '
+  why_relevant: 'Plan Guide block A (with the heading ''Narrative Descriptions'' of the plan''s first section): how the plan was developed
+    with stakeholders (the October 2024 stakeholder meeting, the survey, targeted outreach to special populations), the consultation
+    with the other state agencies on the reserve of funds, and the public comment period (March 24 to April 24, 2025) and hearings.
+    Iowa files Perkins alone: the Department''s own 55-page PDF, linked as ''Iowa 4-year Perkins State Plan'' from its Perkins V page,
+    is the source of record (spec, Perkins plans 4). The file''s own contents list is Narrative Descriptions (A to D), Budget and State
+    Determined Performance Levels; this entry is cut at those printed blocks (spec, Perkins plans 1). The federal Plan Guide''s prompt
+    wording, set in bold grey above each answer, is left out by the ingester''s hook.'
+- id: ia-perkins-plan-b
+  sha256: "ef9d3b5fb1843ad83d870d49b7e240252dcac77a947e61b643f38e7671e93c23"
+  url: https://educate.iowa.gov/media/5786/download?inline
+  format: pdf
+  citation: Iowa Perkins V State Plan 2025-2029 (Updated March 2026), I.B Program Administration and Implementation
+  title: B. Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education, the eligible agency (State Board of Education on the title page); filed with the U.S.
+    Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - educators
+  - special-populations
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'B. Program Administration and Implementation
+
+      '
+    section_end_before: 'C. Fiscal Responsibility
+
+      '
+  why_relevant: 'Plan Guide block B, the plan''s longest: the state''s workforce alignment and vision (industry-recognized credentials,
+    work-based learning, CTE educators, middle-grades CTE, CTSOs, career academies), the use of State leadership funds, the programs
+    of study and the process and criteria for approving locally developed programs, special populations strategies and the recruitment
+    and preparation of teachers and faculty. Iowa files Perkins alone: the Department''s own 55-page PDF, linked as ''Iowa 4-year Perkins
+    State Plan'' from its Perkins V page, is the source of record (spec, Perkins plans 4). The file''s own contents list is Narrative
+    Descriptions (A to D), Budget and State Determined Performance Levels; this entry is cut at those printed blocks (spec, Perkins
+    plans 1). The federal Plan Guide''s prompt wording, set in bold grey above each answer, is left out by the ingester''s hook.'
+- id: ia-perkins-plan-c
+  sha256: "ef9d3b5fb1843ad83d870d49b7e240252dcac77a947e61b643f38e7671e93c23"
+  url: https://educate.iowa.gov/media/5786/download?inline
+  format: pdf
+  citation: Iowa Perkins V State Plan 2025-2029 (Updated March 2026), I.C Fiscal Responsibility
+  title: C. Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education, the eligible agency (State Board of Education on the title page); filed with the U.S.
+    Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'C. Fiscal Responsibility
+
+      '
+    section_end_before: 'D. Accountability for Results
+
+      '
+  why_relevant: 'Plan Guide block C: the 7.00% reserve and how reserve funds are awarded, the secondary and postsecondary split of the
+    local formula, the consortium and minimum-award rules and the state''s fiscal effort. Iowa files Perkins alone: the Department''s
+    own 55-page PDF, linked as ''Iowa 4-year Perkins State Plan'' from its Perkins V page, is the source of record (spec, Perkins plans
+    4). The file''s own contents list is Narrative Descriptions (A to D), Budget and State Determined Performance Levels; this entry
+    is cut at those printed blocks (spec, Perkins plans 1). The federal Plan Guide''s prompt wording, set in bold grey above each answer,
+    is left out by the ingester''s hook.'
+- id: ia-perkins-plan-d
+  sha256: "ef9d3b5fb1843ad83d870d49b7e240252dcac77a947e61b643f38e7671e93c23"
+  url: https://educate.iowa.gov/media/5786/download?inline
+  format: pdf
+  citation: Iowa Perkins V State Plan 2025-2029 (Updated March 2026), I.D Accountability for Results
+  title: D. Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education, the eligible agency (State Board of Education on the title page); filed with the U.S.
+    Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'D. Accountability for Results
+
+      '
+    section_end_before: 'Budget Form
+
+      '
+  why_relevant: 'Plan Guide block D: the program quality indicators the state uses (5S1 attained recognized postsecondary credential
+    and 5S3 participated in work-based learning at the secondary level), the process for setting state determined performance levels
+    and the plan for closing performance gaps. Iowa files Perkins alone: the Department''s own 55-page PDF, linked as ''Iowa 4-year
+    Perkins State Plan'' from its Perkins V page, is the source of record (spec, Perkins plans 4). The file''s own contents list is
+    Narrative Descriptions (A to D), Budget and State Determined Performance Levels; this entry is cut at those printed blocks (spec,
+    Perkins plans 1). The federal Plan Guide''s prompt wording, set in bold grey above each answer, is left out by the ingester''s hook.'
+- id: ia-perkins-plan-budget
+  sha256: "ef9d3b5fb1843ad83d870d49b7e240252dcac77a947e61b643f38e7671e93c23"
+  url: https://educate.iowa.gov/media/5786/download?inline
+  format: pdf
+  citation: Iowa Perkins V State Plan 2025-2029 (Updated March 2026), II Budget (Budget Form)
+  title: Budget Form
+  doc_type: perkins_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education, the eligible agency (State Board of Education on the title page); filed with the U.S.
+    Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Budget Form
+
+      '
+    section_end_before: 'State Determined Performance Levels
+
+      '
+  why_relevant: 'The plan''s budget form for FY 2026, FY 2027 and FY 2028-2029 (based on the FY 2026 allocation of $14,511,466.00):
+    State administration, State leadership, local formula distribution, the reserve and the secondary and postsecondary split. Iowa
+    files Perkins alone: the Department''s own 55-page PDF, linked as ''Iowa 4-year Perkins State Plan'' from its Perkins V page, is
+    the source of record (spec, Perkins plans 4). The file''s own contents list is Narrative Descriptions (A to D), Budget and State
+    Determined Performance Levels; this entry is cut at those printed blocks (spec, Perkins plans 1). The federal Plan Guide''s prompt
+    wording, set in bold grey above each answer, is left out by the ingester''s hook.'
+- id: ia-perkins-plan-sdpl
+  sha256: "ef9d3b5fb1843ad83d870d49b7e240252dcac77a947e61b643f38e7671e93c23"
+  url: https://educate.iowa.gov/media/5786/download?inline
+  format: pdf
+  citation: Iowa Perkins V State Plan 2025-2029 (Updated March 2026), III State Determined Performance Levels
+  title: State Determined Performance Levels
+  doc_type: perkins_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education, the eligible agency (State Board of Education on the title page); filed with the U.S.
+    Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'State Determined Performance Levels
+
+      '
+    section_end_before: '[end of file]'
+  why_relevant: 'The plan''s Table 3 (the Section 113(b) core indicators of performance, secondary and postsecondary) and the State
+    Determined Performance Levels forms for PY 2024-2029. The plan''s last section; the cut runs to the last line of the file. Iowa
+    files Perkins alone: the Department''s own 55-page PDF, linked as ''Iowa 4-year Perkins State Plan'' from its Perkins V page, is
+    the source of record (spec, Perkins plans 4). The file''s own contents list is Narrative Descriptions (A to D), Budget and State
+    Determined Performance Levels; this entry is cut at those printed blocks (spec, Perkins plans 1). The federal Plan Guide''s prompt
+    wording, set in bold grey above each answer, is left out by the ingester''s hook.'
+- id: ia-code-256-125-137
+  sha256: "9e70d3972e9299511d35cd51b1480c25d92acbd7d4939c59dc337f6d00efba0e"
+  url: https://www.legis.iowa.gov/docs/code/256.pdf
+  format: pdf
+  citation: Iowa Code 256.125 - 256.137
+  title: Community Colleges and Post-Secondary Readiness Bureau
+  doc_type: statute
+  jurisdiction: iowa
+  issuing_body: Iowa Legislature (Legislative Services Agency), publisher of the Iowa Code and the Iowa Administrative Code
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - educators
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  identity_text: 256.127 State board for career and technical education.
+  slice:
+    section_start: '256.125 Definitions.
+
+      '
+    section_end_before: 256.138 through 256.144 Reserved.
+  why_relevant: 'Iowa''s career and technical education statute: chapter 256, subchapter VII, part 2 (sections 256.125 to 256.137, in
+    the Iowa Code since the 2024 recodification from former chapter 258). It defines approved CTE programs, accepts the federal Perkins
+    Act, makes the State Board of Education the state board for career and technical education, sets the board''s and the director''s
+    duties (the multiyear state plan, program approval standards, the annual review of at least 20 percent of approved programs), local
+    advisory councils, the regional career and technical education planning partnerships and career academies. Cut from the Legislature''s
+    chapter 256 PDF (Iowa Code 2026 edition).'
+- id: ia-code-256-11b
+  sha256: "9795addd71e5af5501d5b0b82a95f74a1510fb4f95b7dc5a9a040fcaec18e7a5"
+  url: https://www.legis.iowa.gov/docs/code/256.11B.pdf
+  format: pdf
+  citation: Iowa Code 256.11B
+  title: Career and technical education instruction — nonpublic schools
+  doc_type: statute
+  jurisdiction: iowa
+  issuing_body: Iowa Legislature (Legislative Services Agency), publisher of the Iowa Code and the Iowa Administrative Code
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: Requires a nonpublic school that provides grades nine through twelve to offer and teach five units of career and technical
+    education subjects in the service areas of section 256.11(5)(h), competency-based and articulated with postsecondary programs.
+- id: ia-code-256-11-5h
+  sha256: "e2656102a2f06a94f30e38d83c90c2f6a1904faf048ebd798452e3462c5ac62d"
+  url: https://www.legis.iowa.gov/docs/code/256.11.pdf
+  format: pdf
+  citation: Iowa Code 256.11(5)(h)
+  title: Educational standards
+  doc_type: statute
+  jurisdiction: iowa
+  issuing_body: Iowa Legislature (Legislative Services Agency), publisher of the Iowa Code and the Iowa Administrative Code
+  tags:
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - level-secondary
+  recheck: quarterly
+  identity_text: h. (1) A minimum of three sequential units in at least four of the following six career and
+  slice:
+    section_start: 'h. (1) A minimum of three sequential units in at least four of the following six career and
+
+      '
+    section_end_before: i. Two units in the fine arts
+  why_relevant: 'The accreditation standard for secondary schools: a minimum of three sequential units in at least four of the six career
+    and technical education service areas, which the CTE statute and the Department''s CTE page both cite as the definition of the service
+    areas. A cut of one paragraph of the general educational-standards section (256.11), the section''s only paragraph that sets the
+    CTE program standard; the rest of 256.11 is general K-12 law and out of scope.'
+- id: ia-code-260c-14-1
+  sha256: "87bcaa46d3cc91cf8850d3f89bd8804144b6e4eef95c3b0930cae69339d52715"
+  url: https://www.legis.iowa.gov/docs/code/260C.14.pdf
+  format: pdf
+  citation: Iowa Code 260C.14(1)
+  title: Authority of directors
+  doc_type: statute
+  jurisdiction: iowa
+  issuing_body: Iowa Legislature (Legislative Services Agency), publisher of the Iowa Code and the Iowa Administrative Code
+  tags:
+  - program-approval
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  identity_text: 1. Determine the curriculum to be offered in such school or college subject to
+  slice:
+    section_start: '1. Determine the curriculum to be offered in such school or college subject to
+
+      '
+    section_end_before: 2. Have authority to determine tuition rates
+  why_relevant: The community college board's duty to determine its curriculum subject to the director's approval and to ensure that
+    all career and technical education offerings are competency-based, comply with chapter 256, subchapter VII, part 2, and are articulated
+    with local school district CTE programs; the director's duplication test. A cut of subsection 1 of the section on the board's authority,
+    whose other subsections are general community college powers.
+- id: ia-code-260c-48-1a
+  sha256: "fbc9211e48c27c167f74ee328796cc38640eeab994021780b1da7cf5efd0a3ca"
+  url: https://www.legis.iowa.gov/docs/code/260C.48.pdf
+  format: pdf
+  citation: Iowa Code 260C.48(1)(a)
+  title: Standards for accrediting community college programs
+  doc_type: statute
+  jurisdiction: iowa
+  issuing_body: Iowa Legislature (Legislative Services Agency), publisher of the Iowa Code and the Iowa Administrative Code
+  tags:
+  - educators
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  identity_text: a. (1) Instructors in the subject area of career and technical education
+  slice:
+    section_start: a. (1) Instructors in the subject area of career and technical education
+    section_end_before: b. Instructors in the subject area of arts and sciences
+  why_relevant: The qualifications the State Board''s accreditation standards must require of community college instructors in the
+    subject area of career and technical education (registration, certification or licensure, degree or work experience hours), the
+    statute that 281 IAC 21.62 applies. A cut of paragraph a of subsection 1 of the section on accreditation standards, whose other
+    paragraphs and subsections (arts and sciences instructors, teaching load, special education access, faculty quality assurance) are
+    general community college law; the section''s text was read in full to cut it.
+- id: ia-code-280-20
+  sha256: "1310b67cfa0c36a86f8601f98b48497b189e18fd191de1538c868d7d63dc6fd4"
+  url: https://www.legis.iowa.gov/docs/code/280.20.pdf
+  format: pdf
+  citation: Iowa Code 280.20
+  title: Career and technical agriculture education
+  doc_type: statute
+  jurisdiction: iowa
+  issuing_body: Iowa Legislature (Legislative Services Agency), publisher of the Iowa Code and the Iowa Administrative Code
+  tags:
+  - programs-of-study
+  - work-based-learning
+  - educators
+  - level-secondary
+  recheck: quarterly
+  why_relevant: States the general assembly's intent that public high schools develop career and technical education programs in agriculture
+    technology, including twelve-month extended contracts for instructors and supervised agricultural experience.
+- id: ia-iac-281-46
+  sha256: "c444ec33c3049de5868d4a801d73fdc7f6077a87b58c6fae4bcfe679edf8acc0"
+  url: https://www.legis.iowa.gov/docs/iac/chapter/281.46.pdf
+  format: pdf
+  citation: 281 IAC chapter 46
+  title: Career and Technical Education
+  doc_type: rule
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education (rules) ; published by the Iowa Legislature
+  tags:
+  - governance
+  - program-approval
+  - accountability
+  - programs-of-study
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Department''s rules for career and technical education, Title IX (Vocational Education), chapter 46, rules 46.1
+    to 46.13 in one file: the Perkins Act accepted (46.1), definitions (46.2), the State Board as the board for career and technical
+    education and the multiyear state plan (46.3), the service areas and instructor licensure (46.4), the content standards the Board
+    adopts (46.5), program approval and review (46.6), accreditation standards not met (46.7), advisory councils (46.8), the distribution
+    of CTE funds (46.9), regional planning partnerships (46.10), career academies (46.11), regional centers (46.12) and the career academy
+    incentive fund (46.13). The whole chapter is taken because every rule in it is CTE (spec, Corpus rules 4). It replaces the single
+    rules 46.6 and 46.10 that were first seeded (46.10 from a copy dated 07-09-2025): the chapter file is the Legislature''s current
+    chapter and holds both.'
+- id: ia-iac-281-21-62
+  sha256: "0aedfe2cb026be6664807f7bc722f3a687ff27e5bdb14f2b69ffaf665672a4d2"
+  url: https://www.legis.iowa.gov/docs/iac/rule/281.21.62.pdf
+  format: pdf
+  citation: 281 IAC 21.62
+  title: Accreditation components and criteria—additional state standards
+  doc_type: rule
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education (rules) ; published by the Iowa Legislature
+  tags:
+  - educators
+  - accountability
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'Community college accreditation: the additional state standards, including minimum qualifications for faculty who teach
+    career and technical education courses, the CTE faculty load and the CTE program evaluation (21.62(4)). The unit is the whole rule;
+    its arts and sciences, facilities and student-services subrules are in the same rule and are not cut out.'
+- id: ia-cc-program-approval-guidelines
+  sha256: "4a8269254bba9eb003315651dc1f1645487a100a26d6b6ef5d63f4c56257b196"
+  url: https://educate.iowa.gov/media/2402/download?inline
+  format: pdf
+  citation: Iowa Department of Education, Iowa Community College Program Approval Guidelines (May 2025)
+  title: Iowa Community College Program Approval Guidelines
+  doc_type: procedure
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - program-approval
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Department''s 28-page process for approving community college programs through STICS: notice of intent, new program,
+    modification and deactivation change requests for career and technical education programs (which require Department approval under
+    Iowa Code 258 [sic, as printed], 260 and 281 IAC chapters 46 and 21), CTE program length and requirements, and the evaluation of
+    CTE programs during state accreditation. The same file also holds the arts and science (transfer major) approval section, which
+    is kept because the file is one instrument and is not cut.'
+- id: ia-secondary-cte-program-requirements
+  sha256: "03c5662c247fc1d4994c27fb28ffaab847c96f37780b3955136d9ec467543f42"
+  url: https://educate.iowa.gov/media/6482/download?inline
+  format: pdf
+  citation: Iowa Department of Education, Requirements for Operating a High-Quality Secondary Career and Technical Education (CTE) Program
+    (September 2020)
+  title: Requirements for Operating a High-Quality Secondary Career and Technical Education (CTE) Program
+  doc_type: procedure
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - program-approval
+  - programs-of-study
+  - educators
+  - credit-transfer
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'Two pages listing what a secondary CTE program must meet ''pursuant to Chapter 12 ... Chapter 46 ... and the Iowa Perkins
+    V State Plan'': competency-based instruction, three sequential units in four of six service areas, an advisory committee, state
+    reporting, licensed teachers, safe facilities, a CTSO, current state standards, a self-study on the regional planning partnership''s
+    timeline and extended learning. Its footer states that Department guidance ''should be viewed as advisory unless it''s specifically
+    authorized by state statute, according to Iowa Code section 256.9A'' and that this does not apply to administrative rules; the owner
+    decides whether it stays (see left_out). Dated September 2020 and cites the earlier 2020 plan; it is the Department''s current posting
+    on its Programs of Study page.'
+- id: ia-cc-cte-certificate-approval-guidance
+  sha256: "4b87154e937e9ea88de82d3f96f6102853e2764712fd1a77a4169a3a20c867dc"
+  url: https://educate.iowa.gov/media/4218/download?inline
+  format: pdf
+  citation: Iowa Department of Education Guidance, Community College Program Approval Guidance (8-30-22)
+  title: Community College Program Approval Guidance
+  doc_type: procedure
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'Two pages on how the Department evaluates a community college''s career and technical education certificate program
+    under Iowa Code 260C.14 and 281 IAC 21.2(9)(h): the SOC-occupation tests, the 48-credit maximum and the CIP consistency note. Its
+    footer states that Department guidance ''should be viewed as advisory unless it''s specifically authorized by state statute, according
+    to Iowa Code section 256.9A'' and that this does not apply to administrative rules; the owner decides whether it stays (see left_out).'
+- id: ia-cte-standards-guidance
+  sha256: "6bf2c7ee4a16b30954635c869daa3047676bd1a550e6c4fa5f81aaea5624d780"
+  url: https://educate.iowa.gov/media/7349/download?inline
+  format: pdf
+  citation: Iowa Department of Education, Career and Technical Education State Standards
+  title: Career and Technical Education State Standards
+  doc_type: procedure
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'Four pages that introduce the Iowa CTE state standards: the six service areas, the universal standards and the 21st
+    century skills crosswalk, and the statement that the standards for each service area ''are required for Iowa schools that offer
+    those programs'' (through House File 2392). It also records that the applied sciences standards were approved by the State Board
+    of Education in fall 2020.'
+- id: ia-cte-standards-business
+  sha256: "e2cfb1d046a85a601576a38f2f28e66c24fc339d876c0d1bf4181b99a2e10eb8"
+  url: https://educate.iowa.gov/media/5112/download?inline
+  format: pdf
+  citation: Iowa State Board of Education, Business, Finance, Marketing & Management CTE Program Standards (approved March 23, 2023)
+  title: Business, Finance, Marketing & Management CTE Program Standards
+  doc_type: policy
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The one service-area standard the Department''s CTE Standards page lists as current (not marked Archived) in a form
+    that prints its own adoption: ''approved by the State Board of Education on March 23, 2023''. The standards are the content that
+    a secondary program in the service area must teach (rule 281 IAC 46.6 asks for competencies aligned with state standards).'
+- id: ia-cte-approved-secondary-cip-codes
+  url: https://educate.iowa.gov/media/7536/download?inline
+  format: xlsx
+  citation: Iowa Department of Education, approved subset of CTE CIP codes for secondary programs
+  title: Approved Secondary CTE CIP Codes
+  doc_type: procedure
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A spreadsheet (.xlsx). The Fetcher returned it with HTTP 200 on 2026-12-04 and the bytes are an Excel 2007+ workbook;
+    this corpus cannot read spreadsheets (src/ingest.py refuses xlsx), so no document is written from it. A stub until a spreadsheet
+    reader exists.
+  why_relevant: The Department's list of the CIP codes a secondary CTE program may use ('The Department of Education has approved a
+    subset of CTE CIP codes appropriate for secondary'), a designation list on the Programs of Study page.
+- id: ia-irc-list-by-content-area
+  url: https://educate.iowa.gov/media/12815/download?inline
+  format: xlsx
+  citation: Iowa Department of Education, 2026-27 Approved IRC List by Content Area
+  title: 2026-27 Approved IRC List by Content Area
+  doc_type: procedure
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A spreadsheet (.xlsx). The Fetcher returned it with HTTP 200 on 2026-12-04 and the bytes are an Excel 2007+ workbook;
+    this corpus cannot read spreadsheets (src/ingest.py refuses xlsx), so no document is written from it. A stub until a spreadsheet
+    reader exists.
+  why_relevant: The state-approved list of industry-recognized credentials for secondary students, which Iowa Code 256.9 has the Department
+    develop and which the diploma seal follows.
+- id: ia-irc-list-by-tier
+  url: https://educate.iowa.gov/media/12816/download?inline
+  format: xlsx
+  citation: Iowa Department of Education, 2026-27 Approved IRC List by Tier Level
+  title: 2026-27 Approved IRC List by Tier Level
+  doc_type: procedure
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A spreadsheet (.xlsx). The Fetcher returned it with HTTP 200 on 2026-12-04 and the bytes are an Excel 2007+ workbook;
+    this corpus cannot read spreadsheets (src/ingest.py refuses xlsx), so no document is written from it. A stub until a spreadsheet
+    reader exists.
+  why_relevant: The same approved IRC list ordered by tier level.
+- id: ia-secondary-cte-self-study-template
+  url: https://docs.google.com/document/d/1hMl6fyFllHi75bRy8tQOHTgRZK4G5LUAXF_ApuKjG_s/copy
+  format: html
+  citation: Iowa Department of Education, Secondary Career and Technical Education Program Self-Study Template
+  title: Secondary Career and Technical Education Program Self-Study Template
+  doc_type: procedure
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - program-approval
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A blank template for a district to fill in (spec, Out: forms and blank templates are kept as stubs; Corpus rules 6).
+    The Department''s Programs of Study page links it as a Google Docs copy address, which makes a copy for the visitor; it was not
+    requested.'
+  why_relevant: The self-study template that rule 281 IAC 46.6(1)(b) and the program requirements ask each district to complete.
+- id: watch-ia-perkins-v-page
+  url: https://educate.iowa.gov/higher-ed/cte/perkins-v
+  format: html
+  citation: Iowa Department of Education, Perkins V page
+  title: Perkins V
+  doc_type: perkins_plan
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The plan page of record: links the Iowa 4-year Perkins State Plan, the indicator references, the local application
+    and claim materials. A new plan or revised file shows up here first.'
+- id: watch-ia-cte-home
+  url: https://educate.iowa.gov/higher-ed/cte
+  format: html
+  citation: Iowa Department of Education, Career & Technical Education page
+  title: Career & Technical Education
+  doc_type: procedure
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The CTE home page: the six service areas (citing Iowa Code 256.11(5)(h)), Iowa Quality CTE, IRCs, Perkins V and technical
+    assistance.'
+- id: watch-ia-cte-programs-study
+  url: https://educate.iowa.gov/higher-ed/cte/iowa-quality/programs-study
+  format: html
+  citation: Iowa Department of Education, Programs of Study page
+  title: Programs of Study
+  doc_type: procedure
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The library for program requirements, approved CIP codes, standards, the plan of study template, articulation guidelines
+    and the CTE advisory council manual.
+- id: watch-ia-cte-standards
+  url: https://educate.iowa.gov/higher-ed/cte/iowa-quality/programs-study/cte-standards
+  format: html
+  citation: Iowa Department of Education, CTE Standards page
+  title: CTE Standards
+  doc_type: policy
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The index of the service-area standards (PDF and Word), the universal standards, the middle school standards and the
+    standards guidance; the page marks several as Archived.
+- id: watch-ia-cc-program-approval
+  url: https://educate.iowa.gov/higher-ed/community-colleges/program-approval
+  format: html
+  citation: Iowa Department of Education, Community College Program Approval page
+  title: Program Approval
+  doc_type: procedure
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The index of the community college program approval guidelines, the CTE certificate guidance, common course numbering
+    and general education framework guides.
+- id: watch-ia-cc-accreditation
+  url: https://educate.iowa.gov/higher-ed/community-colleges/accreditation
+  format: html
+  citation: Iowa Department of Education, Community College Accreditation page
+  title: Accreditation
+  doc_type: rule
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The accreditation page links the Iowa Code sections 260C.47 and 260C.48 and the 281 IAC rules 21.62 and 46.6 and the accreditation guides
+    and CTE program review toolkit; a new rule link shows up here.
+- id: watch-ia-cte-irc
+  url: https://educate.iowa.gov/higher-ed/cte/irc
+  format: html
+  citation: Iowa Department of Education, Industry-Recognized Credentials page
+  title: Industry-Recognized Credentials
+  doc_type: procedure
+  jurisdiction: iowa
+  issuing_body: Iowa Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The page of the approved IRC lists, the tiering technical assistance, the IRC seal guidelines and the IRC grants.
+left_out:
+- text: 'Perkins plan file, what is not seeded and why: the Department''s PDF (55 pages, fetched 2026-12-04) holds the title page and
+    contents, the Narrative Descriptions (A to D), the Budget Form (FY 2026, 2027, 2028-2029) and the State Determined Performance Levels
+    (Table 3 and the two SDPL forms); all of it is seeded in seven documents, nothing is omitted except the Plan Guide''s prompt wording,
+    which spec Perkins plans 2 leaves out. The plan''s cover page and assurances as filed are not in this PDF (its contents list has
+    no such part); by the spec they are held in ED''s Perkins Web Portal, whose address was not printed on any page fetched in this
+    run, so no stub with a portal address is written here (the owner may add one when the portal exports are obtained, issue #11). Table
+    3''s indicator descriptions (page 52 to 53) and the sentence printed under it (''The eligible agency must include at least one program
+    quality indicator...'') are kept in ia-perkins-plan-sdpl because they are printed in the state''s filed form; they read like Plan
+    Guide wording and the owner may cut them. Section headings that quote the statute in regular type (for example ''(1) conduct State
+    leadership activities...'' under B.1.d) are kept: they are the state''s own subheadings.'
+- text: 'WIOA: the ticket''s lead says Iowa''s 2024 WIOA plan lists no Perkins partner program and the 2026 modification''s plan-type
+    field is blank. The DOL WIOA portal''s address was not printed on any page fetched in this run and was not requested, so this is
+    not re-checked here (UNVERIFIED). Iowa''s own Perkins page links only the Perkins-only plan PDF, which is therefore the source of
+    record (spec Perkins plans 4). The page also links the ''FY25-FY29 Secondary Perkins V Indicator Reference'' (.pptx) and the ''FY25-FY29
+    Postsecondary Perkins V Indicator Reference'' (.pptx, marked Archived): presentations, a format this corpus cannot read, and reference
+    slides for the indicators the plan already prints.'
+- text: 'Executive orders: none seeded. No page fetched in this run printed an address for the Governor''s executive orders or named
+    an order on career and technical education, and no address was guessed. The Governor''s order index was not requested. UNVERIFIED
+    that none is in force; a question for the owner.'
+- text: 'State Board of Education policy: none seeded. The State Board is the state board for career and technical education by Iowa
+    Code 256.127 (seeded), and the Department''s CTE pages cite the Board''s approval of standards (applied sciences, fall 2020; business,
+    March 23, 2023), but no page fetched in this run linked a Board policy, a Board agenda or minutes on CTE, and the Board''s own pages
+    were not printed anywhere, so none was requested. UNVERIFIED that no Board CTE policy is in force; a question for the owner.'
+- text: 'Administrative rules (281 IAC): seeded are chapter 46 (Career and Technical Education, rules 46.1 to 46.13, every rule CTE,
+    from the chapter address that the 281 IAC 21.62 file prints) and rule 21.62. Not seeded: chapter 12 (accreditation of schools, the
+    chapter address printed in the 281 IAC 49.6 file, fetched and read 2026-12-04: 12.1 to 12.11, general K-12 accreditation; its CTE
+    text is two items of the 12.5 education program standards that point to Iowa Code 256.11(5)h, chapter 256 subchapter VII part 2
+    and chapter 46, so the chapter is not a CTE division and no rule of it is cut); the chapter 281.21 file (general community
+    college accreditation; only 21.62 is cut) and the rules the Board of Educational Examiners adopts under 256.161 for the work-based
+    learning supervisor certificate (another agency''s chapter, address not printed on any page fetched; not requested).'
+- text: 'Iowa Code 256.161 (work-based learning program supervisor certificates) was first seeded and is now left out: its text prints
+    none of the CTE terms in _meta/domain.yml (it says work-based learning program supervisors and fundamentals in career education),
+    so it fails the inclusion test''s subject limb as written, as 279.61 and 281 IAC chapter 49 do. It is educator licensure that
+    chapter 256 subchapter VII part 3 covers. The owner may decide the other way by adding a term to cte_terms; the list applies to
+    every state, and what else a term such as ''work-based learning program supervisor'' would admit in other states was not assessed.'
+- text: 'Individual career and academic plan rules (281 IAC chapter 49: 49.3 essential components, 49.6 compliance, linked by the Career
+    & Academic Planning page) are not seeded: neither printed rule uses one of the CTE terms in _meta/domain.yml (they speak of career
+    clusters, career exploration and work-based learning programs for every student in grades 8 to 12), so they are general career guidance
+    and fail the inclusion test''s subject limb; the chapter''s definitions rule, which does mention career and technical education
+    programs, has no current address printed (the page links a chapter copy dated 09-28-2016 whose rules were replaced in 2024, not
+    in force). The Department''s own pages place ICAP in ''Iowa Quality CTE'', so the owner may decide the other way (tag career-advising).'
+- text: 'Iowa Code sections that fetched pages link or cite and are not seeded: 256.9 (the Department''s general duties: subsection
+    70 on the IRC list and the diploma seal and subsection 77 on CTSO chartering are the CTE clauses of a 78-item list; not cut), 256.7
+    and the rest of 256.11 and chapter 256 (general K-12 law), 256.136 and 256.137 (inside the seeded range), 256.145 to 256.161 (educator
+    licensure; 256.161 uses no CTE term, see its item), 256.192 (vocational-technical tuition grants: student aid, corpus 5), 260C.18A (workforce training
+    and economic development funds: general community college funding that mentions career and technical programs among others), 260C.36,
+    260C.47 (accreditation procedure: fetched and read 2026-12-04, no CTE provision) and the rest of chapter 260C (community college law, general; 260C.48 is
+    seeded as paragraph a of subsection 1, the only CTE text in it, read in full), 261E (Senior Year Plus: dual credit,
+    corpus 4), 279.61 (individual career and academic plan statute: uses no CTE term except a passing ''career and technical education
+    teachers''; see the chapter 49 item), 279.87, 84D (child labor and work-based learning exceptions: general employment law), 298A
+    (school nutrition) and 92.9. Their addresses were printed in fetched bytes; they were not requested except where seeded, or where this entry says it was read to apply the inclusion test.'
+- text: 'Bills linked by the Department''s pages, not seeded (bills not enacted are out; the enacted ones are held as the Code sections
+    they changed): House File 2392 (2016, ''CTE Redesign'': regional partnerships, career academies, ICAP; in Code chapter 256 subchapter
+    VII part 2), Senate File 2411 (2024: the definition of work-based learning, in 256.125), House File 316 (career-focused learning
+    from grade 5, effective 2025-26: its Code text was not located on a fetched page), House File 2610, House File 2465 and Senate File
+    278 (high school robotics; 256.9 subsection 77).'
+- text: 'Perkins V page (https://educate.iowa.gov/higher-ed/cte/perkins-v), every row not seeded, grouped. State Plan: the plan PDF
+    (seeded, 7 documents), the two indicator reference .pptx files (see the WIOA item). Local Application: ''Completing your Perkins
+    V Performance Improvement Plan'' (.docx) and its 8-step webinar PowerPoint (9-30-2026), ''Work-Based Learning Course Naming and
+    Coding'' (revised September 2025; says districts that wish to be recognised must follow it, a condition of recognition rather than
+    a requirement, and a data-coding guide), IRC pages (see the IRC item), IowaGrants links (portal), the FY27 Perkins Secondary and
+    Postsecondary applications on IowaGrants (application forms), webinars and videos (youtu.be), the 2026-05-06 webinar PowerPoint,
+    ''FY27 Perkins Grant Application with Claim Instructions: General Instructions for Submission'' (a grant application instruction
+    file for FY27: guidance for filing, not seeded), ''Career and Technical Student Organizations (CTSO) Student Competition Funding''
+    memo, ''Perkins Consortium FAQs'' (Archived), and ''Consortium Requirements for Distribution of Perkins Funds to Secondary Education''
+    (a May 19, 2020 memo to local recipients restating the Perkins V consortium rule; a memo to recipients, written for Perkins IV to
+    V and now four years old; left out as guidance that no instrument makes binding). Accounting for Perkins Funds: ''Accounting for
+    Perkins Funds: Consortia'' (.pdf), the FY27 budget prior approval PowerPoint, claim submission process (video and PowerPoint 10-14-26),
+    claim templates (.xlsx for the community colleges and secondary: forms), ''Federal Perkins V Job Descriptions and Time-and-Effort''
+    (video and PowerPoint), inventory requirements (video and PowerPoint 11-12-26), the equipment inventory template (.xlsx) and the
+    equipment and supply checkout template (.docx) (forms), the eCFR link to 2 CFR 200 (federal), ''PERKINS V ALLOWABLE AND UNALLOWABLE
+    COSTS FY 2027'' (guidance), the Middle School Prior Approval Form (a Google Form), ''CIS Platform Perkins Eligibility Memo'', ''Supplanting
+    and Reimbursement Memo 10-25-2017'' and the supplanting and FAQ videos, ''CTSO Affiliate Institutional Iowa Eligible Invoices''
+    and the ''CTSO Membership'' and ''CTSO Student Competition Funding'' memos (memos to recipients on allowable use of Perkins funds).
+    Pell Audit Guidance: ''Annual Iowa Pell Audit Verification Guidance'' (.docx; federal student aid, corpus 5). Perkins Bill: ''Perkins
+    V'' (.pdf, the federal Act: federal-reference). Post-Secondary Information: ''Post-Secondary Perkins Certified Annual Report Documentation''
+    (reporting guidance). Monitoring: the Community College and Secondary Perkins Desk Audit Forms (forms) and the ''Perkins Monitoring
+    Presentation'' (Archived, slides). Special Populations / Resources: ''Perkins 101 Presentation'' (.pptx) and ''PRWORA Compliance
+    FAQ for Perkins'' (FAQ). Sub-pages: College & Career Transition Counselors (see below), Comprehensive Local Needs Assessment (webinar
+    PowerPoints and the budget prior approval template), Consolidated Annual Reports (see below). None of these is a CTE instrument
+    that a state instrument makes binding: they are webinars, slides, forms, templates, claim mechanics and memos to grant recipients.'
+- text: 'Perkins sub-pages: ''College and Career Transition Counselors Initiative'' (.pdf, a grant initiative description), the Consolidated
+    Annual Reports page (2020 to 2025 CAR narratives in .pdf and the CAR data in .xlsx, the self-reported narrative reports the spec
+    leaves out; the OMB CAR guide and PCRN explorer are federal), and the Comprehensive Local Needs Assessment page (webinars and a
+    template).'
+- text: 'Iowa Quality CTE, Programs of Study page (https://educate.iowa.gov/higher-ed/cte/iowa-quality/programs-study), every row: ''Requirements
+    for Operating a High-Quality Secondary CTE Program'' (seeded), ''approved a subset of CTE CIP codes'' (stub), ''Plan of Study Drawing
+    Board Template'' (.xlsx, a template) and its instructions for student advising (guidance), ''Memo on the Decision Tree Regarding
+    Shared CTE Programs'' (Archived), ''CTE Articulation Agreement Guidelines'' (Archived) and ''CTE Program Articulation Approval Signature
+    Form'' (Archived; a form), ''CTE Advisory Council Manual'' (Archived), the Self-Study Template (stub). The Content Areas pages (six
+    service-area pages) and CTE Standards page: see the standards item. Career & Technical Student Organizations page: ''Career and
+    Technical Organizations Toolkit'', the secondary guidance (revised Oct 2021) and postsecondary guidance (guides for recognising
+    CTSOs; the program requirements call for a CTSO, but these guides are guidance), ''Guidance Impacting CTSOs and the Senior Year
+    Plus Concurrent Enrollment Program'' (corpus 4''s subject), sample job descriptions, reports and agendas (.docx templates), ''CTSO
+    Curricular Integration'', ''SF 278 High School Robotics Education and Competition Technical Assistance'' (technical assistance)
+    and the national CTSO links.'
+- text: 'CTE Standards page (https://educate.iowa.gov/higher-ed/cte/iowa-quality/programs-study/cte-standards), every row: seeded: ''Business,
+    Finance, Marketing and Management (PDF)'' (approved by the State Board March 23, 2023) and ''Iowa CTE State Standards Guidance''
+    (says the standards are required). Not seeded: the Word copies of each standard (the same text as the PDFs: duplicates), ''Agriculture,
+    Food, and Natural Resources'', ''Health Sciences'', ''Human Services - Family Consumer Sciences'', ''Applied Sciences, Technology,
+    Engineering and Manufacturing'' and ''Universal CTE Standards'' (each PDF is labelled Archived on the page, and whether a current
+    edition exists is not shown), ''Crosswalk with 21st Century Skills 2019'' (a crosswalk aid), ''Information Solutions Standards (PDF)''
+    (a 23-page file whose cover reads ''Iowa Career and Technical Education Standards Final Report 2019'' and which prints no adoption
+    by the Board: left out until the owner decides whether it is the current standard; fetched, 200) and ''Iowa CTE State Standards
+    for Middle School Programs'' (16 pages; prints no approval or adoption). The page does not say which instrument makes the standards
+    binding (281 IAC 46.5 is the likely one, see the rules item), and the Department''s own guidance footers say guidance is advisory
+    unless a statute authorises it (Iowa Code 256.9A); the owner decides whether the standards belong in the corpus at all and which
+    of them.'
+- text: 'Department guidance advisory under Iowa Code 256.9A: two seeded procedures (ia-secondary-cte-program-requirements and ia-cc-cte-certificate-approval-guidance)
+    print a footer that Department guidance is advisory unless a statute authorises it. Both restate rule requirements (281 IAC 12 and
+    46; 21.2(9)(h)) and are seeded because the spec lists program-approval guides as procedures; the owner decides whether an advisory
+    guide passes the playbook''s ''an instrument makes binding'' test. Not seeded for that reason: the Community College CTE Program
+    Review Toolkit (June 2026: ''meant to assist''; ''should be evaluated''), the Community College State Accreditation Guide (general
+    accreditation, not CTE-specific), the Faculty Qualification Guide, ''RPP Use of Funds Technical Assistance document'', the ''IRC
+    List Technical Assistance Document'', the ''Industry-Recognized Credentials Seal Guidelines'', the SCTERA and SRI reporting directions
+    and webinars (technical assistance page), the ''Secondary Career and Technical Education Impact Report 2024-2025'' (an outcomes
+    report) and the ''Iowa EdPortal and STICS Application Instructions''.'
+- text: 'Community colleges pages: Program Approval page (https://educate.iowa.gov/higher-ed/community-colleges/program-approval): seeded:
+    ''Iowa Community College Program Approval Guidelines'' and ''Community College Program Approval Guidance - CTE Certificates''; not
+    seeded: ''Common Course Numbering Protocols'' and ''Common Course Numbering Operational Guide'' (course numbering for all courses),
+    ''General Education Framework Operation Guide'' (general education, corpus 3), the STICS link (a system), the Tuition Rate Approval
+    Application Form (a form). Accreditation page: the faculty qualification guide and credential chart form, non-discrimination and
+    pregnancy accommodation guidance (general), facilities and roads guidance (general), the State Accreditation Guide and the Program
+    Review Toolkit (see the advisory item). Policies page: the Uniform Policy on Student Residency Status and its guidance (general
+    student residency, not CTE). Quality Faculty Plan page: fifteen colleges'' quality faculty plans (instruments of individual colleges:
+    out). Credit Programs & Courses and Program Outcomes pages: STICS and outcome data tables and reports (data, not instruments).'
+- text: 'Industry-Recognized Credentials page (https://educate.iowa.gov/higher-ed/cte/irc), every row: the two 2026-27 approved IRC
+    lists (stubs, .xlsx), the IRC List Technical Assistance Document and the IRC Seal Guidelines (guidance; see the advisory item),
+    the IRC submission form (a Google Form), the six seal image downloads (images), and the Credentials to Careers, Credentials to Child
+    Care Careers (C4) and Credentials to Computer Science Careers grant pages (grant programs: funding opportunities, not CTE instruments
+    in this corpus; not fetched).'
+- text: 'Career & Academic Planning and Career-Connected Learning pages: ICAP guidance, requirements and essential components, the FAFSA
+    and work-based learning additions, the IEP-and-ICAP assessment tool, the HF 316 overview and the approved career information systems
+    table (guidance and vendor lists for career guidance for all students: see the chapter 49 item); the work-based learning toolkits
+    (classroom speaker, informational interview, career immersion, service learning, interactive career event, worksite exploratory,
+    job shadow, professional skills, mock interview, school-based enterprise, student learner programs, high school internship, individual
+    work-based learning, simulated work experience, sustained project-based learning, IEP and 504 plans, CTSO competitive events), ''Operational
+    Sharing for Work-Based Learning Coordinators'', the sample training plan and agreement (.docx templates), ''Formal Opinion - Iowa
+    Code 92.9'' (an opinion on child labor law), ''Work-Based Learning Definition and Reporting'', the Career-Connected Learning Teacher
+    Credentialing List, the coordinator newsletters, the funding considerations and schematic: toolkits, templates, opinions and guidance
+    with no instrument making them binding. The Department''s page ''Work-Based Learning Course Naming and Coding'' was read: it is
+    a coding guide for recognition (see the Perkins page item).'
+- text: 'Regional Planning Partnerships & Regional Centers and Career Academy Incentive Fund pages, and the Technical Assistance page:
+    the partnership page''s only file is the ''RPP Use of Funds Technical Assistance document''; the Career Academy Incentive Fund page
+    was linked from the Department''s navigation and not fetched (a grant program). The technical assistance page lists the Iowa EdPortal
+    and STICS instructions, SCTERA reporting directions, webinar PowerPoints and FAQs (reporting assistance, see the advisory item).
+    The desk audit forms on the Perkins page are forms.'

@@ -1,0 +1,242 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>GA R&amp;R - GAC - Chapter 668-1 GRANT PROGRAMS</title>
+		<link href="/_files/main.css" media="all" rel="Stylesheet" type="text/css" />
+		<link href="/_files/print.css" media="print" rel="Stylesheet" type="text/css" />		
+		<script type="text/javascript" src="/_files/jquery-1.12.4.min.js"></script>
+		<script type="text/javascript">
+		//<![CDATA[
+
+			$(document).ready(function(){
+				$("#History-parent").click(function(){
+					$("#History-Childs").toggle();
+					if ($('#History-parent img').hasClass('expand'))
+					{
+						$('#History-parent img').addClass('collapse');
+						$('#History-parent img').removeClass('expand');
+						$('#History-parent img').attr('src', '/images/expcoll_right.png');
+					}
+					else
+					{
+						$('#History-parent img').removeClass('collapse');
+						$('#History-parent img').addClass('expand');
+						$('#History-parent img').attr('src', '/images/expcoll_down.png');
+					}
+				});
+				$("#History-Childs").hide();
+				
+				var tocnode=document.getElementById('toc-children');
+				if (tocnode != null)
+				{
+					if(tocnode.childNodes.length != 0)
+					{
+						document.getElementById("doc-content").style.width="72%";
+					}
+					else
+					{
+						document.getElementById('toc').style.display="none";
+					}
+				}
+			});
+
+			function fnchecks(){
+				try {
+					var ch=document.getElementById("section").value;
+					ch = ch.replace(/\s/g, "");
+					document.getElementById("section").value=ch;
+					var m1= ch.match(/^\d+\b/);
+					if(m1==null){
+						alert("Rule number must begin with numeric value:\nTo browse Department enter its number: Example- Type 40 for browsing department no. 40\nTo Browse Chapter 40-1 Type: 40-1\nTo Browse Subject Type: 40-1-1\nTo browse Rule 40-1-1-.01 section Type: 40-1-1-.01");
+						return false;
+					}
+					return true;
+				}
+				catch (err) {}
+			}
+			
+			function fncheckqts(){
+				try {
+					var ch=document.getElementById("query").value.trim();
+					document.getElementById("query").value = ch;
+					if (ch == "" || ch == "Search GA R&R....") {
+						alert("Please enter a search query");
+						return false;
+					}
+					return true;
+				}
+				catch (err) {}
+			}
+
+			(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+				(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+				m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+			})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+			ga('create', 'UA-63619955-1', 'auto');
+			ga('send', 'pageview');
+
+			function fnsetRDVal(id)
+			{
+				if (id=="y")
+				{
+					document.getElementById("y").value="yes"
+					document.getElementById("n").value=""
+				}
+				else
+				{
+					document.getElementById("n").value="no"
+					document.getElementById("y").value=""
+				}
+			}
+
+		//]]>			
+		</script>
+	</head>
+	<body>
+			<div id="header" class="noprint">
+				<div class="container">
+					<div class="content">
+						<div id="logo">
+							<a href="/" title="Home"><img alt="Rules and Regulations of the State of Georgia" src="/images/ga_rulesreg.gif" /></a>
+						</div>
+						<div id="links">
+							<a href="/" class="constant">Home</a> |
+							<a href="/gac/" class="constant">Browse</a> |
+							<a href="/help.aspx" class="constant">Help</a> |
+							<a href="https://sos.ga.gov/" target="_blank" class="constant">Go to Georgia SOS</a> |
+							<a href="/Download_pdf.aspx" class="constant">Download</a>
+						</div>
+					</div>
+				</div>
+				<div class="sidebar">
+					<div id="full-text-search">
+						<form class="searchform" action="/search.aspx" method="get" onsubmit="javascript:return fncheckqts();">
+							<span class="searchHierarchy" style="margin-right:10px;" >
+								Hierarchy Search:&nbsp;
+								<input onclick="fnsetRDVal(id);" id="y" checked="checked" type="radio" name="hierarchysearch" value="yes" />&nbsp;Y
+								<input onclick="fnsetRDVal(id);" id="n" type="radio" name="hierarchysearch" value="" />&nbsp;N
+							</span>
+							<input id="query" name="query" class="searchfield" value="Search GA R&R...." type="text"
+								onfocus="if (this.value == 'Search GA R&R....') {this.value = '';}"
+								onblur="if (this.value == '') {this.value = 'Search GA R&R....';}" />
+							<input type="hidden" name="searchvalue" value="Chapter 668-1 GRANT PROGRAMS" />
+							<input class="searchbutton" value="Go" type="submit" />
+						</form>
+					</div>
+					<div id="searchcitation">
+						<a href="/help.aspx#searching" target="_blank">Search tips</a>
+						<form class="searchform" action="/search.aspx" method="get" onsubmit="javascript:return fnchecks();">
+							<input id="section" name="section" class="searchfield" value="Go to Citation...." type="text"
+								onfocus="if (this.value == 'Go to Citation....') {this.value = '';}" 
+								onblur="if (this.value == '') {this.value = 'Go to Citation....';}" />
+							<input class="searchbutton" value="Go" type="submit" />
+						</form>
+					</div>
+				</div>
+				
+<div id="infobar">&nbsp;<a href="javascript:;" accesskey="r" Name="Route" title="Route" class="quickkey"><em class="mnemonic">R</em>oute</a>: <ul class="breadcrumb">
+<li><a href="/gac/" name="GAC" title="GAC">GA R&amp;R</a></li>
+<li>&raquo; <a href="/gac/668" title="668">Department 668</a></li>
+<li>&raquo; Chapter 668-1</li>
+</ul>
+</div>
+</div><div id="doc" class="container">
+<div id="doc-content" class="content">
+<h1><span class="header">Chapter 668-1 GRANT PROGRAMS</span></h1>
+<h2><a rel="nofollow" href="/gac/668-1-.01" rel="nofollow" name="668-1-.01" title="668-1-.01">Rule 668-1-.01 Area School Program</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="668-1-.01(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Statutory Authority. O.C.G.A.  <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNmzc9q%2fIYqXN7Z5pjKSNvaS9w304DWieuyohFIuuguQEl%2fj1ILVJhTvVi7W9YUmhrfw%3d%3d" target="_newtab">20-4-14</a>.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="668-1-.01(2)">(2)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Purpose. The purpose of this program is to provide postsecondary technical education to a designated service area of the state through locally governed technical institutes.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="668-1-.01(3)">(3)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Terms and Conditions. Grants are awarded to provided postsecondary technical education through approved programs of study leading to employment with business and industry and to provide services to industry for the purpose of updating and training personnel.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="668-1-.01(4)">(4)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Eligible Recipients. Technical Institutes governed by local boards of education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="668-1-.01(5)">(5)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Criteria for Award. Grants are awarded to postsecondary technical institutes under the governance of local boards of education which serve designated areas of the state as determined by the State Board of Technical and Adult Education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="668-1-.01(6)">(6)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Directions and Deadlines for Applying. Requests for information should be made to the Office of Technical Education, 1800 Century Place, Atlanta, Georgia 30345-4304.</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/668-1-.02" rel="nofollow" name="668-1-.02" title="668-1-.02">Rule 668-1-.02 Adult Literacy Grants</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="668-1-.02(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Statutory Authority. O.C.G.A.  <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNmzTKo%2bFv0cxU6cy1OdZbQEftYiSSzl8HkkaktziIEBal%2bZJRHJNdbQyafRDvmwcGcA%3d%3d" target="_newtab">20-4-16</a>.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="668-1-.02(2)">(2)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Purpose. The purpose of these grants is to provide for adult academic basic skills education, teacher training and demonstration projects related to innovation in this area of education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="668-1-.02(3)">(3)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Terms and Conditions. A fixed price grant is awarded to provide these services. The grant period is the State fiscal year (July 1 through June 30).</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="668-1-.02(4)">(4)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Eligible Recipients. Local education agencies, correctional education agencies, community-based organizations, public or private non-profit agencies, postsecondary educational institutions, institutions that serve educationally disadvantaged adults, housing authorities, and any other institution that has the ability to provide literacy services to adults and families. For profit entities may participate in collaboration but cannot be the applicant.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="668-1-.02(5)">(5)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Criteria for Award. Grants are awarded based on the applicant's response to a request for application. Applications are judged on a competitive basis on the eligibility and selection criteria listed in the formal "Request for Application" issued by the Georgia Department of Technical and Adult Education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="668-1-.02(6)">(6)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Directions and Deadlines for Applying. Requests for information should be made to the Office of Adult Literacy, 1800 Century Place, Atlanta, Georgia 30345-4304.</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/668-1-.03" rel="nofollow" name="668-1-.03" title="668-1-.03">Rule 668-1-.03 Terminated</a></h2>
+<h2><a rel="nofollow" href="/gac/668-1-.04" rel="nofollow" name="668-1-.04" title="668-1-.04">Rule 668-1-.04 Terminated</a></h2>
+<h2><a rel="nofollow" href="/gac/668-1-.05" rel="nofollow" name="668-1-.05" title="668-1-.05">Rule 668-1-.05 Terminated</a></h2>
+<h2><a rel="nofollow" href="/gac/668-1-.06" rel="nofollow" name="668-1-.06" title="668-1-.06">Rule 668-1-.06 Terminated</a></h2>
+<h2><a rel="nofollow" href="/gac/668-1-.07" rel="nofollow" name="668-1-.07" title="668-1-.07">Rule 668-1-.07 Terminated</a></h2>
+<h2><a rel="nofollow" href="/gac/668-1-.08" rel="nofollow" name="668-1-.08" title="668-1-.08">Rule 668-1-.08 Terminated</a></h2>
+<h2><a rel="nofollow" href="/gac/668-1-.09" rel="nofollow" name="668-1-.09" title="668-1-.09">Rule 668-1-.09 Terminated</a></h2>
+<h2><a rel="nofollow" href="/gac/668-1-.10" rel="nofollow" name="668-1-.10" title="668-1-.10">Rule 668-1-.10 Terminated</a></h2>
+</div>
+				<div id="toc" class="sidebar noprint">
+					<ul id="toc-children" class="children"><li><a rel="nofollow" href="/gac/668-1-.01" rel="nofollow" name="668-1-.01" title="668-1-.01">Rule 668-1-.01 Area School Program</a></li><li><a rel="nofollow" href="/gac/668-1-.02" rel="nofollow" name="668-1-.02" title="668-1-.02">Rule 668-1-.02 Adult Literacy Grants</a></li><li><a rel="nofollow" href="/gac/668-1-.03" rel="nofollow" name="668-1-.03" title="668-1-.03">Rule 668-1-.03 Terminated</a></li><li><a rel="nofollow" href="/gac/668-1-.04" rel="nofollow" name="668-1-.04" title="668-1-.04">Rule 668-1-.04 Terminated</a></li><li><a rel="nofollow" href="/gac/668-1-.05" rel="nofollow" name="668-1-.05" title="668-1-.05">Rule 668-1-.05 Terminated</a></li><li><a rel="nofollow" href="/gac/668-1-.06" rel="nofollow" name="668-1-.06" title="668-1-.06">Rule 668-1-.06 Terminated</a></li><li><a rel="nofollow" href="/gac/668-1-.07" rel="nofollow" name="668-1-.07" title="668-1-.07">Rule 668-1-.07 Terminated</a></li><li><a rel="nofollow" href="/gac/668-1-.08" rel="nofollow" name="668-1-.08" title="668-1-.08">Rule 668-1-.08 Terminated</a></li><li><a rel="nofollow" href="/gac/668-1-.09" rel="nofollow" name="668-1-.09" title="668-1-.09">Rule 668-1-.09 Terminated</a></li><li><a rel="nofollow" href="/gac/668-1-.10" rel="nofollow" name="668-1-.10" title="668-1-.10">Rule 668-1-.10 Terminated</a></li></ul>
+				</div>
+			</div>
+			<div id="footer" class="noprint">
+				<span class="footer">Copyright &copy; 2026 Fastcase, Inc - All rights reserved.</span> |
+				<a href="mailto:support@fastcase.com?subject=Rules and Regulations of the State of Georgia">Email Us</a> | 844-838-0769
+			</div>
+	</body>
+</html>
