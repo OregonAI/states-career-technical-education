@@ -8,6 +8,7 @@ import json
 import re
 from html.parser import HTMLParser
 
+from src import dol_portal
 from src.ingest_common import _EFFECTIVE_LABEL, _MONTHS, _squash, pdf_to_text
 from src.states import UNHANDLED
 
@@ -52,54 +53,10 @@ def idc_html_to_text(raw: bytes) -> str:
     return "\n".join(lines) + "\n"
 
 
-# ---- the DOL WIOA State Plan Portal: one Perkins V block of the combined plan ------------------------------------------------
-
-class _Blocks(HTMLParser):
-    """The portal's answer markup (`p`, `ul`, `ol`, `li`, `br`, inline `u`/`strong`/`em`/`a`) as lines: one line per
-    paragraph or list item; an `ol` item is numbered and a `ul` item bulleted, as the browser shows them."""
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.lines: list[str] = [""]
-        self.lists: list[list] = []
-        self.marker = ""
-
-    def _break(self):
-        if self.lines[-1] != "":
-            self.lines.append("")
-
-    def handle_starttag(self, tag, attrs):
-        if tag in ("ul", "ol"):
-            self._break()
-            self.lists.append([tag, 0])
-        elif tag == "li":
-            self._break()
-            kind = self.lists[-1] if self.lists else ["ul", 0]
-            kind[1] += 1
-            self.marker = f"{kind[1]}. " if kind[0] == "ol" else "\u2022 "
-            self.lines[-1] = self.marker
-        elif tag in ("p", "div", "br", "tr", "table"):
-            self._break()
-
-    def handle_endtag(self, tag):
-        if tag in ("ul", "ol") and self.lists:
-            self.lists.pop()
-        if tag == "li" and self.lines[-1].replace("\xa0", " ").strip() == self.marker.strip():      # an empty list item: its marker is ours, not the source's
-            self.lines[-1] = ""
-        if tag in ("p", "li", "div", "tr", "ul", "ol", "table"):
-            self._break()
-
-    def handle_data(self, data):
-        self.lines[-1] += data
-
-    def text_lines(self) -> list[str]:
-        return [l for l in (_clean_line(x) for x in self.lines) if l]
-
-
 # ---- the Assignment Credential Manual: knitted HTML whose tables are data widgets --------------------------------------------
 
-class _Manual(_Blocks):
-    """The manual's page as lines: headings and paragraphs as `_Blocks` reads them, and in place of each
+class _Manual(dol_portal.BlockLines):
+    """The manual's page as lines: headings and paragraphs as `dol_portal.BlockLines` reads them, and in place of each
     `datatables` widget <div> the table its JSON holds (a header row of the column names, then one row per record,
     cells joined by ' | ' as the toolkit's Word reader joins a table row). Scripts and styles are not text."""
 
@@ -182,32 +139,6 @@ def manual_html_to_text(raw: bytes) -> str:
     if unused:
         raise ValueError(f"table data with no widget in the page: {', '.join(sorted(unused))}")
     return "\n".join(parser.text_lines()) + "\n"
-
-
-_PORTAL_TITLE_TAIL = re.compile(r" - [0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12} \| WIOA State Plan Portal$")
-
-
-def portal_html_to_text(raw: bytes) -> str:
-    """One Perkins block of a combined plan on wioaplans.dol.gov: the page title (the plan year, the section and the
-    block, without the node's UUID and the site name), the plan-modification label, the block's heading, and the
-    state's answer (`plan-answer__value`). The federal prompt (`plan-description`), the plan navigation, the link to
-    the earlier year's narrative and the rest of the portal's page are not the state's text."""
-    page = _decode(raw)
-    t = re.search(r"<title>(.*?)</title>", page, flags=re.S)
-    title = _clean_line(t.group(1)) if t else ""
-    if not _PORTAL_TITLE_TAIL.search(title):
-        raise ValueError("not a plan-portal block: the page title does not end with a node id and the portal's name")
-    title = _PORTAL_TITLE_TAIL.sub("", title)
-    mod = re.search(r'<span class="plan-mod-year">(.*?)</span>', page, flags=re.S)
-    heading = re.search(r"<h3>(.*?)</h3>", page, flags=re.S)
-    at = page.find('class="plan-answer__value')
-    if at < 0 or not heading:
-        raise ValueError("no answer (plan-answer__value) or block heading in the plan-portal page")
-    end = page.find("</div>", at)
-    parser = _Blocks()
-    parser.feed(page[page.index(">", at) + 1:end])
-    head = [title] + ([_clean_line(mod.group(1))] if mod else []) + [_clean_line(re.sub(r"<[^>]+>", "", heading.group(1)))]
-    return "\n".join(head + parser.text_lines()) + "\n"
 
 
 _PORTAL_CITE = re.compile(r"(.+?), Perkins V State Plan, block ([a-d])\. (.+)")
@@ -431,7 +362,7 @@ def to_text(raw, fmt, doc_type, slice_, host):
     if fmt == "html" and doc_type == "procedure" and not slice_:
         return manual_html_to_text(raw)
     if fmt == "html" and doc_type == "perkins_plan" and not slice_:
-        return portal_html_to_text(raw)
+        return dol_portal.portal_blocks_to_text(raw)
     if fmt == "pdf" and slice_ and doc_type in ("rule", "policy"):
         return slice_text(pdf_to_text(raw), doc_type, slice_)
     return None

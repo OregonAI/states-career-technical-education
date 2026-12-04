@@ -1,0 +1,264 @@
+"""The HTML tree reader every state's page readers share: HTML to a forgiving tree (`parse`), a tree to lines
+(`render`), and the finders (`find`, `find_all`). One line per block (paragraph, heading, list item, table row); a
+list item opens with `- ` in a bullet list and `n. ` in a numbered one; a table row is one line, its cells joined by
+` | `. Moved here from the copies in alabama.py, arkansas.py, florida.py, georgia.py and minnesota.py (issue #87): a
+state module never imports another state, so the reader lives beside `ingest_common`. What differs between states is
+passed in: `skip` (nodes the state does not read), `trim` (a rewrite of each line) and `glue` (Minnesota's Revisor
+markup, whose number labels and headnotes are glued to the paragraph that follows)."""
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass
+from html.parser import HTMLParser
+
+VOID = {"br", "img", "hr", "meta", "link", "input", "col", "source", "wbr", "area", "base", "embed", "param", "track"}
+SKIP = {"script", "style", "head", "title", "noscript", "template", "svg", "scribe-shadow", "iframe", "select"}
+BLOCK = {"p", "div", "section", "header", "footer", "main", "article", "aside", "nav", "blockquote", "figure",
+         "figcaption", "h1", "h2", "h3", "h4", "h5", "h6", "dl", "dt", "dd", "pre", "address", "details", "summary"}
+TABLE_PARTS = {"thead", "tbody", "tfoot"}
+BREAKS = {"br", "ul", "ol", "li", "table", "tr", "td", "th", "caption"}
+
+
+class Node:
+    __slots__ = ("tag", "attrs", "children")
+
+    def __init__(self, tag, attrs):
+        self.tag, self.attrs, self.children = tag, dict(attrs), []
+
+    @property
+    def classes(self) -> set:
+        return set((self.attrs.get("class") or "").split())
+
+    def text(self, skip=lambda n: False) -> str:
+        out = []
+        for c in self.children:
+            if isinstance(c, str):
+                out.append(c)
+            elif c.tag not in SKIP and not skip(c):
+                gap = " " if c.tag in BLOCK | BREAKS else ""
+                out.append(gap + c.text(skip) + gap)
+        return " ".join("".join(out).split())
+
+
+class TreeBuilder(HTMLParser):
+    """A forgiving tree: a stray end tag is ignored, an end tag closes everything open inside it, and a new
+    <p>, <li>, <td>, <th> or <tr> closes the open one of its kind (HTML's implied end tags). A fragment (a cut
+    out of a page) parses too: what is still open at the end is closed there."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.root = Node("#root", {})
+        self.stack = [self.root]
+
+    def _close_open(self, tag, boundary):
+        for i in range(len(self.stack) - 1, 0, -1):
+            t = self.stack[i].tag
+            if t == tag:
+                del self.stack[i:]
+                return
+            if t in boundary:
+                return
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "li":
+            self._close_open("li", {"ul", "ol"})
+        elif tag in ("td", "th"):
+            self._close_open("td", {"table", "tr"})
+            self._close_open("th", {"table", "tr"})
+        elif tag == "tr":
+            self._close_open("tr", {"table"})
+        elif tag == "p" or tag in BLOCK | {"ul", "ol", "table"}:
+            if self.stack[-1].tag == "p":
+                self.stack.pop()
+        node = Node(tag, attrs)
+        self.stack[-1].children.append(node)
+        if tag not in VOID:
+            self.stack.append(node)
+
+    def handle_startendtag(self, tag, attrs):
+        node = Node(tag, attrs)
+        self.stack[-1].children.append(node)
+
+    def handle_endtag(self, tag):
+        for i in range(len(self.stack) - 1, 0, -1):
+            if self.stack[i].tag == tag:
+                del self.stack[i:]
+                return
+
+    def handle_data(self, data):
+        self.stack[-1].children.append(data)
+
+
+def parse(raw: bytes) -> Node:
+    m = re.search(rb"charset=[\"']?([\w-]+)", raw[:4096])
+    tb = TreeBuilder()
+    tb.feed(raw.decode(m.group(1).decode() if m else "utf-8", errors="replace"))
+    tb.close()
+    return tb.root
+
+
+def find(node, pred):
+    """The first node, in document order, for which `pred` is true."""
+    for c in node.children:
+        if isinstance(c, Node):
+            if pred(c):
+                return c
+            if (found := find(c, pred)) is not None:
+                return found
+    return None
+
+
+def find_all(node, pred):
+    out = []
+    for c in node.children:
+        if isinstance(c, Node):
+            if pred(c):
+                out.append(c)
+            out.extend(find_all(c, pred))
+    return out
+
+
+def list_start(value) -> int:
+    """The number of a numbered list's first item: its `start` attribute (the DOL portal writes each item as its own
+    `<ol start="n">`), or 1 when there is none or it is not a whole number."""
+    m = re.fullmatch(r"-?\d+", (value or "").strip())
+    return int(m.group()) if m else 1
+
+
+@dataclass(frozen=True)
+class Glue:
+    """Minnesota's Revisor markup: an element of class `labels` (`Subp. 2.`, `A.`, `(1)`), a `headnote`, or a heading
+    inside a `parents` element is glued to the paragraph that follows; a node of a class in `skip_classes` (the
+    permalink anchors) is not text."""
+    labels: frozenset = frozenset()
+    parents: frozenset = frozenset()
+    headnote: str = "headnote"
+    skip_classes: frozenset = frozenset({"permalink"})
+
+
+class Writer:
+    """Renders a tree to lines, one per block (paragraph, heading, list item, table row). `skip(node)` drops a
+    node and what is in it. A list item's marker is written at the start of its first line (`- ` in a bullet
+    list, `n. ` in a numbered one); a table row is one line, its cells joined by ` | `. `trim(line)` rewrites
+    each line of the main writer before its marker is added (a table cell is not trimmed). `glue` (a `Glue`)
+    is for pages that set a label and its text in separate elements."""
+
+    def __init__(self, skip=lambda n: False, trim=lambda line: line, glue: Glue | None = None):
+        self.skip, self.trim, self.glue_cfg, self.lines, self.cur = skip, trim, glue, [], []
+        self.glue, self.marker, self.depth = False, None, 0
+
+    def flush(self):
+        line = self.trim(" ".join("".join(self.cur).split()))
+        self.cur = []
+        if line:
+            if self.marker:
+                line = self.marker + line
+                self.marker = None
+            self.lines.append("  " * max(self.depth - 1, 0) + line)
+        self.glue = False
+
+    def _dropped(self, c) -> bool:
+        return (c.tag in SKIP or bool(self.glue_cfg and self.glue_cfg.skip_classes & c.classes) or self.skip(c))
+
+    def walk(self, node):
+        for c in node.children:
+            if isinstance(c, str):
+                self.cur.append(c)
+            elif self._dropped(c):
+                continue
+            else:
+                self.element(c, node)
+
+    def _is_label(self, n, parent) -> bool:
+        g = self.glue_cfg
+        return bool(g and n.tag in ("h2", "h3", "h4", "h5", "h6")
+                    and (n.classes & g.labels or g.headnote in n.classes
+                         or (parent is not None and parent.classes & g.parents)))
+
+    def element(self, n, parent=None):
+        tag = n.tag
+        if tag == "br":
+            self.flush()
+        elif tag == "img":
+            if (n.attrs.get("alt") or "").strip():
+                self.flush()
+                self.cur.append("[Image: " + n.attrs["alt"].strip() + "]")
+                self.flush()
+        elif tag == "table":
+            self.flush()
+            self.table(n)
+        elif tag in ("ul", "ol"):
+            self.flush()
+            self.depth += 1
+            counter = list_start(n.attrs.get("start")) - 1 if tag == "ol" else 0
+            for li in n.children:
+                if isinstance(li, Node) and li.tag == "li" and not self.skip(li):
+                    counter += 1
+                    self.flush()
+                    self.marker = f"{counter}. " if tag == "ol" else "- "
+                    self.walk(li)
+                    self.flush()
+                    self.marker = None
+                elif isinstance(li, Node) and li.tag not in SKIP and not self.skip(li):
+                    self.element(li, n)
+            self.depth -= 1
+            self.flush()
+        elif tag == "li":                              # a list item outside any list: a bullet
+            self.flush()
+            self.marker = "- "
+            self.walk(n)
+            self.flush()
+        elif self._is_label(n, parent):
+            if self.glue:
+                self.cur.append(" ")
+            else:
+                self.flush()
+            self.walk(n)
+            self.glue = True
+        elif tag == "p" and self.glue:
+            self.cur.append(" ")
+            self.glue = False
+            self.walk(n)
+            self.flush()
+        elif tag in BLOCK:
+            self.flush()
+            self.walk(n)
+            self.flush()
+        elif tag == "span" and self.glue_cfg and self.glue_cfg.headnote in n.classes:
+            self.cur.append(" ")
+            self.walk(n)
+        else:
+            self.walk(n)
+
+    def table(self, t):
+        for part in t.children:
+            if not isinstance(part, Node) or part.tag in SKIP or self.skip(part):
+                continue
+            if part.tag == "caption":
+                self.flush()
+                self.walk(part)
+                self.flush()
+            elif part.tag == "tr":
+                self.row(part)
+            elif part.tag in TABLE_PARTS:
+                for tr in part.children:
+                    if isinstance(tr, Node) and tr.tag == "tr" and not self.skip(tr):
+                        self.row(tr)
+
+    def row(self, tr):
+        cells = []
+        for cell in tr.children:
+            if isinstance(cell, Node) and cell.tag in ("td", "th") and not self.skip(cell):
+                w = Writer(self.skip, glue=self.glue_cfg)
+                w.walk(cell)
+                w.flush()
+                cells.append(" ".join(w.lines))
+        if any(cells):
+            self.lines.append(" | ".join(cells))
+
+
+def render(node, skip=lambda n: False, trim=lambda line: line, glue: Glue | None = None) -> list[str]:
+    w = Writer(skip, trim, glue)
+    w.walk(node)
+    w.flush()
+    return w.lines

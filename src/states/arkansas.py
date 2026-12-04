@@ -3,8 +3,7 @@ Secretary of State's official codification, read one section page at a time and 
 appendices a part links), and the identity checks for them. Hooks are described in src/states/__init__.py. PDFs are
 read by the shared reader (`ingest_common.pdf_to_text`).
 
-The portal reader began as a copy of Alabama's (`src/states/alabama.py`): a state module never imports another state, and
-the cleanup is not yet in `ingest_common` (shared code is not edited by a state's change; see the fix report).
+The portal reader and the HTML tree reader are the shared ones (`src/dol_portal.py`, `src/html_reader.py`, issue #87).
 """
 from __future__ import annotations
 
@@ -12,242 +11,20 @@ import base64
 import json
 import re
 import urllib.parse
-from html.parser import HTMLParser
 
+from src import dol_portal
+from src.html_reader import find, parse, render
 from src.ingest_common import _squash, pdf_to_text
 
 
-# ---- the reader: HTML to a tree, a tree to lines -----------------------------------------------
-
-_VOID = {"br", "img", "hr", "meta", "link", "input", "col", "source", "wbr", "area", "base", "embed", "param", "track"}
-_SKIP = {"script", "style", "head", "title", "noscript", "template", "svg", "scribe-shadow", "iframe", "select"}
-_BLOCK = {"p", "div", "section", "header", "footer", "main", "article", "aside", "nav", "blockquote", "figure",
-          "figcaption", "h1", "h2", "h3", "h4", "h5", "h6", "dl", "dt", "dd", "pre", "address", "details", "summary"}
-_TABLE_PARTS = {"thead", "tbody", "tfoot"}
-_BREAKS = {"br", "ul", "ol", "li", "table", "tr", "td", "th", "caption"}
-
-
-class _Node:
-    __slots__ = ("tag", "attrs", "children")
-
-    def __init__(self, tag, attrs):
-        self.tag, self.attrs, self.children = tag, dict(attrs), []
-
-    @property
-    def classes(self) -> set:
-        return set((self.attrs.get("class") or "").split())
-
-    def text(self, skip=lambda n: False) -> str:
-        out = []
-        for c in self.children:
-            if isinstance(c, str):
-                out.append(c)
-            elif c.tag not in _SKIP and not skip(c):
-                gap = " " if c.tag in _BLOCK | _BREAKS else ""
-                out.append(gap + c.text(skip) + gap)
-        return " ".join("".join(out).split())
-
-
-class _TreeBuilder(HTMLParser):
-    """A forgiving tree: a stray end tag is ignored, an end tag closes everything open inside it, and a new
-    <p>, <li>, <td>, <th> or <tr> closes the open one of its kind (HTML's implied end tags). A fragment (a cut
-    out of a page) parses too: what is still open at the end is closed there."""
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.root = _Node("#root", {})
-        self.stack = [self.root]
-
-    def _close_open(self, tag, boundary):
-        for i in range(len(self.stack) - 1, 0, -1):
-            t = self.stack[i].tag
-            if t == tag:
-                del self.stack[i:]
-                return
-            if t in boundary:
-                return
-
-    def handle_starttag(self, tag, attrs):
-        if tag == "li":
-            self._close_open("li", {"ul", "ol"})
-        elif tag in ("td", "th"):
-            self._close_open("td", {"table", "tr"})
-            self._close_open("th", {"table", "tr"})
-        elif tag == "tr":
-            self._close_open("tr", {"table"})
-        elif tag == "p" or tag in _BLOCK | {"ul", "ol", "table"}:
-            if self.stack[-1].tag == "p":
-                self.stack.pop()
-        node = _Node(tag, attrs)
-        self.stack[-1].children.append(node)
-        if tag not in _VOID:
-            self.stack.append(node)
-
-    def handle_startendtag(self, tag, attrs):
-        node = _Node(tag, attrs)
-        self.stack[-1].children.append(node)
-
-    def handle_endtag(self, tag):
-        for i in range(len(self.stack) - 1, 0, -1):
-            if self.stack[i].tag == tag:
-                del self.stack[i:]
-                return
-
-    def handle_data(self, data):
-        self.stack[-1].children.append(data)
-
-
-def _parse(raw: bytes) -> _Node:
-    m = re.search(rb"charset=[\"']?([\w-]+)", raw[:4096])
-    tb = _TreeBuilder()
-    tb.feed(raw.decode(m.group(1).decode() if m else "utf-8", errors="replace"))
-    tb.close()
-    return tb.root
-
-
-def _find(node, pred):
-    """The first node, in document order, for which `pred` is true."""
-    for c in node.children:
-        if isinstance(c, _Node):
-            if pred(c):
-                return c
-            if (found := _find(c, pred)) is not None:
-                return found
-    return None
-
-
-def _find_all(node, pred):
-    out = []
-    for c in node.children:
-        if isinstance(c, _Node):
-            if pred(c):
-                out.append(c)
-            out.extend(_find_all(c, pred))
-    return out
-
-
-class _Writer:
-    """Renders a tree to lines, one per block (paragraph, heading, list item, table row). `skip(node)` drops a
-    node and what is in it. A list item's marker is written at the start of its first line (`- ` in a bullet
-    list, `n. ` in a numbered one); a table row is one line, its cells joined by ` | `. `trim(line)` rewrites
-    each line of the main writer before its marker is added (a table cell is not trimmed)."""
-
-    def __init__(self, skip=lambda n: False, trim=lambda line: line):
-        self.skip, self.trim, self.lines, self.cur = skip, trim, [], []
-        self.marker, self.depth = None, 0
-
-    def flush(self):
-        line = self.trim(" ".join("".join(self.cur).split()))
-        self.cur = []
-        if line:
-            if self.marker:
-                line = self.marker + line
-                self.marker = None
-            self.lines.append("  " * max(self.depth - 1, 0) + line)
-
-    def walk(self, node):
-        for c in node.children:
-            if isinstance(c, str):
-                self.cur.append(c)
-            elif c.tag in _SKIP or self.skip(c):
-                continue
-            else:
-                self.element(c)
-
-    def element(self, n):
-        tag = n.tag
-        if tag == "br":
-            self.flush()
-        elif tag == "img":
-            if (n.attrs.get("alt") or "").strip():
-                self.flush()
-                self.cur.append("[Image: " + n.attrs["alt"].strip() + "]")
-                self.flush()
-        elif tag == "table":
-            self.flush()
-            self.table(n)
-        elif tag in ("ul", "ol"):
-            self.flush()
-            self.depth += 1
-            counter = 0
-            for li in n.children:
-                if isinstance(li, _Node) and li.tag == "li" and not self.skip(li):
-                    counter += 1
-                    self.flush()
-                    self.marker = f"{counter}. " if tag == "ol" else "- "
-                    self.walk(li)
-                    self.flush()
-                    self.marker = None
-                elif isinstance(li, _Node) and li.tag not in _SKIP and not self.skip(li):
-                    self.element(li)
-            self.depth -= 1
-            self.flush()
-        elif tag == "li":                              # a list item outside any list: a bullet
-            self.flush()
-            self.marker = "- "
-            self.walk(n)
-            self.flush()
-        elif tag in _BLOCK:
-            self.flush()
-            self.walk(n)
-            self.flush()
-        else:
-            self.walk(n)
-
-    def table(self, t):
-        for part in t.children:
-            if not isinstance(part, _Node) or part.tag in _SKIP or self.skip(part):
-                continue
-            if part.tag == "caption":
-                self.flush()
-                self.walk(part)
-                self.flush()
-            elif part.tag == "tr":
-                self.row(part)
-            elif part.tag in _TABLE_PARTS:
-                for tr in part.children:
-                    if isinstance(tr, _Node) and tr.tag == "tr" and not self.skip(tr):
-                        self.row(tr)
-
-    def row(self, tr):
-        cells = []
-        for cell in tr.children:
-            if isinstance(cell, _Node) and cell.tag in ("td", "th") and not self.skip(cell):
-                w = _Writer(self.skip)
-                w.walk(cell)
-                w.flush()
-                cells.append(" ".join(w.lines))
-        if any(cells):
-            self.lines.append(" | ".join(cells))
-
-
-def _render(node, skip=lambda n: False, trim=lambda line: line) -> list[str]:
-    w = _Writer(skip, trim)
-    w.walk(node)
-    w.flush()
-    return w.lines
-
-# ---- DOL WIOA State Plan Portal: one Perkins block -----------------------------------------------
+# ---- the Perkins block on the DOL WIOA State Plan Portal -----------------------------------------------
 
 def dol_to_text(raw: bytes) -> str:
-    """One node of a plan on the WIOA State Plan Portal: the plan and section names and the node's heading
-    the page prints above it, then the state's own narrative (`div.plan-answer__value`). The federal Plan Guide's
+    """One node of a plan on the WIOA State Plan Portal (the shared reader, `src.dol_portal`): the plan and section
+    names and the node's heading the page prints above it, then the state's own narrative. The federal Plan Guide's
     prompt (`div.plan-description`) is printed by the portal apart from the answer and is left out (docs/spec.md,
     Perkins plans 2); every word of the answer is kept, including any the state typed from the prompt."""
-    tree = _parse(raw)
-    answer = _find(tree, lambda n: "plan-answer__value" in n.classes)
-    if answer is None:
-        raise ValueError("the page has no plan answer (div.plan-answer__value): not a portal plan node, or its layout changed")
-    badge = lambda n: "plan-badge" in n.classes
-
-    head = [t.text(badge) for t in _find_all(tree, lambda n: n.tag == "h4" and "plan-title" in n.classes)]
-    title = _find(tree, lambda n: n.tag == "h1" and "page-title" in n.classes)
-    if title is not None:
-        head.append(title.text())
-    if (node_heading := _find(tree, lambda n: n.tag == "h3")) is not None:
-        head.append(node_heading.text())
-    return "\n".join(head + _render(answer)) + "\n"
-
+    return dol_portal.portal_to_text(raw)
 
 
 # ---- the Code of Arkansas Rules: a part is the site's pages, bundled --------------------------------------------
@@ -319,8 +96,8 @@ _RECORD_SPLIT = re.compile(rb"(?m)^<!-- car-record: (\S+) -->\n")
 def _notes_lines(tree) -> list[str]:
     """The lines of a page's Notes tab: a label and its value (`Authorities:` and the Code sections after it) are one
     line; the placeholder the site prints when there are no notes is not text."""
-    node = _find(tree, lambda n: n.attrs.get("id") == "rules-tabs-notes")
-    lines = [l for l in (_render(node) if node is not None else []) if l != "No notes are currently available."]
+    node = find(tree, lambda n: n.attrs.get("id") == "rules-tabs-notes")
+    lines = [l for l in (render(node) if node is not None else []) if l != "No notes are currently available."]
     out = []
     for line in lines:
         if out and re.fullmatch(r"Authorit(?:y|ies):", out[-1]):
@@ -338,8 +115,8 @@ def car_to_text(raw: bytes) -> str:
     records = [(parts[i].decode(), parts[i + 1].decode("utf-8")) for i in range(1, len(parts) - 1, 2)]
     if not records:
         raise ValueError("no Code of Arkansas Rules records in the snapshot: it is not a bundled part")
-    part_page = _parse(records[0][1].encode())
-    title = _find(part_page, lambda n: n.tag == "h1")
+    part_page = parse(records[0][1].encode())
+    title = find(part_page, lambda n: n.tag == "h1")
     if title is None or not title.text():
         raise ValueError("no Code of Arkansas Rules part title (h1) on the part page: the layout changed or it is not a rule page")
     lines = [title.text()] + _notes_lines(part_page)
@@ -360,11 +137,11 @@ def car_to_text(raw: bytes) -> str:
             heading = subpart
             if subpart in names:
                 lines.append(names[subpart])
-        page = _parse(body.encode())
-        content = _find(page, lambda n: n.attrs.get("id") == "docxContent")
+        page = parse(body.encode())
+        content = find(page, lambda n: n.attrs.get("id") == "docxContent")
         if content is None:
             raise ValueError(f"no rule text (div#docxContent) on {url}: the layout changed")
-        lines += _render(content) + _notes_lines(page)
+        lines += render(content) + _notes_lines(page)
     return "\n".join(lines) + "\n"
 
 

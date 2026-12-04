@@ -7,6 +7,7 @@ import html as html_mod
 import re
 from html.parser import HTMLParser
 
+from src import dol_portal
 from src.ingest_common import _squash
 
 
@@ -17,84 +18,6 @@ def _decode(raw: bytes) -> str:
 
 def _clean_line(s: str) -> str:
     return " ".join(html_mod.unescape(s).replace("\xa0", " ").replace("​", "").split())
-
-
-# ---- the DOL WIOA State Plan Portal: one Perkins V block of the combined plan ------------------------------------
-
-class _Blocks(HTMLParser):
-    """The portal's answer markup as lines: one line per paragraph or list item; an `ol` item is numbered and a
-    `ul` item bulleted, as the browser shows them."""
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.lines: list[str] = [""]
-        self.lists: list[list] = []
-        self.marker = ""
-        self.cells = 0
-
-    def _break(self):
-        if self.lines[-1] != "":
-            self.lines.append("")
-
-    def handle_starttag(self, tag, attrs):
-        if tag in ("ul", "ol"):
-            self._break()
-            start = (dict(attrs).get("start") or "").strip()
-            # an `ol start="n"` numbers its first item n (the portal writes each item as its own list)
-            self.lists.append([tag, int(start) - 1 if tag == "ol" and start.isdigit() else 0])
-        elif tag == "li":
-            self._break()
-            kind = self.lists[-1] if self.lists else ["ul", 0]
-            kind[1] += 1
-            self.marker = f"{kind[1]}. " if kind[0] == "ol" else "• "
-            self.lines[-1] = self.marker
-        elif tag in ("td", "th"):
-            if self.cells:
-                self.lines[-1] += " | "      # a table row is one line, its cells joined by a bar
-            self.cells += 1
-        elif tag in ("p", "div", "br", "tr", "table"):
-            self.cells = 0
-            self._break()
-
-    def handle_endtag(self, tag):
-        if tag in ("ul", "ol") and self.lists:
-            self.lists.pop()
-        if tag == "li" and self.lines[-1].replace("\xa0", " ").strip() == self.marker.strip():
-            self.lines[-1] = ""          # an empty list item: its marker is ours, not the source's
-        if tag in ("p", "li", "div", "tr", "ul", "ol", "table"):
-            self._break()
-
-    def handle_data(self, data):
-        self.lines[-1] += data
-
-    def text_lines(self) -> list[str]:
-        return [l for l in (_clean_line(x) for x in self.lines) if l]
-
-
-_PORTAL_TITLE_TAIL = re.compile(r" - [0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12} \| WIOA State Plan Portal$")
-
-
-def portal_html_to_text(raw: bytes) -> str:
-    """One Perkins V block of a combined plan on wioaplans.dol.gov: the page title (plan, section and block,
-    without the node's UUID and the site name), the plan-modification label, the block's heading, and the state's
-    answer (`plan-answer__value`). The federal prompt (`plan-description`), the plan navigation, the link to the
-    earlier year's narrative and the rest of the page are not the state's text."""
-    page = _decode(raw)
-    t = re.search(r"<title>(.*?)</title>", page, flags=re.S)
-    title = _clean_line(t.group(1)) if t else ""
-    if not _PORTAL_TITLE_TAIL.search(title):
-        raise ValueError("not a plan-portal block: the page title does not end with a node id and the portal's name")
-    title = _PORTAL_TITLE_TAIL.sub("", title)
-    mod = re.search(r'<span class="plan-mod-year">(.*?)</span>', page, flags=re.S)
-    heading = re.search(r"<h3>(.*?)</h3>", page, flags=re.S)
-    at = page.find('class="plan-answer__value')
-    if at < 0 or not heading:
-        raise ValueError("no answer (plan-answer__value) or block heading in the plan-portal page")
-    end = page.find("</div>", at)
-    parser = _Blocks()
-    parser.feed(page[page.index(">", at) + 1:end])
-    head = [title] + ([_clean_line(mod.group(1))] if mod else []) + [_clean_line(re.sub(r"<[^>]+>", "", heading.group(1)))]
-    return "\n".join(head + parser.text_lines()) + "\n"
 
 
 # ---- the Delaware Code: delcode.delaware.gov chapter and subchapter pages ----------------------------------------
@@ -248,7 +171,7 @@ def notes(src, fmt, text):
 
 def to_text(raw, fmt, doc_type, slice_, host):
     if fmt == "html" and doc_type == "perkins_plan" and host == "wioaplans.dol.gov":
-        return portal_html_to_text(raw)
+        return dol_portal.portal_blocks_to_text(raw)
     if fmt == "html" and doc_type == "statute" and host == "delcode.delaware.gov":
         text = code_html_to_text(raw)
         return slice_text(text, slice_) if slice_ else text
