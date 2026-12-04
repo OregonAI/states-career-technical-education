@@ -1,27 +1,27 @@
 # STATUS — State Career and Technical Education Policy
 
-Generated 2026-11-20. Non-authoritative; see DISCLAIMER.md.
+Generated 2026-12-04. Non-authoritative; see DISCLAIMER.md.
 
 ## Documents by type
 
 | doc_type | count |
 |---|---|
-| procedure | 174 |
-| statute | 112 |
-| rule | 99 |
-| policy | 62 |
-| perkins_plan | 53 |
+| procedure | 246 |
+| statute | 233 |
+| rule | 160 |
+| perkins_plan | 109 |
+| policy | 67 |
 | executive_order | 3 |
 
-**Total: 503**
+**Total: 818**
 
 ## Source manifest
 
-750 declared source(s) across 8 group(s) in `sources`.
+1162 declared source(s) across 13 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
-503 of 503 document(s) overdue for re-verification.
+818 of 818 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -68,12 +68,12 @@ Generated 2026-11-20. Non-authoritative; see DISCLAIMER.md.
 | in-ic-21-41-5-10 | statute | never |
 | in-ic-21-42-2-2 | statute | never |
 | in-ic-22-4-1-4-16 | statute | never |
-| mn-stat-120b-022 | statute | never |
-| mn-stat-120b-024 | statute | never |
-| mn-stat-122a-09 | statute | never |
-| mn-stat-122a-181 | statute | never |
-| mn-stat-122a-182 | statute | never |
-| mn-stat-122a-183 | statute | never |
-| mn-stat-123a-22 | statute | never |
-| … | *453 more* | |
+| ia-code-256-11-5h | statute | never |
+| ia-code-256-11b | statute | never |
+| ia-code-256-125-137 | statute | never |
+| ia-code-260c-14-1 | statute | never |
+| ia-code-260c-48-1a | statute | never |
+| ia-code-280-20 | statute | never |
+| ks-ksa-71-1507 | statute | never |
+| … | *768 more* | |
 
