@@ -14,7 +14,7 @@ issuing_body: Minnesota State Colleges and Universities (Minnesota State), the e
 source_url: https://wioaplans.dol.gov/node/544071
 source_format: html
 retrieved: '2026-11-19'
-source_sha256: 089289412508f3b6c92e9818200b140a2d83d9937ef21f5886ef4eef9a531983
+source_sha256: 26a7868c6369dd15fbd6479a791d884e2cdab10750b41bc6d1bfa79a9e469ac5
 effective_date: null
 source_version: ''
 status: current
@@ -359,6 +359,7 @@ The Minnesota State Board of Trustee Policy 1B1 addresses Equal Opportunity and 
 Minnesota State Board of Trustee Policy 1B1
 Part 1. Policy Statement.
 Subpart A. Equal opportunity for students and employees. Minnesota State Colleges and Universities has an enduring commitment to enhancing Minnesota’s quality of life by developing and fostering understanding and appreciation of a free and diverse society and providing equal opportunity for all its students and employees. To help effectuate these goals, Minnesota State Colleges and Universities is committed to a policy of equal opportunity and nondiscrimination in employment and education.
+Meeting the Needs of Special Populations
 MDE's Equity Statement follows: Educational equity is the condition of justice, fairness, and inclusion in our systems of education so that all students have access to the opportunities to learn and develop to their fullest potential. The pursuit of educational equity recognizes the historical conditions and barriers that have prevented opportunity and success in learning for students based on their race, income, and other social conditions. Eliminating those structural and institutional barriers to educational opportunities requires systemic change that allows for the distribution of resources, information, and other support depending on the student's situation to ensure an equitable outcome. For example, within the Minnesota Department of Education, there is an effort to improve the alignment of CTE work with ESSA initiatives. We support and collaborate with state specialists and educators in our special education division, homeless student liaison staff, as well as our English learner division, all of whom have a strong start toward reducing and eliminating performance gaps.
 Minnesota State has identified the following goal: "By 2030, Minnesota State will eliminate education equity gaps at every Minnesota State college and university." This goal is known as "Equity 2030."
 Minnesota’s Perkins V priorities align with Equity 2030’s focus areas:
