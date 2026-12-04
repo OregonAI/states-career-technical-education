@@ -1,0 +1,894 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>GA R&amp;R - GAC - Subject 160-5-1 REGIONAL EDUCATIONAL SERVICES</title>
+		<link href="/_files/main.css" media="all" rel="Stylesheet" type="text/css" />
+		<link href="/_files/print.css" media="print" rel="Stylesheet" type="text/css" />		
+		<script type="text/javascript" src="/_files/jquery-1.12.4.min.js"></script>
+		<script type="text/javascript">
+		//<![CDATA[
+
+			$(document).ready(function(){
+				$("#History-parent").click(function(){
+					$("#History-Childs").toggle();
+					if ($('#History-parent img').hasClass('expand'))
+					{
+						$('#History-parent img').addClass('collapse');
+						$('#History-parent img').removeClass('expand');
+						$('#History-parent img').attr('src', '/images/expcoll_right.png');
+					}
+					else
+					{
+						$('#History-parent img').removeClass('collapse');
+						$('#History-parent img').addClass('expand');
+						$('#History-parent img').attr('src', '/images/expcoll_down.png');
+					}
+				});
+				$("#History-Childs").hide();
+				
+				var tocnode=document.getElementById('toc-children');
+				if (tocnode != null)
+				{
+					if(tocnode.childNodes.length != 0)
+					{
+						document.getElementById("doc-content").style.width="72%";
+					}
+					else
+					{
+						document.getElementById('toc').style.display="none";
+					}
+				}
+			});
+
+			function fnchecks(){
+				try {
+					var ch=document.getElementById("section").value;
+					ch = ch.replace(/\s/g, "");
+					document.getElementById("section").value=ch;
+					var m1= ch.match(/^\d+\b/);
+					if(m1==null){
+						alert("Rule number must begin with numeric value:\nTo browse Department enter its number: Example- Type 40 for browsing department no. 40\nTo Browse Chapter 40-1 Type: 40-1\nTo Browse Subject Type: 40-1-1\nTo browse Rule 40-1-1-.01 section Type: 40-1-1-.01");
+						return false;
+					}
+					return true;
+				}
+				catch (err) {}
+			}
+			
+			function fncheckqts(){
+				try {
+					var ch=document.getElementById("query").value.trim();
+					document.getElementById("query").value = ch;
+					if (ch == "" || ch == "Search GA R&R....") {
+						alert("Please enter a search query");
+						return false;
+					}
+					return true;
+				}
+				catch (err) {}
+			}
+
+			(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+				(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+				m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+			})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+			ga('create', 'UA-63619955-1', 'auto');
+			ga('send', 'pageview');
+
+			function fnsetRDVal(id)
+			{
+				if (id=="y")
+				{
+					document.getElementById("y").value="yes"
+					document.getElementById("n").value=""
+				}
+				else
+				{
+					document.getElementById("n").value="no"
+					document.getElementById("y").value=""
+				}
+			}
+
+		//]]>			
+		</script>
+	</head>
+	<body>
+			<div id="header" class="noprint">
+				<div class="container">
+					<div class="content">
+						<div id="logo">
+							<a href="/" title="Home"><img alt="Rules and Regulations of the State of Georgia" src="/images/ga_rulesreg.gif" /></a>
+						</div>
+						<div id="links">
+							<a href="/" class="constant">Home</a> |
+							<a href="/gac/" class="constant">Browse</a> |
+							<a href="/help.aspx" class="constant">Help</a> |
+							<a href="https://sos.ga.gov/" target="_blank" class="constant">Go to Georgia SOS</a> |
+							<a href="/Download_pdf.aspx" class="constant">Download</a>
+						</div>
+					</div>
+				</div>
+				<div class="sidebar">
+					<div id="full-text-search">
+						<form class="searchform" action="/search.aspx" method="get" onsubmit="javascript:return fncheckqts();">
+							<span class="searchHierarchy" style="margin-right:10px;" >
+								Hierarchy Search:&nbsp;
+								<input onclick="fnsetRDVal(id);" id="y" checked="checked" type="radio" name="hierarchysearch" value="yes" />&nbsp;Y
+								<input onclick="fnsetRDVal(id);" id="n" type="radio" name="hierarchysearch" value="" />&nbsp;N
+							</span>
+							<input id="query" name="query" class="searchfield" value="Search GA R&R...." type="text"
+								onfocus="if (this.value == 'Search GA R&R....') {this.value = '';}"
+								onblur="if (this.value == '') {this.value = 'Search GA R&R....';}" />
+							<input type="hidden" name="searchvalue" value="Subject 160-5-1 REGIONAL EDUCATIONAL SERVICES" />
+							<input class="searchbutton" value="Go" type="submit" />
+						</form>
+					</div>
+					<div id="searchcitation">
+						<a href="/help.aspx#searching" target="_blank">Search tips</a>
+						<form class="searchform" action="/search.aspx" method="get" onsubmit="javascript:return fnchecks();">
+							<input id="section" name="section" class="searchfield" value="Go to Citation...." type="text"
+								onfocus="if (this.value == 'Go to Citation....') {this.value = '';}" 
+								onblur="if (this.value == '') {this.value = 'Go to Citation....';}" />
+							<input class="searchbutton" value="Go" type="submit" />
+						</form>
+					</div>
+				</div>
+				
+<div id="infobar">&nbsp;<a href="javascript:;" accesskey="r" Name="Route" title="Route" class="quickkey"><em class="mnemonic">R</em>oute</a>: <ul class="breadcrumb">
+<li><a href="/gac/" name="GAC" title="GAC">GA R&amp;R</a></li>
+<li>&raquo; <a href="/gac/160" title="160">Department 160</a></li>
+<li>&raquo; <a href="/gac/160-5" title="160-5">Chapter 160-5</a></li>
+<li>&raquo; Subject 160-5-1</li>
+</ul>
+</div>
+</div><div id="doc" class="container">
+<div id="doc-content" class="content">
+<h1><span class="header">Subject 160-5-1 REGIONAL EDUCATIONAL SERVICES</span></h1>
+<h2><a rel="nofollow" href="/gac/160-5-1-.14" rel="nofollow" name="160-5-1-.14" title="160-5-1-.14">Rule 160-5-1-.14 Transfer of Student Records</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>DEFINITIONS</B>.
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Critical Records</B> - the education records of a student, which shall be current and complete for a period of at least the most recent 12 months of such student's enrollment or the entirety of such student's enrollment if less than 12 months, to include:
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(a)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Academic transcript;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(a)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Attendance records;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(a)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Student discipline records;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(a)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Records of the student having ever been an adjudicated delinquent of the commission of a class A designated felony act or class B designated felony act (as defined in O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm2l3gJK7dCzVA%2bZkJc4COV%2bTMoWFx2KExTw3Sq1ZA4jBtsZwBJhfDtnNdDMXuyHJjg%3d%3d" target="_newtab">15-11-2</a>) and, if so, the date of such adjudication, the offense committed, the jurisdiction in which such adjudication was made, and the sentence imposed;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(a)5.">5.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> An Individualized Education Program (IEP) pursuant to the federal Individuals with Disabilities Education Act (IDEA) or a plan under Section 504 of the federal Rehabilitation Act of 1973, if any; and</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(a)6.">6.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Psychological evaluations, if any.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Department of Behavioral Health and Developmental Disabilities (DBHDD) -</B> an agency which provides specified services for children who have been admitted or placed according to an individualized treatment or service plan directed by DBHDD.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Department of Human Services (DHS) -</B> an agency which provides specified services and placement for children who have been remanded to the physical or legal custody of DHS either temporarily or permanently by a court or by voluntary agreement, or if the child has been admitted or placed according to an individualized treatment or service plan of DHS.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Department of Juvenile Justice (DJJ) -</B> the agency which provides supervision, detention and a wide range of treatment and educational services for youths referred to DJJ by the Juvenile Courts and provides assistance or delinquency prevention services for at-risk youths through collaborative efforts with other public, private, and community entities.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Education Records</B> - any record that is maintained by a local education agency, a public or private elementary or secondary school, the Department of Juvenile Justice school system, or a party acting on behalf of such entity and is directly related to a student, including records of such student's enrollment, attendance, class schedules, academic transcripts, grades, student discipline, student financial information, health records, special education records, and psychological evaluations. Education Records include the student's critical records.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(f)">(f)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Legal Custodian</B> - an entity or individual other than a parent with legal authority to act on behalf of a student, including the Department of Juvenile Justice, the Department of Human Services, and the Division of Family and Children Services.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(g)">(g)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Parent</B> - an individual other than a legal custodian who has legal authority to act on behalf of a student as a natural or adoptive parent or a legal guardian.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(h)">(h)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Receiving School</B> - an LEA or public or private school in which a transferring student, either on his or her own behalf or by and through his or her parent or legal custodian, has enrolled or seeks or intends to enroll.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Requestor</B> - a student, the parent or legal custodian of such student, or a receiving school or another person or entity legally authorized to receive the education records of such student.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(j)">(j)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Sending School</B> - an LEA or a public or private school which maintains education records of a particular student and is responsible for releasing such records to a requestor.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(k)">(k)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Student</B> - an individual who is enrolled in a public or private elementary or secondary school or home study program in Georgia, or who is subject to the compulsory attendance requirements of O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNmxN3u6nTkvjijL0H%2fFg6IE1%2fP5f49re9RHMKUbryE8gjUvbve1v%2fPTvq1v3crfhuGA%3d%3d" target="_newtab">20-2-690.1</a>.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(l)">(l)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Student Discipline Records</B> - records related to the discipline of a student, including, but not limited to, all records of any disciplinary order of short term suspension, long-term suspension, or expulsion made pursuant to O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm7cQLgI4FD29Eoem1NIPPGFRB4i%2blWE4Zem1ix0D8N%2fdHhS9PB06HDI5nYLSiks1rQ%3d%3d" target="_newtab">20-2-751.2</a>; notice of a report of criminal action or chronic disciplinary problem made pursuant to O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm37ZcnNiKVfr8LQQZasQVUZW8HV6WKUA28zxLxrWaQCAiBrUTwhugbToK35mNdL%2fSg%3d%3d" target="_newtab">20-2-756</a>; disciplinary and behavioral correction plan pursuant to O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm4zLOMF24G9DqW%2bFNRrTTuTQZKUB4ANxPtCoGeVUHixMdrkVMBGGuALdyAFnYeyJtw%3d%3d" target="_newtab">20-2-766</a>; or report of the commission of a prohibited act made pursuant to O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm8SPaSlgPAP9ZVYrdLtxV9RgP44nWKexxDXwl5fZpe%2boMLGNIcLZaFtja1LKkpwVBQ%3d%3d" target="_newtab">20-2-1184</a>.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(1)(m)">(m)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Transferring Student</B> - a student who, either on his or her own behalf or by and through his or her parent or legal custodian, has enrolled in or is seeking or intends to enroll in a receiving school.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(2)">(2)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>REQUIREMENTS</B>. 
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(2)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each public school in which a student is enrolled or provisionally enrolled shall compile such student's complete education records and make such records available for immediate release to any person or entity authorized by law to receive such records: 
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(2)(a)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> For each student who meets the requirements of O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm3jfsizCTNt%2fg1SKvCKpS7JTblINR%2fPJq%2b5Rv1e3AULL6aCYQBNjpVvqrwP27m2tLg%3d%3d#20-2-785(a)" target="_newtab">20-2-785(a)</a>; and</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(2)(a)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each time the school receives sufficient notice that such student is withdrawing from the school or intends to enroll in a home study program or another school.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(2)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each Georgia sending school shall immediately release a student's complete education record to any parent, legal custodian, receiving school, or another person or entity legally authorized to receive such records upon request by such requestor and under no circumstances later than 5:00 pm on the third business day following the date of such request.
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(2)(b)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Georgia public schools shall not withhold any student's education record because of nonpayment of fees.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(2)(b)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> In the event that any portion of such student's education record is not maintained in an electronic format, the sending school shall transfer all of the student's education records available in electronic format in compliance with O.C.G.A. § 670(f)(1) and shall, no later than 5:00 p.m. on the third business day following the date of such request, notify the requestor when copies of the remainder of such student's education records will be ready for retrieval.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(2)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each time a transferring student's education records, including, but not limited, to critical records, are transferred to a receiving school, such student's parent or legal custodian shall be notified in writing by the receiving school of the transfer of such records and shall, upon written request made within five business days of the date of such notice, be entitled to receive a copy of such records from the receiving school.
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(2)(c)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Within five school business days of the receipt of a copy of such records, such student's parent or legal custodian may make a written request for and shall be entitled to a meeting with the principal of the sending school or of the receiving school or his or her designee for the purpose of correcting the content of such records as provided in O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNmwFYySwfSGGTf4hu5V0AoqC0hNSaXGW86%2bmkJTDzKf%2bfzFfl444YT%2fExA1cLIhUzww%3d%3d" target="_newtab">20-2-667</a>.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(2)(c)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The parties may mutually agree for such meeting to occur at a date and time outside of such five-day period.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(2)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> In the event that a contention outlined below occurs, the requestor shall promptly provide a written notice of dispute to the RESA student affairs officer of the RESA in which the sending school is located.
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(2)(d)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> A sending school contends that releasing, in whole or in part, a student's education records as required by O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm5l4LhWZNc0aA6BG2eGQB1jYTSjxU26y6j1DDPpf%2flO67wMklM2HF80UFzeYnUHkiQ%3d%3d" target="_newtab">20-2-670</a> would be unlawful or unduly burdensome.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(2)(d)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> A requestor contends that a student's education records, in whole or in part, have been unlawfully or unduly withheld from release by a sending school.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(2)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The education record of any transferring student in the custody of DJJ or DHS through its Division of Family and Children Services shall be provided in accordance with the provisions in Section (d)(1) of State Board of Education Rule <I>Student Enrollment and Withdrawal</I>.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.14(2)(f)">(f)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each school system or school from which the records are requested shall maintain copies of all student records for the minimum period of time required by the <I>Common Records Retention Schedules for School Systems</I> or the local board of education records retention plan.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/160-5-1-.15" rel="nofollow" name="160-5-1-.15" title="160-5-1-.15">Rule 160-5-1-.15 Awarding Units of Credit and Acceptance of Transfer Credit and/ or Grades</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>DEFINITIONS.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Accredited School</B> - an
+				elementary, middle, or secondary school accredited by or holding provisional
+				status from one of the accrediting agencies identified in O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNmxMNOOYPGDTOaD2VRABOcE64I8mo6rqjtHktYZvYWysJnCl8Pn7Xr%2fe3n%2fJ%2fiGp6DA%3d%3d#20-3-519(6)(A)" target="_newtab">20-3-519(6)(A)</a>
+				or O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNmxMNOOYPGDTOaD2VRABOcE64I8mo6rqjtHktYZvYWysJnCl8Pn7Xr%2fe3n%2fJ%2fiGp6DA%3d%3d#20-3-519(6)(B)" target="_newtab">20-3-519(6)(B)</a>.
+				The term does not include entities that are accredited as home study programs
+				or non-traditional educational centers.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(1)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>End-of-Course (EOC)
+				Assessment</B> - Assessments administered at the completion of core high
+				school courses specified by the State Board of Education, in accordance with
+				O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm4azLMWJxfMtXxyjMXzYuy%2bNp%2fzniJ03FcrVnKcc4wlO42X201X7utvBhFG8jelLYw%3d%3d#20-2-281(f)" target="_newtab">20-2-281(f)</a>, to
+				measure student achievement in the four content areas of English/Language Arts,
+				Mathematics, Science, and Social Studies.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(1)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Home Study Program</B> - an
+				educational choice option conducted in Georgia in accordance with O.C.G.A.
+				§ <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNmwiZ5HlawpxQNoGmn2%2fcpsW4CBC8NioFTZabVyqcdafr45Kx%2fEmZl3%2bamHPopiGorw%3d%3d#20-2-690(c)" target="_newtab">20-2-690(c)</a> or
+				conducted in another state in accordance with the laws applicable to that
+				state.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(1)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Non-traditional
+				Educational Center</B> - educational institutions that support home study
+				programs or other independent learning initiatives. This term does not include
+				alternative/non-traditional education programs operated by local boards of
+				education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(1)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Private
+				School</B> - an educational choice option conducted in Georgia in accordance
+				with O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNmwiZ5HlawpxQNoGmn2%2fcpsW4CBC8NioFTZabVyqcdafr45Kx%2fEmZl3%2bamHPopiGorw%3d%3d#20-2-690(b)" target="_newtab">20-2-690(b)</a> or
+				conducted in another state in accordance with the laws applicable to that
+				state.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(1)(f)">(f)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Subject Area
+				Competency</B> - a unit of high school credit awarded to students based on
+				subject area competency as demonstrated by a pre-defined score on state-adopted
+				or approved assessment instruments, instead of or in combination with the
+				completion of courses through traditional classroom instructional minutes as
+				described in section (2)(f) of this rule.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(1)(g)">(g)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Unit of Credit</B> - evidence of
+				course completion as demonstrated by a final course grade of 70 or higher on a
+				numerical scale; or competency-based course credit as demonstrated by a
+				pre-defined score on state-adopted or approved assessment
+				instruments.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(1)(h)">(h)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Validation</B> - the process of verifying credits earned at another
+				educational institution.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)">(2)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>REQUIREMENTS.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Applicability.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(a)(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local boards of education shall apply the
+				requirements of this rule to all students regardless of the date in which they
+				first entered ninth grade.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Awarding Units of Credit for
+				Courses Taken in Georgia Public Schools</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(b)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local boards of education shall award
+				units of credit only for courses that include concepts and skills based on the
+				state-adopted curriculum for grades 9-12 approved by the State Board of
+				Education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(b)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local boards of
+				education may award units of credit for courses offered in the middle grades
+				that are based on the state-adopted curriculum for grades 9-12 approved by the
+				State Board of Education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(b)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local
+				boards of education shall not award units of credit for courses in which
+				instruction is based on the state-adopted curriculum for grades K-8.
+				</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Awarding Units
+				of Credit for Dual Enrollment Courses.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(c)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local boards of education shall award
+				units of credit to students for high school courses taken through postsecondary
+				institutions as described in the State Board of Education Rule
+				 DUAL ENROLLMENT - MOVE
+				ON WHEN READY.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Awarding Units of Credit for Career, Technical and Agricultural Education
+				(CTAE) courses with Embedded Academic Core Standards.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(d)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local boards of education shall award
+				course credit for the CTAE course and course credit for the associated academic
+				core course to students who successfully complete a course or course sequence
+				in the CTAE program of study that includes embedded standards from an academic
+				core subject area as adopted by the State Board of Education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(d)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> A student shall not earn more than three
+				units of credit for academic core courses by completing CTAE courses that
+				include embedded standards from an academic core subject area.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(d)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Units of credit earned through CTAE
+				courses that contain embedded standards from an academic core subject area
+				shall be awarded as outlined in the Georgia Department of Education's
+				<I>Guidance for Awarding Units of Credit.</I></td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(d)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local boards of education shall administer
+				the appropriate End of Course (EOC) assessment to a student taking a CTAE
+				course with embedded academic core courses of an area for which an EOC
+				assessment has been adopted unless the student has already passed such EOC
+				assessment.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Awarding Units of Credit for Mathematics Courses for Students Receiving
+				Special Education Services Under the Individuals with Disabilities Education
+				Act (IDEA).</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(e)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> In addition to other
+				provisions of this rule, local boards of education shall award units of credit
+				for mathematics courses that will satisfy the mathematics course requirements
+				in State Board of Education Rule
+				 to a student receiving
+				special education services under IDEA if the student meets all of the
+				following: 
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(e)1.(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Prior to the student entering
+				the ninth grade, the student's Individualized Education Program (IEP) Team
+				identified that the student had a disability that affected mathematics
+				achievement. </td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(e)1.(ii)">(ii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The student
+				successfully earns two units of credit, in accordance with this rule. The first
+				unit of credit will be earned from one of the following: Mathematics I, GPS
+				Algebra, CCGPS Coordinate Algebra, GSE Coordinate Algebra, or GSE Algebra I.
+				The second unit of credit will be earned from one of the following: Mathematics
+				II, GPS Geometry, CCGPS Analytic Geometry, GSE Analytic Geometry, or GSE
+				Geometry.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(e)1.(iii)">(iii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The student
+				successfully earns course credit, in accordance with this rule for at least two
+				other state-approved mathematics courses, which may include, but are not
+				limited to, Mathematics Support courses.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(e)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local boards of education shall inform
+				parents and students that students who do not complete Mathematics III, GPS
+				Advanced Algebra, CCGPS Advanced Algebra, GSE Advanced Algebra, or GSE Algebra
+				II may not meet the mathematics admission requirements for entry into a
+				University System of Georgia institution or other post-secondary institution
+				without additional coursework.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(e)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				The IEP Team for students who receive Mathematics course credit in accordance
+				with paragraph (2)(e) of this rule shall document that: 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(e)3.(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The student's disability has precluded
+				the student from achieving grade-level proficiency, as demonstrated by the
+				student's pattern of performance on the state-mandated test in the area of
+				Mathematics;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(e)3.(ii)">(ii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The student's
+				progress to date in response to appropriate instruction, including special
+				education and related services designed to address the student's individual
+				needs, is such that, even if significant growth occurs, the IEP team is
+				reasonably certain that the student will not successfully master the standards
+				in Mathematics III, GPS Advanced Algebra, CCGPS Advanced Algebra, GSE Advanced
+				Algebra, or GSE Algebra II. Additionally, the determination of the student's
+				progress has been based on multiple measurements that are valid for the content
+				area of mathematics and that have been collected over a period of time;
+				and</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(e)3.(iii)">(iii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The student has access to
+				instruction in the state-adopted curriculum. The student's IEP includes goals
+				that are related to mathematics, support access to the content standards, and
+				are designed to promote the student's progress in the content area
+				state-adopted curriculum.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(f)">(f)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Subject Area Competency to Receive
+				Course Credit.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(f)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local boards of
+				education shall award a unit of credit to a student when: 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(f)1.(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The student successfully completes
+				courses of study based on the state-adopted curriculum. As provided in State
+				Board of Education Rule
+				 Statewide Passing Score,
+				the student must receive at least a course grade of 70 to be eligible to
+				receive credit for a course; or</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(f)1.(ii)">(ii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The student successfully demonstrates
+				subject area competency through a pre-defined score on state-adopted or
+				approved assessment instruments as outlined in the Georgia Department of
+				Education's <I>Guidance for Awarding Units of Credit.</I> Students
+				may earn no more than three units of credit by demonstrating subject area
+				competency under this paragraph.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(g)">(g)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Accepting Transfer Credit and
+				Grades.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(g)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local boards of education
+				shall accept student course credit earned in an accredited school. The school
+				shall have been accredited or holding provisional status at the time the credit
+				was earned.
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(g)1.(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local boards of education
+				shall not substitute courses and exempt students from the required secondary
+				minimum core curriculum unless the student transferred from an accredited
+				secondary school or the courses presented for credit
+				<U>shall</U> meet criteria identified in paragraph (2)(b) of
+				this rule and any applicable local policy.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(g)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each local board of education shall adopt
+				a policy for validating credit for courses taken at a nonaccredited schools,
+				home study programs, and non-traditional educational centers. The policy shall
+				include the following: 
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(g)2.(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Definitions
+				consistent with this rule;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(g)2.(ii)">(ii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Procedures for determining whether transfer courses meet the state-adopted
+				curriculum;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(g)2.(iii)">(iii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Procedures for
+				placing transfer students in elementary and middle grades at the appropriate
+				level and for granting units of credit for high school students;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(g)2.(iv)">(iv)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Procedures for administering EOC
+				assessment in accordance with the Georgia Department of Education's assessment
+				guidelines and paragraph (2)(h) of this rule; and</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(g)2.(iv)">(iv)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> At least one of the following: 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(g)2.(iv)(I)">(I)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> A probationary placement based on the
+				student's records in prior school(s), home study programs or non-traditional
+				educational centers and satisfactory performance of the student in a school
+				under the authority of the local board of education for one or more grading
+				periods; or</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(g)2.(iv)(II)">(II)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Student
+				performance on assessments administered by the local board of education. These
+				assessments may be standardized or locally developed and should focus on group
+				placement, subject area and grade level.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(h)">(h)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>End
+				of Course (EOC) Assessment Administration to Transfer Students.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(h)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local boards of education shall administer
+				the EOC assessment to students enrolled in a Georgia public school while also
+				enrolled in a private school, home study program, or non-traditional
+				educational center for which they receive graduation credit for one of the
+				required EOC assessment courses. These students must take the EOC assessment
+				regardless of the private school, home study program, or non-traditional
+				educational center's accreditation status.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(h)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local boards of education shall not
+				require students who enroll from accredited schools to take and pass the EOC
+				assessment to receive credit for an EOC assessment course unless the student
+				was concurrently enrolled in a Georgia public school while taking the course at
+				an accredited private school.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(h)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Local boards of education shall require students who enroll from non-accredited
+				private schools, home study programs, or other non-traditional educational
+				centers to take and pass the EOC assessment with a minimum of 70 grade
+				conversion score to receive credit for the course. A student enrolling from a
+				non-accredited school will receive one test administration opportunity to
+				demonstrate proficiency in order to earn credit for a course that requires the
+				EOC assessment. If the student does not pass the EOC assessment on that
+				administration, the local board of education shall not grant credit for that
+				course. If the course is required to be eligible to receive a high school
+				diploma, the student shall enroll in the course and take the EOC assessment at
+				the completion of the course.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Military Dependents.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-5-1-.15(2)(i)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Notwithstanding any other portion of this
+				rule, local boards of education shall utilize O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm4cbmYFo8Jcol1KBHcCpc2%2bobwq3ruq0zYaaX%2bVrrrJ8XIPQcQthK0uLqKb1yKSGDQ%3d%3d" target="_newtab">20-17-2</a> to award course credit for
+				students who are dependents of military personnel as defined by that code
+				section.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/160-5-1-.16" rel="nofollow" name="160-5-1-.16" title="160-5-1-.16">Rule 160-5-1-.16 Reserved</a></h2>
+</div>
+				<div id="toc" class="sidebar noprint">
+					<ul id="toc-children" class="children"><li><a rel="nofollow" href="/gac/160-5-1-.01" rel="nofollow" name="160-5-1-.01" title="160-5-1-.01">Rule 160-5-1-.01 Repealed</a></li><li><a rel="nofollow" href="/gac/160-5-1-.02" rel="nofollow" name="160-5-1-.02" title="160-5-1-.02">Rule 160-5-1-.02 School Day and School Year for Students and Employees</a></li><li><a rel="nofollow" href="/gac/160-5-1-.03" rel="nofollow" name="160-5-1-.03" title="160-5-1-.03">Rule 160-5-1-.03 Identification and Reporting of Schools</a></li><li><a rel="nofollow" href="/gac/160-5-1-.04" rel="nofollow" name="160-5-1-.04" title="160-5-1-.04">Rule 160-5-1-.04 Repealed</a></li><li><a rel="nofollow" href="/gac/160-5-1-.05" rel="nofollow" name="160-5-1-.05" title="160-5-1-.05">Rule 160-5-1-.05 Substitute Teachers</a></li><li><a rel="nofollow" href="/gac/160-5-1-.06" rel="nofollow" name="160-5-1-.06" title="160-5-1-.06">Rule 160-5-1-.06 Repealed</a></li><li><a rel="nofollow" href="/gac/160-5-1-.07" rel="nofollow" name="160-5-1-.07" title="160-5-1-.07">Rule 160-5-1-.07 Student and Staff Data Collections</a></li><li><a rel="nofollow" href="/gac/160-5-1-.08" rel="nofollow" name="160-5-1-.08" title="160-5-1-.08">Rule 160-5-1-.08 Class Size</a></li><li><a rel="nofollow" href="/gac/160-5-1-.09" rel="nofollow" name="160-5-1-.09" title="160-5-1-.09">Rule 160-5-1-.09 Repealed</a></li><li><a rel="nofollow" href="/gac/160-5-1-.10" rel="nofollow" name="160-5-1-.10" title="160-5-1-.10">Rule 160-5-1-.10 Student Attendance</a></li><li><a rel="nofollow" href="/gac/160-5-1-.11" rel="nofollow" name="160-5-1-.11" title="160-5-1-.11">Rule 160-5-1-.11 Repealed</a></li><li><a rel="nofollow" href="/gac/160-5-1-.12" rel="nofollow" name="160-5-1-.12" title="160-5-1-.12">Rule 160-5-1-.12 Student Fees and Charges/Required Student Equipment and Materials</a></li><li><a rel="nofollow" href="/gac/160-5-1-.13" rel="nofollow" name="160-5-1-.13" title="160-5-1-.13">Rule 160-5-1-.13 Regional Educational Service Agencies</a></li><li><a rel="nofollow" href="/gac/160-5-1-.14" rel="nofollow" name="160-5-1-.14" title="160-5-1-.14">Rule 160-5-1-.14 Transfer of Student Records</a></li><li><a rel="nofollow" href="/gac/160-5-1-.15" rel="nofollow" name="160-5-1-.15" title="160-5-1-.15">Rule 160-5-1-.15 Awarding Units of Credit and Acceptance of Transfer Credit and/ or Grades</a></li><li><a rel="nofollow" href="/gac/160-5-1-.16" rel="nofollow" name="160-5-1-.16" title="160-5-1-.16">Rule 160-5-1-.16 Reserved</a></li><li><a rel="nofollow" href="/gac/160-5-1-.17" rel="nofollow" name="160-5-1-.17" title="160-5-1-.17">Rule 160-5-1-.17 Reserved</a></li><li><a rel="nofollow" href="/gac/160-5-1-.18" rel="nofollow" name="160-5-1-.18" title="160-5-1-.18">Rule 160-5-1-.18 Competitive Interscholastic Activities In Grades 6-12</a></li><li><a rel="nofollow" href="/gac/160-5-1-.19" rel="nofollow" name="160-5-1-.19" title="160-5-1-.19">Rule 160-5-1-.19 Repealed</a></li><li><a rel="nofollow" href="/gac/160-5-1-.20" rel="nofollow" name="160-5-1-.20" title="160-5-1-.20">Rule 160-5-1-.20 Gender Equity In Sports</a></li><li><a rel="nofollow" href="/gac/160-5-1-.21" rel="nofollow" name="160-5-1-.21" title="160-5-1-.21">Rule 160-5-1-.21 Reserved</a></li><li><a rel="nofollow" href="/gac/160-5-1-.22" rel="nofollow" name="160-5-1-.22" title="160-5-1-.22">Rule 160-5-1-.22 Personnel Required</a></li><li><a rel="nofollow" href="/gac/160-5-1-.23" rel="nofollow" name="160-5-1-.23" title="160-5-1-.23">Rule 160-5-1-.23 Repealed</a></li><li><a rel="nofollow" href="/gac/160-5-1-.24" rel="nofollow" name="160-5-1-.24" title="160-5-1-.24">Rule 160-5-1-.24 Procedure for Requesting Student Social Security Numbers</a></li><li><a rel="nofollow" href="/gac/160-5-1-.25" rel="nofollow" name="160-5-1-.25" title="160-5-1-.25">Rule 160-5-1-.25 Reserved</a></li><li><a rel="nofollow" href="/gac/160-5-1-.26" rel="nofollow" name="160-5-1-.26" title="160-5-1-.26">Rule 160-5-1-.26 Repealed</a></li><li><a rel="nofollow" href="/gac/160-5-1-.27" rel="nofollow" name="160-5-1-.27" title="160-5-1-.27">Rule 160-5-1-.27 Repealed</a></li><li><a rel="nofollow" href="/gac/160-5-1-.28" rel="nofollow" name="160-5-1-.28" title="160-5-1-.28">Rule 160-5-1-.28 Student Enrollment and Withdrawal</a></li><li><a rel="nofollow" href="/gac/160-5-1-.29" rel="nofollow" name="160-5-1-.29" title="160-5-1-.29">Rule 160-5-1-.29 Minimum Direct Classroom Expenditures</a></li><li><a rel="nofollow" href="/gac/160-5-1-.30" rel="nofollow" name="160-5-1-.30" title="160-5-1-.30">Rule 160-5-1-.30 Reserved</a></li><li><a rel="nofollow" href="/gac/160-5-1-.31" rel="nofollow" name="160-5-1-.31" title="160-5-1-.31">Rule 160-5-1-.31 Reserved</a></li><li><a rel="nofollow" href="/gac/160-5-1-.32" rel="nofollow" name="160-5-1-.32" title="160-5-1-.32">Rule 160-5-1-.32 Reserved</a></li><li><a rel="nofollow" href="/gac/160-5-1-.33" rel="nofollow" name="160-5-1-.33" title="160-5-1-.33">Rule 160-5-1-.33 Strategic Waivers and Title 20/No Waivers School Systems</a></li><li><a rel="nofollow" href="/gac/160-5-1-.34" rel="nofollow" name="160-5-1-.34" title="160-5-1-.34">Rule 160-5-1-.34 Georgia Special Needs Scholarship Program</a></li><li><a rel="nofollow" href="/gac/160-5-1-.35" rel="nofollow" name="160-5-1-.35" title="160-5-1-.35">Rule 160-5-1-.35 Seclusion and Restraint for All Students</a></li><li><a rel="nofollow" href="/gac/160-5-1-.36" rel="nofollow" name="160-5-1-.36" title="160-5-1-.36">Rule 160-5-1-.36 Local School Board Governance</a></li><li><a rel="nofollow" href="/gac/160-5-1-.37" rel="nofollow" name="160-5-1-.37" title="160-5-1-.37">Rule 160-5-1-.37 Teacher and Leader Evaluations</a></li></ul>
+				</div>
+			</div>
+			<div id="footer" class="noprint">
+				<span class="footer">Copyright &copy; 2026 Fastcase, Inc - All rights reserved.</span> |
+				<a href="mailto:support@fastcase.com?subject=Rules and Regulations of the State of Georgia">Email Us</a> | 844-838-0769
+			</div>
+	</body>
+</html>

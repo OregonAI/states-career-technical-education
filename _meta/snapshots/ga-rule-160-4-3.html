@@ -1,0 +1,1707 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<title>GA R&amp;R - GAC - Subject 160-4-3 SECONDARY VOCATIONAL EDUCATION</title>
+		<link href="/_files/main.css" media="all" rel="Stylesheet" type="text/css" />
+		<link href="/_files/print.css" media="print" rel="Stylesheet" type="text/css" />		
+		<script type="text/javascript" src="/_files/jquery-1.12.4.min.js"></script>
+		<script type="text/javascript">
+		//<![CDATA[
+
+			$(document).ready(function(){
+				$("#History-parent").click(function(){
+					$("#History-Childs").toggle();
+					if ($('#History-parent img').hasClass('expand'))
+					{
+						$('#History-parent img').addClass('collapse');
+						$('#History-parent img').removeClass('expand');
+						$('#History-parent img').attr('src', '/images/expcoll_right.png');
+					}
+					else
+					{
+						$('#History-parent img').removeClass('collapse');
+						$('#History-parent img').addClass('expand');
+						$('#History-parent img').attr('src', '/images/expcoll_down.png');
+					}
+				});
+				$("#History-Childs").hide();
+				
+				var tocnode=document.getElementById('toc-children');
+				if (tocnode != null)
+				{
+					if(tocnode.childNodes.length != 0)
+					{
+						document.getElementById("doc-content").style.width="72%";
+					}
+					else
+					{
+						document.getElementById('toc').style.display="none";
+					}
+				}
+			});
+
+			function fnchecks(){
+				try {
+					var ch=document.getElementById("section").value;
+					ch = ch.replace(/\s/g, "");
+					document.getElementById("section").value=ch;
+					var m1= ch.match(/^\d+\b/);
+					if(m1==null){
+						alert("Rule number must begin with numeric value:\nTo browse Department enter its number: Example- Type 40 for browsing department no. 40\nTo Browse Chapter 40-1 Type: 40-1\nTo Browse Subject Type: 40-1-1\nTo browse Rule 40-1-1-.01 section Type: 40-1-1-.01");
+						return false;
+					}
+					return true;
+				}
+				catch (err) {}
+			}
+			
+			function fncheckqts(){
+				try {
+					var ch=document.getElementById("query").value.trim();
+					document.getElementById("query").value = ch;
+					if (ch == "" || ch == "Search GA R&R....") {
+						alert("Please enter a search query");
+						return false;
+					}
+					return true;
+				}
+				catch (err) {}
+			}
+
+			(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+				(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+				m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+			})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+			ga('create', 'UA-63619955-1', 'auto');
+			ga('send', 'pageview');
+
+			function fnsetRDVal(id)
+			{
+				if (id=="y")
+				{
+					document.getElementById("y").value="yes"
+					document.getElementById("n").value=""
+				}
+				else
+				{
+					document.getElementById("n").value="no"
+					document.getElementById("y").value=""
+				}
+			}
+
+		//]]>			
+		</script>
+	</head>
+	<body>
+			<div id="header" class="noprint">
+				<div class="container">
+					<div class="content">
+						<div id="logo">
+							<a href="/" title="Home"><img alt="Rules and Regulations of the State of Georgia" src="/images/ga_rulesreg.gif" /></a>
+						</div>
+						<div id="links">
+							<a href="/" class="constant">Home</a> |
+							<a href="/gac/" class="constant">Browse</a> |
+							<a href="/help.aspx" class="constant">Help</a> |
+							<a href="https://sos.ga.gov/" target="_blank" class="constant">Go to Georgia SOS</a> |
+							<a href="/Download_pdf.aspx" class="constant">Download</a>
+						</div>
+					</div>
+				</div>
+				<div class="sidebar">
+					<div id="full-text-search">
+						<form class="searchform" action="/search.aspx" method="get" onsubmit="javascript:return fncheckqts();">
+							<span class="searchHierarchy" style="margin-right:10px;" >
+								Hierarchy Search:&nbsp;
+								<input onclick="fnsetRDVal(id);" id="y" checked="checked" type="radio" name="hierarchysearch" value="yes" />&nbsp;Y
+								<input onclick="fnsetRDVal(id);" id="n" type="radio" name="hierarchysearch" value="" />&nbsp;N
+							</span>
+							<input id="query" name="query" class="searchfield" value="Search GA R&R...." type="text"
+								onfocus="if (this.value == 'Search GA R&R....') {this.value = '';}"
+								onblur="if (this.value == '') {this.value = 'Search GA R&R....';}" />
+							<input type="hidden" name="searchvalue" value="Subject 160-4-3 SECONDARY VOCATIONAL EDUCATION" />
+							<input class="searchbutton" value="Go" type="submit" />
+						</form>
+					</div>
+					<div id="searchcitation">
+						<a href="/help.aspx#searching" target="_blank">Search tips</a>
+						<form class="searchform" action="/search.aspx" method="get" onsubmit="javascript:return fnchecks();">
+							<input id="section" name="section" class="searchfield" value="Go to Citation...." type="text"
+								onfocus="if (this.value == 'Go to Citation....') {this.value = '';}" 
+								onblur="if (this.value == '') {this.value = 'Go to Citation....';}" />
+							<input class="searchbutton" value="Go" type="submit" />
+						</form>
+					</div>
+				</div>
+				
+<div id="infobar">&nbsp;<a href="javascript:;" accesskey="r" Name="Route" title="Route" class="quickkey"><em class="mnemonic">R</em>oute</a>: <ul class="breadcrumb">
+<li><a href="/gac/" name="GAC" title="GAC">GA R&amp;R</a></li>
+<li>&raquo; <a href="/gac/160" title="160">Department 160</a></li>
+<li>&raquo; <a href="/gac/160-4" title="160-4">Chapter 160-4</a></li>
+<li>&raquo; Subject 160-4-3</li>
+</ul>
+</div>
+</div><div id="doc" class="container">
+<div id="doc-content" class="content">
+<h1><span class="header">Subject 160-4-3 SECONDARY VOCATIONAL EDUCATION</span></h1>
+<h2><a rel="nofollow" href="/gac/160-4-3-.01" rel="nofollow" name="160-4-3-.01" title="160-4-3-.01">Rule 160-4-3-.01 Reserved</a></h2>
+<h2><a rel="nofollow" href="/gac/160-4-3-.02" rel="nofollow" name="160-4-3-.02" title="160-4-3-.02">Rule 160-4-3-.02 Local Plan/Application for Vocational Education</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> DEFINITION. 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local Plan/Application for Vocational
+				Education - description of programs and funds needed for local school systems
+				to establish, maintain and operate programs of vocational education for
+				middle-and high-school students and appropriate adults.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)">(2)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> REQUIREMENTS. 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> To receive funds for vocational programs
+				the local school systems shall submit an annual application to the department
+				that describes:
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(a)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The vocational education
+				needs of students in the program areas to be served, including any new
+				additional programs.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(a)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> How the
+				findings of previous program evaluations have been used to develop the proposed
+				program.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(a)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The proposed program of
+				vocational education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(a)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Program
+				objectives that address the state goals established for vocational
+				education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(a)5.">5.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> How provisions shall
+				be made for facilities, equipment, instructional materials, travel and
+				qualified personnel (directors, supervisors and instructors) at the minimum
+				level prescribed by the department.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(a)6.">6.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> How the local advisory council on
+				vocational education will show that the projected programs, services and
+				activities identified in the local plan/application were planned with the local
+				school system.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The
+				local school system shall:
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(b)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Plan projected
+				programs, services and activities identified in the plan in consultation with
+				representatives of the educational and training institutions available in the
+				area to be served.
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(b)1.(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Make the plan available
+				for review and comment by Community Partners.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(b)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Coordinate equitable opportunity for
+				participation of students enrolled in private schools.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(b)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Ensure that programs and services reflect
+				consideration of work force needs; the vocational education needs of potential
+				students; and the educational and training resources in the program area to be
+				served.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(b)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Obtain approval of local
+				plan/application from the local board and record this action in the
+				minutes.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(b)5.">5.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Use federal vocational
+				funds to supplement and not supplant local/state funds.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(b)6.">6.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Operate and maintain programs and services
+				at a funding level not less than the level for the prior year.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(b)7.">7.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Operate all programs of vocational
+				education funded under the federal vocational education act to prepare students
+				for employment and for making education choices.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(b)8.">8.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Provide students in grades 9-12 with
+				access to at least three programs of vocational education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(b)9.">9.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Submit to the department annual program
+				evaluation reports and such other reports as may be required.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(b)10.">10.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Attest in each public announcement,
+				bulletin, catalog and all application forms that the local school system does
+				not discriminate on the basis of sex, race, color, national origin or
+				handicap.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> EQUIPMENT.
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(c)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Capital outlay related instructional
+				equipment. Local school systems requesting funds to purchase instructional
+				equipment shall:
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(c)1.(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Recommend program plans
+				and specifications for a planned facility or expansion of an existing facility
+				for approval by the department.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(c)1.(ii)">(ii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Submit budget request on forms provided
+				by the department.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(c)1.(iii)">(iii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Request
+				approval prior to purchase of equipment. Fund requisition and supporting
+				documents shall be submitted for reimbursement.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(c)1.(iv)">(iv)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Enter into an agreement with the
+				department that includes the requirements and limitations on the use of the
+				equipment.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(c)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Equipment
+				Inventory.
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(c)2.(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local school system shall
+				institute a control system to ensure adequate safeguards to prevent loss,
+				damage or theft of the equipment.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(c)2.(ii)">(ii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local school system shall submit to the
+				department on forms furnished by the department data to be used in the
+				computerized inventory system.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(c)2.(iii)">(iii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The local school system shall retain
+				such equipment in the programs as long as equipment is needed to accomplish the
+				purpose of the programs.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(c)2.(iv)">(iv)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> When
+				there is no longer a need for the equipment to accomplish the purpose of the
+				program, the school system shall transfer the equipment to another ongoing
+				vocational program, or</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(c)2.(v)">(v)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> If the
+				school system has no need for the equipment, the local school system shall
+				report equipment as surplus and request disposition from the
+				department.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Vocational evaluation. The local school
+				system shall participate at least once in a five-year period in an evaluation
+				of vocational programs conducted by the department.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Short-term vocational agriculture and
+				family and consumer sciences. Local school systems approved for short-term
+				classes shall provide out-of-school persons opportunities to increase knowledge
+				and technical skills.
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(e)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local school systems
+				shall select courses from the approved list found in the Guidelines for
+				Completing Local Plan/Application for Vocational Education available from the
+				department.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(e)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The local school
+				system shall pay the teacher for up to a maximum of 200 hours for short-term
+				adult vocational classes conducted during the summer or school year if not
+				already being paid from other sources.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(e)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The local school system shall pay teachers
+				for only the number of hours actually spent for class/laboratory instruction
+				and at an hourly rate of pay calculated from the approved 190-day base state
+				salary schedule.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(f)">(f)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Grants summary.
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(f)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each local school system
+				shall:
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(f)1.(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Submit to the department a
+				Vocational Budget Summary that includes vocational grant funds (except capital
+				outlay) allotted from federal, state vocational, local and other state
+				funds.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(f)1.(ii)">(ii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Include Local/Plan
+				Application for Vocational Education funds in the system budget and expend
+				funds in compliance with state and federal guidelines.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.02(2)(f)1.(iii)">(iii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Submit to the department for approval
+				any changes to the approved budget on forms provided.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/160-4-3-.03" rel="nofollow" name="160-4-3-.03" title="160-4-3-.03">Rule 160-4-3-.03 Repealed</a></h2>
+<h2><a rel="nofollow" href="/gac/160-4-3-.04" rel="nofollow" name="160-4-3-.04" title="160-4-3-.04">Rule 160-4-3-.04 Repealed</a></h2>
+<h2><a rel="nofollow" href="/gac/160-4-3-.05" rel="nofollow" name="160-4-3-.05" title="160-4-3-.05">Rule 160-4-3-.05 Reserved</a></h2>
+<h2><a rel="nofollow" href="/gac/160-4-3-.06" rel="nofollow" name="160-4-3-.06" title="160-4-3-.06">Rule 160-4-3-.06 Short-Term Adult Agribusiness Program</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Definitions. </B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Area adult teacher - certified
+				Agricultural Education teacher employed to provide technical assistance to
+				teachers of agriculture in teaching short-term adult classes, assist in
+				improving in-school specialized classes, improve teacher skills, and conduct
+				leadership and career development events.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(1)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Agribusiness - a business that provides
+				goods and services for the production, harvesting, processing, marketing and
+				distribution of agricultural products.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(1)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Short-Term Adult Agribusiness Program - a
+				short-term program for individuals not currently enrolled in secondary
+				agricultural programs but who are engaged or interested in agriculture and who
+				have special needs or concerns not met by other available means which can be
+				addressed in two or twelve hours of class instruction.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(1)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Short-term class or course - a two to
+				twelve hour class offered to students who are 21 years of age or are no longer
+				a part of secondary education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(1)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Short-term adult teacher - a certified full-time teacher of agriculture
+				employed to provide instruction in the Short-Term Adult Agribusiness
+				Program.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(2)">(2)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Requirements. </B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(2)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The school
+				system with an area adult teacher program shall include plans for its funding
+				in the Local Plan/Application for Technology/ Career Preparatory Education. 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(2)(a)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The school system serving as fiscal agent
+				shall receive and distribute state funds for salaries, benefits, travel,
+				supplies and equipment to support the area adult teacher(s).</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(2)(a)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The school system shall receive funds for
+				the employment of area adult teachers on a 12-month basis.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(2)(a)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Area adult teachers shall be under the
+				direct supervision and control of the regional agriculture
+				coordinator.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(2)(a)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Area adult teachers
+				shall be headquartered at the regional offices of agricultural
+				education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(2)(a)5.">5.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> All employment
+				contracts between area adult teachers and local school systems shall provide at
+				a minimum that:
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(2)(a)5.(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> All performance
+				evaluations shall be performed by the regional agriculture coordinator or
+				designee.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(2)(a)5.(ii)">(ii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> All duties performed
+				by the area adult teacher shall be approved by the regional agriculture
+				coordinator or designee.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(2)(a)5.(iii)">(iii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> All
+				absences from assigned duties shall be approved by the regional agriculture
+				coordinator or designee, and</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(2)(a)5.(iv)">(iv)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Standards to be followed by the area adult teacher in performance of assigned
+				duties shall be as designated in the <I>Agricultural Education Standards
+				and Policies Manual</I>.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(2)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local boards of education shall request
+				funds for the Short- Term Adult Agribusiness Program in the Local
+				Plan/Application for Technology/Career Preparatory Education Program.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.06(2)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Standards for operation of the program,
+				reporting and accountability of the Short-Term Adult Agribusiness Program and
+				Area Teacher program shall be according to the requirements in the
+				<I>Agricultural Education Standards and Policies
+				Manual</I>.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/160-4-3-.07" rel="nofollow" name="160-4-3-.07" title="160-4-3-.07">Rule 160-4-3-.07 Young Farmer Agribusiness (YFA) Program</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.07(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Definitions. </B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.07(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Agribusiness - a business that provides
+				goods and services for the production, harvesting, processing, marketing and
+				distribution of agricultural products. </td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.07(1)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Agriculture - the science and art of
+				producing, harvesting, processing, and marketing plants and animals useful to
+				man.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.07(1)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Young Farmer - an
+				individual who is out of school and whose career objective is to become
+				established and/or more proficient in agricultural production, agricultural
+				management or an agribusiness occupation.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.07(1)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Young Farmer Agribusiness Program - a
+				program that provides educational instruction and opportunities to individuals
+				interested or engaged in agriculture. The program seeks to increase the
+				individual's proficiency in agricultural production, management, agribusiness,
+				and leadership and seeks to meet the mission statement, goals and objectives of
+				the program.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.07(2)">(2)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Requirements. </B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.07(2)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local boards
+				of education implementing a full-time Young Farmer Agribusiness Program shall: 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.07(2)(a)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Submit to the department by May 1 an
+				initial application for a full-time Young Farmer Agribusiness Program. The
+				application shall include the names of at least 75 individuals who are engaged
+				in farming or an agribusiness occupation and who have interest in the
+				program.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.07(2)(a)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Budget for and request
+				funds for the Young Farmer Program in the Local Plan/Application for
+				Technology/Career Preparatory Educational Programs.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.07(2)(a)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Receive, contingent upon funding by the
+				Georgia General Assembly, funds for salary, benefits and travel to support the
+				Young Farmer Program and provide a minimum of 20 percent of the funds required
+				for program operation.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.07(2)(a)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Make
+				available facilities and equipment.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.07(2)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Operation of the program, reporting and
+				accountability shall be according to the requirements in the
+				<I>Agricultural Education Standards and Policies Manual</I>,
+				available from the department.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/160-4-3-.08" rel="nofollow" name="160-4-3-.08" title="160-4-3-.08">Rule 160-4-3-.08 Food Systems Technology Program</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.08(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Definitions.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.08(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Food Systems Technology Program - a
+				program designed to teach and assist persons in the procurement, processing and
+				preserving of food. The program makes it possible for families to preserve the
+				most nutritious foods using modern procedures in a safe environment. A
+				contribution is made toward providing a stored food supply which may serve
+				against natural disasters.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.08(1)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Food
+				systems technology center - a facility maintained and operated by the school
+				system to provide instructional services in preparing, processing and
+				preserving food products.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.08(2)">(2)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Requirements. </B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.08(2)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local boards of education operating food
+				systems technology centers shall:
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.08(2)(a)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Include
+				the operating budget in the Local Plan/Application for Technology/Career
+				Preparatory Education submitted to the department.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.08(2)(a)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Employ teachers to provide training in the
+				preparation of products and the operation of the facility and its
+				equipment.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.08(2)(a)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Request funds for the
+				Food Systems Technology Program in the Local Plan/Application for
+				Technology/Career-Preparatory Education Program.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.08(2)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The local board of education shall submit
+				to the department an annual report that reflects the activities accomplished
+				through the Food Systems Technology Program.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.08(2)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Operation of the program, reporting and
+				accountability shall be according to the requirements in the
+				<I>Agricultural Education Standards and Policies Manual</I>,
+				available from the department.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/160-4-3-.09" rel="nofollow" name="160-4-3-.09" title="160-4-3-.09">Rule 160-4-3-.09 Extended-Year Technology/Career (Vocational) Education Projects</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.09(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Definitions. </B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.09(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Agriculture/family and consumer sciences project - a series of planned
+				activities conducted by a student during the summer for which systematic
+				instruction and supervision are provided by the instructor.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.09(1)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Extended year - additional time available
+				for high school technology/career (vocational) personnel to work beyond the
+				regular 190-day school year.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.09(1)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Work site development - contact by instructors with employers for the purpose
+				of supervision and/or placement of students in work-based learning.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.09(1)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Summer school - an instructional
+				course(s) offered during the summer for Carnegie unit credit in one of the
+				technology/career (vocational) instructional areas.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.09(2)">(2)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Requirements. </B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.09(2)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The following activities and criteria are
+				applicable for technology/ career (vocational) education personnel involved in
+				summer projects (extended year) funded with technology/career (vocational)
+				grants.
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.09(2)(a)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Summer school.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.09(2)(a)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Work-site development.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.09(2)(a)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Agriculture/family and consumer sciences
+				projects.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.09(2)(a)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Technology/career
+				(vocational) supervision.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.09(2)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local school systems applying for
+				extended-year grants to provide summer school technology/career (vocational)
+				programs in high schools shall:
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.09(2)(b)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Include the
+				summer technology/career (vocational) program in Local Plan/Application
+				submitted to the department.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.09(2)(b)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Employ teachers who are state-certified, in-field for participation in the
+				program.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.09(2)(b)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Provide supervision of
+				the summer technology/career (vocational) instructional program by a certified
+				administrator.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.09(2)(b)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Provide
+				agriculture programs that meet the standards listed in the <I>Agricultural
+				Education Standards and Policies Manual</I>.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/160-4-3-.10" rel="nofollow" name="160-4-3-.10" title="160-4-3-.10">Rule 160-4-3-.10 Eye Protection</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.10(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Requirements. 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.10(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each local board of education shall adopt
+				a policy for ensuring the safety of every student, teacher and visitor
+				participating in or observing certain courses of instruction in any
+				school.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.10(1)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Such policy shall
+				require that persons wear appropriate industrial quality eye protective
+				equipment at all times while participating in or observing vocational,
+				industrial arts, chemical, physical or any other course of instruction
+				involving exposure to any of the following: 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.10(1)(b)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> molten metal or other molten
+				materials;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.10(1)(b)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> milling, sawing,
+				turning, shaping, cutting, grinding or stamping on any solid
+				materials;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.10(1)(b)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> heat treatment,
+				tempering or kiln-firing of any metal or other materials;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.10(1)(b)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> gas or electric arc welding or other forms
+				of welding process;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.10(1)(b)5.">5.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> repair or
+				servicing of any vehicle;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.10(1)(b)6.">6.</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				caustic or explosive materials;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.10(1)(b)7.">7.</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				finishing materials and solvents;</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.10(1)(b)8.">8.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> injurious radiations or other
+				hazards.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.10(1)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each school
+				shall provide eye protection equipment to every student, teacher and visitor
+				while using or observing machines or operations same as in paragraph (b) above.
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.10(1)(c)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each school shall keep eye protection
+				equipment that is clean, in good repair, durable, capable of being disinfected
+				and that meets the requirements specified in "Practice for Occupational and
+				Educational Eye and Face Protection", American National Standards Institute,
+				Z87.1-1968 Use of equipment with structural or optical defects shall be
+				prohibited.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.10(1)(c)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Persons whose vision
+				requires the use of eye glasses shall be provided goggles that can be worn over
+				corrective spectacles without disturbing the adjustment of the
+				spectacles.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.10(1)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each
+				school that uses lasers in classrooms and laboratories shall register them with
+				the Georgia Department of Human Resources and adhere to the Rules and
+				Regulations for Laser Radiation, Chapter 290-5-27, Ga. Department of Human
+				Resources.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/160-4-3-.11" rel="nofollow" name="160-4-3-.11" title="160-4-3-.11">Rule 160-4-3-.11 Extended Day Grant Program</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>DEFINITION.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Agriculture Education Extended Day
+				Grants -</B> grants to local school systems for the purpose of providing
+				instructional services and leadership development activities and supervision of
+				agricultural projects beyond the regular school day.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(1)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Career and Technical Education
+				Extended Day Grants</B> - grants to local school systems for the purpose of
+				delivering work-based learning services/experiences and leadership development
+				activities beyond the regular school day for students in career and technical
+				education programs.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)">(2)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>REQUIREMENTS.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each local
+				school system electing to implement an extended-day for Agriculture Education
+				and Career and Technical education grant program with state funds shall: 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)(a)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Pay for extended-day work performed in
+				addition to the regular school day to high school teachers in state-approved
+				program areas offered in grades 9-12. Agriculture Education and Career and
+				Technical Education programs shall qualify for extended­day grant salary
+				based on the minimum hourly rate on the state-approved 190-day base salary
+				schedule.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)(a)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Provide teachers who
+				deliver extended-day instructional and leadership development activities with a
+				planning period during the regular school day.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)(a)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Schedule teachers who provide extended day
+				instructional and leadership development activities to teach no more than one
+				segment out of field.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)(a)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Participate in the extended-day accountability reporting process. 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)(a)4.(i)">(i)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Submit for approval to the department for
+				each extended-day teacher a program of work that contains the schedule of
+				approved work-based learning services, instructional and leadership development
+				activities to be implemented during the extended day and the number of students
+				to be served.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)(a)4.(ii)">(ii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Submit to the
+				department an annual report that documents the work-based learning programs,
+				instructional services, and leadership development activities provided through
+				the extended day program and the enrollment of students participating in the
+				extended-day activities.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)(a)4.(iii)">(iii)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Maintain in the office of the career, technical and agricultural education
+				director the schedule of approved extended day activities for each teacher and
+				the enrollment of participating students.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Local school systems shall utilize
+				extended-day grant funds to support work­ based learning, instructional
+				services, and leadership development activities in agriculture education and
+				career and technical education programs.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Agricultural Education Extended Day
+				Grants.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)(c)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Supervised Agricultural
+				Experience. Extended day pay shall be provided to any certified agricultural
+				education teacher who works beyond the regular work day to provide
+				instructional services and supervise entrepreneurial projects, placement,
+				agriscience, and research projects related to the student's classroom
+				instruction.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)(c)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Leadership
+				Development. Extended day pay shall be provided for any certified agricultural
+				education teacher who works beyond the regular work day to provide leadership
+				and career development opportunities through the Future Farmers of America
+				(FFA) Organization.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)(c)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Teachers
+				receiving agricultural education extended day pay shall meet the program
+				requirements listed in the <I>Agriculture Education Program Standards and
+				Policies Manual.</I></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Career and Technical Education
+				Extended Day Grants.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)(d)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Work-based
+				Learning. Extended-day grants shall be provided for qualified career and
+				technical education teachers who work beyond the regular work day to develop
+				work-based learning sites, place students, supervise student placement, and
+				coordinate work-based learning activities with classroom instruction. Operation
+				of the work-based learning program shall be in accordance with the guidelines
+				in the <I>Georgia Work-Based Learning Manual.</I></td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.11(2)(d)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Leadership Development. Extended-day
+				grants shall be provided for qualified career and technical education teachers
+				who work beyond the regular work day to provide students with leadership and
+				career development opportunities in co­curricular career and technical
+				student organizations.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/160-4-3-.12" rel="nofollow" name="160-4-3-.12" title="160-4-3-.12">Rule 160-4-3-.12 Repealed</a></h2>
+<h2><a rel="nofollow" href="/gac/160-4-3-.13" rel="nofollow" name="160-4-3-.13" title="160-4-3-.13">Rule 160-4-3-.13 Youth Apprenticeship Programs</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>DEFINITIONS.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Completer Certificate -</B> a
+				credential issued by the Georgia Department of Education that certifies that a
+				student has mastered skills at levels recognized by industry and has completed
+				all the requirements of the Youth Apprenticeship Program.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(1)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>School-based learning -
+				</B>academic and occupational objectives directly linked to skill standards
+				contained in a program of study that leads to a Completer
+				Certificate.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(1)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Skill
+				Standards -</B> academic and occupational standards validated by industry
+				that prepared students for employment in a broad occupational cluster or an
+				industry sector.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(1)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Training
+				Plan - </B>work-site performance objectives linked directly to skill
+				standards.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(1)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Work-based
+				mentor - </B>an employee or individual approved by the employer and school
+				who possesses the skills and knowledge that the student must master and whose
+				responsibilities are to instruct the apprentice, evaluate his or her
+				performance and work in consultation with the youth apprenticeship
+				coordinator.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(1)(f)">(f)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Youth
+				apprenticeship - </B>a category of Work-Based Learning that integrates
+				school-based learning and a training plan coordinated with business, industry
+				and labor that facilitates the transition from secondary to postsecondary
+				education by providing the apprentice the opportunity to earn a high school
+				diploma, post secondary credential/diploma and a completer
+				certificate.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(2)">(2)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>REQUIREMENTS.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(2)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each local
+				board of education or apprenticeship consortium receiving grant funds for a
+				Youth Apprenticeship Program shall have a youth apprenticeship coordinator who
+				shall participate in training provided by the Georgia Department of
+				Education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(2)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each Youth
+				Apprenticeship Program site shall be approved by the Georgia Department of
+				Education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(2)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each local board of
+				education or apprenticeship consortium receiving grant funds for a Youth
+				Apprenticeship Program shall require the following: 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(2)(c)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> A detailed training agreement and training
+				plan that is jointly developed by the school, business/industry, student and
+				parent. This plan shall specify the skill standards to be mastered in the work
+				environment and the progression of skills the student must acquire to earn
+				credit. This plan shall also specify the criteria to be used to evaluate
+				student performance.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(2)(c)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> A minimum
+				of one unit of credit must be earned by the student in a related career pathway
+				prior to student placement on the job site.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(2)(c)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> A minimum of 720 hours of on-the-job skill
+				training must be completed by students enrolled in the Youth Apprenticeship
+				Program (YAP) for awarding of the Completer Certificate.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(2)(c)4.">4.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Assigned mentors both on the job and at
+				the school shall be involved in evaluation of the student's
+				performance.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(2)(c)5.">5.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Instruction and
+				necessary remediation in the pathway related to the work site placement shall
+				be provided as needed.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(2)(c)6.">6.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> A broad
+				range of activities shall be focused on skills related to the student's career
+				pathway.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(2)(c)7.">7.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Development and use of
+				recruitment materials shall be developed jointly by the school system and
+				business community.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(2)(c)8.">8.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Adherence to
+				the standards shall be required as outlined in the Georgia Work-Based Learning
+				Manual.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(2)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Grant
+				applications will be evaluated by a review team, and grants will be awarded on
+				a competitive basis to local boards of education or apprenticeship consortia
+				that meet the criteria identified in the grant application. 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(2)(d)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Competitive grant applications must be
+				submitted to the Georgia Department of Education no later than May each
+				year.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(2)(d)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Grant applications must
+				identify occupational clusters(s), postsecondary partner(s) and
+				industry/business sponsor(s).</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.13(2)(d)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				Grant applications must address apprenticeship criteria cited in paragraph
+				(2)(c).</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<h2><a rel="nofollow" href="/gac/160-4-3-.14" rel="nofollow" name="160-4-3-.14" title="160-4-3-.14">Rule 160-4-3-.14 Work-Based Learning Programs</a></h2>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(1)">(1)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>DEFINITIONS.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(1)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Career Related Education</B> - A
+				broad category of career development activities consisting of Career Awareness,
+				Career Exploration, Instructional Related Activities, and Connecting Activities
+				that provide the foundational skills necessary for implementation of Work-Based
+				Learning.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(1)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Georgia
+				Department of Education (GaDOE)</B> - the state agency charged with the
+				fiscal and administrative management of certain aspects of K-12 public
+				education, including the implementation of federal and state mandates. Such
+				management is subject to supervision and oversight by the State Board of
+				Education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(1)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Georgia
+				Professional Standards Commission (PSC)</B> - the state agency created by
+				O.C.G.A. § <a href="https://public.fastcase.com/Jhe1Qn%2bmJndQYQU6z%2feNm%2fPk8Rt2VJLM6kidBSqqA64YU1R9Py0cj%2fwGnAJj7HWo%2fuzcehEKoxAVGDbRiNUePw%3d%3d" target="_newtab">20-2-983</a> and authorized to assume
+				full responsibility for the certification, preparation, and conduct of
+				certified, licensed, or permitted personnel employed in Georgia, and the
+				development and administration of teacher certification testing.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(1)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Local Educational Agency
+				(LEA)</B> - local school system pursuant to local board of education control
+				and management.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(1)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>State
+				Board of Education (SBOE)</B> - constitutional authority which defines
+				education policy for public K-12 education agencies in Georgia.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(1)(f)">(f)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Work-Based Learning
+				Coordinator</B> - School personnel with proper training required to
+				administer Career Related Education including supervision of work-based
+				learning placements. Student enrollment in Work-Based Learning may be in any
+				combination of the five defined categories: Youth Apprenticeship, Internship,
+				Cooperative Education, Great Promise Partnership, and Employability Skill
+				Development as defined in GaDOE's Georgia Work-Based Learning Program Standards
+				and Guidelines.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(1)(g)">(g)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>Work-Based Learning Placement</B> - A core component of Career,
+				Technical and Agricultural Education (CTAE) programs which include a coherent
+				sequence of courses and contributes to the development of core and higher order
+				academic competencies, fundamental workplace skills, and specific occupational
+				skills. Agreements are developed between business and industry partners and the
+				local educational agencies to release students for a portion of the school day
+				for structured learning at a job site.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(2)">(2)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"><B>REQUIREMENTS.</B>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(2)(a)">(a)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> LEAs shall provide Work-Based Learning in
+				CTAE programs which facilitate the school-to-career transition and culminate in
+				work-based learning placements for students aged 15 or over in any public
+				school in this state.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(2)(b)">(b)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> LEAs
+				shall ensure that all Work-Based Learning placements are consistent with
+				applicable state and federal laws, State Board of Education rules, and local
+				board of education policies.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(2)(c)">(c)</a></td>
+<td valign="top" style="text-align:left" class="leftalign">
+				LEAs shall ensure that the Work-Based Learning Coordinator has a manageable
+				workload for student placements consistent with the class size for CTAE classes
+				as defined in State Board Rule
+				 and performs duties
+				consistent with the standards for Work-Based Learning.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(2)(d)">(d)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> The Work-Based Learning Coordinator shall
+				be available for work site supervision during the periods students are released
+				from school for work-based learning placements and shall not be encumbered with
+				assigned classes or other regular duties during those times.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(2)(e)">(e)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each Work-Based Learning Coordinator
+				shall submit the annual Work-Based Learning Data Report according to the
+				process established by GaDOE's Division of Career, Technical and Agricultural
+				Education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(2)(f)">(f)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each Work-Based
+				Learning Coordinator shall maintain an accurate, up-to-date database of student
+				records as specified by GaDOE's Division of Career, Technical and Agricultural
+				Education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(2)(g)">(g)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Career Related
+				Education activities including Work-Based Learning placement opportunities
+				shall be conducted in accordance with the guidelines in the <I>Georgia
+				Career Related Education Manual including Standards and Guidelines for
+				Work-Based Learning</I>, available from GaDOE's Division of Career,
+				Technical and Agricultural Education.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(2)(h)">(h)</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Each Work-Based Learning Coordinator
+				supervising students enrolled in GaDOE-approved work-based learning courses
+				shall meet one of the following requirements: 
+				
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(2)(h)1.">1.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Hold a valid Work-Based Learning
+				endorsement (formerly DCT) issued by the Professional Standards Commission and
+				have completed a State approved Work-Based Learning training session within the
+				past five years.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(2)(h)2.">2.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Hold a valid
+				certificate in any CTAE field and have completed a GaDOE-approved Work-Based
+				Learning training session within the past five years.</td>
+</tr>
+</table>
+<table border="0" width="100%" cellspacing="4" cellpadding="4">
+<tr>
+<td valign="top" width="1%" style="white-space:nowrap;text-align:left;width:18px;"><a style="white-space:nowrap;" name="160-4-3-.14(2)(h)3.">3.</a></td>
+<td valign="top" style="text-align:left" class="leftalign"> Serve as a coordinator for the Youth
+				Apprenticeship Program only and attend a GaDOE-approved Work-Based Learning
+				training session within the past five
+				years.</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</div>
+				<div id="toc" class="sidebar noprint">
+					<ul id="toc-children" class="children"><li><a rel="nofollow" href="/gac/160-4-3-.01" rel="nofollow" name="160-4-3-.01" title="160-4-3-.01">Rule 160-4-3-.01 Reserved</a></li><li><a rel="nofollow" href="/gac/160-4-3-.02" rel="nofollow" name="160-4-3-.02" title="160-4-3-.02">Rule 160-4-3-.02 Local Plan/Application for Vocational Education</a></li><li><a rel="nofollow" href="/gac/160-4-3-.03" rel="nofollow" name="160-4-3-.03" title="160-4-3-.03">Rule 160-4-3-.03 Repealed</a></li><li><a rel="nofollow" href="/gac/160-4-3-.04" rel="nofollow" name="160-4-3-.04" title="160-4-3-.04">Rule 160-4-3-.04 Repealed</a></li><li><a rel="nofollow" href="/gac/160-4-3-.05" rel="nofollow" name="160-4-3-.05" title="160-4-3-.05">Rule 160-4-3-.05 Reserved</a></li><li><a rel="nofollow" href="/gac/160-4-3-.06" rel="nofollow" name="160-4-3-.06" title="160-4-3-.06">Rule 160-4-3-.06 Short-Term Adult Agribusiness Program</a></li><li><a rel="nofollow" href="/gac/160-4-3-.07" rel="nofollow" name="160-4-3-.07" title="160-4-3-.07">Rule 160-4-3-.07 Young Farmer Agribusiness (YFA) Program</a></li><li><a rel="nofollow" href="/gac/160-4-3-.08" rel="nofollow" name="160-4-3-.08" title="160-4-3-.08">Rule 160-4-3-.08 Food Systems Technology Program</a></li><li><a rel="nofollow" href="/gac/160-4-3-.09" rel="nofollow" name="160-4-3-.09" title="160-4-3-.09">Rule 160-4-3-.09 Extended-Year Technology/Career (Vocational) Education Projects</a></li><li><a rel="nofollow" href="/gac/160-4-3-.10" rel="nofollow" name="160-4-3-.10" title="160-4-3-.10">Rule 160-4-3-.10 Eye Protection</a></li><li><a rel="nofollow" href="/gac/160-4-3-.11" rel="nofollow" name="160-4-3-.11" title="160-4-3-.11">Rule 160-4-3-.11 Extended Day Grant Program</a></li><li><a rel="nofollow" href="/gac/160-4-3-.12" rel="nofollow" name="160-4-3-.12" title="160-4-3-.12">Rule 160-4-3-.12 Repealed</a></li><li><a rel="nofollow" href="/gac/160-4-3-.13" rel="nofollow" name="160-4-3-.13" title="160-4-3-.13">Rule 160-4-3-.13 Youth Apprenticeship Programs</a></li><li><a rel="nofollow" href="/gac/160-4-3-.14" rel="nofollow" name="160-4-3-.14" title="160-4-3-.14">Rule 160-4-3-.14 Work-Based Learning Programs</a></li></ul>
+				</div>
+			</div>
+			<div id="footer" class="noprint">
+				<span class="footer">Copyright &copy; 2026 Fastcase, Inc - All rights reserved.</span> |
+				<a href="mailto:support@fastcase.com?subject=Rules and Regulations of the State of Georgia">Email Us</a> | 844-838-0769
+			</div>
+	</body>
+</html>
