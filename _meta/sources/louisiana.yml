@@ -1,0 +1,1180 @@
+# Louisiana seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Louisiana files Perkins alone (the ticket's lead: Perkins-only; the DOL WIOA portal was not fetched, see left_out), so its plan is cut from the
+# eligible agency's own PDF (LCTCS), not from the DOL portal. LCTCS's page for the plan did not answer, so the plan has no watch page.
+# Louisiana Administrative Code Parts are the Office of the State Register's Word files, one Part each, read whole by the toolkit.
+# The Revised Statutes could not be read (the Legislature's site navigates by postback links; see left_out), so there are no statute documents.
+# Plan slices (slice: section_start, section_end_before) are printed lines of `pdftotext -layout` output of the file at `url`: a marker is one
+# printed line or two or more consecutive printed lines separated by a newline, compared with their spaces collapsed, and the first line that
+# matches is the one; the state's to_text hook cuts from section_start through the line before the first match of section_end_before after it. The
+# marker '[end of file]' as section_end_before means the last block of the file. The hook also removes the federal Plan Guide's prompts
+# (italic lines; and the upright prompts of block II.D, which it names by their printed lines) before it cuts.
+# One term was added to _meta/domain.yml for this list: 'trade and industrial education', which Bulletin 122 (LAC 28:CXXVII) prints and no
+# other term of cte_terms matches. Every other entry prints a term already in cte_terms; instruments that print none are in left_out.
+sources:
+- id: la-perkins-plan-cover
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, title page, introduction and Core Team
+  title: Title page and introduction
+  identity_text: PERKINS V STATE PLAN
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: U. S. Department of Education
+    section_end_before: II. NARRATIVE DESCRIPTIONS
+  why_relevant: 'The plan''s title page (''Strengthening Career and Technical Education for the 21st Century Act, Perkins V
+    State Plan 2020-2023, Louisiana''), the state''s introduction (its outcomes for CTE completers and the purposes of the plan)
+    and the members of the Perkins V Implementation Core Team with their agencies. Louisiana files Perkins alone (the ticket''s
+    lead: Perkins-only; not re-checked on the DOL WIOA portal in this run), so the source of record is the eligible agency''s
+    own file: one PDF of 194 pages posted by LCTCS, cut at the Plan Guide''s own blocks and at the plan''s own appendices. The
+    federal Plan Guide''s prompt wording is left out of the text by the ingester''s hook (spec, Perkins plans 2).'
+  currency_note: 'Read from the plan PDF that LCTCS posted, fetched through the Fetcher on 2026-12-04 (194 pages; the PDF''s
+    own properties give a modification date of 2020-07-22; the ticket''s lead dates LCTCS''s copy 2020-07-22). The plan''s four
+    years, 2020-2023, have ended. The PDF has no ''I. Cover Page'' (the Plan Guide''s form naming the eligible agency, the plan
+    contact and the plan type): it runs from the title page and introduction straight to ''II. NARRATIVE DESCRIPTIONS''. Whether
+    a later plan or revision exists (the ticket''s lead names FY24-25 updates to the state-determined levels and the CLNA templates)
+    is UNVERIFIED: the LCTCS Perkins page named in the ticket did not answer (see left_out).'
+- id: la-perkins-plan-a
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, section II.A
+  title: II.A Plan Development and Consultation
+  identity_text: NARRATIVE DESCRIPTIONS
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: II. NARRATIVE DESCRIPTIONS
+    section_end_before: B. Program Administration and Implementation
+  why_relevant: 'Block II.A of the plan: how the plan was developed with the Perkins V Implementation Core Team, the regional
+    meetings and the statewide stakeholder group, that no other state agency objected under section 122(e), and the public comment
+    periods. Louisiana files Perkins alone (the ticket''s lead: Perkins-only; not re-checked on the DOL WIOA portal in this
+    run), so the source of record is the eligible agency''s own file: one PDF of 194 pages posted by LCTCS, cut at the Plan
+    Guide''s own blocks and at the plan''s own appendices. The federal Plan Guide''s prompt wording is left out of the text
+    by the ingester''s hook (spec, Perkins plans 2).'
+- id: la-perkins-plan-b
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, section II.B
+  title: II.B Program Administration and Implementation
+  identity_text: Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: B. Program Administration and Implementation
+    section_end_before: Fiscal Responsibility
+  why_relevant: 'Block II.B of the plan, items 1 to 4: the state''s vision and goals for education and workforce development
+    (and the partner agencies), how CTE programs and programs of study are implemented and approved (Jump Start at the secondary
+    level, Perkins Eligible CTE Programs of Study at both levels, the regional consortia and the Super App), how special populations
+    are served, and how teachers and faculty are recruited and prepared. Louisiana files Perkins alone (the ticket''s lead:
+    Perkins-only; not re-checked on the DOL WIOA portal in this run), so the source of record is the eligible agency''s own
+    file: one PDF of 194 pages posted by LCTCS, cut at the Plan Guide''s own blocks and at the plan''s own appendices. The federal
+    Plan Guide''s prompt wording is left out of the text by the ingester''s hook (spec, Perkins plans 2).'
+- id: la-perkins-plan-c
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, section II.C (printed without a letter)
+  title: II.C Fiscal Responsibility
+  identity_text: Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: Fiscal Responsibility
+    section_end_before: C. Accountability for Results
+  why_relevant: 'The plan''s fiscal responsibility block: the criteria and process for approving eligible recipients for funds,
+    how funds are distributed between secondary and postsecondary and among consortia, the allocation formulas and the waiver
+    request, and the fiscal effort baseline. The plan prints this block without a letter; the Plan Guide calls it C. Louisiana
+    files Perkins alone (the ticket''s lead: Perkins-only; not re-checked on the DOL WIOA portal in this run), so the source
+    of record is the eligible agency''s own file: one PDF of 194 pages posted by LCTCS, cut at the Plan Guide''s own blocks
+    and at the plan''s own appendices. The federal Plan Guide''s prompt wording is left out of the text by the ingester''s hook
+    (spec, Perkins plans 2).'
+- id: la-perkins-plan-d
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, section II.D (printed as C)
+  title: II.D Accountability for Results (printed as C)
+  identity_text: Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: C. Accountability for Results
+    section_end_before: III. ASSURANCES, CERTIFICATIONS, AND OTHER FORMS
+  why_relevant: 'The plan''s accountability block (printed as ''C. Accountability for Results''; the Plan Guide calls it D):
+    the program quality indicators and their measurement definitions, the State Determined Performance Levels form, the procedure
+    and public comment for setting the levels, and how disparities and gaps in performance will be addressed. Louisiana files
+    Perkins alone (the ticket''s lead: Perkins-only; not re-checked on the DOL WIOA portal in this run), so the source of record
+    is the eligible agency''s own file: one PDF of 194 pages posted by LCTCS, cut at the Plan Guide''s own blocks and at the
+    plan''s own appendices. The federal Plan Guide''s prompt wording is left out of the text by the ingester''s hook (spec,
+    Perkins plans 2).'
+- id: la-perkins-plan-iii
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, section III
+  title: III. Assurances, Certifications, and Other Forms
+  identity_text: ASSURANCES, CERTIFICATIONS, AND OTHER FORMS
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: III. ASSURANCES, CERTIFICATIONS, AND OTHER FORMS
+    section_end_before: IV. BUDGET
+  why_relevant: 'Section III of the plan: the statutory assurances, the EDGAR certifications and the list of other forms (SF
+    424B, SF LLL, ED 80-0013, GEPA 427), as the PDF prints them with the state''s check marks. The assurance wording is the
+    federal Plan Guide''s own, which the state affirms; it is kept because it is the state''s attestation, not a prompt. Louisiana
+    files Perkins alone (the ticket''s lead: Perkins-only; not re-checked on the DOL WIOA portal in this run), so the source
+    of record is the eligible agency''s own file: one PDF of 194 pages posted by LCTCS, cut at the Plan Guide''s own blocks
+    and at the plan''s own appendices. The federal Plan Guide''s prompt wording is left out of the text by the ingester''s hook
+    (spec, Perkins plans 2).'
+- id: la-perkins-plan-iv
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, section IV (budget form)
+  title: IV. Budget
+  identity_text: Budget Form
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: IV. BUDGET
+    section_end_before: GLOSSARY
+  why_relevant: 'Section IV of the plan: the budget form for fiscal year 2020-2021 (the Perkins award, the split among state
+    leadership, state administration and the allocation to eligible recipients, and the state match). Louisiana files Perkins
+    alone (the ticket''s lead: Perkins-only; not re-checked on the DOL WIOA portal in this run), so the source of record is
+    the eligible agency''s own file: one PDF of 194 pages posted by LCTCS, cut at the Plan Guide''s own blocks and at the plan''s
+    own appendices. The federal Plan Guide''s prompt wording is left out of the text by the ingester''s hook (spec, Perkins
+    plans 2).'
+- id: la-perkins-plan-glossary
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, glossary
+  title: Glossary
+  identity_text: GLOSSARY
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: GLOSSARY
+    section_end_before: Appendix Guide
+  why_relevant: 'The plan''s glossary, printed between the budget form and the appendix guide: definitions of the terms the
+    plan uses (alignment, all aspects of an industry, articulation, career pathway, Career and Technical Education as the federal
+    Act defines it, and others). Louisiana files Perkins alone (the ticket''s lead: Perkins-only; not re-checked on the DOL
+    WIOA portal in this run), so the source of record is the eligible agency''s own file: one PDF of 194 pages posted by LCTCS,
+    cut at the Plan Guide''s own blocks and at the plan''s own appendices. The federal Plan Guide''s prompt wording is left
+    out of the text by the ingester''s hook (spec, Perkins plans 2).'
+- id: la-perkins-plan-app-a
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, Appendix A
+  title: Appendix A - Public Comments and Responses
+  identity_text: Appendix A
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Appendix A
+
+      Public Comments and Responses'
+    section_end_before: 'Appendix B
+
+      Secondary Allocations FY 2019-2020'
+  why_relevant: 'Appendix A, the public comments received on the plan, at five face-to-face meetings and by electronic review,
+    and the state''s responses. Louisiana files Perkins alone (the ticket''s lead: Perkins-only; not re-checked on the DOL WIOA
+    portal in this run), so the source of record is the eligible agency''s own file: one PDF of 194 pages posted by LCTCS, cut
+    at the Plan Guide''s own blocks and at the plan''s own appendices. The federal Plan Guide''s prompt wording is left out
+    of the text by the ingester''s hook (spec, Perkins plans 2).'
+- id: la-perkins-plan-app-b
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, Appendix B
+  title: Appendix B - Secondary Allocations FY 2019-2020
+  identity_text: Appendix B
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Appendix B
+
+      Secondary Allocations FY 2019-2020'
+    section_end_before: 'Appendix C
+
+      Postsecondary Allocations FY 19-20'
+  why_relevant: 'Appendix B, the LDOE''s 2019-2020 secondary Carl Perkins allocations by local education agency (sponsor code,
+    allocation and preliminary allocation). Louisiana files Perkins alone (the ticket''s lead: Perkins-only; not re-checked
+    on the DOL WIOA portal in this run), so the source of record is the eligible agency''s own file: one PDF of 194 pages posted
+    by LCTCS, cut at the Plan Guide''s own blocks and at the plan''s own appendices. The federal Plan Guide''s prompt wording
+    is left out of the text by the ingester''s hook (spec, Perkins plans 2).'
+- id: la-perkins-plan-app-c
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, Appendix C
+  title: Appendix C - Postsecondary Allocations FY 19-20
+  identity_text: Appendix C
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Appendix C
+
+      Postsecondary Allocations FY 19-20'
+    section_end_before: 'Appendix D
+
+      Essential Employability Skills'
+  why_relevant: 'Appendix C, the LCTCS postsecondary basic grant distribution for fiscal year 2019-2020 by college. Louisiana
+    files Perkins alone (the ticket''s lead: Perkins-only; not re-checked on the DOL WIOA portal in this run), so the source
+    of record is the eligible agency''s own file: one PDF of 194 pages posted by LCTCS, cut at the Plan Guide''s own blocks
+    and at the plan''s own appendices. The federal Plan Guide''s prompt wording is left out of the text by the ingester''s hook
+    (spec, Perkins plans 2).'
+- id: la-perkins-plan-app-d
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, Appendix D
+  title: Appendix D - Essential Employability Skills
+  identity_text: Appendix D
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Appendix D
+
+      Essential Employability Skills'
+    section_end_before: 'Appendix E
+
+      Progression of CTE Programs in Louisiana'
+  why_relevant: 'Appendix D, the Essential Employability Skills the Core Team developed for CTE programs (goal five of the plan).
+    Louisiana files Perkins alone (the ticket''s lead: Perkins-only; not re-checked on the DOL WIOA portal in this run), so
+    the source of record is the eligible agency''s own file: one PDF of 194 pages posted by LCTCS, cut at the Plan Guide''s
+    own blocks and at the plan''s own appendices. The federal Plan Guide''s prompt wording is left out of the text by the ingester''s
+    hook (spec, Perkins plans 2).'
+- id: la-perkins-plan-app-e
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, Appendix E
+  title: Appendix E - Progression of CTE Programs in Louisiana
+  identity_text: Appendix E
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Appendix E
+
+      Progression of CTE Programs in Louisiana'
+    section_end_before: 'Appendix F
+
+      CTE Advisory Committee Handbook'
+  why_relevant: 'Appendix E, the progression of CTE programs in Louisiana: what makes a Perkins Eligible CTE Program of Study
+    and a high-quality one (grade 9-16 course sequence, industry-approved skill set, state focus list credential, regional teams).
+    Louisiana files Perkins alone (the ticket''s lead: Perkins-only; not re-checked on the DOL WIOA portal in this run), so
+    the source of record is the eligible agency''s own file: one PDF of 194 pages posted by LCTCS, cut at the Plan Guide''s
+    own blocks and at the plan''s own appendices. The federal Plan Guide''s prompt wording is left out of the text by the ingester''s
+    hook (spec, Perkins plans 2).'
+- id: la-perkins-plan-app-f
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, Appendix F
+  title: Appendix F - CTE Advisory Committee Handbook
+  identity_text: Appendix F
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Appendix F
+
+      CTE Advisory Committee Handbook'
+    section_end_before: 'Appendix G
+
+      Comprehensive Local Needs Assessment Guide'
+  why_relevant: 'Appendix F, the CTE Advisory Committee Handbook (2017) that LCTCS provides: how advisory committees are formed
+    and run, with case studies and forms. Louisiana files Perkins alone (the ticket''s lead: Perkins-only; not re-checked on
+    the DOL WIOA portal in this run), so the source of record is the eligible agency''s own file: one PDF of 194 pages posted
+    by LCTCS, cut at the Plan Guide''s own blocks and at the plan''s own appendices. The federal Plan Guide''s prompt wording
+    is left out of the text by the ingester''s hook (spec, Perkins plans 2).'
+- id: la-perkins-plan-app-g
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, Appendix G
+  title: Appendix G - Comprehensive Local Needs Assessment Guide
+  identity_text: Appendix G
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Appendix G
+
+      Comprehensive Local Needs Assessment Guide'
+    section_end_before: 'Appendix H
+
+      Postsecondary Local Application (Narrative).'
+  why_relevant: 'Appendix G, the Comprehensive Local Needs Assessment Guide (LCTCS): the process, data and worksheets that eligible
+    recipients use for the local needs assessment under section 134. Louisiana files Perkins alone (the ticket''s lead: Perkins-only;
+    not re-checked on the DOL WIOA portal in this run), so the source of record is the eligible agency''s own file: one PDF
+    of 194 pages posted by LCTCS, cut at the Plan Guide''s own blocks and at the plan''s own appendices. The federal Plan Guide''s
+    prompt wording is left out of the text by the ingester''s hook (spec, Perkins plans 2).'
+- id: la-perkins-plan-app-h
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, Appendix H
+  title: Appendix H - Postsecondary Local Application
+  identity_text: Appendix H
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Appendix H
+
+      Postsecondary Local Application (Narrative).'
+    section_end_before: 'Appendix I
+
+      Secondary Local Application (Narrative).'
+  why_relevant: 'Appendix H, the postsecondary local application narrative; the page says the complete application is housed
+    in the eGrants System. Louisiana files Perkins alone (the ticket''s lead: Perkins-only; not re-checked on the DOL WIOA portal
+    in this run), so the source of record is the eligible agency''s own file: one PDF of 194 pages posted by LCTCS, cut at the
+    Plan Guide''s own blocks and at the plan''s own appendices. The federal Plan Guide''s prompt wording is left out of the
+    text by the ingester''s hook (spec, Perkins plans 2).'
+- id: la-perkins-plan-app-i
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, Appendix I
+  title: Appendix I - Secondary Local Application
+  identity_text: Appendix I
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Appendix I
+
+      Secondary Local Application (Narrative).'
+    section_end_before: 'Appendix J
+
+      Sample Perkins Eligible CTE Program of Study-Welding Template'
+  why_relevant: 'Appendix I, the secondary local application narrative (LDOE Super Application questions); the page says the
+    complete application is housed in the LDOE Super Ap System. Louisiana files Perkins alone (the ticket''s lead: Perkins-only;
+    not re-checked on the DOL WIOA portal in this run), so the source of record is the eligible agency''s own file: one PDF
+    of 194 pages posted by LCTCS, cut at the Plan Guide''s own blocks and at the plan''s own appendices. The federal Plan Guide''s
+    prompt wording is left out of the text by the ingester''s hook (spec, Perkins plans 2).'
+- id: la-perkins-plan-app-j
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf#page=187
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, Appendix J
+  title: Appendix J - Sample Perkins Eligible CTE Program of Study-Welding Template
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A sample template with no text of its own (documents.md: a form or blank template stays a stub; a scanned PDF
+    has no text layer and is a stub until OCR is wired in). In the plan PDF fetched through the Fetcher on 2026-12-04, the
+    appendix is PDF pages 187 and 188 (the url''s #page=187 is the PDF''s page-open fragment on the plan''s own address, so that the stub
+    does not repeat the url of the plan''s documents): page 187 prints only the heading ''Appendix J, Sample Perkins Eligible CTE Program
+    of Study-Welding Template'', and page 188 is a single 1540x1492 image of the template (pdfimages lists one image, and
+    pdftotext reads 16 words from the page, all heading and footer). The earlier build mirrored the heading and footers
+    as a document; that file was removed.'
+  why_relevant: 'Appendix J, the sample Perkins Eligible CTE Program of Study (welding template) that the plan attaches. The
+    template is a picture in the plan PDF; the plan itself is held in the other plan documents of this list.'
+- id: la-perkins-plan-app-k
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
+  url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf
+  format: pdf
+  citation: Louisiana Perkins V State Plan, 2020-2023, Appendix K
+  title: Appendix K - Sample Template for Needs Assessment
+  identity_text: Appendix K
+  doc_type: perkins_plan
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS), which the plan calls the fiscal agent for Perkins
+    V, with the Louisiana Department of Education (LDOE); the plan is filed with the U.S. Department of Education, Office of
+    Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Appendix K
+
+      Sample Template for Needs Assessment'
+    section_end_before: '[end of file]'
+  why_relevant: 'Appendix K, the sample template for the needs assessment worksheet. Louisiana files Perkins alone (the ticket''s
+    lead: Perkins-only; not re-checked on the DOL WIOA portal in this run), so the source of record is the eligible agency''s
+    own file: one PDF of 194 pages posted by LCTCS, cut at the Plan Guide''s own blocks and at the plan''s own appendices. The
+    federal Plan Guide''s prompt wording is left out of the text by the ingester''s hook (spec, Perkins plans 2).'
+- id: la-lac-28-bulletin-138
+  sha256: "9095a89828dd58b51503d3d396b2bcbc2b1d6c601676a1dec6617cef6c5128a4"
+  url: https://www.doa.la.gov/media/afgpjvnb/28v163.docx
+  format: docx
+  citation: LAC 28:CLXIII
+  title: 'Bulletin 138: Jump Start Program'
+  identity_text: Bulletin 138
+  doc_type: rule
+  jurisdiction: louisiana
+  issuing_body: Board of Elementary and Secondary Education (BESE); published in the Louisiana Administrative Code by the Office
+    of the State Register, Division of Administration
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - credentials
+  - educators
+  - work-based-learning
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'BESE''s rule for Jump Start, the state''s branding for secondary CTE: the Department''s duty to administer
+    locally developed CTE programs, the Jump Start regional teams and BESE''s annual authorization of regional CTE pathways,
+    program requirements, instructional staff, student participation, and the TOPS Tech Early Start training providers. Louisiana
+    Administrative Code, Title 28 (Education), Part CLXIII, read from the Part''s Word file on the Office of State Register''s
+    page.'
+- id: la-lac-28-bulletin-1674
+  sha256: "69f7285cc44d7ba0ef7d4f0ea01743eba7692698810b319c5a2df8a28fa69842"
+  url: https://www.doa.la.gov/media/v5dd1hxq/28v133.docx
+  format: docx
+  citation: LAC 28:CXXXIII
+  title: 'Bulletin 1674: Safety Manual for Career and Technical Education Programs'
+  identity_text: Bulletin 1674
+  doc_type: rule
+  jurisdiction: louisiana
+  issuing_body: Board of Elementary and Secondary Education (BESE); published in the Louisiana Administrative Code by the Office
+    of the State Register, Division of Administration
+  tags:
+  - governance
+  - educators
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'BESE''s safety manual for CTE programs: the elements of a safety, health and environment program and the safety
+    rules for laboratory instruction that CTE teachers and supervisors follow. Louisiana Administrative Code, Title 28 (Education),
+    Part CXXXIII, read from the Part''s Word file on the Office of State Register''s page.'
+- id: la-lac-28-bulletin-106
+  sha256: "ec685cceed07eea21dfe845637572683fda2eea419c0163407285551478e0a58"
+  url: https://www.doa.la.gov/media/xwlc1dvw/28v65.docx
+  format: docx
+  citation: LAC 28:LXV
+  title: 'Bulletin 106: Agriculture Education Content Standards Curriculum Framework'
+  identity_text: Bulletin 106
+  doc_type: rule
+  jurisdiction: louisiana
+  issuing_body: Board of Elementary and Secondary Education (BESE); published in the Louisiana Administrative Code by the Office
+    of the State Register, Division of Administration
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: BESE's content standards and curriculum framework for the secondary agriculture education (agriscience and agribusiness)
+    CTE courses. Louisiana Administrative Code, Title 28 (Education), Part LXV, read from the Part's Word file on the Office
+    of State Register's page.
+- id: la-lac-28-bulletin-1977
+  sha256: "989046c518d3e31b6c72716f18764aeba5370bc9a221ad0b50932632bac47bb3"
+  url: https://www.doa.la.gov/media/5j2pq3hh/28v67.docx
+  format: docx
+  citation: LAC 28:LXVII
+  title: 'Bulletin 1977: Business Education Content Standards Curriculum Framework'
+  identity_text: Bulletin 1977
+  doc_type: rule
+  jurisdiction: louisiana
+  issuing_body: Board of Elementary and Secondary Education (BESE); published in the Louisiana Administrative Code by the Office
+    of the State Register, Division of Administration
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: BESE's content standards and curriculum framework for the secondary business education CTE courses, including
+    competency and elective courses for career majors. Louisiana Administrative Code, Title 28 (Education), Part LXVII, read
+    from the Part's Word file on the Office of State Register's page.
+- id: la-lac-28-bulletin-107
+  sha256: "164740f8998bf275c70dfb4c50b8c3bee4e8111c59bf7594fd68dba43404be12"
+  url: https://www.doa.la.gov/media/fi3n0t32/28v69.docx
+  format: docx
+  citation: LAC 28:LXIX
+  title: 'Bulletin 107: Health Occupations Content Standards Curriculum Framework'
+  identity_text: Bulletin 107
+  doc_type: rule
+  jurisdiction: louisiana
+  issuing_body: Board of Elementary and Secondary Education (BESE); published in the Louisiana Administrative Code by the Office
+    of the State Register, Division of Administration
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: BESE's content standards and curriculum framework for the secondary health occupations CTE courses. Louisiana
+    Administrative Code, Title 28 (Education), Part LXIX, read from the Part's Word file on the Office of State Register's page.
+- id: la-lac-28-bulletin-108
+  sha256: "c46b30e5cc0044d27bce1af7f02d1d1796f9cd289c1b2e56b29c4a3cf8e93edd"
+  url: https://www.doa.la.gov/media/5b5b552f/28v71.docx
+  format: docx
+  citation: LAC 28:LXXI
+  title: 'Bulletin 108: Marketing Education Content Standards Curriculum Framework'
+  identity_text: Bulletin 108
+  doc_type: rule
+  jurisdiction: louisiana
+  issuing_body: Board of Elementary and Secondary Education (BESE); published in the Louisiana Administrative Code by the Office
+    of the State Register, Division of Administration
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: BESE's content standards and curriculum framework for the secondary marketing education CTE courses. Louisiana
+    Administrative Code, Title 28 (Education), Part LXXI, read from the Part's Word file on the Office of State Register's page.
+- id: la-lac-28-bulletin-109
+  sha256: "fac6ab625288aaf942cd17f09a8cef29bc70c71c117331e074087cc67e2e17de"
+  url: https://www.doa.la.gov/media/gy5lg3pl/28v73.docx
+  format: docx
+  citation: LAC 28:LXXIII
+  title: 'Bulletin 109: Family and Consumer Sciences Content Standards Curriculum Framework'
+  identity_text: Bulletin 109
+  doc_type: rule
+  jurisdiction: louisiana
+  issuing_body: Board of Elementary and Secondary Education (BESE); published in the Louisiana Administrative Code by the Office
+    of the State Register, Division of Administration
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: BESE's content standards and curriculum framework for the secondary family and consumer sciences education CTE
+    courses. Louisiana Administrative Code, Title 28 (Education), Part LXXIII, read from the Part's Word file on the Office
+    of State Register's page.
+- id: la-lac-28-bulletin-110
+  sha256: "f34d671012f26a4f9b88021c7cd9ba3773915fa803e3aa1cca90d6dd6f1b9e6d"
+  url: https://www.doa.la.gov/media/qzdm1o55/28v81.docx
+  format: docx
+  citation: LAC 28:LXXXI
+  title: 'Bulletin 110: Technology Education Content Standards Curriculum Framework'
+  identity_text: Bulletin 110
+  doc_type: rule
+  jurisdiction: louisiana
+  issuing_body: Board of Elementary and Secondary Education (BESE); published in the Louisiana Administrative Code by the Office
+    of the State Register, Division of Administration
+  tags:
+  - programs-of-study
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: BESE's content standards and curriculum framework for technology education, which the text calls career and
+    technical education, with middle school (exploring technology) and high school standards. Louisiana Administrative Code,
+    Title 28 (Education), Part LXXXI, read from the Part's Word file on the Office of State Register's page.
+- id: la-lac-28-bulletin-114
+  sha256: "313d1bcb9bdb25cde52f12bca5afd042a9e83c06ace0f12b512cfc119f87b191"
+  url: https://www.doa.la.gov/media/zlzpahml/28v99.docx
+  format: docx
+  citation: LAC 28:XCIX
+  title: 'Bulletin 114: Trade and Industrial Education Content Standards Curriculum Framework: Automotive, Carpentry, and Welding'
+  identity_text: Bulletin 114
+  doc_type: rule
+  jurisdiction: louisiana
+  issuing_body: Board of Elementary and Secondary Education (BESE); published in the Louisiana Administrative Code by the Office
+    of the State Register, Division of Administration
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: BESE's content standards and curriculum framework for the secondary trade and industrial education courses in
+    automotive, carpentry and welding. Louisiana Administrative Code, Title 28 (Education), Part XCIX, read from the Part's
+    Word file on the Office of State Register's page.
+- id: la-lac-28-bulletin-115
+  sha256: "377d84f50ad56399a39e22e33ac349fccbb53fd3e51cd6d02a70da16e62e552b"
+  url: https://www.doa.la.gov/media/1fbggvah/28v105.docx
+  format: docx
+  citation: LAC 28:CV
+  title: 'Bulletin 115: Trade and Industrial Education Content Standards Curriculum Framework: Drafting; Electricity; and Heating,
+    Ventilating, Air Conditioning, and Refrigeration'
+  identity_text: Bulletin 115
+  doc_type: rule
+  jurisdiction: louisiana
+  issuing_body: Board of Elementary and Secondary Education (BESE); published in the Louisiana Administrative Code by the Office
+    of the State Register, Division of Administration
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: BESE's content standards and curriculum framework for the secondary trade and industrial education courses in
+    drafting, electricity, and heating, ventilating, air conditioning and refrigeration. Louisiana Administrative Code, Title
+    28 (Education), Part CV, read from the Part's Word file on the Office of State Register's page.
+- id: la-lac-28-bulletin-122
+  sha256: "af6cc2b62cc596a5aca082826f02bc91796d30664e94ee4c9194be87af4d8dee"
+  url: https://www.doa.la.gov/media/cbif2ecm/28v127.docx
+  format: docx
+  citation: LAC 28:CXXVII
+  title: 'Bulletin 122: Trade and Industrial Education Curricula'
+  identity_text: Bulletin 122
+  doc_type: rule
+  jurisdiction: louisiana
+  issuing_body: Board of Elementary and Secondary Education (BESE); published in the Louisiana Administrative Code by the Office
+    of the State Register, Division of Administration
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: BESE's trade and industrial education curricula (the NCCER-based construction craft curricula) for secondary
+    courses. Louisiana Administrative Code, Title 28 (Education), Part CXXVII, read from the Part's Word file on the Office
+    of State Register's page.
+- id: la-lac-28-bulletin-128
+  sha256: "e202b74b775c9885306f95cfa2747f14500088cb926c771f09ba1517940866c5"
+  url: https://www.doa.la.gov/media/tj3oxf35/28v143.docx
+  format: docx
+  citation: LAC 28:CXLIII
+  title: 'Bulletin 128: Entrepreneurship Content Standards Curriculum Framework'
+  identity_text: Bulletin 128
+  doc_type: rule
+  jurisdiction: louisiana
+  issuing_body: Board of Elementary and Secondary Education (BESE); published in the Louisiana Administrative Code by the Office
+    of the State Register, Division of Administration
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: BESE's content standards and curriculum framework for entrepreneurship, which its text says also assists technical
+    education teachers in teaching entrepreneurship in their fields. Louisiana Administrative Code, Title 28 (Education), Part
+    CXLIII, read from the Part's Word file on the Office of State Register's page.
+- id: la-lctcs-policy-1-017-technical-education
+  sha256: "8d2b11ce23b7f497631ecf2fd88664248da7e3a8c6a82304cc2ae1427bacfbce"
+  url: https://www.lctcs.edu/policies/files/documents/1.017%20Institutional%20Agreements,%20Transfer,%20and%20Articulation%20(Revised%2012.9.20).pdf
+  format: pdf
+  citation: LCTCS Policy 1.017, LCTCS Internal Transferability, item 2
+  title: 'Institutional Agreements, Transfer, and Articulation: common course numbering and credit for industry-based certifications
+    in technical education (item 2 of LCTCS Internal Transferability)'
+  identity_text: common course numbering across all technical education
+  doc_type: policy
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS) Board of Supervisors
+  tags:
+  - credit-transfer
+  - credentials
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 2. Further, the Board has mandated common course numbering across all technical education
+    section_end_before: Transfer of Coursework from LCTCS Instruction to Postsecondary Instruction of Other
+  why_relevant: 'The one CTE-specific provision of an otherwise general transfer and articulation policy (which belongs to the
+    dual credit, transfer and credit for prior learning corpus, spec Out): the Board''s mandate of common course numbering across
+    all technical education courses, and credit equivalency across LCTCS institutions for students who complete a program of
+    study in a technical education field and gain its industry-based certification or licensure. Cut as a section slice of the
+    Policy (revised 10/9/2019 as printed).'
+- id: la-lctcs-policy-1-024
+  sha256: "60b82809de7d6e69425b843d53ff8619caf5b760cf4282a0099b98c488bca982"
+  url: https://www.lctcs.edu/policies/files/documents/1.024%20CURRICULUM%20DEVELOPMENT%20PROCESS%20AND%20REQUESTS%20%20(Revised%2010.20.21).pdf
+  format: pdf
+  citation: LCTCS Policy 1.024
+  title: Curriculum Development Process and Requests
+  identity_text: CURRICULUM DEVELOPMENT PROCESS AND REQUESTS
+  doc_type: policy
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS) Board of Supervisors
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'How LCTCS approves new programs, modifications (25 percent or more of the coursework), distance delivery and
+    adoptions at its colleges: the Board of Supervisors approves all new programs, the Board of Regents ratifies associate degrees
+    and the C.G.S. and C.A.S., and the Technical Diploma, Certificate of Technical Studies and Career and Technical Certificate
+    need no Regents ratification; submissions must embed industry-based credentials and carry a CIP code. The Policy covers
+    all programs, not only CTE, but it is the approval path of the system''s technical credentials; the owner may move it to
+    the academic program approval corpus (spec, Boundaries).'
+- id: la-lctcs-form-1-024-program-request
+  url: https://www.lctcs.edu/files/documents/policies/1.024FORM.docx
+  format: docx
+  citation: LCTCS Policy 1.024, request form
+  title: 'LCTCS Requests for Programs: New, Modification, and Adoption (downloadable request form)'
+  doc_type: procedure
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS) Board of Supervisors
+  tags:
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form for a college to fill in (spec, Out: forms and blank templates are kept as stubs; Corpus rules 6). Policy
+    1.024 says colleges ''shall complete the LCTCS REQUESTS FOR PROGRAMS: NEW, MODIFICATION, AND ADOPTION form''; the LCTCS
+    policies page, fetched through the Fetcher on 2026-12-04, links this file as ''Downloadable Request Form for New Program
+    and Curriculum Modifications''. The file itself was not fetched.'
+  why_relevant: The form that Policy 1.024 requires for every new program, modification or adoption request.
+- id: la-lctcs-form-workforce-program-approval
+  url: http://form.jotform.com/260544743172153
+  format: html
+  citation: LCTCS Education, Training, and Student Affairs page, form link
+  title: Workforce Program Approval Form (IBC or COC)
+  doc_type: procedure
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS) Board of Supervisors
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A web form for a college to fill in (spec, Out: forms and blank templates are kept as stubs; Corpus rules 6),
+    at a third-party form host (form.jotform.com). The LCTCS Education, Training, and Student Affairs page, fetched through
+    the Fetcher on 2026-12-04, links it as ''WORKFORCE PROGRAM APPROVAL FORM (IBC OR COC)''. It was not fetched.'
+  why_relevant: The form LCTCS provides for a college to request approval of a workforce program (industry-based credential
+    or certificate of occupational completion).
+- id: la-wic-ibc-state-focus-list
+  url: https://www.laworks.net/Downloads/PR/WIC/IBC_StateFocusList.xlsx
+  format: xlsx
+  citation: Industry-Based Certification (IBC) State Focus List
+  title: IBC State Focus List (sheet 'State Focus List')
+  doc_type: procedure
+  jurisdiction: louisiana
+  issuing_body: Louisiana Workforce Investment Council (WIC), which LAC 28:CLXIII.101.C names as approving the statewide industry-based
+    certifications; hosted by the Louisiana Workforce Commission (laworks.net)
+  tags:
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: The list is published as a spreadsheet (.xlsx; the workbook has a sheet 'State Focus List' and a sheet 'LDOE
+    Bundles') and this corpus has no spreadsheet reader (src/ingest.py refuses xlsx). The file was fetched through the Fetcher
+    on 2026-12-04 (HTTP 200, 30,313 bytes) and its sheet names read. The spreadsheet address is printed on LDOE's Jump Start page
+    (doe.louisiana.gov/school-system-leaders/ccr/jump-start, fetched 2026-12-04), so fetching it was allowed. The PDF address that LCTCS's
+    Education, Training, and Student Affairs page prints ('IBC STATE FOCUS LIST', laworks.net .../IBC_StateFocusList.pdf) answered
+    404 on 2026-12-04; a 404 is not a withdrawal. A stub until a spreadsheet reader is added or the owner supplies a text form.
+  why_relevant: The designation list that Bulletin 138 section 101.C makes binding for Jump Start (statewide industry-based
+    certifications 'as approved by Louisiana's Workforce Investment Council') and that Bulletin 741 refers to as the industry-based
+    certification state focus list.
+- id: watch-la-lac-index
+  url: https://www.doa.la.gov/doa/osr/louisiana-administrative-code/
+  format: html
+  citation: Office of the State Register, Louisiana Administrative Code page
+  title: Louisiana Administrative Code
+  doc_type: rule
+  jurisdiction: louisiana
+  issuing_body: Office of the State Register, Louisiana Division of Administration
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The rule index of record: one Word file per Title or Part of the Code. A new, replaced or repealed Part of
+    Title 28 (the BESE Bulletins) shows up here, and the CTE Parts seeded as la-lac-28-bulletin-* are read from it.'
+- id: watch-la-bese-policy
+  url: https://bese.louisiana.gov/policy
+  format: html
+  citation: BESE, Policies/Bulletins page
+  title: Policies/Bulletins
+  doc_type: rule
+  jurisdiction: louisiana
+  issuing_body: Board of Elementary and Secondary Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: BESE's own list of its bulletins (Part CXXXIII, Bulletin 1674, shows 'Revised January 2007' here), with the
+    revision month of each, and its rulemaking docket link. A bulletin added or revised shows up here.
+- id: watch-la-lctcs-policies
+  url: https://www.lctcs.edu/policies
+  format: html
+  citation: LCTCS, Policies page
+  title: LCTCS Policies
+  doc_type: policy
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS) Board of Supervisors
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The system-board policy library: every Board policy (academic, student, finance, personnel, IT) with its revision
+    date, and the forms and templates attached to them. The CTE policies seeded as la-lctcs-policy-* are read from it; a new
+    or revised policy shows up here.'
+- id: watch-la-lctcs-etsa
+  url: https://www.lctcs.edu/education-training-and-student-affairs
+  format: html
+  citation: LCTCS, Education, Training, and Student Affairs page
+  title: Education, Training, and Student Affairs
+  doc_type: procedure
+  jurisdiction: louisiana
+  issuing_body: Louisiana Community and Technical College System (LCTCS) Board of Supervisors
+  tags:
+  - program-approval
+  - credentials
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The division''s page of program approval forms, the industry-based credential lists (IBC Master List, IBC State
+    Focus List) and the workforce program approval form: where a new LCTCS procedure for CTE programs or credentials would be
+    posted.'
+- id: watch-la-ldoe-jump-start
+  url: https://doe.louisiana.gov/school-system-leaders/ccr/jump-start
+  format: html
+  citation: LDOE, Jump Start page
+  title: Jump Start
+  doc_type: procedure
+  jurisdiction: louisiana
+  issuing_body: Louisiana Department of Education
+  tags:
+  - programs-of-study
+  - credentials
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'LDOE''s Jump Start page: the IBC State Focus List, the student transcript IBC matrix, the credential fact sheets
+    and the work-based learning guidance, with links to the policy and graduation pathways pages.'
+- id: watch-la-ldoe-jump-start-policy
+  url: https://doe.louisiana.gov/school-system-leaders/ccr/jump-start/policy-and-program-implementation
+  format: html
+  citation: LDOE, Jump Start Policy and Program Implementation page
+  title: Jump Start Policy and Program Implementation
+  doc_type: procedure
+  jurisdiction: louisiana
+  issuing_body: Louisiana Department of Education
+  tags:
+  - funding
+  - accountability
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The page that lists the state policy guidelines and bulletins for Jump Start (Bulletins 132, 138 and 1674),
+    the Jump Start funding guidance and the Perkins technical support, consortium and CLNA documents. A new Perkins document,
+    bulletin or funding guidance shows up here.
+- id: watch-la-ldoe-jump-start-pathways
+  url: https://doe.louisiana.gov/school-system-leaders/ccr/jump-start/jump-start-graduation-pathways
+  format: html
+  citation: LDOE, Jump Start Graduation Pathways page
+  title: Jump Start Graduation Pathways
+  doc_type: procedure
+  jurisdiction: louisiana
+  issuing_body: Louisiana Department of Education
+  tags:
+  - programs-of-study
+  - credentials
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The page of the Jump Start 2.0 graduation pathway documents (one per career cluster), the pathway briefs and
+    the Universal Course List, which Bulletin 741 section 2319 and Bulletin 138 refer to as the approved pathways and courses.
+    A new or changed pathway shows up here.
+- id: watch-la-legis-revised-statutes
+  url: https://legis.la.gov/legis/Laws_Toc.aspx?folder=75&level=Parent
+  format: html
+  citation: Louisiana Legislature, Revised Statutes table of contents
+  title: Louisiana Revised Statutes (table of contents)
+  doc_type: statute
+  jurisdiction: louisiana
+  issuing_body: Louisiana Legislature
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The statute index of record (Title 17 Education, Title 23 Labor and Worker's Compensation and the others). Its
+    section pages are reached only by postback links that the Fetcher cannot follow (see left_out), so this page is watched
+    for a change in the Title list.
+
+left_out:
+- text: 'Perkins plan file, parts of the 194-page PDF not seeded: the one-page Appendix Guide (PDF page 56), a list of the appendix
+  letters and titles that the eleven appendix documents already carry. The PDF has no ''I. Cover Page'' (the Plan Guide''s form
+  naming the eligible agency, the plan contact and the plan type): it goes from the introduction to ''II. NARRATIVE DESCRIPTIONS''.
+  Where the cover page is filed (the Guide''s I. Cover Page is part of the submission in ED''s Perkins Web Portal) was not checked
+  in this run: ED''s portal is a log-in service and was not fetched. UNVERIFIED, and recorded as a question for the owner.'
+- text: 'Perkins plan currency and WIOA: the plan is the 2020-2023 plan, whose years have ended. The ticket''s leads name FY24-25 updates
+  (state-determined levels of performance, revised CLNA templates; comment period 2024-04-29 to 2024-05-29) and a Perkins-only
+  filing (the 2024 WIOA plan lists no Perkins). None of that could be confirmed in this run: the LCTCS page the ticket names
+  for the plan, lctcs.edu/perkins-v, has no DNS answer through the Fetcher (ConnectError, ''No address associated with hostname'',
+  2026-12-04) and www.lctcs.edu/perkins-v answered 404 (a 404 is not a withdrawal); no link to a Perkins page appears on the
+  LCTCS home page, site map, policies page or Education, Training, and Student Affairs page that were fetched. The DOL WIOA
+  State Plan Portal was not fetched, because no portal address was printed in any page fetched in this run. The plan PDF is
+  held at the address the ticket gave, which redirected to campussuite-storage.s3.amazonaws.com. Whether a later plan, revision
+  or combined-plan Perkins section exists is UNVERIFIED.'
+- text: 'Perkins plan index page: no index page for the plan could be watched. The only page named for it (lctcs.edu/perkins-v) is unreachable
+  (see above), so the plan itself is the only Perkins-plan entry and nothing in the seed list will raise a ''review the seed
+  list'' report if LCTCS posts a new plan.'
+- text: 'LDOE Jump Start Policy and Program Implementation page (doe.louisiana.gov/school-system-leaders/ccr/jump-start/policy-and-program-implementation),
+  fetched 2026-12-04 and reconciled by title: Bulletin 138 and Bulletin 1674 are seeded (read from the Office of State Register''s
+  Word files, which that page''s PDFs at bese.louisiana.gov match by name); Bulletin 132 (Course Choice Program) and the ''Supplemental
+  Course Allocation/Course Choice'' and ''Links to the Course Choice Catalog'' rows are general K-12 course choice, not CTE-specific,
+  and were not read. The Perkins rows (Perkins Consortium one-pager, Perkins and Work-Based Learning one-pager, Perkins Allocability
+  Flow Chart, 2025-2026 and 2026-2027 Carl Perkins Technical Support, 2024-2025 CLNA Feedback, 2024-2025 CLNA Targeted Support,
+  2024-2025 Perkins Comprehensive Local Needs Assessment), the funding rows (CDF Allocation Guidance, CDF Eligible Courses,
+  Jump Start Funding Guidance for 2023-2024, 2024-2025 and 2025-2026) and the ''Tax Incentive for Employers Hiring Apprentices
+  and Interns (HB 533)'' row are LDOE guidance, technical support, one-year funding guidance and templates; their links were
+  not fetched, and no instrument read in this run makes any of them binding. The owner may add the CLNA template, the funding
+  guidance or the technical support documents as procedures. ''TOPS Tech Course Requirements'' and ''TOPS University Diploma
+  Requirements'' belong to student aid (corpus 5) by name and were not read. ''Louisiana High School Graduation Requirements''
+  is general K-12 and was not read.'
+- text: 'LDOE Jump Start page (doe.louisiana.gov/school-system-leaders/ccr/jump-start) and its Graduation Pathways page, fetched 2026-12-04:
+  the Jump Start 2.0 graduation pathway documents (11 ''Jump Start 2.0 Pathways'' PDFs, one per career cluster, the Computing
+  and Cybersecurity, Digital Design and Emergent Media and Environmental Protection and Sustainability briefs, the Pre-Educator
+  and the three STEM Renaissance pathway documents, the Universal Course List and the April Dunn Act adaptation note), about
+  30 credential fact sheets (ASE, CompTIA, NCCER and others), the Student Transcript System IBC Matrix (.xlsx), the work-based
+  learning guidance, Building Quality CTE Programs, the summer internship documents, the Fast Forward and convention session
+  handouts, catalogs and reports, and the zip files. They are LDOE implementation guidance, handouts and data; their links were
+  not fetched. Bulletin 741 section 2319 says a Jump Start graduation pathway consists of at least nine CTE credits ''selected
+  from courses approved for the graduation pathway'' and refers to BESE-approved Jump Start STEM pathways, but it names no file,
+  so no instrument read in this run makes these documents binding. The owner may add the pathway documents and the Universal
+  Course List as procedures or designation lists. The page is watched (watch-la-ldoe-jump-start and watch-la-ldoe-jump-start-pathways).'
+- text: 'Statutes: none seeded, and this is the main gap. The Louisiana Legislature''s Revised Statutes table of contents (legis.la.gov/legis/Laws_Toc.aspx?folder=75&level=Parent,
+  printed on the Legislature''s Laws page and fetched 2026-12-04) lists the Titles, but its Title and section links are ''javascript:__doPostBack(...)''
+  links, and the Fetcher makes GET requests only. The section pages (Law.aspx?d=...) have addresses only as numeric ids; the
+  two such addresses printed on the pages fetched are Law.aspx?d=206416 (La. Const. Art. III, Section 2, on the Legislature''s home
+  page) and Law.aspx?d=206576 (''Relevant passages from the 1974 Constitution'', on the Board of Regents'' policies page); neither is a CTE
+  statute. No official page fetched in
+  this run prints the address of any Revised Statute. Guessing addresses is not allowed, and no other client was used, so the
+  statutes the Louisiana rules cite as their authority were not read. Those printed in the fetched Bulletin 138 are R.S. 17:7,
+  17:183.2, 17:2930, 17:3048.5, 17:4002.4 and 23:2065 (the Workforce Investment Council''s approval of industry-based certifications);
+  Bulletin 741''s authority notes cite R.S. 17:24.4 and others, and the Board of Regents'' Academic Affairs policies page cites
+  R.S. 17:1875 and 17:3139.2 (Centers of Excellence). Whether the Legislature''s site can be read by GET (an address list or
+  an export) is a question for the owner, as is whether the statutes should be stubs: no section address was printed, so a stub would have to carry
+  the table of contents address as its url, which is not the address of any section; none was made. The Revised Statutes table of
+  contents is watched (watch-la-legis-revised-statutes).'
+- text: 'Executive orders: none seeded. The Governor''s executive order list (gov.louisiana.gov/news?cat=11, fetched 2026-12-04) is
+  loaded by script (''Load More''; the fetched page prints ''No results matching your search criteria were found''), so no row
+  could be reconciled. The only orders linked from the Governor''s home page in the fetched bytes are three 2026 orders (JML
+  26-038 on the suspension of closed party primary elections, JML 26-114 and 26-115, renewals of states of emergency); none
+  is about CTE. No executive order on CTE was identified.'
+- text: 'Louisiana Administrative Code (www.doa.la.gov/doa/osr/louisiana-administrative-code/, fetched 2026-12-04), Title 28 Parts read
+  and seeded as la-lac-28-bulletin-*: CLXIII (Bulletin 138), CXXXIII (Bulletin 1674), LXV (106), LXVII (1977), LXIX (107), LXXI
+  (108), LXXIII (109), LXXXI (110), XCIX (114), CV (115), CXXVII (122) and CXLIII (128). Each Part is one Word file, read whole
+  by the toolkit. Part CXXV (Bulletin 121, Students Teaching and Reaching) was read and left out: it is the pre-educator course
+  framework, and it prints none of the CTE terms of _meta/domain.yml (the owner may add it as a policy-level rule if STAR is
+  counted as CTE). Part CXV (Bulletin 741, Louisiana Handbook for School Administrators) holds CTE provisions inside a general
+  handbook (section 2319 the Career Diploma, 2371 to 2397 on CTE course offerings, credit and career options, 3103 to 3113 on
+  CTE teachers, scheduling, student organizations and work-based learning): the Word file on the Register''s page can only be
+  read whole (the shared reader ignores a slice, src/states/__init__.py), which would put the whole handbook in a CTE corpus,
+  and the BESE PDF of it (bese.louisiana.gov/docs/default-source/policy-page/28v115-(2).pdf, fetched 2026-12-04, 107 pages)
+  is set in two columns that pdftotext -layout interleaves, so a section cut would not be faithful. The same is true of Part
+  CXXXI (Bulletin 746, teacher certification, which has CTE credentials; BESE posts only a Word file). The owner may decide
+  how to hold those CTE sections. The other Parts of Title 28 and the other Titles (such as Title 28 Parts III to IX, Higher
+  Education, Title 40 Labor and Employment and the Title 46 professional standards) were not read: out by title as general education,
+  workforce or licensing rules.'
+- text: 'BESE Policies/Bulletins page (bese.louisiana.gov/policy, fetched 2026-12-04), reconciled: the bulletins on it that are CTE
+  are the twelve seeded above. Bulletin 1674 shows ''Revised January 2007'' there, and the Register''s Part CXXXIII prints promulgation
+  notes from LR 33:45 to LR 33:83, all January 2007. The Rulemaking Docket and Petition for Rulemaking rows, the BESE Code (Part
+  I) and the other bulletins (accountability, assessment, pupil progression, special education, early childhood, charter schools,
+  scholarships and the content standards for the academic subjects) are not CTE-specific and were not read.'
+- text: 'LCTCS policies page (www.lctcs.edu/policies, fetched 2026-12-04; 153 file links), reconciled: seeded are Policies 1.017
+  (item 2 only, a section slice) and 1.024 (read whole). Read and left out: 1.001 (degrees, diplomas
+  and awards: it names the credentials and prints none of the CTE terms), 1.007 (course and program classifications: CIP designations,
+  no CTE term), 1.023 (credit for prior learning, corpus 4, and no CTE term), 1.040 (programs for residents of correctional
+  facilities: 146 words, no CTE term), 2.014 (Centers of Excellence, which partner a college with business and industry to train
+  a skilled workforce: the only CTE term printed is ''program of study'', twice, in application questions about the enrollment
+  and student success of any program, so it was left to the owner). Policy 1.017''s other provisions (cross enrollment, transfer,
+  articulation agreements, dual enrollment guidelines) are corpus 4''s by the spec''s Boundaries. 1.101 to 1.106 (WorkReady
+  U, adult education) go to corpus 2 by title and were not read. The other policies (admissions, grades, student conduct, finance,
+  personnel, facilities, information technology, Title IX, the free expression reports and the Act 419 report) were not read:
+  out by title as general system or college administration. The link ''LCTCS Credit for Prior Learning matrices and crosswalks''
+  (a SharePoint folder), ''CIP Programs Crosswalked to Star Ratings May 2017'' (a 2017 list of Louisiana Workforce Commission
+  star ratings by CIP code, read in part; Policy 1.024 names CIP codes but not this list, so no instrument makes it binding;
+  the owner may add it as a designation list), the Strategic Plans page and the Rank and Promotion, Operational Procedures for
+  High School Equivalency, International Education and Disclosure of Outside Employment documents were not seeded. The Incident
+  Report and Quarterly Report forms and the other forms on the page are out by type.'
+- text: 'LCTCS Education, Training, and Student Affairs page (www.lctcs.edu/education-training-and-student-affairs, fetched 2026-12-04),
+  rows reconciled: ''Workforce Program Approval Form (IBC or COC)'' (stub), ''IBC State Focus List'' (stub as la-wic-ibc-state-focus-list:
+  the PDF address printed there answered 404; the stub''s url, the spreadsheet at the same host, is the address LDOE''s Jump Start page prints), ''Jump Start'' (link to
+  the LDOE page, watched), ''LCTC Policies'' (watched), ''IBC Master List'' (the ''Active IBCs with ACCR BODY (3-20-2026)''
+  PDF, fetched and read in part: the LCTCS Master IBC List, a table of IBC codes, descriptions and accrediting bodies; Policy
+  1.024 requires submissions to embed industry-based credentials but does not name this list, so no instrument read in this
+  run makes it binding; the owner may add it as a designation list), ''Academic Program Addition/Modification Request'' (a web
+  form, form.jotform.com, not fetched; academic program approval is corpus 3''s, spec Out), ''BOR Program Proposal'' (a Board
+  of Regents page, corpus 3), ''FY25 Workforce Training Fund RR IBC Allocation'' and ''Healthcare Expansion FY25'' (one-year
+  funding documents, not fetched), ''CNA Exam Blueprint'' (an exam blueprint, not fetched), ''Louisiana STAR Job Search'' and
+  ''Lightcast'' (a job search and a labor market tool), and the ''LSU'' and ''NSU'' transfer agreements (agreements are stubs
+  by type, and transfer is corpus 4).'
+- text: 'Board of Regents (www.laregents.edu, Academic Planning page and Academic Affairs Policies page, fetched 2026-12-04; the host
+  challenged the Python client and the Fetcher''s curl transport read them, as its toolkit rules allow): the Regents'' Academic
+  Affairs policies govern degree program approval, the Curriculum Inventory (CRIN), credential naming, centers of excellence
+  and general transfer, which are corpus 3 and corpus 4''s by the spec''s Boundaries. Their text prints the CTE terms only in
+  the credential abbreviation list (CTC, CTS, TD) and in ''highly technical'' baccalaureate degrees, so no Regents policy was
+  seeded. The Louisiana Occupation Areas 2024 list, the Three-Year Academic Plan template and the proposal forms are lists and
+  forms for academic planning, not seeded.'
+- text: 'Hosts that did not answer or were challenged, 2026-12-04: lctcs.edu (no DNS answer, ConnectError); www.lctcs.edu/perkins-v
+  (404); www.laworks.net IBC_StateFocusList.pdf (404). www.laregents.edu challenged the Python client; the Fetcher''s curl transport
+  (ADR-0018) then returned the pages. No host returned 403 or 429, and nothing was retried in a loop.'
+- text: 'WorkReady U / adult education and the Louisiana Workforce Commission: WorkReady U (LCTCS''s adult education network, Policies
+  1.101 to 1.106, and Bulletin 120 on adult education data) is WIOA Title II adult education, out of this corpus (spec, Out:
+  corpus 2). Workforce Commission rules (LAC Title 40) and apprenticeship were not read: apprenticeship law is in no corpus.'
+- text: 'Read, seeded in an earlier build and now left out because they print none of the CTE terms of _meta/domain.yml and apply to
+  every program: LCTCS Policy 1.003 (Elements of Two-Year Institutional Missions: it names ''Secondary School/Career and Technical
+  Educational Development'' as one element of a college''s mission, but prints no term of cte_terms and is the system-board mission policy
+  for all programs) and LCTCS Policy 1.047 (Program Health Index: it reviews ''academic, career and technical instructional credit
+  programs'' alike, and prints no term of cte_terms), with Policy 1.047''s two attached reporting templates (Non Transfer Program Template,
+  https://www.lctcs.edu/policies/files/documents/1.047TemplateNonTransferProgram.pdf, and Transfer Program Template,
+  https://www.lctcs.edu/policies/files/documents/1.047TemplateTransferProgram%20(1).pdf, which the LCTCS policies page, fetched 2026-12-04,
+  links; they were stubs and were not fetched). A provision that applies to all programs goes to the corpus that owns its subject
+  (domain.yml, inclusion test). The owner may add them, with a term such as ''career and technical educational'', which Policy 1.003
+  prints and no other instrument of this list needs.'
