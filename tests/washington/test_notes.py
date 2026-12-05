@@ -48,3 +48,17 @@ def test_a_plan_block_says_what_was_taken_and_what_was_left_out():
 def test_an_ospi_page_says_links_lose_their_address():
     n = notes({"id": "x", "citation": "x"}, OSPI, "procedure", "ospi.k12.wa.us")
     assert "address" in n
+
+
+def test_a_plan_block_no_longer_says_the_lists_numbers_and_bullets_are_left_out():
+    """The shared reader writes the marker a browser draws for a list item, so the note that said the opposite is untrue."""
+    n = notes({"id": "x", "citation": "Washington WIOA Combined State Plan, x"}, DOL, "perkins_plan", "wioaplans.dol.gov")
+    assert "are not written" not in n
+    assert "list item opens with" in n
+
+
+def test_a_policy_slice_and_an_ospi_page_say_a_list_item_opens_with_its_marker_and_an_image_is_written_as_its_alt_text():
+    p = notes({"id": "x", "citation": "SBCTC Policy Manual 4.40 to 4.40.30"}, SBCTC, "policy", "www.sbctc.edu", S40)
+    o = notes({"id": "x", "citation": "x"}, OSPI, "procedure", "ospi.k12.wa.us")
+    assert "list item opens with" in p
+    assert "list item opens with" in o and "[Image: alternative text]" in o

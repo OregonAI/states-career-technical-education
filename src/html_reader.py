@@ -114,11 +114,16 @@ def decode(raw: bytes) -> str:
         return raw.decode("cp1252", errors="replace")
 
 
-def parse(raw: bytes) -> Node:
+def parse_text(page: str) -> Node:
+    """The tree of a page (or a cut of one) that is already text: nothing is decoded."""
     tb = TreeBuilder()
-    tb.feed(decode(raw))
+    tb.feed(page)
     tb.close()
     return tb.root
+
+
+def parse(raw: bytes) -> Node:
+    return parse_text(decode(raw))
 
 
 def find(node, pred):

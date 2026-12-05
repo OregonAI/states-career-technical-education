@@ -219,3 +219,9 @@ def test_a_state_may_have_each_links_target_written_after_its_text():
     assert html_reader.render(html_reader.parse(raw), link=target) == [
         "See the rule [/rules/88-29a-1] and the top.", "form [https://example.test/x] | plain"]
     assert html_reader.render(html_reader.parse(raw)) == ["See the rule and the top.", "form | plain"]
+
+
+def test_text_already_decoded_is_read_as_it_is_and_not_decoded_again():
+    """`parse_text` takes a page (or a cut of one) that is already text; a charset it happens to declare is not applied."""
+    page = '<html><head><meta charset="iso-8859-1"></head><body><p>café ’</p></body></html>'
+    assert html_reader.render(html_reader.parse_text(page)) == ["café ’"]

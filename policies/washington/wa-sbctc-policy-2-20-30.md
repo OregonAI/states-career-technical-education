@@ -21,10 +21,11 @@ conversion_notes: 'The source serves each chapter of the Policy Manual as one pa
   policy text from the line ''2.20.30 Certification of professional-technical personnel'' to the line
   before ''2.30 Board Classification and Compensation of Employees'', as the page''s policy accordion
   prints it: headings, paragraphs, lists and the policy history table that follows the policies. One line
-  per block element or list item, a table row on one line with its cells joined by '' | ''; links keep
-  their text and lose their address; the page''s navigation, search form and print button are not read.
-  The policy history table is the page''s table for the whole section it ends, so a row can concern a
-  neighbouring policy outside the slice; it prints revision dates, not an effective date, so none is recorded.'
+  per block element or list item (a list item opens with the marker a browser draws for it: `- `, a number
+  or a letter), a table row on one line with its cells joined by '' | ''; links keep their text and lose
+  their address; the page''s navigation, search form and print button are not read. The policy history
+  table is the page''s table for the whole section it ends, so a row can concern a neighbouring policy
+  outside the slice; it prints revision dates, not an effective date, so none is recorded.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -62,4 +63,4 @@ SBCTC Resolution 04-03-04 | Reciprocity of professional-technical education cert
 
 ## Curator notes
 
-The source serves each chapter of the Policy Manual as one page; this document is the policy text from the line '2.20.30 Certification of professional-technical personnel' to the line before '2.30 Board Classification and Compensation of Employees', as the page's policy accordion prints it: headings, paragraphs, lists and the policy history table that follows the policies. One line per block element or list item, a table row on one line with its cells joined by ' | '; links keep their text and lose their address; the page's navigation, search form and print button are not read. The policy history table is the page's table for the whole section it ends, so a row can concern a neighbouring policy outside the slice; it prints revision dates, not an effective date, so none is recorded.
+The source serves each chapter of the Policy Manual as one page; this document is the policy text from the line '2.20.30 Certification of professional-technical personnel' to the line before '2.30 Board Classification and Compensation of Employees', as the page's policy accordion prints it: headings, paragraphs, lists and the policy history table that follows the policies. One line per block element or list item (a list item opens with the marker a browser draws for it: `- `, a number or a letter), a table row on one line with its cells joined by ' | '; links keep their text and lose their address; the page's navigation, search form and print button are not read. The policy history table is the page's table for the whole section it ends, so a row can concern a neighbouring policy outside the slice; it prints revision dates, not an effective date, so none is recorded.

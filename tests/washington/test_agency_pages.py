@@ -45,7 +45,7 @@ def test_a_policy_slice_runs_from_its_heading_to_the_line_before_the_next_headin
 
 def test_a_list_item_is_one_line_and_a_table_row_is_one_line_with_cells_joined_by_a_bar():
     lines = sbctc(S40).splitlines()
-    assert any(l.startswith("Sets rules/procedures/guidelines, developed in cooperation with the college system,") for l in lines)
+    assert any(l.startswith("1. Sets rules/procedures/guidelines, developed in cooperation with the college system,") for l in lines)
     assert "Action | Description | Revision Date" in lines
 
 
@@ -120,8 +120,8 @@ def test_a_plan_block_leaves_out_the_portals_prompt_the_navigation_and_the_foote
 
 def test_a_list_item_is_one_line_in_source_order():
     lines = dol().splitlines()
-    assert "The Washington state agencies entrusted with administering the Perkins plan are committed to the following values, which prioritize equity and access for individuals served by Perkins:" in lines
-    assert "Using quantitative and qualitative data to inform decisions," in lines
+    assert "- The Washington state agencies entrusted with administering the Perkins plan are committed to the following values, which prioritize equity and access for individuals served by Perkins:" in lines
+    assert "- Using quantitative and qualitative data to inform decisions," in lines      # a bullet the browser draws
 
 
 def test_a_block_with_an_empty_answer_is_refused():
@@ -215,7 +215,7 @@ def test_a_prompt_the_state_pasted_into_its_answer_is_left_out_with_the_portals_
     assert "Consistent with section 122(e)(1) of Perkins V" not in t
     assert "Describe opportunities for the public to comment" not in t
     assert t.splitlines()[2] == "Introduction"                         # the state's own words stay
-    assert "Using quantitative and qualitative data to inform decisions," in t.splitlines()
+    assert "- Using quantitative and qualitative data to inform decisions," in t.splitlines()
 
 
 def test_a_prompt_is_left_out_with_its_item_number_and_when_the_state_reworded_its_start():
@@ -274,3 +274,37 @@ def test_a_numbered_line_that_mixes_a_guide_sentence_with_a_sentence_of_the_stat
                       "in total. Exiter: Not enrolled in the CTC system the following year excluding enrollments in "
                       "baccalaureate programs."]
     assert not any(l.startswith("(i) earned at least 12 credits") for l in lines)      # the Guide's alone: still left out
+
+
+# ---- the pages are read by the shared html_reader (issue #100): what it adds to Washington's own flattener ----------
+
+def test_a_numbered_list_of_a_policy_keeps_the_numbers_the_page_prints():
+    lines = sbctc(S40).splitlines()
+    assert any(l.startswith("1. Sets rules/procedures/guidelines, developed in cooperation with the college system,") for l in lines)
+    assert any(l.startswith("2. Requires that colleges certify professional-technical staff and faculty") for l in lines)
+
+
+def test_a_bulleted_list_of_an_ospi_page_keeps_its_bullets():
+    assert "- Equivalency Credit Toolkit Implementation Guide (2026)" in ospi().splitlines()
+
+
+def test_an_image_the_page_prints_with_alt_text_is_disclosed_where_it_sits():
+    snapshot = (ROOT / "_meta" / "snapshots" / "wa-ospi-cte-approval.html").read_bytes()
+    assert "[Image: Career and Technical Education Logo]" in text(snapshot, "procedure", None, "ospi.k12.wa.us").splitlines()
+
+
+def test_words_the_page_sets_in_separate_paragraphs_of_one_table_cell_are_not_run_together():
+    """Block II.D's table cell prints `... within their four-year cohort.` and `CTE Participant Definition: ...` in two
+    paragraphs; the flattener joined them as `cohort.CTE Participant`."""
+    snapshot = (ROOT / "_meta" / "snapshots" / "wa-perkins-plan-ii-d.html").read_bytes()
+    t = dol(snapshot)
+    assert "within their four-year cohort. CTE Participant Definition:" in t
+    assert "cohort.CTE" not in t
+
+
+def test_the_pasted_prompt_rule_reads_a_list_item_without_the_marker_the_reader_adds():
+    """A short heading of the state's own is kept when it is a paragraph (the test above); it is kept as a list item too,
+    and with its bullet."""
+    item = DOL_FULL.replace(b"<p style=\"font-weight: bold; \">Introduction</p>", (
+        b"<p style=\"font-weight: bold; \">Introduction</p><ul><li>Describe opportunities for the public</li></ul>"), 1)
+    assert "- Describe opportunities for the public" in dol(item).splitlines()

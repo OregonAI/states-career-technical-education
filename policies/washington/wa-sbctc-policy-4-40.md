@@ -12,7 +12,7 @@ issuing_body: Washington State Board for Community and Technical Colleges
 source_url: https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/chapter-4.aspx
 source_format: html
 retrieved: '2026-11-19'
-source_sha256: 2f2163e0c12a006bd2827f32cd281c5a49773034ad152c6f3f48c0781c6d58f6
+source_sha256: 1ef291925db433c11b43e6e99007b6bc209f1ffa3148f513afdeebac41e70b0c
 effective_date: null
 source_version: ''
 status: current
@@ -20,11 +20,12 @@ content_mode: verbatim
 conversion_notes: 'The source serves each chapter of the Policy Manual as one page; this document is the
   policy text from the line ''4.40 Professional-Technical Programs'' to the line before ''4.50 Basic Education
   for Adults'', as the page''s policy accordion prints it: headings, paragraphs, lists and the policy
-  history table that follows the policies. One line per block element or list item, a table row on one
-  line with its cells joined by '' | ''; links keep their text and lose their address; the page''s navigation,
-  search form and print button are not read. The policy history table is the page''s table for the whole
-  section it ends, so a row can concern a neighbouring policy outside the slice; it prints revision dates,
-  not an effective date, so none is recorded.'
+  history table that follows the policies. One line per block element or list item (a list item opens
+  with the marker a browser draws for it: `- `, a number or a letter), a table row on one line with its
+  cells joined by '' | ''; links keep their text and lose their address; the page''s navigation, search
+  form and print button are not read. The policy history table is the page''s table for the whole section
+  it ends, so a row can concern a neighbouring policy outside the slice; it prints revision dates, not
+  an effective date, so none is recorded.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -54,24 +55,24 @@ Requires SBCTC approval of all professional-technical degree and certificate pro
 
 4.40 Professional-Technical Programs
 All professional-technical degree and certificate programs must be approved by the SBCTC prior to course or program implementation (see RCW 28B.50.090(7)(c)). As part of this responsibility, the SBCTC:
-Sets rules/procedures/guidelines, developed in cooperation with the college system, that provide for the approval of all proposed new professional/technical programs, curriculum modifications and program title changes (see Professional/Technical Program Approval Process; Work-Based Learning Programs under Policy Resources below).
-Requires that colleges certify professional-technical staff and faculty (see WAC 131-16-070 through WAC 131-16-095).
+1. Sets rules/procedures/guidelines, developed in cooperation with the college system, that provide for the approval of all proposed new professional/technical programs, curriculum modifications and program title changes (see Professional/Technical Program Approval Process; Work-Based Learning Programs under Policy Resources below).
+2. Requires that colleges certify professional-technical staff and faculty (see WAC 131-16-070 through WAC 131-16-095).
 4.40.10 Centers of Excellence
 Washington State’s Centers of Excellence link business, industry, labor and the state’s educational systems to create a highly skilled and readily available workforce critical to the success of the state’s economy. Each center is funded by the State Board and is housed at a community or technical college. (see RCW 28B.50.092; Centers of Excellence under Policy Resources below).
 Each Center of Excellence follows five core expectations:
-Economic Development Focus
-Industry Sector Strategy Focus
-Education, Innovation and Efficiency Focus
-Data and Industry Standards to Inform Workforce Supply/Demand Focus
-Leading with Equity and Access
+1. Economic Development Focus
+2. Industry Sector Strategy Focus
+3. Education, Innovation and Efficiency Focus
+4. Data and Industry Standards to Inform Workforce Supply/Demand Focus
+5. Leading with Equity and Access
 The State Board will conduct an onsite assessment of the Center of Excellence not to exceed every three years. The assessment will consist of the following:
-Evaluate the work of the center
-Consider industry demand
-Provide system guidance
-Feedback highlighting center accomplishments and challenges
-Interacts with leadership of the college
-Incorporates system leadership recommendations
-Reaffirms the host college’s interest in and support for hosting the center
+1. Evaluate the work of the center
+2. Consider industry demand
+3. Provide system guidance
+4. Feedback highlighting center accomplishments and challenges
+5. Interacts with leadership of the college
+6. Incorporates system leadership recommendations
+7. Reaffirms the host college’s interest in and support for hosting the center
 4.40.20 Advisory Committees for Professional-Technical programs
 Each community and technical college or college district is required to have an industry advisory committee for each program and to follow approved College Advisory Committee Procedures (see RCW 28B.50.252; College Advisory Committee Procedures under Policy Resources below).
 4.40.30 Apprenticeship Programs
@@ -79,11 +80,11 @@ Apprenticeship programs are an earn and learn training model that combines paid 
 State law allows the SBCTC to provide WSATC with recommendations on matters of apprentice-related and supplemental instruction, coordination of instruction with job experiences, and instructor qualifications. Many Washington Registered Apprenticeship programs choose to partner with one of the 34 community and technical colleges within our system to provide the associated RSI. Apprentices taking related supplemental instruction through community or technical college partnership are entitled to a 50% tuition and fee waiver (see RCW 49.04.010(2), WAC 296-05-015, WAC 131-28-026 (4)(b), and Apprenticeship Programs under Policy resources below. For faculty coding information, see SBCTC Policy Manual 2.35, Classification of Employees).
 Federally registered apprenticeship programs are also governed by law, and provide a framework that supports an enhanced, modernized apprenticeship system. The Office of Apprenticeship has responsibility for registering apprenticeship programs and apprentices; providing technical assistance; conducting reviews for compliance; and quality assurance assessments (see Title 29 CFR part 29 subpart A).
 Policy resources
-Professional Technical Programs
-Centers of Excellence
-College Advisory Committee Procedures
-Work Based Learning Programs
-Apprenticeship Programs
+- Professional Technical Programs
+- Centers of Excellence
+- College Advisory Committee Procedures
+- Work Based Learning Programs
+- Apprenticeship Programs
 Policy history
 Action | Description | Revision Date
 Passage of E2SSB 5600 | Creation of industry sector-based platforms to collaborate with relevant Centers of Excellence. | 3/24/2022
@@ -95,4 +96,4 @@ Board Resolution 04-03-03 | Tuition charges for certain ungraded courses (revise
 
 ## Curator notes
 
-The source serves each chapter of the Policy Manual as one page; this document is the policy text from the line '4.40 Professional-Technical Programs' to the line before '4.50 Basic Education for Adults', as the page's policy accordion prints it: headings, paragraphs, lists and the policy history table that follows the policies. One line per block element or list item, a table row on one line with its cells joined by ' | '; links keep their text and lose their address; the page's navigation, search form and print button are not read. The policy history table is the page's table for the whole section it ends, so a row can concern a neighbouring policy outside the slice; it prints revision dates, not an effective date, so none is recorded.
+The source serves each chapter of the Policy Manual as one page; this document is the policy text from the line '4.40 Professional-Technical Programs' to the line before '4.50 Basic Education for Adults', as the page's policy accordion prints it: headings, paragraphs, lists and the policy history table that follows the policies. One line per block element or list item (a list item opens with the marker a browser draws for it: `- `, a number or a letter), a table row on one line with its cells joined by ' | '; links keep their text and lose their address; the page's navigation, search form and print button are not read. The policy history table is the page's table for the whole section it ends, so a row can concern a neighbouring policy outside the slice; it prints revision dates, not an effective date, so none is recorded.

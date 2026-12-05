@@ -11,15 +11,16 @@ issuing_body: Office of Superintendent of Public Instruction
 source_url: https://ospi.k12.wa.us/student-success/career-technical-education-cte/cte-resources-essentials/statewide-course-equivalencies
 source_format: html
 retrieved: '2026-11-19'
-source_sha256: ea13ddce40aa2fcfbc33cd49db16f7eaf2fe0cbcfd730727b358894a52f3b7d8
+source_sha256: 12dbcd16ca7d3e28753bb73fa3fd8474b521d23545ba93d89396f55a7913caca
 effective_date: null
 source_version: ''
 status: current
 content_mode: verbatim
 conversion_notes: 'Text of the page''s main region from its heading: the callout, the body and its tables,
-  one line per block element or list item, a table row on one line with its cells joined by '' | ''. Links
-  keep their text and lose their address; the newsletter sign-up link, the site navigation and the footer
-  are not read.'
+  one line per block element or list item (a list item opens with the marker a browser draws for it: `-
+  `, a number or a letter), a table row on one line with its cells joined by '' | ''; an image is written
+  as [Image: alternative text]. Links keep their text and lose their address; the newsletter sign-up link,
+  the site navigation and the footer are not read.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -52,13 +53,13 @@ CTE Staff Directory
 Career and Technical Education (CTE) equivalencies provide the opportunity to meet core subject area learning standards and aligned CTE courses within a single CTE course.
 The use of CTE equivalencies to complete courses required for graduation supports students' flexibility and choice while on their way to obtaining a meaningful diploma. Statewide equivalency frameworks were built in collaboration with educators and business and industry partners to meet students' interests, local economies, and workforce needs.
 Resources
-Equivalency Credit Toolkit Implementation Guide (2026)
-Guidance on Modifying Hours
-Course Equivalency Certificate Template
-State Equivalency Certificate Template
-Course Equivalency Waiver Application
-Course Equivalency Frameworks Application Form
-Course Equivalency Framework Template
+- Equivalency Credit Toolkit Implementation Guide (2026)
+- Guidance on Modifying Hours
+- Course Equivalency Certificate Template
+- State Equivalency Certificate Template
+- Course Equivalency Waiver Application
+- Course Equivalency Frameworks Application Form
+- Course Equivalency Framework Template
 Statewide Equivalencies
 CIP Code | CTE Course/Framework | Equivalency | Program Area
 110701 | AI Literacy for Civic Engagement | Social Studies | Business & Marketing
@@ -143,4 +144,4 @@ CIP Code | CTE Course/Framework | Equivalency | Program Area
 
 ## Curator notes
 
-Text of the page's main region from its heading: the callout, the body and its tables, one line per block element or list item, a table row on one line with its cells joined by ' | '. Links keep their text and lose their address; the newsletter sign-up link, the site navigation and the footer are not read.
+Text of the page's main region from its heading: the callout, the body and its tables, one line per block element or list item (a list item opens with the marker a browser draws for it: `- `, a number or a letter), a table row on one line with its cells joined by ' | '; an image is written as [Image: alternative text]. Links keep their text and lose their address; the newsletter sign-up link, the site navigation and the footer are not read.
