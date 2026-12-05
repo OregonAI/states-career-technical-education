@@ -18,7 +18,8 @@ source_version: ''
 status: current
 content_mode: verbatim
 conversion_notes: 'Text taken from the page''s main content region: its heading and body, one line per
-  paragraph, heading, list item (''- '') and table row (cells joined by '' | ''); an image that has alternative
+  paragraph, heading, list item (''- '' for a bullet; an ordered item carries the marker the page prints
+  for it: 1., a., A., i. or I.) and table row (cells joined by '' | ''); an image that has alternative
   text is written as [Image: alt text]. The site header, page-menu dropdown, feedback panel, banner carousel,
   footer and scripts are removed. The page serves the whole procedure; this document is its first line
   (the page heading) and the lines from the line beginning ''Occupational program'' to the line before
@@ -208,4 +209,4 @@ Subpart C. Program Credit Length Waivers for Associate and Baccalaureate Degrees
 
 ## Curator notes
 
-Text taken from the page's main content region: its heading and body, one line per paragraph, heading, list item ('- ') and table row (cells joined by ' | '); an image that has alternative text is written as [Image: alt text]. The site header, page-menu dropdown, feedback panel, banner carousel, footer and scripts are removed. The page serves the whole procedure; this document is its first line (the page heading) and the lines from the line beginning 'Occupational program' to the line before the one beginning 'Subpart D. Clock hour to credit equivalence'.
+Text taken from the page's main content region: its heading and body, one line per paragraph, heading, list item ('- ' for a bullet; an ordered item carries the marker the page prints for it: 1., a., A., i. or I.) and table row (cells joined by ' | '); an image that has alternative text is written as [Image: alt text]. The site header, page-menu dropdown, feedback panel, banner carousel, footer and scripts are removed. The page serves the whole procedure; this document is its first line (the page heading) and the lines from the line beginning 'Occupational program' to the line before the one beginning 'Subpart D. Clock hour to credit equivalence'.
