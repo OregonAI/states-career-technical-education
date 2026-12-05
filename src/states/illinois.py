@@ -145,21 +145,52 @@ def _cell(td) -> str:
     return " ".join(w.lines)
 
 
+_STRUCK_TAGS = {"strike", "s", "del"}
+_ADDED_TAGS = {"u", "ins"}
+
+
+def _is_deleted(n) -> bool:
+    return n.tag in _STRUCK_TAGS or "line-through" in (n.attrs.get("style") or "").lower()
+
+
+def _raw_text(node) -> str:
+    return "".join(c if isinstance(c, str) else _raw_text(c) for c in node.children)
+
+
+def _mark_amendments(node) -> None:
+    """Write the words an amendatory act strikes through as `[deleted: ...]` and the words it underlines (an insert) as
+    `[added: ...]`, in place, so the reader keeps both. A run is wrapped on the line it is printed on: a deletion that runs
+    over several printed lines is marked on each. The spaces just inside a run stay outside its mark."""
+    for i, c in enumerate(node.children):
+        if isinstance(c, str):
+            continue
+        kind = "deleted" if _is_deleted(c) else "added" if c.tag in _ADDED_TAGS else None
+        if kind is None:
+            _mark_amendments(c)
+            continue
+        raw = _raw_text(c)
+        words = " ".join(raw.split())
+        if words:
+            c.children = [(" " if raw[:1].isspace() else "") + f"[{kind}: {words}]" + (" " if raw[-1:].isspace() else "")]
+
+
 def act_page_to_text(raw: bytes) -> str:
     """A Public Act page embeds the enrolled act as a document of its own (`body.xsl`) of `table.xsl` tables, one per
     printed page of the act: one row per printed line (a heading row has two cells,
     the bill number at left and the drafting reference at right, joined by ' | '). The site's menus, language list and
-    footer are not the act. The page prints an `Effective Date:` field after the act; it is kept as the last line. An act
-    that changes existing law shows the words it deletes in `<strike>` and the words it adds in `<u>`: reading that as plain
-    text would keep both, so such a page is refused. (An act that only adds a new Section underlines that Section's words, and deletes none.)"""
+    footer are not the act. The page prints an `Effective Date:` field after the act; it is kept as the last line.
+    An act that changes existing law shows the words it deletes in `<strike>` and the words it adds in `<u>`: reading that
+    as plain text would keep both. Where the act's table holds strike markup (`<strike>`, `<s>`, `<del>` or a style of
+    `text-decoration: line-through`), each struck run is written `[deleted: ...]` and each underlined run (`<u>`, `<ins>`)
+    `[added: ...]`. An act that only adds a new Section underlines every word of it and strikes none: its underlining is
+    not transcribed, as before."""
     tree = html_reader.parse(raw)
     table = html_reader.find(tree, lambda n: n.tag == "body" and "xsl" in n.classes)      # the act's own document
     if table is None or html_reader.find(table, lambda n: n.tag == "table" and "xsl" in n.classes) is None:
         raise ValueError("no Public Act text (a body.xsl of table.xsl printed lines) in the page: this is not a Public Act page, "
                          "or its layout changed")
-    if html_reader.find(table, lambda n: n.tag in ("strike", "s", "del")) is not None:
-        raise ValueError("the act strikes words through (the words it deletes from existing law): a plain-text reading "
-                         "would keep the deleted words next to the added ones, so the page is not read")
+    if html_reader.find(table, _is_deleted) is not None:
+        _mark_amendments(table)
     lines = [" | ".join(c for c in (_cell(td) for td in r.children
                                     if isinstance(td, html_reader.Node) and td.tag in ("td", "th")) if c)
              for r in _leaf_rows(table)]
@@ -259,10 +290,16 @@ def _admin_notes(src):
 def _act_notes(src, text):
     last = text.rstrip("\n").splitlines()[-1]
     field = last if last.startswith("Effective Date:") else "Effective Date:"
+    if "[deleted: " in text:
+        marks = ("The page strikes through the words the act deletes from existing law and underlines the words it adds, and "
+                 "the document writes each struck run as '[deleted: ...]' and each underlined run as '[added: ...]' on the line "
+                 "it is printed on (a deletion over several printed lines is marked on each of them), so that the text without "
+                 "the deleted runs is the law the act enacts.")
+    else:
+        marks = ("Where the page underlines words (the convention for words an act adds), the underlining is not transcribed.")
     return (f"Text of {src['citation']} as the Illinois General Assembly's page on www.ilga.gov prints the enrolled act, read with "
             f"the shared HTML reader: one line per printed line of the act (the page wraps the act at about 60 characters, and "
-            f"its lines are kept as printed), the site's menus, language list and footer left out. Where the page underlines words "
-            f"(the convention for words an act adds), the underlining is not transcribed. "
+            f"its lines are kept as printed), the site's menus, language list and footer left out. {marks} "
             f"The last line, '{field}', is the field the page prints after the act, not part of the enrolled text; "
             f"the shared reader gives a statute no effective date, so the document's effective_date is empty.")
 

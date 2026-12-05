@@ -44,11 +44,63 @@ def test_the_acts_lines_are_not_repeated_by_the_tables_that_hold_them():
     assert len(lines) == len(set(lines)) and lines.count("fell.") == 1
 
 
-def test_an_act_that_strikes_words_through_is_refused_because_plain_text_would_keep_the_deleted_words():
-    """Public Act 104-0250 prints `<strike>directed</strike>` after `<u>approved</u>`: a plain-text reading says
-    'approved directed by an educator', which is not the law the act enacts."""
-    with pytest.raises(ValueError, match="strike"):
-        act(PA_250)
+def test_words_an_act_strikes_through_are_written_in_deleted_marks_and_the_words_it_adds_in_added_marks():
+    """Public Act 104-0250 prints `<u>approved</u>` and then `<strike>directed</strike>`: unmarked, a plain-text reading says
+    'approved directed by an educator', which is not the law the act enacts. The expected lines are read off the rows of the
+    fixture's bytes by hand."""
+    lines = act(PA_250).splitlines()
+    assert "and Workforce Readiness Act, [deleted: or any work-based learning]" in lines
+    assert "[deleted: experience] in which student participation and learning" in lines
+    assert "outcomes are [added: approved] [deleted: directed] by an educator licensed" in lines
+    assert "Participation [deleted: in a work-based learning experience] may" in lines
+    assert "include, but is not limited to, scheduled events of [added: local,]" in lines
+    assert "[added: associations,] [deleted: State FFA associations, the National FFA]" in lines
+    assert ("competitions[added: ,] [deleted: or] exhibitions[added: , or conferences]. [deleted: The student]") in lines
+
+
+def test_every_struck_and_every_underlined_run_of_the_page_is_marked_once():
+    """Counted from the fixture's bytes, not from the reader: 20 `<strike>` and 28 `<u>` runs in the act."""
+    text = act(PA_250)
+    assert text.count("[deleted: ") == PA_250.count(b"<strike>") == 20
+    assert text.count("[added: ") == PA_250.count(b"<u>") == 28
+
+
+def test_a_deletion_that_runs_over_several_lines_is_marked_on_each_line_it_runs_over():
+    lines = act(PA_250).splitlines()
+    run = [l for l in lines if l.startswith("[deleted: ") and l.endswith("]")]
+    assert "[deleted: and the student's parent or legal guardian shall be]" in run
+    assert "[deleted: student's teacher.]" in run
+
+
+def test_without_the_marked_runs_the_act_reads_as_the_law_it_enacts():
+    """Dropping every deleted run and unwrapping every added run leaves 'approved by an educator licensed', not
+    'approved directed by an educator licensed'."""
+    import re
+    text = act(PA_250)
+    law = re.sub(r"\[deleted: [^\]]*\]", "", text)
+    law = re.sub(r"\[added: ([^\]]*)\]", r"\1", law)
+    law = " ".join(law.split())
+    assert "outcomes are approved by an educator licensed" in law
+    assert "approved directed" not in law
+    assert "[deleted" not in law and "[added" not in law
+
+
+def test_other_markup_for_the_same_thing_is_read_the_same_way():
+    """The brief's three kinds of strike markup and its insert markup, made from the real bytes."""
+    want = act(PA_250)
+    assert act(PA_250.replace(b"<strike>", b"<s>").replace(b"</strike>", b"</s>")) == want
+    assert act(PA_250.replace(b"<strike>", b"<del>").replace(b"</strike>", b"</del>")) == want
+    assert act(PA_250.replace(b"<u>", b"<ins>").replace(b"</u>", b"</ins>")) == want
+    styled = PA_250.replace(b"<strike>", b'<span style="text-decoration: line-through">').replace(b"</strike>", b"</span>")
+    assert act(styled) == want
+
+
+def test_an_act_that_only_adds_a_section_is_read_exactly_as_before_the_marks_were_written():
+    """Public Act 104-0249 has no strike markup (every word of it is underlined as an addition): its text, and so its
+    document, must not change. The committed text is what the reader gave before this change."""
+    committed = (Path(__file__).resolve().parent.parent.parent / "_meta" / "snapshots" / "il-pa-104-0249.txt").read_text(encoding="utf-8")
+    assert act(PA_249) == committed
+    assert "[added" not in act(PA_249) and "[deleted" not in act(PA_249)
 
 
 def test_a_page_with_no_act_table_is_refused():
@@ -77,3 +129,21 @@ def test_the_notes_claim_nothing_about_the_acts_sections_and_name_the_field_that
 
 def test_a_statute_prints_no_effective_date_through_the_shared_reader():
     assert states.effective_date(act(PA_249), "statute", "illinois") is None
+
+
+SRC_250 = {**SRC, "id": "il-pa-104-0250", "citation": "Public Act 104-0250", "title": "Public Act 104-0250",
+           "url": "https://www.ilga.gov/Legislation/PublicActs/View/104-0250"}
+
+
+def test_the_notes_of_an_amendatory_act_state_the_marking_convention_in_one_sentence():
+    notes = ingest.conversion_notes(SRC_250, "html", act(PA_250))
+    convention = [s for s in notes.split(". ") if "[deleted:" in s]
+    assert len(convention) == 1
+    assert "[deleted: ...]" in convention[0] and "[added: ...]" in convention[0]
+    assert "strik" in convention[0] and "underlin" in convention[0]
+    assert "underlining is not transcribed" not in notes      # it is transcribed now, in [added: ...]
+
+
+def test_the_notes_of_an_act_with_no_strike_markup_still_say_the_underlining_is_not_transcribed():
+    notes = ingest.conversion_notes(SRC, "html", act(PA_249))
+    assert "underlin" in notes and "not transcribed" in notes and "[deleted:" not in notes

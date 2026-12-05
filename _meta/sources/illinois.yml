@@ -10,8 +10,8 @@
 # section_end_before; the one block that runs to the last page ends at the sentinel `[end of the file]`. In the plan file the federal Plan
 # Guide's prompts (italic, and in two places body font ending in a `(State Plan Guide II...)` citation) are left out line by line.
 # Statutes: Public Act 104-0249 is held (its page on www.ilga.gov, read through the Fetcher on 2026-12-04 after PR #90 added the host's TLS chain
-# supplement). Public Act 104-0250 and the Public Community College Act are stubs: the first's page strikes through the words it deletes, which a plain-text
-# reading would keep, and the second's seeded address answers 404 on the site's current layout (see their stub_reason). On 2026-12-05 three School Code sections
+# supplement); Public Act 104-0250 is held too, its page's struck-through words written as '[deleted: ...]' and its underlined additions as '[added: ...]'. The Public Community College
+# Act is a stub: its seeded address answers 404 on the site's current layout (see its stub_reason). On 2026-12-05 three School Code sections
 # (cut from the Compiled Statutes Article pages on www.ilga.gov) and two Administrative Code sections (23 Ill. Adm. Code 1.737 and 1.738, a page each on www.ilga.gov)
 # were seeded and read through the Fetcher (11 requests, www.ilga.gov only; see left_out). No Governor's order is held.
 # ICCB's own site (www2.iccb.org and www.iccb.org addresses the plan and ISBE print) answered 404 on every request; its System Rules Manual is a stub, the rest see left_out.
@@ -1067,6 +1067,7 @@ sources:
   - level-secondary
   why_relevant: 'Requires the work-based learning designation in ELIS, earned by two approved courses or an approved module sequence, for an individual who coordinates or provides work-based learning experiences in career and technical education programs outside the program area for which the individual is qualified.'
 - id: il-pa-104-0250
+  sha256: "b428f0dd879a7131ef3118f93d11688c6774c20b62d1ac86facf14b3d24050b7"
   url: https://www.ilga.gov/Legislation/PublicActs/View/104-0250
   format: html
   citation: Public Act 104-0250
@@ -1077,16 +1078,9 @@ sources:
   tags:
   - work-based-learning
   - level-secondary
-  stub: true
-  stub_reason: 'The page (https://www.ilga.gov/Legislation/PublicActs/View/104-0250) answered the Fetcher with HTTP 200 on 2026-12-04, after PR #90 added
-    the host''s TLS chain supplement, but the act changes existing law (Section 10-19.05 of the School Code, 105 ILCS 5/10-19.05, in full) and the page shows
-    the words it deletes in strike-through and the words it adds underlined. Plain text keeps both (the page reads ''approved directed by an educator'' where
-    the act replaces ''directed'' with ''approved''), which is not the law the act enacts; no convention for marking struck words is decided, and the state
-    reader refuses such a page. No snapshot is kept (it is not a document); the full page as fetched is committed as the test fixture tests/fixtures/illinois/public-act-104-0250.html. A stub until the owner decides how deletions are written (a rule that would reach every
-    amendatory act) or supplies the enrolled text.'
   why_relevant: ISBE's CTE page says Public Act 104-0250 requires school districts to update their attendance policies to let students
-    take part in supervised conferences, competitions and work-based learning and have it counted in required clock hours. The
-    act's own text was not read.
+    take part in supervised conferences, competitions and work-based learning and have it counted in required clock hours.
+    It changes Section 10-19.05 of the School Code (held as il-ilcs-105-5-10-19-05); the page marks the words it strikes and adds.
 - id: il-pcca
   url: https://www.ilga.gov/Legislation/ILCS/Articles?ActID=1150&ChapterID=18&Chapter=HIGHER%20EDUCATION&MajorTopic=EDUCATION
   format: html

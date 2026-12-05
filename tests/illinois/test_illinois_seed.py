@@ -71,11 +71,12 @@ def test_public_act_104_0249_is_held_as_a_document_read_from_its_own_page():
     assert "was not read" not in e["why_relevant"]
 
 
-def test_public_act_104_0250_stays_a_stub_because_its_page_strikes_deleted_words_through():
+def test_public_act_104_0250_is_a_document_now_that_the_reader_marks_the_words_its_page_strikes_through():
     e = BY_ID["il-pa-104-0250"]
-    assert e["stub"] is True and e["issuing_body"]
-    r = reason("il-pa-104-0250")
-    assert "strike" in r and "10-19.05" in r and "TLS chain incomplete" not in r and "2026-12-04" in r
+    assert not e.get("stub") and "stub_reason" not in e and e["issuing_body"] and e["format"] == "html"
+    assert e["url"] == "https://www.ilga.gov/Legislation/PublicActs/View/104-0250"
+    assert "text was not read" not in e["why_relevant"]
+    assert "[deleted: ...]" in HEADER
 
 
 def test_the_community_college_act_stub_names_the_404_and_the_address_the_site_now_serves_it_at():
