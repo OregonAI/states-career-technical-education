@@ -52,7 +52,7 @@ def portal_to_text(raw: bytes, prompt=None) -> str:
 # ---- the prompt filter: text the state pasted from the portal's own prompt ----------------------------------
 
 # a typed list marker (`1.`, `b.`, `ii.`) or a Guide item code (`II.B.2.c.vi.`: Virginia typed these before its pasted prompts)
-_MARKER = re.compile(r"^(?:[iv]{1,3}\.[a-d]\.(?:[a-z0-9]{1,4}\.)*|(?:\d{1,2}|[a-z]|[ivx]{1,4})\.)\s+", flags=re.I)
+_MARKER = re.compile(r"^(?:[iv]{2,3}\.[a-d]\.(?:[a-z0-9]{1,4}\.)*|[iv]\.[a-d]\.(?:[a-z0-9]{1,4}\.)+|(?:\d{1,2}|[a-z]|[ivx]{1,4})\.)\s+", flags=re.I)
 _GUIDE_CODE = re.compile(r"^[IV]{1,3}\.[A-D]\.(?:[a-z0-9]{1,4}\.)*\s+")     # `II.B.2.c.vi.`: the Guide's own item code
 _LABELLED_NEAR = 0.8    # the Guide's code vouches for a block, so its words need only be most of one of the prompt's blocks
 _FOOTNOTE_MARK = re.compile(r"^\d{1,2} (?=[a-z])")   # a footnote's number typed ahead of its text (`7 Based on the context`)

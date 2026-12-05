@@ -181,3 +181,11 @@ def test_a_heading_the_state_numbered_in_its_own_outline_is_kept_though_it_reads
     assert "3. Preparing Teachers and Faculty" in tx
     al = lines_of("al-perkins-plan-b")
     assert "4. Preparing Teachers and Faculty" not in al
+
+
+def test_initials_such_as_i_d_are_not_taken_for_a_typed_list_marker():
+    """`I.D.` and `v.a.` are words, not a Guide item code; `II.D.` and `I.B.2.` are (the Guide's items run II.B to II.D)."""
+    for text in ("I.D. cards are required ", "v.a. benefits are listed "):
+        assert not dol_portal._MARKER.match(text), text
+    for text in ("II.D. Accountability for Results ", "II.B.2.c. Describe ", "1. Describe ", "ii. Describe ", "i. Describe "):
+        assert dol_portal._MARKER.match(text), text
