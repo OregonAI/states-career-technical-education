@@ -2,7 +2,7 @@
 # Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
 # Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
 # Georgia files Perkins in a WIOA combined plan ('Georgia PYs 2024-2027'), so the plan is cut at the Plan Guide's blocks from the DOL
-# WIOA State Plan Portal's Perkins nodes (one HTML node per block, a-d), not from a Word file: the toolkit reads a Word source whole.
+# WIOA State Plan Portal's Perkins nodes (one HTML node per block, a-d), not from a Word file (a Word source is held whole unless a slice is seeded; none is for this plan).
 # The rules are the Georgia Secretary of State's Rules and Regulations site (rules.sos.ga.gov). A subject page prints every rule of the
 # subject; a single rule's own page loads its text by script and holds none, so a rule is cut from its subject page. A whole subject is
 # one entry only where every rule in it is CTE (160-4-3, 160-4-10); otherwise a rule (or one paragraph of a rule) is a slice. A slice
@@ -886,8 +886,7 @@ left_out:
     plan''s ''Other Appendices'' node (473321) holds only a map image (an LWDA map, alternative text) and no Perkins narrative; it
     links node 352101, the earlier narrative for that appendix. The Perkins nodes link ''View corresponding narrative from PYs 2022-2023
     (Mod)'' to nodes 422496, 422781, 423066 and 423351; these earlier narratives are the replaced edition. The plan''s ''Download
-    Plan'' DOCX (named in the research lead) was not fetched: a Word source is held whole by the toolkit reader, so it cannot be
-    cut to the Perkins sections, and the portal nodes hold the same text by block.'
+    Plan'' DOCX (named in the research lead) was not fetched: a Word source is held whole unless a slice is seeded (the shared reader cuts a Word file by a slice, but none was chosen and no snapshot was kept), so it was not cut to the Perkins sections, and the portal nodes hold the same text by block.'
 - text: 'Statutes: the official O.C.G.A. site (LexisNexis public access) and the General Assembly''s site serve scripts without
     code text (see the stubs ga-ocga-20-4-11 and ga-ocga-20-4-14), so the code was not read and no CTE chapter or section could
     be identified from it. Cited by official bytes by number or name only, and not seeded because neither a title nor a CTE subject

@@ -2,7 +2,7 @@
 # Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
 # Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
 # Massachusetts files Perkins alone (the plan's cover page answers "No" to a WIOA combined plan), so its plan is DESE's own Word file, held whole as one
-# document: the shared Word reader (corpus_toolkit.docx_to_text) ignores a slice, and that file prints the Plan Guide's prompts inline, so they are in the text.
+# document: the shared Word reader now cuts a Word file by a slice, but no slice is seeded for this plan (none has been chosen), and that file prints the Plan Guide's prompts inline, so they are in the text.
 # DESE's CTE pages share one template; the regulation, DESE's pages and the General Laws pages are read by src/states/massachusetts.py. A General Laws chapter is
 # one document made of the chapter's index page and every section page it lists (the snapshot bundles them). 603 CMR 4.00 and M.G.L. c. 74 are stubs (see their stub_reason); their readers stay in the module.
 # No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.

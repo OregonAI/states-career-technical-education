@@ -122,12 +122,12 @@ def cut_between(text: str, section_start: str, section_end_before: str, end_of_f
     return start, stop
 
 
-def cut_lines(lines: list[str], slice_: dict, end_of_file: str | None = None) -> tuple[int, int]:
+def cut_lines(lines: list[str], slice_: dict, end_of_file: str | None = None, what: str = "PDF") -> tuple[int, int]:
     """Where a block of printed lines begins and ends, as indexes of `lines`: the first line that begins the run of
     lines `slice_["section_start"]` prints and the first line of the run `slice_["section_end_before"]` prints after
     it. A marker is one or more whole printed lines (blank lines between them, spacing and case ignored), so a
     table-of-contents row that only begins with the same words is not a heading. `end_of_file` as the end runs the cut
-    to the last line."""
+    to the last line. `what` names the file kind in a refusal ("PDF", "Word file")."""
     used = [i for i, line in enumerate(lines) if line.strip()]
     squashed = [_squash(lines[i]) for i in used]
 
@@ -137,7 +137,7 @@ def cut_lines(lines: list[str], slice_: dict, end_of_file: str | None = None) ->
 
     a = find(slice_["section_start"], 0)
     if a is None:
-        raise ValueError(f"section_start {slice_['section_start']!r} is not printed in the PDF")
+        raise ValueError(f"section_start {slice_['section_start']!r} is not printed in the {what}")
     if end_of_file is not None and slice_["section_end_before"] == end_of_file:
         return used[a], len(lines)
     b = find(slice_["section_end_before"], a + len([m for m in slice_["section_start"].split("\n") if m.strip()]))
