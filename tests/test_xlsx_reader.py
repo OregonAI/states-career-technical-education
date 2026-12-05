@@ -319,3 +319,38 @@ def test_a_sheet_name_is_written_without_the_spaces_around_it():
         wb.active.title = " Padded name "
         wb.active.append(["a"])
     assert xlsx_reader.xlsx_to_text(book(build)) == "Padded name\na\n"
+
+
+# ---- real workbooks (bytes fetched 2026-12-05 through the corpus Fetcher, unchanged) -----------------------------
+
+XLSX_FIX = Path(__file__).resolve().parent / "fixtures" / "xlsx"
+
+
+def test_real_njdoe_credential_list_keeps_cip_leading_zeros_and_leaves_its_hidden_sheet_out():
+    """NJDOE's Industry Valued Credential List: CIP columns are a 000000 number format, the workbook's second sheet
+    ('Credential Change Tracker') is hidden, and rows 141 and 145-148 and column O are hidden but empty."""
+    text = xlsx_reader.xlsx_to_text((XLSX_FIX / "nj-ivc-list.xlsx").read_bytes())
+    lines = text.splitlines()
+    assert lines[0] == "Approved Credential List"
+    assert ("Approved Veterinary Associate | National Association of Veterinary Technicians in America | "
+            "Agriculture, Food & Natural Resources | Tier II | New 2025 | 018301") in lines
+    assert lines[-1] == "End of worksheet"
+    assert "Credential Change Tracker" not in text and "R410A Refrigerant Safety Certification" not in text
+
+
+def test_real_njdoe_chart_is_one_sheet_with_a_title_line_a_header_and_rows():
+    text = xlsx_reader.xlsx_to_text((XLSX_FIX / "nj-cip-code-deletion-chart.xlsx").read_bytes())
+    lines = text.splitlines()
+    assert lines[0] == "CIPs deleting"
+    assert lines[2] == "CIP Codes Deleting as of the 2023-2024 Academic Year"
+    assert lines[3] == "CIP Code | Career Cluster | Program Name | Reason"
+    assert lines[4] == "110101 | Information Technology | Computer & Information Sciences, General | CIP code is too general."
+
+
+def test_real_ode_list_reads_its_visible_sheets_and_not_the_hidden_start_here_sheet():
+    text = xlsx_reader.xlsx_to_text((XLSX_FIX / "or-ode-irc-list.xlsx").read_bytes())
+    lines = text.splitlines()
+    assert lines[0] == "Approved CTE IRC List"
+    assert "Arts, Information & Communications | 0CREDAC003 | CompTIA A+ | CompTIA | CompTIA Website" in lines
+    assert "Removed or Denied IRCs" in lines
+    assert "Start Here!" not in lines
