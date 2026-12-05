@@ -1,0 +1,1097 @@
+# Virginia seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Virginia files Perkins in a WIOA combined plan ('Virginia PYs 2024-2027'), so its plan blocks come from the DOL WIOA State Plan Portal, one document per
+# Plan Guide block (II.A to II.D). Only block II.A is a document: the shared portal reader (src/dol_portal.py OverlapPrompt) leaves Plan Guide wording in blocks
+# II.B and II.C and drops Virginia's own words from II.B and II.D, so those three are stubs whose snapshots are kept (see each stub_reason).
+# Addresses: the four block nodes are the ones the plan's own Perkins section page (node/454996) prints. Every Code of Virginia and Virginia Administrative Code
+# address was printed by a page fetched in this run: the Law portal's two home pages are printed by an LIS bill-summary page that the plan's block b links
+# (HB 2018), the title, chapter and section indexes print their own links, and a chapter's whole-text page is the address its 'Read Chapter' link prints. The
+# Incorporated-by-reference guidelines are at the address the rule's own DIBR page prints (ris.dls.virginia.gov).
+# What was blocked: doe.virginia.gov (the Department of Education) answered 403 to the one request made to it (its career and technical education page, an address
+# the CTE Resource Center's site prints); nothing else was requested from that host, and the plan's links to the Department's local-application and needs-assessment
+# documents are stubs. No other host refused. The Department's Board of Education guidelines and policies, the Board of Community Colleges' policy manual and the
+# Governor's executive orders could not be located at an address a fetched page prints: see left_out.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms (a term would be needed for 22.1-299.8 and 23.1-2907.2, which are left out).
+sources:
+- id: va-perkins-plan-a
+  sha256: "72e6ee8ca6da6ba71a2e47667acbbffc93d484cbf5a0f104339ff0428cc7b5b1"
+  url: https://wioaplans.dol.gov/node/543921
+  format: html
+  citation: Virginia PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, a. Plan Development and Consultation
+  title: a. Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education (VDOE), with the Virginia Community College System; filed in the WIOA Combined State Plan 'Virginia
+    PYs 2024-2027' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - accountability
+  - special-populations
+  - funding
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Virginia PYs 2024-2027'
+  recheck: quarterly
+  why_relevant: 'Block II.A: how VDOE developed its Perkins Four-Year State Plan with the Virginia Community College System, the WIOA Combined State Plan team and
+    the Virginia Board of Workforce Development; the four public hearings and what presenters said on the secondary and postsecondary funding split (85 percent /
+    15 percent), career and technical student organizations, work-based learning, private school students, professional development and the CTE Resource Center; the
+    public comment period on the draft plan (February 28 to March 10, 2024). Virginia files Perkins in a WIOA combined plan, one document per Plan Guide block as
+    the portal publishes them (spec, Perkins plans 1). The same plan''s Title II (adult education) sections go to corpus 2.'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Virginia PYs 2024-2027', section 'Perkins Career and Technical Education Program')
+    fetched through the Fetcher on 2026-12-04. The portal page does not show an approval status; the page offers 'View corresponding narrative from PYs 2022-2023
+    (Mod)', the replaced edition, which is not seeded (spec, Perkins plans 3).  The portal prints the federal Plan Guide prompts and the state's answer apart; the
+    prompts are left out (spec, Perkins plans 2).
+- id: va-perkins-plan-b
+  url: https://wioaplans.dol.gov/node/544206
+  format: html
+  citation: Virginia PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, b. Program Administration and Implementation
+  title: b. Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education (VDOE), with the Virginia Community College System; filed in the WIOA Combined State Plan 'Virginia
+    PYs 2024-2027' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Virginia PYs 2024-2027'
+  recheck: quarterly
+  why_relevant: 'Block II.B (the largest block, about 17,000 words of the state''s narrative): the state''s vision and use of State leadership funds, the 17 career
+    clusters, programs of study and the process for approving them, the local application and comprehensive local needs assessment, special populations, and the recruitment
+    and preparation of CTE teachers and faculty, for the secondary system (VDOE) and the postsecondary system (VCCS).'
+  stub: true
+  stub_reason: 'The node was fetched through the Fetcher on 2026-12-04 (HTTP 200, plan line and section line as expected) and read with the shared portal reader (src/dol_portal.py
+    OverlapPrompt). The text it writes still contains 20 lines of Plan Guide prompt wording that is not Virginia''s answer (the state pasted the Guide''s prompts
+    into its answer with the Guide''s own item numbers and the reader keeps a prompt that its filter does not match whole), for example "II.B.2.b. Describe the process
+    and criteria to be used for approving locally developed programs of study or career pathways, ..." (three times), "II.B.2.c. Describe how the eligible agency
+    will-" (seven times), "II.B.2.b.ii. expand access to career and technical education for special populations; and", "II.B.2.c.vi. support effective and meaningful
+    collaboration between secondary schools, postsecondary institutions, and employe...", "II.B.3. Meeting the Needs of Special Populations", "II.B.3.a.iv. will be
+    provided with appropriate accommodations." and "II.B.4. Preparing Teachers and Faculty". The same read also drops words that are Virginia''s own: the first bullet
+    under ''The VCCS uses State Leadership funds ... These activities include:'' (''Preparation for nontraditional fields in current and emerging professions, programs
+    for special populations, ... to high-skill, high-wage,'') is cut to its tail (''or in-demand occupations that result in postsecondary certificates ...''), and
+    a bullet of the programs-of-study list (''Include the opportunity for secondary education students to participate in dual or concurrent enrollment programs or
+    other ways to acquire postsecondary education credits.'') is cut to the fragment ''or other ways to acquire postsecondary education credits.'' The spec leaves
+    Guide prompts out and keeps the state''s own words, the shared reader may not be patched or copied here, so the block is held as a stub; the snapshot of the fetched
+    bytes is kept at _meta/snapshots/va-perkins-plan-b.html. It is a shared-reader gap (reported in the build report); the block becomes a document when the reader
+    is fixed.'
+- id: va-perkins-plan-c
+  url: https://wioaplans.dol.gov/node/544491
+  format: html
+  citation: Virginia PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, c. Fiscal Responsibility
+  title: c. Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education (VDOE), with the Virginia Community College System; filed in the WIOA Combined State Plan 'Virginia
+    PYs 2024-2027' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - governance
+  - accountability
+  - special-populations
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Virginia PYs 2024-2027'
+  recheck: quarterly
+  why_relevant: 'Block II.C: how VDOE and the VCCS approve local applications, the 85/15 secondary and postsecondary distribution of the Perkins State allocation
+    and the allocation formulas, the dollar allocations, the state''s fiscal effort and the statement that Virginia will not request a waiver.'
+  stub: true
+  stub_reason: 'The node was fetched through the Fetcher on 2026-12-04 (HTTP 200, plan line and section line as expected) and read with the shared portal reader (src/dol_portal.py
+    OverlapPrompt). The text it writes still contains Plan Guide prompt wording that is not Virginia''s answer, three lines the state retyped and the portal''s own
+    prompt does not carry: "II.C.4. Provide the specific dollar allocations made available by the eligible agency for career and technical education programs and
+    programs of study ...", "II.C.6.a. include a proposal for such an alternative formula." and "II.C.8. If the eligible agency will award reserve funds to eligible
+    recipients under section 112 (c) of Perkins V, describe the process and criteria for awarding those funds." The spec leaves Guide prompts out and keeps the state''s
+    own words, the shared reader may not be patched or copied here, so the block is held as a stub; the snapshot of the fetched bytes is kept at _meta/snapshots/va-perkins-plan-c.html.
+    It is a shared-reader gap (reported in the build report); the block becomes a document when the reader is fixed.'
+- id: va-perkins-plan-d
+  url: https://wioaplans.dol.gov/node/544776
+  format: html
+  citation: Virginia PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, d. Accountability for Results
+  title: d. Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education (VDOE), with the Virginia Community College System; filed in the WIOA Combined State Plan 'Virginia
+    PYs 2024-2027' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - credentials
+  - work-based-learning
+  - special-populations
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Virginia PYs 2024-2027'
+  recheck: quarterly
+  why_relevant: 'Block II.D: the program quality indicators Virginia selected (recognized postsecondary credential 5S1, work-based learning 5S3 and technical skills
+    attainment 5S4), the proposed state determined performance levels for 2024-2025 for each secondary and postsecondary core indicator, the public comment process
+    and the response to the four comments received.'
+  stub: true
+  stub_reason: 'The node was fetched through the Fetcher on 2026-12-04 (HTTP 200, plan line and section line as expected) and read with the shared portal reader (src/dol_portal.py
+    OverlapPrompt). The read drops two items that are Virginia''s own text because they repeat the Plan Guide''s wording: the indicator definition under "Core Indicator
+    of Performance 5S3: Program Quality – Participated in Work-based Learning" ("The percentage of CTE concentrators graduating from high school having participated
+    in work-based learning.", while the same kind of line under 5S1 is kept), and the first bullet of the postsecondary stakeholder survey list ("- meet the requirements
+    of the law;", leaving two of its three bullets). The document would not be Virginia''s complete answer. The spec leaves Guide prompts out and keeps the state''s
+    own words, the shared reader may not be patched or copied here, so the block is held as a stub; the snapshot of the fetched bytes is kept at _meta/snapshots/va-perkins-plan-d.html.
+    It is a shared-reader gap (reported in the build report); the block becomes a document when the reader is fixed.'
+- id: va-perkins-plan-cover-assurances-budget
+  url: https://www2.ed.gov/about/offices/list/ovae/index.html
+  format: html
+  citation: Virginia PYs 2024-2027, Perkins V plan cover page, assurances and certifications, and budget
+  title: Perkins V plan cover page, assurances and certifications, and budget
+  doc_type: perkins_plan
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan are held in ED''s Perkins Web Portal (federal Plan Guide; spec, Perkins plans 4), not on the DOL WIOA portal: the
+    plan page and its four Perkins nodes (a to d), fetched through the Fetcher on 2026-12-04, hold only the narrative blocks. The url is the address of ED''s Office
+    of Career, Technical, and Adult Education that the portal''s own footer prints; it was not fetched.'
+  why_relevant: Cover page, assurances and certifications and the budget are required parts of the plan submission that Virginia does not publish on the DOL portal.
+- id: va-perkins-local-application-secondary
+  url: https://www.cteresource.org/media/0ata1utb/2024-2025-cte-local-plan.xlsm
+  format: xlsx
+  citation: Virginia Perkins V Local Application, 2024-2025 Perkins Secondary Local Plan and Budget Application
+  title: 2024-2025 Perkins Secondary Local Plan and Budget Application
+  doc_type: procedure
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A macro-enabled Excel workbook (.xlsm) that eligible recipients complete: a form, out by type, and the repo has no Excel reader. The address is the
+    one plan block b prints (it prints it for two links, ''Virginia Perkins V Local Application'' and this title); it was not fetched.'
+  why_relevant: 'A Perkins V local application or needs assessment form that the plan''s block b links for eligible recipients to complete and submit (section 134
+    of Perkins V); a blank form or template is out by type (spec, Out: kept as stubs, not documents).'
+- id: va-perkins-local-application-postsecondary
+  url: https://www.doe.virginia.gov/home/showdocument?id=57238&t=638614873526983527
+  format: pdf
+  citation: 2024-2025 Perkins Postsecondary Local Plan and Budget Application
+  title: 2024-2025 Perkins Postsecondary Local Plan and Budget Application
+  doc_type: procedure
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education; Virginia Community College System
+  tags:
+  - funding
+  - accountability
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A local application form that eligible recipients complete: out by type. The address is the one plan block b prints; it was not requested, because
+    the host (doe.virginia.gov) answered HTTP 403 to the one request made to it in this run and no workaround is made.'
+  why_relevant: 'A Perkins V local application or needs assessment form that the plan''s block b links for eligible recipients to complete and submit (section 134
+    of Perkins V); a blank form or template is out by type (spec, Out: kept as stubs, not documents).'
+- id: va-perkins-clna-secondary
+  url: https://www.doe.virginia.gov/home/showpublisheddocument/19772/638372763789500000
+  format: pdf
+  citation: 2024-2025 Secondary Comprehensive Local Needs Assessment (CLNA)
+  title: 2024-2025 Secondary Comprehensive Local Needs Assessment (CLNA)
+  doc_type: procedure
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education
+  tags:
+  - accountability
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A needs assessment document that eligible recipients complete: out by type, and its format is not known (not fetched). The address is the one plan
+    block b prints; it was not requested, because the host (doe.virginia.gov) answered HTTP 403 to the one request made to it in this run and no workaround is made.'
+  why_relevant: 'A Perkins V local application or needs assessment form that the plan''s block b links for eligible recipients to complete and submit (section 134
+    of Perkins V); a blank form or template is out by type (spec, Out: kept as stubs, not documents).'
+- id: va-perkins-clna-postsecondary
+  url: https://www.doe.virginia.gov/home/showdocument?id=57236&t=638614873514809874
+  format: pdf
+  citation: 2024-2025 Postsecondary Comprehensive Local Needs Assessment (CLNA) Template
+  title: 2024-2025 Postsecondary Comprehensive Local Needs Assessment (CLNA) Template
+  doc_type: procedure
+  jurisdiction: virginia
+  issuing_body: Virginia Department of Education; Virginia Community College System
+  tags:
+  - accountability
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A blank template that eligible recipients complete: out by type, and its format is not known (not fetched). The address is the one plan block b prints;
+    it was not requested, because the host (doe.virginia.gov) answered HTTP 403 to the one request made to it in this run and no workaround is made.'
+  why_relevant: 'A Perkins V local application or needs assessment form that the plan''s block b links for eligible recipients to complete and submit (section 134
+    of Perkins V); a blank form or template is out by type (spec, Out: kept as stubs, not documents).'
+- id: va-code-22-1-227
+  sha256: "09168f5969250d27c8899ff98ab22b31def77a768c2ef2c1b79f1cb8cbc11508"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-227/
+  format: html
+  citation: Code of Virginia § 22.1-227
+  title: § 22.1-227. Board designated to carry out provisions of federal act
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  - level-secondary
+  - level-middle-grades
+  - level-postsecondary
+  - level-adult
+  identity_text: § 22.1-227
+  recheck: monthly
+  why_relevant: 'The Board of Education is designated as the State Board of Career and Technical Education to carry out the provisions of the federal Vocational Education Act of 1963, as amended, and to promote and administer career and technical education for youth and adults in middle and high schools, regional schools and institutions of higher education.'
+- id: va-code-22-1-227-01
+  sha256: "a8f0b39c233f3857cd1b53502d8eb55378e33596034aefc87420a8b2db573e08"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-227.01/
+  format: html
+  citation: Code of Virginia § 22.1-227.01
+  title: § 22.1-227.01. Career and technical education defined
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  - programs-of-study
+  - level-secondary
+  identity_text: § 22.1-227.01
+  recheck: monthly
+  why_relevant: Defines 'career and technical education' for the Code's article on it (an organized sequence of courses that prepares individuals for further education
+    and gainful employment, aligned with certification and accreditation standards).
+- id: va-code-22-1-227-1
+  sha256: "69ae1f224c60af4785f6d7d3c763a77be00f371dd27ae26db3c2222a515e8a18"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-227.1/
+  format: html
+  citation: Code of Virginia § 22.1-227.1
+  title: § 22.1-227.1. Career and technical education
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  - credentials
+  - work-based-learning
+  - educators
+  - level-secondary
+  - level-middle-grades
+  identity_text: § 22.1-227.1
+  recheck: monthly
+  why_relevant: 'The Board of Education''s duties for CTE: integrate the Standards of Learning, accept industry certification and licensure examinations for credit,
+    a plan to increase industry certification, a unit of CTE specialists in the Department, guidelines for High School to Work Partnerships and CTE student organizations
+    in middle and high schools.'
+- id: va-code-22-1-227-2
+  sha256: "66cf0d1caa45f1e0f2e3069a0e390d34aa5b9cd982e39cee486752f9802a18e6"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-227.2/
+  format: html
+  citation: Code of Virginia § 22.1-227.2
+  title: § 22.1-227.2. Biennial review of career and technical education courses, pathways, and credentials; report
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - credentials
+  - accountability
+  - level-secondary
+  identity_text: § 22.1-227.2
+  recheck: monthly
+  why_relevant: The Board of Education and the Board of Workforce Development review every CTE course, pathway and credential offering each biennium, approve new
+    offerings and report to the Secretaries and the committees (2026 enactment).
+- id: va-code-22-1-228
+  sha256: "3ae378087ac912e9c78c32bcdaafc9b97fcab283ae6057c0f4bbb04c9a8ee95d"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-228/
+  format: html
+  citation: Code of Virginia § 22.1-228
+  title: § 22.1-228. Definitions
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  - level-secondary
+  identity_text: § 22.1-228
+  recheck: monthly
+  why_relevant: 'Defines a career and technical education project (an optional, voluntary project that supplements the regular CTE program and gives students practical training) and the nonprofit corporation that may run one, for the Code''s article on CTE projects.'
+- id: va-code-22-1-229
+  sha256: "9e7af05929c81358cd5b21677df92b9962ab5e7481e706ee3cb11bab12f850e9"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-229/
+  format: html
+  citation: Code of Virginia § 22.1-229
+  title: § 22.1-229. Projects may be established directly or by contract with corporation
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  - work-based-learning
+  - level-secondary
+  identity_text: § 22.1-229
+  recheck: monthly
+  why_relevant: A school board may establish a CTE project with its own facilities and personnel or by contract with a corporation, on school board or other property.
+- id: va-code-22-1-230
+  sha256: "cae042545ff19ee4f0f3fe0976bd110ca20a3c66a6c1fbc24f2854b09707828d"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-230/
+  format: html
+  citation: Code of Virginia § 22.1-230
+  title: § 22.1-230. Approval of corporation's articles and bylaws
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  identity_text: § 22.1-230
+  recheck: monthly
+  why_relevant: 'A school board may not contract with a corporation for a CTE project unless the Board of Education has approved the corporation''s articles and bylaws.'
+- id: va-code-22-1-231
+  sha256: "3d24fc805681977f4cd271fe212e0f72cae1995c89b6dba6bc98dc8f0105edd3"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-231/
+  format: html
+  citation: Code of Virginia § 22.1-231
+  title: § 22.1-231. Review of projects by Board of Education
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  identity_text: § 22.1-231
+  recheck: monthly
+  why_relevant: No CTE project may be established until the Board of Education has reviewed and approved it (contract terms, compliance with law, protection of public funds); a project is deemed approved if the Board does not act within sixty days.
+- id: va-code-22-1-232
+  sha256: "ffe06a4d238e2494b60fb6c2bdaead826352d1f417a6a73854f20c4e597ea966"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-232/
+  format: html
+  citation: Code of Virginia § 22.1-232
+  title: § 22.1-232. Contracts
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  identity_text: § 22.1-232
+  recheck: monthly
+  why_relevant: 'What a school board''s contract with a corporation for a CTE project must contain (accounting, profits, return of advanced funds, dissolution) and the bond required when the board lends or contributes funds.'
+- id: va-code-22-1-233
+  sha256: "b689691658b866e93f6651436f1959c748e59e735b6ff25fcc96b895000e0935"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-233/
+  format: html
+  citation: Code of Virginia § 22.1-233
+  title: § 22.1-233. Application of zoning laws and building codes; inspection of work; school boards to make no warranties
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  - level-secondary
+  identity_text: § 22.1-233
+  recheck: monthly
+  why_relevant: CTE projects must comply with zoning laws and building codes; work done by students is inspected by a licensed person; the school board makes no warranty.
+- id: va-code-22-1-234
+  sha256: "19b9710a5143a44e6cae95078046fa78162b35ac3e9b5a077bf75f0dfba8272b"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-234/
+  format: html
+  citation: Code of Virginia § 22.1-234
+  title: § 22.1-234. Acquisition of sites for projects; sale of completed projects and other school board property
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  identity_text: § 22.1-234
+  recheck: monthly
+  why_relevant: A school board may spend funds to acquire a site for a CTE project, must sell a project built on private property within a reasonable time, and may not use eminent domain for a site.
+- id: va-code-22-1-235
+  sha256: "b1745e66297f5967e3928d4b4813f8e9299741fbdf7e67f22326469393d4bfed"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-235/
+  format: html
+  citation: Code of Virginia § 22.1-235
+  title: § 22.1-235. Transportation of students; insurance
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  - level-secondary
+  identity_text: § 22.1-235
+  recheck: monthly
+  why_relevant: A school board may transport students to CTE project sites; a school board or corporation may insure students and agents against injury or liability from project work.
+- id: va-code-22-1-236
+  sha256: "f7380d78554f97e0e8e66709acae92196b9f19d79f3ae9c0ed09254bf41e8e67"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-236/
+  format: html
+  citation: Code of Virginia § 22.1-236
+  title: § 22.1-236. Immunity of board members and officers and directors of corporations
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  - level-secondary
+  identity_text: § 22.1-236
+  recheck: monthly
+  why_relevant: 'School board members and corporation officers and directors are not personally liable for a student''s or agent''s negligence in connection with a CTE project.'
+- id: va-code-22-1-237
+  sha256: "70691c91e30bb08b1901de896b171267957f15429ed5529a547ad0b70cf4cd82"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-237/
+  format: html
+  citation: Code of Virginia § 22.1-237
+  title: § 22.1-237. Academic credit
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  - programs-of-study
+  - level-secondary
+  identity_text: § 22.1-237
+  recheck: monthly
+  why_relevant: The Board of Education may regulate the awarding of academic credit for participation in CTE projects.
+- id: va-code-22-1-237-5
+  sha256: "37d7670935e55192cc2aea8ffee459dbc49f8edfac6ba845ec36180bf5021cea"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-237.5/
+  format: html
+  citation: Code of Virginia § 22.1-237.5
+  title: § 22.1-237.5. College and Career Ready Virginia Program; incorporation of career and technical education coursework; work group
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  - programs-of-study
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  identity_text: § 22.1-237.5
+  recheck: monthly
+  why_relevant: Establishes the work group of the Department and the Virginia Community College System that recommends the CTE coursework available to qualified high
+    school students through the dual enrollment program (the CTE-specific part of that program; the rest of it is dual enrollment law and is not mirrored).
+- id: va-code-22-1-299-5
+  sha256: "aecac6ef6d4e4a0d11580c466c9ed38e934b9b77c13cb8210116f205c281c4df"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter15/section22.1-299.5/
+  format: html
+  citation: Code of Virginia § 22.1-299.5
+  title: § 22.1-299.5. Waiver of teacher licensure requirements; trade and industrial education programs
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - educators
+  - level-secondary
+  identity_text: § 22.1-299.5
+  recheck: monthly
+  why_relevant: A division superintendent may apply for a biennial waiver of licensure for a trade and industrial education teacher with an industry credential and
+    4,000 hours of recent employment; the Department sets the procedure.
+- id: va-code-22-1-299-6
+  sha256: "df97782347df89ae7f245eb47616013a234bee3fbeb761c72e84ad4fb3b7c788"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter15/section22.1-299.6/
+  format: html
+  citation: Code of Virginia § 22.1-299.6
+  title: § 22.1-299.6. Career and technical education; three-year licenses
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - educators
+  - level-secondary
+  identity_text: § 22.1-299.6
+  recheck: monthly
+  why_relevant: 'The three-year license to teach high school CTE courses: qualifications, work experience, mentoring, extensions and reporting.'
+- id: va-code-22-1-299-6-1
+  sha256: "9010055db10c69c08108653d3495b5413ad3bc7ecbe66f818b0ca646dd1a9848"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter15/section22.1-299.6:1/
+  format: html
+  citation: Code of Virginia § 22.1-299.6:1
+  title: § 22.1-299.6:1. Career and technical education and dual enrollment courses; three-year licenses
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - educators
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  identity_text: § 22.1-299.6:1
+  recheck: monthly
+  why_relevant: The three-year renewable license for a higher education instructor to teach CTE or dual enrollment courses in a public high school (2026 enactment).
+- id: va-code-22-1-253-13-1-competencies
+  sha256: "4977c97b2e6a4795167c6634f3c204de39d43a54c240b0a9b831e6b579acdac8"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13.2/section22.1-253.13:1/
+  format: html
+  citation: Code of Virginia § 22.1-253.13:1 (two paragraphs on CTE competencies and career investigation)
+  title: § 22.1-253.13:1. Standard 1. Instructional programs supporting the Standards of Learning and other educational objectives (two paragraphs on CTE competencies
+    and career investigation)
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - programs-of-study
+  - credentials
+  - career-advising
+  - level-secondary
+  - level-middle-grades
+  identity_text: § 22.1-253.13:1
+  recheck: monthly
+  why_relevant: The Standards of Quality's CTE competencies paragraph (the Board reviews and revises competencies for CTE programs to integrate the Standards of Learning
+    and align them with industry standard certifications) and its career investigation courses for elementary, middle and high school.
+  slice:
+    section_start: With such funds as are made available for this purpose, the Board shall regularly review and revise the competencies for career and technical
+    section_end_before: C. Local school boards shall develop and implement a program of instruction
+- id: va-code-22-1-253-13-1-programs
+  sha256: "4977c97b2e6a4795167c6634f3c204de39d43a54c240b0a9b831e6b579acdac8"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13.2/section22.1-253.13:1/
+  format: html
+  citation: Code of Virginia § 22.1-253.13:1 (subdivision D 3, CTE programs in the K through 12 curricula)
+  title: § 22.1-253.13:1. Standard 1. Instructional programs supporting the Standards of Learning and other educational objectives (subdivision D 3, CTE programs
+    in the K through 12 curricula)
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - programs-of-study
+  - career-advising
+  - work-based-learning
+  - level-secondary
+  - level-middle-grades
+  identity_text: § 22.1-253.13:1
+  recheck: monthly
+  why_relevant: 'The Standards of Quality''s subdivision D 3: the CTE programs each school board incorporates into its K through 12 curriculum (career knowledge,
+    middle school career exploration, competency-based CTE programs, annual notice of postsecondary options, the academic and career plan list).'
+  slice:
+    section_start: '3. Career and technical education programs incorporated into the K through 12 curricula that include:'
+    section_end_before: 4. Educational objectives in middle and high school that emphasize economic education
+- id: va-code-22-1-253-13-1-notice
+  sha256: "4977c97b2e6a4795167c6634f3c204de39d43a54c240b0a9b831e6b579acdac8"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13.2/section22.1-253.13:1/
+  format: html
+  citation: Code of Virginia § 22.1-253.13:1 (subdivision D 11, notice of dual enrollment, advanced placement and CTE programs)
+  title: § 22.1-253.13:1. Standard 1. Instructional programs supporting the Standards of Learning and other educational objectives (subdivision D 11, notice of CTE programs and work-based learning)
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - programs-of-study
+  - career-advising
+  - work-based-learning
+  - credentials
+  - level-secondary
+  - level-middle-grades
+  identity_text: § 22.1-253.13:1
+  recheck: monthly
+  why_relevant: 'The Standards of Quality''s subdivision D 11: each school board''s plan to notify students and parents of dual enrollment and advanced placement classes and of career and technical education programs, including internships, externships, apprenticeships, credentialing, certification and licensure programs and other work-based learning experiences.'
+  slice:
+    section_start: '11. A plan to notify students and their parents of the availability of dual enrollment'
+    section_end_before: 12. Identification of students with limited English proficiency
+- id: va-code-22-1-253-13-4-credit
+  sha256: "c2d2ecfa9e153c9c4796c4e96b50b6d6a10d2efe05963cf8ec0a7074f52a8e41"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13.2/section22.1-253.13:4/
+  format: html
+  citation: Code of Virginia § 22.1-253.13:4 (subdivision D 12, credit for industry certifications and the CTE completer)
+  title: § 22.1-253.13:4. Standard 4. Student achievement and graduation requirements (subdivision D 12, credit for industry certifications and the CTE completer)
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - credentials
+  - accountability
+  - programs-of-study
+  - level-secondary
+  identity_text: § 22.1-253.13:4
+  recheck: monthly
+  why_relevant: 'The Standards of Quality''s graduation subdivision D 12: the Board awards credit for passing scores on industry certifications, state licensure examinations and national occupational competency assessments, school boards report them annually, the definition of a career and technical education completer, and the Board''s power to approve substitute tests and to permit students in CTE programs to take certification examinations.'
+  slice:
+    section_start: 12. Provide for the award of credit for passing scores on industry certifications
+    section_end_before: 13. Provide for the waiver of certain graduation requirements
+- id: va-code-22-1-253-13-4-seal
+  sha256: "5d385c00cd7c9b8e117b8817e3645c6a5728d1cc2b4ed23a724682d3041304eb"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13.2/section22.1-253.13:4/
+  format: html
+  citation: Code of Virginia § 22.1-253.13:4 (subsection E 1, career and technical education diploma seal)
+  title: § 22.1-253.13:4. Standard 4. Student achievement and graduation requirements (subsection E 1, career and technical education diploma seal)
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - credentials
+  - accountability
+  - level-secondary
+  identity_text: § 22.1-253.13:4
+  recheck: monthly
+  why_relevant: 'The Standards of Quality''s subsection E 1: the Board develops criteria for a diploma seal recognizing exemplary performance in career and technical education programs.'
+  slice:
+    section_start: 'E. In the exercise of its authority to recognize exemplary performance'
+    section_end_before: 2. The Board shall establish criteria for awarding a diploma seal for science
+- id: va-code-22-1-253-13-1-credentials
+  sha256: "4977c97b2e6a4795167c6634f3c204de39d43a54c240b0a9b831e6b579acdac8"
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13.2/section22.1-253.13:1/
+  format: html
+  citation: Code of Virginia § 22.1-253.13:1 (subsections F and G, workforce credentials list and College and Career Access Pathways Partnerships)
+  title: § 22.1-253.13:1. Standard 1. Instructional programs supporting the Standards of Learning and other educational objectives (subsections F and G, workforce
+    credentials list and College and Career Access Pathways Partnerships)
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - credentials
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  identity_text: § 22.1-253.13:1
+  recheck: monthly
+  why_relevant: 'The Standards of Quality''s subsections F and G: the Board''s uniform list of industry-recognized workforce credentials that students may substitute
+    for graduation credits, and the College and Career Access Pathways Partnerships between school boards and institutions that offer a CTE curriculum.'
+  slice:
+    section_start: F. The Board shall, in collaboration with the Virginia Community College System
+    section_end_before: H. Each local school board shall provide a program of literacy instruction
+- id: va-code-23-1-2904
+  sha256: "e832405c0856832bfe9b4e7c1e37964dd73a7829d0e01502e9e1713162f4d3d7"
+  url: http://law.lis.virginia.gov/vacode/title23.1/chapter29/section23.1-2904/
+  format: html
+  citation: Code of Virginia § 23.1-2904 (duty 1, coordinating postsecondary workforce training)
+  title: § 23.1-2904. State Board; duties (duty 1, coordinating postsecondary workforce training)
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  - level-postsecondary
+  - level-adult
+  identity_text: § 23.1-2904
+  recheck: monthly
+  why_relevant: The State Board for Community Colleges is the state agency with primary responsibility for coordinating workforce training at the postsecondary level
+    through the associate degree, exclusive of the CTE programs run by the public school system (duty 1). The section's other nine duties (governance, mental health
+    referral, course standardization, accountability) name no CTE term and are not part of this document.
+  slice:
+    section_start: In addition to the duties of governing boards of public institutions of higher education
+    section_end_before: 2. Report on actions that comprehensive community colleges have taken
+- id: va-8vac20-120
+  sha256: "be268c4da1645cd2886b81df3809723ef9917278d2ca5cbf4d6de3f5a654f3e4"
+  url: http://law.lis.virginia.gov/admincodefull/title8/agency20/chapter120
+  format: html
+  citation: 8VAC20-120 (Virginia Administrative Code, Title 8, Agency 20, Chapter 120)
+  title: 8VAC20-120. Regulations Governing Career and Technical Education
+  doc_type: rule
+  jurisdiction: virginia
+  issuing_body: Virginia Board of Education; text as published in the Virginia Administrative Code on the Virginia Law portal
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - accountability
+  - special-populations
+  - work-based-learning
+  - level-secondary
+  identity_text: Chapter 120. Regulations Governing Career and Technical Education
+  recheck: monthly
+  why_relevant: 'The Board of Education''s whole chapter of regulations for CTE programs funded in whole or in part with state funds (sections 10 to 170): state and
+    federal financial assistance, the local CTE plan, the Career and Technical Education Advisory Committee, reporting, equipment, access, new programs, program requirements,
+    students with disabilities, cooperative education, class size, student organizations and student safety. Every rule in the chapter is CTE, so it is taken whole.
+    It incorporates the Guidelines for Academic and Career Plans (see va-acp-guidelines).'
+- id: va-8vac20-23-220
+  sha256: "c0909e38f5ad1914e00e89759537d335e82b842bf6a68bb9a1cf1524b44d192f"
+  url: http://law.lis.virginia.gov/admincode/title8/agency20/chapter23/section220/
+  format: html
+  citation: 8VAC20-23-220
+  title: 8VAC20-23-220. Career and technical education – agricultural education
+  doc_type: rule
+  jurisdiction: virginia
+  issuing_body: Virginia Board of Education; text as published in the Virginia Administrative Code on the Virginia Law portal
+  tags:
+  - educators
+  - level-secondary
+  identity_text: 8VAC20-23-220
+  recheck: monthly
+  why_relevant: 'The Board of Education''s licensure endorsement requirements for the CTE teaching area ''agricultural education'': degree, coursework and occupational
+    experience routes, the technical professional license route and the industry certification condition. One rule of a licensure chapter that is otherwise general
+    teacher licensure.'
+- id: va-8vac20-23-230
+  sha256: "18bbcecd0ebfe72d7bdfd4d55e50db3c298c2d2d3290203adfdb7ec923232d06"
+  url: http://law.lis.virginia.gov/admincode/title8/agency20/chapter23/section230/
+  format: html
+  citation: 8VAC20-23-230
+  title: 8VAC20-23-230. Career and technical education – business and information technology
+  doc_type: rule
+  jurisdiction: virginia
+  issuing_body: Virginia Board of Education; text as published in the Virginia Administrative Code on the Virginia Law portal
+  tags:
+  - educators
+  - level-secondary
+  identity_text: 8VAC20-23-230
+  recheck: monthly
+  why_relevant: 'The Board of Education''s licensure endorsement requirements for the CTE teaching area ''business and information technology'': degree, coursework
+    and occupational experience routes, the technical professional license route and the industry certification condition. One rule of a licensure chapter that is
+    otherwise general teacher licensure.'
+- id: va-8vac20-23-240
+  sha256: "20773b252455bf391827fb15f3d30df37d0d66621d972c8980c0fe60f8a7a973"
+  url: http://law.lis.virginia.gov/admincode/title8/agency20/chapter23/section240/
+  format: html
+  citation: 8VAC20-23-240
+  title: 8VAC20-23-240. Career and technical education – family and consumer sciences
+  doc_type: rule
+  jurisdiction: virginia
+  issuing_body: Virginia Board of Education; text as published in the Virginia Administrative Code on the Virginia Law portal
+  tags:
+  - educators
+  - level-secondary
+  identity_text: 8VAC20-23-240
+  recheck: monthly
+  why_relevant: 'The Board of Education''s licensure endorsement requirements for the CTE teaching area ''family and consumer sciences'': degree, coursework and occupational
+    experience routes, the technical professional license route and the industry certification condition. One rule of a licensure chapter that is otherwise general
+    teacher licensure.'
+- id: va-8vac20-23-250
+  sha256: "132fb246e7e3b543ebfa261cddb969cab17afb81d4aa01b3fdbbcbc85771b6fe"
+  url: http://law.lis.virginia.gov/admincode/title8/agency20/chapter23/section250/
+  format: html
+  citation: 8VAC20-23-250
+  title: 8VAC20-23-250. Career and technical education – health and medical sciences
+  doc_type: rule
+  jurisdiction: virginia
+  issuing_body: Virginia Board of Education; text as published in the Virginia Administrative Code on the Virginia Law portal
+  tags:
+  - educators
+  - level-secondary
+  identity_text: 8VAC20-23-250
+  recheck: monthly
+  why_relevant: 'The Board of Education''s licensure endorsement requirements for the CTE teaching area ''health and medical sciences'': degree, coursework and occupational
+    experience routes, the technical professional license route and the industry certification condition. One rule of a licensure chapter that is otherwise general
+    teacher licensure.'
+- id: va-8vac20-23-260
+  sha256: "d16e1be5d9034a97ac2b9b47f82e722e32aab8f0b64c896ebbf9063f701e020d"
+  url: http://law.lis.virginia.gov/admincode/title8/agency20/chapter23/section260/
+  format: html
+  citation: 8VAC20-23-260
+  title: 8VAC20-23-260. Career and technical education – marketing education
+  doc_type: rule
+  jurisdiction: virginia
+  issuing_body: Virginia Board of Education; text as published in the Virginia Administrative Code on the Virginia Law portal
+  tags:
+  - educators
+  - level-secondary
+  identity_text: 8VAC20-23-260
+  recheck: monthly
+  why_relevant: 'The Board of Education''s licensure endorsement requirements for the CTE teaching area ''marketing education'': degree, coursework and occupational
+    experience routes, the technical professional license route and the industry certification condition. One rule of a licensure chapter that is otherwise general
+    teacher licensure.'
+- id: va-8vac20-23-270
+  sha256: "8d0591f8d7a0bb44809f8045a6042becdea0831ac0100717a9a400bda112cc37"
+  url: http://law.lis.virginia.gov/admincode/title8/agency20/chapter23/section270/
+  format: html
+  citation: 8VAC20-23-270
+  title: 8VAC20-23-270. Career and technical education – technology education
+  doc_type: rule
+  jurisdiction: virginia
+  issuing_body: Virginia Board of Education; text as published in the Virginia Administrative Code on the Virginia Law portal
+  tags:
+  - educators
+  - level-secondary
+  identity_text: 8VAC20-23-270
+  recheck: monthly
+  why_relevant: 'The Board of Education''s licensure endorsement requirements for the CTE teaching area ''technology education'': degree, coursework and occupational
+    experience routes, the technical professional license route and the industry certification condition. One rule of a licensure chapter that is otherwise general
+    teacher licensure.'
+- id: va-8vac20-23-280
+  sha256: "166f7304ec8e1157527deff9d7874d87145ae8feccf61692e4f18d334034cd9f"
+  url: http://law.lis.virginia.gov/admincode/title8/agency20/chapter23/section280/
+  format: html
+  citation: 8VAC20-23-280
+  title: 8VAC20-23-280. Career and technical education – trade and industrial education
+  doc_type: rule
+  jurisdiction: virginia
+  issuing_body: Virginia Board of Education; text as published in the Virginia Administrative Code on the Virginia Law portal
+  tags:
+  - educators
+  - level-secondary
+  identity_text: 8VAC20-23-280
+  recheck: monthly
+  why_relevant: 'The Board of Education''s licensure endorsement requirements for the CTE teaching area ''trade and industrial education'': degree, coursework and
+    occupational experience routes, the technical professional license route and the industry certification condition. One rule of a licensure chapter that is otherwise
+    general teacher licensure.'
+- id: va-8vac20-23-290
+  sha256: "c96ac69842523f3b8b348320cd8f35a56fc59b7b0a6239680b8f42f60f947143"
+  url: http://law.lis.virginia.gov/admincode/title8/agency20/chapter23/section290/
+  format: html
+  citation: 8VAC20-23-290
+  title: 8VAC20-23-290. Career and technical education – transition and special needs (add-on endorsement)
+  doc_type: rule
+  jurisdiction: virginia
+  issuing_body: Virginia Board of Education; text as published in the Virginia Administrative Code on the Virginia Law portal
+  tags:
+  - educators
+  - level-secondary
+  identity_text: 8VAC20-23-290
+  recheck: monthly
+  why_relevant: 'The Board of Education''s licensure endorsement requirements for the CTE teaching area ''transition and special needs (add-on endorsement)'': degree,
+    coursework and occupational experience routes, the technical professional license route and the industry certification condition. One rule of a licensure chapter
+    that is otherwise general teacher licensure.'
+- id: va-8vac20-23-710
+  sha256: "095850e1b4374603ffabf3c5f113b619609c8865afea596613b473aaf1d801be"
+  url: http://law.lis.virginia.gov/admincode/title8/agency20/chapter23/section710/
+  format: html
+  citation: 8VAC20-23-710
+  title: 8VAC20-23-710. Vocational evaluator
+  doc_type: rule
+  jurisdiction: virginia
+  issuing_body: Virginia Board of Education; text as published in the Virginia Administrative Code on the Virginia Law portal
+  tags:
+  - educators
+  - level-secondary
+  identity_text: 8VAC20-23-710
+  recheck: monthly
+  why_relevant: The Board of Education's endorsement requirements for a vocational evaluator (a credential route or a master's degree in vocational evaluation, career
+    and technical education, special education or rehabilitation counseling, with 15 graduate hours). Included because it uses the CTE terms 'vocational' and 'career
+    and technical education'; whether a vocational evaluation specialist is CTE staffing is a call for the owner (see the build report).
+- id: va-acp-guidelines
+  sha256: "efe30446e7668fe54adca0fa48462d950435e5bece60d96dbf96866ddd0fad1c"
+  url: https://ris.dls.virginia.gov/uploads/8VAC20/DIBR/b093d002244~1.pdf
+  format: pdf
+  citation: Guidelines for Academic and Career Plans, Virginia Board of Education, adopted September 17, 2009 (incorporated by reference in 8VAC20-120)
+  title: Guidelines for Academic and Career Plans
+  doc_type: procedure
+  jurisdiction: virginia
+  issuing_body: Virginia Board of Education; published by the Division of Legislative Automated Systems as a document incorporated by reference in 8VAC20-120
+  tags:
+  - career-advising
+  - programs-of-study
+  - level-secondary
+  - level-middle-grades
+  identity_text: Guidelines for Academic and Career Plans
+  recheck: annual
+  why_relevant: 'The three-page guidelines for the academic and career plan every middle and high school student has, which the Career and Technical Education regulation
+    (8VAC20-120-20 defines the plan; the chapter''s list of documents incorporated by reference names these guidelines) makes binding. They are prescribed by 8VAC20-131-140,
+    the accreditation rule since repealed and replaced by 8VAC20-132-140 (not mirrored: left_out).'
+  currency_note: The PDF is the file the Administrative Code's DIBR page for 8VAC20-120 links (http://law.lis.virginia.gov/admincode/title8/agency20/chapter120/section9999/)
+    for the entry 'Guidelines for Academic and Career Plans, Virginia Department of Education, September 17, 2009.' The guidelines print the repealed rule number
+    8 VAC 20-131-140, which is the rule they were written for.
+- id: watch-va-dol-plan
+  url: https://wioaplans.dol.gov/node/452146
+  format: html
+  citation: Virginia PYs 2024-2027, WIOA State Plan Portal plan page
+  title: 'Virginia PYs 2024-2027: plan page on the WIOA State Plan Portal'
+  doc_type: perkins_plan
+  jurisdiction: virginia
+  issuing_body: U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - combined-plan
+  recheck: monthly
+  watch_only: true
+  why_relevant: The plan page that lists the plan's sections. A change here (a new Mod, a new edition, a new section) raises a review of the seed list.
+- id: watch-va-dol-perkins-section
+  url: https://wioaplans.dol.gov/node/454996
+  format: html
+  citation: Virginia PYs 2024-2027, Perkins Career and Technical Education Program (section page)
+  title: 'Virginia PYs 2024-2027: Perkins Career and Technical Education Program section page'
+  doc_type: perkins_plan
+  jurisdiction: virginia
+  issuing_body: U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - combined-plan
+  recheck: monthly
+  watch_only: true
+  why_relevant: The section page that lists the Perkins blocks (nodes 543921, 544206, 544491, 544776). A new block or node raises a review of the seed list.
+- id: watch-va-code-22-1-chapter-13
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/
+  format: html
+  citation: Code of Virginia, Title 22.1, Chapter 13
+  title: 'Code of Virginia Title 22.1 Chapter 13: Programs, Courses of Instruction and Textbooks'
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The section index of the chapter that holds the CTE articles (Article 4, 22.1-227 to 22.1-227.2, and Article 5, 22.1-228 to 22.1-237) and 22.1-237.5. A new or repealed section raises a seed-list
+    review.
+- id: watch-va-code-22-1-chapter-13-2
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter13.2/
+  format: html
+  citation: Code of Virginia, Title 22.1, Chapter 13.2
+  title: 'Code of Virginia Title 22.1 Chapter 13.2: Standards of Quality'
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The section index of the Standards of Quality, whose Standard 1 holds three sliced CTE documents. A change here raises a seed-list review.
+- id: watch-va-code-22-1-chapter-15
+  url: http://law.lis.virginia.gov/vacode/title22.1/chapter15/
+  format: html
+  citation: Code of Virginia, Title 22.1, Chapter 15
+  title: 'Code of Virginia Title 22.1 Chapter 15: Teachers, Officers and Employees'
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - educators
+  recheck: monthly
+  watch_only: true
+  why_relevant: The section index of the chapter that holds the CTE licence sections (22.1-299.5 to 22.1-299.6:1). A new CTE licence section raises a seed-list review.
+- id: watch-va-code-23-1-chapter-29
+  url: http://law.lis.virginia.gov/vacode/title23.1/chapter29/
+  format: html
+  citation: Code of Virginia, Title 23.1, Chapter 29
+  title: 'Code of Virginia Title 23.1 Chapter 29: State Board for Community Colleges and Virginia Community College System'
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The section index of the community college system's chapter (23.1-2904 is held, as a slice). A change here raises a seed-list review.
+- id: watch-va-admincode-8vac20
+  url: http://law.lis.virginia.gov/admincode/title8/agency20/
+  format: html
+  citation: Virginia Administrative Code, Title 8, Agency 20
+  title: 'Virginia Administrative Code Title 8 Agency 20: State Board of Education (chapter index)'
+  doc_type: rule
+  jurisdiction: virginia
+  issuing_body: Virginia Board of Education; text as published in the Virginia Administrative Code on the Virginia Law portal
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The chapter index of the Board of Education's regulations. A new chapter on CTE raises a seed-list review.
+- id: watch-va-admincode-8vac20-120
+  url: http://law.lis.virginia.gov/admincode/title8/agency20/chapter120/
+  format: html
+  citation: 8VAC20-120 (chapter page)
+  title: 8VAC20-120 Regulations Governing Career and Technical Education (chapter page)
+  doc_type: rule
+  jurisdiction: virginia
+  issuing_body: Virginia Board of Education; text as published in the Virginia Administrative Code on the Virginia Law portal
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The chapter page that lists sections 10 to 170 and the documents incorporated by reference. A new section or incorporated document raises a seed-list
+    review.
+- id: watch-va-admincode-8vac20-23
+  url: http://law.lis.virginia.gov/admincode/title8/agency20/chapter23/
+  format: html
+  citation: 8VAC20-23 (chapter page)
+  title: 8VAC20-23 Licensure Regulations for School Personnel (chapter page)
+  doc_type: rule
+  jurisdiction: virginia
+  issuing_body: Virginia Board of Education; text as published in the Virginia Administrative Code on the Virginia Law portal
+  tags:
+  - educators
+  recheck: monthly
+  watch_only: true
+  why_relevant: The chapter page of the licensure regulations, of which the CTE endorsement rules (sections 220 to 290) and 710 are held. A new CTE endorsement raises
+    a seed-list review.
+left_out:
+- text: 'Plan block b links ''House Bill 2018'' and ''Senate Bill 1434'' (http://lis.virginia.gov/cgi-bin/legp604.exe?191+sum+HB2018S and ?191+sum+SB1434), 2019 session
+    bill summaries on work-based learning credit. HB 2018 was fetched through the Fetcher on 2026-12-04 (HTTP 200) and is a bill summary page, not an enacted text
+    in the Code: bills are out (spec) and the enacted law is in the Code sections mirrored. SB 1434 was not fetched.'
+- text: 'Plan block b links ''website'' (https://www.cteresource.org/), the Virginia CTE Resource Center, and block b''s career-cluster links on that host. The home
+    page, the Resources page and the Credentials page were fetched through the Fetcher on 2026-12-04 (HTTP 200): they are a curriculum and resource site (career-cluster
+    frameworks, credential examination pages, work-based learning resources, reports), not an instrument that a statute or rule makes binding, and the site is not
+    a state agency''s own host. Not mirrored. The Credentials pages (one page per credential, under https://www.cteresource.org/resources/credentials/) may be the
+    source of the Board''s uniform list of industry-recognized workforce credentials that § 22.1-253.13:1 F requires; no fetched page says so, and the list the Board
+    publishes is on doe.virginia.gov, which refused. The owner decides whether the site is an official source for that list.'
+- text: 'The CTE Resource Center page prints ''Virginia Department of Education'' (https://www.doe.virginia.gov/teaching-learning-assessment/instruction/career-and-technical-education-cte),
+    the Department''s CTE page. It was requested once through the Fetcher on 2026-12-04 and answered HTTP 403; it is not retried and no other route was used. The
+    Department''s Board of Education guidelines, policies, Career and Technical Education Advisory Committee materials, Work-Based Learning Guide, CTE Safety Guide
+    and the Perkins V plan documents the Department publishes could not be located without it: the owner must supply addresses that a page prints (or approve another
+    route).'
+- text: 'The CTE Resource Center''s Resources page links ''CTE Course Sequences'' (a Google Sheets address) and ''2026-2027 CTE Career Cluster and Subcluster Course
+    Alignment'' (https://www.cteresource.org/media/alsfxsfm/2026-2027-cte-career-cluster-and-subcluster-course-alignment-updated-83126-v2.xlsx). Fetched: no. Course
+    sequence and alignment lists are designation lists, but no fetched instrument makes them binding, the hosts are not a state agency''s own, and the repo has no
+    Excel reader.'
+- text: Plan block c links the Department's newsletter article 'Virginia Update Newsletter Article 2024-25-226' (https://content.govdelivery.com/accounts/VADOE/bulletins/3a3dafe#PerkinsV),
+    a news bulletin, and block d links a U.S. Senate committee report on congress.gov (federal, out). Neither fetched.
+- text: Plan block b names the VCCS Policy Manual and VCCS policies for postsecondary occupational-technical programs and the curriculum approval pathway (institutional
+    curriculum advisory committee, Chief Academic Officer, local board, VCCS; the Academic and Student Affairs Council). No fetched page prints an address for the
+    VCCS Policy Manual or for the Board for Community Colleges' policies, and the VCCS site is not named by a page fetched in this run (a bare host name is a guessed
+    address). The owner must supply the address of the VCCS Policy Manual; its program-approval and career-pathway policies would be policy documents with tags program-approval
+    and level-postsecondary.
+- text: 'Governor''s executive orders in force on CTE: none found. No fetched page prints an address for the Governor''s executive order listing, and none was guessed.
+    The owner must supply it if an order on CTE or workforce training is wanted.'
+- text: 'Code of Virginia Title 22.1 chapter 13 (https://law.lis.virginia.gov/vacode/title22.1/chapter13/), 176 sections, fetched 2026-12-04 and reconciled by title:
+    Article 4 (State Board of Career and Technical Education, § 22.1-227 to 22.1-227.2) and Article 5 (Career and Technical Education Projects, § 22.1-228 to 22.1-237) are documents, every section read in full and each passing the term test; § 22.1-237.5 is a document. § 22.1-237.2, 22.1-237.3 and 22.1-237.4 (College and Career Ready Virginia Program: establishment,
+    requirements, administration) are the dual enrollment program, owned by the dual credit corpus (corpus 4); their CTE-specific section is 22.1-237.5. § 22.1-209
+    (employment counseling and placement services) was read: it names apprenticeships and career education schools among employment opportunities but uses none of
+    the CTE terms and is a general counseling duty. § 22.1-225.1 (Virginia-based nonprofit organizations; schools for adults to earn credentials, college credit and
+    high school diplomas) is adult education (corpus 2). The other sections (outside Articles 4 and 5 and 22.1-237.5) were scanned by title only (their text was not read): none names career and technical
+    education, vocational, trade, occupational, work-based, apprenticeship or workforce subjects.'
+- text: 'Standards of Quality, Code of Virginia Title 22.1 chapter 13.2 (https://law.lis.virginia.gov/vacode/title22.1/chapter13.2/), 10 rows: § 22.1-253.13:1 (Standard
+    1) is held as four slices (va-code-22-1-253-13-1-competencies, -programs, -notice (subdivision D 11) and -credentials), and § 22.1-253.13:4 (Standard 4, student
+    achievement and graduation requirements) as two (va-code-22-1-253-13-4-credit, subdivision D 12, and -seal, subsection E 1), each a contiguous run of subdivisions
+    that is about CTE. The rest of Standard 4 is general graduation law with passing CTE mentions inside subdivisions about other subjects (D 5, a required course in fine
+    or performing arts or CTE; D 6, a work-based learning option among several; D 14, computer science credits counted as CTE credits; D 21, elective credit for an
+    industry-approved workforce credential), left out rather than cut, and the owner can ask for slices of them. § 22.1-253.13:2, :3, :5, :6, :7, :8 and :9 were scanned
+    by title only.'
+- text: 'Code of Virginia Title 22.1 chapter 15 (https://law.lis.virginia.gov/vacode/title22.1/chapter15/), 79 sections, reconciled by title: § 22.1-299.5, 22.1-299.6
+    and 22.1-299.6:1 are documents. § 22.1-299.8 (technical professional licenses; substitution of professional development for required coursework) was read: it
+    concerns the ''technical professional license'' that 8VAC20-23 uses for CTE teachers, but it uses none of the CTE terms in _meta/domain.yml (''technical professional''
+    is not ''professional-technical''), so it fails the inclusion test as written; the owner may add the term to cte_terms (it would admit only this phrase) and the
+    section. The other sections were scanned by title only.'
+- text: 'Code of Virginia Title 22.1 chapters 2, 7, 8 and 14 (https://law.lis.virginia.gov/vacode/title22.1/chapter2/ and chapter7, chapter8, chapter14), fetched
+    2026-12-04 and scanned by section title only: no title names career and technical education, vocational, occupational, trade, work-based or apprenticeship subjects.
+    Their texts were not read. The other chapters of Title 22.1 were not fetched; the Title index (https://law.lis.virginia.gov/vacode/title22.1/) was.'
+- text: 'Code of Virginia Title 23.1 chapter 29 (https://law.lis.virginia.gov/vacode/title23.1/chapter29/), 21 sections: § 23.1-2904 is a document (a slice, duty 1: the
+    other nine duties of the State Board name no CTE term). § 23.1-2907.2 (Registered apprenticeships; uniform instruction: the System develops uniform related instruction
+    for registered apprenticeships in high-demand occupations) was held in the first build and is out: it uses none of the CTE terms in _meta/domain.yml (''apprenticeship''
+    alone is not a term; the nearest, ''apprenticeship related training'', is not in its text), so it fails the inclusion test as written. The owner may add a term (for
+    example ''related instruction for registered apprenticeships'', which would admit only this phrase) and the section. § 23.1-2901 (the State Board and the Virginia
+    Community College System established) prints no CTE term. § 23.1-2906 (comprehensive community colleges; duties; workforce) is about noncredit offerings to business
+    and industry and training designed with employers, customized training for employers (in no corpus). § 23.1-2906.1 (dual enrollment; high school equivalency; workforce
+    training) is dual enrollment into a Career Pathways program preparing students for a high school equivalency examination: dual enrollment and adult education (corpora
+    4 and 2). § 23.1-2907.1 (academic credit for apprenticeship credentials) is credit for prior learning (corpus 4). § 23.1-2911.2 (Get Skilled, Get a Job, Give Back Fund
+    and Program) and § 23.1-2912 (Virginia Vocational Incentive Scholarship Program for Shipyard Workers) are student aid (corpus 5). The remaining sections were scanned by
+    title only.'
+- text: 'Code of Virginia Title 23.1 chapter 6 (financial assistance), chapter 9 (academic policies) and chapter 4 (general provisions), fetched and scanned by title:
+    § 23.1-627.2, 23.1-627.3, 23.1-627.5 and 23.1-627.6 (New Economy Workforce Credential Grant Program and the Board of Workforce Development''s list of high-demand
+    fields) are student aid and workforce credential funding (corpus 5); § 23.1-903.5 (practical nursing common curriculum and stackable credentials) is academic
+    program transfer (corpus 3 and 4). The other Title 23.1 chapters were not fetched except the Title index.'
+- text: 'Virginia Administrative Code Title 8 Agency 20 (https://law.lis.virginia.gov/admincode/title8/agency20/), every chapter listed on the agency page, reconciled
+    by chapter title: 8VAC20-120 (Regulations Governing Career and Technical Education) is a document. 8VAC20-23 (Licensure Regulations for School Personnel) is held
+    as single rules: 220 to 290 (the eight CTE endorsements) and 710 (vocational evaluator); its other sections (general conditions, other subject endorsements, adult
+    education endorsements 8VAC20-23-180 to 210, revocation and the rest) are general teacher licensure, out (spec: general education law) or adult education (corpus
+    2). 8VAC20-132 (Virginia Standards of Accreditation) holds CTE provisions in general graduation and instructional-program rules (8VAC20-132-51 graduation requirements
+    and credit for industry credentials, 8VAC20-132-100 and -140 college and career readiness and career exposure): general K-12 law whose CTE passages are scattered,
+    left out rather than cut, and the owner can ask for slices; the chapter''s list was read by section title only, the section texts were not. 8VAC20-30 (Adult High
+    School Programs) is adult education (corpus 2). The repealed chapters 130 and 131 (the accreditation standards the plan still cites as 8VAC20-131) are replaced
+    by 8VAC20-132. The other chapters were scanned by title only.'
+- text: 'Virginia Administrative Code Title 8 Agency 95 (State Board for Community Colleges, https://law.lis.virginia.gov/admincode/title8/agency95/), fetched 2026-12-04:
+    its one chapter is ''Regulation of Weapons'' (8VAC95-10), not CTE. Title 8 Agency 40 (State Council of Higher Education) and the other Title 8 agencies are institutions
+    or higher education generally and were not fetched; the Title 8 index (https://law.lis.virginia.gov/admincode/title8/) was.'
+- text: The 8VAC20-120 whole-chapter page prints no other document incorporated by reference than the Guidelines for Academic and Career Plans (va-acp-guidelines);
+    8VAC20-120-50 requires local CTE advisory committees (inside the document). The Guidelines' own 'technical assistance document' that the Department was to develop
+    is not named by an address in the PDF.
+- text: 'The Virginia Law portal pages fetched for discovery also print the Virginia Register of Regulations (http://register.dls.virginia.gov/) and the Code Commission
+    (http://codecommission.dls.virginia.gov/). Neither was fetched: they are indexes of regulatory actions, not instruments. Emergency regulations are listed at http://register.dls.virginia.gov/emergency_regs.shtml
+    (not fetched); none concerning CTE is known.'

@@ -1,0 +1,473 @@
+    <!-- #region Login -->
+    <!-- #endregion -->
+
+
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+	<head id="Head1">
+		    <title>&#167; 22.1-253.13:4. Standard 4. Student achievement and graduation requirements</title>
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		
+		<link rel="apple-touch-icon" href="./images/favicon-law16.png" sizes="16x16" />
+		<link rel="apple-touch-icon" href="./images/favicon-law32.png" sizes="32x32" />
+        <script src="/Scripts/session.js" type="text/javascript"></script>
+		<link rel="stylesheet" href="/Content/base.css" type="text/css" media="all" />
+		<!--[if lt IE 9 ]><link rel="stylesheet" href="./Content/720_grid.css" type="text/css" /><![endif]-->
+		<link rel="stylesheet" href="/Content/720_grid.css" type="text/css" media="screen and (min-width: 720px)" />
+		<link rel="stylesheet" href="/Content/986_grid.css" type="text/css" media="screen and (min-width: 986px)" />
+		<link rel="stylesheet" href="/Content/1236_grid.css" media="screen and (min-width: 1236px)" />
+		<link rel="stylesheet" href="/Content/font-awesome.min.css" />
+		<link href='https://fonts.googleapis.com/css?family=PT+Sans+Narrow:400,700' rel='stylesheet' type='text/css' />
+		<link type="text/css" rel="stylesheet" href="https://fonts.googleapis.com/css?family=PT Serif:r,i,400,700" />
+		
+		<link href='https://fonts.googleapis.com/css?family=Lato:400,700,300,300italic,400italic,700italic' rel='stylesheet' type='text/css' />
+		<link rel="stylesheet" href="/Content/jquery.fancybox.css" type="text/css" media="all" />
+		<link rel="stylesheet" href="/Content/jquery.qtip.min.css" type="text/css" media="all" />
+		
+		<meta name='docid' content='147450' /><meta name='title' content='Title 22.1. Education' /><meta name='COVtitle' content='Title 22.1. Education' /><meta name='subject' content='' /><meta name='subject' content='' />
+
+		<style type="text/css">.fancybox-margin {margin-right: 0px;}</style>
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-F6YYKCXH17"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-F6YYKCXH17');
+        </script>
+        <script src="/Scripts/jquery.min.js" type="text/javascript"></script>
+        <script src="/Scripts/jquery-ui.min.js" type="text/javascript"></script>
+        <script type="text/javascript">
+            $('document').ready(function () {
+                $('#print').attr("aria-label", "Print Button");
+                $('#txtsearch-in').attr("aria-label", "Search within the current selection");
+                
+                $("#mobile-menu-toggle").click(function () {
+                    $("#section-menu").toggleClass("open");
+                    $(".mobile-overlay").toggleClass("open");
+                });
+
+                $(".mobile-overlay").click(function () {
+                    $("#section-menu").removeClass("open");
+                    $(".mobile-overlay").removeClass("open");
+                });
+            });
+        </script>
+        <script>
+            $(function () {
+                var searchList = document.getElementById("searchList");
+                if (!searchList.length) {
+                    return;
+                }
+
+                var path = (window.location.pathname || "").toLowerCase();
+                var selectedValue = "all";
+                document.getElementById("searchList").value = "LAW";
+
+                if (path.includes("/admincode")) {
+                    selectedValue = "admin";
+                    document.getElementById("searchBtn").value = "Administrative_Code";
+                } else if (path.includes("/constitution")) {
+                    selectedValue = "constitution";
+                    document.getElementById("searchBtn").value = "Constitution";
+                } else if (path.includes("/vacode")) {
+                    selectedValue = "code";
+                    document.getElementById("searchBtn").value = "Code_of_Virginia";
+                } else if (path.includes("/charters")) {
+                    selectedValue = "charters";
+                    document.getElementById("searchBtn").value = "Charters";
+                } else if (path.includes("/authorities")) {
+                    selectedValue = "authorities";
+                    document.getElementById("searchBtn").value = "Authorities";
+                } else if (path.includes("/compacts")) {
+                    selectedValue = "compacts";
+                    document.getElementById("searchBtn").value = "Compacts";
+                } else if (path.includes("/uncodifiedacts")) {
+                    selectedValue = "uncodified";
+                    document.getElementById("searchBtn").value = "Uncodified_Acts";
+                }
+
+                searchList.querySelectorAll("option").forEach(function(option) {
+                    option.selected = false;
+                });
+                var selectedOption = searchList.querySelector('option[value="' + selectedValue + '"]');
+                if (selectedOption) {
+                    selectedOption.selected = true;
+                }
+            });
+        </script>
+	</head>
+
+<body>
+    <input aria-hidden="true" type="text" style="width:0;height:0;visibility:hidden;position:absolute;left:0;top:0" /> 
+    <input aria-hidden="true" type="password" style="width:0;height:0;visibility:hidden;position:absolute;left:0;top:0" />
+    <input aria-hidden="true" type="hidden" id="hidSignIn" value="0" />
+    
+    
+    <div class="mobile-overlay"></div>
+    <div class="top-bar"></div>
+    <header>
+        <nav>
+            <div class="lis-links-content full">
+                <ul>
+                    <li><a href="https://virginiageneralassembly.gov/">Virginia General Assembly</a> /</li>
+                    <li><a href="https://help.lis.virginia.gov">LIS Learning Center</a> /</li>
+                    <li><a href="https://lis.virginia.gov/privacy">Privacy Policy</a> /</li>
+                    <li><a href="https://lis.virginia.gov">LIS home</a> /</li>
+                    <li><a href="https://lis.virginia.gov/register-account">Register Account</a> /</li>
+                    <li><a href="https://lis.virginia.gov/login">Login</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <div class="grid-wrapper one-and-three halves">
+        
+			<a href="https://lis.virginia.gov" id="logo-link">
+				<img alt="LIS Logo" src="/images/lis_logo.png" /> 
+			</a>
+		
+        <div class="portal-links">
+            <ul>
+                <li>
+                    <a class="txt-blue" href="https://lis.virginia.gov">Session Information</a>
+                </li>
+                <li>
+                    <a class="txt-dark-blue" href="https://lis.virginia.gov/bill-search">Bills & Resolutions</a>
+                </li>
+                <li>
+                    <a class="txt-green" href="https://budget.lis.virginia.gov/default/2025/1">State Budget</a>
+                </li>
+                <li>
+                    <a class="txt-light-green" href="https://law.lis.virginia.gov/">Virginia Law</a>
+                </li>
+                <li>
+                    <a class="txt-orange" href="https://rga.lis.virginia.gov/">Reports to the General Assembly</a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="mobile-menu">
+            <i id="mobile-menu-toggle" class="fa fa-bars"></i>
+        </div>
+    </div>
+        
+        
+        <div class="va-law">
+            <div class="grid">
+                <div class="row">
+                    <div class="slot-0-1-2">
+                        <h1><a href="https://law.lis.virginia.gov">Virginia Law</a></h1>
+                    </div>
+                    <div class="slot-3-4-5">
+                        <div class="input-group .search-comp ">
+                            <div class="input-group-btn">
+                                <label for="searchList" class="sr-only">Select Search Type</label>
+                                <select id="searchList" name="searchTypeSelect" class="btn input-sm btn-default dropdown-toggle" aria-label="Select Search Type">
+                                    <option value="all">All</option>
+                                    <option value="code">Code of Virginia</option>
+                                    <option value="admin">Administrative Code</option>
+                                    <option value="constitution">Constitution</option>
+                                    <option value="charters">Charters</option>
+                                    <option value="authorities">Authorities</option>
+                                    <option value="compacts">Compacts</option>
+                                    <option value="uncodified">Uncodified Acts</option>
+                                </select>
+                            </div>
+                            <input aria-label="search input" type="text" id="txtSearch" class="form-control input-sm" placeholder="Search" />
+                            <span class="input-group-btn">
+                                <button aria-label="search button" class="btn btn-sm btn-default" id="searchBtn" type="submit" value="LAW">
+                                    <i class="fa fa-search"></i>
+                                </button>
+                            </span>
+                        </div>
+                        <!-- /input-group -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+        <div class="grid">
+            <!-- #region Variables -->
+<!-- #endregion -->
+<!-- #region Highlights -->
+<!-- #endregion -->
+<!-- #region Build Pages -->
+<!-- #endregion -->
+
+
+<body class="flipcol ">
+	<input type="hidden" id="hidST" />
+	<input type="hidden" id="hidToC" value="1" />
+	<input type="hidden" id="hidID" />
+	<input type="hidden" id="hidNote"/>
+	<input type="hidden" id="hidBiP" value="false" />
+	<input type="hidden" id="hidReport" value="0" />
+	<input type="hidden" id="hidSegments" value="22.1-253.13:4" />
+    <input type="hidden" id="hidPage" value="vacode" />
+	<div class="grid">
+		<div class="row">
+			<div class="slot-6-7-8">
+				<section id="pageTitle"><h2 class='pg-title'>Code of Virginia</h2></section>
+				<section class="breadcrumbs" id="breadcrumbs"><p><a href='/vacode/'>Table of Contents</a> &raquo; <a href='/vacode/title22.1/'>Title 22.1. Education</a> &raquo; <a href='/vacode/title22.1/chapter13.2/'>Chapter 13.2. Standards of Quality</a>  &raquo; <span class='breadcrumb-inactive'>§ 22.1-253.13:4. Standard 4. Student achievement and graduation requirements</span></p></section>
+				<section class="content-header-menu" id="menucontainer">
+					<nav class="content-header-menu-left"><ul><li><a title='§ 22.1-253.13:3. Standard 3. Accreditation, other standards, assessments, and releases from state regulations' href='/vacode/title22.1/chapter13.2/section22.1-253.13:3/''><i class='fa fa-long-arrow-left'></i></a> Section <a title='§ 22.1-253.13:5. Standard 5. Quality of classroom instruction and educational leadership' href='/vacode/title22.1/chapter13.2/section22.1-253.13:5/''><i class='fa fa-long-arrow-right'></i></a></li></ul></nav>
+					<a href="#" class="scroll_top" aria-hidden="true"><i class="fa fa-arrow-up"></i></a>
+					<nav class="content-header-menu-middle"><ul><li><span id='printIE' class='printPDF'><a id='A1' onclick='PrintPreview();' title='Print page' href=''><i class='fa fa-print'></i> Print</a></span></li><li><a id='A3' data-section='vacode/22.1-253.13:4' title='Download PDF' href=''><i class='fa fa-file-text'></i> PDF</a></li><li><a class='fancybox fancybox.iframe' href='/emailForm'><i class='fa fa-envelope'></i> email</a></li></ul></nav>
+							<nav class="content-header-menu-right"></nav>
+
+				</section>
+				<p class="sidenote alert rptCheckbox"><strong>Creating a Report:</strong> Check the sections you'd like to appear in the report, then use the "Create Report" button at the bottom of the page to generate your report. Once the report is generated you'll then have the option to download it as a pdf, print or email the report.</p>
+				<article id="vacode" class="content">
+					<div id="printStuff"><div id='printHeader'>Code of Virginia<br/>Title 22.1. Education<br/>Chapter 13.2. Standards of Quality</div><div id='printDate'>12/4/2026</div></div>
+					<span id='va_code' class="content"><!--googleon: index--><h2> <span id='v0'>§ 22.1-253.13:4</span>. Standard 4. Student achievement and graduation requirements.</h2><section class='body editable' id='edit43981' data-table='CoV' data-field='body'><p>A. Each local school board shall award diplomas to all secondary school students, including students who transfer from nonpublic schools or from home instruction, who meet the requirements prescribed by the Board and meet such other requirements as may be prescribed by the local school board and approved by the Board. Provisions shall be made to facilitate the transfer and appropriate grade placement of students from other public secondary schools, from nonpublic schools, or from home instruction as outlined in the standards for accreditation. The standards for accreditation shall include provisions relating to the completion of graduation requirements through Virtual Virginia. Further, reasonable accommodation to meet the requirements for diplomas shall be provided for otherwise qualified students with disabilities as needed.</p><p>In addition, each local school board may devise, vis-a-vis the award of diplomas to secondary school students, a mechanism for calculating class rankings that takes into consideration whether the student has taken a required class more than one time and has had any prior earned grade for such required class expunged.</p><p>Each local school board shall notify the parents of rising eleventh and twelfth grade students of (i) the requirements for graduation pursuant to the standards for accreditation and (ii) the requirements that have yet to be completed by the individual student.</p><p>B. Students identified as disabled who:</p><p>1. Complete alternative requirements, in the form of credit accommodations specified in their individualized education programs, to earn required standard and verified credits shall be awarded standard diplomas by local school boards. Such credit accommodations may include (i) approval of alternative courses to meet standard credit requirements, (ii) modifications to the requirements for local school divisions to award locally awarded verified credits, (iii) approval of additional tests to earn verified credits, (iv) adjusted cut scores required to earn verified credits, (v) allowance of work-based learning experiences, and (vi) special permission credit accommodations for locally awarded verified credits; and</p><p>2. Complete the requirements of their individualized education programs and meet certain requirements prescribed by the Board pursuant to regulations but do not meet the requirements for any named diploma shall be awarded Applied Studies diplomas by local school boards. The Board shall develop and implement statewide requirements for earning an Applied Studies diploma for implementation at the beginning of the 2022-2023 school year.</p><p>The Department shall develop guidance, in multiple languages, for students and parents (i) informing them of the alternative path to earn a standard diploma through credit accommodations, including special permission credit accommodations for locally awarded verified credits; (ii) conveying (a) the limitations of the applied studies diploma, (b) key curriculum and testing decisions that reduce the likelihood that a student will be able to obtain a standard diploma, and (c) a statement that the pursuit of an applied studies diploma may preclude a student's ability to pursue a standard diploma; and (iii) supporting them to discuss these diploma options at the student's individualized education program meetings.</p><p>Each local school board shall develop a process for awarding locally verified credits to students with disabilities, require individualized education program teams to consider credit accommodations, including locally awarded verified credits, for students with disabilities to enable them to earn a standard diploma, and provide guidance from the Department to parents of students with disabilities regarding the availability of credit accommodations to earn a standard diploma and the limitations of the Applied Studies diploma at a student's annual individualized education program meeting corresponding to grades three through 12 when curriculum or statewide assessment decisions are being made that impact the type of diploma for which the student can qualify.</p><p>Each local school board shall notify the parent of such students with disabilities who have an individualized education program and who fail to meet the graduation requirements of the student's right to a free and appropriate education to age 21, inclusive, pursuant to Article 2 (§ <a href='/vacode/22.1-213/'>22.1-213</a> et seq.) of Chapter 13.</p><p>C. Students who have completed a prescribed course of study as defined by the local school board shall be awarded certificates of program completion by local school boards if they are not eligible to receive a Board-approved diploma.</p><p>Each local school board shall provide notification of the right to a free public education for students who have not reached 20 years of age on or before August 1 of the school year, pursuant to Chapter 1 (§ <a href='/vacode/22.1-1/'>22.1-1</a> et seq.), to the parent of students who fail to graduate or who have failed to achieve graduation requirements as provided in the standards for accreditation. If such student who does not graduate or complete such requirements is a student for whom English is a second language, the local school board shall notify the parent of the student's opportunity for a free public education in accordance with § <a href='/vacode/22.1-5/'>22.1-5</a>.</p><p>D. In establishing graduation requirements, the Board shall:</p><p>1. Develop and implement, in consultation with stakeholders representing elementary and secondary education, higher education, and business and industry in the Commonwealth and including parents, policymakers, and community leaders in the Commonwealth, a Profile of a Virginia Graduate that identifies the knowledge and skills that students should attain during high school in order to be successful contributors to the economy of the Commonwealth, giving due consideration to critical thinking, creative thinking, collaboration, communication, and citizenship.</p><p>2. Emphasize the development of core skill sets in the early years of high school.</p><p>3. Establish multiple paths toward college and career readiness for students to follow in the later years of high school. Each such pathway shall include opportunities for internships, externships, and credentialing.</p><p>4. Provide for the selection of integrated learning courses meeting the Standards of Learning and approved by the Board to satisfy graduation requirements, which shall include Standards of Learning testing, as necessary.</p><p>5. Require students to complete at least one course in fine or performing arts or career and technical education, one course in United States and Virginia history or an alternative approved by the Board pursuant to subdivision 22, and two sequential elective courses chosen from a concentration of courses selected from a variety of options that may be planned to ensure the completion of a focused sequence of elective courses that provides a foundation for further education or training or preparation for employment.</p><p>6. Require that students (i) complete an Advanced Placement, honors, International Baccalaureate, or dual enrollment course; (ii) complete a high-quality work-based learning experience, as defined by the Board; or (iii) earn a career and technical education credential that has been approved by the Board, including its diploma seal of biliteracy established pursuant to subdivision E 4 and its diploma seal for excellence in fine arts established pursuant to subdivision E 5, except when a career and technical education credential in a particular subject area is not readily available or appropriate or does not adequately measure student competency, in which case the student shall receive satisfactory competency-based instruction in the subject area to earn credit. The career and technical education credential, when required, could include the successful completion of an industry certification, a state licensure examination, a national occupational competency assessment, the Armed Services Vocational Aptitude Battery, the Virginia workplace readiness skills assessment, or, in the case of the diploma seal of biliteracy, any examination set forth in subdivision E 4, or in the case of the diploma seal for excellence in fine arts, any performance-based criteria established by the Board in accordance with subdivision E 5. The Department shall develop, maintain, and make available to each local school board a catalogue of the testing accommodations available to English language learners for each such certification, examination, assessment, and battery. Each local school board shall develop and implement policies to require each high school principal or his designee to notify each English language learner of the availability of such testing accommodations prior to the student's participation in any such certification, examination, assessment, or battery.</p><p>7. Require students to be trained in emergency first aid, cardiopulmonary resuscitation, and the use of automated external defibrillators, including hands-on practice of the skills necessary to perform cardiopulmonary resuscitation, provided, however, that the Board shall grant a waiver from this requirement for any student who (i) pursuant to his individualized education program or § 504 Plan, cannot successfully complete such training or (ii) after grade 10, transfers from a school or other education program that does not require or give credit for health and physical education courses to a public school that provides such training as a part of a health or physical education course to students in grades nine or 10.</p><p>8. Make provision in its regulations for students with disabilities to earn a diploma.</p><p>9. Require students to complete one virtual course, which may be a noncredit-bearing course.</p><p>10. Provide that students who complete elective classes into which the Standards of Learning for any required course have been integrated and achieve a passing score on the relevant Standards of Learning test for the relevant required course receive credit for such elective class.</p><p>11. Establish a procedure to facilitate the acceleration of students that allows qualified students, with the recommendation of the division superintendent, without completing the 140-hour class, to obtain credit for such class upon demonstrating mastery of the course content and objectives and receiving a passing score on the relevant Standards of Learning assessment. Nothing in this section shall preclude relevant school division personnel from enforcing compulsory attendance in public schools.</p><p>12. Provide for the award of credit for passing scores on industry certifications, state licensure examinations, and national occupational competency assessments approved by the Board.</p><p>School boards shall report annually to the Board the number of Board-approved industry certifications obtained, state licensure examinations passed, national occupational competency assessments passed, Armed Services Vocational Aptitude Battery assessments passed, and Virginia workplace readiness skills assessments passed, and the number of career and technical education completers who graduated. These numbers shall be reported as separate categories on the School Performance Report Card.</p><p>For the purposes of this subdivision, "career and technical education completer" means a student who has met the requirements for a career and technical concentration or specialization and all requirements for high school graduation or an approved alternative education program.</p><p>In addition, the Board may:</p><p>a. For the purpose of awarding credit, approve the use of additional or substitute tests for the correlated Standards of Learning assessment, such as academic achievement tests, industry certifications, or state licensure examinations; and</p><p>b. Permit students completing career and technical education programs designed to enable such students to pass such industry certification examinations or state licensure examinations to be awarded, upon obtaining satisfactory scores on such industry certification or licensure examinations, appropriate credit for one or more career and technical education classes into which relevant Standards of Learning for various classes taught at the same level have been integrated. Such industry certification and state licensure examinations may cover relevant Standards of Learning for various required classes and may, at the discretion of the Board, address some Standards of Learning for several required classes.</p><p>13. Provide for the waiver of certain graduation requirements and the subsequent award of a high school diploma (i) upon the Board's initiative, (ii) at the request of a local school board, or (iii) upon the request of the parent of any high school senior who died in good standing prior to graduation during the student's senior year. Such waivers shall be granted only for good cause and shall be considered on a case-by-case basis.</p><p>14. Consider all computer science course credits earned by students to be science course credits, mathematics course credits, or career and technical education credits. The Board shall develop guidelines addressing how computer science courses can satisfy graduation requirements.</p><p>15. Permit local school divisions to waive the requirement for students to receive 140 clock hours of instruction upon providing the Board with satisfactory proof, based on Board guidelines, that the students for whom such requirements are waived have learned the content and skills included in the relevant Standards of Learning.</p><p>16. Provide for the award of verified units of credit for a satisfactory score, as determined by the Board, on the Preliminary ACT (PreACT) or Preliminary SAT/National Merit Scholarship Qualifying Test (PSAT/NMSQT) examination.</p><p>17. Permit students to exceed a full course load in order to participate in courses offered by an institution of higher education that lead to a degree, certificate, or credential at such institution.</p><p>18. Permit local school divisions to waive the requirement for students to receive 140 clock hours of instruction after the student has completed the course curriculum and relevant Standards of Learning end-of-course assessment, or Board-approved substitute, provided that such student subsequently receives instruction, coursework, or study toward an industry certification approved by the local school board.</p><p>19. Permit any English language learner who previously earned a sufficient score on an Advanced Placement or International Baccalaureate foreign language examination or an SAT II Subject Test in a foreign language to substitute computer coding course credit for any foreign language course credit required to graduate, except in cases in which such foreign language course credit is required to earn an advanced studies diploma offered by a nationally recognized provider of college-level courses.</p><p>20. Permit a student who is pursuing an advanced studies diploma and whose individualized education program specifies a credit accommodation for world language to substitute two standard units of credit in computer science for two standard units of credit in a world language. For any student that elects to substitute a credit in computer science for credit in world language, his or her school counselor must provide notice to the student and parent or guardian of possible impacts related to college entrance requirements.</p><p>21. Permit any student to substitute elective credits for completion of any industry-approved workforce credential, provided that such credential is included on the list of credentials that are uniformly accepted as substitutes for such required credits developed and maintained by the Board pursuant to subsection F of § <a href='/vacode/22.1-253.13:1/'>22.1-253.13:1</a>.</p><p>22. Permit any student who (i) after grade 10, transfers into a public high school in the Commonwealth and (ii) is simultaneously pursuing an advanced studies diploma and an International Baccalaureate (IB) diploma to complete certain courses or sequences of courses required for an IB diploma (a) as substitutes for the Virginia and U.S. history course and Virginia and U.S. government course for the purposes of satisfying the history and social science credit requirements and (b) for the purposes of satisfying the economics and personal finance credit requirement. The Board shall approve the courses or sequences of courses required for an IB diploma that any such student may complete to satisfy the credit requirements pursuant to this subdivision.</p><p>23. Permit any student to substitute the African American History course or the Advanced Placement African American Studies course for the World History I course or the World Geography course for the purpose of satisfying the history and social studies credit requirements, provided that (i) enrollment in such African American History course or Advanced Placement African American Studies course is available to the student and (ii) any such student shall be required to complete and receive a passing score on an applicable local alternative assessment, as that term is defined in subsection K of § <a href='/vacode/22.1-253.13:3/'>22.1-253.13:3</a>, or an equivalent Board-approved assessment, in order to satisfy history and social studies credit requirements for graduation.</p><p>E. In the exercise of its authority to recognize exemplary performance by providing for diploma seals:</p><p>1. The Board shall develop criteria for recognizing exemplary performance in career and technical education programs by students who have completed the requirements for a Board of Education-approved diploma and shall award seals on the diplomas of students meeting such criteria.</p><p>2. The Board shall establish criteria for awarding a diploma seal for science, technology, engineering, and mathematics (STEM) for the Board-approved diplomas. The Board shall consider including criteria for (i) relevant coursework; (ii) technical writing, reading, and oral communication skills; (iii) relevant training; and (iv) industry, professional, and trade association national certifications.</p><p>3. The Board shall establish criteria for awarding a diploma seal for excellence in civics education and understanding of our state and federal constitutions and the democratic model of government for the Board-approved diplomas. The Board shall consider including criteria for (i) successful completion of history, government, and civics courses, including courses that incorporate character education; (ii) voluntary participation in community service or extracurricular activities that includes the types of activities that shall qualify as community service and the number of hours required; and (iii) related requirements as it deems appropriate.</p><p>4. The Board shall establish criteria for awarding a diploma seal of biliteracy to any student who demonstrates proficiency in English and at least one other language for the Board-approved diplomas. The Board shall consider criteria including the student's (i) score on a College Board Advanced Placement foreign language examination, (ii) score on an SAT II Subject Test in a foreign language, (iii) proficiency level on an ACTFL Assessment of Performance toward Proficiency in Languages (AAPPL) measure or another nationally or internationally recognized language proficiency test, or (iv) cumulative grade point average in a sequence of foreign language courses approved by the Board.</p><p>5. The Board shall establish criteria for awarding a diploma seal for excellence in fine arts, which may include a sequence of coursework, cumulative grade point average in such sequence of coursework, or any other performance-based criteria that the Board deems appropriate.</p><p>F. The Board shall establish, by regulation, requirements for the award of a general achievement adult high school diploma for those persons who are not subject to the compulsory school attendance requirements of § <a href='/vacode/22.1-254/'>22.1-254</a> and have (i) achieved a passing score on a high school equivalency examination approved by the Board; (ii) successfully completed an education and training program designated by the Board; (iii) earned a Board-approved career and technical education credential such as the successful completion of an industry certification, a state licensure examination, a national occupational competency assessment, the Armed Services Vocational Aptitude Battery, or the Virginia workplace readiness skills assessment; and (iv) satisfied other requirements as may be established by the Board for the award of such diploma.</p><p>G. To ensure the uniform assessment of high school graduation rates, the Board shall collect, analyze, report, and make available to the public high school graduation and dropout data using a formula prescribed by the Board.</p><p>H. The Board shall also collect, analyze, report, and make available to the public high school graduation and dropout data using a formula that excludes any student who fails to graduate because such student is in the custody of the Department of Corrections, the Department of Juvenile Justice, or local law enforcement. For the purposes of the Standards of Accreditation, the Board shall use the graduation rate required by this subsection.</p><p>I. The Board may promulgate such regulations as may be necessary and appropriate for the collection, analysis, and reporting of such data required by subsections G and H.</p><p>J. In the event that the Board establishes or modifies any graduation requirements or diploma pathways, the Board shall:</p><p>1. Prior to the beginning of the first school year of implementation, post in a publicly accessible location on its website notice of and up-to-date guidance materials on such graduation requirements or diploma pathways that specify the date or school year of implementation;</p><p>2. Only apply such new or modified graduation requirements or diploma pathways to students who enter ninth grade at the beginning of or after the first school year of implementation of such new or modified graduation requirements or diploma pathways; and</p><p>3. Ensure that any student who entered ninth grade prior to the first school year of implementation of such new or modified graduation requirements or diploma pathways is (i) not required to complete any such graduation requirements or diploma pathways in order to satisfy verified credit requirements for graduation, (ii) is permitted to satisfy the verified credit requirements for graduation through the completion of any graduation requirements or diploma pathways that were in effect at the time such student entered ninth grade; and (iii) is permitted, at request of such student, to complete any such graduation requirements or diploma pathways without restricting, limiting, or invalidating such student's ability to complete any graduation requirements or diploma pathways that were in effect at the time he entered ninth grade.</p><p>1988, cc. 645, 682; 1990, cc. 820, 839; 1993, c. 661; 1994, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?941+ful+CHAP0618'>618</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?941+ful+CHAP0790'>790</a>; 1997, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?971+ful+CHAP0828'>828</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?971+ful+CHAP0835'>835</a>; 1998, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?981+ful+CHAP0072'>72</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?981+ful+CHAP0602'>602</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?981+ful+CHAP0627'>627</a>; 2001, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?011+ful+CHAP0483'>483</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?011+ful+CHAP0500'>500</a>; 2003, c. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?031+ful+CHAP0688'>688</a>; 2004, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?041+ful+CHAP0509'>509</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?041+ful+CHAP0939'>939</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?041+ful+CHAP0955'>955</a>; 2005, c. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?051+ful+CHAP0345'>345</a>; 2006, c. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?061+ful+CHAP0584'>584</a>; 2007, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?071+ful+CHAP0034'>34</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?071+ful+CHAP0056'>56</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?071+ful+CHAP0234'>234</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?071+ful+CHAP0351'>351</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?071+ful+CHAP0859'>859</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?071+ful+CHAP0919'>919</a>; 2008, c. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?081+ful+CHAP0351'>351</a>; 2009, c. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?091+ful+CHAP0490'>490</a>; 2010, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?101+ful+CHAP0080'>80</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?101+ful+CHAP0089'>89</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?101+ful+CHAP0162'>162</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?101+ful+CHAP0163'>163</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?101+ful+CHAP0313'>313</a>; 2011, c. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?111+ful+CHAP0209'>209</a>; 2012, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?121+ful+CHAP0454'>454</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?121+ful+CHAP0642'>642</a>; 2013, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?131+ful+CHAP0498'>498</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?131+ful+CHAP0530'>530</a>; 2014, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?141+ful+CHAP0084'>84</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?141+ful+CHAP0590'>590</a>; 2015, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?151+ful+CHAP0329'>329</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?151+ful+CHAP0564'>564</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?151+ful+CHAP0565'>565</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?151+ful+CHAP0591'>591</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?151+ful+CHAP0701'>701</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?151+ful+CHAP0702'>702</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?151+ful+CHAP0705'>705</a>; 2016, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?161+ful+CHAP0720'>720</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?161+ful+CHAP0750'>750</a>; 2017, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?171+ful+CHAP0330'>330</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?171+ful+CHAP0685'>685</a>; 2018, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?181+ful+CHAP0139'>139</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?181+ful+CHAP0482'>482</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?181+ful+CHAP0512'>512</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?181+ful+CHAP0592'>592</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?181+ful+CHAP0716'>716</a>; 2020, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?201+ful+CHAP0055'>55</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?201+ful+CHAP0580'>580</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?201+ful+CHAP0874'>874</a>; 2021, Sp. Sess. I, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?212+ful+CHAP0451'>451</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?212+ful+CHAP0452'>452</a>; 2022, c. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?221+ful+CHAP0355'>355</a>; 2023, c. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?231+ful+CHAP0007'>7</a>; 2024, cc. <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?241+ful+CHAP0468'>468</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?241+ful+CHAP0502'>502</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?241+ful+CHAP0657'>657</a>, <a href='http://legacylis.virginia.gov/cgi-bin/legp604.exe?241+ful+CHAP0666'>666</a>; 2025, c. <a href='https://lis.virginia.gov/bill-details/20251/HB2360/text/CHAP0662'>662</a>; 2026, cc. <a href='https://lis.virginia.gov/bill-details/20261/HB478/text/CHAP0152'>152</a>, <a href='https://lis.virginia.gov/bill-details/20261/HB595/text/CHAP0182'>182</a>, <a href='https://lis.virginia.gov/bill-details/20261/SB63/text/CHAP0183'>183</a>, <a href='https://lis.virginia.gov/bill-details/20261/SB427/text/CHAP0346'>346</a>, <a href='https://lis.virginia.gov/bill-details/20261/HB182/text/CHAP0789'>789</a>, <a href='https://lis.virginia.gov/bill-details/20261/HB1283/text/CHAP0811'>811</a>, <a href='https://lis.virginia.gov/bill-details/20261/SB724/text/CHAP0812'>812</a>.</p></section><input type='hidden' class='dataType' id='dataTable' value='CoV'/><input type='hidden' class='dataType' id='dataMember' value='id'/><input type='hidden' class='dataType' id='dataField' value='body'/><!--googleoff: index--></span>
+
+
+
+				</article>
+				<div id="HistoryNote"><p class='sidenote'>The chapters of the acts of assembly referenced in the historical citation at the end of this section may not constitute a comprehensive list of such chapters and may exclude chapters whose provisions have expired.</p></div>
+						<nav class="content-footer-menu"><ul><li><a title='§ 22.1-253.13:3. Standard 3. Accreditation, other standards, assessments, and releases from state regulations' href='/vacode/title22.1/chapter13.2/section22.1-253.13:3/''><i class='fa fa-long-arrow-left'></i></a> Section <a title='§ 22.1-253.13:5. Standard 5. Quality of classroom instruction and educational leadership' href='/vacode/title22.1/chapter13.2/section22.1-253.13:5/''><i class='fa fa-long-arrow-right'></i></a></li></ul></nav>
+
+			</div>
+			<div class="slot-9">
+				<nav id="section-menu">
+					<ul class="section-header-menu">
+						<li class="selected" aria-label="Currently selected page">
+							<a href="/vacode">Code of Virginia</a>
+						</li>
+						<li class="sub-menu">
+							<a href="/vacodepopularnames">Popular Names</a>
+						</li>
+						<li id="covUpdates" class="sub-menu">
+							<a  href='/vacodeupdates/'>2026 Updates</a>
+						</li>
+						<li id='search-box' class="sub-menu">
+							<label class="form-title" for="search-text">Section Look Up</label>
+						
+						
+							<div action='/search' id='search-form' method='get' target='_top'>
+								<input aria-label="Section look up input" title="Section look up input" type="text" id='search-text' name='q' placeholder='ex.  2.2-4007.01' readonly onfocus="if (this.hasAttribute('readonly')) {this.removeAttribute('readonly'); this.blur(); this.focus(); }"/>
+								<button aria-label="Section look up button" title="Section look up button" id='search-button' type='submit'>Go</button>
+							</div>
+						</li>
+						<li>
+							<a href="/admincode">Administrative Code</a>
+						</li>
+						<li>
+							<a href="/constitution">Constitution of Virginia</a>
+						</li>
+						<li>
+							<a href="/charters">Charters</a>
+						</li>
+						<li>
+							<a href="/authorities">Authorities</a>
+						</li>
+						<li>
+							<a href="/compacts">Compacts</a>
+						</li>
+						<li>
+							<a href="/uncodifiedacts">Uncodified Acts</a>
+						</li>
+					</ul>
+				</nav>
+			</div>
+		</div>
+	</div>
+    <script type="text/javascript">var siteurl = 'https://law.lis.virginia.gov';</script>
+	<script src="/Scripts/jquery.min.js" type="text/javascript"></script>
+	<script src="/Scripts/responsive.js" type="text/javascript"></script>
+	<script src="/Scripts/modernizer.js" type="text/javascript" charset="utf-8"></script>
+	<script src="/Scripts/bootstrap.min.js" type="text/javascript" charset="utf-8"></script>
+	<script src="/Scripts/jquery.fancybox.js" type="text/javascript" charset="utf-8"></script>
+	<script src="/Scripts/fancybox/jquery.easing-1.3.pack.js" type="text/javascript"></script>
+	<script src="/Scripts/fancybox/jquery.mousewheel-3.0.4.pack.js" type="text/javascript"></script>
+	<script src="/Scripts/jquery.floatThead.min.js" type="text/javascript"></script>
+	<script src="/Scripts/printThisCoV.js" type="text/javascript"></script>
+    <script src="/Scripts/jquery.cookie.js" type="text/javascript"></script>
+	<script src="/Scripts/search.js" type="text/javascript"></script>
+	<script src="/Scripts/searchCoV.js" type="text/javascript"></script>
+	<script src="/Scripts/isFontFaceSupported.js" type="text/javascript"></script>
+	<script src="/Scripts/jquery.qtip.js" type="text/javascript"></script>
+	
+	<link rel="stylesheet" href="/Content/msgBoxLight.css" />
+	<script src="/Scripts/jquery.msgBox.js" type="text/javascript" charset="utf-8"></script>
+	<script src="/Scripts/tinymce/tinymce.min.js" type="text/javascript" charset="utf-8"></script>
+	<script src="/Scripts/edit.js" type="text/javascript"></script>
+	<script src="/Scripts/CoVInit.js" type="text/javascript"></script>
+	
+	<script src="/Scripts/report.js" type="text/javascript"></script>
+	<script src="/Scripts/default.js" type="text/javascript"></script>
+	<script src="/Scripts/pdf.js" type="text/javascript"></script>
+	<script type="text/javascript">
+		    $('document').ready(function () {
+		        $('#print').click(function () {
+		            $("#vacode").printThis();
+		            return (false);
+		        });
+
+		        var val = parseInt($.browser.version);
+		        if ($.browser.msie || (val > 7 && val <= 11)) {
+		            //stuff here (like adding an IE10 class to the body or html tag
+		            $(".input-sm").css("margin-top", "1px");
+		        }
+
+		        $('a.fancybox').fancybox({
+		            type: "iframe",
+		            'width': 650,
+		            'height': 520
+		        });
+
+		        $("a.single_image").fancybox({
+		            type: "iframe",
+		            'width': 650,
+		            'height': 720
+		        });
+
+		        $('.fancybox').attr('href', "/emailForm?parent=vacode/" + $('#hidSegments').val());
+
+		        $('.hdr-read-text a').fancybox({
+		            type: "iframe",
+		            'width': 650,
+		            'height': 701,
+		            'autoDimensions': false,
+		            'autoSize': false,
+		            afterClose: function (event, ui) {
+		                //parent.document.getElementById("hidBiP").value = "false";
+		                parent.$("#hidBiP").val("false");
+		            }
+		        });
+
+		        var _hidVal = $('#hidBiP').val();
+		        if (_hidVal == 'true') {
+		            $('.hdr-read-text a').click();
+		        }
+
+		        if (isFontFaceSupported() == false) {
+		            $('.fa').iconfontFallback();
+		        }
+
+		        $('p.hdr-read-text a').qtip({
+		            content: 'Bills currently before the General Assembly',
+		            style: {
+		                textAlign: 'center',
+		                tip: true,
+		                classes: 'qtip-rounded qtip-shadow',
+		            },
+		            position: {
+		                my: 'top center',
+		                at: 'bottom center'
+		            }
+		        });
+
+				$('#reportClick').attr("aria-label", "Create a report based on the current selection");
+				$('.number-descrip-list > dt > input').each(function () {
+					$(this).attr('aria-label', $(this).attr("id") + " checkbox");
+		    	});
+				$('.parentCheck').attr('aria-label', "Select all children in selection checkbox")
+				$('.va-law-footer').attr('style', "padding-top: 20px;");
+				$('.reportClick.rptCheckbox').attr('aria-label', "Cancel Report");
+				$('.reportClick.rptCheckbox').attr('name', "Cancel Report");
+				$('.fancybox-iframe').attr('title', "Email form" );
+
+			});
+
+		    function PrintPreview() {
+		        $('table').floatThead('reflow');
+		        $('table').floatThead('reflow');
+		        printWindow = window.open("", "", "location=1,status=1,scrollbars=1,width=650,height=600");
+		        printWindow.document.write('<!DOCTYPE html><html><head>');
+		        printWindow.document.write('<link rel="stylesheet" href="./css/base.css" type="text/css" media="all" />');
+		        printWindow.document.write('<link rel="stylesheet" href="./css/720_grid.css" type="text/css" media="all" />');
+		        printWindow.document.write('<style type="text/css">@media print{.no-print, .no-print *{display: none !important;}h6{display:none !important;}#printPages{display:none !important;}}#printDate {display:none !important;}</style>');
+		        printWindow.document.write('<style type="text/css">#printHeader{display:block;font-size:1em;line-height:1.3em;text-align:left;margin-bottom:.8em;}</style>');
+
+		        printWindow.document.write('<style type="text/css">body{color:#444;font-family:"PT Serif",Georgia,serif;line-height:1.3em;font-size: .95em;}h2{margin:0 0 .1em 0;font-weight:normal;line-height:1.2em;font-size:1.4em;letter-spacing:.01em;padding:0 .35em 0 0.25em;}');
+		        printWindow.document.write('.hdr-read-text,.read-text,.rptCheckbox{display:none;}ul .outline{margin-bottom:1em;}ul{list-style:none;}.outline ul{margin-left:1em;}a, a:link{color:#1a73ae;text-decoration:none;}');
+		        printWindow.document.write('b{margin:0;padding:0;border:0;font-size:100%;vertical-align:baseline;}.number-descrip-list{line-height:1.55em;margin-bottom:1em;height:auto;}');
+		        printWindow.document.write('.number-descrip-list dt {clear: left;float: left;display: table-cell;font-weight: bold;width: 6.75em;}.number-descrip-list dd {padding-bottom: .125em;display: table-cell;}');
+		        printWindow.document.write('.number-descrip-list-outline{margin-left:1em;line-height:1.55em;}.number-descrip-list-outline dt{width:7em;font-weight:bold;}');
+		        printWindow.document.write('.number-descrip-list-outline dd{display:table-cell;padding-bottom:0;}</style>');
+
+		        printWindow.document.write('<style type="text/css">h6 {font-family: "Lato", Helvetica, Arial, sans-serif;font-size: 14px;border-bottom: 1px solid #ddd;padding-bottom: 15px;}');
+		        printWindow.document.write('table{border-collapse: collapse;border-spacing: 0;margin-bottom: 15px;}.printButtons {width: 100%;text-align: right;position: absolute;right: 10px;top: 28px;}</style>');
+		        printWindow.document.write('<style>#printPages{position:absolute;left: 120px;top: 30px;}.hiddenTable {display: none !important;}</style>');
+
+		        printWindow.document.write('</head><body>');
+		        printWindow.document.write('<h6>Print Preview</h6><span id="printPages"></span>')
+		        printWindow.document.write('<div class="printButtons">');
+
+		        //Print and cancel button
+		        printWindow.document.write('<input type="button" id="btnPrint" value="Print" class="no-print" onclick="window.print();window.onfocus=function(){window.close();}" />');
+		        printWindow.document.write('<input type="button" id="btnCancel" value="Cancel" class="no-print" onclick="window.close()" />');
+
+		        printWindow.document.write('</div>');
+
+		        //You can include any data this way.
+		        var _page = '<div id="va_code" class="va_code">' + $('#printStuff').html() + $('#va_code').html() + '</div>';
+		        printWindow.document.write(_page);
+		        printWindow.document.write('<scr' + 'ipt type="text/javascript">var divHeight;var obj = document.getElementById("va_code");if(obj.offsetHeight){divHeight=obj.offsetHeight;}else if(obj.style.pixelHeight){divHeight=obj.style.pixelHeight;}document.getElementById("printPages").innerHTML="Approximate Number of Pages: " + Math.ceil(divHeight / 850);</sc' + 'ript>');
+		        printWindow.document.write('</body></html>');
+		        printWindow.document.close();
+		        printWindow.focus();
+		    }
+	</script>
+	<!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+
+</body>
+        </div>
+        
+        
+        <div class="footer">
+            <nav class="footer-links" style="line-height: 1.4;">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div aria-hidden="true" id='generic_login_div' style="display:none;z-index:9999;padding:10px;" class="corners dropshadow">
+                            <h3>Sign In</h3>
+                            <div class='form-row'>
+                                <label id='lblusername' for='username'>Username:&nbsp; </label>
+                                <input type='text' class="user" name='username' placeholder="Username" id='username' />
+                                <label id="userError"></label>
+                            </div>
+                            <div class='form-row'>
+                                <label id='lblpassword' for='password'>Password:&nbsp; </label>
+                                <input type='password' class="pass" name='password' placeholder="Password" id='password' />
+                                <label id="passError"></label>
+                            </div>
+                            <div class='submit-row'>
+                                <input type='button' id="btnLogin" class="button" value='Login' />
+                                <a onclick='hideLogin()' class="hover">Cancel</a>
+                            </div>
+                        </div>
+                        <div id="dialog-modal" style="display:none;"></div>
+                        <span class="col-xs-12 text-center">
+                            <ul>
+                                <li><a href="https://lis.virginia.gov">LIS Home</a></li>
+                                <li><a id="aLIAB" href="https://lis.virginia.gov/register-account">Lobbyist-in-a-Box</a></li>
+                                <li><a href="https://lis.virginia.gov/privacy">Privacy Policy</a></li>
+                                
+                            </ul>
+                            <p>
+                                © Copyright Commonwealth of Virginia,
+                                <script>document.write(new Date().getFullYear())</script>. All rights reserved. Site developed by the <a href="http://dlas.virginia.gov">Division of Legislative Automated Systems (DLAS)</a>.
+                                <a aria-hidden="true" href="" id="signin" onclick="showLogin();return false;">Sign In</a>
+                                
+                            </p>
+                        </span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        
+</body>
+</html>
+
+<!--[if lt IE 10 ]><script async src="<%: FriendlyUrl.Href("~/Scripts/placeHolder.js" type="text/javascript"></script><![endif]-->
+<!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+<!--[if lt IE 9]>
+<script src="~/Scripts/html5shiv.js"></script>
+<script src="~/Scripts/respond.js"></script>
+<![endif]-->
+
+<script src="/Scripts/SwitchMode.js" type="text/javascript"></script>

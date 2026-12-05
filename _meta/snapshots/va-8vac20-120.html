@@ -1,0 +1,530 @@
+    <!-- #region Login -->
+    <!-- #endregion -->
+
+
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+	<head id="Head1">
+		    <title>Documents Incorporated by Reference (8VAC20-120)</title>
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		
+		<link rel="apple-touch-icon" href="./images/favicon-law16.png" sizes="16x16" />
+		<link rel="apple-touch-icon" href="./images/favicon-law32.png" sizes="32x32" />
+        <script src="/Scripts/session.js" type="text/javascript"></script>
+		<link rel="stylesheet" href="/Content/base.css" type="text/css" media="all" />
+		<!--[if lt IE 9 ]><link rel="stylesheet" href="./Content/720_grid.css" type="text/css" /><![endif]-->
+		<link rel="stylesheet" href="/Content/720_grid.css" type="text/css" media="screen and (min-width: 720px)" />
+		<link rel="stylesheet" href="/Content/986_grid.css" type="text/css" media="screen and (min-width: 986px)" />
+		<link rel="stylesheet" href="/Content/1236_grid.css" media="screen and (min-width: 1236px)" />
+		<link rel="stylesheet" href="/Content/font-awesome.min.css" />
+		<link href='https://fonts.googleapis.com/css?family=PT+Sans+Narrow:400,700' rel='stylesheet' type='text/css' />
+		<link type="text/css" rel="stylesheet" href="https://fonts.googleapis.com/css?family=PT Serif:r,i,400,700" />
+		
+		<link href='https://fonts.googleapis.com/css?family=Lato:400,700,300,300italic,400italic,700italic' rel='stylesheet' type='text/css' />
+		<link rel="stylesheet" href="/Content/jquery.fancybox.css" type="text/css" media="all" />
+		<link rel="stylesheet" href="/Content/jquery.qtip.min.css" type="text/css" media="all" />
+		
+    <meta name='collection' content='Virginia Administrative Code' />
+
+		<style type="text/css">.fancybox-margin {margin-right: 0px;}</style>
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-F6YYKCXH17"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-F6YYKCXH17');
+        </script>
+        <script src="/Scripts/jquery.min.js" type="text/javascript"></script>
+        <script src="/Scripts/jquery-ui.min.js" type="text/javascript"></script>
+        <script type="text/javascript">
+            $('document').ready(function () {
+                $('#print').attr("aria-label", "Print Button");
+                $('#txtsearch-in').attr("aria-label", "Search within the current selection");
+                
+                $("#mobile-menu-toggle").click(function () {
+                    $("#section-menu").toggleClass("open");
+                    $(".mobile-overlay").toggleClass("open");
+                });
+
+                $(".mobile-overlay").click(function () {
+                    $("#section-menu").removeClass("open");
+                    $(".mobile-overlay").removeClass("open");
+                });
+            });
+        </script>
+        <script>
+            $(function () {
+                var searchList = document.getElementById("searchList");
+                if (!searchList.length) {
+                    return;
+                }
+
+                var path = (window.location.pathname || "").toLowerCase();
+                var selectedValue = "all";
+                document.getElementById("searchList").value = "LAW";
+
+                if (path.includes("/admincode")) {
+                    selectedValue = "admin";
+                    document.getElementById("searchBtn").value = "Administrative_Code";
+                } else if (path.includes("/constitution")) {
+                    selectedValue = "constitution";
+                    document.getElementById("searchBtn").value = "Constitution";
+                } else if (path.includes("/vacode")) {
+                    selectedValue = "code";
+                    document.getElementById("searchBtn").value = "Code_of_Virginia";
+                } else if (path.includes("/charters")) {
+                    selectedValue = "charters";
+                    document.getElementById("searchBtn").value = "Charters";
+                } else if (path.includes("/authorities")) {
+                    selectedValue = "authorities";
+                    document.getElementById("searchBtn").value = "Authorities";
+                } else if (path.includes("/compacts")) {
+                    selectedValue = "compacts";
+                    document.getElementById("searchBtn").value = "Compacts";
+                } else if (path.includes("/uncodifiedacts")) {
+                    selectedValue = "uncodified";
+                    document.getElementById("searchBtn").value = "Uncodified_Acts";
+                }
+
+                searchList.querySelectorAll("option").forEach(function(option) {
+                    option.selected = false;
+                });
+                var selectedOption = searchList.querySelector('option[value="' + selectedValue + '"]');
+                if (selectedOption) {
+                    selectedOption.selected = true;
+                }
+            });
+        </script>
+	</head>
+
+<body>
+    <input aria-hidden="true" type="text" style="width:0;height:0;visibility:hidden;position:absolute;left:0;top:0" /> 
+    <input aria-hidden="true" type="password" style="width:0;height:0;visibility:hidden;position:absolute;left:0;top:0" />
+    <input aria-hidden="true" type="hidden" id="hidSignIn" value="0" />
+    
+    
+    <div class="mobile-overlay"></div>
+    <div class="top-bar"></div>
+    <header>
+        <nav>
+            <div class="lis-links-content full">
+                <ul>
+                    <li><a href="https://virginiageneralassembly.gov/">Virginia General Assembly</a> /</li>
+                    <li><a href="https://help.lis.virginia.gov">LIS Learning Center</a> /</li>
+                    <li><a href="https://lis.virginia.gov/privacy">Privacy Policy</a> /</li>
+                    <li><a href="https://lis.virginia.gov">LIS home</a> /</li>
+                    <li><a href="https://lis.virginia.gov/register-account">Register Account</a> /</li>
+                    <li><a href="https://lis.virginia.gov/login">Login</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <div class="grid-wrapper one-and-three halves">
+        
+			<a href="https://lis.virginia.gov" id="logo-link">
+				<img alt="LIS Logo" src="/images/lis_logo.png" /> 
+			</a>
+		
+        <div class="portal-links">
+            <ul>
+                <li>
+                    <a class="txt-blue" href="https://lis.virginia.gov">Session Information</a>
+                </li>
+                <li>
+                    <a class="txt-dark-blue" href="https://lis.virginia.gov/bill-search">Bills & Resolutions</a>
+                </li>
+                <li>
+                    <a class="txt-green" href="https://budget.lis.virginia.gov/default/2025/1">State Budget</a>
+                </li>
+                <li>
+                    <a class="txt-light-green" href="https://law.lis.virginia.gov/">Virginia Law</a>
+                </li>
+                <li>
+                    <a class="txt-orange" href="https://rga.lis.virginia.gov/">Reports to the General Assembly</a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="mobile-menu">
+            <i id="mobile-menu-toggle" class="fa fa-bars"></i>
+        </div>
+    </div>
+        
+        
+        <div class="va-law">
+            <div class="grid">
+                <div class="row">
+                    <div class="slot-0-1-2">
+                        <h1><a href="https://law.lis.virginia.gov">Virginia Law</a></h1>
+                    </div>
+                    <div class="slot-3-4-5">
+                        <div class="input-group .search-comp ">
+                            <div class="input-group-btn">
+                                <label for="searchList" class="sr-only">Select Search Type</label>
+                                <select id="searchList" name="searchTypeSelect" class="btn input-sm btn-default dropdown-toggle" aria-label="Select Search Type">
+                                    <option value="all">All</option>
+                                    <option value="code">Code of Virginia</option>
+                                    <option value="admin">Administrative Code</option>
+                                    <option value="constitution">Constitution</option>
+                                    <option value="charters">Charters</option>
+                                    <option value="authorities">Authorities</option>
+                                    <option value="compacts">Compacts</option>
+                                    <option value="uncodified">Uncodified Acts</option>
+                                </select>
+                            </div>
+                            <input aria-label="search input" type="text" id="txtSearch" class="form-control input-sm" placeholder="Search" />
+                            <span class="input-group-btn">
+                                <button aria-label="search button" class="btn btn-sm btn-default" id="searchBtn" type="submit" value="LAW">
+                                    <i class="fa fa-search"></i>
+                                </button>
+                            </span>
+                        </div>
+                        <!-- /input-group -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+        <div class="grid">
+            
+	<!-- #region Variables -->
+	<!-- #endregion -->
+	<!-- #region Highlights -->
+	<!-- #endregion -->
+	<!-- #region Build Pages -->
+	<!-- #endregion -->
+
+
+
+<body class="flipcol ">
+    <input type="hidden" id="hidST" />
+    <input type="hidden" id="hidReport" value="0" />
+    <input type="hidden" id="hidSegments" value="8VAC20-120-9999" />
+    <input type="hidden" id="hidPage" value="admincodeexpand" />
+    <div class="grid">
+        <div class="row">
+            <div class="slot-6-7-8">
+                <section id="pageTitle"><h2 class='pg-title'>Administrative Code</h2></section>
+                <section class="breadcrumbs" id="breadcrumbs"><p><a href='/admincode/'>Table of Contents</a></span> &raquo; <a href='/admincode/title8/'>Title 8. Education</a> &raquo; <a href='/admincode/title8/agency20/'>Agency 20. State Board of Education</a> &raquo; <span class='breadcrumb-inactive'>Chapter 120. Regulations Governing Career and Technical Education</span></p></section>
+                <section class="content-header-menu" id="menucontainer">
+                    <nav class="content-header-menu-left"><ul><li><a title='Chapter 110. Regulations Governing Pupil Accounting Records' href='/admincodefull/title8/agency20/chapter110/'><i class='fa fa-long-arrow-left'></i></a> Chapter <a title='Chapter 130. Regulations Establishing Standards for Accrediting Public Schools in Virginia [Repealed]' href='/admincodefull/title8/agency20/chapter130/'><i class='fa fa-long-arrow-right'></i></a></li></ul></nav>
+                    <div class="scroll_top" aria-hidden="true"><i href="#" class="fa fa-arrow-up"></i></div>
+                    <nav class="content-header-menu-middle"><li><a id='A1' onclick='PrintPreview();' title='Print page' href='#'><i class='fa fa-print'></i> Print</a></li></ul></nav>
+                            <nav class="content-header-menu-right"></nav>
+
+                </section>
+                <div id="admin_code">
+                    <div id="printStuff"><div id='printHeader'>Virginia Administrative Code<br/></div><div id='printDate'>12/4/2026</div></div>
+                    <br />
+                    <article id='admincode'><h2>Chapter 120. Regulations Governing Career and Technical Education</h2><p class=part>Part I<br>General Provisions</p><p class=vacno>8VAC20-120-10. Authority to promulgate; requirements for compliance with state and federal regulations.</p><p class=sectind>These regulations are promulgated by the Board of Education pursuant to  &sect; <a href='/vacode/22.1-16/'>22.1-16</a> of the Code of Virginia for career and technical education programs funded in whole or in part with state funds. Federal laws pertaining to such programs permit state regulations in addition to federal requirements (see Carl D. Perkins  Act of  2006 (Perkins Act of 2006), &sect; 121 (20 USC &sect; 2341)).</p>
+<p class=sectind>Local education agencies operating career and technical education programs shall comply with these regulations of the Board of Education and requirements of applicable federal legislation, including the Education Department General Administrative Regulations (EDGAR) (34 CFR  74.2) and the  Perkins  Act of  2006. </p><p class=auth>Statutory Authority</p><p class=auth>&sect;&sect; <a href='/vacode/22.1-16/'>22.1-16</a> and <a href='/vacode/22.1-227/'>22.1-227</a> of the Code of Virginia.</p><p class=history>Historical Notes</p><p class=history>Derived from VR270-01-0011 § 1.1, eff. August 19, 1987; amended, Virginia Register <a href='http://register.dls.virginia.gov/vol18/iss08/v18i08.pdf'>Volume 18, Issue 8</a>, eff. January 31, 2002; <a href='http://register.dls.virginia.gov/toc.aspx?voliss=29:06'>Volume 29, Issue 6</a>, eff. December 19, 2012.</p><p></p><p class=vacno>8VAC20-120-20. Definitions.</p><p class=sectind>The following words and terms when used in this chapter shall have the following meanings unless the context clearly indicates otherwise: </p>
+<p class=sectind>&quot;Academic and career plan&quot; means the student's program of study for high school graduation and postsecondary career pathway based on the student's academic and career interests. The academic and career plan shall be developed in accordance with guidelines established by the Board of Education. (Also see the definition of &quot;program of study.&quot;)</p>
+<p class=sectind>&quot;All aspects of an industry&quot;  means strong experience in, and comprehensive understanding of, the industry that the individual is preparing to enter.</p>
+<p class=sectind>&quot;Board&quot; means that the  Board of Education  is designated as the State Board for Career and Technical Education to carry out the provisions of the federal Perkins Act of 2006 and any new amendments or acts, and as such shall promote and administer the provisions of agricultural education, business and information technology, marketing, family and consumer sciences, health and medical services, technology education, and trade  and industrial education in the public middle and high schools, regional schools established pursuant to &sect; <a href='/vacode/22.1-26/'>22.1-26</a> of the Code of Virginia, postsecondary institutions, and other eligible institutions for youth and adults.</p>
+<p class=sectind>&quot;Career clusters and pathways&quot; means a grouping of occupations and industries based on commonalities. Sixteen career clusters provide an organizing tool for schools, small learning communities, academies, and magnet schools. Within each career cluster, there are multiple career pathways that represent a common set of skills and knowledge, both academic and technical, necessary to pursue a full range of career opportunities within that pathway, ranging from entry level to management and including technical and professional career specialties. Based on the skills sets taught, all CTE courses are aligned with one or more career clusters and career pathways. The states' career clusters refers to a clearinghouse for career clusters research, products, services and technical assistance for implementation of the states' career cluster framework for lifelong learning.</p>
+<p class=sectind>&quot;Career and technical student  organization&quot; means  an organization for individuals enrolled in a career and technical education  program that  engages in  career and technical activities  as an integral part of the instructional program. These organizations may have state and national units that aggregate the work and purposes of instruction in career and technical education at the local level; if so, these organizations shall be (i) National FFA Organization, formerly known as Future Farmers of America; (ii) Future Business Leaders of America (FBLA); (iii) Future Educators Association (FEA); (iv) Health Occupations Students of America (HOSA);  (v) Family, Career and Community Leaders of America (FCCLA);  (vi) DECA, formerly known as DECA: An Association of Marketing Students;  (vii) Technology Student Association (TSA);  (viii) Skills  USA; and (ix) other student organizations that may be approved at the state and national levels. </p>
+<p class=sectind>&quot;Categorical entitlement&quot; means the amount of funding a local education agency is eligible to receive for a specific purpose, subject to state or federal regulations and the availability of funds. </p>
+<p class=sectind>&quot;Competency-based education&quot; means   relevant learning that contributes to the academic knowledge, higher-order reasoning and problem-solving skills, work attitudes,  workplace readiness skills, technical skills, and occupation-specific skills, and knowledge of all aspects of an industry, including entrepreneurship, of an individual. Evaluation of student progress is based on standards of the occupation or field and the maintenance of student records of achievement in skill development. </p>
+<p class=sectind>&quot;Cooperative education&quot; means a method of  education for individuals who, through written cooperative arrangements between a school and employers, receive instruction, including required rigorous and challenging academic courses and related career and technical education instruction, by alternation of study in school with paid employment in any occupation field, which alternation (i) shall be planned and supervised by the school and employer so that each contributes to the education, employability, and career objective of the individual; and (ii) may include an arrangement in which work periods and school attendance may be on alternate half days, full days, weeks, or other periods of time in fulfilling the cooperative program.</p>
+<p class=sectind>&quot;Data&quot; means information, both written and verbal, concerning career and technical education programs, activities, and students. Data include financial, administrative, demographic, student performance, and programmatic information and statistics. </p>
+<p class=sectind>&quot;Department&quot; means the Virginia Department of Education. </p>
+<p class=sectind></p>
+<p class=sectind>&quot;Disability&quot; means, with respect to an individual (i) a physical or mental impairment that substantially limits one or more of the major life activities of such individual; (ii) a record of such impairment; or (iii) being regarded as having such an impairment.</p>
+<p class=sectind>&quot;Displaced homemaker&quot; means an individual who (i) has worked primarily without remuneration to care for a home and family, and for that reason has diminished marketable skills; has been dependent on the income of another family member but is no longer supported by that income; or is a parent whose youngest dependent child will become ineligible to receive assistance under  Part A of  Title IV of the Social Security Act (42 USC &sect; 601 et seq.) not later than two years after the date on which the parent applies for assistance under such title; and (ii) is unemployed or underemployed and is experiencing difficulty in obtaining or upgrading employment.</p>
+<p class=sectind></p>
+<p class=sectind>&quot;Entitlement&quot; means the amount of funding a local education agency is eligible to receive, subject to state or federal regulations and the availability of funds.</p>
+<p class=sectind>&quot;Equipment&quot; means  tangible nonexpendable personal property including exempt property charged directly to the award having a useful life of more than one year.</p>
+<p class=sectbi></p>
+<p class=sectbi></p>
+<p class=sectbi></p>
+<p class=sectbi></p>
+<p class=sectbi> </p>
+<p class=sectind>&quot;Extended contract&quot; means a period of time provided to instructors for employment beyond the regular contractual period. </p>
+<p class=sectind>&quot;Federal program monitoring&quot; means monitoring and evaluation program effectiveness and ensuring compliance with all applicable state and federal laws.</p>
+<p class=sectind>&quot;Follow-up survey&quot; means the collection of information regarding the status of students following completion of a career and technical education program. </p>
+<p class=sectind>&quot;Individualized education program&quot; or &quot;IEP&quot; means a written statement for a child with a disability that is developed, reviewed, and revised in a team meeting in accordance with this chapter. The IEP specifies the individual educational needs of the child and what special education and related services are necessary to meet the child's educational needs (34 CFR 300.22).</p>
+<p class=sectind>&quot;Individual with limited English proficiency&quot; means a secondary school student, an adult, or an out-of-school youth who has limited ability in speaking, reading, writing, or understanding the English language and (i) whose native language is a language other than English and (ii) who lives in a family or community environment in which a language other than English is the dominant language.</p>
+<p class=sectind>&quot;Industry credential&quot; means the successful completion of an industry certification examination or an occupational competency assessment in a career and technical education field that confers certification of skills and knowledge from a recognized industry or trade or professional association or the acquiring of a professional license in a career and technical education field from the Commonwealth of Virginia. The certification examination or occupational competency assessment used to verify student achievement must be approved by the Board of Education.</p>
+<p class=sectind>&quot;Local career and technical education plan&quot; means a document submitted by a local education agency as prescribed by the Board of Education  describing how the career and technical education programs required for funding will be maintained and how career and technical education activities will be carried out with respect to meeting state and local adjusted levels of performance established under Perkins Act of 2006, Accountability, &sect; 113 (20 USC &sect; 2323).</p>
+<p class=sectind>&quot;Local education agency&quot; means  a public board of education or other public authority legally constituted within a state for either administrative control or direction of, or to perform a service function for, public elementary schools or secondary schools in a city, county, township, school district, or other political subdivision of a state, or for a combination of school divisions or counties that is recognized in a state as an administrative agency for its public elementary schools or secondary schools.</p>
+<p class=sectind>&quot;Maintenance of effort&quot; means the assurance that localities continue to provide funding for career and technical education (CTE) programs at least at the level of support of the previous year.</p>
+<p class=sectind>&quot;Nontraditional fields&quot; means occupations or fields of work, including careers in computer science, technology, and other current and emerging high skill occupations, for which individuals from one gender comprise less than 25% of the individuals employed in each such occupation or field of work.</p>
+<p class=sectind>&quot;Performance measures&quot; means core indicators of performance for careers and technical education students at the secondary level that are valid and reliable and that include measures identified in the  accountability section of the Perkins Act of 2006 (20 USC &sect; 2323).</p>
+<p class=sectind>&quot;Program of study&quot; or &quot;plan of study&quot; means planning a sequence of academic, career and technical, or other elective courses that (i) incorporate secondary education and postsecondary education elements; (ii) include coherent and rigorous content aligned with challenging academic standards and relevant career and technical content in a coordinated, nonduplicative progression of courses that align secondary education with postsecondary education to adequately prepare students to succeed in postsecondary education; (iii) may include opportunity for secondary students to participate in dual or concurrent enrollment programs or other ways to acquire postsecondary education credits; and (iv) lead to an industry-recognized credential, license, or certificate or an associate degree at the secondary or postsecondary level or a baccalaureate or higher degree at the postsecondary level. (Also see the definition of &quot;academic and career plan.&quot;)</p>
+<p class=sectind>&quot;Section 504&quot; means that section of the Rehabilitation Act of 1973 (29 USC &sect; 791 et seq.), as amended, that is designed to eliminate discrimination on the basis of a disability in any program or activity receiving federal financial assistance. </p>
+<p class=sectind>&quot;Special populations&quot; means (i) individuals with disabilities; (ii) individuals from economically disadvantages families, including foster children; (iii) individuals preparing for nontraditional fields; (iv) single parents, including single pregnant women; (v) displaced homemakers; or (vi) individuals with limited English proficiency.</p>
+<p class=sectind>&quot;Training agreement&quot; means a  written statement of commitment from the student, the parent, the training station, and the teacher-coordinator. It is a required formal document that spells out the responsibilities of all involved parties in the cooperative education method of instruction.</p>
+<p class=sectind>&quot;Training plan&quot; means a required formal document that identifies classroom and on-the-job instruction  that contributes to the employability and on-going development of each cooperative education student. (A recommended format is available from the Department of Education.) </p>
+<p class=sectind>&quot;Work station&quot; means an area in a classroom/laboratory that includes the necessary environment, instructional and consumable materials, and equipment to enable each student to accomplish competencies within a career and technical education course. </p>
+<p class=sectind>&quot;Workplace readiness skills&quot; means a list of personal qualities and people skills, professional knowledge and skills, and technology knowledge and skills identified by Virginia employers that are essential for individual workplace success and critical to Virginia's economic competitiveness. These skills will be updated as required.</p>
+<p class=sectind>&quot;Verified unit of credit&quot; or &quot;verified credit&quot; means credit awarded for a course in which a student earns a standard unit of credit and achieves a passing score on a corresponding end-of-course Standards of Learning (SOL) test or an additional test approved by the Board of Education as part of the Virginia assessment program.</p><p class=auth>Statutory Authority</p><p class=auth>&sect;&sect; <a href='/vacode/22.1-16/'>22.1-16</a> and <a href='/vacode/22.1-227/'>22.1-227</a> of the Code of Virginia.</p><p class=history>Historical Notes</p><p class=history>Derived from VR270-01-0011 § 1.2, eff. August 19, 1987; amended, Virginia Register <a href='http://register.dls.virginia.gov/vol18/iss08/v18i08.pdf'>Volume 18, Issue 8</a>, eff. January 31, 2002; <a href='http://register.dls.virginia.gov/toc.aspx?voliss=29:06'>Volume 29, Issue 6</a>, eff. December 19, 2012.</p><p></p><p class=part>Part II<br>Administration of Career and Technical Education Programs</p><p class=vacno>8VAC20-120-30. State/federal financial assistance.</p><p class=sectind>Financial assistance shall be provided to support the operation, improvement, and expansion of career and technical education. </p>
+<p class=sectbi>1. Financial assistance provided through entitlements resulting from full-time equivalent student enrollments shall be used to support career and technical education program operation. </p>
+<p class=sectbi>2. Financial assistance provided through categorical entitlements shall be used to support the following: </p>
+<p class=sectbi2>a. Principals and assistant principals of technical education centers if at least 50% of their time is spent in career and technical education program administration or supervision; </p>
+<p class=sectbi2>b. Extended contracts of instructors for activities related to the coordination, development, or improvement of career and technical education programs; </p>
+<p class=sectbi2>c. Equipment included on the Recommended Equipment Approved for Career and Technical Education Programs lists by the Department of Education or local option approved by the Department of Education; </p>
+<p class=sectbi2>d. Adult occupational career and technical education to provide opportunities for adults to prepare for initial employment, retraining, or career advancement; and</p>
+<p class=sectbi2>e. Funding for industry credentials appearing on the Virginia Board of Education approved list.</p>
+<p class=sectbi>3. No less than 60% of federal funds may be expended on required expenditures and up to 40% may be spent on permissive uses of funds as identified in the Perkins Act of 2006. If a school division does not meet the Perkins Act of 2006 performance measures, then the department may direct local expenditures toward uses of funds to improve the division's performance.</p><p class=auth>Statutory Authority</p><p class=auth>&sect;&sect; <a href='/vacode/22.1-16/'>22.1-16</a>, and <a href='/vacode/22.1-227/'>22.1-227</a> of the Code of Virginia.</p><p class=history>Historical Notes</p><p class=history>Derived from VR270-01-0011 § 2.1, eff. August 19, 1987; amended, Virginia Register <a href='http://register.dls.virginia.gov/vol18/iss08/v18i08.pdf'>Volume 18, Issue 8</a>, eff. January 31, 2002; <a href='http://register.dls.virginia.gov/toc.aspx?voliss=29:06'>Volume 29, Issue 6</a>, eff. December 19, 2012.</p><p></p><p class=vacno>8VAC20-120-40. Local career and technical education plan.</p><p class=sectind>Each eligible participant shall submit to the Department of Education a local career and technical education plan for review and approval. The local plan will be submitted as specified in federal legislation.  An annual budget funding application  shall be submitted to the department for review and approval. </p><p class=auth>Statutory Authority</p><p class=auth>&sect;&sect; <a href='/vacode/22.1-16/'>22.1-16</a> and <a href='/vacode/22.1-227/'>22.1-227</a> of the Code of Virginia.</p><p class=history>Historical Notes</p><p class=history>Derived from VR270-01-0011 § 2.2, eff. August 19, 1987; amended, Virginia Register <a href='http://register.dls.virginia.gov/vol18/iss08/v18i08.pdf'>Volume 18, Issue 8</a>, eff. January 31, 2002; <a href='http://register.dls.virginia.gov/toc.aspx?voliss=29:06'>Volume 29, Issue 6</a>, eff. December 19, 2012.</p><p></p><p class=vacno>8VAC20-120-50. Career and Technical Education Advisory Committee.</p><p class=sectind>Each local education agency or region shall establish a general career and technical education advisory  committee to provide recommendations to the local educational agency (or board) on current job needs and the relevancy of career and technical education programs offered and to assist in the development, implementation, and evaluation of the local plan and application. </p>
+<p class=sectbi>1.  Committees shall be composed of members of the public, including students, teachers, parents, and representatives from business, industry, and labor, with appropriate representation of both sexes and racial and ethnic  groups found in the school, community, or region served by the  committee. </p>
+<p class=sectbi>2. The  committee shall meet at regular intervals during the year to assist in the planning, implementing, and assessing of career and technical education programs. </p><p class=auth>Statutory Authority</p><p class=auth>&sect;&sect; <a href='/vacode/22.1-16/'>22.1-16</a> and <a href='/vacode/22.1-227/'>22.1-227</a> of the Code of Virginia.</p><p class=history>Historical Notes</p><p class=history>Derived from VR270-01-0011 § 2.3, eff. August 19, 1987; amended, Virginia Register <a href='http://register.dls.virginia.gov/vol18/iss08/v18i08.pdf'>Volume 18, Issue 8</a>, eff. January 31, 2002; <a href='http://register.dls.virginia.gov/toc.aspx?voliss=29:06'>Volume 29, Issue 6</a>, eff. December 19, 2012.</p><p></p><p class=vacno>8VAC20-120-60. (Repealed.)</p> <p class=history> Historical Notes </p> <p class=history> Derived from VR270-01-0011 &sect; 2.4, eff. August 19, 1987; repealed, Virginia Register Volume 18, Issue 8, eff. January 31, 2002. </p><p></p><p class=vacno>8VAC20-120-70. Reporting requirements.</p><p class=sectind>Local education agencies shall provide data on career and technical education for federal and state accountability requirements, planning, and evaluation as prescribed by federal legislation and the Department of Education. </p>
+<p class=sectind>Local education agencies (LEAs) shall participate in the federal program monitoring as prescribed by the Department of Education and as required by the Perkins Act of 2006.</p><p class=auth>Statutory Authority</p><p class=auth>&sect;&sect; <a href='/vacode/22.1-16/'>22.1-16</a> and <a href='/vacode/22.1-227/'>22.1-227</a> of the Code of Virginia.</p><p class=history>Historical Notes</p><p class=history>Derived from VR270-01-0011 § 2.5, eff. August 19, 1987; amended, Virginia Register <a href='http://register.dls.virginia.gov/vol18/iss08/v18i08.pdf'>Volume 18, Issue 8</a>, eff. January 31, 2002; <a href='http://register.dls.virginia.gov/toc.aspx?voliss=29:06'>Volume 29, Issue 6</a>, eff. December 19, 2012.</p><p></p><p class=vacno>8VAC20-120-80. Management of equipment inventory.</p><p class=sectind>Local education agencies shall maintain a current inventory of all equipment items purchased in whole or in part with federal or state funds. Equipment purchased with state funds must: </p>
+<p class=sectbi>1. Be acquired in accordance with state procurement laws and regulations; </p>
+<p class=sectbi>2. Include  local  funding that would provide maintenance of effort; and </p>
+<p class=sectbi>3. Be  itemized on the Recommended Equipment Approved for Career and Technical Education Programs list provided by the  Department of Education or local option approved by the Department of Education. </p>
+<p class=sectind>Equipment purchased with combined state and federal funds must be used in accordance with provisions of the Carl D. Perkins  Career and Technical Education Act of  2006, and acquired and disposed of in accordance with federal Education Department General Administrative Regulations (EDGAR) and appropriate state procurement laws and regulations. </p><p class=auth>Statutory Authority</p><p class=auth>&sect;&sect; <a href='/vacode/22.1-16/'>22.1-16</a> and <a href='/vacode/22.1-227/'>22.1-227</a> of the Code of Virginia.</p><p class=history>Historical Notes</p><p class=history>Derived from VR270-01-0011 § 2.6, eff. August 19, 1987; amended, Virginia Register <a href='http://register.dls.virginia.gov/vol18/iss08/v18i08.pdf'>Volume 18, Issue 8</a>, eff. January 31, 2002; <a href='http://register.dls.virginia.gov/toc.aspx?voliss=29:06'>Volume 29, Issue 6</a>, eff. December 19, 2012.</p><p></p><p class=vacno>8VAC20-120-90. Construction of facilities.</p><p class=sectind>Construction of career and technical facilities shall comply with all federal and state regulations. Federal guidelines pertaining to construction of educational facilities are provided by Education Department General Administrative Regulations (EDGAR). </p><p class=auth>Statutory Authority</p><p class=auth>&sect;&sect; <a href='/vacode/22.1-16/'>22.1-16</a> and <a href='/vacode/22.1-227/'>22.1-227</a> of the Code of Virginia.</p><p class=history>Historical Notes</p><p class=history>Derived from VR270-01-0011 § 2.7, eff. August 19, 1987; amended, Virginia Register <a href='http://register.dls.virginia.gov/vol18/iss08/v18i08.pdf'>Volume 18, Issue 8</a>, eff. January 31, 2002.</p><p></p><p class=part>Part III<br>Operation of Career and Technical Education Programs</p><p class=vacno>8VAC20-120-100. Access to career and technical education programs.</p><p class=sectind>Career and technical education programs administered by local education agencies receiving federal or state education funds shall be made equally available and accessible to all persons and specifically prohibits discrimination on the basis of sex, race,   color,  national origin , religion, age, political affiliation, or veteran status, or against otherwise qualified persons with disabilities.</p><p class=auth>Statutory Authority</p><p class=auth>&sect;&sect; <a href='/vacode/22.1-16/'>22.1-16</a> and <a href='/vacode/22.1-227/'>22.1-227</a> of the Code of Virginia.</p><p class=history>Historical Notes</p><p class=history>Derived from VR270-01-0011 § 3.1, eff. August 19, 1987; amended, Virginia Register <a href='http://register.dls.virginia.gov/vol18/iss08/v18i08.pdf'>Volume 18, Issue 8</a>, eff. January 31, 2002; <a href='http://register.dls.virginia.gov/toc.aspx?voliss=29:06'>Volume 29, Issue 6</a>, eff. December 19, 2012.</p><p></p><p class=vacno>8VAC20-120-110. New career and technical education programs.</p><p class=sectind>The need for new  career and technical preparation programs shall be based on student interests and labor market  needs. </p><p class=auth>Statutory Authority</p><p class=auth>&sect;&sect; <a href='/vacode/22.1-16/'>22.1-16</a> and <a href='/vacode/22.1-227/'>22.1-227</a> of the Code of Virginia.</p><p class=history>Historical Notes</p><p class=history>Derived from VR270-01-0011 § 3.2, eff. August 19, 1987; amended, Virginia Register <a href='http://register.dls.virginia.gov/vol18/iss08/v18i08.pdf'>Volume 18, Issue 8</a>, eff. January 31, 2002; <a href='http://register.dls.virginia.gov/toc.aspx?voliss=29:06'>Volume 29, Issue 6</a>, eff. December 19, 2012.</p><p></p><p class=vacno>8VAC20-120-120. Program requirements.</p><p class=sectind>A. Career and technical education programs shall be competency based and meet the following criteria: </p>
+<p class=sectbi>1. Career and technical education programs are aligned with states' career clusters and career pathways that allow for utilization with academic and career plans;</p>
+<p class=sectbi>2. State-established, industry-validated competencies are identified and stated; </p>
+<p class=sectbi> 3. Competencies are specified to students prior to instruction; </p>
+<p class=sectbi> 4. Measures for successful performance of individual competencies are identified, stated, and used to evaluate achievement of competencies; </p>
+<p class=sectbi> 5. A system exists for rating and documenting the competency performance of each student; and </p>
+<p class=sectbi> 6. Competencies shall address all aspects of  an industry and  workplace readiness skills. </p>
+<p class=sectind>B. Performance measures, as determined by the Department of Education, will be achieved annually.</p>
+<p class=sectind>C. Career and technical education programs must be provided in middle and secondary schools. The middle school must include a minimum of one career and technical offering. Each secondary school shall provide a minimum of three career and technical program areas to include a minimum of 11 course offerings.</p>
+<p class=sectind>D. Career and technical education programs must provide industry credentialing, certification, and licensure as approved by the Board of Education to meet requirements for verified credit.</p><p class=auth>Statutory Authority</p><p class=auth>&sect;&sect; <a href='/vacode/22.1-16/'>22.1-16</a> and <a href='/vacode/22.1-227/'>22.1-227</a> of the Code of Virginia.</p><p class=history>Historical Notes</p><p class=history>Derived from VR270-01-0011 § 3.3, eff. August 19, 1987; amended, Virginia Register <a href='http://register.dls.virginia.gov/vol18/iss08/v18i08.pdf'>Volume 18, Issue 8</a>, eff. January 31, 2002; <a href='http://register.dls.virginia.gov/toc.aspx?voliss=29:06'>Volume 29, Issue 6</a>, eff. December 19, 2012.</p><p></p><p class=vacno>8VAC20-120-130. Individualized programs for students with disabilities.</p><p class=sectind>Essential competency profiles provided by the Department of Education for career and technical education courses may be modified for students with Individualized Education Programs  (IEPs) or Section 504 Plans who are enrolled in career and technical education courses. Such modification shall be made in conformance with IEP requirements as stated in Regulations Governing Special Education Programs for Children with Disabilities in Virginia (<a href='/admincode/title8/agency/'>8VAC</a><a href='/vacode/20-81/'>20-81</a>). The modified list of essential competencies must, as a group, be selected so that student attainment of the essential competencies prepares the student for a job or  career. </p><p class=auth>Statutory Authority</p><p class=auth>&sect;&sect; <a href='/vacode/22.1-16/'>22.1-16</a> and <a href='/vacode/22.1-227/'>22.1-227</a> of the Code of Virginia.</p><p class=history>Historical Notes</p><p class=history>Derived from VR270-01-0011 § 3.4, eff. August 19, 1987; amended, Virginia Register <a href='http://register.dls.virginia.gov/vol18/iss08/v18i08.pdf'>Volume 18, Issue 8</a>, eff. January 31, 2002; <a href='http://register.dls.virginia.gov/toc.aspx?voliss=29:06'>Volume 29, Issue 6</a>, eff. December 19, 2012.</p><p></p><p class=vacno>8VAC20-120-140. Cooperative education.</p><p class=sectind> Career and technical education programs using the cooperative education method of instruction shall:</p>
+<p class=sectbi>1. Develop and follow a training plan and training agreement  for each student receiving training through cooperative education. </p>
+<p class=sectbi2></p>
+<p class=sectbi2></p>
+<p class=sectbi> Parties to the training agreement shall include the student, parent or guardian, instructor, employer, and a school administrator ; and </p>
+<p class=sectbi>2. Specify provisions for instructor travel for on-the-job coordination.</p><p class=auth>Statutory Authority</p><p class=auth>&sect;&sect; <a href='/vacode/22.1-16/'>22.1-16</a> and <a href='/vacode/22.1-227/'>22.1-227</a> of the Code of Virginia.</p><p class=history>Historical Notes</p><p class=history>Derived from VR270-01-0011 § 3.5, eff. August 19, 1987; amended, Virginia Register <a href='http://register.dls.virginia.gov/vol18/iss08/v18i08.pdf'>Volume 18, Issue 8</a>, eff. January 31, 2002; <a href='http://register.dls.virginia.gov/toc.aspx?voliss=29:06'>Volume 29, Issue 6</a>, eff. December 19, 2012.</p><p></p><p class=vacno>8VAC20-120-150. Maximum class size.</p><p class=sectind>Enrollments in career and technical education courses shall not exceed the number of individual work stations. </p>
+<p class=sectbi>1. Career and technical education laboratory classes that use equipment that has been identified by the U.S. Department of Labor for hazardous occupations shall be limited to a maximum of 20 students per laboratory. The career and technical education courses that have this restriction are published annually by the Virginia Department of Education.</p>
+<p class=sectbi>2. Career and technical education courses designed specifically and approved for students who are disadvantaged shall be limited to an average of 15 students per instructor per class period with no class being more than 18. </p>
+<p class=sectbi>3. Career and technical education courses designed specifically and approved for students with disabilities shall be limited to an average of 10 students per instructor per class period with no class being more than 12 or up to an average of 12 students per class period with no class being more than 15 where an instructional aide is provided. </p>
+<p class=sectbi>4. Career and technical education programs offering classes that require the cooperative education method of instruction shall:</p>
+<p class=sectbi2>a. Be limited to an average of 20 students per instructor per class period with no class being more than 24; and</p>
+<p class=sectbi2>b. Have a class period assigned to the instructor for on-the-job coordination for each 20 students participating in the on-the-job training.</p><p class=auth>Statutory Authority</p><p class=auth>&sect;&sect; <a href='/vacode/22.1-16/'>22.1-16</a> and <a href='/vacode/22.1-227/'>22.1-227</a> of the Code of Virginia.</p><p class=history>Historical Notes</p><p class=history>Derived from VR270-01-0011 § 3.6, eff. August 19, 1987; amended, Virginia Register <a href='http://register.dls.virginia.gov/vol18/iss08/v18i08.pdf'>Volume 18, Issue 8</a>, eff. January 31, 2002; <a href='http://register.dls.virginia.gov/toc.aspx?voliss=29:06'>Volume 29, Issue 6</a>, eff. December 19, 2012.</p><p></p><p class=vacno>8VAC20-120-160. Career and technical education student organizations.</p><p class=sectind>A. All career and technical education students shall be provided opportunities to participate in instructional activities of the local organization. </p>
+<p class=sectind>B. A career and technical education student  organization shall be an integral and active part of each secondary career and technical program (grades 9, 10, 11, 12) offered. </p>
+<p class=sectind>C. Each middle school career and technical education program (grades 6, 7, 8) offered shall include co-curricular instructional activities related to the respective career and technical education student organization. </p>
+<p class=sectind>D. Where dues are collected for membership in such organizations, payment of such dues shall not determine a student's participation in instructional activities of the local organization. </p><p class=auth>Statutory Authority</p><p class=auth>&sect;&sect; <a href='/vacode/22.1-16/'>22.1-16</a> and <a href='/vacode/22.1-227/'>22.1-227</a> of the Code of Virginia.</p><p class=history>Historical Notes</p><p class=history>Derived from VR270-01-0011 § 3.7, eff. August 19, 1987; amended, Virginia Register <a href='http://register.dls.virginia.gov/vol18/iss08/v18i08.pdf'>Volume 18, Issue 8</a>, eff. January 31, 2002; <a href='http://register.dls.virginia.gov/toc.aspx?voliss=29:06'>Volume 29, Issue 6</a>, eff. December 19, 2012.</p><p></p><p class=vacno>8VAC20-120-170. Student safety.</p><p class=sectind>A. Each career and technical education program shall include health and safety standards, including protective eye devices, that are applicable to the operation of that program,  that shall be made an integral part of program instruction. </p>
+<p class=sectind>B. Each career and technical education program shall comply with applicable federal and state laws and regulations related to health and safety. </p><p class=auth>Statutory Authority</p><p class=auth>&sect;&sect; <a href='/vacode/22.1-16/'>22.1-16</a> and  <a href='/vacode/22.1-227/'>22.1-227</a> of the Code of Virginia.</p><p class=history>Historical Notes</p><p class=history>Derived from Virginia Register <a href='http://register.dls.virginia.gov/vol18/iss08/v18i08.pdf'>Volume 18, Issue 8</a>, eff. January 31, 2002; amended, Virginia Register <a href='http://register.dls.virginia.gov/toc.aspx?voliss=29:06'>Volume 29, Issue 6</a>, eff. December 19, 2012.</p><p></p><p class=vacno>Documents Incorporated by Reference (8VAC20-120)</p><p class=sectind></p>
+<p class=sectind><a href="https://ris.dls.virginia.gov/uploads/8VAC20/DIBR/b093d002244~1.pdf">Guidelines for Academic and Career Plans, Virginia Department of Education, September 17, 2009.</a></p><p></p></article>
+                    <p id="sidenote1" class="sidenote">Website addresses provided in the Virginia Administrative Code to documents incorporated by reference are for the reader's convenience only, may not necessarily be active or current, and should not be relied upon. To ensure the information incorporated by reference is accurate, the reader is encouraged to use the source document described in the regulation.</p>
+                    <p id="sidenote2" class="sidenote">As a service to the public, the Virginia Administrative Code is provided online by the Virginia General Assembly. We are unable to answer legal questions or respond to requests for legal advice, including application of law to specific fact. To understand and protect your legal rights, you should consult an attorney.</p>
+                </div>
+                        <nav class="content-footer-menu"></nav>
+
+            </div>
+            <div class="slot-9">
+                <nav id="section-menu">
+					<ul class="section-header-menu">
+						<li>
+							<a href="/vacode">Code of Virginia</a>
+						</li>
+						<li class="selected" aria-label="Currently selected page">
+							<a href="/admincode">Administrative Code</a>
+						</li>
+						<li class="sub-menu">
+							<a href="/admincodeagencylist">View by Agency</a>
+						</li>
+						<li class="sub-menu">
+							<a href="http://register.dls.virginia.gov/emergency_regs.shtml">Emergency Regulations</a>
+						</li>
+						<li id='search-box' class="sub-menu">
+							<label class="form-title" for="search-text">VAC# Look Up</label>
+							<div action='/search' id='search-form' method='get' target='_top'>
+								<input aria-label="Section look up input" title="Section look up input" id='search-text' name='q' placeholder='ex.  2VAC5-30-10' type='text' />
+								<button aria-label="Section look up button" title="Section look up button" id='search-button' type='submit'>Go</button>
+							</div>
+						</li>						
+						<li>
+							<a href="/constitution">Constitution of Virginia</a>
+						</li>
+						<li>
+							<a href="/charters">Charters</a>
+						</li>
+						<li>
+							<a href="/authorities">Authorities</a>
+						</li>
+						<li>
+							<a href="/compacts">Compacts</a>
+						</li>
+						<li>
+							<a href="/uncodifiedacts">Uncodified Acts</a>
+						</li>
+					</ul>
+				</nav>
+            </div>
+        </div>
+    </div>
+    <script src="/Scripts/jquery.min.js" type="text/javascript"></script>
+    <script src="/Scripts/jquery-ui.min.js" type="text/javascript"></script>
+    <script src="/Scripts/responsive.js" type="text/javascript"></script>
+    <script src="/Scripts/modernizer.js" type="text/javascript" charset="utf-8"></script>
+    <script src="/Scripts/bootstrap.min.js" type="text/javascript" charset="utf-8"></script>
+    <script src="/Scripts/jquery.fancybox.js" type="text/javascript" charset="utf-8"></script>
+    <script src="/Scripts/fancybox/jquery.easing-1.3.pack.js" type="text/javascript"></script>
+    <script src="/Scripts/fancybox/jquery.mousewheel-3.0.4.pack.js" type="text/javascript"></script>
+    <script src="/Scripts/printThisCoV.js" type="text/javascript"></script>
+    <script src="/Scripts/jquery.cookie.js" type="text/javascript"></script>
+    <script src="/Scripts/searchAdmin.js" type="text/javascript"></script>
+    <script src="/Scripts/search.js" type="text/javascript"></script>
+    <script src="/Scripts/jquery.qtip.js" type="text/javascript"></script>
+
+    <link rel="stylesheet" href="/Content/msgBoxLight.css" />
+    <script src="/Scripts/jquery.msgBox.js" type="text/javascript" charset="utf-8"></script>
+    <script src="/Scripts/report.js" type="text/javascript"></script>
+    <script src="/Scripts/edit.js" type="text/javascript"></script>
+    <script src="/Scripts/pdf.js" type="text/javascript"></script>
+    <!--[if lt IE 10 ]><script src="~/Scripts/placeHolder.js" type="text/javascript"></script><![endif]-->
+    <script type="text/javascript">
+		    $('document').ready(function () {
+		        $('#print').click(function () {
+		            $("#admin_code").printThis();
+		            return (false);
+		        });
+
+		        var val = parseInt($.browser.version);
+		        if ($.browser.msie || (val > 7 && val <= 11)) {
+		            //stuff here (like adding an IE10 class to the body or html tag
+		            $(".input-sm").css("margin-top", "1px");
+		        }
+
+		        $('a.fancybox').fancybox({
+		            type: "iframe",
+		            'width': 650,
+		            'height': 520
+		        });
+
+		        $("a.single_image").fancybox({
+		            type: "iframe",
+		            'width': 650,
+		            'height': 720
+		        });
+
+		        $('.hdr-read-text a').fancybox({
+		            type: "iframe",
+		            'width': 650,
+		            'height': 701,
+		            'autoDimensions': false,
+		            'autoSize': false,
+		            afterClose: function (event, ui) {
+		                //parent.document.getElementById("hidBiP").value = "false";
+		                parent.$("#hidReg").val("false");
+		            }
+		        });
+
+		        var _hidVal = $('#hidReg').val();
+		        if (_hidVal == 'true') {
+		            $('.hdr-read-text a').click();
+		        }
+
+		        $('p.hdr-read-text a').qtip({
+		            content: 'Emergency and Emergency/NORA Regulations',
+		            style: {
+		                textAlign: 'center',
+		                tip: true,
+		                classes: 'qtip-rounded qtip-shadow',
+		            },
+		            position: {
+		                my: 'top center',
+		                at: 'bottom center'
+		            }
+		        });
+
+		        $('.fancybox').attr('href', "/emailForm?parent=admincodeexpand/" + $('#hidSegments').val());
+
+		    });
+
+		    function PrintPreview() {
+		        printWindow = window.open("", "", "location=1,status=1,scrollbars=1,width=650,height=600");
+		        printWindow.document.write('<!DOCTYPE html><html><head>');
+		        //printWindow.document.write('<link rel="stylesheet" href="./css/base.css" type="text/css" media="all" />');
+		        printWindow.document.write('<style type="text/css">@media print{.no-print, .no-print *{display: none !important;}h6{display:none !important;}#printPages{display:none !important;}}#printDate {display:none !important;}</style>');
+		        printWindow.document.write('<style type="text/css">#printHeader{display:block;font-size:1em;line-height:1.3em;text-align:left;margin-bottom:.8em;}</style>');
+
+		        printWindow.document.write('<style type="text/css">body{color:#444;font-family:"PT Serif",Georgia,serif;line-height:1.3em;font-size: .95em;}h2{margin:0 0 .1em 0;font-weight:normal;line-height:1.2em;font-size:1.4em;letter-spacing:.01em;padding:0 .35em 0 0.25em;}');
+		        printWindow.document.write('.hdr-read-text,.read-text,.rptCheckbox{display:none;}ul .outline{margin-bottom:1em;}ul{list-style:none;}.outline ul{margin-left:1em;}a, a:link{color:#1a73ae;text-decoration:none;}');
+		        printWindow.document.write('b{margin:0;padding:0;border:0;font-size:100%;vertical-align:baseline;}.number-descrip-list{line-height:1.55em;margin-bottom:1em;height:auto;}');
+		        printWindow.document.write('.number-descrip-list dt {clear: left;float: left;display: table-cell;font-weight: bold;width: 6.75em;}.number-descrip-list dd {padding-bottom: .125em;display: table-cell;}');
+		        printWindow.document.write('.number-descrip-list-outline{margin-left:1em;line-height:1.55em;}.number-descrip-list-outline dt{width:7em;font-weight:bold;}');
+		        printWindow.document.write('.number-descrip-list-outline dd{display:table-cell;padding-bottom:0;}</style>');
+
+		        printWindow.document.write('<style type="text/css">h6 {font-family: "Lato", Helvetica, Arial, sans-serif;font-size: 14px;border-bottom: 1px solid #ddd;padding-bottom: 15px;}');
+		        printWindow.document.write('table{border-collapse: collapse;border-spacing: 0;margin-bottom: 15px;}.printButtons {width: 100%;text-align: right;position: absolute;right: 10px;top: 28px;}</style>');
+		        printWindow.document.write('<style>#printPages{position:absolute;left: 120px;top: 30px;}.hiddenTable {display: none !important;}</style>');
+
+		        printWindow.document.write('</head><body>');
+		        printWindow.document.write('<h6>Print Preview</h6><span id="printPages"></span>')
+		        printWindow.document.write('<div class="printButtons">');
+
+		        //Print and cancel button
+		        printWindow.document.write('<input type="button" id="btnPrint" value="Print" class="no-print" onclick="window.print();window.onfocus=function(){window.close();}" />');
+		        printWindow.document.write('<input type="button" id="btnCancel" value="Cancel" class="no-print" onclick="window.close()" />');
+
+		        printWindow.document.write('</div>');
+
+		        //You can include any data this way.
+		        var _page = '<div id="admincode" class="admincode">' + $('#admincode').html() + '</div>';
+		        printWindow.document.write(_page);
+		        printWindow.document.write('<scr' + 'ipt type="text/javascript">var divHeight;var obj = document.getElementById("admincode");if(obj.offsetHeight){divHeight=obj.offsetHeight;}else if(obj.style.pixelHeight){divHeight=obj.style.pixelHeight;}document.getElementById("printPages").innerHTML="Approximate Number of Pages: " + Math.ceil(divHeight / 850);</sc' + 'ript>');
+		        printWindow.document.write('</body></html>');
+		        printWindow.document.close();
+		        printWindow.focus();
+		    }
+    </script>
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="<%: FriendlyUrl.Href("~/js/html5shiv.js") %>"></script>
+    <script src="<%: FriendlyUrl.Href("~/js/respond.js") %>"></script>
+    <![endif]-->
+
+</body>
+        </div>
+        
+        
+        <div class="footer">
+            <nav class="footer-links" style="line-height: 1.4;">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div aria-hidden="true" id='generic_login_div' style="display:none;z-index:9999;padding:10px;" class="corners dropshadow">
+                            <h3>Sign In</h3>
+                            <div class='form-row'>
+                                <label id='lblusername' for='username'>Username:&nbsp; </label>
+                                <input type='text' class="user" name='username' placeholder="Username" id='username' />
+                                <label id="userError"></label>
+                            </div>
+                            <div class='form-row'>
+                                <label id='lblpassword' for='password'>Password:&nbsp; </label>
+                                <input type='password' class="pass" name='password' placeholder="Password" id='password' />
+                                <label id="passError"></label>
+                            </div>
+                            <div class='submit-row'>
+                                <input type='button' id="btnLogin" class="button" value='Login' />
+                                <a onclick='hideLogin()' class="hover">Cancel</a>
+                            </div>
+                        </div>
+                        <div id="dialog-modal" style="display:none;"></div>
+                        <span class="col-xs-12 text-center">
+                            <ul>
+                                <li><a href="https://lis.virginia.gov">LIS Home</a></li>
+                                <li><a id="aLIAB" href="https://lis.virginia.gov/register-account">Lobbyist-in-a-Box</a></li>
+                                <li><a href="https://lis.virginia.gov/privacy">Privacy Policy</a></li>
+                                
+                            </ul>
+                            <p>
+                                © Copyright Commonwealth of Virginia,
+                                <script>document.write(new Date().getFullYear())</script>. All rights reserved. Site developed by the <a href="http://dlas.virginia.gov">Division of Legislative Automated Systems (DLAS)</a>.
+                                <a aria-hidden="true" href="" id="signin" onclick="showLogin();return false;">Sign In</a>
+                                
+                            </p>
+                        </span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        
+</body>
+</html>
+
+<!--[if lt IE 10 ]><script async src="<%: FriendlyUrl.Href("~/Scripts/placeHolder.js" type="text/javascript"></script><![endif]-->
+<!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+<!--[if lt IE 9]>
+<script src="~/Scripts/html5shiv.js"></script>
+<script src="~/Scripts/respond.js"></script>
+<![endif]-->
+
+<script src="/Scripts/SwitchMode.js" type="text/javascript"></script>
