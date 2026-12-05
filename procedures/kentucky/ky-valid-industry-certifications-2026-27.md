@@ -11,7 +11,7 @@ issuing_body: Kentucky Department of Education, Office of Career and Technical E
 source_url: https://education.ky.gov/CTE/cter/Documents/26-27_Valid_Industry_Certification_List.xlsx
 source_format: xlsx
 retrieved: '2026-12-05'
-source_sha256: 9d82a477e0b713bfb5655626cda1cc117e4e902a24f6a4b24166ff7244c28cb0
+source_sha256: 44d3f6275c4830076dd5cd8c5f74ecf6983ebd539120ce12ff34aa6f8ace6aff
 effective_date: null
 source_version: ''
 status: current

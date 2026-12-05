@@ -11,7 +11,7 @@ issuing_body: Oregon Department of Education
 source_url: https://www.oregon.gov/ode/learning-options/CTE/resources/Documents/Oregon%20Secondary%20CTE%20IRC%20Approved%20List%202026-27.xlsx
 source_format: xlsx
 retrieved: '2026-12-05'
-source_sha256: 6e25253f5d08673cd822660156446f5ebaaecb12195b7f207f5f7cb1da75a049
+source_sha256: 9f6745b986548b426b9501330367c92a6a5c475aeb80e39f298f10922478c798
 effective_date: null
 source_version: ''
 status: current

@@ -11,7 +11,7 @@ issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readi
 source_url: https://www.nj.gov/education/cte/secondary/docs/IVC_List.xlsx
 source_format: xlsx
 retrieved: '2026-12-05'
-source_sha256: 0036ae59483cadff7727e49362df44b306210b0bdd67191a4cf9dd5f4df40279
+source_sha256: d400c1ad0a7cf772baaaa3b9f283b81b2ea648b8261205aa2be0be4d457d4172
 effective_date: null
 source_version: ''
 status: current
