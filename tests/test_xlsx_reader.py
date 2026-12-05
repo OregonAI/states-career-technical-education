@@ -312,3 +312,10 @@ def test_a_date_format_with_a_time_or_anything_else_unusual_falls_back_to_iso():
         ws["A1"].number_format = "m/d/yyyy h:mm"
         ws["B1"].number_format = "[$-409]dddd"
     assert xlsx_reader.xlsx_to_text(book(build)) == "S\n2026-10-08 14:30:00 | 2026-10-08\n"
+
+
+def test_a_sheet_name_is_written_without_the_spaces_around_it():
+    def build(wb):
+        wb.active.title = " Padded name "
+        wb.active.append(["a"])
+    assert xlsx_reader.xlsx_to_text(book(build)) == "Padded name\na\n"

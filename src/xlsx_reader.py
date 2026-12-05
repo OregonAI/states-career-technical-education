@@ -151,7 +151,7 @@ def xlsx_to_text(raw: bytes) -> str:
             continue
         lines = _rows(ws)
         rows += len(lines)
-        blocks.append("\n".join([ws.title, *lines]))
+        blocks.append("\n".join([ws.title.strip(), *lines]))
     if not rows:
         raise ValueError("the workbook has no text in any visible sheet")
     return "\n\n".join(blocks) + "\n"

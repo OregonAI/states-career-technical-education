@@ -73,7 +73,7 @@ def _conversion_notes(src: dict, fmt: str, text: str) -> str:
                 "carry no markup.")
     if fmt == "xlsx":
         return ("Text read from the Excel workbook (.xlsx) with openpyxl (src/xlsx_reader.py): "
-                "every visible sheet in workbook order, each under a line naming the sheet as the workbook names it. "
+                "every visible sheet in workbook order, each under a line naming the sheet as the workbook names it (spaces around the name dropped). "
                 "Each row that has text is one line, its cells joined by ' | ' (a row with no text is left out; "
                   "an empty cell between two filled ones is kept so columns stay aligned); a merged cell is written "
                   "once, where the merge starts. Cell text is as the workbook stores it, whitespace inside a cell "
