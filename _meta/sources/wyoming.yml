@@ -1,0 +1,840 @@
+# Wyoming seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Wyoming files Perkins alone (the ticket's lead: the WIOA plans are Unified; the DOL portal address is printed by no fetched page and was not requested),
+# so its plan is cut from the Department of Education's own 15-page PDF at the plan's lettered blocks (title page, A, B, C, D, E). The file prints no
+# Plan Guide prompt wording. Slices (slice: section_start, section_end_before) are whole printed lines of `pdftotext -layout` of the file at `url`
+# (a marker of several lines is several printed lines; spacing is ignored); the state's to_text hook cuts from the first printed section_start to the
+# line before the first printed section_end_before after it, and the string "[end of file]" as section_end_before runs a cut to the last page.
+# Statutes: the only address a fetched page prints for them is the Legislature's compiled Title 21 PDF (linked as 'Wyoming Education Statutes' by the
+# Department's CTE page), so every statute is a printed-line cut of that one file; the paragraph cuts name the section that holds them in the citation
+# (tests/wyoming/test_wyoming_seed_snapshots.py checks it against the snapshot). Chapter 12 is taken whole (spec, Corpus rules 4), and Chapter 10 of the State Board's rules is cut to its two CTE provisions.
+# Addresses: only those a page fetched in this run prints. The State Board's Chapter 10 rule is the copy its Standards page links on its own file host
+# (files.smartsites.parentsquare.com); the rules system (rules.wyo.gov) is a search form the Fetcher (GET only) cannot submit.
+# Stubs: two rule chapters whose printed addresses answered 200 with a page that is not the rule text (an Adobe viewer application; the rules-system search shell).
+# Every other instrument that a printed address led to a readable file for is a document; the rest are named in left_out with the address.
+# The Fetcher passed edu.wyoming.gov through its curl transport (ADR-0018) after the Python client was challenged; every request on every host returned 200.
+# Snapshots were placed from the bytes of those 200 responses (one request per file, not one per entry); ingest was then run offline.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
+sources:
+- id: wy-perkins-plan-cover
+  sha256: "252e6e6d0b7ed71c8ae5fbfb8334397715818d3df80995006c04fb151218b089"
+  url: https://edu.wyoming.gov/wp-content/uploads/2024/07/Perkins-V-State-Plan.pdf
+  format: pdf
+  citation: Wyoming Perkins V State Plan (narrative file posted by the Wyoming Department of Education, edited 2026-01-22), title
+    page
+  title: Perkins V State Plan
+  identity_text: Perkins V State Plan
+  doc_type: perkins_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Department of Education (the State Board of Education acts as the State Board of Career and Technical Education, W.S. 21-2-307)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'CTE
+
+      Perkins V State Plan'
+    section_end_before: A. Plan Development and Consultation
+  why_relevant: 'The plan''s title page: ''CTE Perkins V State Plan'', the Wyoming Department of Education and its Cheyenne address
+    and telephone numbers. The file has no table of contents and no federal cover-page form (the cover page, assurances and budget
+    are filed in the U.S. Department of Education''s portal; see left_out).'
+  currency_note: 'Read from the 15-page PDF that the Department''s CTE page (edu.wyoming.gov/college-career-ready/cte/) links as
+    ''Wyoming''s Perkins V State Plan'', fetched through the Fetcher on 2026-12-04 (PDF metadata: InDesign, created and modified
+    2026-01-22; the page prints no approval date; the file itself calls itself ''this draft plan'' (A.3) and says ''The proposed plan will be submitted to the SBCTE for final approval after the public comment period has been held'' (A.3), so whether this file is the approved plan is UNVERIFIED; its A.1 says the Department prepared ''to make substantial changes to the
+    Perkins V State Plan in 2024'' and A.3 that the plan ''was reviewed on December 21, 2023''). Wyoming files Perkins alone (the
+    ticket''s lead: the WIOA plans are Unified; the DOL portal was not read, see left_out), so the source of record is the Department''s
+    own file. The file is a narrative only: sections A to D and a glossary pointer; its Attachments A to V (listed by letter in
+    the text) are not posted at any address a fetched page prints (see left_out). The state performance targets printed in D.1
+    and in B.2 are the 2024 plan''s; the Department''s notice of 2026-03-09 proposes updated FY2026 targets (see left_out), and
+    whether they were adopted is UNVERIFIED. The file prints no Plan Guide prompt wording, so nothing was left out on that account.'
+- id: wy-perkins-plan-a
+  sha256: "252e6e6d0b7ed71c8ae5fbfb8334397715818d3df80995006c04fb151218b089"
+  url: https://edu.wyoming.gov/wp-content/uploads/2024/07/Perkins-V-State-Plan.pdf
+  format: pdf
+  citation: Wyoming Perkins V State Plan (narrative file posted by the Wyoming Department of Education, edited 2026-01-22), A.
+    Plan Development and Consultation
+  title: A. Plan Development and Consultation
+  identity_text: Perkins V State Plan
+  doc_type: perkins_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Department of Education (the State Board of Education acts as the State Board of Career and Technical Education, W.S. 21-2-307)
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: A. Plan Development and Consultation
+    section_end_before: B. Program Administration And Implementation
+  why_relevant: 'Block A: the 14 in-person and three virtual listening sessions held in seven communities, the CTE Subcabinet''s
+    review and recommendations to the State Superintendent, the Perkins V Discretionary Funds Advisory Group, the State Board''s
+    review on December 21, 2023 and the 30-day public comment period. One document per Plan Guide block (spec, Perkins plans 1).'
+  currency_note: 'Read from the 15-page PDF that the Department''s CTE page (edu.wyoming.gov/college-career-ready/cte/) links as
+    ''Wyoming''s Perkins V State Plan'', fetched through the Fetcher on 2026-12-04 (PDF metadata: InDesign, created and modified
+    2026-01-22; the page prints no approval date; the file itself calls itself ''this draft plan'' (A.3) and says ''The proposed plan will be submitted to the SBCTE for final approval after the public comment period has been held'' (A.3), so whether this file is the approved plan is UNVERIFIED; its A.1 says the Department prepared ''to make substantial changes to the
+    Perkins V State Plan in 2024'' and A.3 that the plan ''was reviewed on December 21, 2023''). Wyoming files Perkins alone (the
+    ticket''s lead: the WIOA plans are Unified; the DOL portal was not read, see left_out), so the source of record is the Department''s
+    own file. The file is a narrative only: sections A to D and a glossary pointer; its Attachments A to V (listed by letter in
+    the text) are not posted at any address a fetched page prints (see left_out). The state performance targets printed in D.1
+    and in B.2 are the 2024 plan''s; the Department''s notice of 2026-03-09 proposes updated FY2026 targets (see left_out), and
+    whether they were adopted is UNVERIFIED. The file prints no Plan Guide prompt wording, so nothing was left out on that account.'
+- id: wy-perkins-plan-b
+  sha256: "252e6e6d0b7ed71c8ae5fbfb8334397715818d3df80995006c04fb151218b089"
+  url: https://edu.wyoming.gov/wp-content/uploads/2024/07/Perkins-V-State-Plan.pdf
+  format: pdf
+  citation: Wyoming Perkins V State Plan (narrative file posted by the Wyoming Department of Education, edited 2026-01-22), B.
+    Program Administration And Implementation
+  title: B. Program Administration And Implementation
+  identity_text: Perkins V State Plan
+  doc_type: perkins_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Department of Education (the State Board of Education acts as the State Board of Career and Technical Education, W.S. 21-2-307)
+  tags:
+  - governance
+  - programs-of-study
+  - work-based-learning
+  - special-populations
+  - educators
+  - credentials
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: B. Program Administration And Implementation
+    section_end_before: C. Fiscal Responsibility
+  why_relevant: 'Block B: the state''s vision, the use of leadership funds, the local control of programs of study subject to the
+    Wyoming CTE Standards, the comprehensive local needs assessment, the high-quality-program requirements for secondary and postsecondary
+    recipients, CTE advisory councils, the state-determined performance levels (secondary 1S1 to 5S1 and postsecondary 1P1 to 3P1),
+    the Subcabinet''s definitions of size, scope and quality, special populations and Method of Administration monitoring, and
+    preparing CTE teachers (professional and industry certification permits, the work-based learning coordinator endorsement).'
+  currency_note: 'Read from the 15-page PDF that the Department''s CTE page (edu.wyoming.gov/college-career-ready/cte/) links as
+    ''Wyoming''s Perkins V State Plan'', fetched through the Fetcher on 2026-12-04 (PDF metadata: InDesign, created and modified
+    2026-01-22; the page prints no approval date; the file itself calls itself ''this draft plan'' (A.3) and says ''The proposed plan will be submitted to the SBCTE for final approval after the public comment period has been held'' (A.3), so whether this file is the approved plan is UNVERIFIED; its A.1 says the Department prepared ''to make substantial changes to the
+    Perkins V State Plan in 2024'' and A.3 that the plan ''was reviewed on December 21, 2023''). Wyoming files Perkins alone (the
+    ticket''s lead: the WIOA plans are Unified; the DOL portal was not read, see left_out), so the source of record is the Department''s
+    own file. The file is a narrative only: sections A to D and a glossary pointer; its Attachments A to V (listed by letter in
+    the text) are not posted at any address a fetched page prints (see left_out). The state performance targets printed in D.1
+    and in B.2 are the 2024 plan''s; the Department''s notice of 2026-03-09 proposes updated FY2026 targets (see left_out), and
+    whether they were adopted is UNVERIFIED. The file prints no Plan Guide prompt wording, so nothing was left out on that account.'
+- id: wy-perkins-plan-c
+  sha256: "252e6e6d0b7ed71c8ae5fbfb8334397715818d3df80995006c04fb151218b089"
+  url: https://edu.wyoming.gov/wp-content/uploads/2024/07/Perkins-V-State-Plan.pdf
+  format: pdf
+  citation: Wyoming Perkins V State Plan (narrative file posted by the Wyoming Department of Education, edited 2026-01-22), C.
+    Fiscal Responsibility
+  title: C. Fiscal Responsibility
+  identity_text: Perkins V State Plan
+  doc_type: perkins_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Department of Education (the State Board of Education acts as the State Board of Career and Technical Education, W.S. 21-2-307)
+  tags:
+  - funding
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: C. Fiscal Responsibility
+    section_end_before: D. Accountability For Results
+  why_relevant: 'Block C: how the Department approves local applications (biennial application, CLNA and budget, the approval criteria,
+    the secondary and postsecondary requirements), the request for a rural consortium waiver under section 131(c)(2), the 60/40
+    secondary and postsecondary split of the 70 percent that remains after the state reserve (up to 15 percent), leadership (10
+    percent) and administration (5 percent), the Cutting Edge Grants, and the maintenance-of-effort figures.'
+  currency_note: 'Read from the 15-page PDF that the Department''s CTE page (edu.wyoming.gov/college-career-ready/cte/) links as
+    ''Wyoming''s Perkins V State Plan'', fetched through the Fetcher on 2026-12-04 (PDF metadata: InDesign, created and modified
+    2026-01-22; the page prints no approval date; the file itself calls itself ''this draft plan'' (A.3) and says ''The proposed plan will be submitted to the SBCTE for final approval after the public comment period has been held'' (A.3), so whether this file is the approved plan is UNVERIFIED; its A.1 says the Department prepared ''to make substantial changes to the
+    Perkins V State Plan in 2024'' and A.3 that the plan ''was reviewed on December 21, 2023''). Wyoming files Perkins alone (the
+    ticket''s lead: the WIOA plans are Unified; the DOL portal was not read, see left_out), so the source of record is the Department''s
+    own file. The file is a narrative only: sections A to D and a glossary pointer; its Attachments A to V (listed by letter in
+    the text) are not posted at any address a fetched page prints (see left_out). The state performance targets printed in D.1
+    and in B.2 are the 2024 plan''s; the Department''s notice of 2026-03-09 proposes updated FY2026 targets (see left_out), and
+    whether they were adopted is UNVERIFIED. The file prints no Plan Guide prompt wording, so nothing was left out on that account.'
+- id: wy-perkins-plan-d
+  sha256: "252e6e6d0b7ed71c8ae5fbfb8334397715818d3df80995006c04fb151218b089"
+  url: https://edu.wyoming.gov/wp-content/uploads/2024/07/Perkins-V-State-Plan.pdf
+  format: pdf
+  citation: Wyoming Perkins V State Plan (narrative file posted by the Wyoming Department of Education, edited 2026-01-22), D.
+    Accountability For Results
+  title: D. Accountability For Results
+  identity_text: Perkins V State Plan
+  doc_type: perkins_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Department of Education (the State Board of Education acts as the State Board of Career and Technical Education, W.S. 21-2-307)
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: D. Accountability For Results
+    section_end_before: E. Glossary
+  why_relevant: 'Block D: the state-determined levels of performance table, the 30-day public comment procedure for them, the career
+    pathways work with the Workforce Development Council, and the 90 percent threshold, performance improvement plans and loss
+    of eligibility in the third year.'
+  currency_note: 'Read from the 15-page PDF that the Department''s CTE page (edu.wyoming.gov/college-career-ready/cte/) links as
+    ''Wyoming''s Perkins V State Plan'', fetched through the Fetcher on 2026-12-04 (PDF metadata: InDesign, created and modified
+    2026-01-22; the page prints no approval date; the file itself calls itself ''this draft plan'' (A.3) and says ''The proposed plan will be submitted to the SBCTE for final approval after the public comment period has been held'' (A.3), so whether this file is the approved plan is UNVERIFIED; its A.1 says the Department prepared ''to make substantial changes to the
+    Perkins V State Plan in 2024'' and A.3 that the plan ''was reviewed on December 21, 2023''). Wyoming files Perkins alone (the
+    ticket''s lead: the WIOA plans are Unified; the DOL portal was not read, see left_out), so the source of record is the Department''s
+    own file. The file is a narrative only: sections A to D and a glossary pointer; its Attachments A to V (listed by letter in
+    the text) are not posted at any address a fetched page prints (see left_out). The state performance targets printed in D.1
+    and in B.2 are the 2024 plan''s; the Department''s notice of 2026-03-09 proposes updated FY2026 targets (see left_out), and
+    whether they were adopted is UNVERIFIED. The file prints no Plan Guide prompt wording, so nothing was left out on that account.'
+- id: wy-perkins-plan-e
+  sha256: "252e6e6d0b7ed71c8ae5fbfb8334397715818d3df80995006c04fb151218b089"
+  url: https://edu.wyoming.gov/wp-content/uploads/2024/07/Perkins-V-State-Plan.pdf
+  format: pdf
+  citation: Wyoming Perkins V State Plan (narrative file posted by the Wyoming Department of Education, edited 2026-01-22), E.
+    Glossary
+  title: E. Glossary
+  identity_text: Perkins V State Plan
+  doc_type: perkins_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Department of Education (the State Board of Education acts as the State Board of Career and Technical Education, W.S. 21-2-307)
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: E. Glossary
+    section_end_before: '[end of file]'
+  why_relevant: 'The plan''s last heading: one sentence that points to a glossary in ''Attachment V'', which no fetched page posts.
+    Held as its own document because the file marks it as its own section; it is the end of the file.'
+  currency_note: 'Read from the 15-page PDF that the Department''s CTE page (edu.wyoming.gov/college-career-ready/cte/) links as
+    ''Wyoming''s Perkins V State Plan'', fetched through the Fetcher on 2026-12-04 (PDF metadata: InDesign, created and modified
+    2026-01-22; the page prints no approval date; the file itself calls itself ''this draft plan'' (A.3) and says ''The proposed plan will be submitted to the SBCTE for final approval after the public comment period has been held'' (A.3), so whether this file is the approved plan is UNVERIFIED; its A.1 says the Department prepared ''to make substantial changes to the
+    Perkins V State Plan in 2024'' and A.3 that the plan ''was reviewed on December 21, 2023''). Wyoming files Perkins alone (the
+    ticket''s lead: the WIOA plans are Unified; the DOL portal was not read, see left_out), so the source of record is the Department''s
+    own file. The file is a narrative only: sections A to D and a glossary pointer; its Attachments A to V (listed by letter in
+    the text) are not posted at any address a fetched page prints (see left_out). The state performance targets printed in D.1
+    and in B.2 are the 2024 plan''s; the Department''s notice of 2026-03-09 proposes updated FY2026 targets (see left_out), and
+    whether they were adopted is UNVERIFIED. The file prints no Plan Guide prompt wording, so nothing was left out on that account.'
+- id: wy-ws-21-2-202-a-xxvi-xxix
+  sha256: "d1e7634edc5521e29dc53b81a5044cece7c0babc50b02b171cd05aa83a50f3fc"
+  url: https://wyoleg.gov/statutes/compress/title21.pdf
+  format: pdf
+  citation: W.S. 21-2-202(a)(xxvi) through (xxix)
+  title: 21-2-202. Duties of the state superintendent, paragraphs (a)(xxvi) to (a)(xxix)
+  identity_text: Establish criteria and guidelines for the identification of career and technical education courses
+  doc_type: statute
+  jurisdiction: wyoming
+  issuing_body: Wyoming Legislature
+  tags:
+  - governance
+  - program-approval
+  - funding
+  - educators
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: (xxvi) Establish criteria and guidelines for the
+    section_end_before: (xxx) Effective school year 2017-2018 and each school
+  why_relevant: 'The State Superintendent''s CTE duties within the long list of W.S. 21-2-202(a): criteria and guidelines for districts
+    to identify CTE courses and compute CTE FTE students and teachers; a waiver process for the instruction and certified-teacher
+    requirements (with the alignment, cost and noncertified-teacher documentation districts must submit); procedures for the CTE
+    demonstration project grants; and rules on reporting district CTE expenditures. The other 36 paragraphs of subsection (a) and subsections (b) to (h)
+    are general school administration and are not part of this cut.'
+  currency_note: Read from the Legislature's compiled Title 21 PDF ('Title - 21.docx' as its metadata says, created 2026-05-08,
+    602 pages), the file the Department's CTE page links as 'Wyoming Education Statutes' (edu.wyoming.gov/college-career-ready/cte/),
+    fetched through the Fetcher on 2026-12-04. The PDF is the whole title; this entry is a printed-line cut of it (slice markers
+    are whole printed lines of `pdftotext -layout`, spacing ignored). The section and paragraph labels printed on the page are
+    the citation; the file prints no effective date for a section.
+- id: wy-ws-21-2-203-c-viii
+  sha256: "d1e7634edc5521e29dc53b81a5044cece7c0babc50b02b171cd05aa83a50f3fc"
+  url: https://wyoleg.gov/statutes/compress/title21.pdf
+  format: pdf
+  citation: W.S. 21-2-203(c)(viii)
+  title: '21-2-203. School district data collection and funding model administration; duties and responsibilities specified; data advisory committee; school district compliance, paragraph (c)(viii)'
+  identity_text: assist districts with computations necessary for reporting student career and technical
+  doc_type: statute
+  jurisdiction: wyoming
+  issuing_body: Wyoming Legislature
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: (viii) Assist the state superintendent in
+    section_end_before: (ix) Pursuant to W.S. 21-2-202(e), make the education
+  why_relevant: The Department of Education's duty to help the State Superintendent implement the CTE funding computation (W.S.
+    21-13-309(m)(v)(D)) and to help districts compute and report student CTE participation and CTE instruction. One paragraph of
+    a section on school finance data; the rest of the section is general and is not part of this cut.
+  currency_note: Read from the Legislature's compiled Title 21 PDF ('Title - 21.docx' as its metadata says, created 2026-05-08,
+    602 pages), the file the Department's CTE page links as 'Wyoming Education Statutes' (edu.wyoming.gov/college-career-ready/cte/),
+    fetched through the Fetcher on 2026-12-04. The PDF is the whole title; this entry is a printed-line cut of it (slice markers
+    are whole printed lines of `pdftotext -layout`, spacing ignored). The section and paragraph labels printed on the page are
+    the citation; the file prints no effective date for a section.
+- id: wy-ws-21-2-307
+  sha256: "d1e7634edc5521e29dc53b81a5044cece7c0babc50b02b171cd05aa83a50f3fc"
+  url: https://wyoleg.gov/statutes/compress/title21.pdf
+  format: pdf
+  citation: W.S. 21-2-307
+  title: 21-2-307. State board of career and technical education; duties.
+  identity_text: State board of career and technical education
+  doc_type: statute
+  jurisdiction: wyoming
+  issuing_body: Wyoming Legislature
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: '21-2-307. State board of career and technical education;
+
+      duties.'
+    section_end_before: ARTICLE 4 - PRIVATE SCHOOL LICENSING
+  why_relevant: Makes the State Board of Education the state board of career and technical education, designates the executive
+    director of the community college commission an ex officio member, and requires the board to review the CTE programs school
+    districts offer so they serve students' needs and align with the state content and performance standards. Whole section.
+  currency_note: Read from the Legislature's compiled Title 21 PDF ('Title - 21.docx' as its metadata says, created 2026-05-08,
+    602 pages), the file the Department's CTE page links as 'Wyoming Education Statutes' (edu.wyoming.gov/college-career-ready/cte/),
+    fetched through the Fetcher on 2026-12-04. The PDF is the whole title; this entry is a printed-line cut of it (slice markers
+    are whole printed lines of `pdftotext -layout`, spacing ignored). The section and paragraph labels printed on the page are
+    the citation; the file prints no effective date for a section.
+- id: wy-ws-21-3-110-a-xxviii
+  sha256: "d1e7634edc5521e29dc53b81a5044cece7c0babc50b02b171cd05aa83a50f3fc"
+  url: https://wyoleg.gov/statutes/compress/title21.pdf
+  format: pdf
+  citation: W.S. 21-3-110(a)(xxviii)
+  title: 21-3-110. Duties of boards of trustees, paragraph (a)(xxviii)
+  identity_text: district expenditures for career and technical education
+  doc_type: statute
+  jurisdiction: wyoming
+  issuing_body: Wyoming Legislature
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: (xxviii) Annually report to the state superintendent
+    section_end_before: (xxix) Beginning in school year 2017-2018, and each
+  why_relevant: A school district board's duty to report annually to the State Superintendent its CTE expenditures broken down
+    by school, in the form the State Superintendent's rule requires. One paragraph of the long list of district board duties; the
+    rest is general and is not part of this cut.
+  currency_note: Read from the Legislature's compiled Title 21 PDF ('Title - 21.docx' as its metadata says, created 2026-05-08,
+    602 pages), the file the Department's CTE page links as 'Wyoming Education Statutes' (edu.wyoming.gov/college-career-ready/cte/),
+    fetched through the Fetcher on 2026-12-04. The PDF is the whole title; this entry is a printed-line cut of it (slice markers
+    are whole printed lines of `pdftotext -layout`, spacing ignored). The section and paragraph labels printed on the page are
+    the citation; the file prints no effective date for a section.
+- id: wy-ws-21-12
+  sha256: "d1e7634edc5521e29dc53b81a5044cece7c0babc50b02b171cd05aa83a50f3fc"
+  url: https://wyoleg.gov/statutes/compress/title21.pdf
+  format: pdf
+  citation: W.S. 21-12-101 through 21-12-105
+  title: Chapter 12 - Career and Technical Education (W.S. 21-12-101 through 21-12-105)
+  identity_text: Career and technical education demonstration project grants
+  doc_type: statute
+  jurisdiction: wyoming
+  issuing_body: Wyoming Legislature
+  tags:
+  - governance
+  - funding
+  - programs-of-study
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  slice:
+    section_start: CHAPTER 12 - CAREER AND TECHNICAL EDUCATION
+    section_end_before: CHAPTER 13 - SCHOOL FINANCE
+  why_relevant: 'The Education Code''s CTE chapter, taken whole (spec, Corpus rules 4): the definition of the state board as the
+    board acting as the state board of career and technical education, the optional district adult education program with its special
+    tax and election (21-12-101 to 21-12-104), and the CTE demonstration project grants (21-12-105: two-year grants for partnerships
+    among a district, a Wyoming postsecondary institution and industry, with application criteria and award limits). Sections 21-12-101
+    to 21-12-104 concern district adult education programs, which are not themselves defined as CTE; they stay because the chapter
+    is titled and defined as CTE law and the grant section depends on them (the owner may split them, see open questions).'
+  currency_note: Read from the Legislature's compiled Title 21 PDF ('Title - 21.docx' as its metadata says, created 2026-05-08,
+    602 pages), the file the Department's CTE page links as 'Wyoming Education Statutes' (edu.wyoming.gov/college-career-ready/cte/),
+    fetched through the Fetcher on 2026-12-04. The PDF is the whole title; this entry is a printed-line cut of it (slice markers
+    are whole printed lines of `pdftotext -layout`, spacing ignored). The section and paragraph labels printed on the page are
+    the citation; the file prints no effective date for a section.
+- id: wy-ws-21-13-309-m-v-d
+  sha256: "d1e7634edc5521e29dc53b81a5044cece7c0babc50b02b171cd05aa83a50f3fc"
+  url: https://wyoleg.gov/statutes/compress/title21.pdf
+  format: pdf
+  citation: W.S. 21-13-309(m)(v)(D)
+  title: '21-13-309. Determination of amount to be included in foundation program for each district, subsection (m)(v)(D): career and technical education computations'
+  identity_text: Career and technical education computations within the education resource block grant model
+  doc_type: statute
+  jurisdiction: wyoming
+  issuing_body: Wyoming Legislature
+  tags:
+  - funding
+  - program-approval
+  - educators
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: (D) Career and technical education computations
+    section_end_before: (E) Amounts computed under the education
+  why_relevant: 'Defines how CTE counts in the school funding model: students in grades 9 to 12 participating in CTE programs on
+    a full-time-equivalency basis, and a CTE program as a sequence of three or more CTE courses in an occupational area or career
+    cluster that leads to employment or advanced skill training, offered under W.S. 21-9-101(b)(i)(J), aligned to the State Board''s
+    content and performance standards and taught by a teacher certified by the Professional Teaching Standards Board for the subject
+    (subject to the waiver in 21-2-202(a)(xxvii)). W.S. 21-12-105, 21-13-337 and 21-13-338 take their definition of a CTE program
+    from this paragraph. One subparagraph of a long funding section; the rest of the section is general school finance and is not
+    part of this cut.'
+  currency_note: Read from the Legislature's compiled Title 21 PDF ('Title - 21.docx' as its metadata says, created 2026-05-08,
+    602 pages), the file the Department's CTE page links as 'Wyoming Education Statutes' (edu.wyoming.gov/college-career-ready/cte/),
+    fetched through the Fetcher on 2026-12-04. The PDF is the whole title; this entry is a printed-line cut of it (slice markers
+    are whole printed lines of `pdftotext -layout`, spacing ignored). The section and paragraph labels printed on the page are
+    the citation; the file prints no effective date for a section.
+- id: wy-ws-21-13-309-1-c-iv
+  sha256: "d1e7634edc5521e29dc53b81a5044cece7c0babc50b02b171cd05aa83a50f3fc"
+  url: https://wyoleg.gov/statutes/compress/title21.pdf
+  format: pdf
+  citation: W.S. 21-13-309.1(c)(iv)
+  title: 21-13-309.1. Education resource block grant model components, paragraph (c)(iv)
+  identity_text: additional career and technical education teachers
+  doc_type: statute
+  jurisdiction: wyoming
+  issuing_body: Wyoming Legislature
+  tags:
+  - funding
+  - educators
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: '(iv) For any school with greater than fifty (50) ADM,
+
+      additional career and technical education teachers. FTE equal to'
+    section_end_before: (v) Minimum teachers. Resourced at the highest
+  why_relevant: 'The model component that resources additional CTE teachers: for a school with more than 50 ADM, FTE equal to 34
+    percent of the school''s CTE students (counted under 21-13-309(m)(v)(D)(I)) divided by 25. One paragraph of the model''s component
+    list; the rest is general and is not part of this cut.'
+  currency_note: Read from the Legislature's compiled Title 21 PDF ('Title - 21.docx' as its metadata says, created 2026-05-08,
+    602 pages), the file the Department's CTE page links as 'Wyoming Education Statutes' (edu.wyoming.gov/college-career-ready/cte/),
+    fetched through the Fetcher on 2026-12-04. The PDF is the whole title; this entry is a printed-line cut of it (slice markers
+    are whole printed lines of `pdftotext -layout`, spacing ignored). The section and paragraph labels printed on the page are
+    the citation; the file prints no effective date for a section.
+- id: wy-ws-21-13-337
+  sha256: "d1e7634edc5521e29dc53b81a5044cece7c0babc50b02b171cd05aa83a50f3fc"
+  url: https://wyoleg.gov/statutes/compress/title21.pdf
+  format: pdf
+  citation: W.S. 21-13-337
+  title: 21-13-337. Career and technical education equipment grants; application; criteria; limitations.
+  identity_text: Career and technical education equipment grants
+  doc_type: statute
+  jurisdiction: wyoming
+  issuing_body: Wyoming Legislature
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: '21-13-337. Career and technical education equipment
+
+      grants; application; criteria; limitations.'
+    section_end_before: '21-13-338. Career and technical education supplies,
+
+      materials, equipment and repair of equipment; criteria;
+
+      limitations.'
+  why_relevant: 'Two-year state grants (up to $75,000 a year) for supplies, materials and equipment for a new or existing district
+    CTE program: application contents and the June 30 deadline, the August 15 notice with a written statement of reasons, the requirement
+    that the district first spend what it receives under 21-13-338, the preference for districts without a grant in five years,
+    and the Department''s duty to promulgate rules. Whole section.'
+  currency_note: Read from the Legislature's compiled Title 21 PDF ('Title - 21.docx' as its metadata says, created 2026-05-08,
+    602 pages), the file the Department's CTE page links as 'Wyoming Education Statutes' (edu.wyoming.gov/college-career-ready/cte/),
+    fetched through the Fetcher on 2026-12-04. The PDF is the whole title; this entry is a printed-line cut of it (slice markers
+    are whole printed lines of `pdftotext -layout`, spacing ignored). The section and paragraph labels printed on the page are
+    the citation; the file prints no effective date for a section.
+- id: wy-ws-21-13-338
+  sha256: "d1e7634edc5521e29dc53b81a5044cece7c0babc50b02b171cd05aa83a50f3fc"
+  url: https://wyoleg.gov/statutes/compress/title21.pdf
+  format: pdf
+  citation: W.S. 21-13-338
+  title: 21-13-338. Career and technical education supplies, materials, equipment and repair of equipment; criteria; limitations.
+  identity_text: Career and technical education supplies, materials, equipment and repair of equipment
+  doc_type: statute
+  jurisdiction: wyoming
+  issuing_body: Wyoming Legislature
+  tags:
+  - funding
+  - educators
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: '21-13-338. Career and technical education supplies,
+
+      materials, equipment and repair of equipment; criteria;
+
+      limitations.'
+    section_end_before: 21-13-339. Retirement; K-12 public school employees.
+  why_relevant: 'Formula funding for CTE supplies, materials, equipment and repair: per-school amounts tied to FTE CTE teachers
+    in grades 9 to 12 who are certified for CTE, the $14,336 per FTE and $28,672 minimum amounts, the October 15 and February 15
+    dates, the expenditure report and the use restriction. Whole section.'
+  currency_note: Read from the Legislature's compiled Title 21 PDF ('Title - 21.docx' as its metadata says, created 2026-05-08,
+    602 pages), the file the Department's CTE page links as 'Wyoming Education Statutes' (edu.wyoming.gov/college-career-ready/cte/),
+    fetched through the Fetcher on 2026-12-04. The PDF is the whole title; this entry is a printed-line cut of it (slice markers
+    are whole printed lines of `pdftotext -layout`, spacing ignored). The section and paragraph labels printed on the page are
+    the citation; the file prints no effective date for a section.
+- id: wy-wde-rule-ch-10-2-c-i-i
+  sha256: "4bba2584daf1c5361b551e3b9386d0c0227fa6cc9740174345f7f39e3d137be9"
+  url: https://files.smartsites.parentsquare.com/6408/chapter_10_content_and_performance_standards_730225.pdf
+  format: pdf
+  citation: 'Wyoming Department of Education rules, Chapter 10: Wyoming Content and Performance Standards (Reference Number 206.0002.10.07162025), Section 2(c)(i)(I)'
+  title: 'Chapter 10, Section 2(c)(i)(I): Career and technical education (Career & Vocational Education)'
+  identity_text: Career and technical education (Career & Vocational Education)
+  doc_type: rule
+  jurisdiction: wyoming
+  issuing_body: Wyoming State Board of Education (rules filed as Education, Dept. of)
+  tags:
+  - programs-of-study
+  - governance
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: '(I) Career and technical education (Career & Vocational Education)'
+    section_end_before: '(J) World cultures and languages'
+  why_relevant: 'The rule lists career and technical education (named ''Career & Vocational Education'') as one of the content areas aligned to the W.S. 21-9-101 Common Core of Knowledge, with the print''s note that the name was changed by 2021 legislation and will be reflected in the next standards review cycle. One paragraph of a definition in a rule that covers every content area; the rest of the chapter is not part of this cut.'
+  currency_note: The five-page PDF is the copy of the rules-system print ('Generated 07/29/2025', Effective Date 07/16/2025 to
+    Current, Rule Type Current Rules & Regulations, Reference Number 206.0002.10.07162025) that the State Board's Standards page
+    (wyboardofeducation.org/220183_2) links as 'Wyoming Content and Performance Standards - Chapter 10 Rules'; fetched through
+    the Fetcher on 2026-12-04. This entry is a printed-line cut of it (slice markers are whole printed lines of `pdftotext -layout`,
+    spacing ignored); the print's first page, with the effective date and Reference Number, is not part of the cut, so effective_date
+    is empty here (tests/wyoming/test_wyoming_seed_snapshots.py checks the citation against the whole print). The rest of the
+    chapter covers every content area and is general K-12 standards law (spec, Out). The rules system itself (rules.wyo.gov) is
+    a search form that the Fetcher cannot submit, so its own page for the chapter was not read and whether a newer effective version
+    exists is UNVERIFIED.
+- id: wy-wde-rule-ch-10-3-e-vi
+  sha256: "4bba2584daf1c5361b551e3b9386d0c0227fa6cc9740174345f7f39e3d137be9"
+  url: https://files.smartsites.parentsquare.com/6408/chapter_10_content_and_performance_standards_730225.pdf
+  format: pdf
+  citation: 'Wyoming Department of Education rules, Chapter 10: Wyoming Content and Performance Standards (Reference Number 206.0002.10.07162025), Section 3(e)(vi)'
+  title: 'Chapter 10, Section 3(e)(vi): 2014 Wyoming Career/Vocational Education Content and Performance Standards'
+  identity_text: 2014 Wyoming Career/Vocational Education Content and Performance Standards
+  doc_type: rule
+  jurisdiction: wyoming
+  issuing_body: Wyoming State Board of Education (rules filed as Education, Dept. of)
+  tags:
+  - programs-of-study
+  - governance
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: '(vi) 2014 Wyoming Career/Vocational Education Content and Performance'
+    section_end_before: '(vii) 2023 Wyoming Math Content and Performance Standards are'
+  why_relevant: 'The paragraph through which the State Board incorporates the 2014 Wyoming Career/Vocational Education Content and Performance Standards by reference (held as wy-cve-standards-2014): the CTE standards are binding through this paragraph. One of the twelve standards sets that section 3(e) incorporates (the lead-in, ''Uniform student content and performance standards are hereby incorporated by reference pursuant to W.S. 16-3-103(h) and include the following:'', is not part of this cut); the rest of the chapter is not part of it.'
+  currency_note: The five-page PDF is the copy of the rules-system print ('Generated 07/29/2025', Effective Date 07/16/2025 to
+    Current, Rule Type Current Rules & Regulations, Reference Number 206.0002.10.07162025) that the State Board's Standards page
+    (wyboardofeducation.org/220183_2) links as 'Wyoming Content and Performance Standards - Chapter 10 Rules'; fetched through
+    the Fetcher on 2026-12-04. This entry is a printed-line cut of it (slice markers are whole printed lines of `pdftotext -layout`,
+    spacing ignored); the print's first page, with the effective date and Reference Number, is not part of the cut, so effective_date
+    is empty here (tests/wyoming/test_wyoming_seed_snapshots.py checks the citation against the whole print). The rest of the
+    chapter covers every content area and is general K-12 standards law (spec, Out). The rules system itself (rules.wyo.gov) is
+    a search form that the Fetcher cannot submit, so its own page for the chapter was not read and whether a newer effective version
+    exists is UNVERIFIED.
+- id: wy-cve-standards-2014
+  sha256: "3137c716e500f4745f3c0869ea57c8ddc424093a89320e7c81d2190ae1165218"
+  url: https://edu.wyoming.gov/wp-content/uploads/2024/08/2014-CVE-WyCPS-FINAL_11.28.18sd_FINAL.pdf
+  format: pdf
+  citation: Wyoming State Board of Education, 2014 Wyoming Career & Vocational Education Content and Performance Standards (effective
+    December 18, 2014), incorporated by Chapter 10 of the Department of Education rules, section 3(e)(vi)
+  title: 2014 Wyoming Career & Vocational Education Content and Performance Standards
+  identity_text: 2014 WYOMING CAREER & VOCATIONAL EDUCATION CONTENT AND PERFORMANCE STANDARDS
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming State Board of Education
+  tags:
+  - programs-of-study
+  - career-advising
+  - accountability
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: The State Board's K-12 content and performance standards for career and vocational education (grade spans K-5,
+    6-8 and 9-12 with benchmarks at grades 5, 8 and 11, performance level descriptors and a glossary). These are 'the Wyoming CTE
+    Standards' that the Perkins plan (B.2.a) says every district's CTE courses must meet, the standards W.S. 21-2-307 and 21-13-309(m)(v)(D)(II)
+    refer to, and are binding through Chapter 10 of the rules, section 3(e)(vi) (wy-wde-rule-ch-10-3-e-vi).
+  currency_note: 26-page PDF ('2014-CVE-WyCPS-FINAL_11.28.18sd_FINAL.pdf', PDF metadata created 2018-11-28) linked by the Department's
+    Content Areas page (edu.wyoming.gov/transparency/content-performance-standards/content-areas/) under 'Career & Technical Education
+    (CTE)' as '2014 Career & Vocational Education Standards'; fetched through the Fetcher on 2026-12-04. Chapter 10 (rule, effective
+    2025-07-16) still lists it as the CTE standards and says the name will change in the next review cycle (a 2021 law renamed
+    the area); no newer CTE standards are linked from the page. The Department's notice of March 10, 2025 (edu.wyoming.gov/wde-seeks-community-input-and-participants-for-career-technical-education-standards-review/,
+    fetched 2026-12-04, listed on the State Board's Standards page) says these standards 'are up for review in the Standards
+    Review Process' and seeks members for a CTE Standards Review Committee (input due April 12); whether the review has produced
+    a new edition is UNVERIFIED. The title page names the Board's members of 2014 as published.
+- id: wy-ctso-funding-guidance
+  sha256: "fa1e8e13ff5ca2d11f4c01134578b43bd822bd6b9caf73de1942c63c77be0123"
+  url: https://edu.wyoming.gov/wp-content/uploads/2026/05/CTSO-Criteria_Guidance_Timelines-2026.pdf
+  format: pdf
+  citation: 'Wyoming Department of Education, Formal Guidance: Wyoming CTSO & CTE Organization Funding Provisions (effective May
+    2026)'
+  title: 'Formal Guidance: Wyoming CTSO & CTE Organization Funding Provisions'
+  identity_text: Wyoming CTSO & CTE Organization Funding Provisions
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Department of Education
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The Department''s criteria for state funding of career and technical student organizations (CTSOs) and CTE organizations:
+    twelve deliverables (a CTSO must meet all twelve, a CTE organization eight), base funding of $60,000 per CTSO and a shared
+    $50,000 (maximum $25,000 each) for CTE organizations, membership incentive funding, annual review and probation, and the January
+    15 deadline to change category. The Perkins plan''s high-quality-program rule (B.2.d, C.2.a.iii) requires each program of study
+    to connect to a CTSO.'
+  currency_note: Two-page PDF ('CTSO-Criteria_Guidance_Timelines-2026.pdf', 'Effective May 2026') linked on the Department's CTE
+    page (edu.wyoming.gov/college-career-ready/cte/) as 'CTSO & CTE Organization Funding Provisions Guidance'; fetched through
+    the Fetcher on 2026-12-04. It is guidance, not an instrument filed as a rule; the page does not say what makes it binding (see
+    open questions). The text contains zero-width spaces after the criteria numbers, as the PDF has them. The effective date is
+    printed as a month and year only, so effective_date is left empty.
+- id: wy-ptsb-rule-ch-6
+  url: https://acrobat.adobe.com/id/urn:aaid:sc:US:4e3df680-a1e2-403f-9375-8de9a19b0bcb
+  format: pdf
+  citation: Wyoming Professional Teaching Standards Board, Rules and Regulations, Chapter 6 Permits (filed 10/15/2025)
+  title: 'Chapter 6: Permits'
+  doc_type: rule
+  jurisdiction: wyoming
+  issuing_body: Wyoming Professional Teaching Standards Board
+  tags:
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The address the Board''s Rules and Regulations page prints for Chapter 6 is an Adobe Acrobat sharing page. Fetched
+    through the Fetcher on 2026-12-04 it answered 200 with a 662,660-byte HTML viewer application (content type text/html), not the
+    PDF or its text, so no rule text could be read. A stub until a readable address for the chapter is supplied. Whether Chapter
+    6 holds CTE provisions is UNVERIFIED.'
+  why_relevant: The Perkins plan (B.4) says Wyoming uses professional and industry certification (PIC) permits to fill CTE educator
+    vacancies; the Board's rules on permits are the likely home of that authority. The chapter is general educator-licensure
+    law, so only its CTE-specific provisions would be held (spec, Out), which the owner should confirm once a readable copy exists.
+- id: wy-wccc-rule-ch-6
+  url: https://rules.wyo.gov/search.aspx?RefNum=057.0001.6.04102025
+  format: html
+  citation: 'Wyoming Community College Commission rules, Chapter 6: Approval Functions (Reference Number 057.0001.6.04102025)'
+  title: 'Chapter 6: Approval Functions'
+  doc_type: rule
+  jurisdiction: wyoming
+  issuing_body: Wyoming Community College Commission
+  tags:
+  - program-approval
+  - governance
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The address the Commission''s Rules & Statutes page prints for Chapter 6 is a page of the rules system (rules.wyo.gov).
+    Fetched through the Fetcher on 2026-12-04 it answered 200 with the system''s search shell and ''Results (0) No Results Found.'':
+    the shell''s script POSTs to its own AjaxHandler.ashx for the rule text, which the Fetcher (GET only) cannot do, so no rule text
+    could be read. A stub until a readable copy of the chapter is supplied. Whether Chapter 6 holds CTE provisions (program approval
+    for postsecondary vocational-technical programs) is UNVERIFIED.'
+  why_relevant: The Commission's rule on approval functions is the likeliest postsecondary rule on approving community college
+    programs, including career and technical programs (W.S. 21-18-202); its CTE scope has not been read and the owner should
+    confirm it once a readable copy exists.
+- id: watch-wy-wde-cte-page
+  url: https://edu.wyoming.gov/college-career-ready/cte/
+  format: html
+  citation: Wyoming Department of Education, Career & Technical Education page
+  title: Career & Technical Education
+  doc_type: perkins_plan
+  jurisdiction: wyoming
+  issuing_body: Wyoming Department of Education (the State Board of Education acts as the State Board of Career and Technical Education, W.S. 21-2-307)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The plan page of record: links ''Wyoming''s Perkins V State Plan'' (the plan PDF), the CTSO funding guidance and
+    the Wyoming Education Statutes and Agency Rules pages. A new plan, a restated plan or new guidance shows up here first. Its
+    two CTE document links are seeded; every other link is a menu, footer or social-media link (see left_out).'
+- id: watch-wy-wde-content-areas
+  url: https://edu.wyoming.gov/transparency/content-performance-standards/content-areas/
+  format: html
+  citation: Wyoming Department of Education, Content Areas (content and performance standards) page
+  title: Content Areas
+  doc_type: policy
+  jurisdiction: wyoming
+  issuing_body: Wyoming Department of Education (the State Board of Education acts as the State Board of Career and Technical Education, W.S. 21-2-307)
+  tags:
+  - programs-of-study
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The index of the State Board's content and performance standards by area; its 'Career & Technical Education (CTE)'
+    row is the 2014 standards (seeded). A new CTE standards edition would show up here (rows reconciled in left_out).
+- id: watch-wy-sbe-standards-page
+  url: https://wyboardofeducation.org/220183_2
+  format: html
+  citation: Wyoming State Board of Education, Standards page
+  title: Standards
+  doc_type: rule
+  jurisdiction: wyoming
+  issuing_body: Wyoming State Board of Education
+  tags:
+  - programs-of-study
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The State Board''s own page for its standards: links the Chapter 10 rule (seeded), the Chapter 3 graduation rule
+    and the Chapter 1 certificate of completion rule (see left_out) and names the standards review process; a new Chapter 10 version
+    or a CTE standards review would show up here.'
+left_out:
+- text: 'Perkins plan, Attachments A to V: the plan''s text cites ''Attachment A'' (listening session comments) through ''Attachment
+    V'' (glossary) by letter and prints no address for any of them (for example K Wyoming CTE Standards, L the Comprehensive Local
+    Needs Assessment, M the biennial application, N Method of Administration monitoring, O performance indicator definitions, P
+    the Work-based Learning Guide, Q Cutting Edge Grants, T the dollar allocations). The Department''s CTE page links only the
+    plan PDF and the CTSO guidance. Not seeded; the owner may supply addresses. Attachment K is the 2014 Career & Vocational Education
+    standards, which are seeded as wy-cve-standards-2014 from the Content Areas page; the plan''s Attachments G (strategic plan),
+    H (ESSA plan) and I (WIOA plan) are other agencies'' or federal instruments.'
+- text: 'Perkins plan, the parts filed in the U.S. Department of Education''s portal (cover page, assurances and certifications,
+    budget): no fetched page prints an address for the portal, and a host''s root counts as guessed, so no stub entry was written
+    (other states'' stubs for it use perkins.ed.gov, which no Wyoming page prints). Recorded as a question for the owner.'
+- text: 'WIOA: the ticket''s lead says Wyoming''s WIOA 2024 and 2026 plans are Unified (Perkins is not a combined partner program).
+    The DOL WIOA State Plan Portal''s Wyoming plan was not read: no fetched page prints its address. If the portal''s plan lists
+    Perkins as a partner, its Perkins sections would be seeded from it (spec, Perkins plans 4); UNVERIFIED either way.'
+- text: 'Notice ''WDE Seeks Public Comment on 2026 WY State Performance Indicators for CTE'' (edu.wyoming.gov/wde-seeks-public-comment-on-2026-wy-state-performance-indicators-for-cte/,
+    March 9, 2026, fetched 2026-12-04): a news release, not an instrument. It says the Department ''has updated the plan''s goals''
+    for the 2024-25 data and links the proposed goals at https://drive.google.com/file/d/10ULraI1h8vrpyGfCo5ZvNF9ygwTZm0l0/view?usp=sharing,
+    a Google Drive file for public review (comment March 12 to April 11, 2026). The Drive file is proposed text on another host
+    and was not requested; the plan (D.1) still prints the 2024 targets. Whether the proposed goals were adopted is UNVERIFIED.'
+- text: 'Department CTE page (edu.wyoming.gov/college-career-ready/cte/), every row reconciled. Seeded: ''Wyoming''s Perkins V
+    State Plan'' (the plan PDF, six documents), ''CTSO & CTE Organization Funding Provisions Guidance'' (wy-ctso-funding-guidance),
+    ''Wyoming Education Statutes'' (the Legislature''s compiled Title 21 PDF, the source of the nine statute documents). Read and
+    left out as not CTE instruments: the ''Wyoming Agency Rules'' footer link (https://rules.wyo.gov/, see the rules item below);
+    the text blocks ''CTE Programs of Study'' and ''Career Technical Student Organizations'' (descriptions with no link); the CTE
+    State Supervisor''s contact details; the left menu (ACT & WorkKeys, Hathaway Scholarship, Dual & Concurrent, Seal of Biliteracy,
+    USSYP, U.S. Presidential Scholars, Douvas Memorial Scholarship (https://edu.wyoming.gov/college-career-ready/douvas-memorial-scholarship/),
+    GEAR UP (https://edu.wyoming.gov/college-career-ready/gear-up/): other corpora or not CTE); the top menu hubs (Transparency, Parents,
+    Safety & Wellness, Educators, Data, About); the footer links (Directory, Disclaimer Statements, the WDE Privacy Policy PDF, Sign
+    Up for Updates, the Wyoming Charter School Authorizing Board page (https://edu.wyoming.gov/wyoming-charter-school-authorizing-board/),
+    the State of Wyoming (http://www.wyo.gov/), the Governor (read, see below), the University of Wyoming (http://www.uwyo.edu/),
+    West Edge (https://westedge.us/): not CTE instruments). The footer''s unlabelled links to https://wyomingptsb.com/
+    and https://wyboardofeducation.org/ were read (items below).'
+- text: 'State Board of Education Career and Technical Education page (https://wyboardofeducation.org/32155_1, fetched 2026-12-04):
+    a description of CTE and of the board''s role, with a link to a CTE data infographic PDF (https://files.smartsites.parentsquare.com/6408/2024_cte_data_infographic_final.pdf,
+    not requested: an infographic, not an instrument) and to the history page (https://wyboardofeducation.org/history, not requested:
+    history). Nothing on it is an instrument; the board''s authority is W.S. 21-2-307 (seeded). It also links https://edu.wyoming.gov/educators/career-tech-ed/
+    as the Department''s CTE page: that address returned 200 but ended at the Department''s home page (the final address was https://edu.wyoming.gov/),
+    so the link is dead and the Department''s CTE page is the one above.'
+- text: 'Content Areas page (https://edu.wyoming.gov/transparency/content-performance-standards/content-areas/), every row. Seeded:
+    ''Career & Technical Education (CTE)'' > ''2014 Career & Vocational Education Standards'' (wy-cve-standards-2014). Left out
+    as not CTE (each is a content area''s own standards, and the State Board''s Chapter 10 rule treats each separately): Computer
+    Science 2020 (https://edu.wyoming.gov/wp-content/uploads/2021/04/2020-CS-WYCPS-with-all-PLDs-effective-04.07.21.pdf) and 2023
+    (https://edu.wyoming.gov/wp-content/uploads/2024/01/Computer-Science-Ch.-10-WYCPS.pdf); English Language Arts 2012 (https://edu.wyoming.gov/wp-content/uploads/2024/08/final-2012-ela-standards.pdf);
+    Fine & Performing Arts 2013 (https://edu.wyoming.gov/wp-content/uploads/2019/03/2013_Fine_and_Performing_Arts_Standards.pdf)
+    and 2023 (https://edu.wyoming.gov/wp-content/uploads/2024/01/FPA-Ch.-10-WYCPS.pdf); Health 2012 (https://edu.wyoming.gov/downloads/standards/final-2012-health-standardsb.pdf)
+    and Health & Safety 2023 (https://edu.wyoming.gov/wp-content/uploads/2024/01/Health-Ch.-10-WYCPS.pdf); Mathematics 2021 (https://edu.wyoming.gov/wp-content/uploads/2022/08/2021-Math-WYCPS-PLDs-2.pdf)
+    and 2023 (https://edu.wyoming.gov/wp-content/uploads/2024/01/Math-Ch.-10-WYCPS.pdf); Physical Education 2014 (https://edu.wyoming.gov/downloads/standards/2015/2014-PE-WyCPS-FINAL.pdf)
+    and 2023 (https://edu.wyoming.gov/wp-content/uploads/2024/01/PE-Ch.-10-WYCPS.pdf); Science 2021 (https://edu.wyoming.gov/wp-content/uploads/2022/08/2021-Science-WYCPS-PLDs-1.pdf)
+    and 2023 (https://edu.wyoming.gov/wp-content/uploads/2024/01/Science-Ch.-10-WYCPS.pdf); Social Studies 2018 (https://edu.wyoming.gov/wp-content/uploads/2024/08/Social-Studies-Standards-20142018-additions_FINAL.pdf);
+    World Language 2013 (https://edu.wyoming.gov/downloads/standards/2013_Foreign_Language_Standardsb.pdf) and 2024 (https://edu.wyoming.gov/wp-content/uploads/2025/02/2024-World-Languages-Cultures-Ch.-10-WYCPS.pdf).
+    The page''s Contact link (https://edu.wyoming.gov/about/contact/) and menus are not instruments.'
+- text: 'State Board Standards page (https://wyboardofeducation.org/220183_2), rows: ''Wyoming Content and Performance Standards
+    - Chapter 10 Rules'' two cuts seeded (wy-wde-rule-ch-10-2-c-i-i and wy-wde-rule-ch-10-3-e-vi; the rest of the chapter covers every content area and is out); ''Graduation Standards and Requirements - Chapter 3 Rules'' (https://files.smartsites.parentsquare.com/6408/chapter_3_graduation_standards_and_requirements.pdf)
+    was fetched and read, effective 11/14/2025: it holds no CTE term (its only ''career'' words are ''career-preparatory'' and
+    ''career interests'' in the graduation plan rules), so it is general graduation law and out; ''Certificate of Completion Requirements
+    - Chapter 1 Rules'' (https://files.smartsites.parentsquare.com/6408/chapter_1_certificate_of_completion_requirements.pdf) was
+    not requested (a certificate for students who do not meet graduation requirements, not CTE by its title); the Standards Review
+    Timeline (https://edu.wyoming.gov/wp-content/uploads/2024/10/Standards-Review-Timeline-for-SBE.pdf) and Review Process Snapshot
+    (https://edu.wyoming.gov/wp-content/uploads/2024/10/WDE-Standards-Review-Process-Snapshot.pdf) were not requested (schedules
+    for all content areas); the page''s K-12 Content and Performance Standards link (https://edu.wyoming.gov/transparency/content-performance-standards/)
+    is the Department''s index of which the Content Areas page is the row list. The page''s remaining rows: the Annual Standards
+    reports to the Joint Education Interim Committee (2025: https://files.smartsites.parentsquare.com/6408/jeic_12_1_25_report_on_standards.pdf;
+    2024: .../2024_standards_report_to_jeic.pdf; 2023: .../2023_standards_report_to_jeic.pdf; 2022: .../2022_standards_report_to_jeic.pdf,
+    on the same host), not requested: reports, out (spec, Out: reports); the public-comment notices ''WDE Seeks Public Input on
+    the Proposed English Language Arts Standards'' (July 1, 2025, https://edu.wyoming.gov/wde-seeks-public-input-on-the-proposed-english-language-arts-standards/)
+    and ''WDE Seeks Public Comment on Chapter 10 Rules and Standards for World Languages & Cultures and Extended Standards for
+    Math and Science'' (March 21, 2025, https://edu.wyoming.gov/wde-seeks-public-comment-on-chapter-10-rules-and-standards-for-world-languages-cultures-and-extended-standards-for-math-and-science/),
+    not requested: news notices about other content areas; and ''WDE Seeks Community Input and Participants for Career & Technical
+    Education Standards Review'' (March 10, 2025, https://edu.wyoming.gov/wde-seeks-community-input-and-participants-for-career-technical-education-standards-review/),
+    fetched 2026-12-04: a news notice, not an instrument. It says the 2014 CTE standards ''are up for review'' and seeks a CTE Standards
+    Review Committee (input due April 12); it is why the 2014 standards'' currency note says a newer edition is UNVERIFIED.'
+- text: 'Wyoming Administrative Rules (https://rules.wyo.gov/, printed by the Department''s CTE page): the home page, the agency
+    list (https://rules.wyo.gov/Agencies.aspx, which lists ''Education, Dept. of (206)'', ''Community College Commission, Wyoming
+    (057)'' and ''Teaching Standards Board, Professional (019)'' as names with no links) and the Administrative Code page (https://rules.wyo.gov/Search.aspx?mode=7,
+    ''Results (0) No Results Found'') were fetched. The code is a search form that is submitted, not a page the Fetcher (GET only)
+    can read, and none of the three pages prints an address for a chapter. Rules that W.S. 21-2-202(a)(xxvi) to (xxix), 21-12-105(g),
+    21-13-337(e) and 21-13-338(f) tell the Department to promulgate for CTE (grant application forms, CTE FTE guidelines, expenditure
+    reporting) were therefore not found; none is named by a fetched page (the CTE standards rule, Chapter 10, is named by the State
+    Board''s page and is seeded). The owner may supply the chapter addresses (UNVERIFIED that such rules exist).'
+- text: 'Professional Teaching Standards Board (https://wyomingptsb.com/, printed by the Department''s CTE page; the plan cites
+    its licensure rules and professional and industry certification permits for CTE teachers), Rules and Regulations page (https://wyomingptsb.com/home/rules-and-regulations/)
+    rows, none seeded except Ch. 6 as a stub: Ch. 1 General Regulations (filed 10/15/2025, https://acrobat.adobe.com/id/urn:aaid:sc:US:d998cd6a-c5f4-498f-8101-981993afebba);
+    Ch. 2 General Provisions for Educator Licenses, Endorsements, Permits & Authorizations (10/15/2025, https://acrobat.adobe.com/id/urn:aaid:sc:US:b386e5e2-75c0-48d6-ab01-a97bb76602d4);
+    Ch. 3 Terms and Conditions for Educator License Endorsements (01/26/2026, https://acrobat.adobe.com/id/urn:aaid:sc:US:d2de7f2f-61ca-4319-9aa7-6b12425b9cc4);
+    Ch. 4 Program Approval Standards for Endorsement Areas (01/26/2026, https://acrobat.adobe.com/id/urn:aaid:sc:US:1e386f25-fb0a-4222-9f72-934847ff3ea5);
+    Ch. 5 Exception Authorizations (01/26/2026, https://acrobat.adobe.com/id/urn:aaid:sc:US:ee6795bc-9d40-44f2-a9c5-56febd00c9ed);
+    Ch. 6 Permits (a stub, wy-ptsb-rule-ch-6); Ch. 7 Coaching
+    (05/04/2022, https://acrobat.adobe.com/id/urn:aaid:sc:US:67b0fa66-4905-4475-b0c3-75ae03476f86); Ch. 8 Renewal Requirements
+    (05/12/2010, https://acrobat.adobe.com/id/urn:aaid:sc:US:c4d2ec69-c752-4567-b7f9-44529547758e); Ch. 9 Due Process Procedures
+    (03/21/2011, https://acrobat.adobe.com/id/urn:aaid:sc:US:f1765371-e1f1-41cb-9813-821f87d01d77); the PTSB Practice Act (https://acrobat.adobe.com/id/urn:aaid:sc:US:81439fe7-25b3-41a6-bae1-0d000cf2b1dc),
+    Code of Conduct (https://acrobat.adobe.com/id/urn:aaid:sc:US:25293dc6-b090-4414-b03b-7b40ebe94f31) and Background and Disclosure
+    Application Review Guidelines (https://acrobat.adobe.com/id/urn:aaid:sc:US:37ef7ed6-391a-4ae6-a913-8c2fb382c619); and the notice
+    of proposed changes to Chapters 4 and 6 (https://acrobat.adobe.com/id/urn:aaid:sc:US:7609f784-dade-4659-99cf-abe7c28d59fb).
+    These are general educator-licensure rules, out except their CTE-specific provisions (spec, Out), which this build could not
+    read: each address is an Adobe Acrobat sharing page, and the one requested (Ch. 6, held as a stub) returned a 662,660-byte
+    HTML viewer application, not the PDF''s text; the other chapters were not requested, since the same viewer would answer. Which chapters hold CTE provisions (CTE endorsements, professional and industry certification permits)
+    is UNVERIFIED; they are the likely home of the CTE licensure rules the plan cites and the owner may supply direct PDF addresses.
+    The PTSB Endorsement Standards page (https://wyomingptsb.com/home/rules-and-regulations/ptsb-endorsement-standards/) was read:
+    it incorporates teacher-preparation association standards (ACTFL, ALA/AASL, CSTA, CACREP, CEC, IDA, ILA, ISTE, InTASC, NAEYC,
+    NASAD, NASP, NASM, NCPEID, NCSS, NCTE, NCTM, NELP, NSTA, SHAPE America, TESOL) and none is CTE.'
+- text: 'Statute provisions of Title 21 that use a CTE term but are one clause of a general section, not seeded (spec, Out: general
+    education law except CTE-specific provisions): W.S. 21-2-202(a)(xxx) (the career readiness examination; an assessment, not
+    CTE program law); 21-2-204 (the accountability act''s ''career readiness'' measure, lines about student credentials); 21-3-110(a)
+    salary-report category ''career and technical education'' and the apprenticeship/learner information clause; 21-9-101(b)(i)(J)
+    (lists ''Career and technical education'' as a required area of knowledge; the CTE standards are seeded through Chapter 10);
+    21-16-1307 (the Hathaway success curriculum''s CTE course options: student aid, corpus 5); 21-16-702 and 21-16-1203 (a definition
+    and an endowment clause that print ''vocational''); 21-18-102 and 21-18-202 (community college definitions and powers that
+    print ''vocational-technical'' and ''career-technical education and training programs'': the community college commission''s
+    college-system statutes, one clause each; the owner may add them as postsecondary slices); 21-20-102 (the purpose of boards
+    of cooperative educational services lists ''career and technical education'' among services); 21-24-105 and 21-24-201 (the
+    interstate compact''s course placement and residency preference clauses); 21-2-401 (licensing of private trade, vocational
+    and technical schools: private-school licensing, not state CTE programs).'
+- text: 'Wyoming Community College Commission (https://communitycolleges.wy.edu/, printed by the Department''s CTE page; the postsecondary
+    Perkins recipients are the seven community colleges), Commission Rules & Statutes page (https://communitycolleges.wy.edu/commission-rules-statutes,
+    fetched 2026-12-04), every row: the eight Commission rule chapters are Chapter 1: Definitions (https://rules.wyo.gov/search.aspx?RefNum=057.0001.1.04102025),
+    2: Commission Operations (https://rules.wyo.gov/search.aspx?RefNum=057.0001.2.11212017), 3: General Functions (https://rules.wyo.gov/search.aspx?RefNum=057.0001.3.04182023),
+    4: Coordination Functions (https://rules.wyo.gov/search.aspx?RefNum=057.0001.4.11212017), 5: Administrative Functions (https://rules.wyo.gov/search.aspx?RefNum=057.0001.5.12062023),
+    6: Approval Functions (a stub, wy-wccc-rule-ch-6), 7: Review and Report Functions (https://rules.wyo.gov/search.aspx?RefNum=057.0001.7.11212017)
+    and 8: Implementing Functions (https://rules.wyo.gov/search.aspx?RefNum=057.0001.8.11212017). Chapter 6 was fetched (held as a stub): the rules
+    system answers 200 with its search shell (the page''s script POSTs to its own AjaxHandler.ashx for the rule text, which the
+    Fetcher, GET only, cannot do) and ''Results (0) No Results Found.'', so no rule text could be read and none was seeded; whether
+    any chapter holds CTE provisions (program approval, coordination of ''vocational-technical programs'' under W.S. 21-18-202)
+    is UNVERIFIED and is the most likely postsecondary CTE rule the owner would want to add by supplying a readable address. Other
+    rows: UW Regulation 8-1 (https://communitycolleges.wy.edu/sites/default/files/2023-10/UWRegulation8-1-effectiveJune2015-2.pdf,
+    a University of Wyoming regulation, not requested); Commission Policy Memos on creating a college district, the district formation
+    application and district annexation (https://communitycolleges.wy.edu/sites/default/files/2023-10/Creation-of-New-College-District-Process-July31-2020-3.pdf,
+    .../WCCC-Application-Community-College-District-Formation.pdf, .../District-Annexation-Overview-July31-2020-3.pdf) and two
+    2020 CARES grant guidances (.../CARES-Wyoming-Adult-Grant-Guidance-August-2020-REV-3.pdf, .../CARES-Wyoming-College-Grant-Guidance-August-2020-REV-4.pdf),
+    none CTE and not requested; the priorities PDFs (Google Drive and /sites/default/files/2023-10/WCCC-Priority-History.docx-1.pdf),
+    not instruments; the Commission Statutes link (http://legisweb.state.wy.us/LSOWEB/wyStatutes.aspx), a Legislature page that
+    is the statutes'' own index and not requested, since the compiled Title 21 PDF printed by the Department''s page is the statute
+    source; the commission''s report pages (Performance Indicator Reports, Workforce Development Activities and others under https://communitycolleges.wy.edu/commission-reports)
+    are reports, out (spec, Out: self-reported reports).'
+- text: 'Executive orders in force on CTE, state and system board CTE policy beyond the standards, program-approval and other CTE
+    procedures, designation lists made binding: none found at an address a fetched page prints. The Governor''s site (https://governor.wyo.gov/,
+    printed by the Department''s pages) returned a 907-byte JavaScript shell and its script (https://governor.wyo.gov/assets/index-hyKnPKFJ.js)
+    prints no executive-order address, only a GraphQL client; the State Board''s site was read from its home page (https://wyboardofeducation.org/),
+    CTE page and Standards page and prints no CTE policy address. The Perkins plan''s Attachments (see above) are where state CTE
+    procedures (the CLNA, the biennial application, Method of Administration monitoring) are likely held, and the Department''s
+    grant management system is not a public page. The Community College Commission (https://communitycolleges.wy.edu/, printed
+    by the Department''s CTE page) was read from its root and its Rules & Statutes page (see the Commission item above): the
+    page prints no address for a CTE rule or policy that could be read (the rule chapters sit in the rules system, whose text
+    the Fetcher cannot read), so no postsecondary CTE rule or policy was found, UNVERIFIED.'
