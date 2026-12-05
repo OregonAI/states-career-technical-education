@@ -2443,10 +2443,12 @@ sources:
     the Fetcher on 2026-11-19; the file opens "Technology & Engineering Education / Science Equivalency EXAMPLE Crosswalk".'
   why_relevant: The example crosswalk template a district committee completes to compare a CTE course to the science standards (wi-dpi-cte-equivalency).
 - id: wi-dpi-equivalency-course-list
+  sha256: "c8dd78b4f4cd102b9747681299f07150bf33a86a346cf8321bfcdc9e8dbf2608"
   url: https://dpi.wi.gov/media/55485/download?inline
   format: xlsx
   citation: DPI Approved CTE Equivalency Course Spreadsheet
   title: Approved CTE Equivalency Course Spreadsheet-updated annually in June.
+  identity_text: School District | High School | Equivalency Course Title
   doc_type: procedure
   jurisdiction: wisconsin
   issuing_body: Department of Public Instruction
@@ -2455,12 +2457,10 @@ sources:
   - program-approval
   - level-secondary
   recheck: quarterly
-  stub: true
-  stub_reason: 'A spreadsheet (xlsx). No xlsx reader exists: the toolkit (v1.38.0) sniffs these bytes as xlsx, and the ingester refuses them with
-    "xlsx is not a format this corpus can read" (checked 2026-11-19 against the file served at the url). It is a list of designated courses, not
-    a blank form. Kept as a stub rather than converted by hand.'
   why_relevant: 'The list of CTE courses DPI has approved as equivalent to science credit, updated every June: the designation list the equivalency
     process produces, which districts rely on when awarding credit.'
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 38,558 bytes, an Excel 2007+ workbook;
+    visible sheets: Equivalency Master List).'
 - id: wi-wtcs-perkins-clna-template
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/09/CLNA_Template_2026_withCitations.docx
   format: docx
