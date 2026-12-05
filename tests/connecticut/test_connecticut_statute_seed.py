@@ -66,7 +66,7 @@ def test_the_evidence_kept_only_outside_the_repo_is_named_by_its_hash():
     assert "f5ce9d0c8d1a8e3fc4be839304bbad2646fbce4d2807ff3cf42e0a546bfbb5ea" in TEXT      # titles page
 
 
-def test_the_supplement_page_is_now_a_snapshot_of_the_three_sections_it_amends_and_the_hash_still_names_it():
+def test_the_supplement_page_is_now_a_snapshot_of_the_five_sections_cut_from_it_and_the_hash_still_names_it():
     for n in FROM_SUPPLEMENT:
         raw = (ROOT / "_meta" / "snapshots" / f"ct-statute-{n}.html").read_bytes()
         assert hashlib.sha256(raw).hexdigest() == "149e95830ccf848ff20a2c4da824b74237c5229ddb3fac7be82eaec27041a7d0", n
@@ -74,7 +74,7 @@ def test_the_supplement_page_is_now_a_snapshot_of_the_three_sections_it_amends_a
 
 def test_no_section_cut_from_the_chapter_page_is_one_the_supplement_prints():
     """The Supplement prints only the sections the 2025 sessions amended, repealed or added: a section it prints is not
-    current in the chapter page, so it must be cut from the Supplement (the three above) or left out."""
+    current in the chapter page, so it must be cut from the Supplement (the five of FROM_SUPPLEMENT: three it amends, two it adds) or left out."""
     raw = (ROOT / "_meta" / "snapshots" / "ct-statute-10-21j.html").read_bytes().decode("utf-8", "replace")
     printed = set(re.findall(r'class="catchln" id="sec_(10-[0-9a-z]+)"', raw))
     assert printed >= set(FROM_SUPPLEMENT) and len(printed) == 43
@@ -128,3 +128,6 @@ def test_the_apprenticeship_scope_open_question_is_closed_by_the_rule_and_cites_
     assert "OPEN QUESTION FOR THE OWNER: the apprenticeship scope" not in LEFT_OUT
     assert "apprenticeship scope rule" in LEFT_OUT and "_meta/domain.yml" in LEFT_OUT
     assert {"10-21j", "10-21n"} <= {_number(s) for s in STATUTES}
+    flat = " ".join(LEFT_OUT.split())
+    assert "left out on the term test" in flat and "the rule alone may hold 10-21p; owner to confirm" in flat
+    assert "Left out under it" not in flat

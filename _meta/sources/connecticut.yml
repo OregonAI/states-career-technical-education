@@ -1622,10 +1622,10 @@ left_out:
     would be section slices of a labor-law chapter if the owner wants them). The first build did not list the sections that set up the Technical Education and
     Career System; they are in chapter 164 (10-95 to 10-99i) and are now held or accounted for below. The apprenticeship scope rule (owner ruling 2026-12-05, written once in _meta/domain.yml) settles the two ways the test had been applied: a section is held
     when it governs apprenticeship as part of a secondary or postsecondary CTE program, and general labour-side apprenticeship law is left out. Held under it: 10-21j (the Connecticut Apprenticeship
-    and Education Committee, which prints ''career technical education programs'') and 10-21n (a school board''s aviation or aerospace apprenticeship training program for its students). Left out
-    under it: 10-21k (Pipeline for Connecticut''s Future program: pathways programs that may include apprenticeship opportunities) and 10-21p (a grant to boards of education that put a Labor Department
-    registered preapprenticeship program in the grades 9 to 12 curriculum). Both were read on 2026-12-05 from the held chapter page and print no term of cte_terms, so they also fail the inclusion test;
-    the owner may add them if the rule is meant to override the term test for school-run preapprenticeship. 31-22m is in a labour chapter that is not held.'
+    and Education Committee, which prints ''career technical education programs'') and 10-21n (a school board''s aviation or aerospace apprenticeship training program for its students). Also 10-21k and 10-21p are left out on the term test (cte_terms), not by
+    the rule: 10-21k (Pipeline for Connecticut''s Future program: pathways programs that may include apprenticeship opportunities) and 10-21p (a grant to boards of education that put a Labor Department
+    registered preapprenticeship program in the grades 9 to 12 curriculum). Both were read on 2026-12-05 from the held chapter page and print no term of cte_terms; the rule alone may hold 10-21p; owner to confirm
+    (the owner may add them if the rule is meant to override the term test for school-run preapprenticeship). 31-22m is in a labour chapter that is not held.'
 - text: Regulations. The Regulations of Connecticut State Agencies are published at eregulations.ct.gov, which answered HTTP 403
     to the Fetcher on 2026-12-03 (one request, not retried). No rule text was read. CSDE's compilation prints a statute (10-65b)
     that refers to 'regulations adopted pursuant to section 10-66' for agricultural science and technology education centers;
