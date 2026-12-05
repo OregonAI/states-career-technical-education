@@ -191,14 +191,20 @@ def ingest(src: dict, fetcher: Fetcher, refetch: bool, config=CONFIG) -> Path:
     snap_path = config.snapshot_dir / f"{sid}.{declared}"
     custom = states.hook(src["jurisdiction"], "snapshot")      # fetching that is not one GET of the url
     got = custom(src, fetcher, snap_path, refetch) if custom else None
-    raw, fresh = got if got is not None else fetcher.snapshot(src["url"], snap_path, refetch=refetch)
+    if got is None:
+        got = fetcher.snapshot(src["url"], snap_path, refetch=refetch)
+    raw, fresh = got
     try:
         fmt, text = derive(src, raw)
     except ValueError:
         if fresh:                                    # leave no snapshot for a source we refuse
             snap_path.unlink(missing_ok=True)
         raise
-    snap = record_snapshot(config, sid, raw, fmt, text)
+    # What was held before this fetch: the Fetcher's hash of the old file, else the manifest's `sha256` (a state hook
+    # returns a plain tuple; a source with no raw file yet has none on disk). `record_snapshot` then judges `fresh`
+    # from that hash, so `retrieved` advances and a stale .txt is replaced when a re-fetch brings changed bytes.
+    previous = getattr(got, "previous_content_hash", None) or src.get("sha256") or None
+    snap = record_snapshot(config, sid, raw, fmt, text, previous_content_hash=previous)
     path = doc_path(src, config)
     return write_document(config, path, frontmatter_for(src, fmt, text, snap, path, config),
                           body_for(src, text, conversion_notes(src, fmt, text), config))
