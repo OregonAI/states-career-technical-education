@@ -55,3 +55,18 @@ def test_a_list_whose_css_class_is_parenthesised_prints_its_markers_in_parenthes
     lines = read().splitlines()
     assert any(l.strip().startswith("(a) Courses that meet") for l in lines)
     assert not any(l.strip().startswith("a. Courses that meet UH baccalaureate") for l in lines)
+
+
+def test_a_line_that_goes_on_after_a_br_inside_a_list_item_is_indented_as_the_item_is():
+    """Item III.A.2 prints `... University Council of Chancellors,<br/> Council of Chief Academic Officers (CCAO) ...`: the
+    second line is still the item, so it is written at the item's indent (the page's own reader wrote it flush left)."""
+    lines = read().splitlines()
+    at = next(i for i, l in enumerate(lines) if l.startswith("    2. Facilitate communication within the UHCC system"))
+    assert lines[at].endswith("University Council of Chancellors,")
+    assert lines[at + 1].startswith("    Council of Chief Academic Officers (CCAO), and UHCC Vice Chancellors")
+
+
+def test_an_ordered_list_in_the_policy_body_with_no_class_the_reader_knows_keeps_the_marker_the_type_attribute_gives():
+    raw = (b"<html><body><main><h2 class='text-gold-600'>1 Policy</h2><ol type='I'><li>First</li></ol>"
+           b"<ul><li>Bullet</li></ul></main></body></html>")
+    assert read(raw).splitlines() == ["1 Policy", "I. First", "- Bullet"]

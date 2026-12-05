@@ -1,13 +1,13 @@
 """Hawai'i: the Perkins V State CTE Plan's blocks cut from Hawai'i P-20's one PDF (with the Plan Guide's prompts of
 Appendix E left out), a section cut from the teacher licensing rule chapter's PDF, and a UHCC policy page read to
-text, with the identity checks and printed dates for them. Whole PDFs are the shared reader's (`ingest_common`).
+text, with the identity checks and printed dates for them. Whole PDFs are the shared reader's (`ingest_common`), the policy
+page's HTML tree the shared reader's (`html_reader`, issue #100).
 Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
 import re
-from html.parser import HTMLParser
 
-from src import perkins_pdf
+from src import html_reader as hr, perkins_pdf
 from src.ingest_common import _squash
 from src.states import UNHANDLED
 
@@ -115,83 +115,46 @@ def to_text(raw, fmt, doc_type, slice_, host):
 
 # ---- UHCC policy pages ----------------------------------------------------------------------
 
-_ROMAN = [(10, "x"), (9, "ix"), (5, "v"), (4, "iv"), (1, "i")]
+def _paren_marker(lst, text: str) -> str:
+    """UHCC's stylesheet prints a list of class `paren-*` (`paren-lower-alpha`) in parentheses, (a), (b): the reader
+    writes its marker `a. ` and this rewrites it as `(a) `. Any other list keeps the reader's marker."""
+    if any(c.startswith("paren-") for c in lst.classes) and text.endswith(". "):
+        return f"({text[:-2]}) "
+    return text
 
 
-def _roman(n: int) -> str:
-    out = ""
-    for value, sym in _ROMAN:
-        while n >= value:
-            out, n = out + sym, n - value
-    return out
-
-
-def _marker(kind: str, css: str, n: int) -> str:
-    """The marker a browser prints for the n-th item of an ordered list (`type` attribute and the page's css class)."""
-    text = {"I": _roman(n).upper(), "i": _roman(n), "A": chr(64 + n), "a": chr(96 + n)}.get(kind, str(n))
-    return f"({text})" if css.startswith("paren-") else f"{text}."
-
-
-class _PolicyPage(HTMLParser):
-    """Collects the text of the page's policy: from the `<h2 class="text-gold-600">` heading to the end of `<main>`.
-    One line per paragraph, <br> or list item; an ordered list's items carry their marker and every list level is
-    indented two spaces. Menus, header and footer are outside it."""
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.lines: list[str] = []
-        self.buf: list[str] = []
-        self.on = False
-        self.done = False
-        self.lists: list[list] = []          # [type, css class, count] per open <ol>; ["*", "", 0] for <ul>
-        self.prefix = ""
-
-    def _flush(self):
-        text = " ".join("".join(self.buf).split())
-        self.buf = []
-        if text and self.on and not self.done:
-            self.lines.append(self.prefix + text)
-        self.prefix = ""
-
-    def handle_starttag(self, tag, attrs):
-        a = dict(attrs)
-        if tag == "h2" and "text-gold-600" in (a.get("class") or "") and not self.on:
-            self.on = True
-        elif tag in ("ol", "ul"):
-            self._flush()
-            self.lists.append([a.get("type", "1"), a.get("class") or "", 0] if tag == "ol" else ["*", "", 0])
-        elif tag == "li" and self.lists:
-            self._flush()
-            top = self.lists[-1]
-            top[2] += 1
-            mark = "\u2022" if top[0] == "*" else _marker(top[0], top[1], top[2])
-            self.prefix = "  " * (len(self.lists) - 1) + mark + " "
-        elif tag in ("p", "div", "br", "h1", "h2", "h3", "h4", "tr", "table"):
-            self._flush()
-
-    def handle_endtag(self, tag):
-        if tag in ("ol", "ul") and self.lists:
-            self._flush()
-            self.lists.pop()
-        elif tag == "main" and self.on:
-            self._flush()
-            self.done = True
-        elif tag in ("p", "div", "h2", "li", "h1", "h3", "h4", "tr", "table"):
-            self._flush()
-
-    def handle_data(self, data):
-        if self.on and not self.done:
-            self.buf.append(data)
+def _from_heading(tree, heading):
+    """The tree from `heading` to the end of the `<main>` it is in (to the end of the page when it is in none): the
+    heading, then what follows it in its parent, then what follows that in the parent's parent, up to `main`."""
+    def path(node):
+        for c in node.children:
+            if isinstance(c, hr.Node):
+                if c is heading:
+                    return [node, c]
+                if (below := path(c)) is not None:
+                    return [node] + below
+        return None
+    chain = path(tree)
+    root = hr.Node("#root", {})
+    for parent, child in reversed(list(zip(chain, chain[1:]))):
+        root.children.extend(parent.children[parent.children.index(child):] if child is heading
+                             else parent.children[parent.children.index(child) + 1:])
+        if parent.tag == "main":
+            break
+    return root
 
 
 def policy_html_to_text(raw: bytes) -> str:
-    page = _PolicyPage()
-    page.feed(raw.decode("utf-8"))
-    page.close()
-    if not page.lines:
+    """The page's policy as the shared reader (`html_reader`) reads it: from the `<h2 class="text-gold-600">` heading to
+    the end of `<main>`, one line per block, a list item opening with the marker the page prints (`I.`, `A.`, `1.`, `a.`,
+    `(a)`) and every list level indented two spaces. Menus, header and footer are outside it."""
+    tree = hr.parse(raw)
+    heading = hr.find(tree, lambda n: n.tag == "h2" and "text-gold-600" in (n.attrs.get("class") or ""))
+    lines = hr.render(_from_heading(tree, heading), marker=_paren_marker) if heading is not None else []
+    if not lines:
         raise ValueError("Hawai\u02bbi policy page has no policy heading (`h2.text-gold-600`): the page layout "
                          "changed or it is not a policy page")
-    return "\n".join(page.lines) + "\n"
+    return "\n".join(lines) + "\n"
 
 
 def check_identity(src, text, what_is):

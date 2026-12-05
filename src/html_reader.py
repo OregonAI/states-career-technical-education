@@ -3,7 +3,8 @@
 list item opens with `- ` in a bullet list and `n. ` in a numbered one; a table row is one line, its cells joined by
 ` | `. Moved here from the copies in alabama.py, arkansas.py, florida.py, georgia.py and minnesota.py (issue #87): a
 state module never imports another state, so the reader lives beside `ingest_common`. What differs between states is
-passed in: `skip` (nodes the state does not read), `trim` (a rewrite of each line) and `glue` (Minnesota's Revisor
+passed in: `skip` (nodes the state does not read), `trim` (a rewrite of each line), `marker` (a rewrite of a
+list item's marker, for a page whose stylesheet prints it differently) and `glue` (Minnesota's Revisor
 markup, whose number labels and headnotes are glued to the paragraph that follows)."""
 from __future__ import annotations
 
@@ -222,10 +223,13 @@ class Writer:
     node and what is in it. A list item's marker is written at the start of its first line (`- ` in a bullet
     list, `n. ` in a numbered one); a table row is one line, its cells joined by ` | `. `trim(line)` rewrites
     each line of the main writer before its marker is added (a table cell is not trimmed). `glue` (a `Glue`)
-    is for pages that set a label and its text in separate elements."""
+    is for pages that set a label and its text in separate elements. `marker(list_node, text)` may return another
+    marker for a list item whose page prints it differently (the reader's own is `text`: `a. `, `1. `, `- `)."""
 
-    def __init__(self, skip=lambda n: False, trim=lambda line: line, glue: Glue | None = None):
+    def __init__(self, skip=lambda n: False, trim=lambda line: line, glue: Glue | None = None,
+                 marker=lambda lst, text: text):
         self.skip, self.trim, self.glue_cfg, self.lines, self.cur = skip, trim, glue, [], []
+        self.rewrite_marker = marker
         self.glue, self.marker, self.depth = False, None, 0
 
     def flush(self):
@@ -278,7 +282,8 @@ class Writer:
                     counter += 1
                     self.flush()
                     style = list_style(li) or list_style(n)
-                    self.marker = None if style == "none" else f"{ordinal(counter, style)}. " if tag == "ol" else "- "
+                    self.marker = (None if style == "none" else self.rewrite_marker(
+                        n, f"{ordinal(counter, style)}. " if tag == "ol" else "- "))
                     self.walk(li)
                     self.flush()
                     self.marker = None
@@ -349,7 +354,7 @@ class Writer:
         cells = []
         for cell in tr.children:
             if isinstance(cell, Node) and cell.tag in ("td", "th") and not self.skip(cell):
-                w = Writer(self.skip, glue=self.glue_cfg)
+                w = Writer(self.skip, glue=self.glue_cfg, marker=self.rewrite_marker)
                 w.walk(cell)
                 w.flush()
                 cells.append(" ".join(w.lines))
@@ -357,8 +362,9 @@ class Writer:
             self.lines.append(" | ".join(cells))
 
 
-def render(node, skip=lambda n: False, trim=lambda line: line, glue: Glue | None = None) -> list[str]:
-    w = Writer(skip, trim, glue)
+def render(node, skip=lambda n: False, trim=lambda line: line, glue: Glue | None = None,
+           marker=lambda lst, text: text) -> list[str]:
+    w = Writer(skip, trim, glue, marker)
     w.walk(node)
     w.flush()
     return w.lines

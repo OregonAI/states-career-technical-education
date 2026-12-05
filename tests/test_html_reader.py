@@ -194,3 +194,14 @@ def test_a_page_that_declares_iso_8859_1_is_read_as_windows_1252_as_browsers_do(
 def test_a_utf8_byte_order_mark_wins_over_a_declared_iso_8859_1():
     raw = b'\xef\xbb\xbf<meta charset="iso-8859-1"><p>it\xe2\x80\x99s</p>'
     assert html_reader.render(html_reader.parse(raw)) == ["it’s"]
+
+
+def test_a_state_may_rewrite_the_marker_of_a_list_item_it_knows_the_page_prints_differently():
+    """`marker(list_node, text)` gets the marker the reader would write (`a. `, `1. `, `- `) and the list it belongs to, and
+    returns the one to write: Hawaii's UHCC pages print a list of class `paren-lower-alpha` as (a), (b)."""
+    raw = b'<ol class="paren-lower-alpha" type="a"><li>one</li><li>two</li></ol><ol><li>three</li></ol><ul><li>four</li></ul>'
+
+    def parenthesised(lst, text):
+        return f"({text[:-2]}) " if "paren-lower-alpha" in lst.classes else text
+    assert html_reader.render(html_reader.parse(raw), marker=parenthesised) == ["(a) one", "(b) two", "1. three", "- four"]
+    assert html_reader.render(html_reader.parse(raw)) == ["a. one", "b. two", "1. three", "- four"]
