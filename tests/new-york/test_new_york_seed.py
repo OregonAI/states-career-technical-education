@@ -1,59 +1,198 @@
-"""Seam: the seed list _meta/sources/new-york.yml. New York's official host (www.nysed.gov) failed the Fetcher's TLS
-verification, so no instrument was read: the list holds one stub and no document. These tests keep it honest."""
+"""Seam: the seed list _meta/sources/new-york.yml. New York's official host (www.nysed.gov) is read through the chain supplement
+(_meta/tls-chain/www.nysed.gov.pem) since 2026-12-05. These tests keep the list honest: what is a document, what is a stub and
+why, what the owner must supply."""
+import hashlib
+import re
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 SEED = yaml.safe_load((ROOT / "_meta" / "sources" / "new-york.yml").read_text(encoding="utf-8"))
 SOURCES = SEED["sources"]
+DOCS = [s for s in SOURCES if not s.get("stub") and not s.get("watch_only")]
+STUBS = [s for s in SOURCES if s.get("stub")]
+WATCHED = [s for s in SOURCES if s.get("watch_only")]
+SNAP = ROOT / "_meta" / "snapshots"
+BY_ID = {s["id"]: s for s in SOURCES}
+ROOTS = {"statute": "statutes", "rule": "rules", "executive_order": "executive-orders", "policy": "policies",
+         "perkins_plan": "perkins-plans", "procedure": "procedures"}
 
 
-def test_nothing_is_held_as_a_document_because_no_byte_was_read():
-    assert SOURCES and all(s.get("stub") or s.get("watch_only") for s in SOURCES)
+def test_the_plan_is_five_entries_cut_from_one_pdf_and_each_carries_the_four_levels():
+    plan = [s for s in SOURCES if s["doc_type"] == "perkins_plan"]
+    assert [s["id"] for s in plan] == [f"ny-perkins-plan-{k}" for k in ("a", "b", "c", "d", "forms")]
+    assert len({s["url"] for s in plan}) == 1 and all(s["format"] == "pdf" for s in plan)
+    for s in plan:
+        assert {"level-secondary", "level-postsecondary", "level-adult", "level-middle-grades"} <= set(s["tags"]), s["id"]
+        assert s["slice"]["section_start"] == s["identity_text"], s["id"]
+    ends = [s["slice"]["section_end_before"] for s in plan]
+    starts = [s["slice"]["section_start"] for s in plan]
+    assert starts[1:] == ends[:-1] and ends[-1] == "(end of file)"           # the blocks run on from one another, no gap
 
 
-def test_every_stub_gives_a_true_reason_naming_the_host_and_the_refusal():
+def test_blocks_b_c_and_d_are_stubs_because_the_plan_sets_guide_prompts_in_its_heading_type_and_a_and_the_forms_are_documents():
+    assert [s["id"] for s in DOCS if s["doc_type"] == "perkins_plan"] == ["ny-perkins-plan-a", "ny-perkins-plan-forms"]
+    assert [s["id"] for s in STUBS if s["doc_type"] == "perkins_plan"] == [f"ny-perkins-plan-{k}" for k in "bcd"]
+    pdf = hashlib.sha256((SNAP / "ny-perkins-plan-a.pdf").read_bytes()).hexdigest()
+    pages = {"b": ("52", "55", "56"), "c": ("60",), "d": ("68",)}
+    for k in "bcd":
+        s = BY_ID[f"ny-perkins-plan-{k}"]
+        why = s["stub_reason"]
+        assert "Plan Guide" in why and "heading type" in why and "wave 7 and 8" in why, k
+        assert all(f"PDF page {n}" in why or f"pages {n}" in why or f"page {n}" in why for n in pages[k]), k
+        assert f"sha256 {pdf}" in why, k
+        assert (SNAP / f"ny-perkins-plan-{k}.pdf").read_bytes() == (SNAP / "ny-perkins-plan-a.pdf").read_bytes(), k
+        assert not (ROOT / "perkins-plans" / "new-york" / f"ny-perkins-plan-{k}.md").exists(), k
+        assert s["issuing_body"].strip() and s["slice"]["section_start"] == s["identity_text"], k
+
+
+# the first printed line of each Guide prompt the plan sets in its heading type (PDF page, 19-point italic), by block
+HEADING_TYPE_LINES = {
+    "b": ["B3a i. will be provided with equal access to activities assisted under this Act;",
+          "B3a ii. will not be discriminated against on the basis of status as a member of a special",
+          "B3a v. will be provided instruction and work-based learning opportunities in integrated"],
+    "c": ["C2a.Secondary: among career and technical education at the secondary level, or career and",
+          "C2b and among any consortia that may be formed among secondary schools and eligible"],
+    "d": ["D3 b an explanation for the State determined levels of performance that meet each of the"],
+}
+
+
+def test_each_stub_reason_names_the_heading_type_lines_it_holds_back_and_they_are_still_in_the_cut_text():
+    from src import states
+    pdf = (SNAP / "ny-perkins-plan-a.pdf").read_bytes()
+    for k, lines in HEADING_TYPE_LINES.items():
+        entry = BY_ID[f"ny-perkins-plan-{k}"]
+        why = " ".join(entry["stub_reason"].split())
+        text = states.to_text(pdf, "pdf", "perkins_plan", jurisdiction="new-york", slice_=entry["slice"], host="www.nysed.gov")
+        held = {line.strip() for line in text.splitlines()}
+        for line in lines:
+            assert line in held, (k, line)           # the module leaves it in, so the block cannot be a document
+            assert line in why, (k, line)            # and the stub reason names it
+
+
+def test_the_d_stub_records_the_set_asides_phrase_as_an_open_question_and_the_footnote_tail():
+    why = " ".join(BY_ID["ny-perkins-plan-d"]["stub_reason"].split())
+    assert "(minimum required set-asides, technical assistance)" in why and "page 73" in why and "open question" in why.casefold()
+    assert "27 statutory requirements for consultation" in why
+
+
+def test_the_plan_documents_say_the_edition_in_force_is_unverified_and_say_which_department_and_which_date():
     for s in SOURCES:
-        if s.get("stub"):
-            assert "www.nysed.gov" in s["stub_reason"] and "TLS chain incomplete" in s["stub_reason"], s["id"]
-            assert s["issuing_body"].strip(), s["id"]
+        if s["id"].startswith("ny-perkins-plan-"):
+            note = " ".join(s["currency_note"].split())
+            assert "UNVERIFIED" in note, s["id"]
+            assert "U.S. Department of Education" in note and "approved a revised plan" in note, s["id"]
+            assert "2024-11-04" in note and "metadata" in note and "2024-12-03" in note, s["id"]
+            assert "No page fetched in this run says the Department approved" not in note, s["id"]
 
 
-def test_no_document_file_exists_for_a_stub():
-    for s in SOURCES:
-        for root in ("statutes", "rules", "executive-orders", "policies", "perkins-plans", "procedures"):
-            assert not (ROOT / root / "new-york" / f"{s['id']}.md").exists(), s["id"]
+def test_every_document_is_read_from_the_departments_host_and_a_stub_is_not_a_document():
+    for s in DOCS:
+        assert urlsplit(s["url"]).hostname == "www.nysed.gov", s["id"]
+    for s in STUBS:
+        assert s["stub_reason"].strip() and s["issuing_body"].strip(), s["id"]
+        assert not (ROOT / ROOTS[s["doc_type"]] / "new-york" / f"{s['id']}.md").exists(), s["id"]
 
 
-def test_the_plan_stub_carries_the_four_levels_and_the_verification_fields_stay_empty():
-    plan = next(s for s in SOURCES if s["doc_type"] == "perkins_plan")
-    assert {"level-secondary", "level-postsecondary", "level-adult", "level-middle-grades"} <= set(plan["tags"])
+def test_the_education_law_stub_names_the_refusal_it_got_and_that_nothing_else_was_tried():
+    stub = next(s for s in STUBS if s["id"] == "ny-edn-4601")
+    assert "Cloudflare managed challenge" in stub["stub_reason"] and "403" in stub["stub_reason"]
+    assert "no retry, no other client" in stub["stub_reason"] and "no unofficial copy" in stub["stub_reason"]
+
+
+def test_the_allocations_stub_keeps_its_snapshot_and_names_the_shared_reader_gap():
+    stub = next(s for s in STUBS if s["id"] == "ny-perkins-allocations-2026-27")
+    assert "pdf_to_text" in stub["stub_reason"] and "U+FFFD" in stub["stub_reason"]
+    assert (ROOT / "_meta" / "snapshots" / "ny-perkins-allocations-2026-27.pdf").is_file()
+
+
+def test_every_form_is_a_stub_by_type_and_names_the_page_that_printed_its_address():
+    forms = [s for s in STUBS if s["id"].startswith(("ny-perkins-application-form", "ny-perkins-final-narrative-template",
+                                                     "ny-perkins-clna-workbook", "ny-perkins-fund-use", "ny-cte-program-approval-workbook"))]
+    assert len(forms) == 7
+    for s in forms:
+        assert "forms and blank templates" in s["stub_reason"] and "Page:" in s["stub_reason"], s["id"]
+
+
+def test_a_cut_regulation_names_the_line_it_opens_on_and_the_two_markers():
+    rules = [s for s in DOCS if s["doc_type"] == "rule"]
+    assert {s["id"] for s in rules} == {"ny-nycrr-100-5-d-6", "ny-nycrr-100-4-c"}
+    for s in rules:
+        assert s["slice"]["section_start"] == s["identity_text"] and s["slice"]["section_end_before"], s["id"]
+
+
+def test_the_verification_fields_stay_empty():
     assert not any(k in s for s in SOURCES for k in ("last_verified", "verified_by"))
 
 
-def test_left_out_names_what_the_owner_must_supply():
+def test_each_rule_names_the_address_its_bytes_print_and_says_which_address_redirected_to_it():
+    # the repo's convention (Ohio, Rhode Island, Wisconsin, Pennsylvania): `url` is the address the bytes were served from, the
+    # address that redirected to it is named in the note
+    want = {"ny-nycrr-100-5-d-6": ("diploma-requirements-section-1005", "diploma-requirements-part-1005"),
+            "ny-nycrr-100-4-c": ("middle-level-grades-5-8-requirements-section-1004", "middle-level-grades-5-8-requirements-part-1004")}
+    for sid, (final, printed) in want.items():
+        s = BY_ID[sid]
+        assert s["url"] == f"https://www.nysed.gov/standards-instruction/{final}", sid
+        assert f"https://www.nysed.gov/standards-instruction/{printed}" in s["currency_note"], sid
+        assert s["url"] in (SNAP / f"{sid}.html").read_text(encoding="utf-8"), sid        # the page prints its own address
+        assert printed in (SNAP / "watch-ny-part-100-index.html").read_text(encoding="utf-8"), sid   # the index printed the other
+
+
+def test_every_memo_names_the_office_its_head_prints_not_the_departments_cte_office_by_default():
+    printed = {
+        "ny-memo-design-drawing-production-2003": ["OFFICE OF ELEMENTARY, MIDDLE, SECONDARY AND CONTINUING EDUCATION",
+                                                   "ASSISTANT COMMISSIONER FOR CURRICULUM AND INSTRUCTIONAL SUPPORT"],
+        "ny-memo-credit-for-approved-programs-2005": ["Office for Elementary, Middle, Secondary and Continuing Education"],
+        "ny-memo-cte-data-collection-2019": ["Information and Reporting Services", "Director of Educational Data and Research",
+                                             "Director of Curriculum and Instruction"],
+        "ny-memo-nurse-aide-clinical-hours-2026": ["OFFICE OF STANDARDS AND INSTRUCTIONAL PROGRAMS"],
+        "ny-memo-who-can-teach-cte-2018": ["Office of Curriculum and Instruction", "Office of Career and Technical Education (CTE)"],
+        "ny-memo-cte-pathway-assessments-2018": ["Office of Curriculum and Instruction", "Office of Career and Technical Education (CTE)"],
+    }
+    squash = lambda t: " ".join(t.split()).casefold()
+    for sid, phrases in printed.items():
+        head = squash("\n".join((SNAP / f"{sid}.txt").read_text(encoding="utf-8").splitlines()[:25]))
+        body = BY_ID[sid]["issuing_body"]
+        assert body.startswith("New York State Education Department, "), sid
+        for phrase in phrases:
+            assert squash(phrase) in head, (sid, phrase)              # the memo prints it
+            assert phrase in body, (sid, phrase)                      # and the entry says it as printed
+    assert "Office of Career and Technical Education" not in BY_ID["ny-memo-design-drawing-production-2003"]["issuing_body"]
+
+
+def test_the_pages_the_review_relied_on_are_watched_with_their_snapshots_tied_to_the_bytes_fetched():
+    ids = {"watch-ny-cte-policy-and-guidance": "cte-policy-and-guidance", "watch-ny-part-100-index": "part-100-regulations-commissioner-education",
+           "watch-ny-technology-education-regulations": "commissioners-regulations-relating-technology-education",
+           "watch-ny-terms-of-use": "terms-of-use", "watch-ny-cte-program-approval-guidelines": "guidelines-cte-program-approval",
+           "watch-ny-perkins-archived": "archived-perkins-materials"}
+    assert {s["id"] for s in WATCHED} == set(ids)
+    for sid, tail in ids.items():
+        s = BY_ID[sid]
+        raw = (SNAP / f"{sid}.html").read_bytes()
+        assert s["url"].endswith("/" + tail) and urlsplit(s["url"]).hostname == "www.nysed.gov", sid
+        assert hashlib.sha256(raw).hexdigest() in s["currency_note"] and f"{len(raw):,}" in s["currency_note"], sid
+        assert not (SNAP / f"{sid}.txt").exists() and "stub" not in s, sid
+        assert s["recheck"] and s["issuing_body"].strip(), sid
+        assert not list(ROOT.glob(f"*/new-york/{sid}.md")), sid
+
+
+def test_pages_that_are_only_an_index_are_watched_and_pages_with_text_of_their_own_stay_documents():
+    for sid in ("ny-cte-program-approval-guidelines", "ny-perkins-archived"):
+        assert sid not in BY_ID, sid                                    # each became a watched page, not a document
+    for sid in ("ny-cte-career-plan", "ny-perkins-page"):
+        assert sid in BY_ID and not BY_ID[sid].get("watch_only"), sid
+
+
+def test_left_out_names_what_the_owner_must_supply_and_what_was_not_fetched():
     text = " ".join(item["text"] for item in SEED["left_out"])
-    assert "_meta/tls-chain/www.nysed.gov.pem" in text and "owner must supply" in text
+    assert "The owner must supply" in text and "Education Law" in text and "Executive orders" in text
+    assert "regents.nysed.gov" in text and "No index page is watched" not in text and "watch-ny-" in text
+    assert "COVID-19" in text and "NOCTI cut score lists" in text and "instructional modules" in text
 
 
-def test_stub_format_matches_the_source_at_its_url_not_the_file_it_may_lead_to():
+def test_data_fields_carry_no_caveat_that_belongs_in_a_currency_note():
     for s in SOURCES:
-        if s["url"].rstrip("/").rsplit("/", 1)[-1].endswith(".pdf"):
-            assert s["format"] == "pdf", s["id"]
-        else:
-            assert s["format"] == "html", s["id"]
-
-
-def test_data_fields_carry_no_caveat_and_no_unfetched_edition_date():
-    # Title, citation and issuing_body flow into graph and MCP output; caveats belong in stub_reason only.
-    for s in SOURCES:
-        for key in ("title", "citation", "issuing_body"):
-            value = s[key].lower()
-            assert "(" not in value and "ticket" not in value and "not confirmed" not in value, (s["id"], key)
-        assert "2025" not in s["title"] and "2025" not in s["citation"], s["id"]
-
-
-def test_issuing_body_names_only_the_host_the_url_is_on():
-    for s in SOURCES:
-        assert s["issuing_body"] == "www.nysed.gov", s["id"]
+        for key in ("title", "citation"):
+            assert "UNVERIFIED" not in s[key] and "ticket" not in s[key].lower(), (s["id"], key)
