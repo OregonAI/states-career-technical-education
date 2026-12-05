@@ -6,22 +6,22 @@ Generated 2026-12-05. Non-authoritative; see DISCLAIMER.md.
 
 | doc_type | count |
 |---|---|
-| statute | 542 |
+| statute | 580 |
 | procedure | 450 |
 | perkins_plan | 283 |
-| rule | 271 |
+| rule | 273 |
 | policy | 107 |
 | executive_order | 6 |
 
-**Total: 1659**
+**Total: 1699**
 
 ## Source manifest
 
-2551 declared source(s) across 51 group(s) in `sources`.
+2590 declared source(s) across 51 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
-1659 of 1659 document(s) overdue for re-verification.
+1699 of 1699 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -66,14 +66,14 @@ Generated 2026-12-05. Non-authoritative; see DISCLAIMER.md.
 | az-ars-15-943-02 | statute | never |
 | az-ars-15-947-01 | statute | never |
 | az-ars-15-962-01 | statute | never |
+| ct-statute-10-18e | statute | never |
 | ct-statute-10-20a | statute | never |
+| ct-statute-10-20b | statute | never |
+| ct-statute-10-20c | statute | never |
+| ct-statute-10-20d | statute | never |
+| ct-statute-10-20e | statute | never |
 | ct-statute-10-21a | statute | never |
 | ct-statute-10-21g | statute | never |
-| ct-statute-10-64 | statute | never |
-| ct-statute-10-65 | statute | never |
-| ct-statute-10-65b | statute | never |
-| de-14-1029 | statute | never |
-| de-14-104-14 | statute | never |
-| de-14-1210-e | statute | never |
-| … | *1609 more* | |
+| ct-statute-10-21j | statute | never |
+| … | *1649 more* | |
 

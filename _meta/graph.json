@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1659,
+ "n_nodes": 1699,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -251,10 +251,40 @@
    "path": "statutes/arizona/az-ars-15-962-01.md"
   },
   {
+   "id": "ct-statute-10-18e",
+   "title": "Uniform standards and curriculum for career technical education programs",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-18e.md"
+  },
+  {
    "id": "ct-statute-10-20a",
    "title": "Connecticut career certificate programs",
    "doc_type": "statute",
    "path": "statutes/connecticut/ct-statute-10-20a.md"
+  },
+  {
+   "id": "ct-statute-10-20b",
+   "title": "Connecticut career certificate. Compliance with state and federal laws and regulations. Student and employer requirements. Compensation",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-20b.md"
+  },
+  {
+   "id": "ct-statute-10-20c",
+   "title": "Issuance of Connecticut career certification. Credit for program",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-20c.md"
+  },
+  {
+   "id": "ct-statute-10-20d",
+   "title": "Grants for support of Connecticut career certificate programs",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-20d.md"
+  },
+  {
+   "id": "ct-statute-10-20e",
+   "title": "Awarding of grants",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-20e.md"
   },
   {
    "id": "ct-statute-10-21a",
@@ -267,6 +297,18 @@
    "title": "“Generation Next” pilot program",
    "doc_type": "statute",
    "path": "statutes/connecticut/ct-statute-10-21g.md"
+  },
+  {
+   "id": "ct-statute-10-21j",
+   "title": "Connecticut Apprenticeship and Education Committee",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-21j.md"
+  },
+  {
+   "id": "ct-statute-10-21n",
+   "title": "Aviation or aerospace apprenticeship training program",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-21n.md"
   },
   {
    "id": "ct-statute-10-64",
@@ -285,6 +327,168 @@
    "title": "Provision of student's nonagricultural academic courses; shared-time arrangements",
    "doc_type": "statute",
    "path": "statutes/connecticut/ct-statute-10-65b.md"
+  },
+  {
+   "id": "ct-statute-10-95",
+   "title": "Technical Education and Career School System",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95.md"
+  },
+  {
+   "id": "ct-statute-10-95a",
+   "title": "Student activity programs at technical education and career schools",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95a.md"
+  },
+  {
+   "id": "ct-statute-10-95e",
+   "title": "Vocational Education Extension Fund. Apprenticeship account",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95e.md"
+  },
+  {
+   "id": "ct-statute-10-95h",
+   "title": "Legislative committees to meet to consider issues re the Technical Education and Career System and the state workforce. Required submissions",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95h.md"
+  },
+  {
+   "id": "ct-statute-10-95i",
+   "title": "Long-range plan of priorities and goals for the Technical Education and Career System. Trade programs. Capital improvement and capital equipment plan",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95i.md"
+  },
+  {
+   "id": "ct-statute-10-95j",
+   "title": "Information on admissions, faculty and efforts to strengthen public awareness of the technical education and career schools and the role of school program advisory committees",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95j.md"
+  },
+  {
+   "id": "ct-statute-10-95k",
+   "title": "Biennial report to the General Assembly",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95k.md"
+  },
+  {
+   "id": "ct-statute-10-95l",
+   "title": "Training programs for certified employees",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95l.md"
+  },
+  {
+   "id": "ct-statute-10-95n",
+   "title": "Military recruiting on campus",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95n.md"
+  },
+  {
+   "id": "ct-statute-10-95o",
+   "title": "Closure or suspension of operations of a technical education and career school; development of comprehensive plan; transportation of students",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95o.md"
+  },
+  {
+   "id": "ct-statute-10-95p",
+   "title": "Division of postsecondary educational programs",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95p.md"
+  },
+  {
+   "id": "ct-statute-10-95q",
+   "title": "Superintendent of the Technical Education and Career System",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95q.md"
+  },
+  {
+   "id": "ct-statute-10-95r",
+   "title": "Executive director of the Technical Education and Career System",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95r.md"
+  },
+  {
+   "id": "ct-statute-10-95s",
+   "title": "Technical Education and Career System board",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95s.md"
+  },
+  {
+   "id": "ct-statute-10-95t",
+   "title": "Plan to address vocational, technical and technological education, training and work experience for children in post-conviction justice system custody",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95t.md"
+  },
+  {
+   "id": "ct-statute-10-95u",
+   "title": "Identification and creation or expansion of programs in critical construction trades",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95u.md"
+  },
+  {
+   "id": "ct-statute-10-96c",
+   "title": "Indemnification of persons making gifts to Technical Education and Career System",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-96c.md"
+  },
+  {
+   "id": "ct-statute-10-97",
+   "title": "Transportation to technical education and career schools",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-97.md"
+  },
+  {
+   "id": "ct-statute-10-97a",
+   "title": "Inspection of school buses in operation in Technical Education and Career System",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-97a.md"
+  },
+  {
+   "id": "ct-statute-10-97b",
+   "title": "Replacement of school buses in service in Technical Education and Career System. Report",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-97b.md"
+  },
+  {
+   "id": "ct-statute-10-98a",
+   "title": "Plan to assess workforce needs of community and utilities; curriculum modifications to address such needs",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-98a.md"
+  },
+  {
+   "id": "ct-statute-10-98b",
+   "title": "Executive director to consult with Connecticut State Community College and certain boards of education re career technical education programs",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-98b.md"
+  },
+  {
+   "id": "ct-statute-10-99",
+   "title": "Industrial account",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-99.md"
+  },
+  {
+   "id": "ct-statute-10-99f",
+   "title": "Budget for Technical Education and Career System",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-99f.md"
+  },
+  {
+   "id": "ct-statute-10-99g",
+   "title": "Preparation and submission of operating budget for the Technical Education and Career System",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-99g.md"
+  },
+  {
+   "id": "ct-statute-10-99h",
+   "title": "List re inventory of technical and vocational equipment, supplies and materials",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-99h.md"
+  },
+  {
+   "id": "ct-statute-10-99i",
+   "title": "Audits of the Technical Education and Career System",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-99i.md"
   },
   {
    "id": "de-14-1029",
@@ -653,10 +857,34 @@
    "path": "statutes/idaho/id-idc-33-526.md"
   },
   {
+   "id": "il-ilcs-105-5-10-19-05",
+   "title": "Daily pupil attendance calculation",
+   "doc_type": "statute",
+   "path": "statutes/illinois/il-ilcs-105-5-10-19-05.md"
+  },
+  {
+   "id": "il-ilcs-105-5-2-3-210",
+   "title": "Career and technical education opportunity list",
+   "doc_type": "statute",
+   "path": "statutes/illinois/il-ilcs-105-5-2-3-210.md"
+  },
+  {
+   "id": "il-ilcs-105-5-27-610",
+   "title": "Required course substitute",
+   "doc_type": "statute",
+   "path": "statutes/illinois/il-ilcs-105-5-27-610.md"
+  },
+  {
    "id": "il-pa-104-0249",
    "title": "Public Act 104-0249",
    "doc_type": "statute",
    "path": "statutes/illinois/il-pa-104-0249.md"
+  },
+  {
+   "id": "il-pa-104-0250",
+   "title": "Public Act 104-0250",
+   "doc_type": "statute",
+   "path": "statutes/illinois/il-pa-104-0250.md"
   },
   {
    "id": "in-ic-11-10-16",
@@ -3399,6 +3627,18 @@
    "title": "55.01.04 – Rules Governing Idaho Quality Program Standards Incentive Grants and Agricultural Education Program Start-Up Grants",
    "doc_type": "rule",
    "path": "rules/idaho/id-idapa-55-01-04.md"
+  },
+  {
+   "id": "il-rule-23-1-737",
+   "title": "Minimum Requirements for the Assignment of Teachers in Grades 9 through 12 Beginning July 1, 2004",
+   "doc_type": "rule",
+   "path": "rules/illinois/il-rule-23-1-737.md"
+  },
+  {
+   "id": "il-rule-23-1-738",
+   "title": "Requirements for Work-Based Learning Beginning July 1, 2024",
+   "doc_type": "rule",
+   "path": "rules/illinois/il-rule-23-1-738.md"
   },
   {
    "id": "ia-iac-281-21-62",
