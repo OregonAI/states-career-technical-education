@@ -205,3 +205,17 @@ def test_a_state_may_rewrite_the_marker_of_a_list_item_it_knows_the_page_prints_
         return f"({text[:-2]}) " if "paren-lower-alpha" in lst.classes else text
     assert html_reader.render(html_reader.parse(raw), marker=parenthesised) == ["(a) one", "(b) two", "1. three", "- four"]
     assert html_reader.render(html_reader.parse(raw)) == ["a. one", "b. two", "1. three", "- four"]
+
+
+def test_a_state_may_have_each_links_target_written_after_its_text():
+    """`link(a)` returns the text to write after a link's own text (or None for none): Kansas's Board of Regents pages
+    keep each link's address, in brackets, where the page prints the link."""
+    raw = (b'<p>See <a href="/rules/88-29a-1">the rule</a> and <a href="#top">the top</a>.</p>'
+           b'<table><tr><td><a href="https://example.test/x">form</a></td><td>plain</td></tr></table>')
+
+    def target(a):
+        href = a.attrs.get("href") or ""
+        return f" [{href}]" if href and not href.startswith("#") else None
+    assert html_reader.render(html_reader.parse(raw), link=target) == [
+        "See the rule [/rules/88-29a-1] and the top.", "form [https://example.test/x] | plain"]
+    assert html_reader.render(html_reader.parse(raw)) == ["See the rule and the top.", "form | plain"]
