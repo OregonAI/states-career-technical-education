@@ -2314,10 +2314,12 @@ sources:
   currency_note: 1-page PDF fetched through the Fetcher on 2026-12-04 from KDE's Accountability and Postsecondary Readiness
     in CTE page.
 - id: ky-valid-industry-certifications-2026-27
+  sha256: "177d0ec365414fd4a57cedd2731ffe9371d02b3939941f42a519899d007add92"
   url: https://education.ky.gov/CTE/cter/Documents/26-27_Valid_Industry_Certification_List.xlsx
   format: xlsx
   citation: 2026-2027 Valid Industry Certifications
   title: 2026-2027 Valid Industry Certifications
+  identity_text: VALID INDUSTRY CERTIFICATIONS 2026-2027
   doc_type: procedure
   jurisdiction: kentucky
   issuing_body: Kentucky Department of Education, Office of Career and Technical Education
@@ -2325,13 +2327,10 @@ sources:
   - credentials
   - level-secondary
   recheck: quarterly
-  stub: true
-  stub_reason: A designation list KRS 158.6455 and 705 KAR 4:231 make binding (the credentials that count), posted by KDE as
-    a spreadsheet (.xlsx) on its CTE Resources page. This corpus has no reader for spreadsheets (the ingester handles html,
-    pdf and docx), so the file was not fetched. The spreadsheet's content is not held; the program of studies directory lists
-    the valid certifications by pathway.
   why_relevant: The list of industry-recognized certifications that count for a pathway in the accountability system for the
     school year.
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 42,375 bytes, an Excel 2007+ workbook;
+    visible sheets: 26-27 v1.2).'
 - id: watch-ky-kde-perkins-page
   url: https://education.ky.gov/CTE/perkins/Pages/default.aspx
   format: html

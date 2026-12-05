@@ -40,7 +40,7 @@ tags:
 
 ## At a glance
 
-The state model programs of study and course standards for the Skilled and Technical Sciences career field. The CTE Administrators' Guide says each secondary local recipient 'must adopt and offer at least one state model program of study to be eligible for Perkins V and State CTE grant funds', so the model programs bind grant recipients through that eligibility rule. The document itself says 'While not required by state law, districts are encouraged to adopt these State Model Programs of Study and their related course-based standards' (a district that takes no Perkins or State CTE grant funds is not bound). NDE also posts an Excel version, which is not held (no .xlsx reader). Held at the newest edition NDE posts.
+The state model programs of study and course standards for the Skilled and Technical Sciences career field. The CTE Administrators' Guide says each secondary local recipient 'must adopt and offer at least one state model program of study to be eligible for Perkins V and State CTE grant funds', so the model programs bind grant recipients through that eligibility rule. The document itself says 'While not required by state law, districts are encouraged to adopt these State Model Programs of Study and their related course-based standards' (a district that takes no Perkins or State CTE grant funds is not bound). NDE also posts an Excel version, which is not held (not fetched; the corpus reads Excel workbooks, but whether its content equals the PDF was not compared). Held at the newest edition NDE posts.
 
 ## Full text
 

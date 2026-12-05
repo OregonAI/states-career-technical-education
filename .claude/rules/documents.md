@@ -25,6 +25,9 @@ One instrument per file at `<type>/<state>/<id>.md`, written by the ingester fro
 - **A stub has no document file.** It lives only in the seed list.
 - **Word files** (`.docx`) are read with pandoc 3.11 by the toolkit reader (`corpus_toolkit.docx_to_text`). A form or blank template stays a stub.
   A legacy `.doc` stays a stub. A scanned PDF (no text layer) is a stub until OCR is wired in (`src/ingest.py` has none yet).
+- **Excel workbooks** (`.xlsx`) are read by `src/xlsx_reader.py` (openpyxl, pinned). Every visible sheet is read, then any hidden sheet that holds text
+  under a line marking it hidden; hidden rows and columns are skipped and counted; dates show as Excel (en-US) shows them. A blank form or
+  template stays a stub, and a macro workbook (`.xlsm`), a password-protected file or a legacy `.xls` is refused.
 - **Perkins plans:** the federal Plan Guide's prompt wording is left out; an appendix that reproduces another
   instrument points to that instrument's document.
 - The file name equals `id`: lowercase letters, digits and hyphens.

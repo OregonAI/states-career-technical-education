@@ -730,10 +730,12 @@ sources:
   stub_reason: A fillable application form, which is out by type (forms and blank templates are stubs; spec, Scope). Not fetched.
   why_relevant: The form an institution files to have a program approved for Workforce Pell, named on the ADHE Workforce Pell page.
 - id: ar-adhe-workforce-pell-demand-list
+  sha256: "a38a7a9f04cd65b82744ccb7f4be2e5860285052d163601b457a93bed277d06e"
   url: https://adhe.edu/File/AR WFP High Wage or In Demand List AY 26-27 Updated 6.3.26.xlsx
   format: xlsx
   citation: Arkansas Workforce Pell High Wage or In Demand List, AY 26-27 (updated 6.3.26)
   title: AR WFP High Wage or In Demand List AY 26-27 Updated 6.3.26
+  identity_text: Arkansas Workforce Pell High-wage and/or In-Demand Occupations List AY 26-27
   doc_type: procedure
   jurisdiction: arkansas
   issuing_body: Arkansas Division of Higher Education and Arkansas Department of Commerce
@@ -743,10 +745,11 @@ sources:
   - level-postsecondary
   - level-adult
   recheck: quarterly
-  stub: true
-  stub_reason: A designation list the Workforce Pell plan makes binding (a program must align to an occupation on it), published
-    only as an Excel workbook; the repo reads no .xlsx source. Not fetched.
   why_relevant: The list of high-wage or in-demand occupations that Workforce Pell programs must align with for academic year 2026-27.
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 436,078 bytes, an Excel 2007+ workbook;
+    visible sheets: Overview; Statewide 3S & 2S+D; Central 3S & 2S+D; East 3S & 2S+D; Little Rock 3S & 2S+D; North Central 3S & 2S+D;
+    Northeast 3S & 2S+D; Northwest 3S & 2S+D; Southeast 3S & 2S+D; Southwest 3S & 2S+D; West Central 3S & 2S+D; West 3S & 2S+D). The Overview
+    sheet prints ''Last Updated 6.3.26''.'
 - id: watch-ar-adhe-perkins-handbook
   url: https://perkins.adhe.edu/handbook/
   format: html

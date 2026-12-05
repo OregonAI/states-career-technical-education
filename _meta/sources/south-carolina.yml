@@ -734,7 +734,7 @@ sources:
   recheck: quarterly
   stub: true
   stub_reason: SCDE's CTE Data Collection and Reporting page links the list only as a Google Sheets edit address (docs.google.com),
-    not an official state host; the shared readers have no spreadsheet reader and the Fetcher sends GET only. The address was not
+    not an official state host; a Google Sheets edit address is a web page, not the workbook, and the Fetcher sends GET only. The address was not
     requested. The 2026-27 Student Reporting Procedures Guide and the Tiered Certification Framework Guide, held as documents,
     describe the list.
   why_relevant: The list of industry certifications with their tiers that counts toward a student's career readiness and CTE accountability.
@@ -879,7 +879,7 @@ sources:
   - level-secondary
   recheck: quarterly
   stub: true
-  stub_reason: 'A blank spreadsheet template a district fills in (the Renewal CTE Innovative Course Application Instructions, held, require the summary), so it is out by type (forms and blank templates are stubs, spec Scope), and the corpus has no spreadsheet reader. Fetched through the Fetcher on 2026-12-05 (200, an .xlsx workbook, 411,850 bytes) from the address printed on SCDE''s Programs page; not written as a document.'
+  stub_reason: 'A blank spreadsheet template a district fills in (the Renewal CTE Innovative Course Application Instructions, held, require the summary), so it is out by type (forms and blank templates are stubs, spec Scope), (the corpus reads Excel workbooks, so the stub is by type only). Fetched through the Fetcher on 2026-12-05 (200, an .xlsx workbook, 411,850 bytes) from the address printed on SCDE''s Programs page; not written as a document.'
   why_relevant: 'The workbook a district completes for the Renewal Cycle Summary at the end of an innovative course''s third year.'
 - id: watch-sc-scde-perkins-v-page
   url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/perkins-v/
@@ -1192,7 +1192,7 @@ left_out:
     contact details and forms; not held. The owner may add it as a designation list.'
 - text: 'SCDE pages linked from fetched pages and not requested (a form, a list of people or a frame for a file, or an earlier
     edition): CTE Local Application sub-pages FY 24 Perkins Guidelines (an acrobat.adobe.com review link), CTE EIA Budget Spreadsheet
-    (xlsx; no spreadsheet reader), FY 26 GAPS Quick Start Guide; LEA Monitoring sub-pages (OCR Monitor Assignment List, the 2026-2027
+    (xlsx; a budget spreadsheet), FY 26 GAPS Quick Start Guide; LEA Monitoring sub-pages (OCR Monitor Assignment List, the 2026-2027
     CTE Monitoring Schedule, Maintenance of Effort (MOE), Employee Time Certification, CTE Technical Assistance Review Checklist,
     Time and Effort Sample, SCDE Time and Effort Guidance, Sample Job Description with Percentages); Career Readiness contacts
     and CTE Career Center Directors; CTE Priority Standards 2020; Career Clusters; CTE Student Organizations; Special Populations

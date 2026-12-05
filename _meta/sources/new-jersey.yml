@@ -679,10 +679,14 @@ sources:
   why_relevant: The statutory basis of CTE delivery by county vocational school districts, which N.J.A.C. 6A:19 implements (it
     cites 18A:54-2, 5, 12, 20.1, 23.4 and 24), held as a stub until an official section address is supplied.
 - id: nj-ivc-list
+  sha256: "022729dece05b2e3386b5623f1f1baf6db05410384648f05747d1f2a4495c745"
   url: https://www.nj.gov/education/cte/secondary/docs/IVC_List.xlsx
   format: xlsx
   citation: NJDOE Office of Career Readiness, Industry Valued Credential List (updated 5-21-26)
   title: Industry Valued Credential List
+  identity_text: 'Approved Credential List
+  
+    There is one tab in this workbook'
   doc_type: procedure
   jurisdiction: new-jersey
   issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
@@ -691,19 +695,18 @@ sources:
   - program-approval
   - level-secondary
   recheck: quarterly
-  stub: true
-  stub_reason: 'The file is an Excel workbook (.xlsx). This corpus has no spreadsheet reader (a known shared-reader gap; src/states/__init__.py
-    reads PDF, Word and HTML only), so the workbook is a stub, not a document. Fetched through the Fetcher on 2026-12-04 and its
-    sheet names and header cells read to confirm what it is; it has two sheets, ''Approved Credential List'' (140 rows by 14 columns:
-    certification name, organization, OCR cluster(s), credential status, note, up to nine CIP codes) and ''Credential Change Tracker''.
-    NJDOE''s CTE Program of Study page links it as ''Industry Valued Credential List Updated 5-21-26''.'
   why_relevant: The designation list of industry-valued credentials that a secondary CTE program of study must culminate in for
     approval, with the CIP codes each serves.
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 34,870 bytes, an Excel 2007+ workbook;
+    visible sheets: Approved Credential List). The workbook also holds a second sheet, ''Credential Change Tracker'', that is hidden in
+    the published file (the file shows one tab and says so in its first line); it is mirrored after the visible sheet, marked hidden.'
 - id: nj-cip-code-deletion-chart
+  sha256: "9996ef1330a7f2d0dada397a046d0fa9dc6a4a51f7cc32f6fb748d8ff784a605"
   url: https://www.nj.gov/education/cte/secondary/docs/CIP_Code_Deletion.xlsx
   format: xlsx
   citation: NJDOE Office of Career Readiness, CIP Code Deletion Chart
   title: CIP Code Deletion Chart
+  identity_text: CIP Codes Deleting as of the 2023-2024 Academic Year
   doc_type: procedure
   jurisdiction: new-jersey
   issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
@@ -712,18 +715,17 @@ sources:
   - programs-of-study
   - level-secondary
   recheck: quarterly
-  stub: true
-  stub_reason: The file is an Excel workbook (.xlsx). This corpus has no spreadsheet reader (a known shared-reader gap; src/states/__init__.py
-    reads PDF, Word and HTML only), so the workbook is a stub, not a document. Fetched through the Fetcher on 2026-12-04 and its
-    sheet names and header cells read to confirm what it is; its one sheet, 'CIPs deleting', has the columns CIP Code, Program
-    Name, Career Cluster and Reason. NJDOE's CTE Program of Study page links it as 'CIP Code Deletion Chart'.
   why_relevant: The CIP codes NJDOE removed from the allowable CTE program list after analysing them against the high-skill, high-wage,
     in-demand requirement.
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 13,647 bytes, an Excel 2007+ workbook;
+    visible sheets: CIPs deleting).'
 - id: nj-cip-code-merge-chart
+  sha256: "df5910f89eefe23bc867bd8fc25cd1462b25199225703069ba52fa10cba06ae0"
   url: https://www.nj.gov/education/cte/secondary/docs/CIP_Code_Merges.xlsx
   format: xlsx
   citation: NJDOE Office of Career Readiness, CIP Code Merge Chart
   title: CIP Code Merge Chart
+  identity_text: CIP Codes Merging as of the 2023-2024 Academic Year
   doc_type: procedure
   jurisdiction: new-jersey
   issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
@@ -732,17 +734,16 @@ sources:
   - programs-of-study
   - level-secondary
   recheck: quarterly
-  stub: true
-  stub_reason: The file is an Excel workbook (.xlsx). This corpus has no spreadsheet reader (a known shared-reader gap; src/states/__init__.py
-    reads PDF, Word and HTML only), so the workbook is a stub, not a document. Fetched through the Fetcher on 2026-12-04 and its
-    sheet names and header cells read to confirm what it is; its one sheet, 'CIPCodes_Merges', has the columns CIP Code and Program
-    Name and the career clusters the merged codes serve. NJDOE's CTE Program of Study page links it as 'CIP Code Merge Chart'.
   why_relevant: The CIP codes NJDOE merged into other codes in the allowable CTE program list.
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 13,731 bytes, an Excel 2007+ workbook;
+    visible sheets: CIPCodes_Merges).'
 - id: nj-perkins-eligible-college-programs
+  sha256: "5f2265612b7e0c7d5c4d83654c6d41e20d2e984ddc9e721bf7e2818f74952634"
   url: https://www.nj.gov/education/cte/postsec/pcollegecte/docs/PostsecondaryCollegeCTE_Programs.xlsx
   format: xlsx
   citation: NJDOE Office of Career Readiness, Perkins-eligible programs at county colleges in New Jersey
   title: Perkins-eligible programs at county colleges in New Jersey
+  identity_text: Name of Approved Perkins Eligible Program
   doc_type: procedure
   jurisdiction: new-jersey
   issuing_body: New Jersey Department of Education (NJDOE), Office of Career Readiness
@@ -751,15 +752,10 @@ sources:
   - programs-of-study
   - level-postsecondary
   recheck: quarterly
-  stub: true
-  stub_reason: The file is an Excel workbook (.xlsx). This corpus has no spreadsheet reader (a known shared-reader gap; src/states/__init__.py
-    reads PDF, Word and HTML only), so the workbook is a stub, not a document. Fetched through the Fetcher on 2026-12-04 and its
-    sheet names and header cells read to confirm what it is; its one sheet, named 'Postsecondary College CTE Progr' (as the workbook prints it), has the columns
-    Count Code, College Name, Career Cluster, CIP Code, Program Code and 'Name of Approved Perkins Eligible Program'. The page
-    that links it (watched as watch-nj-doe-postsecondary-college-cte) says Perkins eligibility of a college program is 'determined
-    through a joint college committee under the auspices of the New Jersey Council of County Colleges'.
   why_relevant: The designation list of postsecondary college programs that are eligible for Perkins funds, by college, career
     cluster and CIP code.
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 62,411 bytes, an Excel 2007+ workbook;
+    visible sheets: Postsecondary College CTE Progr).'
 - id: nj-clna-summary-form
   url: https://www.nj.gov/education/cte/perkins/docs/clnasummaryform.docx
   format: docx
@@ -908,7 +904,7 @@ left_out:
 - text: 'NJDOE Perkins V page (watched), rows left out. The allocations workbooks (secondary and postsecondary, FY25, FY26 and
     FY27: six .xlsx files) and the statewide performance data workbooks (''Perkins State Wide Performance Data Definitions'', ''Secondary
     SY23-24'', ''Postsecondary SY22-23 submitted in 2024''): annual figure sets for years that have ended or are not yet final
-    (spec, Corpus rules 8) and self-reported Consolidated Annual Report data (spec, Out), and the corpus has no spreadsheet reader.
+    (spec, Corpus rules 8) and self-reported Consolidated Annual Report data (spec, Out). The corpus reads Excel workbooks now, so the reader is not what leaves them out.
     The ''Guidelines for Allowable Costs'' text printed on the page itself (allowable and unallowable costs, a quick decision checklist,
     supplanting): the Office''s annual guidance on the page, which says the Office ''reserves the right to determine'' what is
     allowable and cites no instrument that makes it binding; it is read when the page changes (the page is watched). ''Additional

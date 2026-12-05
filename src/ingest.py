@@ -62,6 +62,17 @@ def conversion_notes(src: dict, fmt: str, text: str) -> str:
     return notes
 
 
+def _hidden_skipped(text: str) -> str:
+    """The notes sentence on hidden rows and columns, with the count the reader wrote at the end of the text."""
+    from src.xlsx_reader import HIDDEN_SKIPPED_PREFIX
+    for line in reversed(text.splitlines()):
+        if line.startswith(HIDDEN_SKIPPED_PREFIX):
+            rows, cols = (int(x.split()[0]) for x in line[len(HIDDEN_SKIPPED_PREFIX):].split(", "))
+            return (f"{rows} hidden row{'' if rows == 1 else 's'} and {cols} hidden column{'' if cols == 1 else 's'} "
+                    f"held text and were not mirrored (the last line of the text counts them).")
+    return "No hidden row or column held text."
+
+
 def _conversion_notes(src: dict, fmt: str, text: str) -> str:
     if fmt == "docx":
         return ("Text extracted from the Word file (.docx) with pandoc's docx reader, tracked changes accepted "
@@ -71,6 +82,21 @@ def _conversion_notes(src: dict, fmt: str, text: str) -> str:
                 "title) are read once, after the paragraph that holds them, and a title in the file's Title "
                 "style is read as a line. Running headers and footers and pictures are not read. Headings "
                 "carry no markup.")
+    if fmt == "xlsx":
+        return ("Text read from the Excel workbook (.xlsx) with openpyxl (src/xlsx_reader.py): "
+                "every visible sheet in workbook order, each under a line naming the sheet as the workbook names it (spaces around the name dropped). "
+                "Each row that has text is one line, its cells joined by ' | ' (a row with no text is left out; "
+                  "an empty cell between two filled ones is kept so columns stay aligned); a merged cell is written "
+                  "once, where the merge starts. Cell text is as the workbook stores it, whitespace inside a cell "
+                  "collapsed to one space; a formula is read as the result the workbook cached, never as the formula; "
+                  "numbers follow their cell's format where it is a plain decimal, zero-padded, thousands-separated, dollar or "
+                  "percent format (any other number format shows the stored number); a date is written as its cell's "
+                  "format shows it where that format is only year, month and day (such as m/d/yyyy or mm-dd-yy), "
+                  "otherwise in ISO form (YYYY-MM-DD, with the time of day only when the cell has one). A hidden "
+                  "sheet that holds text is mirrored after the visible sheets, under a line "
+                  "'Sheet (hidden in the workbook): <name>'. Hidden rows and hidden columns are not read. "
+                  + _hidden_skipped(text) +
+                  " Comments, pictures, charts, headers and footers are not read.")
     if fmt == "pdf":
         pages = sorted(set(src.get("no_text_pages") or ()))
         return ("Text extracted with pdftotext -layout (page headers, footers and column layout "
@@ -107,7 +133,7 @@ def derive(src: dict, raw: bytes) -> tuple[str, str]:
     text that is committed, shared by `ingest` and `--check`."""
     declared = src.get("format") or "html"
     fmt = sniff(raw, declared)                       # the bytes decide, the manifest is corrected
-    if fmt in UNSUPPORTED - {"docx"}:
+    if fmt in UNSUPPORTED - {"docx", "xlsx"}:
         raise ValueError(f"{fmt} is not a format this corpus can read")
     if fmt != declared:
         print(f"  {src['id']}: manifest says {declared}, bytes say {fmt} -- correct the manifest")

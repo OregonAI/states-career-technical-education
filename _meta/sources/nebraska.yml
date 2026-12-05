@@ -345,7 +345,7 @@ sources:
     to be eligible for Perkins V and State CTE grant funds', so the model programs bind grant recipients through that eligibility rule.
     The document itself says 'While not required by state law, districts are encouraged to adopt these State Model Programs of Study
     and their related course-based standards' (a district that takes no Perkins or State CTE grant funds is not bound). NDE also posts
-    an Excel version, which is not held (no .xlsx reader). Held at the newest edition NDE posts.
+    an Excel version, which is not held (not fetched; the corpus reads Excel workbooks, but whether its content equals the PDF was not compared). Held at the newest edition NDE posts.
 - id: ne-pos-bmm
   sha256: "b30d8143ce135c1c9aabd4f80885cfcabe5cbc9578f66be582626bc00e28b6a9"
   url: https://www.education.ne.gov/wp-content/uploads/2024/07/BMM_2024.pdf
@@ -365,7 +365,7 @@ sources:
     be eligible for Perkins V and State CTE grant funds', so the model programs bind grant recipients through that eligibility rule.
     The document itself says 'While not required by state law, districts are encouraged to adopt these State Model Programs of Study
     and their related course-based standards' (a district that takes no Perkins or State CTE grant funds is not bound). NDE also posts
-    an Excel version, which is not held (no .xlsx reader). Held at the newest edition NDE posts.
+    an Excel version, which is not held (not fetched; the corpus reads Excel workbooks, but whether its content equals the PDF was not compared). Held at the newest edition NDE posts.
 - id: ne-pos-cis
   sha256: "4b22a375611b51cd52364aedba68e8ce8a9beee86acfee8874816820ce50a4b6"
   url: https://www.education.ne.gov/wp-content/uploads/2024/07/CIS_2024.pdf
@@ -385,7 +385,7 @@ sources:
     be eligible for Perkins V and State CTE grant funds', so the model programs bind grant recipients through that eligibility rule.
     The document itself says 'While not required by state law, districts are encouraged to adopt these State Model Programs of Study
     and their related course-based standards' (a district that takes no Perkins or State CTE grant funds is not bound). NDE also posts
-    an Excel version, which is not held (no .xlsx reader). Held at the newest edition NDE posts.
+    an Excel version, which is not held (not fetched; the corpus reads Excel workbooks, but whether its content equals the PDF was not compared). Held at the newest edition NDE posts.
 - id: ne-pos-health-sciences
   sha256: "20dfbe8b5be97ee5b24476d50ecacb3a37300ddd1456399979fe21c975fcf535"
   url: https://www.education.ne.gov/wp-content/uploads/2024/07/HealthSciences_2024.pdf
@@ -404,8 +404,7 @@ sources:
     Guide says each secondary local recipient 'must adopt and offer at least one state model program of study to be eligible for Perkins
     V and State CTE grant funds', so the model programs bind grant recipients through that eligibility rule. The document itself says
     'While not required by state law, districts are encouraged to adopt these State Model Programs of Study and their related course-based
-    standards' (a district that takes no Perkins or State CTE grant funds is not bound). NDE also posts an Excel version, which is not
-    held (no .xlsx reader). Held at the newest edition NDE posts.
+    standards' (a district that takes no Perkins or State CTE grant funds is not bound). NDE also posts an Excel version, which is not held (not fetched; the corpus reads Excel workbooks, but whether its content equals the PDF was not compared). Held at the newest edition NDE posts.
 - id: ne-pos-hse
   sha256: "2ab0b0aafe41ac39c904977b98707ccbdeaa18588c1263738c2f662d473774f6"
   url: https://www.education.ne.gov/wp-content/uploads/2024/07/HSE_2024.pdf
@@ -424,8 +423,7 @@ sources:
     Guide says each secondary local recipient 'must adopt and offer at least one state model program of study to be eligible for Perkins
     V and State CTE grant funds', so the model programs bind grant recipients through that eligibility rule. The document itself says
     'While not required by state law, districts are encouraged to adopt these State Model Programs of Study and their related course-based
-    standards' (a district that takes no Perkins or State CTE grant funds is not bound). NDE also posts an Excel version, which is not
-    held (no .xlsx reader). Held at the newest edition NDE posts.
+    standards' (a district that takes no Perkins or State CTE grant funds is not bound). NDE also posts an Excel version, which is not held (not fetched; the corpus reads Excel workbooks, but whether its content equals the PDF was not compared). Held at the newest edition NDE posts.
 - id: ne-pos-sts
   sha256: "7058e05411b7c50c63e07679cd610bef469974a7b7c4a7407eaeb7338dcf9797"
   url: https://www.education.ne.gov/wp-content/uploads/2024/12/STS_2024.pdf
@@ -445,7 +443,7 @@ sources:
     eligible for Perkins V and State CTE grant funds', so the model programs bind grant recipients through that eligibility rule. The
     document itself says 'While not required by state law, districts are encouraged to adopt these State Model Programs of Study and
     their related course-based standards' (a district that takes no Perkins or State CTE grant funds is not bound). NDE also posts an
-    Excel version, which is not held (no .xlsx reader). Held at the newest edition NDE posts.
+    Excel version, which is not held (not fetched; the corpus reads Excel workbooks, but whether its content equals the PDF was not compared). Held at the newest edition NDE posts.
 - id: ne-ms-afnr
   sha256: "4d4a82e4dd0865edeba32eeed9a91b6af1b97e5f4c2745fd2cba7406bd9c771f"
   url: https://www.education.ne.gov/wp-content/uploads/2023/08/011012-Middle-School-Intro-to-AFNR.pdf
@@ -559,10 +557,12 @@ sources:
   recheck: quarterly
   why_relevant: 'NDE''s State Model Programs of Study page (education.ne.gov/nce/state-model-programs-of-study/, fetched 2026-12-04) lists this file under ''Middle School Career Field Standards and Resources'', Human Sciences and Education. The CTE Administrators'' Guide says middle grades CTE (grades 5-8) expenditures under Perkins and the State CTE Grant may be allowable for a course that meets industry standards, and that NDE''s programs of study site holds the middle school CTE information. A course standard NDE posts; it binds no one by itself (the Guide sets no rule that a middle school adopt it). The page''s ''Family and Consumer Sciences (FCS) 8'' link points to this file (its name carries the code 090006; the page''s labels give 090007 for FCS 8). 1 page.'
 - id: ne-ms-business-entrepreneurship-standards
+  sha256: "905c41160c87ac54d177695e1eccf719d000c4adc45b3e0aa6c4f2bf0d5b3aa6"
   url: https://www.education.ne.gov/wp-content/uploads/2023/08/32350_ExploratoryBusinessEntrepren-1.xlsx
   format: xlsx
   citation: 'Nebraska middle school CTE course standards: Exploration of Business and Entrepreneurship (032350) (file 32350_ExploratoryBusinessEntrepren-1.xlsx)'
   title: Exploration of Business and Entrepreneurship (032350)
+  identity_text: Exploration of Business & Entrepreneurship
   doc_type: procedure
   jurisdiction: nebraska
   issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
@@ -570,17 +570,19 @@ sources:
   - programs-of-study
   - level-middle-grades
   recheck: quarterly
-  stub: true
-  stub_reason: NDE's State Model Programs of Study page (https://www.education.ne.gov/nce/state-model-programs-of-study/, fetched 2026-12-04)
-    links this Excel file as 'Exploration of Business and Entrepreneurship (032350)' under the middle school career field standards. This corpus has no .xlsx reader (src/ingest.py
-    reads PDF, Word and HTML only); the file was not fetched. The owner may supply a PDF or text version.
   why_relevant: A middle school CTE course standard NDE posts for the Business Marketing and Management or Communication and Information
     Systems career field; its siblings on the same page are held as ne-ms-* documents.
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 76,392 bytes, an Excel 2007+ workbook;
+    visible sheets: Sheet1).'
 - id: ne-ms-keyboarding-standards
+  sha256: "d85af203df17fff9b7fb261807cc6313f51384dbdba29e1eddcc6cb2c965b482"
   url: https://www.education.ne.gov/wp-content/uploads/2023/08/33501_MS_Keyboarding.xlsx
   format: xlsx
   citation: 'Nebraska middle school CTE course standards: Keyboarding Applications (033501) (file 33501_MS_Keyboarding.xlsx)'
   title: Keyboarding Applications (033501)
+  identity_text: 'Keyboarding Applications
+  
+    Course Description'
   doc_type: procedure
   jurisdiction: nebraska
   issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
@@ -588,12 +590,10 @@ sources:
   - programs-of-study
   - level-middle-grades
   recheck: quarterly
-  stub: true
-  stub_reason: NDE's State Model Programs of Study page (https://www.education.ne.gov/nce/state-model-programs-of-study/, fetched 2026-12-04)
-    links this Excel file as 'Keyboarding Applications (033501)' under the middle school career field standards. This corpus has no .xlsx reader (src/ingest.py
-    reads PDF, Word and HTML only); the file was not fetched. The owner may supply a PDF or text version.
   why_relevant: A middle school CTE course standard NDE posts for the Business Marketing and Management or Communication and Information
     Systems career field; its siblings on the same page are held as ne-ms-* documents.
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 17,400 bytes, an Excel 2007+ workbook;
+    visible sheets: Course Content; Reference Sheet; Additional Sources; Contributors; Dates).'
 - id: ne-perkins-annual-grant-narrative
   url: https://www.education.ne.gov/wp-content/uploads/2026/01/FINAL_2025-2026Perkins-Annual-Narrative.docx
   format: docx
@@ -709,8 +709,7 @@ sources:
   recheck: quarterly
   stub: true
   stub_reason: NDE's Perkins Grant page (https://www.education.ne.gov/nce/perkins-administration/, fetched 2026-12-04) links this Excel
-    file as 'Perkins Annual Budget Template 2026-2027'. A spreadsheet template, which this corpus has no reader for (src/ingest.py reads
-    PDF, Word and HTML only). A blank form or template is kept as a stub, not a document (spec, Scope, Out).
+    file as 'Perkins Annual Budget Template 2026-2027'. A spreadsheet template, which the corpus can read (src/xlsx_reader.py). A blank form or template is kept as a stub, not a document (spec, Scope, Out).
   why_relevant: The annual budget template for the Perkins grant.
 - id: ne-state-cte-grant-budget-template
   url: https://www.education.ne.gov/wp-content/uploads/2026/01/FINAL_State-CTE_Budget_Template_2026_2027.xlsx
@@ -728,7 +727,7 @@ sources:
   stub: true
   stub_reason: NDE's State CTE Grant page (https://www.education.ne.gov/nce/state-cte-grant/, fetched 2026-12-04) links this Excel file
     as 'State CTE Grant Budget Template' ('designed to help gather & prepare the necessary information to enable quick and easy entry
-    into the GMS Budget'). A spreadsheet template, which this corpus has no reader for. A blank form or template is kept as a stub,
+    into the GMS Budget'). A spreadsheet template (the corpus reads Excel workbooks, so the stub is by type only). A blank form or template is kept as a stub,
     not a document (spec, Scope, Out).
   why_relevant: The budget template for the State CTE Grant.
 - id: ne-perkins-monitoring-manual-standalone
@@ -1056,10 +1055,9 @@ left_out:
     party); advisory resources with no requirement, and youth apprenticeship is out of scope when it is registration law. The Computer
     Science and Technology Content Standards (CST-Standards.pdf) the programs of study page links is an academic standards file, not read
     and not fetched.'
-- text: 'Middle school CTE course standards, row by row against the programs of study page''s ''Middle School Career Field Standards and Resources'' list (education.ne.gov/nce/state-model-programs-of-study/, fetched). Held as ne-ms-* documents: Introduction to AFNR (011012), Introduction to Business Technology (033422), Introduction to Computer Science (270411), Introduction to Web Design (270412), Computer Science & Web Design (270410) and FACS 6, 7 and 8. Stubs (no .xlsx reader): Exploration of Business and Entrepreneurship (032350) and Keyboarding Applications (033501). Not seeded: the Middle School Career Development Course (320100), whose file is an Excel 97 .xls workbook that the seed list''s format list does not allow and no reader opens; the page''s ''Engage! Career Exploration and Readiness'' row, which links no file; and the two reports the page links under resources, NE-Futuring-Panels-Report_finalv3_6.7.21.pdf (2021) and TNTP-Nebraska-Work-Based-Learning-Landscape-Analysis_June-2021.pdf, which are research and consultant reports, not instruments that bind a recipient (neither was fetched; the owner may add them).'
+- text: 'Middle school CTE course standards, row by row against the programs of study page''s ''Middle School Career Field Standards and Resources'' list (education.ne.gov/nce/state-model-programs-of-study/, fetched). Held as ne-ms-* documents: Introduction to AFNR (011012), Introduction to Business Technology (033422), Introduction to Computer Science (270411), Introduction to Web Design (270412), Computer Science & Web Design (270410) and FACS 6, 7 and 8. Also held as ne-ms-* documents since the Excel reader: Exploration of Business and Entrepreneurship (032350) and Keyboarding Applications (033501). Not seeded: the Middle School Career Development Course (320100), whose file is an Excel 97 .xls workbook that the seed list''s format list does not allow and no reader opens; the page''s ''Engage! Career Exploration and Readiness'' row, which links no file; and the two reports the page links under resources, NE-Futuring-Panels-Report_finalv3_6.7.21.pdf (2021) and TNTP-Nebraska-Work-Based-Learning-Landscape-Analysis_June-2021.pdf, which are research and consultant reports, not instruments that bind a recipient (neither was fetched; the owner may add them).'
 - text: 'Excel versions of the programs of study (BMM_POS2023_2024_Standards.xlsx, CIS_POS2023_2024_Standards.xlsx, HS_POS_2023_2024_Standards.xlsx,
-    HSE_POS_2023_2024.xlsx, STS_2023_2024_Standards.xlsx; the AFNR file is marked ''Coming soon!''): this corpus has no .xlsx reader,
-    and the 2022-uploaded files carry 2023-2024 names against the 2024 PDFs now held. Whether their content equals the PDFs was not
+    HSE_POS_2023_2024.xlsx, STS_2023_2024_Standards.xlsx; the AFNR file is marked ''Coming soon!''): the corpus reads Excel workbooks now, but the 2022-uploaded files carry 2023-2024 names against the 2024 PDFs now held. Whether their content equals the PDFs was not
     compared. Not fetched.'
 - text: 'CTE pages in the site menu not fetched in this run: CTE Staff, Nontraditional Clusters, CTE Model and Career Clusters, Nebraska
     Career Readiness Standards (a State Board-adopted standards page; its status as CTE law is for the owner), Career Readiness Toolkit,
