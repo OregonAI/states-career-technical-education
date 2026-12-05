@@ -145,17 +145,25 @@ def test_an_image_the_page_marks_decorative_with_an_empty_alt_is_not_text():
     assert html_reader.render(html_reader.parse(b'<p>a</p><img src="x.png" alt="A chart"><p>b</p>')) == ["a", "[Image: A chart]", "b"]
 
 
-def test_a_borderless_table_whose_cells_hold_only_text_is_data():
-    """Arkansas's licence table (ar-car-6-pt-300) has `border=0` and no header cell, and is a table of rows."""
-    raw = b'<table border="0"><tr><td>Program Area</td><td>Type</td></tr><tr><td>STEM</td><td>Permit</td></tr></table>'
-    assert html_reader.render(html_reader.parse(raw)) == ["Program Area | Type", "STEM | Permit"]
+def test_a_borderless_word_export_licence_table_with_paragraphs_in_its_cells_is_data():
+    """Arkansas's licence table (ar-car-6-pt-300) has `border=0` and no header cell, and sets each cell's text in `<p>`s,
+    four in the STEM row's licence cell: it is a table of rows."""
+    lines = render_fixture("ar-car-6-pt-300-licence-table.html")
+    assert lines[0] == "Program Area | License/Permit | Type"
+    assert lines[4] == ("STEM | 575 Drafting & Design (7-12) 606 Pre-Engineering (7-12) 624 Biomedical (7-12) "
+                        "627 Aviation Flight Technology (7-12) | Approved Technical Permits")
 
 
-def test_a_borderless_data_table_with_four_paragraphs_in_one_narrow_cell_is_still_data():
-    """ar-car-6-pt-300: the STEM row's licence cell is four `<p>`s."""
-    raw = (b'<table border="0"><tr><td><p>STEM</p></td><td><p>575 Drafting</p><p>606 Pre-Engineering</p><p>624 Biomedical</p>'
-           b'<p>627 Aviation</p></td></tr></table>')
-    assert html_reader.render(html_reader.parse(raw)) == ["STEM | 575 Drafting 606 Pre-Engineering 624 Biomedical 627 Aviation"]
+def test_a_borderless_data_table_with_column_spanning_title_cells_is_still_data():
+    """ar-car-6-pt-300's action table has four `colspan` cells with 29 paragraphs in all, among rows of two cells."""
+    lines = render_fixture("ar-car-6-pt-300-table.html")
+    assert "CTSOs maintain membership requirements as defined by national or state bylaws and are active | Conditional Approval" in lines
+    assert "Meets all Division of Career and Technical Education policies and standards | FULL APPROVAL" in lines
+
+
+def test_a_borderless_table_of_degree_equivalents_is_data():
+    """ar-car-6-pt-368's equivalence table: `border=0`, no header cell, paragraphs in every cell."""
+    assert render_fixture("ar-car-6-pt-368-table.html")[1] == "Associate Degree+ 3.5 years | = Bachelor's Degree"
 
 
 # ---- character sets -------------------------------------------------------------------------------------------------

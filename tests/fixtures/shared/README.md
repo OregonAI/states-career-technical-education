@@ -20,3 +20,4 @@ that is itself a snapshot copy (#97):
 - `mi-eo-2007-04-layout.html`: Michigan EO 2007-4 (`tests/fixtures/michigan/eo-2007-04.html`), a layout table that holds the whole order.
 - `mi-eo-2000-07-no-charset.html`: `_meta/snapshots/mi-eo-2000-07.html`, no charset declared, Windows-1252 bytes.
 - `sd-perkins-plan-b-image.html`: two paragraphs and the alt-less image between them from `_meta/snapshots/sd-perkins-plan-b.html`.
+- `ar-car-6-pt-300-licence-table.html`, `ar-car-6-pt-300-table.html`, `ar-car-6-pt-368-table.html`: the first and the third `<table>` of `_meta/snapshots/ar-car-6-pt-300.html` and the one `<table>` of `ar-car-6-pt-368.html`, inside `<html><body>`, borderless Word-export data tables (#97).
