@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1662,
+ "n_nodes": 1680,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -7865,6 +7865,12 @@
    "path": "procedures/arkansas/ar-adhe-workforce-pell-alt-lmi.md"
   },
   {
+   "id": "ar-adhe-workforce-pell-demand-list",
+   "title": "AR WFP High Wage or In Demand List AY 26-27 Updated 6.3.26",
+   "doc_type": "procedure",
+   "path": "procedures/arkansas/ar-adhe-workforce-pell-demand-list.md"
+  },
+  {
    "id": "ca-cccco-perkins-manual",
    "title": "2025 Monitoring and Technical Assistance Manual",
    "doc_type": "procedure",
@@ -8183,6 +8189,12 @@
    "path": "procedures/indiana/in-cte-course-titles-descriptions-2026-27.md"
   },
   {
+   "id": "in-cte-dual-credit-crosswalk-2026-27",
+   "title": "2026-2027 CTE Dual Credit Crosswalk",
+   "doc_type": "procedure",
+   "path": "procedures/indiana/in-cte-dual-credit-crosswalk-2026-27.md"
+  },
+  {
    "id": "in-cte-dual-credit-guidance",
    "title": "Guidance for Offering CTE Courses for College Credit",
    "doc_type": "procedure",
@@ -8249,10 +8261,28 @@
    "path": "procedures/iowa/ia-cc-program-approval-guidelines.md"
   },
   {
+   "id": "ia-cte-approved-secondary-cip-codes",
+   "title": "Approved Secondary CTE CIP Codes",
+   "doc_type": "procedure",
+   "path": "procedures/iowa/ia-cte-approved-secondary-cip-codes.md"
+  },
+  {
    "id": "ia-cte-standards-guidance",
    "title": "Career and Technical Education State Standards",
    "doc_type": "procedure",
    "path": "procedures/iowa/ia-cte-standards-guidance.md"
+  },
+  {
+   "id": "ia-irc-list-by-content-area",
+   "title": "2026-27 Approved IRC List by Content Area",
+   "doc_type": "procedure",
+   "path": "procedures/iowa/ia-irc-list-by-content-area.md"
+  },
+  {
+   "id": "ia-irc-list-by-tier",
+   "title": "2026-27 Approved IRC List by Tier Level",
+   "doc_type": "procedure",
+   "path": "procedures/iowa/ia-irc-list-by-tier.md"
   },
   {
    "id": "ia-secondary-cte-program-requirements",
@@ -8501,10 +8531,22 @@
    "path": "procedures/kentucky/ky-programs-of-study-directory-2027-28.md"
   },
   {
+   "id": "ky-valid-industry-certifications-2026-27",
+   "title": "2026-2027 Valid Industry Certifications",
+   "doc_type": "procedure",
+   "path": "procedures/kentucky/ky-valid-industry-certifications-2026-27.md"
+  },
+  {
    "id": "ky-wbl-manual",
    "title": "Work-Based Learning Manual",
    "doc_type": "procedure",
    "path": "procedures/kentucky/ky-wbl-manual.md"
+  },
+  {
+   "id": "la-wic-ibc-state-focus-list",
+   "title": "IBC State Focus List (workbook IBC_StateFocusList.xlsx: sheets 'State Focus List' and 'LDOE Bundles')",
+   "doc_type": "procedure",
+   "path": "procedures/louisiana/la-wic-ibc-state-focus-list.md"
   },
   {
    "id": "ma-cte-admissions-guidance",
@@ -8789,6 +8831,12 @@
    "path": "procedures/nebraska/ne-ms-afnr.md"
   },
   {
+   "id": "ne-ms-business-entrepreneurship-standards",
+   "title": "Exploration of Business and Entrepreneurship (032350)",
+   "doc_type": "procedure",
+   "path": "procedures/nebraska/ne-ms-business-entrepreneurship-standards.md"
+  },
+  {
    "id": "ne-ms-business-technology",
    "title": "Introduction to Business Technology (Middle School)",
    "doc_type": "procedure",
@@ -8823,6 +8871,12 @@
    "title": "FACS 8",
    "doc_type": "procedure",
    "path": "procedures/nebraska/ne-ms-facs-8.md"
+  },
+  {
+   "id": "ne-ms-keyboarding-standards",
+   "title": "Keyboarding Applications (033501)",
+   "doc_type": "procedure",
+   "path": "procedures/nebraska/ne-ms-keyboarding-standards.md"
   },
   {
    "id": "ne-ms-web-design",
@@ -8957,6 +9011,18 @@
    "path": "procedures/nevada/nv-perkins-data-handbook.md"
   },
   {
+   "id": "nj-cip-code-deletion-chart",
+   "title": "CIP Code Deletion Chart",
+   "doc_type": "procedure",
+   "path": "procedures/new-jersey/nj-cip-code-deletion-chart.md"
+  },
+  {
+   "id": "nj-cip-code-merge-chart",
+   "title": "CIP Code Merge Chart",
+   "doc_type": "procedure",
+   "path": "procedures/new-jersey/nj-cip-code-merge-chart.md"
+  },
+  {
    "id": "nj-cte-approved-teaching-experience-substitutes",
    "title": "Approved Teaching Experience Substitutes",
    "doc_type": "procedure",
@@ -8987,6 +9053,12 @@
    "path": "procedures/new-jersey/nj-cte-program-of-study-page.md"
   },
   {
+   "id": "nj-ivc-list",
+   "title": "Industry Valued Credential List",
+   "doc_type": "procedure",
+   "path": "procedures/new-jersey/nj-ivc-list.md"
+  },
+  {
    "id": "nj-ivc-process-manual",
    "title": "Industry Valued Credential Submission and Review Process Manual",
    "doc_type": "procedure",
@@ -8997,6 +9069,12 @@
    "title": "Criminal Background Check Procedures for Private Career Schools Contracting with School District",
    "doc_type": "procedure",
    "path": "procedures/new-jersey/nj-pcs-criminal-background-memo.md"
+  },
+  {
+   "id": "nj-perkins-eligible-college-programs",
+   "title": "Perkins-eligible programs at county colleges in New Jersey",
+   "doc_type": "procedure",
+   "path": "procedures/new-jersey/nj-perkins-eligible-college-programs.md"
   },
   {
    "id": "nc-cte-course-inventory",
@@ -9179,6 +9257,12 @@
    "path": "procedures/ohio/oh-ode-innovative-pathway.md"
   },
   {
+   "id": "oh-ode-program-assessment-matrix",
+   "title": "FY27 Program and Assessment Matrix",
+   "doc_type": "procedure",
+   "path": "procedures/ohio/oh-ode-program-assessment-matrix.md"
+  },
+  {
    "id": "oh-ode-size-scope-quality",
    "title": "Size, Scope and Quality of Career-Technical Education Delivery",
    "doc_type": "procedure",
@@ -9201,6 +9285,12 @@
    "title": "Appendix E: Integrated Needs Assessment Tool",
    "doc_type": "procedure",
    "path": "procedures/oregon/or-integrated-needs-assessment.md"
+  },
+  {
+   "id": "or-ode-irc-list",
+   "title": "Oregon Secondary CTE IRC Approved List",
+   "doc_type": "procedure",
+   "path": "procedures/oregon/or-ode-irc-list.md"
   },
   {
    "id": "or-postsecondary-clna-guide",
@@ -9737,6 +9827,18 @@
    "path": "procedures/vermont/vt-cte-proficiencies-welding.md"
   },
   {
+   "id": "vt-cte-program-quality-minimums",
+   "title": "Program Quality Minimums Chart SY 2026-2027",
+   "doc_type": "procedure",
+   "path": "procedures/vermont/vt-cte-program-quality-minimums.md"
+  },
+  {
+   "id": "vt-cte-tier-1-list",
+   "title": "Vermont CTE Programs Approved Safety/Foundation Credentials (Tier 1) SY 2026-27",
+   "doc_type": "procedure",
+   "path": "procedures/vermont/vt-cte-tier-1-list.md"
+  },
+  {
    "id": "va-acp-guidelines",
    "title": "Guidelines for Academic and Career Plans",
    "doc_type": "procedure",
@@ -9801,6 +9903,12 @@
    "title": "Career and Technical Education Equivalency Credit",
    "doc_type": "procedure",
    "path": "procedures/wisconsin/wi-dpi-cte-equivalency.md"
+  },
+  {
+   "id": "wi-dpi-equivalency-course-list",
+   "title": "Approved CTE Equivalency Course Spreadsheet-updated annually in June.",
+   "doc_type": "procedure",
+   "path": "procedures/wisconsin/wi-dpi-equivalency-course-list.md"
   },
   {
    "id": "wi-dpi-perkins-activities",
