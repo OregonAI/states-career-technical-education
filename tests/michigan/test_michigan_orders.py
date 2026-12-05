@@ -60,9 +60,7 @@ def test_an_order_must_print_its_number_and_title():
         states.check_identity(src("Executive Order No. 2000-7", "Something Else Entirely"), text)
 
 
-def test_the_shared_reader_still_collapses_eo_2007_4_which_is_why_it_is_a_stub():
-    # The stub mi-eo-2007-04 says the shared reader renders its layout table as a few lines. When this fails the reader
-    # can read the page: take the entry off its stub and ingest it.
+def test_the_shared_reader_reads_eo_2007_4_as_paragraphs_not_a_few_lines():
     from src import html_reader
     lines = html_reader.render(html_reader.parse((FIX / "eo-2007-04.html").read_bytes()))
-    assert len(lines) < 10
+    assert len(lines) > 20

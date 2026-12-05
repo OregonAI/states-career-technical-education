@@ -6,7 +6,8 @@ from pathlib import Path
 
 from src import html_reader
 
-PAGE = (Path(__file__).resolve().parent / "fixtures" / "shared" / "dol-portal-mn-a.html").read_bytes()
+FIXTURES = Path(__file__).resolve().parent / "fixtures" / "shared"
+PAGE = (FIXTURES / "dol-portal-mn-a.html").read_bytes()
 
 
 def answer_lines(raw=PAGE, **options):
@@ -55,3 +56,75 @@ def test_a_list_without_a_start_is_numbered_from_one_and_each_item_counts_on():
 def test_a_start_that_is_not_a_whole_number_is_ignored():
     lines = html_reader.render(html_reader.parse(b'<ol start="two"><li>a</li><li>b</li></ol>'))
     assert lines == ["1. a", "2. b"]
+
+
+# ---- ordered lists numbered the way the page numbers them (issue #97) --------------------------------------------
+# Fixtures are cut unchanged from committed snapshot bytes (tests/fixtures/shared/README.md).
+
+def render_fixture(name, **options):
+    return html_reader.render(html_reader.parse((FIXTURES / name).read_bytes()), **options)
+
+
+def test_an_ol_of_type_a_keeps_the_letters_the_page_prints():
+    lines = render_fixture("ma-603-cmr-4-letters.html")
+    assert lines[0].startswith("a. Seeks resources from business, industry, colleagues")
+    assert [l[:3] for l in lines[:3]] == ["a. ", "b. ", "c. "]
+    assert next(l for l in lines if l.startswith("s. ")).startswith("s. ")      # the nineteenth item is the letter s
+
+
+def test_an_ol_of_type_i_keeps_the_roman_numerals_and_a_plain_ol_around_it_stays_numbered():
+    lines = [l.strip() for l in render_fixture("ma-603-cmr-4-lists.html")]
+    assert "i. Three college degree credits in English." in lines
+    assert "ii. Three college degree credits in mathematics." in lines
+    assert "iv. Nine college degree credits in coursework, which may include courses related to the vocational technical education subject, additional English, mathematics, or science courses." in lines
+    assert "2. One of the following:" in lines
+    assert "1. Possession of a bachelor's degree; or" in lines
+
+
+def test_a_css_list_style_type_on_an_ol_sets_its_markers_like_the_type_attribute():
+    lines = render_fixture("wa-sbctc-policy-4-20-10-list.html")
+    assert [l[:3] for l in lines[:2]] == ["A. ", "B. "]
+
+
+def test_an_item_the_page_styles_with_no_marker_is_written_without_one():
+    raw = b'<ol><li style="list-style-type: none;">Authority.</li><li>Criteria.</li></ol>'
+    assert html_reader.render(html_reader.parse(raw)) == ["Authority.", "2. Criteria."]       # it still counts, as in a browser
+
+
+def test_the_wrapper_items_of_a_nested_list_styled_none_add_no_marker_of_their_own():
+    lines = render_fixture("mn-procedure-3-36-1-nested-none.html")
+    assert lines[0].strip().startswith("1. Authority. The system office determines")
+    assert not any(l.strip().startswith("1. 1.") for l in lines)
+
+
+def test_list_markers_continue_in_letters_and_roman_numerals_past_the_first_dozen():
+    assert [html_reader.ordinal(n, "lower-alpha") for n in (1, 26, 27, 52, 53)] == ["a", "z", "aa", "az", "ba"]
+    assert [html_reader.ordinal(n, "lower-roman") for n in (1, 4, 9, 14, 40, 1994)] == ["i", "iv", "ix", "xiv", "xl", "mcmxciv"]
+    assert [html_reader.ordinal(n, "upper-roman") for n in (3, 19)] == ["III", "XIX"]
+    assert html_reader.ordinal(0, "lower-alpha") == "0"                                       # CSS falls back to decimal
+
+
+# ---- layout tables ------------------------------------------------------------------------------------------------
+
+def test_a_borderless_table_with_no_header_cell_is_page_layout_and_its_paragraphs_stay_paragraphs():
+    """Michigan's EO 2007-4 page sets the whole order in the cell of a `border=0` table: every paragraph is a line."""
+    lines = render_fixture("mi-eo-2007-04-layout.html")
+    assert len(lines) > 20
+    assert max(len(l) for l in lines) < 2000
+    assert "ADMINISTRATIVE OVERSIGHT OF CAREER AND TECHNICAL EDUCATION PROGRAMS" in lines
+    assert not any(l.startswith("|") or " | " in l for l in lines)
+
+
+def test_a_table_with_a_header_cell_is_data_and_stays_one_line_per_row():
+    raw = b'<table border="0"><tr><th>Year</th><th>Rate</th></tr><tr><td>2024</td><td><p>5</p><p>%</p></td></tr></table>'
+    assert html_reader.render(html_reader.parse(raw)) == ["Year | Rate", "2024 | 5 %"]
+
+
+def test_a_table_the_page_marks_as_presentation_is_layout_whatever_its_border():
+    raw = b'<table role="presentation" border="1"><tr><td><p>one</p><p>two</p></td></tr></table>'
+    assert html_reader.render(html_reader.parse(raw)) == ["one", "two"]
+
+
+def test_a_table_nested_in_a_layout_table_cell_is_read_once():
+    raw = b'<table border="0"><tbody><tr><td><p>before</p><table border="1"><tr><th>H</th></tr><tr><td>v</td></tr></table></td></tr></tbody></table>'
+    assert html_reader.render(html_reader.parse(raw)) == ["before", "H", "v"]

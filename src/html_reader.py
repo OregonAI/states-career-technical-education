@@ -125,6 +125,52 @@ def list_start(value) -> int:
     return int(m.group()) if m else 1
 
 
+_CSS_LIST_STYLE = re.compile(r"(?:^|;)\s*list-style(?:-type)?\s*:[^;]*?\b(none|decimal|(?:lower|upper)-(?:alpha|latin|roman))\b", flags=re.I)
+_TYPE_STYLE = {"1": "decimal", "a": "lower-alpha", "A": "upper-alpha", "i": "lower-roman", "I": "upper-roman"}
+_ROMAN = (("m", 1000), ("cm", 900), ("d", 500), ("cd", 400), ("c", 100), ("xc", 90), ("l", 50), ("xl", 40),
+          ("x", 10), ("ix", 9), ("v", 5), ("iv", 4), ("i", 1))
+
+
+def list_style(node) -> str | None:
+    """How a list or item numbers itself, as the page declares it: the CSS `list-style-type` of its `style` attribute
+    (`none`, `decimal`, `lower-alpha`, `upper-alpha`, `lower-latin`, `upper-latin`, `lower-roman`, `upper-roman`) or,
+    for an `ol`, its `type` attribute (`1`, `a`, `A`, `i`, `I`). None when the page declares none (the browser's
+    default: decimal in an `ol`, a bullet in a `ul`). A style set in a stylesheet or by class name is not read."""
+    if m := _CSS_LIST_STYLE.search(node.attrs.get("style") or ""):
+        return m.group(1).lower().replace("latin", "alpha")
+    if node.tag == "ol":
+        return _TYPE_STYLE.get((node.attrs.get("type") or "").strip())
+    return None
+
+
+def ordinal(number: int, style: str) -> str:
+    """`number` as a list counter in a CSS counter style: `decimal` (also the fallback), `lower-alpha` and `upper-alpha`
+    (`a` to `z`, then `aa`, `ab`), `lower-roman` and `upper-roman`. A number below 1 is written in decimal, as CSS does."""
+    if number < 1 or style not in ("lower-alpha", "upper-alpha", "lower-roman", "upper-roman"):
+        return str(number)
+    out, n = "", number
+    if style.endswith("alpha"):
+        while n:
+            n, r = divmod(n - 1, 26)
+            out = chr(97 + r) + out
+    else:
+        for sym, value in _ROMAN:
+            while n >= value:
+                out, n = out + sym, n - value
+    return out.upper() if style.startswith("upper") else out
+
+
+def is_layout_table(t) -> bool:
+    """True for a table that lays out the page rather than holding data: one the page marks `role="presentation"` or
+    `role="none"`, or a `border="0"` table with no header cell (`th`) of its own (one in a table nested in it is that table's). (Michigan's executive-order pages
+    set the whole order in the cell of such a table.) A table with a header cell, or with a border, is data."""
+    if (t.attrs.get("role") or "").strip().lower() in ("presentation", "none"):
+        return True
+    def has_header(n):
+        return any(isinstance(c, Node) and (c.tag == "th" or (c.tag != "table" and has_header(c))) for c in n.children)
+    return (t.attrs.get("border") or "").strip() == "0" and not has_header(t)
+
+
 @dataclass(frozen=True)
 class Glue:
     """Minnesota's Revisor markup: an element of class `labels` (`Subp. 2.`, `A.`, `(1)`), a `headnote`, or a heading
@@ -195,7 +241,8 @@ class Writer:
                 if isinstance(li, Node) and li.tag == "li" and not self.skip(li):
                     counter += 1
                     self.flush()
-                    self.marker = f"{counter}. " if tag == "ol" else "- "
+                    style = list_style(li) or list_style(n)
+                    self.marker = None if style == "none" else f"{ordinal(counter, style)}. " if tag == "ol" else "- "
                     self.walk(li)
                     self.flush()
                     self.marker = None
@@ -231,6 +278,8 @@ class Writer:
             self.walk(n)
 
     def table(self, t):
+        if is_layout_table(t):
+            return self.layout_table(t)
         for part in t.children:
             if not isinstance(part, Node) or part.tag in SKIP or self.skip(part):
                 continue
@@ -244,6 +293,21 @@ class Writer:
                 for tr in part.children:
                     if isinstance(tr, Node) and tr.tag == "tr" and not self.skip(tr):
                         self.row(tr)
+
+    def layout_table(self, t):
+        """A layout table holds the page, not data: each cell is read as the blocks inside it, in order."""
+        rows = [c for c in t.children if isinstance(c, Node) and c.tag == "tr"]
+        for part in t.children:
+            if isinstance(part, Node) and part.tag in TABLE_PARTS:
+                rows += [c for c in part.children if isinstance(c, Node) and c.tag == "tr"]
+        for tr in rows:
+            if self.skip(tr):
+                continue
+            for cell in tr.children:
+                if isinstance(cell, Node) and cell.tag in ("td", "th") and not self.skip(cell):
+                    self.flush()
+                    self.walk(cell)
+                    self.flush()
 
     def row(self, tr):
         cells = []
