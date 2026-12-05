@@ -1,0 +1,54 @@
+"""Seam: src.ingest.conversion_notes for South Carolina's sources: the curator note says how each source was read and,
+for a slice, where it was cut."""
+from pathlib import Path
+
+from src import ingest, states
+
+FIX = Path(__file__).resolve().parent.parent / "fixtures" / "south-carolina"
+
+
+def note(src, fixture, fmt):
+    raw = (FIX / fixture).read_bytes()
+    base = {"id": "sc-x", "jurisdiction": "south-carolina", "citation": "x", "title": "x"}
+    src = base | src
+    text = states.to_text(raw, fmt, src["doc_type"], jurisdiction="south-carolina", slice_=src.get("slice"), host="h")
+    return ingest.conversion_notes(src, fmt, text)
+
+
+def test_a_code_page_note_says_which_block_was_read_and_what_was_left_out():
+    n = note({"doc_type": "statute"}, "t59c059-chapter.html", "html")
+    assert "content block" in n and "menus" in n and "scripts" in n and "One line per" in n
+
+
+def test_a_sliced_code_page_note_says_where_it_was_cut():
+    slice_ = {"section_start": "SECTION 59-5-61.", "section_end_before": "SECTION 59-5-63."}
+    n = note({"doc_type": "statute", "slice": slice_}, "t59c005-excerpt.html", "html")
+    assert "SECTION 59-5-61." in n and "SECTION 59-5-63." in n and "not part of this document" in n
+
+
+def test_a_sliced_pdf_note_says_where_it_was_cut_and_that_the_rest_is_not_here():
+    slice_ = {"section_start": "43–236. Career or Technology Centers/Comprehensive High Schools.",
+              "section_end_before": "43–237.1. Adult Education Program."}
+    n = note({"doc_type": "rule", "slice": slice_}, "chapter-43-pages.pdf", "pdf")
+    assert "pdftotext -layout" in n and "43–236." in n and "43–237.1." in n and "not part of this document" in n
+
+
+def test_a_whole_pdf_has_the_shared_note_and_no_cut_sentence():
+    n = note({"doc_type": "procedure"}, "supplanting-vs-supplementing.pdf", "pdf")
+    assert "pdftotext -layout" in n and "cut" not in n
+
+
+def test_the_reporting_guide_note_discloses_its_screenshot_pages_and_other_pdfs_have_none():
+    # Checked 2026-12-04 with pdfimages -list and page images: PDF pages 10-18, 20 and 26 of the 2026-27 SRPG hold
+    # screenshots of PowerSchool (dropdown lists, a Quick Export dialog) that have no text layer; every other
+    # PDF's pictures are the logo and seal on its cover and page banners.
+    srpg = {"id": "sc-scde-cte-student-reporting-procedures-2026-27", "jurisdiction": "south-carolina"}
+    n = states.hook("south-carolina", "extra_notes")(srpg, "pdf", "", None, None)
+    assert "PDF pages 10, 11, 12, 13, 14, 15, 16, 17, 18, 20 and 26" in n and "screenshot" in n and "no text" in n
+    assert states.hook("south-carolina", "extra_notes")({"id": "sc-scde-perkins-v-guidelines"}, "pdf", "", None, None) == ""
+
+
+def test_the_nontraditional_list_note_says_its_two_columns_are_kept_side_by_side():
+    src = {"id": "sc-scde-perkins-v-nontraditional-programs", "jurisdiction": "south-carolina"}
+    n = states.hook("south-carolina", "extra_notes")(src, "pdf", "", None, None)
+    assert "two columns" in n and "females" in n and "males" in n and "wraps" in n

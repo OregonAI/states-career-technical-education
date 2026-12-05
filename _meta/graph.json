@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1424,
+ "n_nodes": 1540,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -2687,6 +2687,84 @@
    "path": "statutes/rhode-island/ri-rigl-16-7-2-6.md"
   },
   {
+   "id": "sc-code-59-20-40",
+   "title": "Determination of annual allocations",
+   "doc_type": "statute",
+   "path": "statutes/south-carolina/sc-code-59-20-40.md"
+  },
+  {
+   "id": "sc-code-59-5-61",
+   "title": "Secondary occupational career and technology education courses for school district",
+   "doc_type": "statute",
+   "path": "statutes/south-carolina/sc-code-59-5-61.md"
+  },
+  {
+   "id": "sc-code-59-5-65",
+   "title": "Powers and responsibilities of State Board of Education",
+   "doc_type": "statute",
+   "path": "statutes/south-carolina/sc-code-59-5-65.md"
+  },
+  {
+   "id": "sc-code-59-53",
+   "title": "Technical and Vocational Education and Training (S.C. Code Ann. Title 59, Chapter 53)",
+   "doc_type": "statute",
+   "path": "statutes/south-carolina/sc-code-59-53.md"
+  },
+  {
+   "id": "sc-code-59-54",
+   "title": "South Carolina Employment Revitalization Act (S.C. Code Ann. Title 59, Chapter 54)",
+   "doc_type": "statute",
+   "path": "statutes/south-carolina/sc-code-59-54.md"
+  },
+  {
+   "id": "sc-code-59-59",
+   "title": "South Carolina Education and Economic Development Act (S.C. Code Ann. Title 59, Chapter 59)",
+   "doc_type": "statute",
+   "path": "statutes/south-carolina/sc-code-59-59.md"
+  },
+  {
+   "id": "ut-code-53e-10-310",
+   "title": "Utah first credential program.",
+   "doc_type": "statute",
+   "path": "statutes/utah/ut-code-53e-10-310.md"
+  },
+  {
+   "id": "ut-code-53e-3-507",
+   "title": "Powers of the state board.",
+   "doc_type": "statute",
+   "path": "statutes/utah/ut-code-53e-3-507.md"
+  },
+  {
+   "id": "ut-code-53e-3-515",
+   "title": "Hospitality and Tourism Management Career and Technical Education Pilot Program.",
+   "doc_type": "statute",
+   "path": "statutes/utah/ut-code-53e-3-515.md"
+  },
+  {
+   "id": "ut-code-53f-2-311",
+   "title": "Weighted pupil units for career and technical education programs -- Funding of approved programs -- Performance measures -- Qualifying criteria.",
+   "doc_type": "statute",
+   "path": "statutes/utah/ut-code-53f-2-311.md"
+  },
+  {
+   "id": "ut-code-53f-5-224",
+   "title": "Applied Professional Education Experience Grant Program.",
+   "doc_type": "statute",
+   "path": "statutes/utah/ut-code-53f-5-224.md"
+  },
+  {
+   "id": "ut-code-53h-3-608",
+   "title": "Geographic service areas for degree-granting institutions that provide technical education.",
+   "doc_type": "statute",
+   "path": "statutes/utah/ut-code-53h-3-608.md"
+  },
+  {
+   "id": "ut-code-53h-3-part-12",
+   "title": "Part 12 Technical Colleges",
+   "doc_type": "statute",
+   "path": "statutes/utah/ut-code-53h-3-part-12.md"
+  },
+  {
    "id": "wa-rcw-28a-150-265",
    "title": "RCW 28A.150.265: Career and technical education funding allocations.",
    "doc_type": "statute",
@@ -4115,6 +4193,198 @@
    "path": "rules/pennsylvania/pa-22-pa-code-ch-339.md"
   },
   {
+   "id": "sc-reg-43-172-i-b-4",
+   "title": "Specific qualifications criteria for career and technical education (S.C. Code Regs. 43-172(I)(B)(4))",
+   "doc_type": "rule",
+   "path": "rules/south-carolina/sc-reg-43-172-i-b-4.md"
+  },
+  {
+   "id": "sc-reg-43-234-ii-h-3",
+   "title": "Locally designed CATE courses (S.C. Code Regs. 43-234(II)(H)(3))",
+   "doc_type": "rule",
+   "path": "rules/south-carolina/sc-reg-43-234-ii-h-3.md"
+  },
+  {
+   "id": "sc-reg-43-234-v-a",
+   "title": "Career clusters (S.C. Code Regs. 43-234(V)(A))",
+   "doc_type": "rule",
+   "path": "rules/south-carolina/sc-reg-43-234-v-a.md"
+  },
+  {
+   "id": "sc-reg-43-234-v-b-3",
+   "title": "Career and technology education instruction requirement (S.C. Code Regs. 43-234(V)(B)(3))",
+   "doc_type": "rule",
+   "path": "rules/south-carolina/sc-reg-43-234-v-b-3.md"
+  },
+  {
+   "id": "sc-reg-43-234-vii-b",
+   "title": "Career and technology education completers (S.C. Code Regs. 43-234(VII)(B))",
+   "doc_type": "rule",
+   "path": "rules/south-carolina/sc-reg-43-234-vii-b.md"
+  },
+  {
+   "id": "sc-reg-43-236",
+   "title": "Career or Technology Centers/Comprehensive High Schools (S.C. Code Regs. 43-236)",
+   "doc_type": "rule",
+   "path": "rules/south-carolina/sc-reg-43-236.md"
+  },
+  {
+   "id": "sc-reg-43-63",
+   "title": "Requirements for Career and Technology Education Work-Based Certification (S.C. Code Regs. 43-63)",
+   "doc_type": "rule",
+   "path": "rules/south-carolina/sc-reg-43-63.md"
+  },
+  {
+   "id": "sc-reg-43-64-h",
+   "title": "Career and Technology (CTE) Center Director certification (S.C. Code Regs. 43-64(H))",
+   "doc_type": "rule",
+   "path": "rules/south-carolina/sc-reg-43-64-h.md"
+  },
+  {
+   "id": "tx-tac-127-a",
+   "title": "Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter A. Middle School",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-127-a.md"
+  },
+  {
+   "id": "tx-tac-127-b",
+   "title": "Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter B. High School",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-127-b.md"
+  },
+  {
+   "id": "tx-tac-127-c",
+   "title": "Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter C. Agriculture, Food, and Natural Resources",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-127-c.md"
+  },
+  {
+   "id": "tx-tac-127-d",
+   "title": "Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter D. Architecture and Construction",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-127-d.md"
+  },
+  {
+   "id": "tx-tac-127-e",
+   "title": "Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter E. Arts, Audio Visual Technology, and Communications",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-127-e.md"
+  },
+  {
+   "id": "tx-tac-127-f",
+   "title": "Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter F. Business, Marketing, and Finance",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-127-f.md"
+  },
+  {
+   "id": "tx-tac-127-g",
+   "title": "Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter G. Education and Training",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-127-g.md"
+  },
+  {
+   "id": "tx-tac-127-h",
+   "title": "Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter H. Energy",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-127-h.md"
+  },
+  {
+   "id": "tx-tac-127-i",
+   "title": "Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter I. Engineering",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-127-i.md"
+  },
+  {
+   "id": "tx-tac-127-j",
+   "title": "Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter J. Health Science",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-127-j.md"
+  },
+  {
+   "id": "tx-tac-127-k",
+   "title": "Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter K. Hospitality and Tourism",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-127-k.md"
+  },
+  {
+   "id": "tx-tac-127-l",
+   "title": "Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter L. Human Services",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-127-l.md"
+  },
+  {
+   "id": "tx-tac-127-m",
+   "title": "Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter M. Information Technology",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-127-m.md"
+  },
+  {
+   "id": "tx-tac-127-n",
+   "title": "Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter N. Law and Public Service",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-127-n.md"
+  },
+  {
+   "id": "tx-tac-127-o",
+   "title": "Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter O. Manufacturing",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-127-o.md"
+  },
+  {
+   "id": "tx-tac-127-p",
+   "title": "Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter P. Transportation, Distribution, and Logistics",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-127-p.md"
+  },
+  {
+   "id": "tx-tac-74-1003",
+   "title": "§74.1003. Industry-Based Certifications for Public School Accountability",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-74-1003.md"
+  },
+  {
+   "id": "tx-tac-74-1005",
+   "title": "§74.1005. College and Career Funding and Reimbursements",
+   "doc_type": "rule",
+   "path": "rules/texas/tx-tac-74-1005.md"
+  },
+  {
+   "id": "ut-r277-309-4",
+   "title": "R277-309-4. Appropriate Licenses, License Areas of Concentration, and Endorsements.",
+   "doc_type": "rule",
+   "path": "rules/utah/ut-r277-309-4.md"
+  },
+  {
+   "id": "ut-r277-705-6",
+   "title": "R277-705-6. Career Development Credentials.",
+   "doc_type": "rule",
+   "path": "rules/utah/ut-r277-705-6.md"
+  },
+  {
+   "id": "ut-r277-731",
+   "title": "R277-731. Applied Professional Education Experience (APEX) Grant Program Policy.",
+   "doc_type": "rule",
+   "path": "rules/utah/ut-r277-731.md"
+  },
+  {
+   "id": "ut-r277-911",
+   "title": "R277-911. Secondary Career and Technical Education.",
+   "doc_type": "rule",
+   "path": "rules/utah/ut-r277-911.md"
+  },
+  {
+   "id": "ut-r277-914",
+   "title": "R277-914. Career and Technical Student Organizations.",
+   "doc_type": "rule",
+   "path": "rules/utah/ut-r277-914.md"
+  },
+  {
+   "id": "ut-r277-915",
+   "title": "R277-915. Work-based Learning Programs.",
+   "doc_type": "rule",
+   "path": "rules/utah/ut-r277-915.md"
+  },
+  {
    "id": "wa-wac-131-16-091",
    "title": "WAC 131-16-091 to 131-16-095: Additional qualifications in areas of specialization. (and 4 following sections)",
    "doc_type": "rule",
@@ -4797,6 +5067,12 @@
    "title": "Accreditation Guidelines for Pennsylvania Public Postsecondary Career and Technical Education",
    "doc_type": "policy",
    "path": "policies/pennsylvania/pa-accreditation-guidelines.md"
+  },
+  {
+   "id": "tn-sbe-policy-3-201-special-courses",
+   "title": "Special Courses Policy 3.201",
+   "doc_type": "policy",
+   "path": "policies/tennessee/tn-sbe-policy-3-201-special-courses.md"
   },
   {
    "id": "wa-sbctc-policy-2-20-30",
@@ -6243,6 +6519,186 @@
    "title": "d. Accountability for Results",
    "doc_type": "perkins_plan",
    "path": "perkins-plans/rhode-island/ri-perkins-plan-d.md"
+  },
+  {
+   "id": "sc-perkins-plan-2026-a",
+   "title": "A. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/south-carolina/sc-perkins-plan-2026-a.md"
+  },
+  {
+   "id": "sc-perkins-plan-2026-appendix-a",
+   "title": "APPENDIX A: BUDGET FORM",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/south-carolina/sc-perkins-plan-2026-appendix-a.md"
+  },
+  {
+   "id": "sc-perkins-plan-2026-b",
+   "title": "B. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/south-carolina/sc-perkins-plan-2026-b.md"
+  },
+  {
+   "id": "sc-perkins-plan-2026-c",
+   "title": "C. FISCAL RESPONSIBILITY",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/south-carolina/sc-perkins-plan-2026-c.md"
+  },
+  {
+   "id": "sc-perkins-plan-2026-d",
+   "title": "D. ACCOUNTABILITY FOR RESULTS",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/south-carolina/sc-perkins-plan-2026-d.md"
+  },
+  {
+   "id": "sc-perkins-plan-2026-front",
+   "title": "Perkins V State Plan Annual Revision 2026: cover page, contents and foreword",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/south-carolina/sc-perkins-plan-2026-front.md"
+  },
+  {
+   "id": "sd-perkins-plan-a",
+   "title": "a. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/south-dakota/sd-perkins-plan-a.md"
+  },
+  {
+   "id": "sd-perkins-plan-d",
+   "title": "d. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/south-dakota/sd-perkins-plan-d.md"
+  },
+  {
+   "id": "sd-perkins-plan-indicators",
+   "title": "South Dakota Perkins V Performance Accountability",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/south-dakota/sd-perkins-plan-indicators.md"
+  },
+  {
+   "id": "tn-perkins-plan-a",
+   "title": "A. Plan Development and Coordination",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/tennessee/tn-perkins-plan-a.md"
+  },
+  {
+   "id": "tn-perkins-plan-ack",
+   "title": "Acknowledgments and Additional Contact Information",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/tennessee/tn-perkins-plan-ack.md"
+  },
+  {
+   "id": "tn-perkins-plan-app-a",
+   "title": "Appendix A: Acronyms, Terms, and Definitions",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/tennessee/tn-perkins-plan-app-a.md"
+  },
+  {
+   "id": "tn-perkins-plan-app-b",
+   "title": "Appendix B: Perkins V Funding Summary and Distribution Chart",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/tennessee/tn-perkins-plan-app-b.md"
+  },
+  {
+   "id": "tn-perkins-plan-app-c",
+   "title": "Appendix C: Perkins V Guide for Local Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/tennessee/tn-perkins-plan-app-c.md"
+  },
+  {
+   "id": "tn-perkins-plan-app-d",
+   "title": "Appendix D: Comprehensive Local Needs Assessment and Local Application Guide",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/tennessee/tn-perkins-plan-app-d.md"
+  },
+  {
+   "id": "tn-perkins-plan-app-e",
+   "title": "Appendix E: Perkins V Reserve Consolidated Grant and Application Guide",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/tennessee/tn-perkins-plan-app-e.md"
+  },
+  {
+   "id": "tn-perkins-plan-app-f",
+   "title": "Appendix F: Perkins V Programs of Study",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/tennessee/tn-perkins-plan-app-f.md"
+  },
+  {
+   "id": "tn-perkins-plan-app-g",
+   "title": "Appendix G: Perkins V State Implementation Plans",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/tennessee/tn-perkins-plan-app-g.md"
+  },
+  {
+   "id": "tn-perkins-plan-b",
+   "title": "B. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/tennessee/tn-perkins-plan-b.md"
+  },
+  {
+   "id": "tn-perkins-plan-c",
+   "title": "C. Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/tennessee/tn-perkins-plan-c.md"
+  },
+  {
+   "id": "tn-perkins-plan-cover",
+   "title": "Overview and Section I—Cover Page",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/tennessee/tn-perkins-plan-cover.md"
+  },
+  {
+   "id": "tn-perkins-plan-d",
+   "title": "D. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/tennessee/tn-perkins-plan-d.md"
+  },
+  {
+   "id": "tn-perkins-plan-iii",
+   "title": "Section III—Assurances, Certifications, and Other Forms",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/tennessee/tn-perkins-plan-iii.md"
+  },
+  {
+   "id": "tn-perkins-plan-iv",
+   "title": "Section IV—Budget",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/tennessee/tn-perkins-plan-iv.md"
+  },
+  {
+   "id": "tn-perkins-plan-v",
+   "title": "Section V—State Determined Performance Levels (SDLP)",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/tennessee/tn-perkins-plan-v.md"
+  },
+  {
+   "id": "tx-perkins-plan-a",
+   "title": "a. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/texas/tx-perkins-plan-a.md"
+  },
+  {
+   "id": "ut-perkins-plan-a",
+   "title": "a. Plan Development and Consultation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/utah/ut-perkins-plan-a.md"
+  },
+  {
+   "id": "ut-perkins-plan-b",
+   "title": "b. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/utah/ut-perkins-plan-b.md"
+  },
+  {
+   "id": "ut-perkins-plan-c",
+   "title": "c. Fiscal Responsibility",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/utah/ut-perkins-plan-c.md"
+  },
+  {
+   "id": "ut-perkins-plan-d",
+   "title": "d. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/utah/ut-perkins-plan-d.md"
   },
   {
    "id": "wa-perkins-plan-ii-a",
@@ -8319,6 +8775,246 @@
    "title": "Supplemental Equipment Grants (Non-Matching) (757): 2026-2027",
    "doc_type": "procedure",
    "path": "procedures/pennsylvania/pa-supplemental-equipment-grants.md"
+  },
+  {
+   "id": "sc-scde-cate-equipment-guidelines",
+   "title": "Management Guidelines for CATE Equipment",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-cate-equipment-guidelines.md"
+  },
+  {
+   "id": "sc-scde-cte-course-and-program-guide-2026-27",
+   "title": "Career and Technical Education Course and Program Guide",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-cte-course-and-program-guide-2026-27.md"
+  },
+  {
+   "id": "sc-scde-cte-student-reporting-procedures-2026-27",
+   "title": "Student Reporting Procedures Guide for PowerSchool Data Entry",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-cte-student-reporting-procedures-2026-27.md"
+  },
+  {
+   "id": "sc-scde-modernized-cte-programs-guide",
+   "title": "South Carolina Modernized Career and Technical Education Programs",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-modernized-cte-programs-guide.md"
+  },
+  {
+   "id": "sc-scde-perkins-v-guidelines",
+   "title": "CTE Federal Perkins V Guidelines",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-perkins-v-guidelines.md"
+  },
+  {
+   "id": "sc-scde-supplementing-versus-supplanting",
+   "title": "Supplementing Versus Supplanting",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-supplementing-versus-supplanting.md"
+  },
+  {
+   "id": "sc-scde-tiered-certification-framework-guide",
+   "title": "Tiered Certification Framework Guide",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-tiered-certification-framework-guide.md"
+  },
+  {
+   "id": "sc-scde-wbl-implementation-guide-2026-27",
+   "title": "South Carolina Work-Based Learning Implementation Guide 2026-27",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-wbl-implementation-guide-2026-27.md"
+  },
+  {
+   "id": "sd-doe-cte-teacher-certification",
+   "title": "CTE Teacher Certificate Application Process",
+   "doc_type": "procedure",
+   "path": "procedures/south-dakota/sd-doe-cte-teacher-certification.md"
+  },
+  {
+   "id": "tn-cte-programs-of-study-2024-25",
+   "title": "2024-25 CTE Programs of Study",
+   "doc_type": "procedure",
+   "path": "procedures/tennessee/tn-cte-programs-of-study-2024-25.md"
+  },
+  {
+   "id": "tn-expenditure-local-implementation-guide",
+   "title": "Expenditure and Local Implementation Guide",
+   "doc_type": "procedure",
+   "path": "procedures/tennessee/tn-expenditure-local-implementation-guide.md"
+  },
+  {
+   "id": "tn-local-application-guide-fy25",
+   "title": "Local Application Guide 2024-25 (FY25)",
+   "doc_type": "procedure",
+   "path": "procedures/tennessee/tn-local-application-guide-fy25.md"
+  },
+  {
+   "id": "tn-special-courses-guidance-2024-25",
+   "title": "Special Courses and Special Programs of Study Application Guidance 2024-2025",
+   "doc_type": "procedure",
+   "path": "procedures/tennessee/tn-special-courses-guidance-2024-25.md"
+  },
+  {
+   "id": "tx-thecb-cte-guidelines",
+   "title": "Career and Technical Education Guidelines",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-cte-guidelines.md"
+  },
+  {
+   "id": "tx-thecb-pos-architectural-drafting",
+   "title": "Architectural Drafting Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-architectural-drafting.md"
+  },
+  {
+   "id": "tx-thecb-pos-cloud-computing-data-analysis",
+   "title": "Cloud Computing Data Analysis Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-cloud-computing-data-analysis.md"
+  },
+  {
+   "id": "tx-thecb-pos-cloud-computing-data-science",
+   "title": "Cloud Computing Data Science Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-cloud-computing-data-science.md"
+  },
+  {
+   "id": "tx-thecb-pos-cloud-computing",
+   "title": "Cloud Computing Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-cloud-computing.md"
+  },
+  {
+   "id": "tx-thecb-pos-cloud-support-cybersecurity",
+   "title": "Cloud Support and Cybersecurity Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-cloud-support-cybersecurity.md"
+  },
+  {
+   "id": "tx-thecb-pos-construction-management",
+   "title": "Construction Management Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-construction-management.md"
+  },
+  {
+   "id": "tx-thecb-pos-dental-hygiene",
+   "title": "Dental Hygiene Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-dental-hygiene.md"
+  },
+  {
+   "id": "tx-thecb-pos-electrical-lineworker",
+   "title": "Electrical Lineworker Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-electrical-lineworker.md"
+  },
+  {
+   "id": "tx-thecb-pos-emergency-medical-services-paramedic",
+   "title": "Emergency Medical Services/Paramedic Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-emergency-medical-services-paramedic.md"
+  },
+  {
+   "id": "tx-thecb-pos-general-drafting",
+   "title": "General Drafting Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-general-drafting.md"
+  },
+  {
+   "id": "tx-thecb-pos-heating-ventilation-and-air-conditioning",
+   "title": "Heating, Ventilation, and Air Conditioning Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-heating-ventilation-and-air-conditioning.md"
+  },
+  {
+   "id": "tx-thecb-pos-industrial-electrician",
+   "title": "Industrial Electrician Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-industrial-electrician.md"
+  },
+  {
+   "id": "tx-thecb-pos-occupational-therapy-assistant",
+   "title": "Occupational Therapy Assistant Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-occupational-therapy-assistant.md"
+  },
+  {
+   "id": "tx-thecb-pos-physical-therapist-assistant",
+   "title": "Physical Therapist Assistant Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-physical-therapist-assistant.md"
+  },
+  {
+   "id": "tx-thecb-pos-pipefitting",
+   "title": "Pipefitting Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-pipefitting.md"
+  },
+  {
+   "id": "tx-thecb-pos-plumbing",
+   "title": "Plumbing Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-plumbing.md"
+  },
+  {
+   "id": "tx-thecb-pos-radiologic-technology",
+   "title": "Radiologic Technology Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-radiologic-technology.md"
+  },
+  {
+   "id": "tx-thecb-pos-residential-commercial-electrician",
+   "title": "Residential/Commercial Electrician Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-residential-commercial-electrician.md"
+  },
+  {
+   "id": "tx-thecb-pos-respiratory-care",
+   "title": "Respiratory Care Program of Study",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-pos-respiratory-care.md"
+  },
+  {
+   "id": "tx-thecb-wfp-guidelines",
+   "title": "Workforce Pell Grant Program Guidelines",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-wfp-guidelines.md"
+  },
+  {
+   "id": "ut-cte-new-program-approval",
+   "title": "CTE Program Approval Process and Application",
+   "doc_type": "procedure",
+   "path": "procedures/utah/ut-cte-new-program-approval.md"
+  },
+  {
+   "id": "ut-cte-quality-review-administration",
+   "title": "CTE Administration - Program Approval and Quality Review",
+   "doc_type": "procedure",
+   "path": "procedures/utah/ut-cte-quality-review-administration.md"
+  },
+  {
+   "id": "ut-cte-size-scope-quality",
+   "title": "Perkins V Size, Scope, and Quality",
+   "doc_type": "procedure",
+   "path": "procedures/utah/ut-cte-size-scope-quality.md"
+  },
+  {
+   "id": "ut-perkins-cdl-review",
+   "title": "Required Review of Commercial Driver's License (CDL) Training Programs",
+   "doc_type": "procedure",
+   "path": "procedures/utah/ut-perkins-cdl-review.md"
+  },
+  {
+   "id": "ut-perkins-equipment-guidance",
+   "title": "Perkins V Equipment Purchase, Tracking, & Disposal Guidance",
+   "doc_type": "procedure",
+   "path": "procedures/utah/ut-perkins-equipment-guidance.md"
+  },
+  {
+   "id": "ut-perkins-uas-guidance",
+   "title": "Guidance for Perkins on Unmanned Aircraft Systems (UAS) Procurement and Compliance",
+   "doc_type": "procedure",
+   "path": "procedures/utah/ut-perkins-uas-guidance.md"
   },
   {
    "id": "wa-ospi-cte-approval",

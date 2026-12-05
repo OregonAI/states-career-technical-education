@@ -1,0 +1,214 @@
+# South Dakota seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# South Dakota files Perkins in a WIOA combined plan ('South Dakota PYs 2026-2027 (Mod)', new in 2026: its 2024 plan did not include Perkins), so its plan
+# blocks come from the DOL WIOA State Plan Portal, one document per Plan Guide block (II.A, II.B, II.D). Block II.C is a stub: the portal's answer repeats a
+# Plan Guide prompt ("4. If the eligible agency will award reserve funds ...") that the shared portal reader does not recognise (see its stub_reason).
+# Addresses: only those a page fetched in this run prints (the DOE Perkins V page's own links, the portal plan page's node links, and the rule address the
+# plan's block b prints). Relative links on the DOE page are resolved against that page's own address (https://doe.sd.gov/CTE/PerkinsV.aspx).
+# Fix pass (2026-12-04): the build session's tool-permission layer had denied one batch of six fetches before any request was made (none was a host refusal).
+# Four of the six were then fetched through the Fetcher, one request each: the rule 24:59:01 address (a JavaScript shell with no rule text: stub), the
+# rules.sd.gov home page and its Department of Education page (no rule text), and the CTE certification page (now a document). The CTE career clusters page
+# was fetched too: a menu of icon links with no instrument text (left out). Not requested: doe.sd.gov perkins.aspx and the sdlegislature.gov home page (the
+# Legislature's site is a script application, so its Codified Laws cannot be read without an address for its data host: see left_out).
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
+sources:
+- id: sd-perkins-plan-a
+  sha256: "5cc98c3067cd720033c12bcf376a9139d6f58bcedc5881bbaf1019b476cc8c5f"
+  url: https://wioaplans.dol.gov/node/688286
+  format: html
+  citation: South Dakota PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, a. Plan Development and Consultation
+  title: a. Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Education (SD DOE), the eligible agency; filed in the WIOA Combined State Plan 'South Dakota PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - funding
+  - special-populations
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: South Dakota PYs 2026-2027 (Mod)'
+  recheck: quarterly
+  why_relevant: 'Block II.A: how SD DOE consulted stakeholders from January 2019 (regional meetings, surveys, feedback sessions, the WIOA board) and took public comment on the Perkins V plan, and that South Dakota proposes no Perkins funds for adult CTE after consulting the Department of Labor and Regulation. One document per Plan Guide block as the portal publishes them (spec, Perkins plans 1).'
+  currency_note: "Read from the DOL WIOA State Plan Portal node for the block (plan 'South Dakota PYs 2026-2027 (Mod)', a 2 Year Modification combined plan whose partner programs are Perkins V, JVSG and SCSEP, section 'Perkins Career and Technical Education Program') fetched through the Fetcher on 2026-12-04. The page does not show an approval status. The portal prints the federal Plan Guide prompts and the state's answer apart, and South Dakota also pasted prompts into its answer; the prompts are left out and the state's text kept (spec, Perkins plans 2). The 2024 Perkins-only PDF that the Department's Perkins V page still links is the replaced edition and is not seeded (see left_out)."
+- id: sd-perkins-plan-b
+  url: https://wioaplans.dol.gov/node/688571
+  format: html
+  citation: South Dakota PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, b. Program Administration and Implementation
+  title: b. Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Education (SD DOE), the eligible agency; filed in the WIOA Combined State Plan 'South Dakota PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: "The node was fetched through the Fetcher on 2026-12-04 (HTTP 200, plan line and section line as expected) and read with the shared portal reader (src/dol_portal.py OverlapPrompt). The text it writes keeps Plan Guide wording that is not South Dakota's answer: the state pasted the Guide's footnote about the 'section 132' typographical error into its answer as two paragraphs ('7 Based on the context of this requirement, ... is section' and '134. Therefore, eligible agencies should respond to this item using the provisions in section 134 of Perkins V.'); the reader drops the second paragraph and keeps the first, so the document would hold Guide wording cut off mid-sentence ('... The correct section for local applications in Perkins V is section'). The spec leaves Guide prompts out and the shared reader may not be patched or copied here, so the block is held as a stub; the snapshot of the fetched bytes is kept at _meta/snapshots/sd-perkins-plan-b.html. It is a shared-reader gap (OverlapPrompt does not drop a retyped footnote that the portal's prompt splits across paragraphs); the block becomes a document when the reader drops it. The same block holds an image with no alternative text (the state's CTE Vision Framework, between 'The state's vision for CTE is' and 'Through this vision'), which the shared HTML reader writes nothing for; the reader needs to disclose it before the block becomes a document."
+  why_relevant: "Block II.B: South Dakota's CTE vision and leadership-fund uses, programs of study for the 16 Career Clusters, the postsecondary program approval process (Board of Technical Education, ARSD 24:59:01), work-based learning and capstone, dual credit, special populations, career exploration and teacher preparation."
+  currency_note: "Read from the DOL WIOA State Plan Portal node for the block (plan 'South Dakota PYs 2026-2027 (Mod)', a 2 Year Modification combined plan whose partner programs are Perkins V, JVSG and SCSEP, section 'Perkins Career and Technical Education Program') fetched through the Fetcher on 2026-12-04. The page does not show an approval status. The portal prints the federal Plan Guide prompts and the state's answer apart, and South Dakota also pasted prompts into its answer; the prompts are left out and the state's text kept (spec, Perkins plans 2). The 2024 Perkins-only PDF that the Department's Perkins V page still links is the replaced edition and is not seeded (see left_out)."
+- id: sd-perkins-plan-d
+  sha256: "941e807a6cbab7b9d4ce75767005c6fba4fb0e39febff1bcd642683b7bb35763"
+  url: https://wioaplans.dol.gov/node/689141
+  format: html
+  citation: South Dakota PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, d. Accountability for Results
+  title: d. Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Education (SD DOE), the eligible agency; filed in the WIOA Combined State Plan 'South Dakota PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: South Dakota PYs 2026-2027 (Mod)'
+  recheck: quarterly
+  why_relevant: "Block II.D: the secondary and postsecondary quality indicator, concentrator definitions, how state-determined performance levels were set, the public comment received and the department's response, and how performance gaps are addressed."
+  currency_note: "Read from the DOL WIOA State Plan Portal node for the block (plan 'South Dakota PYs 2026-2027 (Mod)', a 2 Year Modification combined plan whose partner programs are Perkins V, JVSG and SCSEP, section 'Perkins Career and Technical Education Program') fetched through the Fetcher on 2026-12-04. The page does not show an approval status. The portal prints the federal Plan Guide prompts and the state's answer apart, and South Dakota also pasted prompts into its answer; the prompts are left out and the state's text kept (spec, Perkins plans 2). The 2024 Perkins-only PDF that the Department's Perkins V page still links is the replaced edition and is not seeded (see left_out)."
+- id: sd-perkins-plan-c
+  url: https://wioaplans.dol.gov/node/688856
+  format: html
+  citation: South Dakota PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, c. Fiscal Responsibility
+  title: c. Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Education (SD DOE), the eligible agency; filed in the WIOA Combined State Plan 'South Dakota PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - special-populations
+  - governance
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The node was fetched through the Fetcher on 2026-12-04 (HTTP 200, plan line and section line as expected) and read with the shared portal reader (src/dol_portal.py OverlapPrompt). The text it writes still contains Plan Guide prompt wording that is not South Dakota''s answer: the line "4. If the eligible agency will award reserve funds to eligible recipients under section 112(c) of Perkins V, describe the process and criteria for awarding those funds." (the state retyped it as an ordered list item, and the portal''s own prompt for this node does not carry it, so the reader keeps it). The spec leaves Guide prompts out and the shared reader may not be patched or copied here, so the block is held as a stub; the snapshot of the fetched bytes is kept at _meta/snapshots/sd-perkins-plan-c.html. It is a shared-reader gap (reported in the build report); the block becomes a document when the reader drops that line.'
+  why_relevant: 'Block II.C: how SD DOE approves eligible recipients, splits Perkins funds between secondary and postsecondary (the section 131 and 132 formulas, no waiver), allocates reserve funds, and the fiscal effort baseline ($636,852, a continuing level).' 
+- id: sd-perkins-plan-indicators
+  sha256: "be6781573342e6818da416acc9c48b5794524d89c93ae9e7a51b6e0829522f9b"
+  url: https://doe.sd.gov/CTE/documents/Indicators-24.pdf
+  format: pdf
+  citation: South Dakota Perkins V Performance Accountability, 2024 through 2028 trajectories (as submitted to US ED, May 10, 2024)
+  title: South Dakota Perkins V Performance Accountability
+  identity_text: South Dakota Perkins V Performance Accountability
+  doc_type: perkins_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Education (SD DOE), the eligible agency
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The state-determined performance levels for each Perkins V secondary and postsecondary core indicator for 2024-25 to 2027-28 school years, with each indicator''s cohort, numerator and denominator and the concentrator definitions. Linked as "Accountability Indicators Targets" under State Plan on SD DOE''s Perkins V page; the PDF is titled "Perkins V 2024 through 2028 Trajectories". It is a published file of the plan, so one document per file (spec, Perkins plans 1).'
+  currency_note: 'Fetched through the Fetcher on 2026-12-04 (HTTP 200, 2 pages). The PDF prints "As submitted to US ED, May 10, 2024"; the combined plan block d on the portal cites the same indicators. Whether the owner counts this file as part of the plan or as a separate instrument is an owner decision (see the build report).' 
+- id: sd-perkins-plan-cover-assurances-budget
+  url: https://perkins.ed.gov/
+  format: html
+  citation: South Dakota PYs 2026-2027 (Mod), Perkins V plan cover page, assurances and certifications, and budget
+  title: Perkins V plan cover page, assurances and certifications, and budget
+  doc_type: perkins_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Education, the eligible agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan are held in ED''s Perkins Web Portal (federal Plan Guide; spec, Perkins plans 4), not on the DOL WIOA portal: the plan page and its four Perkins nodes (a to d), fetched through the Fetcher on 2026-12-04, hold only the narrative blocks. The url is ED''s Perkins site, as other states'' stubs use (not fetched; the plan page''s own node/590531 is only its plan-type item for the Perkins partner program). No page fetched in this run prints an address for them and none was guessed. A stub until the portal exports are obtained (#11).'
+  why_relevant: Cover page, assurances and certifications and the budget are required parts of the plan submission that South Dakota does not publish on the DOL portal.
+- id: sd-arsd-24-59-01
+  url: http://sdlegislature.gov/Rules/DisplayRule.aspx?Rule=24:59:01
+  format: html
+  citation: South Dakota Administrative Rule 24:59:01
+  title: South Dakota Administrative Rule 24:59:01
+  doc_type: rule
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Board of Technical Education (named in block b of the plan), published by the Legislature's Legislative Research Council
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: "The address is printed in block b of the plan fetched on 2026-12-04 (\"South Dakota Administrative Rule 24:59:01; see http://sdlegislature.gov/Rules/DisplayRule.aspx?Rule=24:59:01\"). It was fetched through the Fetcher on 2026-12-04 in the fix pass (HTTP 200, redirected to https://sdlegislature.gov/Rules/Administrative/24:59:01), but the 5,982 bytes are a JavaScript application shell titled 'Loading... | South Dakota Legislature' with no rule text; the rule is loaded by script from a data host the page does not give an address for, so no address for the rule's text could be named without guessing. The page is not the rule, so it is not a document. The title and citation above are the plan's own words for the rule (the page does not give a title). The owner must supply an address that serves the rule's text (or approve a fetch route for the Legislature's data host) before the rule becomes a document."
+  why_relevant: 'The plan says postsecondary program approval "is spelled out in administrative rule" 24:59:01 and lists the ten criteria for approving new or expanded programs at the four public technical colleges; the rule is CTE law (postsecondary technical program approval by the Board of Technical Education).' 
+- id: sd-doe-cte-teacher-certification
+  sha256: "9d243c9880fa52847e12904d0679294c7eb7a9a1783ca4dd75a077193dcda2c1"
+  url: https://doe.sd.gov/cte/CTEcertification.aspx
+  format: html
+  citation: CTE Teacher Certificate Application Process, SD Department of Education
+  title: CTE Teacher Certificate Application Process
+  doc_type: procedure
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Education
+  tags:
+  - educators
+  - credentials
+  - level-secondary
+  identity_text: South Dakota CTE Teacher Certification Routes
+  recheck: quarterly
+  why_relevant: 'The routes by which a person becomes a South Dakota CTE teacher (CTE degree program, CTE alternative certification, CTE instructor permit), each with its ARSD article (24:28:06:10, 24:28:12, 24:28:09:39), eligibility, additional requirements and the ways to add cluster or pathway endorsements.'
+  currency_note: 'Address printed in plan block c of the combined plan (fetched 2026-12-04); fetched through the Fetcher in the fix pass on 2026-12-04 (HTTP 200). The page prints no date. It cites the ARSD articles but does not hold their text.'
+- id: watch-sd-wioa-plan-page
+  url: https://wioaplans.dol.gov/node/585401
+  format: html
+  citation: South Dakota PYs 2026-2027 (Mod), WIOA State Plan Portal plan page
+  title: 'South Dakota PYs 2026-2027 (Mod): plan page on the WIOA State Plan Portal'
+  doc_type: perkins_plan
+  jurisdiction: south-dakota
+  issuing_body: U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - combined-plan
+  recheck: monthly
+  watch_only: true
+  why_relevant: The plan page that lists the Perkins blocks (nodes 688286, 688571, 688856, 689141). A change here (a new Mod, a new edition, a new block) raises a review of the seed list.
+- id: watch-sd-doe-perkins-page
+  url: https://doe.sd.gov/CTE/PerkinsV.aspx
+  format: html
+  citation: Perkins V, SD Department of Education (page)
+  title: Perkins V, SD Department of Education
+  doc_type: perkins_plan
+  jurisdiction: south-dakota
+  issuing_body: South Dakota Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The eligible agency's Perkins V page, which links the State Plan (2024 PDF), the accountability indicator targets, the CLNA action plan template and the Perkins guidance page. A new plan file or link here raises a seed-list review.
+left_out:
+- text: "Perkins plan, replaced edition: the Department's Perkins V page still links \"South Dakota CTE State Plan\" (https://doe.sd.gov/CTE/documents/StatePlan-24.pdf), a 56-page Perkins-only plan titled \"SD Perkins V State Plan 2024\" that prints \"May 10, 2024\" on its cover (fetched 2026-12-04, HTTP 200). The combined plan 'South Dakota PYs 2026-2027 (Mod)' on the DOL portal carries the same narrative blocks as a later filing and replaces it (spec, Perkins plans 3 and 4: the portal is the source of record for a combined plan); git history is the record. The PDF's table of contents lists Appendices A to C (CTE Framework, Local Application, CTE-CLNA) but the file ends at the end of block D and holds none of them."
+- text: "Perkins V page link \"CLNA – Action Plan Template\" (https://doe.sd.gov/CTE/documents/CLNA-ActionPlan.pdf): a 4-page blank template titled \"CTE CLNA Action Plan 23-24\" (fetched 2026-12-04, HTTP 200) with empty fields for a district to fill in. A blank template is out by type (spec, Out: forms and blank templates)."
+- text: "Perkins V page links to reports, not instruments, and not fetched: \"CTE Concentration in SD Impact Study\" (ies.ed.gov), \"Improve 19 Feedback Analysis\" (documents/0419-DataReport.pdf) and \"Industry Leaders' Input Analysis\" (documents/NC-IndLdrInpt-Sum19Rpt.pdf), which are stakeholder-consultation results the plan cites, and \"Perkins Collaborative Resource Network\" and \"Read the Bill\" (federal: Perkins V itself is in federal-reference)."
+- text: "Perkins V page link \"South Dakota's Perkins IV State Plan\" (documents/PERKINS_StatePlanFinal.pdf): the plan under the repealed Perkins IV, replaced. Not fetched."
+- text: "Pages that block b and block c of the plan and the Perkins V page print: https://doe.sd.gov/cte/careerclusters.aspx (fetched 2026-12-04, HTTP 200: a menu of icon links to the 16 clusters, no instrument text), and not requested: https://doe.sd.gov/CTE/perkins.aspx (Perkins Guidance Page), capstone.aspx, cteregions.aspx, training.aspx and softskills.aspx. The CTE teacher certification page (printed in block c, not block b) is seeded as sd-doe-cte-teacher-certification. The unrequested pages are likely CTE procedures and programs-of-study lists and must be reconciled by a later run."
+- text: "https://doe.sd.gov/ofm/documents/Perkins-FY27.pdf (printed in block c of the plan): Perkins allocations by school district for the coming year, a funding table the plan cites. Not fetched."
+- text: "South Dakota Codified Laws (the Perkins V page links https://sdlegislature.gov/ as \"Codified Laws\") and the rest of the Administrative Rules: the Legislature's site is a script application (the page fetched for ARSD 24:59:01 is a 'Loading...' shell with no text), so neither the rule nor any statute can be read through the Fetcher, and no address for its data host (the markup names mylrc.sdlegislature.gov only as a preconnect host) was guessed. rules.sd.gov (home page and Department of Education page, fetched 2026-12-04) lists only pending rules, none for the Department of Education, and links the Legislature's rule index. No SDCL chapter is named by any fetched page except SDCL 13-1-48 (Indian studies, printed in the certification page). The owner must supply addresses that serve the text of SDCL Title 13 (CTE chapters) and ARSD articles 24:28 and 24:59, or approve a route to the Legislature's data host, before these are seeded."
+- text: "The state labour department's combined plan PDF (wioa_sd_combined_state_plan_2026.pdf, named as a lead in ticket #64): not fetched. The DOL portal is the source of record for a combined plan's Perkins sections (spec, Perkins plans 4), and no page fetched in this run prints that PDF's address."
+- text: "Other nodes of the combined plan (WIOA Title I, Title II adult education, Wagner-Peyser, Vocational Rehabilitation, JVSG, SCSEP, assurances and performance indicator tables): not Perkins; Title II goes to corpus 2 and Title I is in no corpus (spec, Out)."
