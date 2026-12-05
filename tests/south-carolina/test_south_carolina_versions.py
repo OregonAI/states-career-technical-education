@@ -9,8 +9,8 @@ from src import states
 from test_south_carolina_perkins_plan import APPENDIX_A, BLOCK_A, plan
 
 
-def version(text, doc_type="procedure"):
-    return states.source_version(text, doc_type, "south-carolina", "pdf")
+def version(text, doc_type="procedure", fmt="pdf"):
+    return states.source_version(text, doc_type, "south-carolina", fmt)
 
 
 @pytest.mark.parametrize("text, want", [
@@ -33,3 +33,26 @@ def test_a_plan_block_prints_the_month_of_the_plan_under_each_page():
 
 def test_a_source_that_prints_no_such_line_has_no_version_of_its_own():
     assert version("OFFICE OF CAREER AND TECHNOLOGY EDUCATION\n\nMANAGEMENT GUIDELINES for CATE EQUIPMENT\n") == ""
+
+
+# Printed lines of the files fetched 2026-12-04 (pdftotext -layout of the cover; pandoc plain text for the Word file).
+def test_a_cover_month_printed_with_a_comma_is_its_version_as_printed():
+    cover = ("South Carolina Career and\n   Technical Education\n  Secondary Program\n       Review\n       Handbook\n\n"
+             "         April, 2026\n                    South Carolina CTE\n")
+    assert version(cover) == "April, 2026"
+
+
+def test_a_cover_that_prints_only_a_full_date_has_that_date_as_its_version():
+    cover = ("Expanding Dual Credit Opportunities\n for Career and Technical Education\n  (CTE) Completer Status\n"
+             "  Pursuant to State Board of Education Regulation 43-234\n\n                     January 30, 2025\n\n\n"
+             "                      Ellen E. Weaver\n")
+    assert version(cover) == "January 30, 2025"
+
+
+def test_a_word_file_prints_its_updated_month_on_the_cover_too():
+    text = "Career and Technical Education \n\n High Quality Measures\n\nOffice of Career Readiness\n\nUpdated June 2025\n\nSouth Carolina Department of Education\n"
+    assert version(text, fmt="docx") == "June 2025"
+
+
+def test_a_full_date_inside_a_sentence_is_not_a_version():
+    assert version("The plan was approved by ED on July 3, 2019 and amended later.\n") == ""
