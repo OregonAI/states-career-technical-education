@@ -290,3 +290,35 @@ def test_the_workbook_reader_and_its_dependency_are_pinned_exactly_in_requiremen
     lines = [l.strip() for l in (root / "requirements.txt").read_text().splitlines() if l.strip() and not l.startswith("#")]
     assert f"openpyxl=={openpyxl.__version__}" in lines
     assert "openpyxl==3.1.5" in lines and "et_xmlfile==2.0.0" in lines
+
+
+def test_a_zero_padded_format_keeps_its_leading_zeros_as_a_cip_code_column_shows_them():
+    def build(wb):
+        ws = wb.active
+        ws.title = "S"
+        ws.append([18301, 460101, 7])
+        for cell, fmt in zip(ws[1], ["000000", "000000", "00"]):
+            cell.number_format = fmt
+    assert xlsx_reader.xlsx_to_text(book(build)) == "S\n018301 | 460101 | 07\n"
+
+
+def test_a_date_whose_format_is_plain_day_month_year_is_written_as_the_cell_shows_it():
+    def build(wb):
+        ws = wb.active
+        ws.title = "S"
+        d = datetime.datetime(2026, 10, 8)
+        ws.append([d] * 8)
+        for cell, fmt in zip(ws[1], ["mm-dd-yy", "m/d/yyyy;@", "m\\-yyyy", "d-mmm-yy", "mmmm d, yyyy", "yyyy-mm-dd", "dd/mm/yyyy", "mmm yyyy"]):
+            cell.number_format = fmt
+    assert xlsx_reader.xlsx_to_text(book(build)) == (
+        "S\n10-08-26 | 10/8/2026 | 10-2026 | 8-Oct-26 | October 8, 2026 | 2026-10-08 | 08/10/2026 | Oct 2026\n")
+
+
+def test_a_date_format_with_a_time_or_anything_else_unusual_falls_back_to_iso():
+    def build(wb):
+        ws = wb.active
+        ws.title = "S"
+        ws.append([datetime.datetime(2026, 10, 8, 14, 30), datetime.datetime(2026, 10, 8)])
+        ws["A1"].number_format = "m/d/yyyy h:mm"
+        ws["B1"].number_format = "[$-409]dddd"
+    assert xlsx_reader.xlsx_to_text(book(build)) == "S\n2026-10-08 14:30:00 | 2026-10-08\n"

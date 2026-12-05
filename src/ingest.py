@@ -80,10 +80,11 @@ def _conversion_notes(src: dict, fmt: str, text: str) -> str:
                   "an empty cell between two filled ones is kept so columns stay aligned); a merged cell is written "
                   "once, where the merge starts. Cell text is as the workbook stores it, whitespace inside a cell "
                   "collapsed to one space; a formula is read as the result the workbook cached, never as the formula; "
-                  "numbers follow their cell's format where it is a plain decimal, thousands-separated, dollar or "
-                  "percent format (any other number format shows the stored number); dates and times are written in "
-                  "ISO form (YYYY-MM-DD, with the time of day only when the cell has one), not in the cell's own "
-                  "date format. Hidden sheets, hidden rows and hidden columns are not read, because the published "
+                  "numbers follow their cell's format where it is a plain decimal, zero-padded, thousands-separated, dollar or "
+                  "percent format (any other number format shows the stored number); a date is written as its cell's "
+                  "format shows it where that format is only year, month and day (such as m/d/yyyy or mm-dd-yy), "
+                  "otherwise in ISO form (YYYY-MM-DD, with the time of day only when the cell has one). Hidden "
+                  "sheets, hidden rows and hidden columns are not read, because the published "
                   "file does not show them. Comments, pictures, charts, headers and footers are not read.")
     if fmt == "pdf":
         pages = sorted(set(src.get("no_text_pages") or ()))

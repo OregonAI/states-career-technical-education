@@ -33,7 +33,25 @@ def _hidden_columns(ws) -> set[int]:
 # The number formats that are applied: an optional dollar sign, an optional thousands separator, an integer part and
 # decimal places, an optional percent sign. Any other format (a fraction, a scientific number, a negative-number
 # section, a unit suffix) is not guessed at: the stored number is written as General would show it.
-_SIMPLE_FORMAT = re.compile(r'^(?P<cur>"?\$"?)?(?P<sep>#,##)?0(?:\.(?P<dec>0+))?(?P<pct>%)?$')
+_SIMPLE_FORMAT = re.compile(r'^(?P<cur>"?\$"?)?(?P<sep>#,##)?(?P<int>0+)(?:\.(?P<dec>0+))?(?P<pct>%)?$')
+
+# A date format that is only year, month and day tokens with separators: written as the cell shows it. A format with
+# a time, a weekday, a locale prefix, a quoted literal or an era is not guessed at: the date is written in ISO form.
+_DATE_TOKENS = re.compile(r"yyyy|yy|mmmm|mmm|mm|m|dd|d")
+_DATE_FORMAT = re.compile(r"^(?:yyyy|yy|mmmm|mmm|mm|m|dd|d|[-/. ,])+$")
+_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+           "November", "December"]
+
+
+def _date(v: datetime.datetime, fmt: str) -> str | None:
+    """The date as `fmt` shows it, or None when the format is not a plain date format."""
+    plain = fmt.split(";")[0].replace("\\", "")
+    if not _DATE_FORMAT.match(plain.lower()):
+        return None
+    parts = {"yyyy": f"{v.year:04d}", "yy": f"{v.year % 100:02d}", "mmmm": _MONTHS[v.month - 1],
+             "mmm": _MONTHS[v.month - 1][:3], "mm": f"{v.month:02d}", "m": str(v.month),
+             "dd": f"{v.day:02d}", "d": str(v.day)}
+    return _DATE_TOKENS.sub(lambda m: parts[m.group()], plain.lower())
 
 
 def _general(v: float | int) -> str:
@@ -55,6 +73,8 @@ def _number(value, fmt: str) -> str:
     places = len(m["dec"] or "")
     d = d.quantize(Decimal(1).scaleb(-places), rounding=ROUND_HALF_UP)
     shown = f"{abs(d):,.{places}f}" if m["sep"] else f"{abs(d):.{places}f}"
+    width = len(m["int"]) + (places + 1 if places else 0)    # leading zeros of a `000000` format
+    shown = shown.zfill(width) if not m["sep"] else shown
     return ("-" if d < 0 else "") + (("$" if m["cur"] else "") + shown) + ("%" if m["pct"] else "")
 
 
@@ -64,6 +84,8 @@ def _cell_text(cell) -> str:
         return ""
     if isinstance(v, bool):
         shown = "TRUE" if v else "FALSE"
+    elif isinstance(v, datetime.datetime) and (plain := _date(v, cell.number_format)) is not None:
+        shown = plain
     elif isinstance(v, datetime.datetime):
         shown = v.date().isoformat() if v.time() == datetime.time(0) else v.isoformat(sep=" ")
     elif isinstance(v, (datetime.date, datetime.time)):
