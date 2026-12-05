@@ -1,0 +1,1584 @@
+# Vermont seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Discovery: the ticket's lead (the 2024 public comment page) printed the link to the 2020 plan; the Agency's State Board Rules page, Education Laws page and
+# CTE page were reached through links printed in fetched pages (the Agency's home navigation, /node/ addresses its pages print, and the addresses the
+# Legislature's Title 16 page prints, and the CTE section's side navigation). Nothing was refused: every request answered 200.
+# One address was built from a pattern: https://legislature.vermont.gov/statutes/fullchapter/16/NNN. The chapter 37 page (https://legislature.vermont.gov/statutes/chapter/16/037)
+# prints /statutes/fullchapter/16/037 as its full-chapter link; chapters 39 and 73 were requested at the same pattern before their own chapter pages were
+# opened, and the chapter pages for 039 and 073 (requested afterwards, in the review fix pass) print /statutes/fullchapter/16/039 and /073 as their links.
+# Vermont files Perkins alone (Perkins-only plan), so its plan is cut from the Agency of Education's own PDF, not from the DOL WIOA portal. The plan is not laid out
+# in the federal Plan Guide's blocks, so it is one document per published file (spec, Perkins plans 1): the 2020 plan whole, and the notices of proposed revisions of 2024 and 2026 (the Perkins V page of the
+# CTE section prints both; the owner decides whether notices stay beside the plan, see the report). The plan and the 2024 notice are read through the state's hook, which
+# leaves out the lines where they retype the Plan Guide's prompts (spec, Perkins plans 2). The Agency's non-regulatory guidance memos are the Regulations page's list.
+# The Vermont Statutes are the Legislature's full-chapter pages (an unofficial copy of the Vermont Statutes Annotated, as the site says). Chapters 37 and 39 of Title 16
+# are taken whole, because every section is CTE law (spec, Corpus rules 4).
+# Rules are the Agency's PDFs. Rule cuts (slice: section_start, section_end_before) are strings printed in `pdftotext -layout` output of the file at `url`; a marker
+# ending in a newline is a whole printed line. The state's to_text hook cuts at the first occurrence of section_start and stops before the next section_end_before
+# (Series 2000 rule 2120.3; seven entries of the 223-page Licensing Rules).
+# Proficiency summaries: 21 PDFs the CTE page links, each a competency list the State Board approves under rule 2383.1 (the approval date is not printed).
+# The two credential lists and the program quality chart are Excel workbooks (no reader): stubs. Two forms are stubs.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms ("career and technical education", "technical education" (which
+# Vermont's "career technical education" contains), "CTE", "program of study", "work-based learning").
+sources:
+- id: vt-perkins-plan-2020
+  sha256: "76ffeb1f2326c6ad2a529096521845a1233ead02e8907ba4f8e90a212d6cacfc"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-vermont-perkins-v-state-plan-2020-2024.pdf
+  format: pdf
+  citation: Vermont State Plan (2020-2024) under the Strengthening Career and Technical Education for the 21st Century Act
+    (Perkins V), adopted March 18, 2020
+  title: 'Vermont State Plan (2020-2024): Perkins V'
+  identity_text: VERMONT STATE PLAN (2020-2024)
+  doc_type: perkins_plan
+  issuing_body: Vermont Agency of Education, the eligible agency
+  tags:
+  - governance
+  - funding
+  - accountability
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'Vermont files Perkins alone (Perkins-only plan), so the source of record is the Agency of Education''s own
+    file (spec, Perkins plans 1, 4). The plan is one 232-page PDF in the state''s own outline (introduction and state context,
+    collaboration and coordination, purpose, intent and implementation, accountability, transparency, Appendices A to D),
+    not the federal Plan Guide''s blocks II.A to II.D, so it is held as one document per published file. It is the state''s
+    whole CTE plan: the vision, programs of study, the approval process and criteria for locally developed programs, teacher
+    preparation, special populations, the section 111 allocation and reserve fund processes, the state determined levels of
+    performance, and the comprehensive local needs assessment and local application templates.'
+  currency_note: 'Read from the PDF that the Agency''s page ''Vermont Perkins V State Plan 2020-2024'' links (fetched through
+    the Fetcher on 2026-12-04; 232 pages; footer ''(Adopted March 18, 2020)''). The Agency''s Perkins V page also prints the
+    U.S. Department of Education''s letter of approval of May 29, 2020 (held as vt-perkins-plan-approval-letter-2020), and
+    notices of proposed revisions of March 1, 2024 (vt-perkins-plan-revisions-2024) and March 2, 2026 (vt-perkins-plan-revisions-2026);
+    no page fetched says whether either set of revisions was adopted, or that an adopted plan after 2020-2024 is posted: UNVERIFIED.
+    This document prints the 2020 text, including the pages the 2024 notice proposes to replace (pages 67 to 69). Where the
+    plan retypes the Plan Guide''s prompts for the state determined levels of performance as ''Criteria 1'' to ''Criteria
+    3'' lines (printed on pages 67, 68 and 70), those lines are not mirrored. The PDF has figures with no text layer: page
+    12 (a chart of median full-time earnings by education and gender, whose dollar figures exist only in the picture), page
+    32 (a diagram of the vision''s five goals), page 57 (a continuous-improvement cycle whose milestone labels, ''CLNA Now-Spring
+    2020'', ''4 YR GRANT APP. July, 2020 - June 2024'', ''REVISIT CLNA/REVISE APP. Spring 2022'' and ''IMPLEMENT STRATEGIES
+    2020-2024'', exist only in the picture) and pages 20 and 24 (charts); the PDF also has large images on pages 18, 23, 25,
+    26 and 141, which were not each looked at; pages 141, 153, 154, 192 and 232 print the headings of timelines and blank
+    fillable template tables. Those pictures and blank fields add no text here.'
+  jurisdiction: vermont
+  slice:
+    section_start: VERMONT STATE PLAN (2020-2024)
+    section_end_before: (end of file)
+- id: vt-perkins-plan-revisions-2024
+  sha256: "9cb461eda853343e4e98789ede938a2d2ab90fe80d084a966763f0760be0d4ae"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-perkins-v-state-plan-public-comment-2024_0.pdf
+  format: pdf
+  citation: The Vermont Agency of Education Seeks Public Comments on Proposed Revisions to its Perkins V State Plan, issue
+    date March 1, 2024 (public comment March 1 to April 1, 2024)
+  title: The Vermont Agency of Education Seeks Public Comments on Proposed Revisions to its Perkins V State Plan
+  identity_text: Public Comments on Proposed Revisions to its Perkins V State Plan
+  doc_type: perkins_plan
+  issuing_body: Vermont Agency of Education, the eligible agency
+  tags:
+  - accountability
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'A Perkins document the Agency posts (the 2026 notice is newer): the full text of the changes proposed to
+    the 2020 plan in March 2024 (deleted state performance indicators, revised numerator and denominator definitions for two
+    postsecondary indicators, a replacement for pages 67 to 69 on the state determined levels of performance, and a chart
+    of technical corrections and changes in practice for 2024-2025).'
+  currency_note: 'A 15-page notice read from the PDF linked by the Agency''s page ''Perkins V State Plan for Public Comment
+    2024'' (fetched through the Fetcher on 2026-12-04; the page was the ticket''s lead). It is a proposal: its own text has
+    a bracketed placeholder where ''a summary of the public comment period and a response to comments received will be added'',
+    so it is not the adopted revision. Whether the Agency adopted these revisions, and ED approved them, is UNVERIFIED (no
+    page fetched in this run says). The Agency''s Perkins V page now also prints a 2026 notice (vt-perkins-plan-revisions-2026)
+    for the 2026-2027 levels. Where the notice retypes the Plan Guide''s prompts (''Criteria 1'' and ''Criteria 2'' in its
+    replacement for pages 67 to 69), those lines are not mirrored.'
+  jurisdiction: vermont
+  slice:
+    section_start: LEADERSHIP | SUPPORT | OVERSIGHT
+    section_end_before: (end of file)
+- id: vt-perkins-plan-revisions-2026
+  sha256: "fc0013c7adecdbd394446d90b1413914d073096701cb7ee883a9101ec625ab28"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-perkins-v-state-plan-public-comment-2026.pdf
+  format: pdf
+  citation: The Vermont Agency of Education Seeks Public Comments on Proposed Revisions to its Perkins V State Plan, issued
+    March 2, 2026 (public comment March 2 to March 27, 2026)
+  title: The Vermont Agency of Education Seeks Public Comments on Proposed Revisions to its Perkins V State Plan (2026)
+  identity_text: Public Comments on Proposed Revisions to its Perkins V State Plan
+  doc_type: perkins_plan
+  issuing_body: Vermont Agency of Education, the eligible agency
+  tags:
+  - accountability
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The newest Perkins document the Agency''s Perkins V page prints (''2026 Perkins V State Plan''): the proposed
+    state determined levels of performance for the 2026-2027 school year, with the growth bands, the comparison states and
+    the indicator-by-indicator targets.'
+  currency_note: 'An 8-page notice read from the PDF that the Agency''s document page ''2026 Perkins V State Plan'' (https://education.vermont.gov/document/2026-perkins-v-state-plan)
+    links, fetched through the Fetcher on 2026-12-04; footer ''(Issued: March 2, 2026)''. It is a proposal for public comment
+    (March 2 to March 27, 2026); whether the Agency adopted these levels is UNVERIFIED: no page fetched in this run says.
+    It prints no ''Criteria'' prompt lines.'
+  jurisdiction: vermont
+- id: vt-perkins-plan-approval-letter-2020
+  sha256: "b4352aa4f7a34a5e182672b41e85866116b715789cc2b18cea018402c84ed387"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-vermont-perkins-state-plan-approval-letter.pdf
+  format: pdf
+  citation: U.S. Department of Education, Secretary of Education, letter approving the Vermont 4-year State Plan under Perkins
+    V, May 29, 2020
+  title: Vermont Perkins State Plan Approval Letter
+  identity_text: I am pleased to approve the Vermont 4-year State Plan
+  doc_type: perkins_plan
+  issuing_body: U.S. Department of Education (letter posted by the Vermont Agency of Education)
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The federal approval of the 2020 plan: it says what the approval covers (Fiscal Years 2020-23 as the letter
+    states) and what it does not (it is not a finding that the plan meets the civil rights requirements). The Agency''s Perkins
+    V page links it as ''the letter of approval''.'
+  currency_note: A one-page letter dated May 29, 2020, read from the PDF that the Agency's document page 'Vermont Perkins
+    State Plan Approval Letter' links (fetched through the Fetcher on 2026-12-04). It is a federal letter held on the state's
+    host as a record of the plan's approval; the letter's date is printed on a line of its own and is not read as a version.
+  jurisdiction: vermont
+- id: vt-vsa-16-ch-37
+  sha256: "f7c0b872c78b8ea3f7fbb05ce3a6b4844e14d9c373ddaf656342026fea8733af"
+  url: https://legislature.vermont.gov/statutes/fullchapter/16/037
+  format: html
+  citation: 16 V.S.A. chapter 37, sections 1521 to 1593
+  title: 'Title 16, Chapter 037: Career Technical Education'
+  identity_text: 'Chapter 037: Career Technical Education'
+  doc_type: statute
+  issuing_body: Vermont General Assembly (Vermont Statutes Online, an unofficial copy of the Vermont Statutes Annotated as
+    the site says)
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - credit-transfer
+  - educators
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'The state''s CTE chapter, taken whole (spec, Corpus rules 4): every section is CTE law. Subchapter 1 states
+    the policy and definitions (secondary, adult and postsecondary CTE, regional CTE centers); subchapter 2 makes the State
+    Board responsible for CTE, sets minimum standards and the evaluation of centers and courses of study; subchapter 3 sets
+    the duties of local boards that run centers, regional advisory boards and credits; subchapter 4 student eligibility and
+    tuition; subchapter 5 state financial assistance (tuition reduction, transportation, salary assistance and reporting);
+    subchapter 5A regional career technical center school districts (the alternative governance structure); subchapter 6 postsecondary
+    career technical education.'
+  currency_note: Read from the Legislature's full-chapter page, fetched through the Fetcher on 2026-12-04. The page says it
+    includes the actions of the 2026 session and is an unofficial copy of the Vermont Statutes Annotated provided as a convenience;
+    that banner is not part of the text. Repealed sections are printed as the page prints them.
+  jurisdiction: vermont
+- id: vt-vsa-16-ch-39
+  sha256: "9a22d6224835f7240a436962a16bdcb67a9bc72a27ec56dbd01eb611a808d68a"
+  url: https://legislature.vermont.gov/statutes/fullchapter/16/039
+  format: html
+  citation: 16 V.S.A. chapter 39, sections 1601 to 1605
+  title: 'Title 16, Chapter 039: Vermont Student Apprenticeship Program'
+  identity_text: 'Chapter 039: Vermont Student Apprenticeship Program'
+  doc_type: statute
+  issuing_body: Vermont General Assembly (Vermont Statutes Online, an unofficial copy of the Vermont Statutes Annotated as
+    the site says)
+  tags:
+  - work-based-learning
+  - governance
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The school-based student apprenticeship program: a school board may run it with the regional advisory board''s
+    approval, using a licensed student apprenticeship coordinator, State Board adopted industry competency standards and worksite
+    mentors. It is work-based learning in Vermont''s CTE system (rule 2370 defines student apprenticeship as one of its programs),
+    not apprenticeship registration, which stays out of the corpus (spec, Out).'
+  currency_note: Read from the Legislature's full-chapter page, fetched through the Fetcher on 2026-12-04, with the same banner
+    as chapter 37, which is not part of the text.
+  jurisdiction: vermont
+- id: vt-sbe-rule-2370
+  sha256: "e8f7455817a028f09cb240e8150ba94c168d6f2bfe52b86742ba50638d31bb58"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-state-board-rules-series-2370.pdf
+  format: pdf
+  citation: State Board of Education Rules, Series 2370 (CVR 22-000-007), rules 2370 to 2398
+  title: Series 2370 - Career and Technical Education State Board Regulations
+  identity_text: Series 2370 - Career and Technical Education State Board Regulations
+  doc_type: rule
+  issuing_body: Vermont State Board of Education (rules published by the Agency of Education)
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - accountability
+  - special-populations
+  - career-advising
+  - educators
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'The State Board''s CTE rule, taken whole: definitions, entitlement to technical education, statewide provision
+    and service regions, adult and postsecondary programming, governance of centers, quality criteria and new program approval
+    (2380), pre-tech programs, program completion and the State Board''s approved competency lists (2383), work-based learning,
+    tuition and cost rules, and state support (2395). Statutory authority 16 V.S.A. chapter 37.'
+  currency_note: 'The 35-page PDF the Agency''s State Board Rules page links as ''Series 2370 - Career and Technical Education''
+    (fetched through the Fetcher on 2026-12-04; the PDF''s metadata date is 2016-09-26). It prints ''Effective Date: [original
+    effective date not provided]'' and amendments of August 15, 1994, January 7, 1997, July 28, 2000 and February 15, 2002
+    (Secretary of State Rule Log numbers), so no effective date is recorded. The Agency''s CTE page calls the same file ''Rule
+    2380 - Quality Criteria for Technical Education Programs & New Program Approval'' and links it, because 2380 is one of
+    its rules. Whether a later amendment exists is UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-sbe-rule-2120-3
+  sha256: "233e8a9307c11fdfa90f7ac4906fcc90866aa49ac480ddcd27987350761f64f6"
+  url: https://education.vermont.gov/sites/aoe/files/documents/sbe-final-adopted-rule-2000-clean-version-06-18-24.pdf
+  format: pdf
+  citation: State Board of Education Rules, Series 2000 (CVR 22-000-003), rule 2120.3
+  title: 2120.3. Career Technical Education (Education Quality Standards)
+  identity_text: 2120.3. Career Technical Education
+  doc_type: rule
+  issuing_body: Vermont State Board of Education (rules published by the Agency of Education)
+  tags:
+  - governance
+  - career-advising
+  - credit-transfer
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: '2120.3. Career Technical Education
+
+      '
+    section_end_before: '2120.4. Personalized Learning Plans
+
+      '
+  why_relevant: 'The one CTE-specific rule of the Education Quality Standards (a general rule, so cut as one section, spec
+    Out): school districts serving grades 9 to 12 must coordinate with their designated career technical center, keep eligibility
+    requirements equitable and accessible, give career counseling, and treat credits and grades from an approved CTE course
+    under 16 V.S.A. section 1545.'
+  currency_note: Cut from the 23-page 'FINAL ADOPTED RULE' file of June 18, 2024 that the State Board Rules page links as
+    'Series 2000 - Education Quality Standards' (fetched through the Fetcher on 2026-12-04). Rule 2120.3 is the one provision
+    of the file headed career technical education; its definition in the file and other mentions of CTE centers are inside
+    general provisions, which stay out.
+  jurisdiction: vermont
+- id: vt-licensing-5231-2
+  sha256: "456b37c3d371f784230b062fb1aac27b155823c58b230bcba2914d32d7a11cab"
+  url: https://education.vermont.gov/sites/aoe/files/documents/Rules%20Governing%20the%20Licensing%20of%20Educators.pdf
+  format: pdf
+  citation: Vermont Standards Board for Professional Educators, Rules Governing the Licensing of Educators and the Preparation
+    of Educational Professionals (Series 5000; Licensing Rules, Revised 2024), rules 5231.2 and 5231.3
+  title: '5231.2 and 5231.3: Requirements for Career Technical Education endorsements and for Career Technical Education Directors'
+  identity_text: 5231.2 An applicant for a Career Technical Education endorsement (17)
+  doc_type: rule
+  issuing_body: Vermont Standards Board for Professional Educators (rules published by the Agency of Education)
+  tags:
+  - educators
+  - level-secondary
+  - level-adult
+  recheck: monthly
+  slice:
+    section_start: 5231.2 An applicant for a Career Technical Education endorsement (17)
+    section_end_before: 5231.4 Applicants for the Junior ROTC Instructor
+  why_relevant: Exempts a Career Technical Education endorsement applicant from the bachelor's degree, sets the work experience
+    that qualifies for the Apprenticeship License and the Level I License (including the Transportation CTE sub-endorsement
+    in Driver and Traffic Safety Education), and the three years of teaching a Career Technical Education Director needs for
+    an additional administrative endorsement.
+  currency_note: 'Cut from the 223-page Licensing Rules PDF (each page footed ''Revised 2024'') that the Agency''s page ''Rules
+    Governing the Licensing of Educators and the Preparation of Educational Professionals'' links and the State Board Rules
+    page lists as Series 5000 (fetched through the Fetcher on 2026-12-04). The rule is a section of a general educator licensing
+    rule, cut as a section (spec, Out: general teacher licensure except its CTE-specific provisions). The first page of the
+    223-page file prints ''LICENSING RULES Effective date: September 25, 2024''; that page is not part of this cut, so effective_date
+    is empty here (a hook sees only the cut''s text).'
+  jurisdiction: vermont
+- id: vt-licensing-5340
+  sha256: "456b37c3d371f784230b062fb1aac27b155823c58b230bcba2914d32d7a11cab"
+  url: https://education.vermont.gov/sites/aoe/files/documents/Rules%20Governing%20the%20Licensing%20of%20Educators.pdf
+  format: pdf
+  citation: Vermont Standards Board for Professional Educators, Rules Governing the Licensing of Educators and the Preparation
+    of Educational Professionals (Series 5000; Licensing Rules, Revised 2024), rule 5340
+  title: 5340 Apprenticeship License for Individuals Seeking Licensure as Career Technical Educators
+  identity_text: 5340 Apprenticeship License for Individuals Seeking Licensure as Career Technical Educators
+  doc_type: rule
+  issuing_body: Vermont Standards Board for Professional Educators (rules published by the Agency of Education)
+  tags:
+  - educators
+  - level-secondary
+  - level-adult
+  recheck: monthly
+  slice:
+    section_start: 5340 Apprenticeship License for Individuals Seeking Licensure as Career
+    section_end_before: '5350 Temporary Licenses: Provisional Licenses and Endorsements'
+  why_relevant: 'The route into CTE teaching for a practitioner hired by a career technical center: the Professional Learning
+    Plan with an approved career technical teacher education program, the Apprenticeship License valid up to four years, its
+    extension, and the licences required in human services and driver education.'
+  currency_note: 'Cut from the 223-page Licensing Rules PDF (each page footed ''Revised 2024'') that the Agency''s page ''Rules
+    Governing the Licensing of Educators and the Preparation of Educational Professionals'' links and the State Board Rules
+    page lists as Series 5000 (fetched through the Fetcher on 2026-12-04). The rule is a section of a general educator licensing
+    rule, cut as a section (spec, Out: general teacher licensure except its CTE-specific provisions). The first page of the
+    223-page file prints ''LICENSING RULES Effective date: September 25, 2024''; that page is not part of this cut, so effective_date
+    is empty here (a hook sees only the cut''s text).'
+  jurisdiction: vermont
+- id: vt-licensing-5440-17
+  sha256: "456b37c3d371f784230b062fb1aac27b155823c58b230bcba2914d32d7a11cab"
+  url: https://education.vermont.gov/sites/aoe/files/documents/Rules%20Governing%20the%20Licensing%20of%20Educators.pdf
+  format: pdf
+  citation: Vermont Standards Board for Professional Educators, Rules Governing the Licensing of Educators and the Preparation
+    of Educational Professionals (Series 5000; Licensing Rules, Revised 2024), rule 5440-17
+  title: 5440-17 Career Technical Education (endorsement)
+  identity_text: 5440-17 Career Technical Education
+  doc_type: rule
+  issuing_body: Vermont Standards Board for Professional Educators (rules published by the Agency of Education)
+  tags:
+  - educators
+  - level-secondary
+  - level-adult
+  recheck: monthly
+  slice:
+    section_start: '5440-17 Career Technical Education
+
+      '
+    section_end_before: 5440-73 Career Technical Education School Counseling Coordinator
+  why_relevant: 'The Career Technical Education teaching endorsement (17): what the holder is authorized to teach, its sub-endorsements
+    and the competencies and work experience it requires.'
+  currency_note: 'Cut from the 223-page Licensing Rules PDF (each page footed ''Revised 2024'') that the Agency''s page ''Rules
+    Governing the Licensing of Educators and the Preparation of Educational Professionals'' links and the State Board Rules
+    page lists as Series 5000 (fetched through the Fetcher on 2026-12-04). The rule is a section of a general educator licensing
+    rule, cut as a section (spec, Out: general teacher licensure except its CTE-specific provisions). The first page of the
+    223-page file prints ''LICENSING RULES Effective date: September 25, 2024''; that page is not part of this cut, so effective_date
+    is empty here (a hook sees only the cut''s text).'
+  jurisdiction: vermont
+- id: vt-licensing-5440-73
+  sha256: "456b37c3d371f784230b062fb1aac27b155823c58b230bcba2914d32d7a11cab"
+  url: https://education.vermont.gov/sites/aoe/files/documents/Rules%20Governing%20the%20Licensing%20of%20Educators.pdf
+  format: pdf
+  citation: Vermont Standards Board for Professional Educators, Rules Governing the Licensing of Educators and the Preparation
+    of Educational Professionals (Series 5000; Licensing Rules, Revised 2024), rule 5440-73
+  title: 5440-73 Career Technical Education School Counseling Coordinator (endorsement)
+  identity_text: 5440-73 Career Technical Education School Counseling Coordinator
+  doc_type: rule
+  issuing_body: Vermont Standards Board for Professional Educators (rules published by the Agency of Education)
+  tags:
+  - educators
+  - career-advising
+  - level-secondary
+  - level-adult
+  recheck: monthly
+  slice:
+    section_start: '5440-73 Career Technical Education School Counseling Coordinator
+
+      '
+    section_end_before: 5440-87 Career Technical Education Special Needs Coordinator
+  why_relevant: The endorsement for the person who coordinates school counseling for a career technical center, with its competencies.
+  currency_note: 'Cut from the 223-page Licensing Rules PDF (each page footed ''Revised 2024'') that the Agency''s page ''Rules
+    Governing the Licensing of Educators and the Preparation of Educational Professionals'' links and the State Board Rules
+    page lists as Series 5000 (fetched through the Fetcher on 2026-12-04). The rule is a section of a general educator licensing
+    rule, cut as a section (spec, Out: general teacher licensure except its CTE-specific provisions). The first page of the
+    223-page file prints ''LICENSING RULES Effective date: September 25, 2024''; that page is not part of this cut, so effective_date
+    is empty here (a hook sees only the cut''s text).'
+  jurisdiction: vermont
+- id: vt-licensing-5440-87
+  sha256: "456b37c3d371f784230b062fb1aac27b155823c58b230bcba2914d32d7a11cab"
+  url: https://education.vermont.gov/sites/aoe/files/documents/Rules%20Governing%20the%20Licensing%20of%20Educators.pdf
+  format: pdf
+  citation: Vermont Standards Board for Professional Educators, Rules Governing the Licensing of Educators and the Preparation
+    of Educational Professionals (Series 5000; Licensing Rules, Revised 2024), rule 5440-87
+  title: 5440-87 Career Technical Education Special Needs Coordinator (endorsement)
+  identity_text: 5440-87 Career Technical Education Special Needs Coordinator
+  doc_type: rule
+  issuing_body: Vermont Standards Board for Professional Educators (rules published by the Agency of Education)
+  tags:
+  - educators
+  - special-populations
+  - level-secondary
+  - level-adult
+  recheck: monthly
+  slice:
+    section_start: '5440-87 Career Technical Education Special Needs Coordinator
+
+      '
+    section_end_before: 5440-14 Computer Science Educator
+  why_relevant: The endorsement for the person who coordinates special needs services for a career technical center, with
+    its competencies (special populations).
+  currency_note: 'Cut from the 223-page Licensing Rules PDF (each page footed ''Revised 2024'') that the Agency''s page ''Rules
+    Governing the Licensing of Educators and the Preparation of Educational Professionals'' links and the State Board Rules
+    page lists as Series 5000 (fetched through the Fetcher on 2026-12-04). The rule is a section of a general educator licensing
+    rule, cut as a section (spec, Out: general teacher licensure except its CTE-specific provisions). The first page of the
+    223-page file prints ''LICENSING RULES Effective date: September 25, 2024''; that page is not part of this cut, so effective_date
+    is empty here (a hook sees only the cut''s text).'
+  jurisdiction: vermont
+- id: vt-licensing-5440-92
+  sha256: "456b37c3d371f784230b062fb1aac27b155823c58b230bcba2914d32d7a11cab"
+  url: https://education.vermont.gov/sites/aoe/files/documents/Rules%20Governing%20the%20Licensing%20of%20Educators.pdf
+  format: pdf
+  citation: Vermont Standards Board for Professional Educators, Rules Governing the Licensing of Educators and the Preparation
+    of Educational Professionals (Series 5000; Licensing Rules, Revised 2024), rule 5440-92
+  title: 5440-92 Career Technical Center Director (endorsement)
+  identity_text: 5440-92 Career Technical Center Director
+  doc_type: rule
+  issuing_body: Vermont Standards Board for Professional Educators (rules published by the Agency of Education)
+  tags:
+  - educators
+  - level-secondary
+  - level-adult
+  recheck: monthly
+  slice:
+    section_start: 5440-92 Career Technical Center Director
+    section_end_before: 5440-93 Director of Curriculum
+  why_relevant: The administrator endorsement for the director (and assistant director) of a career technical center, with
+    the experience in CTE and in a career cluster it requires.
+  currency_note: 'Cut from the 223-page Licensing Rules PDF (each page footed ''Revised 2024'') that the Agency''s page ''Rules
+    Governing the Licensing of Educators and the Preparation of Educational Professionals'' links and the State Board Rules
+    page lists as Series 5000 (fetched through the Fetcher on 2026-12-04). The rule is a section of a general educator licensing
+    rule, cut as a section (spec, Out: general teacher licensure except its CTE-specific provisions). The first page of the
+    223-page file prints ''LICENSING RULES Effective date: September 25, 2024''; that page is not part of this cut, so effective_date
+    is empty here (a hook sees only the cut''s text).'
+  jurisdiction: vermont
+- id: vt-licensing-5443
+  sha256: "456b37c3d371f784230b062fb1aac27b155823c58b230bcba2914d32d7a11cab"
+  url: https://education.vermont.gov/sites/aoe/files/documents/Rules%20Governing%20the%20Licensing%20of%20Educators.pdf
+  format: pdf
+  citation: Vermont Standards Board for Professional Educators, Rules Governing the Licensing of Educators and the Preparation
+    of Educational Professionals (Series 5000; Licensing Rules, Revised 2024), rules 5443.3 and 5443.4
+  title: '5443.3 and 5443.4 Additional Endorsements: Career Technical Educator sub-endorsements'
+  identity_text: 5443.3 An Educator who holds a Career Technical Educator (17) endorsement,
+  doc_type: rule
+  issuing_body: Vermont Standards Board for Professional Educators (rules published by the Agency of Education)
+  tags:
+  - educators
+  - level-secondary
+  - level-adult
+  recheck: monthly
+  slice:
+    section_start: 5443.3 An Educator who holds a Career Technical Educator (17) endorsement,
+    section_end_before: 5444 Endorsement Standards
+  why_relevant: 'The two CTE paragraphs of the additional-endorsements rule: a Career Technical Educator (17) who adds a sub-endorsement
+    documents work experience (6 years / 12,000 hours or 4 years / 8,000 hours, by the degree held when first licensed) instead
+    of transcript review, and the Transportation CTE sub-endorsement in Driver and Traffic Safety Education has its own work-experience
+    allowance for holders of the Department of Motor Vehicles driver education certification.'
+  currency_note: 'Cut from the 223-page Licensing Rules PDF (each page footed ''Revised 2024'') that the Agency''s page ''Rules
+    Governing the Licensing of Educators and the Preparation of Educational Professionals'' links and the State Board Rules
+    page lists as Series 5000 (fetched through the Fetcher on 2026-12-04). The paragraphs are part of a general educator licensing
+    rule, cut as a section (spec, Out: general teacher licensure except its CTE-specific provisions). The first page of the
+    223-page file prints ''LICENSING RULES Effective date: September 25, 2024''; that page is not part of this cut, so effective_date
+    is empty here (a hook sees only the cut''s text). The cut is paragraphs 5443.3 and 5443.4 only; the general additional-endorsement
+    paragraphs 5443.1 and 5443.2 before them are not CTE-specific.'
+  jurisdiction: vermont
+- id: vt-cte-new-program-approval-prep-2025
+  sha256: "74f3f708791e83ed5e0ba203af513379fe2f964fec6c22bf8077b8a74f5a3af0"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-new-cte-program-approval-application-preparation-document-2025.pdf
+  format: pdf
+  citation: Vermont Agency of Education, New CTE Program Approval Application Preparation Document, issue date August 15,
+    2025
+  title: New CTE Program Approval Application Preparation Document
+  identity_text: New CTE Program Approval Application Preparation Document
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - program-approval
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The Agency's overview of what a regional CTE center submits to get a new program approved under State Board
+    rule 2380 (the CLNA, regional advisory board approval and minutes, the CIP code, the program quality minimums and Tier
+    2 credentials). The Agency's CTE page lists it under the program of study approval process.
+  currency_note: A 3-page PDF fetched through the Fetcher on 2026-12-04. It says it is 'not an application form, but only
+    an overview'; it is held as the program-approval guide that rule 2380 section 3 (the evidence a school submits) corresponds
+    to. The Agency's page for it is titled '... 2025' but its address ends '-2024'.
+  jurisdiction: vermont
+- id: vt-cte-irc-in-vermont
+  sha256: "3762c0098195512614f1123368fe4cfbadf742d10579617024bdb9d9fc61999b"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-industry-recognized-credentials-in-vt.pdf
+  format: pdf
+  citation: Vermont Agency of Education, Industry-Recognized Credentials in Vermont, issued December 1, 2025; revised August
+    21, 2026
+  title: Industry-Recognized Credentials in Vermont
+  identity_text: Industry-Recognized Credentials in Vermont
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - credentials
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Agency''s definition of the two credential lists CTE programs are held to (Tier 1 safety and foundation
+    credentials, with the safety program every center must have under rule 2378.1; Tier 2 postsecondary credentials, which
+    must meet four criteria: valued by employers, stackable, specialized, third party reviewed). It says CTE programs ''are
+    required by State Board Rule and Perkins V'' to offer Tier 2 credentials or dual enrollment credit.'
+  currency_note: 'A 3-page PDF fetched through the Fetcher on 2026-12-04 (its text says ''Issued Date: December 1, 2025; Revised
+    Date: August 21, 2026''). The two lists themselves are Excel workbooks (stubs).'
+  jurisdiction: vermont
+- id: vt-cte-memo-staffing-licensure-2017
+  sha256: "fa2bca4c6d59c58b5796502ce4c50eb5349b8a39aba23a6a6dc09dc85cb96750"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-memo-required-staffing-and-licensure-of-career-technical-educators.pdf
+  format: pdf
+  citation: Vermont Agency of Education, memorandum of the Secretary of Education to the directors of regional career technical
+    education centers, December 8, 2017
+  title: Required Staffing and Licensure of Career Technical Educators
+  identity_text: Required Staffing and Licensure of Career Technical Educators
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - educators
+  - governance
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The Secretary's guidance on the staff State Board rules 2379 and 2380 require a CTE center to employ (director,
+    guidance coordinator, adult services coordinator, co-operative education coordinator, special populations teacher, program
+    instructors) and the endorsement each needs.
+  currency_note: A 3-page memo dated December 8, 2017. The Agency's Regulations page (the CTE section's 'Regulations' page,
+    fetched through the Fetcher on 2026-12-04) lists it under Non-regulatory Guidance; nothing fetched says whether a later
+    memo replaces it.
+  jurisdiction: vermont
+- id: vt-cte-memo-age-exception-2022
+  sha256: "b6060530b54ef60a500b73b9125595fc2eee5979096b5b49af55ab74118d57d1"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-career-tech-ed-age-exception-request-procedure-memo_0.pdf
+  format: pdf
+  citation: Vermont Agency of Education, memorandum of the State Director of Career Technical Education to CTE directors,
+    October 21, 2022
+  title: Age Exception Prior Approval Procedure
+  identity_text: Age Exception Prior Approval Procedure
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - governance
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The procedure for asking the Secretary's prior approval for a student below grade 10 or below the age of 16
+    in a non-graded setting to enter CTE (16 V.S.A. section 1551 criteria).
+  currency_note: A 2-page memo dated October 21, 2022. The Agency's Regulations page (the CTE section's 'Regulations' page,
+    fetched through the Fetcher on 2026-12-04) lists it under Non-regulatory Guidance; nothing fetched says whether a later
+    memo replaces it.
+  jurisdiction: vermont
+- id: vt-cte-memo-idea-enrollment-2011
+  sha256: "5a825a5cfd9e124b6b43f01277edec9fe263ec1582f6948c8b25c618145ac1c6"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-career-tech-enrollment-students-eligible-for-special-education_under_idea_memo.pdf
+  format: pdf
+  citation: Vermont Department of Education, memorandum to special education administrators and CTE center directors, September
+    2011
+  title: Non-Regulatory guidance for CTE center admissions procedures, IEP teams and students eligible for special education
+    and related services under the IDEA
+  identity_text: Non-Regulatory guidance for CTE center admissions procedures
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - special-populations
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The role of IEP teams in the admission of students eligible for special education to a CTE center.
+  currency_note: A 4-page memo dated September 2011 (the Agency was then the Department of Education). The Agency's Regulations
+    page (the CTE section's 'Regulations' page, fetched through the Fetcher on 2026-12-04) lists it under Non-regulatory Guidance;
+    nothing fetched says whether a later memo replaces it.
+  jurisdiction: vermont
+- id: vt-cte-admissions-decision-tree
+  sha256: "199b431ec107b05613939ac0b49aee3e90658fa9b2f2eb7fdc6ca48e3f9c7ae6"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-career-technical-education-admissions-decision-tree.pdf
+  format: pdf
+  citation: Vermont Department of Education, Career and Technical Education Center Admissions Decision Tree (non-regulatory
+    guidance)
+  title: Career and Technical Education Center Admissions Decision Tree
+  identity_text: Career and Technical Education Center Admissions Decision Tree
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - special-populations
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The stage-by-stage admissions process (pre-application, application, decision) that the 2011 memo and the
+    2018 companion refer to.
+  currency_note: A 3-page document that prints no date. The Agency's Regulations page (the CTE section's 'Regulations' page,
+    fetched through the Fetcher on 2026-12-04) lists it under Non-regulatory Guidance; nothing fetched says whether a later
+    memo replaces it.
+  jurisdiction: vermont
+- id: vt-cte-memo-sped-guidance-2018
+  sha256: "af7714d0a0c2e5f19a4e651e6a0920d189cdcac1c5c2c250b6cb4c89a81e0a66"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-memo-special-education-and-cte-guidance-memo-july-2018.pdf
+  format: pdf
+  citation: Vermont Agency of Education, memorandum of the State Directors of Career Technical Education and of Special Education,
+    July 9, 2018
+  title: Special Education and Career Technical Education (CTE) - Non-Regulatory Guidance Companion
+  identity_text: Special Education and Career Technical Education (CTE)
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - special-populations
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The companion to the 2011 admissions memo and decision tree: further guidance for special education teams
+    and CTE center administrators at each admissions stage.'
+  currency_note: A 4-page memo dated July 9, 2018. The Agency's Regulations page (the CTE section's 'Regulations' page, fetched
+    through the Fetcher on 2026-12-04) lists it under Non-regulatory Guidance; nothing fetched says whether a later memo replaces
+    it.
+  jurisdiction: vermont
+- id: vt-cte-memo-open-meeting-law-2021
+  sha256: "34a08f12d0883b4e5f1be79ecf766cf97a3368c747d1ea9734814894fdac119e"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-career-tech-open-meeting-law-memo_0.pdf
+  format: pdf
+  citation: Vermont Agency of Education, memorandum of the State Director of Career Technical Education to CTE center directors,
+    September 30, 2021
+  title: Vermont's Open Meeting Law
+  identity_text: Vermont’s Open Meeting Law
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - governance
+  - level-secondary
+  recheck: quarterly
+  why_relevant: How Vermont's Open Meeting Law (1 V.S.A. sections 310-314) applies to CTE Regional Advisory Board and Program
+    Advisory Committee meetings.
+  currency_note: A 2-page memo dated September 30, 2021. The Agency's Regulations page (the CTE section's 'Regulations' page,
+    fetched through the Fetcher on 2026-12-04) lists it under Non-regulatory Guidance; nothing fetched says whether a later
+    memo replaces it.
+  jurisdiction: vermont
+- id: vt-cte-memo-competency-task-lists-2014
+  sha256: "3c0b5c63851d06dc2e64d7c1dbb91ed9bfe05d593f1b42c25319455f7ba38ad2"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-career-tech-competency-and-task-memo.pdf
+  format: pdf
+  citation: Vermont Department of Education, memorandum of the CTE Workgroup Coordinator to regional CTE center directors,
+    March 20, 2014
+  title: Retention of Competency & Task Lists in Programs with State Approved Technical Skill Assessments
+  identity_text: Retention of Competency & Task Lists in Programs with State Approved Technical Skill Assessments
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: What the Agency expects of centers about competency and task lists when a program has a state-approved end-of-program
+    technical skill assessment (16 V.S.A. section 1532(b) and the State Board's competency rules). The Agency's Career Clusters
+    page links it as the Competency and Task List Memo.
+  currency_note: A 2-page memo dated 3/20/2014. The Agency's Regulations page (the CTE section's 'Regulations' page, fetched
+    through the Fetcher on 2026-12-04) lists it under Non-regulatory Guidance; nothing fetched says whether a later memo replaces
+    it.
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-advanced-manufacturing
+  sha256: "cd837d2d14bbe288c3c552b9890b204b22297682b1ceb3f1892cefcb58617291"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-advanced-manufacturing-manufacturing-mechatronics-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Advanced
+    Manufacturing, Manufacturing, Mechatronics CTE Programs'
+  title: 'Critical Proficiencies: Advanced Manufacturing, Manufacturing, Mechatronics CTE Programs'
+  identity_text: Advanced Manufacturing, Manufacturing, Mechatronics CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-advanced-manufacturing-manufacturing-mechatronics-proficiency-summary''
+    row (page https://education.vermont.gov/documents/cte-advanced-manufacturing-manufacturing-mechatronics-proficiency-summary,
+    fetched through the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-automotive
+  sha256: "28b62674b68744f403721a087941992b258943b37d7746a896b72a4bd2651d83"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-automotive-diesel-technology-auto-body-collision-proficiency-summary_0.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Automotive
+    Technology, Diesel Technology, Auto Body Collision CTE Programs'
+  title: 'Critical Proficiencies: Automotive Technology, Diesel Technology, Auto Body Collision CTE Programs'
+  identity_text: Automotive Technology, Diesel Technology, Auto Body Collision CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-automotive-diesel-technology-auto-body-collision-proficiency-summary''
+    row (page https://education.vermont.gov/documents/cte-automotive-diesel-technology-auto-body-collision-proficiency-summary,
+    fetched through the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-aviation-maintenance-technician
+  sha256: "8061854e209c8dfadf33c802ed972e8d92f14378110ab0b892df284732a8cf01"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-aviation-maintenance-technician-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Aviation
+    Maintenance Technician CTE Programs'
+  title: 'Critical Proficiencies: Aviation Maintenance Technician CTE Programs'
+  identity_text: Aviation Maintenance Technician CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-aviation-maintenance-technician-proficiency-summary'' row
+    (page https://education.vermont.gov/documents/cte-aviation-maintenance-technician-proficiency-summary, fetched through
+    the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-business
+  sha256: "1001c68a67f1896f656e60b880344d06d4e6db5a8be6b20fbf2f1c675a73e716"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-business-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Business
+    CTE Programs'
+  title: 'Critical Proficiencies: Business CTE Programs'
+  identity_text: Business CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-business-proficiency-summary'' row (page https://education.vermont.gov/documents/cte-business-proficiency-summary,
+    fetched through the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-carpentry
+  sha256: "1bfd156fed3279161d17374af39719869931afd2f92fc2ab0ec184c2d1df3450"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-carpentry-construction-building-trades-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Carpentry,
+    Construction, Building Trades CTE Programs'
+  title: 'Critical Proficiencies: Carpentry, Construction, Building Trades CTE Programs'
+  identity_text: Carpentry, Construction, Building Trades CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-carpentry-construction-building-trades-proficiency-summary''
+    row (page https://education.vermont.gov/documents/cte-carpentry-construction-building-trades-proficiency-summary, fetched
+    through the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-cosmetology
+  sha256: "3445e1bf72168bf8089fabb53a3576aa443d6ae8c7dce57bcffb310713e9264c"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-cosmetology-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Cosmetology
+    CTE Programs'
+  title: 'Critical Proficiencies: Cosmetology CTE Programs'
+  identity_text: Cosmetology CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-cosmetology-proficiency-summary'' row (page https://education.vermont.gov/documents/cte-cosmetology-proficiency-summary,
+    fetched through the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-culinary-arts
+  sha256: "629c71481c47df3a71d3975942ad95d85b545ce2bfc83b75a88822c618597093"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-culinary-arts-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Culinary
+    Arts CTE Programs'
+  title: 'Critical Proficiencies: Culinary Arts CTE Programs'
+  identity_text: Culinary Arts CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-culinary-arts-proficiency-summary'' row (page https://education.vermont.gov/documents/cte-culinary-arts-proficiency-summary,
+    fetched through the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-digital-and-visual-arts
+  sha256: "f33d2ee913810a3cb8ff7fad9a99953b00371e975f6cdb6edcf63daf0dacfc41"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-digital-and-visual-arts-proficiency-summary_0.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Digital
+    and Visual Arts CTE Programs'
+  title: 'Critical Proficiencies: Digital and Visual Arts CTE Programs'
+  identity_text: Digital and Visual Arts CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-digital-and-visual-arts-proficiency-summary'' row (page
+    https://education.vermont.gov/documents/cte-digital-and-visual-arts-proficiency-summary, fetched through the Fetcher on
+    2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-diversified-agriculture
+  sha256: "3e3ecc72d0412b48781aee907029ccf4a94085912376c264d818b6423275c612"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-diversified-agriculture-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Diversified
+    Agriculture CTE Programs'
+  title: 'Critical Proficiencies: Diversified Agriculture CTE Programs'
+  identity_text: Diversified Agriculture CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-diversified-agriculture-proficiency-summary'' row (page
+    https://education.vermont.gov/documents/cte-diversified-agriculture-proficiency-summary, fetched through the Fetcher on
+    2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-electrical-hvac-plumbing
+  sha256: "4981ceee9a53101ec0111f1ea8dbfc84be0f27e76ee3245575225d91f74bfb2d"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-electrical-hvac-plumbing-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Electrical,
+    HVAC, Plumbing CTE Programs'
+  title: 'Critical Proficiencies: Electrical, HVAC, Plumbing CTE Programs'
+  identity_text: Electrical, HVAC, Plumbing CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-electrical-hvac-plumbing-proficiency-summary'' row (page
+    https://education.vermont.gov/documents/cte-electrical-hvac-plumbing-proficiency-summary, fetched through the Fetcher
+    on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-engineering
+  sha256: "c18813d6551e0fad078933f7b1f3e3887ec606a5b9de538df309f36966d5fef7"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-engineering-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Engineering
+    CTE Programs'
+  title: 'Critical Proficiencies: Engineering CTE Programs'
+  identity_text: Engineering CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-engineering-proficiency-summary'' row (page https://education.vermont.gov/documents/cte-engineering-proficiency-summary,
+    fetched through the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-forestry-natural-resources
+  sha256: "b2f649ad438679a26fca3cffbaba21a30787701630b8ea1c36112e4e27f446bf"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-forestry-natural-resources-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Forestry,
+    Natural Resources CTE Programs'
+  title: 'Critical Proficiencies: Forestry, Natural Resources CTE Programs'
+  identity_text: Forestry, Natural Resources CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-forestry-natural-resources-proficiency-summary'' row (page
+    https://education.vermont.gov/documents/cte-forestry-natural-resources-proficiency-summary, fetched through the Fetcher
+    on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-health-sciences
+  sha256: "c5512aaaafd292c4a267f00bfa2e5ac6dc1f78ce1c864458e6b4d9a1be1dbbe5"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-health-sciences-dental-assisting-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Health
+    Science and Dental Assisting CTE Programs'
+  title: 'Critical Proficiencies: Health Science and Dental Assisting CTE Programs'
+  identity_text: Health Science and Dental Assisting CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-health-sciences-dental-assisting-proficiency-summary'' row
+    (page https://education.vermont.gov/documents/cte-health-sciences-dental-assisting-proficiency-summary, fetched through
+    the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-heavy-equipment
+  sha256: "e462b4a53cc81dacbeb128e17a899ecc81c394f144e0132ee7f494f6922c9e91"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-heavy-equipment-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Heavy Equipment
+    CTE Programs'
+  title: 'Critical Proficiencies: Heavy Equipment CTE Programs'
+  identity_text: Heavy Equipment CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-heavy-equipment-proficiency-summary'' row (page https://education.vermont.gov/documents/cte-heavy-equipment-proficiency-summary,
+    fetched through the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-human-services
+  sha256: "36ea2cf35f1788a4d7b95d4bda7fffd18e096677458924261151a103f21360bd"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-human-services-childhood-education-teacher-education-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Human Services,
+    Childhood Education, Teacher Education CTE Programs'
+  title: 'Critical Proficiencies: Human Services, Childhood Education, Teacher Education CTE Programs'
+  identity_text: Human Services, Childhood Education, Teacher Education CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-human-services-childhood-education-teacher-education-proficiency-summary''
+    row (page https://education.vermont.gov/documents/cte-human-services-childhood-education-teacher-education-proficiency-summary,
+    fetched through the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-information-technology
+  sha256: "8691b580e2b8b4a12150916727ca6cb70d965999969ebd56a6a8d856c8d6a2fb"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-information-technology-proficiency-summary-july-2023.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Information
+    Technology CTE Programs'
+  title: 'Critical Proficiencies: Information Technology CTE Programs'
+  identity_text: Information Technology CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-informaton-technology-proficiency-summary'' row (page https://education.vermont.gov/documents/cte-informaton-technology-proficiency-summary,
+    fetched through the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-law-public-safety
+  sha256: "3657126bb597f23711abf3c53f4044b5b7d42f0aa6208ece1254d0bc9e07995d"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-law-public-safety-emergency-and-fire-services-proficiency-summary-july-2023.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Law, Public
+    Safety, Emergency and Fire Services CTE Programs'
+  title: 'Critical Proficiencies: Law, Public Safety, Emergency and Fire Services CTE Programs'
+  identity_text: Law, Public Safety, Emergency and Fire Services CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-law-enforcement-public-safety-emergency-and-fire-services-proficiency-summary''
+    row (page https://education.vermont.gov/documents/cte-law-enforcement-public-safety-emergency-and-fire-services-proficiency-summary,
+    fetched through the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-pre-tech-exploratory
+  sha256: "33421a287e2f3cd79afe93e07096b3852f6b4bced311857912d2036eb4708b7c"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-pre-tech-exploratory-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Pre-Tech
+    Exploratory CTE Programs'
+  title: 'Critical Proficiencies: Pre-Tech Exploratory CTE Programs'
+  identity_text: Pre-Tech Exploratory CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-pre-tech-exploratory-proficiency-summary'' row (page https://education.vermont.gov/documents/cte-pre-tech-exploratory-proficiency-summary,
+    fetched through the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-pre-tech-foundational
+  sha256: "bd43520eeafc387a7b8aa37b3add804341e6ccac443ca32c98996f6b9263d32e"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-pre-tech-foundational-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Pre-Tech
+    Foundational CTE Programs'
+  title: 'Critical Proficiencies: Pre-Tech Foundational CTE Programs'
+  identity_text: Pre-Tech Foundational CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-pre-tech-foundational-proficiency-summary'' row (page https://education.vermont.gov/documents/cte-pre-tech-foundational-proficiency-summary,
+    fetched through the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-outdoor-recreation
+  sha256: "409796f8f63b091fd0148e8633312cf425d3ea5fbfc1a3b80b83077dd076918f"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-outdoor-recreation-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Outdoor
+    Recreation CTE Programs'
+  title: 'Critical Proficiencies: Outdoor Recreation CTE Programs'
+  identity_text: Outdoor Recreation CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-outdoor-recreation-proficiency-summary'' row (page https://education.vermont.gov/documents/cte-outdoor-recreation-proficiency-summary,
+    fetched through the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-proficiencies-welding
+  sha256: "d59f03078997ac21dc84ee0cb7d8f996eacc99b9847d2e664502ff31279d3060"
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-cte-welding-proficiency-summary.pdf
+  format: pdf
+  citation: 'Vermont Agency of Education, Vermont Career Technical Education (CTE) Program Critical Proficiencies: Welding
+    CTE Programs'
+  title: 'Critical Proficiencies: Welding CTE Programs'
+  identity_text: Welding CTE Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The Critical Proficiencies for this program area: the essential knowledge, skills and abilities CTE students
+    must show to complete the program, with career ready practices, anchor and program technical standards, academic alignment
+    and program elements. State Board rule 2383.1 bases each technical education program on a competency list approved by
+    the State Board, and the Agency''s CTE page says state-approved programs ''must align with Vermont''s program proficiency
+    documents''.'
+  currency_note: 'Linked from the Agency''s CTE page as its ''cte-welding-proficiency-summary'' row (page https://education.vermont.gov/documents/cte-welding-proficiency-summary,
+    fetched through the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
+  jurisdiction: vermont
+- id: vt-cte-tier-1-list
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-website-safety-foundation-ircs-tier-1-sy-2026-27.xlsx
+  format: xlsx
+  citation: Vermont Agency of Education, Vermont CTE Programs Approved Safety/Foundation Credentials (Tier 1), SY 2026-27
+  title: Vermont CTE Programs Approved Safety/Foundation Credentials (Tier 1) SY 2026-27
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - credentials
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'An Excel workbook (.xlsx): this corpus has no .xlsx reader (Word and PDF only), so the file was not fetched.
+    Its address is the one the Agency''s page prints (document page https://education.vermont.gov/documents/safety-foundation-tier-1-list).'
+  why_relevant: The approved safety and foundation credential list per CTE program area, which the Agency's credential sheet
+    ties to the safety program required by rule 2378.1.
+  jurisdiction: vermont
+- id: vt-cte-tier-2-list
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-post-secondary-credentials-tier-2-irc-sy-2026-27.xlsx
+  format: xlsx
+  citation: Vermont Agency of Education, Vermont CTE Programs Approved Post-Secondary Credentials (Tier 2), SY 2026-27
+  title: Vermont CTE Programs Approved Post-Secondary Credentials (Tier 2) SY 2026-27
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - credentials
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'An Excel workbook (.xlsx): this corpus has no .xlsx reader (Word and PDF only), so the file was not fetched.
+    Its address is the one the Agency''s page prints (document page https://education.vermont.gov/documents/edu-post-secondary-credentials-tier-2-irc).'
+  why_relevant: The approved postsecondary industry-recognized credentials per CTE program area (a designation list the Agency's
+    credential sheet makes the standard for state-approved programs).
+  jurisdiction: vermont
+- id: vt-cte-program-quality-minimums
+  url: https://education.vermont.gov/sites/aoe/files/documents/edu-program-quality-minimums.xlsx
+  format: xlsx
+  citation: Vermont Agency of Education, Program Quality Minimums Chart, SY 2026-2027
+  title: Program Quality Minimums Chart SY 2026-2027
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - program-approval
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'An Excel workbook (.xlsx): this corpus has no .xlsx reader (Word and PDF only), so the file was not fetched.
+    Its address is the one the Agency''s page prints (document page https://education.vermont.gov/document/program-quality-minimums-chart).'
+  why_relevant: The minimum program quality requirements for each CTE program of study; the Agency's CTE page says state-approved
+    CTE programs must meet them.
+  jurisdiction: vermont
+- id: vt-cte-new-program-interest-form
+  url: https://forms.office.com/Pages/ResponsePage.aspx?id=O5O0IK26PEOcAnDtzHVZxhRSI3LzJkJFkE1B0-6uuOBURU1RQjBIMDZBVEVPMkkxTUQzMFlITjVLRS4u
+  format: html
+  citation: Vermont Agency of Education, New Program Approval Interest Form
+  title: New Program Approval Interest Form
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form (a Microsoft Forms response page): out by type (spec, Out: kept as stubs). Linked from the Agency''s
+    CTE page; not fetched, and the host is not a state host.'
+  why_relevant: 'The first step of new program approval: a center submits the interest form, then meets the CTE team and receives
+    the application form.'
+  jurisdiction: vermont
+- id: vt-perkins-public-comment-form
+  url: https://forms.office.com/Pages/ResponsePage.aspx?id=O5O0IK26PEOcAnDtzHVZxnlodZZLtgtInA8iYeuuSJtUMlEwUVdJNjZGVERCRjhWNk9WWVZHSVBJRS4u
+  format: html
+  citation: Vermont Agency of Education, Public Comment Form for the proposed revisions to the Perkins V State Plan
+  title: Perkins V State Plan Public Comment Form
+  doc_type: perkins_plan
+  issuing_body: Vermont Agency of Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form (a Microsoft Forms response page): out by type (spec, Out: kept as stubs). Linked from the 2024 revisions
+    notice; not fetched, and the host is not a state host.'
+  why_relevant: How the public commented on the 2024 proposed revisions (comments closed April 1, 2024).
+  jurisdiction: vermont
+- id: watch-vt-aoe-cte-page
+  url: https://education.vermont.gov/learning/flexible-pathways/career-technical-education/career-and-technical-education
+  format: html
+  citation: Agency of Education, Career Technical Education Programs page
+  title: Career Technical Education Programs
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The Agency''s CTE page: program types, program of study elements, the approved credential lists, program
+    quality minimums, the proficiency documents and the new program approval process (every link reconciled in seeded entries
+    or left_out).'
+  jurisdiction: vermont
+- id: watch-vt-aoe-perkins-v-page
+  url: https://education.vermont.gov/learning/flexible-pathways/career-technical-education/perkins-v
+  format: html
+  citation: Agency of Education, Perkins V page
+  title: Perkins V
+  doc_type: perkins_plan
+  issuing_body: Vermont Agency of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The Agency''s index of its Perkins V documents: the plan, the approval letter, the revision notices (2024,
+    2026) and the twelve plan summary documents. A newly posted adopted revision or plan shows up here first (every row reconciled
+    in seeded entries or left_out).'
+  jurisdiction: vermont
+- id: watch-vt-aoe-cte-regulations-page
+  url: https://education.vermont.gov/learning/flexible-pathways/career-technical-education/career-and-technical-education-regulations
+  format: html
+  citation: Agency of Education, Career and Technical Education Regulations page
+  title: Career and Technical Education Regulations
+  doc_type: procedure
+  issuing_body: Vermont Agency of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The Agency''s list of the CTE statute, the State Board rules (2370 through 2398), its non-regulatory guidance
+    memos and the federal civil rights (methods of administration) material: a new or replaced memo shows up here (every row
+    reconciled in seeded entries or left_out).'
+  jurisdiction: vermont
+- id: watch-vt-sbe-rules-index
+  url: https://education.vermont.gov/state-board-councils/state-board/rules
+  format: html
+  citation: Agency of Education, State Board Rules page
+  title: State Board Rules
+  doc_type: rule
+  issuing_body: Vermont Agency of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The index of the State Board''s rule series (and the Standards Board''s Series 5000): a new CTE rule, or
+    a newly posted edition of Series 2370 or 2000, shows up here first (every row reconciled in seeded entries or left_out).'
+  jurisdiction: vermont
+- id: watch-vt-perkins-plan-page
+  url: https://education.vermont.gov/documents/vermont-perkins-v-state-plan-2020-2024
+  format: html
+  citation: Agency of Education, Vermont Perkins V State Plan 2020-2024 document page
+  title: Vermont Perkins V State Plan 2020-2024
+  doc_type: perkins_plan
+  issuing_body: Vermont Agency of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The document page of record for the plan PDF: a re-posted or replaced plan changes it.'
+  jurisdiction: vermont
+- id: watch-vt-perkins-revisions-page
+  url: https://education.vermont.gov/documents/perkins-v-state-plan-public-comment-2024
+  format: html
+  citation: Agency of Education, Perkins V State Plan for Public Comment 2024 document page
+  title: Perkins V State Plan for Public Comment 2024
+  doc_type: perkins_plan
+  issuing_body: Vermont Agency of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The document page of the 2024 proposed revisions notice: an adopted revision or a response to the comments
+    would show up here or on a sibling page.'
+  jurisdiction: vermont
+- id: watch-vt-vsa-ch-37
+  url: https://legislature.vermont.gov/statutes/chapter/16/037
+  format: html
+  citation: Vermont Statutes Online, Title 16 chapter 37 section list
+  title: 'Title 16, Chapter 037: Career Technical Education (section list)'
+  doc_type: statute
+  issuing_body: Vermont General Assembly (Vermont Statutes Online, an unofficial copy of the Vermont Statutes Annotated as
+    the site says)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The chapter''s section list: a section added or repealed shows up here.'
+  jurisdiction: vermont
+- id: watch-vt-vsa-ch-39
+  url: https://legislature.vermont.gov/statutes/chapter/16/039
+  format: html
+  citation: Vermont Statutes Online, Title 16 chapter 39 section list
+  title: 'Title 16, Chapter 039: Vermont Student Apprenticeship Program (section list)'
+  doc_type: statute
+  issuing_body: Vermont General Assembly (Vermont Statutes Online, an unofficial copy of the Vermont Statutes Annotated as
+    the site says)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The chapter''s section list: a section added or repealed shows up here.'
+  jurisdiction: vermont
+- id: watch-vt-vsbpe-licensing-rules-page
+  url: https://education.vermont.gov/documents/vsbpe-rules-governing-the-licensing-of-educators-and-preparation-of-educational-professionals-6-11-2021
+  format: html
+  citation: Agency of Education, Rules Governing the Licensing of Educators document page
+  title: Rules Governing the Licensing of Educators and the Preparation of Educational Professionals
+  doc_type: rule
+  issuing_body: Vermont Agency of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The document page of the Licensing Rules PDF the six CTE rule cuts come from: a new edition changes it (the
+    address still carries ''6-11-2021'', but the PDF''s pages are footed ''Revised 2024'').'
+  jurisdiction: vermont
+left_out:
+- text: 'State Board Rules page (education.vermont.gov/state-board-councils/state-board/rules, fetched through the Fetcher
+    on 2026-12-04), all 32 rows reconciled one by one. Seeded: ''Series 2370 - Career and Technical Education'' (https://education.vermont.gov/documents/state-board-rules-series-2370)
+    as vt-sbe-rule-2370; ''Series 2000 - Education Quality Standards'' (https://education.vermont.gov/documents/sbe-final-adopted-rule-2000-clean-version-06-18-24)
+    as the one rule 2120.3 (vt-sbe-rule-2120-3); ''Series 5000 - Licensing of Educators and the Preparation of Educational
+    Professionals'' (https://education.vermont.gov/documents/vsbpe-rules-governing-the-licensing-of-educators-and-preparation-of-educational-professionals-6-11-2021)
+    as six rule cuts (vt-licensing-*). Every other row is left out in the next items, with whether its file was read.'
+- text: 'State Board Rules rows whose files were fetched and searched for the CTE terms in _meta/domain.yml, and left out
+    because the terms are inside general provisions: ''Series 2200 - Independent School Program Approval'' (https://education.vermont.gov/documents/edu-sbe-rule-series-2200-final-rule)
+    (45 pages; one requirement that an independent school give the regional CTE center the names and addresses of publicly
+    funded students and comply with Rule 2370, inside the school-approval rule); ''Series 1100 - State Department of Education''
+    (https://education.vermont.gov/documents/state-board-rules-series-1100) (4 pages; a statement of the old Department''s
+    organization that mentions an ''Adult & Vocational Education'' division and a ''Secondary Vocational Education Unit'');
+    ''Series 3000 - School District Organization'' (https://education.vermont.gov/documents/state-board-rules-series-3000)
+    (one passing mention of ''special and vocational'' students in an enrollment count); ''Series 9100 - Net Cost Per Pupil''
+    (https://education.vermont.gov/documents/state-board-rules-series-9100) (excludes ''area vocational/technical center expenditures''
+    from the net cost per pupil calculation: general school finance, not a CTE rule).'
+- text: 'State Board Rules rows whose files were fetched and searched for the CTE terms in _meta/domain.yml and which print
+    none: ''Series 1200 - State Board of Education'' (https://education.vermont.gov/documents/state-board-rules-series-1200);
+    ''Series 2300 - Length of School Day and Year; Vermont GED; Driver Education'' (https://education.vermont.gov/documents/state-board-rules-series-2300);
+    ''Series 2500 - School Accountability System Based on Student Achievement'' (https://education.vermont.gov/documents/state-board-rules-series-2500);
+    ''Series 4000 - Pupils'' (https://education.vermont.gov/documents/state-board-rules-series-4000); ''Series 7000 - Relationship
+    with Public, Other Agencies, and Institutions'' (https://education.vermont.gov/documents/state-board-rules-series-7000);
+    ''Series 9200 - Full-time Equivalent Enrollment of Pupils'' (https://education.vermont.gov/documents/state-board-rules-series-9200).'
+- text: 'State Board Rules rows left out by title without fetching the file (not CTE by title): ''Series 1300 - Special Education
+    Finance and Census-Based Funding'' (https://education.vermont.gov/documents/state-board-rules-series-1300); ''Series 2360-
+    Special Education Rules'' (https://education.vermont.gov/documents/VT-State-Board-of-Education-Rule-Series-2360); ''Series
+    2600 - Prekindergarten Education'' (https://education.vermont.gov/documents/state-board-rules-series-2600); ''Series 3400
+    - Proposals for Alternative Structures Under Act 46 (2015)'' (https://education.vermont.gov/documents/state-board-rules-series-3400);
+    ''Series 4500 - Use of Restraint and Seclusion in Schools'' (https://education.vermont.gov/documents/state-board-rules-series-4500);
+    ''Series 6000 - School Buildings and Sites'' (https://education.vermont.gov/documents/state-board-rules-series-6000);
+    ''Series 6001 - 6005 - School Bus Idling'' (https://education.vermont.gov/documents/state-board-rules-series-6001-6005);
+    ''Series 6300 - General Rules for Prequalification of Bidders on Contracts over $ 500,000'' (https://education.vermont.gov/documents/state-board-rules-series-6300);
+    ''Series 6400 - Construction Management'' (https://education.vermont.gov/documents/state-board-rules-series-6400); ''Series
+    8100 - School Lunch Programs'' (https://education.vermont.gov/documents/state-board-rules-series-8100); ''Series 8200
+    - Child and Adult Care Food Program'' (https://education.vermont.gov/documents/state-board-rules-series-8200); ''Series
+    9000 - Public Bids'' (https://education.vermont.gov/documents/state-board-rules-series-9000); ''Series 9300 - Allowable
+    and Extraordinary Transportation Expenditures'' (https://education.vermont.gov/documents/state-board-rules-series-9300);
+    ''Series 9400 - Sliding Scales Calculation'' (https://education.vermont.gov/documents/state-board-rules-series-9400);
+    ''Series 9500 - Reporting Students for Whom English Is Not the Primary Language Under the Equal Education Opportunity
+    Act'' (https://education.vermont.gov/documents/state-board-rules-series-9500); ''Series 10000 - Coordination of Services
+    to Children and Adolescents with a Severe Emotional Disturbance'' (https://education.vermont.gov/documents/state-board-rules-series-10000);
+    ''Uniform School Calendar'' (https://education.vermont.gov/documents/state-board-rules-uniform-school-calendar); ''Unsafe
+    School Choice Option Policy'' (https://education.vermont.gov/documents/state-board-rules-unsafe-school-choice-option-policy).
+    Judged by title only, so a CTE provision inside one of them would be missed: UNVERIFIED.'
+- text: 'State Board Rules row ''Series 2400 - Vermont Adult Education Rules'' (https://education.vermont.gov/documents/state-board-rules-series-2400):
+    adult education under WIOA Title II is owned by corpus 2 (spec, Out); the file was not fetched.'
+- text: 'Licensing Rules (Series 5000) provisions that mention CTE and are not seeded, because they sit inside general licensing
+    provisions (spec, Out: general teacher licensure except its CTE-specific provisions): 5231.4 to 5231.6 (the Junior ROTC,
+    nurse and add-on endorsement requirements, one of which names CTE holders in a general baccalaureate rule) and the provisional
+    and emergency license provisions that name CTE endorsements. The seeded cuts are the rules whose own heading is a CTE
+    endorsement or license (5231.2 and 5231.3, 5340, 5440-17, 5440-73, 5440-87, 5440-92) and the two CTE paragraphs of the
+    additional-endorsements rule, 5443.3 (a Career Technical Educator adding a sub-endorsement) and 5443.4 (the Transportation
+    CTE sub-endorsement), held as vt-licensing-5443.'
+- text: 'Statutes: Title 16 chapters 37 and 39 are seeded whole. Chapter 73 (Vermont Agricultural and Technical Institute,
+    https://legislature.vermont.gov/statutes/fullchapter/16/073, which the chapter 73 page https://legislature.vermont.gov/statutes/chapter/16/073
+    links) was fetched and prints only ''Sections 2221-2228. Repealed. 1961, No. 247'' (left out: repealed). 16 V.S.A. sections
+    941 (http://legislature.vermont.gov/statutes/section/16/023/00941) and 944 (https://legislature.vermont.gov/statutes/section/16/023/00944),
+    linked by the Agency''s Flexible Pathways page, were fetched and read: 941 is the general Flexible Pathways Initiative
+    (career and career technical education is one item in its list of opportunities) and 944 is the dual enrollment program,
+    which corpus 4 owns (spec, Boundaries). Title 16''s other chapters and the other titles of the Vermont Statutes were not
+    read beyond the chapter list at http://legislature.vermont.gov/statutes/title/16; chapter 3 (State Board of Education)
+    and chapter 72 (Vermont State Colleges) were not opened and may hold CTE provisions: UNVERIFIED, and the owner may name
+    a section to add.'
+- text: 'The Agency''s CTE page rows (the page fetched through the Fetcher on 2026-12-04), reconciled. Seeded or stubbed:
+    the two credential lists (vt-cte-tier-1-list, vt-cte-tier-2-list), ''Industry Recognized Credentials in Vermont Resource
+    Sheet'' (vt-cte-irc-in-vermont), ''Program Quality Minimums Chart'' (vt-cte-program-quality-minimums), the 21 proficiency
+    summaries (vt-cte-proficiencies-*), ''Rule 2380 - Quality Criteria for Technical Education Programs & New Program Approval''
+    (the link goes to Series 2370, vt-sbe-rule-2370), ''New Program Approval Interest Form'' (vt-cte-new-program-interest-form)
+    and ''New CTE Program Approval Application Preparation Document'' (vt-cte-new-program-approval-prep-2025).'
+- text: 'The Agency''s CTE page rows left out: the five student organization links (https://educatorsrising.org/, http://www.fbla-pbl.org/,
+    http://www.ffa.org/, http://www.skillsusa.org/, https://www.vthosa.org/) and ''Information on the CTSO organizations in
+    Vermont'' (http://vtctso.com/), which are third-party sites, not state instruments; ''Dual Enrollment Webpage'' (https://education.vermont.gov/node/249),
+    a dual enrollment page owned by corpus 4 and not fetched; ''archived versions'' of the proficiency-based graduation requirements
+    lists (https://education.vermont.gov/document/pre-2025-archived-pbgr-lists), archived lists, so not in force (not fetched);
+    ''Non-Traditional Changes Memo'' (https://education.vermont.gov/documents/career-tech-nontraditional-changes-memo, PDF
+    https://education.vermont.gov/sites/aoe/files/documents/edu-career-tech-nontraditional-changes-memo.pdf, fetched and read):
+    a one-page memo of August 1, 2013 that applies the Perkins IV Table 3 nontraditional crosswalk to four programs from the
+    2013-14 year. It is an agency memo about a federal table of an Act that Perkins V replaced, and whether it is still applied
+    is UNVERIFIED, so it is not held (spec, Corpus rules 8: in force only); the owner may add it as a policy. The page body''s
+    two school calendars, ''Regional Education CTE School Calendar (2026-2027)'' (https://education.vermont.gov/documents/edu-master-regional-calendar-2026-2027)
+    and ''(2025-2026)'' (https://education.vermont.gov/documents/edu-master-regional-calendar-2025-2026), are annual calendars
+    of the regional centers (an operating calendar, not a CTE rule or policy); they were not fetched.'
+- text: The Flexible Pathways page (https://education.vermont.gov/learning/flexible-pathways, fetched and read) was used for
+    the statute links above; its other rows (dual enrollment, early college, work-based learning, the flexible pathways toolkit,
+    linked as node pages) are not CTE instruments or belong to corpus 4 and were not opened.
+- text: 'Perkins plan: the DOL WIOA State Plan Portal was not requested, because no page fetched in this run prints an address
+    for it (a bare host name is not an address). The ticket says Vermont''s WIOA 2024 plan is combined without Perkins; this
+    was not checked in this run. The Perkins-only plan is held from the Agency''s own files. Whether the Agency adopted the
+    March 2024 proposed revisions or the March 2026 ones, and whether an adopted plan after 2020-2024 is posted, is UNVERIFIED:
+    the Agency''s Perkins V page (watched as watch-vt-aoe-perkins-v-page) prints the plan, the approval letter, the 2026 notice
+    and twelve plan summary documents, and no adopted revision. The parts of the plan submission held in ED''s log-in portal
+    (cover page as filed, assurances, budget as filed) were not looked at and are not stubbed here: the owner should decide
+    whether to add a stub once exports are obtained (spec, Perkins plans 4, #11).'
+- text: 'The 2020 plan PDF and the 2024 notice are held whole, each read through the state''s hook: they are not laid out
+    in the federal Plan Guide''s blocks, so none is cut, but where they retype the Guide''s prompts for the state determined
+    levels of performance as ''Criteria 1'' to ''Criteria 3'' lines (the plan''s pages 67, 68 and 70; the notice''s replacement
+    for pages 67 to 69), those lines are not mirrored (spec, Perkins plans 2). The plan''s headings carry the Guide''s item
+    numbers in brackets (for example ''Required Narrative D: [3]'') and stay, as they are the Agency''s own headings. The
+    plan includes its own appendices (the local application and CLNA templates, the budget and allocation tables); they are
+    part of the Agency''s published file and are not split off.'
+- text: 'Executive orders: none seeded. No page fetched in this run prints an address for the Governor''s executive orders
+    (the Legislature''s site prints https://governor.vermont.gov/ as a link to the Governor''s site, which was not requested
+    because the site root is not an index of orders). Whether a Vermont executive order governs CTE is not established: the
+    owner may supply the order list address.'
+- text: 'State and system board policy: the State Board''s page (https://education.vermont.gov/state-board-councils/state-board,
+    fetched and read) lists membership, meetings, annual reports, a vision statement and a statewide plan under Act 46; none
+    is titled as a CTE policy and the files were not opened. The State Board''s memos and statements tag page (https://education.vermont.gov/tags/memos-state-board-education)
+    and its meeting minutes were not opened. The Vermont State Colleges'' and Community College of Vermont''s policies were
+    not looked for: no fetched page printed an address for their policy library, and the corpus excludes the instruments of
+    individual colleges (spec, Out); whether a system policy governs CTE is UNVERIFIED.'
+- text: 'Agency of Education Rules page (https://education.vermont.gov/schools/education-laws/aoe-rules, fetched and read):
+    its only row is ''District Quality Standards - Rule Series 100'' (https://education.vermont.gov/document/district-quality-standards-rule-series-100),
+    a general district rule that was not opened and is not CTE by title.'
+- text: The Education Laws page (https://education.vermont.gov/schools/education-laws, fetched and read) was used to find
+    the State Board Rules page and Title 16; its other rows (reports, policies, ESSA, records retention, critical dates) were
+    not opened and are not CTE by title.
+- text: 'Rule 2370''s text is also filed with the Secretary of State (its own footer says ''Secretary of State Rule Log''
+    and gives the CVR number 22-000-007). The Secretary of State''s host was not requested: no fetched page prints an address
+    for the rule on that host, and the Agency''s copy is an official state source.'
+- text: 'The CTE section''s other pages (printed in the side navigation of the Agency''s CTE page; each fetched through the
+    Fetcher on 2026-12-04 and read), reconciled. Perkins V (https://education.vermont.gov/learning/flexible-pathways/career-technical-education/perkins-v)
+    and Regulations (https://education.vermont.gov/learning/flexible-pathways/career-technical-education/career-and-technical-education-regulations)
+    are watched (watch-vt-aoe-perkins-v-page, watch-vt-aoe-cte-regulations-page) and every row is reconciled in the items
+    below and in the seeded entries. Initiatives (https://education.vermont.gov/learning/flexible-pathways/career-technical-education/career-and-technical-education-initiatives)
+    describes federal and state grants (Math-in-CTE, the Perkins core indicators page, an equipment grant of $500,000 a year,
+    and other state grants) in web text, and its Perkins State Plan tab links the 2009-era Perkins IV plan (see the next item);
+    it is not an instrument and was not watched or held: the owner may add it as a procedure, and the rows of its state grants
+    section beyond the first screen were not itemised. Strategic Vision (https://education.vermont.gov/learning/flexible-pathways/career-technical-education/strategic-vision)
+    is a web-text statement of the 2018 vision and goals the held plan itself prints (the plan''s page 32), so it adds no
+    instrument. Career Clusters (https://education.vermont.gov/learning/flexible-pathways/career-technical-education/career-clusters)
+    lists competency and task lists and assessment blueprints for programs by cluster: 14 documents on its first screen (https://education.vermont.gov/documents/career-tech-standards-agricultural-mechanics,
+    .../career-tech-standards-diversified-agriculture, .../career-tech-standards-environmental-technology, .../career-tech-standards-agriculture-food-and-natural-resources-career-cluster-pretech,
+    .../career-tech-standards-natural-resources, .../career-tech-standards-forestrynatural-resources, .../career-tech-standards-horticulture,
+    .../career-tech-standards-ag-food-natural-resources-blueprint, .../career-cluster-heating-ventilation-ac, .../career-tech-standards-carpentry-blueprint,
+    .../career-tech-standards-visual-arts-blueprint, .../career-tech-standards-business-management-blueprint, .../career-tech-standards-health-science-blueprint,
+    .../career-tech-standards-culinary-arts-blueprint, .../career-tech-standards-information-technology-blueprint, all under
+    https://education.vermont.gov/documents/) and the Competency and Task List Memo (held as vt-cte-memo-competency-task-lists-2014).
+    The page says it adds cluster material as it is reviewed; the lists were not fetched (the 21 proficiency summaries the
+    CTE page links are held instead as the competency lists in use), and whether they are current is UNVERIFIED.'
+- text: 'The Perkins V page''s rows (https://education.vermont.gov/learning/flexible-pathways/career-technical-education/perkins-v),
+    reconciled. Held: the plan, the 2026 notice (vt-perkins-plan-revisions-2026) and the approval letter (vt-perkins-plan-approval-letter-2020).
+    The 2024 notice is held and is reached from a different page. Left out: ''State Plan Summary Document 1'' to ''12'' (https://education.vermont.gov/documents/cte-perkins-v-state-plan-summary-document-1-cte-vision-and-goals,
+    -2-perkins-purpose-and-intent, -3-size-scope-and-quality, -4-career-pathways-and-programs-of-study, -5-key-definitions-and-criteria,
+    -6-comprehensive-local-needs-assessment, -7-federal-program-vision-and-goals-crosswalk, -8-general-accountability-special-populations-provisions,
+    ''summary-document%209-accountability-secondary'', -10-accountability-post-secondary, -11-requirements-and-limitations-on-uses-of-funds,
+    -12-budget-and-allocations, all under https://education.vermont.gov/documents/cte-perkins-v-state-plan-summary-document...):
+    the Agency''s own extracts of the plan it publishes whole, not fetched; whether any differs from the plan''s text is UNVERIFIED.
+    ''Comprehensive Local Needs Self-Assessment'' (https://education.vermont.gov/documents/cte-perkins-v-comprehensive-local-needs-self-assessment)
+    and ''GMS Appendix - Definitions for the Web'' (https://education.vermont.gov/gms-appendix-definitions-for-the-web) were
+    not fetched (a fillable self-assessment, and a grants-management appendix). The ''Public Comment Form'' is a Microsoft
+    Forms page behind a Microsoft safelinks address (not requested; see the stub vt-perkins-public-comment-form). The federal
+    links (https://www.congress.gov/115/plaws/publ224/PLAW-115publ224.pdf, https://www.acteonline.org/wp-content/uploads/2018/08/PerkinsV_One-Pager_082418.pdf)
+    are not state sources (Perkins V itself is in federal-reference).'
+- text: 'The Regulations page''s rows (https://education.vermont.gov/learning/flexible-pathways/career-technical-education/career-and-technical-education-regulations),
+    reconciled. Held: 16 V.S.A. chapter 37 (vt-vsa-16-ch-37), State Board rules 2370 through 2398 (vt-sbe-rule-2370) and the
+    six non-regulatory guidance memos (vt-cte-memo-staffing-licensure-2017, vt-cte-memo-age-exception-2022, vt-cte-memo-idea-enrollment-2011,
+    vt-cte-admissions-decision-tree, vt-cte-memo-sped-guidance-2018, vt-cte-memo-open-meeting-law-2021; the staffing memo''s
+    page https://education.vermont.gov/memos/required-staffing-and-licensure-career-technical-educators is an excerpt that
+    links the full memo). Left out: ''Vermont''s Perkins State Plan'' (https://education.vermont.gov/node/440, which answered
+    with the Initiatives page); ''Vermont''s state profile'' (https://perkins.ed.gov/pims/DataExplorer/) and the federal laws
+    and guidance links (https://cte.ed.gov/legislation/perkins-v, http://www2.ed.gov/about/offices/list/ocr/docs/vocre.html,
+    https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-act-of-1964, https://www.ed.gov/laws-and-policy/civil-rights-laws/title-ix-and-sex-discrimination,
+    https://www.ed.gov/laws-and-policy/individuals-disabilities/section-504, http://www.ada.gov/2010_regs.htm), which are
+    federal sources, not this state''s; ''requested a waiver'' / ''this waiver'' (https://education.vermont.gov/documents/perkins-covid19-fiscal-waiver,
+    a page that links a PDF; a May 1, 2020 request to waive federal grant requirements for the COVID-19 emergency, time-limited,
+    not fetched); and ''Vermont''s Approved Targeting Plan'' (https://education.vermont.gov/documents/career-tech-methods-of-administration-targeting-plan,
+    a page that links a PDF named for 2016-2018, so a plan whose period has ended, not fetched; whether a later one exists
+    is UNVERIFIED). The page''s civil rights Methods of Administration program text (a program review schedule and an onsite
+    review process) is web text, not an instrument, and was not held: the owner may add it as a procedure.'
+- text: 'Perkins IV (2006) plan: the Agency''s ''Perkins State Plan'' page (https://education.vermont.gov/documents/career-tech-state-plan,
+    linked by the Initiatives page; its PDF https://education.vermont.gov/sites/aoe/files/documents/edu-career-tech-state-plan.pdf
+    was fetched and its first page read) is the 140-page state plan under the Carl D. Perkins Career and Technical Education
+    Act of 2006 (its cover page names the Department of Education and a signature block ''effective August 2009''). Perkins
+    V replaced that Act, so it is not in force and is not held (spec, Corpus rules 8: in force only); the Agency still posts
+    it, so the owner may add it as a historical document. ''Construction Planning Guide'' (https://education.vermont.gov/node/230,
+    which answered at https://education.vermont.gov/schools/construction/state-aid, a general school construction state-aid
+    page) is school finance, not CTE.'
