@@ -68,5 +68,12 @@ def test_the_conversion_notes_say_what_is_not_transcribed_and_where_the_effectiv
     assert "Effective Date" in notes and "not part of the enrolled text" in notes
 
 
+def test_the_notes_claim_nothing_about_the_acts_sections_and_name_the_field_that_is_empty():
+    """The hook serves every Public Act page, so it may not say what only one act is (that its words are one new Section)."""
+    notes = ingest.conversion_notes(SRC, "html", act(PA_249))
+    assert "one new Section" not in notes and "its one" not in notes
+    assert "the document's effective_date is empty" in notes and "Effective Date: 1/1/2026" in notes
+
+
 def test_a_statute_prints_no_effective_date_through_the_shared_reader():
     assert states.effective_date(act(PA_249), "statute", "illinois") is None

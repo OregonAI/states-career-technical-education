@@ -1005,7 +1005,7 @@ sources:
     the host''s TLS chain supplement, but the act changes existing law (Section 10-19.05 of the School Code, 105 ILCS 5/10-19.05, in full) and the page shows
     the words it deletes in strike-through and the words it adds underlined. Plain text keeps both (the page reads ''approved directed by an educator'' where
     the act replaces ''directed'' with ''approved''), which is not the law the act enacts; no convention for marking struck words is decided, and the state
-    reader refuses such a page. The snapshot was not kept. A stub until the owner decides how deletions are written (a rule that would reach every
+    reader refuses such a page. No snapshot is kept (it is not a document); the full page as fetched is committed as the test fixture tests/fixtures/illinois/public-act-104-0250.html. A stub until the owner decides how deletions are written (a rule that would reach every
     amendatory act) or supplies the enrolled text.'
   why_relevant: ISBE's CTE page says Public Act 104-0250 requires school districts to update their attendance policies to let students
     take part in supervised conferences, competitions and work-based learning and have it counted in required clock hours. The

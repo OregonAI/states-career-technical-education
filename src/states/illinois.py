@@ -172,12 +172,14 @@ def act_page_to_text(raw: bytes) -> str:
 
 
 def _act_notes(src, text):
+    last = text.rstrip("\n").splitlines()[-1]
+    field = last if last.startswith("Effective Date:") else "Effective Date:"
     return (f"Text of {src['citation']} as the Illinois General Assembly's page on www.ilga.gov prints the enrolled act, read with "
             f"the shared HTML reader: one line per printed line of the act (the page wraps the act at about 60 characters, and "
-            f"its lines are kept as printed), the site's menus, language list and footer left out. The page underlines the words "
-            f"the act adds, which is the text of its one new Section; the underlining is not transcribed. "
-            f"The last line, 'Effective Date:', is the field the page prints after the act, not part of the enrolled text; "
-            f"the shared reader gives a statute no effective_date, so the field is empty.")
+            f"its lines are kept as printed), the site's menus, language list and footer left out. Where the page underlines words "
+            f"(the convention for words an act adds), the underlining is not transcribed. "
+            f"The last line, '{field}', is the field the page prints after the act, not part of the enrolled text; "
+            f"the shared reader gives a statute no effective date, so the document's effective_date is empty.")
 
 
 def to_text(raw, fmt, doc_type, slice_, host):
