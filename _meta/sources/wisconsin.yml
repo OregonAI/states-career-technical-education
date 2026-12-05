@@ -2526,8 +2526,7 @@ sources:
   - level-postsecondary
   recheck: quarterly
   stub: true
-  stub_reason: 'A spreadsheet (xlsx). No xlsx reader exists: the toolkit (v1.38.0) sniffs these bytes as xlsx, and the ingester refuses them with
-    "xlsx is not a format this corpus can read" (checked 2026-11-19 against the file served at the url). It is also a blank workbook to fill in.
+  stub_reason: 'A spreadsheet (xlsx). It is a blank workbook to fill in, so out by type (spec, Out). The corpus reads Excel workbooks (src/xlsx_reader.py), so the 2026-11-19 check that the ingester refused these bytes no longer holds and the reader is not what stops it.
     Kept as a stub rather than converted by hand.'
   why_relevant: The workbook for the measurable objectives of a Strengthening Programs project.
 - id: wi-wtcs-apprenticeship-grant-report
@@ -2647,8 +2646,7 @@ sources:
   - level-postsecondary
   recheck: quarterly
   stub: true
-  stub_reason: 'A spreadsheet (xlsx). No xlsx reader exists: the toolkit (v1.38.0) sniffs these bytes as xlsx, and the ingester refuses them with
-    "xlsx is not a format this corpus can read" (checked 2026-11-19 against the file served at the url). It is also a blank workbook to fill in.
+  stub_reason: 'A spreadsheet (xlsx). It is a blank workbook to fill in, so out by type (spec, Out). The corpus reads Excel workbooks (src/xlsx_reader.py), so the 2026-11-19 check that the ingester refused these bytes no longer holds and the reader is not what stops it.
     Kept as a stub rather than converted by hand.'
   why_relevant: The participant form for the Occupational Competency program.
 - id: wi-mou-cte-career-pathways-2016

@@ -17,7 +17,7 @@
 # ending in a newline is a whole printed line. The state's to_text hook cuts at the first occurrence of section_start and stops before the next section_end_before
 # (Series 2000 rule 2120.3; seven entries of the 223-page Licensing Rules).
 # Proficiency summaries: 21 PDFs the CTE page links, each a competency list the State Board approves under rule 2383.1 (the approval date is not printed).
-# The two credential lists and the program quality chart are Excel workbooks (no reader): stubs. Two forms are stubs.
+# The two credential lists and the program quality chart are Excel workbooks; the tier 1 list and the program quality minimums are documents since the Excel reader, tier 2 is a stub held for the owner (see its reason). Two forms are stubs.
 # No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms ("career and technical education", "technical education" (which
 # Vermont's "career technical education" contains), "CTE", "program of study", "work-based learning").
 sources:

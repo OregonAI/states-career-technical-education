@@ -957,8 +957,7 @@ sources:
   recheck: quarterly
   stub: true
   stub_reason: 'Fetched through the Fetcher on 2026-12-04: the address answers with an Excel workbook (xlsx, 33,537 bytes, one
-    sheet of SOC Code, SOC Name, CIP Code and CIP Name columns). This corpus has no .xlsx reader (a spreadsheet is a stub until
-    the toolkit has one). The designation list is the list the Workforce Pell Guidelines (seeded) name as Appendix B, and that appendix is mirrored in full in tx-thecb-wfp-guidelines (363 SOC rows, the workbook''s 364 rows less its header), so the same list is already held as text.'
+    sheet of SOC Code, SOC Name, CIP Code and CIP Name columns). The corpus reads Excel workbooks (src/xlsx_reader.py), so the reader is not what stops it. The designation list is the list the Workforce Pell Guidelines (seeded) name as Appendix B, and that appendix is mirrored in full in tx-thecb-wfp-guidelines (363 SOC rows, the workbook''s 364 rows less its header), so the same list is already held as text.'
   why_relevant: The designation list of occupations and programs eligible for Workforce Pell consideration, which the Guidelines'
     certification process requires a program to match.
 - id: watch-tx-dol-plan-page
@@ -1160,7 +1159,7 @@ left_out:
     a copyright and terms-of-use notice that limits reproduction to Texas public school districts, charter schools, education service
     centers and Texas residents for personal use, with written approval required of other private entities and of any entity outside
     Texas), the CTE course change log (a change document), the Program of Study FAQ, the Program of Study Tip Sheet, the Programs
-    of Study Change Crosswalk (an .xlsx workbook, no reader) and a TXVSN flyer. The page links 65 PDFs of statewide and regional
+    of Study Change Crosswalk (an .xlsx workbook, not fetched) and a TXVSN flyer. The page links 65 PDFs of statewide and regional
     programs of study (one fetched, Carpentry, revised November 2025, three pages): 19 TAC 74.1005 (seeded) makes the Level 3 and
     Level 4 courses of a statewide program of study matter for funding, but the PDFs print each program''s courses, certifications
     and occupations in side-by-side columns, which the shared PDF reader (pdftotext -layout) interleaves line by line, so they

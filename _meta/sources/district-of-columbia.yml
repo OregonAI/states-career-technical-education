@@ -577,7 +577,7 @@ sources:
   recheck: quarterly
   stub: true
   stub_reason: 'A form or blank template for an LEA or school to fill in (spec, Out: forms and blank templates are kept as stubs; Corpus rules 6). Fetched through the Fetcher on 2026-12-04 and read: a spreadsheet
-    with instructions and an empty data table by career cluster and school (an Excel file, which this corpus does not read).'
+    with instructions and an empty data table by career cluster and school (an Excel file; it stays a stub because a blank form is out by type, not because Excel cannot be read).'
   tags:
   - program-approval
   - programs-of-study
@@ -594,7 +594,7 @@ sources:
   recheck: quarterly
   stub: true
   stub_reason: 'A form or blank template for an LEA or school to fill in (spec, Out: forms and blank templates are kept as stubs; Corpus rules 6). Fetched through the Fetcher on 2026-12-04 and read: a spreadsheet
-    template of career clusters, course levels and school sites with blank cells (an Excel file, which this corpus does not read).'
+    template of career clusters, course levels and school sites with blank cells (an Excel file; it stays a stub because a blank form is out by type, not because Excel cannot be read).'
   tags:
   - program-approval
   - programs-of-study

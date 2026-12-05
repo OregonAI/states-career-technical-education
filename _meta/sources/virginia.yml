@@ -161,7 +161,7 @@ sources:
   - level-secondary
   recheck: quarterly
   stub: true
-  stub_reason: 'A macro-enabled Excel workbook (.xlsm) that eligible recipients complete: a form, out by type, and the repo has no Excel reader. The address is the
+  stub_reason: 'A macro-enabled Excel workbook (.xlsm) that eligible recipients complete: a form, out by type, and the reader refuses a macro-enabled workbook. The address is the
     one plan block b prints (it prints it for two links, ''Virginia Perkins V Local Application'' and this title); it was not fetched.'
   why_relevant: 'A Perkins V local application or needs assessment form that the plan''s block b links for eligible recipients to complete and submit (section 134
     of Perkins V); a blank form or template is out by type (spec, Out: kept as stubs, not documents).'
@@ -1003,8 +1003,7 @@ left_out:
     route).'
 - text: 'The CTE Resource Center''s Resources page links ''CTE Course Sequences'' (a Google Sheets address) and ''2026-2027 CTE Career Cluster and Subcluster Course
     Alignment'' (https://www.cteresource.org/media/alsfxsfm/2026-2027-cte-career-cluster-and-subcluster-course-alignment-updated-83126-v2.xlsx). Fetched: no. Course
-    sequence and alignment lists are designation lists, but no fetched instrument makes them binding, the hosts are not a state agency''s own, and the repo has no
-    Excel reader.'
+    sequence and alignment lists are designation lists, but no fetched instrument makes them binding, the hosts are not a state agency''s own, and the lists were not fetched.'
 - text: Plan block c links the Department's newsletter article 'Virginia Update Newsletter Article 2024-25-226' (https://content.govdelivery.com/accounts/VADOE/bulletins/3a3dafe#PerkinsV),
     a news bulletin, and block d links a U.S. Senate committee report on congress.gov (federal, out). Neither fetched.
 - text: Plan block b names the VCCS Policy Manual and VCCS policies for postsecondary occupational-technical programs and the curriculum approval pathway (institutional

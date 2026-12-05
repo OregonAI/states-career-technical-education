@@ -904,7 +904,7 @@ left_out:
 - text: 'NJDOE Perkins V page (watched), rows left out. The allocations workbooks (secondary and postsecondary, FY25, FY26 and
     FY27: six .xlsx files) and the statewide performance data workbooks (''Perkins State Wide Performance Data Definitions'', ''Secondary
     SY23-24'', ''Postsecondary SY22-23 submitted in 2024''): annual figure sets for years that have ended or are not yet final
-    (spec, Corpus rules 8) and self-reported Consolidated Annual Report data (spec, Out), and the corpus has no spreadsheet reader.
+    (spec, Corpus rules 8) and self-reported Consolidated Annual Report data (spec, Out). The corpus reads Excel workbooks now, so the reader is not what leaves them out.
     The ''Guidelines for Allowable Costs'' text printed on the page itself (allowable and unallowable costs, a quick decision checklist,
     supplanting): the Office''s annual guidance on the page, which says the Office ''reserves the right to determine'' what is
     allowable and cites no instrument that makes it binding; it is read when the page changes (the page is watched). ''Additional
