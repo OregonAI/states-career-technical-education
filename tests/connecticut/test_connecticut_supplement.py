@@ -47,6 +47,18 @@ def test_end_of_file_does_not_swallow_a_section_that_follows():
         section("Sec. 10-95r.", "(end of file)")
 
 
+def test_end_of_file_refuses_non_statute_lines_that_follow_the_last_history_note():
+    """On the real page only the navigation table follows 10-98b's History note (it is skipped). A line of any other kind
+    after it (a footer, a notice) is not the section's text and must not be swallowed by the cut: the cut is refused."""
+    assert SUP.rstrip().endswith(b"</html>") and b"</table>\r\n</div>" in SUP
+    tail = b'<p>Copyright notice that is not statute text.</p>\r\n</div>'
+    bad = SUP.replace(b"</table>\r\n</div>", b"</table>\r\n" + tail, 1)
+    assert bad != SUP
+    with pytest.raises(ValueError, match="follows the last History"):
+        states.to_text(bad, "html", "statute", jurisdiction="connecticut", host="www.cga.ct.gov",
+                       slice_={"section_start": "Sec. 10-98b.", "section_end_before": "(end of file)"})
+
+
 SRC = {"id": "ct-statute-10-95r", "jurisdiction": "connecticut", "doc_type": "statute", "format": "html",
        "url": SUP_URL, "citation": "Conn. Gen. Stat. Sec. 10-95r",
        "title": "Executive director of the Technical Education and Career System",

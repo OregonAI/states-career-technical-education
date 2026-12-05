@@ -85,6 +85,19 @@ def test_without_the_marked_runs_the_act_reads_as_the_law_it_enacts():
     assert "[deleted" not in law and "[added" not in law
 
 
+def _tiny_act(row: str) -> bytes:
+    return ('<html><body class="xsl"><table class="xsl"><tr><td>' + row + '</td></tr></table></body></html>').encode()
+
+
+def test_spaces_just_inside_a_marked_run_separate_the_words_around_it_and_stay_outside_the_mark():
+    """Made-up row: the only space between `law` and `old` is inside the struck run, as is the only one after `new`
+    and `of` for the added run. They must survive, outside the marks."""
+    lines = act(_tiny_act("the law<strike> old </strike>stands and<u> new </u>text")).splitlines()
+    assert lines == ["the law [deleted: old] stands and [added: new] text"]
+    assert act(_tiny_act("x<strike>old </strike>y")).splitlines() == ["x[deleted: old] y"]
+    assert act(_tiny_act("<strike>z</strike>x<u> new</u>y")).splitlines() == ["[deleted: z]x [added: new]y"]
+
+
 def test_other_markup_for_the_same_thing_is_read_the_same_way():
     """The brief's three kinds of strike markup and its insert markup, made from the real bytes."""
     want = act(PA_250)
@@ -142,6 +155,18 @@ def test_the_notes_of_an_amendatory_act_state_the_marking_convention_in_one_sent
     assert "[deleted: ...]" in convention[0] and "[added: ...]" in convention[0]
     assert "strik" in convention[0] and "underlin" in convention[0]
     assert "underlining is not transcribed" not in notes      # it is transcribed now, in [added: ...]
+
+
+def test_the_notes_say_both_marks_are_unwrapped_and_both_kinds_are_marked_on_each_line():
+    """Reading the act as law needs both steps: drop the deleted runs and unwrap the added ones. A run of either kind that
+    spans printed lines is marked on each."""
+    notes = ingest.conversion_notes(SRC_250, "html", act(PA_250))
+    convention = [s for s in notes.split(". ") if "[deleted:" in s][0]
+    assert "on each" in convention and "added" in convention
+    assert "without the deleted runs" in convention
+    assert "unwrapped" in convention
+    assert "[added: ...]" in convention and "over several" in convention
+    assert "deleted or added run" in convention
 
 
 def test_the_notes_of_an_act_with_no_strike_markup_still_say_the_underlining_is_not_transcribed():

@@ -52,8 +52,8 @@ def test_the_pages_windows_1252_text_is_read_as_text():
     assert "�" not in rule(S737) and "�" not in rule(S738)
 
 
-def test_a_page_with_no_section_is_refused():
-    with pytest.raises(ValueError, match="Public Act"):
+def test_a_page_with_no_section_is_refused_and_the_error_names_the_page_kind():
+    with pytest.raises(ValueError, match="Administrative Code"):
         rule(b"<html><body><h1>404</h1><p>Page not found</p></body></html>")
 
 

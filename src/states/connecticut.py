@@ -72,7 +72,15 @@ def statute_page_to_text(raw: bytes, slice_: dict) -> str:
         if later is not None:
             raise ValueError(f"{start!r} is not the last section of the page ({later[:40]!r} follows it): "
                              f"'{END_OF_FILE}' would run the cut on into it")
-        return "\n".join(lines[first[0]:]) + "\n"
+        # What follows the section's last History line (the page's navigation tables are skipped above) must be nothing: a
+        # footer or a notice added to the page is not the section's text, and the cut is refused rather than carrying it.
+        tail = lines[first[0]:]
+        last_history = max((i for i, l in enumerate(tail) if l.startswith("History:")), default=None)
+        if last_history is None or last_history != len(tail) - 1:
+            extra = tail[-1] if last_history is None else tail[last_history + 1]
+            raise ValueError(f"{start!r} ends at '{END_OF_FILE}', but {extra[:40]!r} follows the last History note: the page "
+                             f"prints something after the section that is not its text, so the cut would carry it")
+        return "\n".join(tail) + "\n"
     stop = next((i for i in range(first[0] + 1, len(lines)) if lines[i].startswith(end)), None)
     if stop is None:
         raise ValueError(f"{end!r} does not begin a line after {start!r}: the cut would be a guess")

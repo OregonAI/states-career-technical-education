@@ -293,8 +293,8 @@ def _act_notes(src, text):
     if "[deleted: " in text:
         marks = ("The page strikes through the words the act deletes from existing law and underlines the words it adds, and "
                  "the document writes each struck run as '[deleted: ...]' and each underlined run as '[added: ...]' on the line "
-                 "it is printed on (a deletion over several printed lines is marked on each of them), so that the text without "
-                 "the deleted runs is the law the act enacts.")
+                 "it is printed on (a deleted or added run over several printed lines is marked on each of them), so that the "
+                 "law the act enacts is the text without the deleted runs and with every added run unwrapped from its mark.")
     else:
         marks = ("Where the page underlines words (the convention for words an act adds), the underlining is not transcribed.")
     return (f"Text of {src['citation']} as the Illinois General Assembly's page on www.ilga.gov prints the enrolled act, read with "
@@ -308,7 +308,11 @@ def to_text(raw, fmt, doc_type, slice_, host):
     if fmt == "html" and doc_type == "statute" and host == "www.ilga.gov":
         return ilcs_page_to_text(raw, slice_) if slice_ else act_page_to_text(raw)
     if fmt == "html" and doc_type == "rule" and not slice_ and host == "www.ilga.gov":
-        return admin_code_page_to_text(raw) if _is_admin_code_page(raw) else act_page_to_text(raw)
+        if not _is_admin_code_page(raw):
+            raise ValueError("a rule page on www.ilga.gov is read as a section of the Illinois Administrative Code (a `heading` "
+                             "block and Word paragraphs), and this page is not an Administrative Code page: it is not a "
+                             "Public Act page either, and no other page kind is read as a rule")
+        return admin_code_page_to_text(raw)
     if fmt == "pdf" and slice_ and doc_type in ("perkins_plan", "procedure"):
         pages = _pages(raw)
         if _kind(pages) == "plan":
