@@ -11,7 +11,7 @@ issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authori
 source_url: https://kansasregents.gov/workforce_development/program-alignment/police-science
 source_format: html
 retrieved: '2026-12-04'
-source_sha256: 592c5a2fce6073165658170ba387b147d502966992d99cbb625d1111018e88e1
+source_sha256: df0933924618e3b5e733b2243336699b2266c4b33e03ddf13f0dc5bfa05462bd
 effective_date: null
 source_version: ''
 status: current
@@ -79,7 +79,7 @@ Law Enforcement Operations and Procedures | 3 credit hours [/resources/PDF/Progr
 Support Courses (3 credit hours)
 Institutions may utilize existing like courses which adhere to the agreed upon course lengths and competencies.
 Courses | Credit Hours
-General Psychology/Abnormal PsychologyOR Mental Health Crisis Response/Intervention | 3 credit hours
+General Psychology/Abnormal Psychology OR Mental Health Crisis Response/Intervention | 3 credit hours
 To learn where this program is available in Kansas, visit the Kansas Career Technical Education Program Search [https://www.kansasregents.gov/academic_affairs/program_search].
 
 ## Curator notes

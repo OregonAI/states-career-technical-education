@@ -6,9 +6,8 @@ from __future__ import annotations
 
 import html as html_mod
 import re
-from html.parser import HTMLParser
 
-from src import perkins_pdf
+from src import html_reader as hr, perkins_pdf
 from src.ingest_common import _squash
 from src.states import UNHANDLED
 
@@ -72,106 +71,27 @@ def _check_statute(src, text, what_is):
 
 # ---- the Board of Regents' site (Joomla): rules and program alignment pages ---------------------------------
 
-_BLOCKS = {"p", "div", "br", "li", "ul", "ol", "tr", "h1", "h2", "h3", "h4", "h5", "h6", "table", "blockquote"}
-_SKIP_CLASSES = ("pagenavcounter", "pager")             # "Page 6 of 9" and the Prev/Next links of a paged article
+_SKIP_CLASSES = frozenset({"pagenavcounter", "pager"})   # "Page 6 of 9" and the Prev/Next links of a paged article
 
 
-class _KborBody(HTMLParser):
-    """The text of `<div class="com-content-article__body">`: one line per block (paragraph, <br>, list item, table
-    row), the cells of a row joined by ' | ', and each link's target in brackets after its text."""
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.depth = 0                      # divs open inside the body (0: outside it, 1: the body div itself)
-        self.skip = 0                       # depth of an ignored subtree (the pager)
-        self.parts: list[str] = []
-        self.row: list[str] | None = None
-        self.cell: list[str] | None = None
-        self.link: str | None = None
-        self.lists: list[int | None] = []   # open lists: the last number used of an <ol>, None for a <ul>
-
-    def _out(self, s):
-        (self.cell if self.cell is not None else self.parts).append(s)
-
-    def handle_starttag(self, tag, attrs):
-        a = dict(attrs)
-        if not self.depth:
-            if tag == "div" and "com-content-article__body" in (a.get("class") or "").split():
-                self.depth = 1
-            return
-        if tag == "div":
-            self.depth += 1
-            if self.skip or any(c in (a.get("class") or "").split() for c in _SKIP_CLASSES):
-                self.skip += 1
-        if self.skip:
-            return
-        if tag in ("td", "th"):
-            self.cell = []
-        elif tag == "tr":
-            self.parts.append("\n")
-            self.row = []
-        elif tag == "a" and a.get("href") and not a["href"].startswith(("#", "javascript:")):
-            self.parts.append(None)         # placeholder: the target follows the link text
-            self.link = a["href"]
-        elif tag in ("ol", "ul"):
-            start = (a.get("start") or "").strip()
-            self.lists.append(int(start) - 1 if tag == "ol" and start.lstrip("-").isdigit() else 0 if tag == "ol" else None)
-            self.parts.append("\n")
-        elif tag == "li":
-            if self.lists and self.lists[-1] is not None:       # an ordered list prints its numbers
-                self.lists[-1] += 1
-                self.parts.append(f"\n{self.lists[-1]}. ")
-            else:
-                self.parts.append("\n- ")
-        elif tag in _BLOCKS:
-            self.parts.append("\n")
-
-    def handle_endtag(self, tag):
-        if not self.depth:
-            return
-        if tag == "div":
-            if self.skip:
-                self.skip -= 1
-            self.depth -= 1
-            if not self.depth:
-                return
-        if self.skip:
-            return
-        if tag in ("td", "th") and self.cell is not None:
-            cell = " ".join("".join(self.cell).split())
-            self.cell = None
-            self.row.append(cell)
-        elif tag == "tr" and self.row is not None:
-            self.parts.append(" | ".join(self.row) + "\n")
-            self.row = None
-        elif tag == "a" and self.link:
-            self._out(f" [{self.link}]")
-            self.link = None
-        elif tag in _BLOCKS or tag in ("ol", "ul"):
-            if tag in ("ol", "ul") and self.lists:
-                self.lists.pop()
-            if self.cell is None:
-                self.parts.append("\n")
-
-    def handle_data(self, data):
-        if self.depth and not self.skip:
-            self._out(data)
+def _link_target(a) -> str | None:
+    """Each link's address, in brackets after its text, as the page's rules and alignment maps are cited by them."""
+    href = (a.attrs.get("href") or "").strip()
+    return f" [{href}]" if href and not href.startswith(("#", "javascript:")) else None
 
 
 def kbor_html_to_text(raw: bytes) -> str:
-    """The page's heading (`<h1>`) and its article body, one line per block, white space and non-breaking spaces
-    collapsed. The menus, breadcrumbs, article table of contents, scripts and footer around them are not read."""
-    page = raw.decode("utf-8")
-    h1 = re.search(r"<h1[^>]*>(.*?)</h1>", page, flags=re.S)
-    body = _KborBody()
-    body.feed(page)
-    if not h1 or "com-content-article__body" not in page or not any(p for p in body.parts if p):
+    """The page's heading (`<h1>`) and its article body (`<div class="com-content-article__body">`), read by the shared
+    reader (`html_reader`): one line per block (paragraph, <br>, list item, table row), the cells of a row joined by ' | ',
+    and each link's target in brackets after its text. The menus, breadcrumbs, article table of contents, scripts and
+    footer around them, and the pager, are not read."""
+    tree = hr.parse(raw)
+    h1 = hr.find(tree, lambda n: n.tag == "h1")
+    body = hr.find(tree, lambda n: n.tag == "div" and "com-content-article__body" in n.classes)
+    lines = [l.rstrip() for l in hr.render(body, skip=lambda n: bool(n.classes & _SKIP_CLASSES), link=_link_target)] if body else []
+    if not h1 or not lines:
         raise ValueError("Board of Regents page has no article body: the page layout changed or it is not an article page")
-    lines = [_squash_line(re.sub(r"<[^>]+>", "", h1.group(1)))]
-    for line in "".join(p for p in body.parts if p).split("\n"):
-        if line := _squash_line(line):
-            lines.append(line)
-    return "\n".join(lines) + "\n"
+    return "\n".join([h1.text()] + lines) + "\n"
 
 
 _KAR_NUMBER = re.compile(r"88-\d+-\d+[a-z]?")
