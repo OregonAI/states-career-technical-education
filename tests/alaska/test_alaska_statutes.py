@@ -42,6 +42,11 @@ def test_the_pages_windows_1252_quotes_are_read_as_the_characters_they_are():
     assert "entitled: “An Act to provide for the promotion of vocational education;" in statute(CHAPTER)
 
 
+def test_a_page_that_starts_with_a_utf8_byte_order_mark_reads_as_the_same_page_without_it():
+    # The shared decode (`html_reader.decode`) drops the mark, which is not text; the page's own decode did not.
+    assert statute(b"\xef\xbb\xbf" + ONE) == statute(ONE)
+
+
 def test_the_heading_of_the_next_article_after_the_section_is_not_part_of_it():
     text = statute(ARTICLE_TAIL)
     assert "Article 2" not in text
