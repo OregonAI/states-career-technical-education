@@ -3,8 +3,9 @@
 # Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-03; no drift run was made.
 # Arkansas's plan on the DOL WIOA portal is the combined plan 'Arkansas PYs 2026-2027 (Mod)', which lists Perkins and holds the four Perkins
 # blocks II.A to II.D (the 2024-2027 plan lists no Perkins); the Perkins-only plan file the state entered into on July 1, 2025 is posted on the
-# DCTE site, whose host (dcte.ade.arkansas.gov, like dese.ade.arkansas.gov and ade.arkansas.gov) the Fetcher refuses: 'TLS chain incomplete
-# (server omits its intermediate)'. Those are stubs; nothing was done to get past the refusal.
+# DCTE site, whose pages (dcte.ade.arkansas.gov, and the ADE home page at ade.arkansas.gov) the Fetcher read on 2026-12-04, after PR #90 added
+# the TLS chain supplements: they are menus whose State Plan, Perkins Manual, Operational Guides and CTE Policies & Procedures are links to
+# Google Drive and Issuu files, hosts the supplements do not cover and that were not requested. Those entries stay stubs and the files are in left_out.
 # The Code of Arkansas Rules (codeofarrules.arkansas.gov) is the Secretary of State's official codification. Its pages are one section each and
 # its menu is loaded as data; a part is one document, whose snapshot bundles the part page, the data listing its subparts and sections and every
 # section page (src/states/arkansas.py `snapshot`). The Arkansas Code is on LexisNexis's script-loaded site, which serves no text: statutes are stubs.
@@ -157,12 +158,13 @@ sources:
   - level-middle-grades
   recheck: quarterly
   stub: true
-  stub_reason: 'The host dcte.ade.arkansas.gov refused an honest fetch on 2026-12-03: the toolkit Fetcher stopped with ''TLS chain
-    incomplete (server omits its intermediate)'' and offered only a reviewed chain supplement at _meta/tls-chain/dcte.ade.arkansas.gov.pem
-    (ADR-0012), which this repo does not hold and this build did not add or work around. ADE memo CTE-24-006 names this page as holding the
-    proposed State Determined Performance Levels (SDPLs); that the plan itself is posted on the division''s website is stated by 6 CAR pt.
-    300 (''posted on the division''s website''). A stub until the owner reviews a chain supplement for
-    the host.'
+  stub_reason: 'The host dcte.ade.arkansas.gov answered the Fetcher with HTTP 200 on 2026-12-04, after PR #90 added its TLS chain supplement,
+    but the page is a menu, not the plan: under "Perkins Administration" it lists "State Plan", "Perkins Manual" and "2026-2027 Operational
+    Guide" as links to drive.google.com files, "Grant Opportunities" as drive.google.com and docs.google.com links, and a fraud-reporting notice
+    for the U.S. Department of Education Office of Inspector General. The plan and the manuals are not on the five hosts the supplements cover
+    and were not requested (a file on another host is named in left_out); no other copy is used (spec, Corpus rules 6). The page prints no State
+    Determined Performance Levels. ADE memo CTE-24-006 names this page for the proposed levels; 6 CAR pt. 300 says the plan is posted on the
+    division''s website. A stub until the owner supplies the plan file or approves its Google Drive address.'
   why_relevant: The Perkins-only plan file (the plan Arkansas entered into on July 1, 2025) and the state determined performance
     levels are posted on this DCTE page; the DOL portal modification holds the plan's Perkins blocks II.A to II.D only.
 - id: ar-perkins-plan-index
@@ -366,11 +368,13 @@ sources:
   - level-postsecondary
   recheck: quarterly
   stub: true
-  stub_reason: 'The host dcte.ade.arkansas.gov refused an honest fetch on 2026-12-03: ''TLS chain incomplete (server omits its
-    intermediate)'', with only a reviewed chain supplement (_meta/tls-chain/dcte.ade.arkansas.gov.pem, ADR-0012) offered, which
-    this repo does not hold. The site is the companion to the Part 300 rules (its codification notes say content of the former
-    operational guide is on the site). The ADE host dese.ade.arkansas.gov and ade.arkansas.gov refuse the same way. A stub until
-    a chain supplement is reviewed.'
+  stub_reason: 'The host dcte.ade.arkansas.gov answered the Fetcher with HTTP 200 on 2026-12-04, after PR #90 added its TLS chain supplement.
+    The home page (https://dcte.ade.arkansas.gov/) is a landing page and the CTE Operations page it links (https://dcte.ade.arkansas.gov/Page/CteOperations)
+    lists the Operational Guides, the DCTE manuals and "CTE Policies & Procedures" as links to drive.google.com (2025-2026 and 2026-2027
+    Operational Guides, Career Coach, JAG, Perkins and WBL manuals, CTE Policies & Procedures) and issuu.com (2023-2024 and 2024-2025 Operational Guides).
+    None is on the five hosts the supplements cover and none was requested; no other copy is used (spec, Corpus rules 6). The site is the
+    companion to the Part 300 rules (its codification notes say content of the former operational guide is on the site). A stub until the
+    owner supplies the files or approves their Google Drive addresses.'
   why_relevant: The Division's CTE policies and procedures, which the codification notes of 6 CAR pt. 300 say are approved by the
     State Board of Education, and the program standards and guides on the DCTE website.
 - id: ar-adhe-perkins-handbook-1
@@ -921,7 +925,7 @@ left_out:
     recipient under sections 131 and 132) and Appendix K (reserve fund grant applications), and the State Determined Performance Levels
     document in plan Section V. The held blocks only cite them. The portal node pages fetched for the blocks (nodes 688076, 688361, 688646
     and 688931) carry no link to any of them (the only outside links of block b are the log-in addresses arc.arkansas.gov/perkins/portal/home and
-    clna-dcte.ade.arkansas.gov/login, not fetched: a log-in page is a wall), and no page read on the DCTE host (refused, see stub ar-perkins-plan-dcte) or
+    clna-dcte.ade.arkansas.gov/login, not fetched: a log-in page is a wall), and no page read on the DCTE host (it answered on 2026-12-04; see stub ar-perkins-plan-dcte) or
     elsewhere was found to hold them, so none could be seeded or stubbed with a url. Appendix G is a candidate for the credential
     designation-list corpus if it is found; the others are plan attachments (forms, templates, allocation tables).'
 - text: 'Arkansas Code (all titles): the official Code is on LexisNexis''s script-loaded site, which serves no text, so the CTE
@@ -1008,7 +1012,25 @@ left_out:
 - text: 'ADHE Private Career Education page (resources/private-career-education), the Arkansas Higher Education Coordinating Board
     and Arkansas Career Education and Workforce Development Board pages: not read. The Board''s approval role appears in 6 CAR
     pt. 368 (a stub) and pt. 501; its policies, if any, are not on a page read.'
-- text: 'Arkansas Department of Education pages (dese.ade.arkansas.gov, ade.arkansas.gov, dcte.ade.arkansas.gov): not read, because
-    the Fetcher refuses the hosts'' TLS chain. State Board of Education CTE policy, the DCTE program standards, the secondary program
-    approval procedures and any ADE CTE rules not in the Code of Arkansas Rules are therefore unlisted; the DCTE site is the stub
-    ar-dcte-policies-procedures.'
+- text: 'Arkansas Department of Education pages. Read through the Fetcher on 2026-12-04, after PR #90: https://ade.arkansas.gov/ (the department home
+    page: a menu of offices that links dese.ade.arkansas.gov office pages, the State Board of Education members page and dcte.ade.arkansas.gov; it
+    prints no CTE instrument), the DCTE home page and Perkins and Accountability page (the addresses of the two stubs) and the DCTE CTE Operations page
+    (/Page/CteOperations on the same host): menus, see stubs ar-perkins-plan-dcte and ar-dcte-policies-procedures. Not read:
+    dese.ade.arkansas.gov, whose pages the department home page links but no seed entry names, so none was requested (the owner approves a seed
+    entry before a fetch). State Board of Education CTE policy, the DCTE program standards, the secondary program approval procedures and any
+    ADE CTE rules not in the Code of Arkansas Rules are therefore unlisted.'
+- text: 'Documents the DCTE pages link that are not on the five hosts the TLS chain supplements cover (ade.arkansas.gov, dcte.ade.arkansas.gov,
+    dese.ade.arkansas.gov), so they were not requested: on drive.google.com, the State Plan, Perkins Manual, 2026-2027 Operational Guide,
+    2025-2026 Operational Guide, CTE Policies & Procedures, WBL Manual, Career Coach Manual, JAG Manual, FY 27 Career Coach Grant Application, Non-Traditional
+    Pathways Data, and the Grant Opportunities documents (Non-Traditional, Modernization and State Start-Up grant information); on issuu.com, the 2023-2024
+    and 2024-2025 Operational Guides; on docs.google.com, the CTE Coordinators and Career Coach Program Directory sheets; dcte-admin.ade.arkansas.gov,
+    a 2023 non-traditional programs PDF (a data list, not a policy). Addresses as the pages printed them on 2026-12-04 (copied from the fetched bytes; the pages are not kept as snapshots): State Plan
+    https://drive.google.com/file/d/1-_UwLfVCFDJV5tYL_Y0JLcoZlEUvOSZ5/view?usp=sharing ; Perkins Manual
+    https://drive.google.com/file/d/1unwyjLMWHh_T70Pwx0hpH3VCtZSM6GUg/view?usp=drive_link ; CTE Policies & Procedures
+    https://drive.google.com/file/d/1od3ma5Q9yP6hb7A7I2OaPv1We_dmThOb/view ; 2026-2027 Operational Guide
+    https://drive.google.com/file/d/1FvQR41hWjxikYMiVUe659ec6epjjMvzh/view?usp=sharing ; 2025-2026 Operational Guide
+    https://drive.google.com/file/d/1aLstBWYggCE3eJ1SonEfb11flziEi7Wx/view?usp=sharing ; 2024-2025 Operational Guide
+    https://issuu.com/ardcte/docs/24-25_dcte_operational_guide ; 2023-2024 Operational Guide
+    https://issuu.com/ardcte/docs/v11-10.11.23_dcte_operational_guide_2023-2024?fr=xKAE9_zU1NQ ; the 2023 non-traditional programs PDF
+    https://dcte-admin.ade.arkansas.gov/docs/Resources/Arkansas%20CTE%20NonTrad%20Programs%202023[32].pdf . The State Plan, Perkins Manual and CTE Policies & Procedures are the instruments
+    this corpus most needs; each is the owner''s to supply or to approve at a Google Drive address.'

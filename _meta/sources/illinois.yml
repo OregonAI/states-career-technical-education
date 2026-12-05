@@ -9,11 +9,12 @@
 # multi-line marker is two printed lines. The state's to_text hook cuts at the first occurrence of section_start and stops before the next
 # section_end_before; the one block that runs to the last page ends at the sentinel `[end of the file]`. In the plan file the federal Plan
 # Guide's prompts (italic, and in two places body font ending in a `(State Plan Guide II...)` citation) are left out line by line.
-# Statutes, rules and the Governor's orders: none is held as a document (Public Acts 104-0249 and 104-0250 and the Public Community College Act are stubs). The General Assembly's host (www.ilga.gov) refused the Fetcher on every request
-# ('TLS chain incomplete'; the toolkit's remedy is a reviewed chain supplement the owner would have to add, ADR-0012), and no fetched
-# page printed an address for the Illinois Compiled Statutes or the Administrative Code sections it cites that was not on that host. See left_out.
+# Statutes: Public Act 104-0249 is held (its page on www.ilga.gov, read through the Fetcher on 2026-12-04 after PR #90 added the host's TLS chain
+# supplement). Public Act 104-0250 and the Public Community College Act are stubs: the first's page strikes through the words it deletes, which a plain-text
+# reading would keep, and the second's seeded address answers 404 on the site's current layout (see their stub_reason). No rule or Governor's order is
+# held, and no School Code or Administrative Code section is seeded (see left_out).
 # ICCB's own site (www2.iccb.org and www.iccb.org addresses the plan and ISBE print) answered 404 on every request; its System Rules Manual is a stub, the rest see left_out.
-# Stubs: ilga.gov (refusal), the ICCB rules (404), forms and templates, and one workbook. No scope term was added to _meta/domain.yml: every entry relies on
+# Stubs: two ilga.gov statutes (see above), the ICCB rules (404), forms and templates, and one workbook. No scope term was added to _meta/domain.yml: every entry relies on
 # terms already in cte_terms.
 sources:
 - id: il-perkins-plan-cover
@@ -973,6 +974,7 @@ sources:
     (linked on ISBE''s Programs of Study page; not fetched).'
   why_relevant: The submission form for ISBE's program of study review.
 - id: il-pa-104-0249
+  sha256: "a2eb8ca39c7175327dee3b8ed3f5096148a1c7c0d5bfd2f474a1808b757fc68e"
   url: https://www.ilga.gov/Legislation/PublicActs/View/104-0249
   format: html
   citation: Public Act 104-0249
@@ -984,13 +986,9 @@ sources:
   - career-advising
   - work-based-learning
   - level-secondary
-  stub: true
-  stub_reason: 'Refused: www.ilga.gov (the General Assembly''s host) failed TLS verification for the Fetcher (''TLS chain incomplete
-    (server omits its intermediate)''; the toolkit''s remedy is a reviewed chain supplement at _meta/tls-chain/www.ilga.gov.pem,
-    ADR-0012, which this repo does not have). No workaround was tried.'
   why_relevant: ISBE's CTE page says that in accordance with Public Act 104-0249 ISBE released the Career and Technical Education
     Opportunity List, which lets companies and organizations apply to appear on ISBE's website as approved providers of externships,
-    internships or volunteer opportunities for high school students in CTE pathways. The act's own text was not read.
+    internships or volunteer opportunities for high school students in CTE pathways.
 - id: il-pa-104-0250
   url: https://www.ilga.gov/Legislation/PublicActs/View/104-0250
   format: html
@@ -1003,14 +1001,17 @@ sources:
   - work-based-learning
   - level-secondary
   stub: true
-  stub_reason: 'Refused: www.ilga.gov (the General Assembly''s host) failed TLS verification for the Fetcher (''TLS chain incomplete
-    (server omits its intermediate)''; the toolkit''s remedy is a reviewed chain supplement at _meta/tls-chain/www.ilga.gov.pem,
-    ADR-0012, which this repo does not have). No workaround was tried.'
+  stub_reason: 'The page (https://www.ilga.gov/Legislation/PublicActs/View/104-0250) answered the Fetcher with HTTP 200 on 2026-12-04, after PR #90 added
+    the host''s TLS chain supplement, but the act changes existing law (Section 10-19.05 of the School Code, 105 ILCS 5/10-19.05, in full) and the page shows
+    the words it deletes in strike-through and the words it adds underlined. Plain text keeps both (the page reads ''approved directed by an educator'' where
+    the act replaces ''directed'' with ''approved''), which is not the law the act enacts; no convention for marking struck words is decided, and the state
+    reader refuses such a page. No snapshot is kept (it is not a document); the full page as fetched is committed as the test fixture tests/fixtures/illinois/public-act-104-0250.html. A stub until the owner decides how deletions are written (a rule that would reach every
+    amendatory act) or supplies the enrolled text.'
   why_relevant: ISBE's CTE page says Public Act 104-0250 requires school districts to update their attendance policies to let students
     take part in supervised conferences, competitions and work-based learning and have it counted in required clock hours. The
     act's own text was not read.
 - id: il-pcca
-  url: http://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1150&ChapterID=18
+  url: https://www.ilga.gov/Legislation/ILCS/Articles?ActID=1150&ChapterID=18&Chapter=HIGHER%20EDUCATION&MajorTopic=EDUCATION
   format: html
   citation: Illinois Public Community College Act
   title: Illinois Public Community College Act
@@ -1021,12 +1022,15 @@ sources:
   - governance
   - level-postsecondary
   stub: true
-  stub_reason: 'Refused: www.ilga.gov (the General Assembly''s host) failed TLS verification for the Fetcher on the one request made to
-    this address (''TLS chain incomplete (server omits its intermediate)''; the toolkit''s remedy is a reviewed chain supplement at
-    _meta/tls-chain/www.ilga.gov.pem, ADR-0012, which this repo does not have). No workaround was tried.'
+  stub_reason: 'The address the plan''s Appendix F printed (http://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1150&ChapterID=18) answered 404 on
+    2026-12-04, after PR #90 added the host''s TLS chain supplement: it is the site''s old layout. The site''s own pages, followed from the links printed in
+    the Public Act pages, led to the act''s current page, now this entry''s url (110 ILCS 805, Public Community College Act: Articles I to VIII, with a
+    View Entire Act link). That page is a table of contents; the act''s text is on further pages. The act is not wholly CTE (Article II, State Board Powers and
+    Duties, is where the Board''s approval of programs would be), and which sections are CTE is the owner''s decision (spec, Corpus rules 4: section slices),
+    so no section was requested. A stub until the owner names the sections.'
   why_relevant: The plan's Appendix F (the ICCB Program Approval Manual) links this address, as the link text 'Illinois Public Community
     College Act', for the statute under which ICCB approves community college programs, which includes its CTE programs. The act's own
-    text was not read, and which of its sections are CTE has not been decided.
+    text was not read, and which of its sections are CTE has not been decided (see the stub reason).
 - id: il-iccb-system-rules-manual
   url: https://www.iccb.org/iccb/wp-content/pdfs/manuals/ICCB_SystemRules_Manual.pdf
   format: pdf
@@ -1113,23 +1117,22 @@ sources:
     guides (fetched 2026-12-04).
 left_out:
 - text: 'Illinois statutes and administrative rules (the School Code, the Public Community College Act, 23 Illinois Administrative
-    Code Parts 1 and 27 and any ICCB rule): none is seeded. Every address printed in fetched bytes for them is on www.ilga.gov,
-    and that host refused the Fetcher on all three requests made (the two Public Act pages ISBE links, and the Public Community
-    College Act address printed in the plan appendices, stubbed as il-pcca)
-    with ''TLS chain incomplete (server omits its intermediate)''; the toolkit''s remedy is a reviewed chain supplement at _meta/tls-chain/www.ilga.gov.pem
-    (ADR-0012), which this repo does not have, and no workaround was tried. The Public Community College Act is stubbed (il-pcca), and so are Public Acts 104-0249 and 104-0250. Other instruments the fetched files cite and that would be
-    sliced from there once the owner decides: 23 Ill. Adm. Code 1.737 and 1.738 (CTE educator work experience and the work-based
+    Code Parts 1 and 27 and any ICCB rule): none is seeded. www.ilga.gov answered the Fetcher on 2026-12-04, after PR #90, on every request but one (the two
+    Public Act pages, the Illinois Compiled Statutes chapter index, the chapter 110 act list and the Public Community College Act page: HTTP 200; the old
+    address printed in the plan appendices: 404), so the host is no longer the obstacle. Public Act 104-0249 is held; 104-0250 and the Public Community College
+    Act are stubs with their reasons. Other instruments the fetched files cite and that would be sliced from the School Code and Administrative Code pages
+    once the owner approves them (the ILCS index prints /Legislation/ILCS/Chapters, chapter 105 Schools is ChapterID=17, and the Public Acts page prints
+    /agencies/JCAR/AdminCode for the rules; none was requested): 23 Ill. Adm. Code 1.737 and 1.738 (CTE educator work experience and the work-based
     learning designation, cited in the ISBE licensing guidance and the teacher of record file), 23 Ill. Adm. Code 27.500 (assignability,
     cited in the teacher of record file), 105 ILCS 5/27-610 (substituting apprenticeship or CTE courses for graduation requirements,
-    cited in the course substitution fact sheet), 105 ILCS 5/2-3.175, 105 ILCS 5/10-19.05 (attendance credit for work-based learning,
-    cited in the STEAM Absence guidance), 105 ILCS 5/27-22 and 5/27-22.05 (cited in the matrices), the Postsecondary and Workforce
-    Readiness Act, and the Dual Credit Quality Act (named in the plan). No section number
-    or address for the Postsecondary and Workforce Readiness Act or the Dual Credit Quality Act was printed in the fetched bytes.'
+    cited in the course substitution fact sheet), 105 ILCS 5/2-3.175, 105 ILCS 5/2-3.206 (the Section Public Act 104-0249 adds: the CTE opportunity list),
+    105 ILCS 5/10-19.05 (attendance credit for work-based learning, changed by Public Act 104-0250, cited in the STEAM Absence guidance), 105 ILCS 5/27-22
+    and 5/27-22.05 (cited in the matrices), the Postsecondary and Workforce Readiness Act, and the Dual Credit Quality Act (named in the plan). No section
+    number or address for the Postsecondary and Workforce Readiness Act or the Dual Credit Quality Act was printed in the fetched bytes.'
 - text: 'Illinois Grant Accountability and Transparency Act (address printed in the plan: https://ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3559&ChapterID=7):
-    a general grants-administration act the plan cites for the programmatic risk assessment; not CTE under the inclusion test,
-    and on the refusing host. The ILCS and Administrative Code addresses printed in the ISBE Work-Based Learning Manual (child
-    labor, health professions practice acts, 68 and 77 Ill. Adm. Code sections) are general or other-subject law, and on the same
-    host.'
+    a general grants-administration act the plan cites for the programmatic risk assessment; not CTE under the inclusion test.
+    The ILCS and Administrative Code addresses printed in the ISBE Work-Based Learning Manual (child
+    labor, health professions practice acts, 68 and 77 Ill. Adm. Code sections) are general or other-subject law (on the same host).'
 - text: 'Executive orders: no Governor''s order index was found in the fetched bytes (the Governor''s site is not linked from them).
     Executive Order 2019-03 (Strengthening the State''s Commitment to Workforce Development and Job Creation, issued January 16,
     2019), reproduced as plan Appendix B, was read from page images (pages 8 and 9 of the appendices file have no text layer):

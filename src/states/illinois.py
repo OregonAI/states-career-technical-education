@@ -1,11 +1,12 @@
 """Illinois: the Perkins V state plan (ISBE's one PDF, cut at the Plan Guide's blocks) and the plan's appendices file
-(one PDF, cut at the appendix title pages), with the identity checks and notes for them. Everything else Illinois seeds
-is a whole PDF, which the shared reader handles (`ingest_common`). Hooks are described in src/states/__init__.py."""
+(one PDF, cut at the appendix title pages), the Public Act pages on www.ilga.gov, with the identity checks and notes for
+them. Everything else Illinois seeds is a whole PDF, which the shared reader handles (`ingest_common`). Hooks are
+described in src/states/__init__.py."""
 from __future__ import annotations
 
 import re
 
-from src import perkins_pdf
+from src import html_reader, perkins_pdf
 
 _PLAN_FILE = "Illinois Perkins V State Plan"
 END_OF_FILE = "[end of the file]"      # a slice's section_end_before for a block that runs to the last page
@@ -121,12 +122,80 @@ def _kind(pages: list[str]) -> str:
                      f"first page and it prints no appendix title page")
 
 
+# ---- a Public Act page on www.ilga.gov -------------------------------------------------------------------
+
+def _leaf_rows(node):
+    """The `tr` elements that hold no table of their own, in document order: the act is a table of one-line rows, and the
+    page's wrapper rows (one cell holding a nested table) would repeat their contents."""
+    out = []
+    for c in node.children:
+        if isinstance(c, str):
+            continue
+        if c.tag == "tr" and html_reader.find(c, lambda m: m.tag == "table") is None:
+            out.append(c)
+        else:
+            out.extend(_leaf_rows(c))
+    return out
+
+
+def _cell(td) -> str:
+    w = html_reader.Writer()
+    w.walk(td)
+    w.flush()
+    return " ".join(w.lines)
+
+
+def act_page_to_text(raw: bytes) -> str:
+    """A Public Act page embeds the enrolled act as a document of its own (`body.xsl`) of `table.xsl` tables, one per
+    printed page of the act: one row per printed line (a heading row has two cells,
+    the bill number at left and the drafting reference at right, joined by ' | '). The site's menus, language list and
+    footer are not the act. The page prints an `Effective Date:` field after the act; it is kept as the last line. An act
+    that changes existing law shows the words it deletes in `<strike>` and the words it adds in `<u>`: reading that as plain
+    text would keep both, so such a page is refused. (An act that only adds a new Section underlines that Section's words, and deletes none.)"""
+    tree = html_reader.parse(raw)
+    table = html_reader.find(tree, lambda n: n.tag == "body" and "xsl" in n.classes)      # the act's own document
+    if table is None or html_reader.find(table, lambda n: n.tag == "table" and "xsl" in n.classes) is None:
+        raise ValueError("no Public Act text (a body.xsl of table.xsl printed lines) in the page: this is not a Public Act page, "
+                         "or its layout changed")
+    if html_reader.find(table, lambda n: n.tag in ("strike", "s", "del")) is not None:
+        raise ValueError("the act strikes words through (the words it deletes from existing law): a plain-text reading "
+                         "would keep the deleted words next to the added ones, so the page is not read")
+    lines = [" | ".join(c for c in (_cell(td) for td in r.children
+                                    if isinstance(td, html_reader.Node) and td.tag in ("td", "th")) if c)
+             for r in _leaf_rows(table)]
+    lines = [l for l in lines if l]
+    field = html_reader.find(tree, lambda n: n.tag == "div" and any(
+        isinstance(c, html_reader.Node) and c.tag == "span" and c.text() == "Effective Date:" for c in n.children))
+    if field is not None:
+        lines.append(field.text())
+    return "\n".join(lines) + "\n"
+
+
+def _act_notes(src, text):
+    last = text.rstrip("\n").splitlines()[-1]
+    field = last if last.startswith("Effective Date:") else "Effective Date:"
+    return (f"Text of {src['citation']} as the Illinois General Assembly's page on www.ilga.gov prints the enrolled act, read with "
+            f"the shared HTML reader: one line per printed line of the act (the page wraps the act at about 60 characters, and "
+            f"its lines are kept as printed), the site's menus, language list and footer left out. Where the page underlines words "
+            f"(the convention for words an act adds), the underlining is not transcribed. "
+            f"The last line, '{field}', is the field the page prints after the act, not part of the enrolled text; "
+            f"the shared reader gives a statute no effective date, so the document's effective_date is empty.")
+
+
 def to_text(raw, fmt, doc_type, slice_, host):
+    if fmt == "html" and doc_type == "statute" and not slice_ and host == "www.ilga.gov":
+        return act_page_to_text(raw)
     if fmt == "pdf" and slice_ and doc_type in ("perkins_plan", "procedure"):
         pages = _pages(raw)
         if _kind(pages) == "plan":
             pages = _without_prompts(raw, pages)
         return _cut(pages, slice_)
+    return None
+
+
+def notes(src, fmt, text):
+    if fmt == "html" and src["doc_type"] == "statute" and text.startswith("Public Act "):
+        return _act_notes(src, text)
     return None
 
 
