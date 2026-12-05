@@ -20,6 +20,24 @@ CONFIG = config_mod.load(ROOT / "_meta" / "corpus.yml")
 MIN_PDF_WORDS = 30   # below this a PDF is a scan (or an image-only page), not a text document
 
 
+# Snapshots put back from git history on 2026-12-05 that became documents: id -> (commit that added the file, raw sha256,
+# day it was fetched). The one place these facts are kept for the documents' conversion notes.
+RESTORED_SNAPSHOTS = {
+    "ma-603-cmr-4": ("cfaf30a", "a94a317624a7c8ea9fa6410f00a1e9ea0c61624eb10299b5cf8466a5a661d5f3", "2026-12-04"),
+    "mi-eo-2007-04": ("1b68200", "71a5dfc9f484a4798e8222148ea98a2b1c92d14c9dc2e45c6b375f364216d11f", "2026-12-04"),
+}
+
+
+def restored_note(sid: str) -> str:
+    """The sentence a document carries when its snapshot was put back from git history (owner decision 2026-12-05)
+    instead of being fetched again: where the bytes came from and when they were really fetched."""
+    if sid not in RESTORED_SNAPSHOTS:
+        return ""
+    commit, sha256, fetched = RESTORED_SNAPSHOTS[sid]
+    return (f" The snapshot was restored from git history on 2026-12-05, commit {commit}, sha256 {sha256}, "
+            f"originally fetched {fetched}; the bytes are those of the original fetch and were not requested again.")
+
+
 # ---- bytes to text: PDF here, Word in the toolkit, HTML in each state --------------------
 
 # pdftotext emits a typographic ligature glyph where a PDF used one ("conﬁgured"). It is the

@@ -41,6 +41,15 @@ def test_a_page_that_declares_windows_1252_is_read_as_windows_1252():
                           host="www.legislature.mi.gov") == "the Governor\u2019s order\n"
 
 
+def test_an_order_that_prints_its_effective_date_gives_it():
+    # "the provisions of this Executive Order are effective July 1, 2007 at 12:01 a.m."
+    assert states.effective_date(to_text("eo-2007-04.html"), "executive_order", "michigan") == "2007-07-01"
+
+
+def test_a_statute_gets_no_effective_date_from_the_order_hook():
+    assert states.effective_date("effective July 1, 2007", "statute", "michigan") is None
+
+
 def test_an_order_with_no_effective_date_label_gives_none():
     assert states.effective_date(to_text("eo-2000-07.html"), "executive_order", "michigan") is None
 

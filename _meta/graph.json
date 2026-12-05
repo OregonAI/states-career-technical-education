@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1659,
+ "n_nodes": 1662,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -3851,6 +3851,12 @@
    "path": "rules/maryland/md-comar-13a-12-03-05.md"
   },
   {
+   "id": "ma-603-cmr-4",
+   "title": "603 CMR 4.00: Career Technical Education",
+   "doc_type": "rule",
+   "path": "rules/massachusetts/ma-603-cmr-4.md"
+  },
+  {
    "id": "mn-rule-3505",
    "title": "CHAPTER 3505, SECONDARY VOCATIONAL EDUCATION",
    "doc_type": "rule",
@@ -4911,6 +4917,12 @@
    "title": "Michigan Council on Technical Excellence; Council for Career Preparation Standards; Department of Career Development",
    "doc_type": "executive_order",
    "path": "executive-orders/michigan/mi-eo-2000-07.md"
+  },
+  {
+   "id": "mi-eo-2007-04",
+   "title": "Administrative Oversight of Career and Technical Education Programs",
+   "doc_type": "executive_order",
+   "path": "executive-orders/michigan/mi-eo-2007-04.md"
   },
   {
    "id": "wa-eo-99-02",
@@ -9327,6 +9339,12 @@
    "title": "Renewal CTE Innovative Course Application Instructions",
    "doc_type": "procedure",
    "path": "procedures/south-carolina/sc-scde-renewal-cte-innovative-course-application.md"
+  },
+  {
+   "id": "sc-scde-school-counseling-career-guidance-model-2026",
+   "title": "School Counseling and Career Guidance Model",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-school-counseling-career-guidance-model-2026.md"
   },
   {
    "id": "sc-scde-supplementing-versus-supplanting",

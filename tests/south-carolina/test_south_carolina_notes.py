@@ -52,3 +52,12 @@ def test_the_nontraditional_list_note_says_its_two_columns_are_kept_side_by_side
     src = {"id": "sc-scde-perkins-v-nontraditional-programs", "jurisdiction": "south-carolina"}
     n = states.hook("south-carolina", "extra_notes")(src, "pdf", "", None, None)
     assert "two columns" in n and "females" in n and "males" in n and "wraps" in n
+
+
+def test_the_counseling_model_note_says_why_it_is_held_and_what_it_measured():
+    # Owner decision 2026-12-05 ("Ok. Add it."): a pre-K-12 framework for all students, held whole. The counts are
+    # whole words measured on the 47-page PDF with pdftotext (see the seed entry's stub history, PR #104).
+    src = {"id": "sc-scde-school-counseling-career-guidance-model-2026", "jurisdiction": "south-carolina"}
+    n = states.hook("south-carolina", "extra_notes")(src, "pdf", "", None, None)
+    assert "pre-K-12" in n and "all students" in n and "owner's decision of 2026-12-05" in n
+    assert "'CTE' 3" in n and "'work-based learning' 10" in n and "59-59-40" in n
