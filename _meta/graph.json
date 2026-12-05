@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1780,
+ "n_nodes": 1783,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -423,6 +423,18 @@
    "title": "Identification and creation or expansion of programs in critical construction trades",
    "doc_type": "statute",
    "path": "statutes/connecticut/ct-statute-10-95u.md"
+  },
+  {
+   "id": "ct-statute-10-95v",
+   "title": "Airframe and powerplant certificate program instructors",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95v.md"
+  },
+  {
+   "id": "ct-statute-10-95w",
+   "title": "Five-year capital plan for the Technical Education and Career System",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-95w.md"
   },
   {
    "id": "ct-statute-10-96c",
@@ -861,6 +873,12 @@
    "title": "Daily pupil attendance calculation",
    "doc_type": "statute",
    "path": "statutes/illinois/il-ilcs-105-5-10-19-05.md"
+  },
+  {
+   "id": "il-ilcs-105-5-2-3-175",
+   "title": "Registered apprenticeship program",
+   "doc_type": "statute",
+   "path": "statutes/illinois/il-ilcs-105-5-2-3-175.md"
   },
   {
    "id": "il-ilcs-105-5-2-3-210",
