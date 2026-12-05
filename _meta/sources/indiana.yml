@@ -1299,10 +1299,14 @@ sources:
   currency_note: The CHE InTERS page links it as 'WBL Reporting Guidance 2026'; two older WBL reporting files are linked on
     the resources page and are superseded (see left_out).
 - id: in-cte-dual-credit-crosswalk-2026-27
+  sha256: "c324db825c14e91134421a46a139b11cddc80a4cc5666174a67728f3718c43ff"
   url: https://www.in.gov/che/cte/cte-resources/26-27%20CTE%20Dual%20Credit%20Crosswalk%20-%20Final%20Copy%207.28.26.xlsx
   format: xlsx
   citation: Commission for Higher Education, 2026-2027 CTE Dual Credit Crosswalk
   title: 2026-2027 CTE Dual Credit Crosswalk
+  identity_text: '26-27
+  
+    Career Cluster | CTE Pathway | DOE Course Code'
   doc_type: procedure
   jurisdiction: indiana
   issuing_body: Indiana Commission for Higher Education
@@ -1311,13 +1315,11 @@ sources:
   - funding
   - level-secondary
   - level-postsecondary
-  stub: true
-  stub_reason: A spreadsheet. The Fetcher returned it (HTTP 200, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,
-    104,059 bytes) and the toolkit (v1.38.0) sniffs the bytes as xlsx, which this corpus has no reader for, so the ingester
-    would refuse it ('xlsx is not a format this corpus can read'). Held as a stub.
   why_relevant: 'The list of postsecondary courses that count as CTE dual credit for the year: the plan says Indiana funds
     postsecondary institutions for courses ''on the CTE dual credit crosswalk'', and the dual credit guidance caps tuition
     for a crosswalk course. A designation list made binding by that funding rule.'
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 104,059 bytes, an Excel 2007+ workbook;
+    visible sheets: 26-27). The workbook prints no title; its one sheet is named ''26-27''.'
 - id: in-credentials-of-value-2026-27
   url: https://docs.google.com/spreadsheets/d/1etdJzhDjpyURB0x5GbcQ9AG77O0_q-vUuCnwoxCXkrE/edit?gid=1598172342
   format: html
