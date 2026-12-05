@@ -1077,10 +1077,12 @@ sources:
     page links as 'CTE Licensure Guide' (30 pages; PDF created 2026-01-15). The cover prints 'August 2025'; the page footers print
     'Rev. Oct. 2025'.
 - id: oh-ode-program-assessment-matrix
+  sha256: "a853fa0d3575886d57bac3b79e819c020c6f86fdb52e410a1b8b710423cc78e0"
   url: https://education.ohio.gov/getattachment/Topics/Career-Tech/CTE-Data-and-Accountability/Career-Technical-Education-Program-and-Assessment/FY27-Program-Matrix-FINAL.xlsx.aspx?lang=en-US
   format: xlsx
   citation: Ohio Department of Education and Workforce, FY27 Career-Technical Education Program and Assessment Matrix
   title: FY27 Program and Assessment Matrix
+  identity_text: 2026-2027 Career-Technical Education (CTE) Program and Assessment Matrix
   doc_type: procedure
   jurisdiction: ohio
   issuing_body: Ohio Department of Education and Workforce
@@ -1091,13 +1093,14 @@ sources:
   - level-secondary
   - level-middle-grades
   recheck: quarterly
-  stub: true
-  stub_reason: An Excel workbook (.xlsx) and this corpus has no .xlsx reader (src/CLAUDE.md; spec, Word and PDF only). The Department's
-    'Career-Technical Education Program and Assessment Matrix' page (fetched through the Fetcher on 2026-12-04) links the FY25,
-    FY26 and FY27 matrices as final files and an FY28 matrix as DRAFT, all .xlsx; the file itself was not downloaded.
   why_relevant: 'The matrix of approved programs and the end-of-course test each requires: the page says it is for ''designing
     programs, submitting program approval applications and for EMIS data reporting'', and the size, scope and quality page and
     rule 3301-61-03 make the approved program list and the required tests binding on providers.'
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 165,299 bytes, an Excel 2007+ workbook;
+    visible sheets: FY27 Matrix Information; FY27 CT Program Matrix; FY27 CT Assessment Matrix; FY27 VM Courses (Middle Grades); FY27
+    CBI; FY27 FCS GRADS; FY27 FCS Assessment Matrix; FY27 ICO; Added Codes for FY27; Deleted Codes for FY27; FY27 Non Trad Concentrators;
+    Added Codes for FY28; Deleted Codes for FY28). The workbook''s tabs for fiscal year 2028 (''Added Codes for FY28'' and ''Deleted Codes
+    for FY28'') are read with the rest; the Department''s page labels its FY28 matrix a draft.'
 - id: oh-ode-cte-36-form
   url: https://education.ohio.gov/getattachment/Topics/Career-Tech/start-a-new-cte-program/CTE-Teacher-Prep-and-Licensure/CTE-36-Qualification-Evaluation-Form.pdf.aspx?lang=en-US
   format: pdf
