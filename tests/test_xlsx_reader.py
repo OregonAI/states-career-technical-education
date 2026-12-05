@@ -1,0 +1,292 @@
+"""Seam: src.xlsx_reader (`xlsx_to_text`) and `src.states.to_text` for an .xlsx source. Workbooks are built with
+openpyxl in the tests (the shared reader has no state of its own); real-bytes fixtures are in tests/fixtures/xlsx/."""
+import datetime
+import io
+
+import openpyxl
+import pytest
+
+from src import xlsx_reader
+from src.states import to_text
+
+
+def book(build) -> bytes:
+    wb = openpyxl.Workbook()
+    build(wb)
+    buf = io.BytesIO()
+    wb.save(buf)
+    return buf.getvalue()
+
+
+def test_each_sheet_is_a_line_naming_it_then_its_rows_with_cells_joined_by_bars():
+    def build(wb):
+        ws = wb.active
+        ws.title = "State Focus List"
+        ws.append(["Code", "Credential"])
+        ws.append(["A1", "Welder"])
+        wb.create_sheet("Bundles").append(["x", "y"])
+    assert xlsx_reader.xlsx_to_text(book(build)) == (
+        "State Focus List\nCode | Credential\nA1 | Welder\n\nBundles\nx | y\n")
+
+
+def test_empty_rows_and_trailing_empty_cells_are_dropped_but_inner_gaps_keep_their_columns():
+    def build(wb):
+        ws = wb.active
+        ws.title = "S"
+        ws.append(["a", None, "c", None, None])
+        ws.append([None, None])
+        ws.append([None, "b"])
+    assert xlsx_reader.xlsx_to_text(book(build)) == "S\na |  | c\n | b\n"
+
+
+def test_whitespace_inside_a_cell_is_one_space_so_a_row_stays_one_line():
+    def build(wb):
+        ws = wb.active
+        ws.title = "S"
+        ws.append(["Line one\nline  two ", "  x "])
+    assert xlsx_reader.xlsx_to_text(book(build)) == "S\nLine one line two | x\n"
+
+
+def test_a_merged_cell_is_written_once_where_it_starts():
+    def build(wb):
+        ws = wb.active
+        ws.title = "S"
+        ws.append(["Heading", None, None, "tail"])
+        ws.append(["r1", "v", "w", "z"])
+        ws.merge_cells("A1:C1")
+        ws.append(["tall", "p"])
+        ws.append([None, "q"])
+        ws.merge_cells("A3:A4")
+    assert xlsx_reader.xlsx_to_text(book(build)) == "S\nHeading | tail\nr1 | v | w | z\ntall | p\nq\n"
+
+
+def test_hidden_sheets_rows_and_columns_are_not_read_because_the_published_file_does_not_show_them():
+    def build(wb):
+        ws = wb.active
+        ws.title = "Shown"
+        ws.append(["a", "SECRET-COL", "c"])
+        ws.append(["SECRET-ROW", "x", "y"])
+        ws.append(["d", "e", "f"])
+        ws.column_dimensions["B"].hidden = True
+        ws.row_dimensions[2].hidden = True
+        wb.create_sheet("Hidden").append(["SECRET-SHEET"])
+        wb["Hidden"].sheet_state = "hidden"
+        wb.create_sheet("VeryHidden").append(["SECRET-VH"])
+        wb["VeryHidden"].sheet_state = "veryHidden"
+    assert xlsx_reader.xlsx_to_text(book(build)) == "Shown\na | c\nd | f\n"
+
+
+def test_a_column_range_hidden_in_one_dimension_entry_hides_every_column_in_it():
+    def build(wb):
+        ws = wb.active
+        ws.title = "S"
+        ws.append(["a", "b", "c", "d"])
+        ws.column_dimensions.group("B", "C", hidden=True)
+    assert xlsx_reader.xlsx_to_text(book(build)) == "S\na | d\n"
+
+
+def with_cached(raw: bytes, values: dict) -> bytes:
+    """Excel stores a formula's last result beside it; openpyxl cannot write one, so put `<v>` in by hand
+    ({cell: result}, numeric results only), as a workbook saved by Excel carries it."""
+    import zipfile
+    out = io.BytesIO()
+    with zipfile.ZipFile(io.BytesIO(raw)) as src, zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as dst:
+        for item in src.infolist():
+            data = src.read(item.filename)
+            if item.filename == "xl/worksheets/sheet1.xml":
+                xml = data.decode()
+                for ref, v in values.items():
+                    start = xml.index(f'<c r="{ref}">')
+                    end = xml.index("</c>", start)
+                    xml = xml[:start] + xml[start:end].replace("<v />", f"<v>{v}</v>") + xml[end:]
+                data = xml.encode()
+            dst.writestr(item, data)
+    return out.getvalue()
+
+
+def test_a_formula_is_read_as_the_result_the_workbook_cached_never_as_the_formula():
+    def build(wb):
+        ws = wb.active
+        ws.title = "S"
+        ws.append([1, 2, "=SUM(A1:B1)"])
+    raw = with_cached(book(build), {"C1": 3})
+    assert xlsx_reader.xlsx_to_text(raw) == "S\n1 | 2 | 3\n"
+
+
+def test_a_formula_with_no_cached_result_refuses_the_workbook():
+    def build(wb):
+        ws = wb.active
+        ws.append([1, 2, "=SUM(A1:B1)"])
+    with pytest.raises(ValueError, match="C1 is a formula with no cached value"):
+        xlsx_reader.xlsx_to_text(book(build))
+
+
+def test_numbers_booleans_and_text_are_written_as_the_workbook_shows_them():
+    def build(wb):
+        ws = wb.active
+        ws.title = "S"
+        ws.append([7, 7.0, 2.5, True, False, "007", 1234567, 0.1 + 0.2])
+    assert xlsx_reader.xlsx_to_text(book(build)) == "S\n7 | 7 | 2.5 | TRUE | FALSE | 007 | 1234567 | 0.3\n"
+
+
+def test_a_number_format_that_shows_a_percent_decimals_or_separators_is_applied():
+    def build(wb):
+        ws = wb.active
+        ws.title = "S"
+        ws.append([0.85, 0.125, 1234.5, 1234567, 12.3456, 3.0])
+        for cell, fmt in zip(ws[1], ["0%", "0.0%", "#,##0.00", "#,##0", "0.00", "0.0"]):
+            cell.number_format = fmt
+    assert xlsx_reader.xlsx_to_text(book(build)) == "S\n85% | 12.5% | 1,234.50 | 1,234,567 | 12.35 | 3.0\n"
+
+
+def test_a_dollar_format_writes_the_dollar_sign():
+    def build(wb):
+        ws = wb.active
+        ws.title = "S"
+        ws.append([1234.5, 12])
+        ws["A1"].number_format = "$#,##0.00"
+        ws["B1"].number_format = '"$"#,##0'
+    assert xlsx_reader.xlsx_to_text(book(build)) == "S\n$1,234.50 | $12\n"
+
+
+def test_dates_are_written_as_iso_and_a_time_of_day_only_when_the_cell_has_one():
+    def build(wb):
+        ws = wb.active
+        ws.title = "S"
+        ws.append([datetime.datetime(2026, 5, 21), datetime.datetime(2026, 5, 21, 14, 30), datetime.time(9, 5)])
+    assert xlsx_reader.xlsx_to_text(book(build)) == "S\n2026-05-21 | 2026-05-21 14:30:00 | 09:05:00\n"
+
+
+def test_a_cell_error_is_written_as_the_workbook_shows_it():
+    def build(wb):
+        ws = wb.active
+        ws.title = "S"
+        ws["A1"] = "#N/A"
+        ws["A1"].data_type = "e"
+    assert xlsx_reader.xlsx_to_text(book(build)) == "S\n#N/A\n"
+
+
+def test_a_macro_workbook_is_refused():
+    import zipfile
+    raw = book(lambda wb: wb.active.append(["a"]))
+    out = io.BytesIO()
+    with zipfile.ZipFile(io.BytesIO(raw)) as src, zipfile.ZipFile(out, "w") as dst:
+        for item in src.infolist():
+            dst.writestr(item, src.read(item.filename))
+        dst.writestr("xl/vbaProject.bin", b"\xd0\xcf\x11\xe0")
+    with pytest.raises(ValueError, match="macro"):
+        xlsx_reader.xlsx_to_text(out.getvalue())
+
+
+def test_a_workbook_whose_content_types_say_macro_enabled_is_refused():
+    import zipfile
+    raw = book(lambda wb: wb.active.append(["a"]))
+    out = io.BytesIO()
+    with zipfile.ZipFile(io.BytesIO(raw)) as src, zipfile.ZipFile(out, "w") as dst:
+        for item in src.infolist():
+            data = src.read(item.filename)
+            if item.filename == "[Content_Types].xml":
+                data = data.replace(b"spreadsheetml.sheet.main+xml", b"ms-excel.sheet.macroEnabled.main+xml")
+            dst.writestr(item, data)
+    with pytest.raises(ValueError, match="macro"):
+        xlsx_reader.xlsx_to_text(out.getvalue())
+
+
+def test_a_password_protected_workbook_is_refused():
+    # An encrypted .xlsx is an OLE compound file (the same magic as a legacy .xls), not a zip.
+    with pytest.raises(ValueError, match="password-protected"):
+        xlsx_reader.xlsx_to_text(b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1" + b"\0" * 600)
+
+
+def test_bytes_that_are_not_a_workbook_are_refused():
+    with pytest.raises(ValueError, match="not an .xlsx workbook"):
+        xlsx_reader.xlsx_to_text(b"<html>not a workbook</html>")
+
+
+def test_a_workbook_with_nothing_to_read_is_refused():
+    with pytest.raises(ValueError, match="no text"):
+        xlsx_reader.xlsx_to_text(book(lambda wb: None))
+
+
+def test_a_sheet_slice_reads_only_that_sheet_and_a_missing_one_is_an_error():
+    def build(wb):
+        wb.active.title = "One"
+        wb.active.append(["a"])
+        wb.create_sheet("Two").append(["b"])
+    raw = book(build)
+    assert xlsx_reader.xlsx_to_text(raw, sheets=["Two"]) == "Two\nb\n"
+    with pytest.raises(ValueError, match="Three"):
+        xlsx_reader.xlsx_to_text(raw, sheets=["Three"])
+
+
+def test_to_text_reads_an_xlsx_source_and_a_slice_names_a_sheet():
+    def build(wb):
+        wb.active.title = "One"
+        wb.active.append(["a"])
+        wb.create_sheet("Two").append(["b"])
+    raw = book(build)
+    assert to_text(raw, "xlsx", "procedure", jurisdiction="texas") == "One\na\n\nTwo\nb\n"
+    assert to_text(raw, "xlsx", "procedure", jurisdiction="texas", slice_={"sheet": "Two"}) == "Two\nb\n"
+
+
+# ---- the ingest flow for a workbook ------------------------------------------------------------------
+
+import shutil
+from pathlib import Path
+
+from corpus_toolkit.repo import parse_frontmatter
+
+from seedutil import make_corpus, make_fetcher
+from src import ingest as ing
+
+URL = "https://example.gov/files/credentials.xlsx"
+SRC = {"id": "tx-credential-list", "format": "xlsx", "doc_type": "procedure", "jurisdiction": "texas", "url": URL,
+       "citation": "Agency, Credential list", "title": "Credential list", "issuing_body": "Agency",
+       "tags": ["program-approval", "level-secondary"], "why_relevant": "The approved credential list."}
+
+
+def credentials() -> bytes:
+    def build(wb):
+        ws = wb.active
+        ws.title = "Credential list"
+        ws.append(["Credential list"])
+        ws.append(["Code", "Credential"])
+        ws.append(["A1", "Welder"])
+    return book(build)
+
+
+def test_derive_reads_a_workbook_and_checks_its_text_names_the_instrument():
+    fmt, text = ing.derive(SRC, credentials())
+    assert (fmt, text) == ("xlsx", "Credential list\nCredential list\nCode | Credential\nA1 | Welder\n")
+    with pytest.raises(ValueError, match="Excel workbook is not the cited instrument"):
+        ing.derive(dict(SRC, title="Course codes"), credentials())
+
+
+def test_a_workbook_is_ingested_into_a_document_whose_notes_say_how_it_was_read(tmp_path):
+    cfg = make_corpus(tmp_path, [SRC])
+    with make_fetcher(cfg, {URL: (200, credentials())}) as f:
+        out = ing.ingest(SRC, f, False, cfg)
+    fm, body = parse_frontmatter(out)
+    assert fm["source_format"] == "xlsx"
+    assert "A1 | Welder" in body
+    for want in ("Excel workbook", "visible sheet", "hidden", "' | '", "cached", "ISO", "merged"):
+        assert want in fm["conversion_notes"]
+    assert ing.check([SRC], cfg) == []
+
+
+def test_check_reports_a_workbook_text_that_was_edited_by_hand(tmp_path):
+    cfg = make_corpus(tmp_path, [SRC])
+    with make_fetcher(cfg, {URL: (200, credentials())}) as f:
+        ing.ingest(SRC, f, False, cfg)
+    txt = cfg.snapshot_dir / f"{SRC['id']}.txt"
+    txt.write_text(txt.read_text().replace("Welder", "Welding"))
+    assert any("differs from to_text" in p for p in ing.check([SRC], cfg))
+
+
+def test_the_workbook_reader_and_its_dependency_are_pinned_exactly_in_requirements():
+    """CI installs `requirements.txt` in every job that imports src.ingest; an unpinned or missing reader would
+    turn every workbook text into a CI failure (or a silent change) without a line of this repo changing."""
+    root = Path(__file__).resolve().parent.parent
+    lines = [l.strip() for l in (root / "requirements.txt").read_text().splitlines() if l.strip() and not l.startswith("#")]
+    assert f"openpyxl=={openpyxl.__version__}" in lines
+    assert "openpyxl==3.1.5" in lines and "et_xmlfile==2.0.0" in lines

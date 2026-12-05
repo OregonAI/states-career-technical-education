@@ -71,6 +71,20 @@ def _conversion_notes(src: dict, fmt: str, text: str) -> str:
                 "title) are read once, after the paragraph that holds them, and a title in the file's Title "
                 "style is read as a line. Running headers and footers and pictures are not read. Headings "
                 "carry no markup.")
+    if fmt == "xlsx":
+        sheet = (src.get("slice") or {}).get("sheet")
+        return ("Text read from the Excel workbook (.xlsx) with openpyxl (src/xlsx_reader.py): "
+                + (f"only the sheet '{sheet}' (the entry's slice), under a line that names it. " if sheet else
+                   "every visible sheet in workbook order, each under a line naming the sheet as the workbook names it. ")
+                + "Each row that has text is one line, its cells joined by ' | ' (a row with no text is left out; "
+                  "an empty cell between two filled ones is kept so columns stay aligned); a merged cell is written "
+                  "once, where the merge starts. Cell text is as the workbook stores it, whitespace inside a cell "
+                  "collapsed to one space; a formula is read as the result the workbook cached, never as the formula; "
+                  "numbers follow their cell's format where it is a plain decimal, thousands-separated, dollar or "
+                  "percent format (any other number format shows the stored number); dates and times are written in "
+                  "ISO form (YYYY-MM-DD, with the time of day only when the cell has one), not in the cell's own "
+                  "date format. Hidden sheets, hidden rows and hidden columns are not read, because the published "
+                  "file does not show them. Comments, pictures, charts, headers and footers are not read.")
     if fmt == "pdf":
         pages = sorted(set(src.get("no_text_pages") or ()))
         return ("Text extracted with pdftotext -layout (page headers, footers and column layout "
@@ -107,7 +121,7 @@ def derive(src: dict, raw: bytes) -> tuple[str, str]:
     text that is committed, shared by `ingest` and `--check`."""
     declared = src.get("format") or "html"
     fmt = sniff(raw, declared)                       # the bytes decide, the manifest is corrected
-    if fmt in UNSUPPORTED - {"docx"}:
+    if fmt in UNSUPPORTED - {"docx", "xlsx"}:
         raise ValueError(f"{fmt} is not a format this corpus can read")
     if fmt != declared:
         print(f"  {src['id']}: manifest says {declared}, bytes say {fmt} -- correct the manifest")
