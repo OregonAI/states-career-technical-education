@@ -1623,10 +1623,12 @@ sources:
   why_relevant: Cover page, assurances and certifications and the budget are required parts of the plan submission (federal
     Plan Guide) that ODE does not publish.
 - id: or-ode-irc-list
+  sha256: "5f4995c78cb8f8fec6bc5b98b084991dfabf473bdfef4ae593a0364409deca45"
   url: https://www.oregon.gov/ode/learning-options/CTE/resources/Documents/Oregon%20Secondary%20CTE%20IRC%20Approved%20List%202026-27.xlsx
   format: xlsx
   citation: Oregon Secondary CTE IRC Approved List 2026-27
   title: Oregon Secondary CTE IRC Approved List
+  identity_text: CTE Career Learning Area | Credential Code | Industry Recognized Credential Title
   doc_type: procedure
   jurisdiction: oregon
   issuing_body: Oregon Department of Education
@@ -1635,15 +1637,13 @@ sources:
   - funding
   - level-secondary
   recheck: quarterly
-  stub: true
-  stub_reason: 'A spreadsheet (xlsx, 3 sheets: ''Start Here!'', ''Approved CTE IRC List'', ''Removed or Denied IRCs'').
-    No xlsx reader exists. The toolkit (v1.38.0) sniffs these bytes as xlsx, and the ingester refuses them with
-    ''xlsx is not a format this corpus can read'' (checked 2026-11-19 against the file served at the url: 50145 bytes, sha256 5f4995c78cb8f8fec6bc5b98b084991dfabf473bdfef4ae593a0364409deca45). Kept as a stub
-    rather than converted by hand.'
   why_relevant: The list of industry-recognized credentials ODE approves, which ORS 327.372(4)(d)(B) and OAR 581-017-0287(6)
     make binding ('industry credential ... approved by the Department of Education'). ODE's IRC page says the list is updated
     annually and that 'new recommendations and evaluations for IRCs for next school year are currently paused'. The file
     name carries 2026-27.
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 50,145 bytes, an Excel 2007+ workbook;
+    visible sheets: Approved CTE IRC List; Removed or Denied IRCs). The workbook also holds a first sheet, ''Start Here!'', hidden in
+    the published file and holding one letter; it is not read.'
 - id: or-cte-policy-guidebook
   sha256: "ccf4576c4c7823036daa0aa1d9829685a7214f3380f3d811e2ab0707dc5e6d3d"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20Policy%20Guidebook.pdf
