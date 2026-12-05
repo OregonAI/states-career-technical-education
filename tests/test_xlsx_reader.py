@@ -208,25 +208,15 @@ def test_a_workbook_with_nothing_to_read_is_refused():
         xlsx_reader.xlsx_to_text(book(lambda wb: None))
 
 
-def test_a_sheet_slice_reads_only_that_sheet_and_a_missing_one_is_an_error():
-    def build(wb):
-        wb.active.title = "One"
-        wb.active.append(["a"])
-        wb.create_sheet("Two").append(["b"])
-    raw = book(build)
-    assert xlsx_reader.xlsx_to_text(raw, sheets=["Two"]) == "Two\nb\n"
-    with pytest.raises(ValueError, match="Three"):
-        xlsx_reader.xlsx_to_text(raw, sheets=["Three"])
-
-
-def test_to_text_reads_an_xlsx_source_and_a_slice_names_a_sheet():
+def test_to_text_reads_an_xlsx_source_whole_and_refuses_a_slice_it_cannot_cut():
     def build(wb):
         wb.active.title = "One"
         wb.active.append(["a"])
         wb.create_sheet("Two").append(["b"])
     raw = book(build)
     assert to_text(raw, "xlsx", "procedure", jurisdiction="texas") == "One\na\n\nTwo\nb\n"
-    assert to_text(raw, "xlsx", "procedure", jurisdiction="texas", slice_={"sheet": "Two"}) == "Two\nb\n"
+    with pytest.raises(ValueError, match="no slice for an Excel workbook"):
+        to_text(raw, "xlsx", "procedure", jurisdiction="texas", slice_={"section_start": "a", "section_end_before": "b"})
 
 
 # ---- the ingest flow for a workbook ------------------------------------------------------------------

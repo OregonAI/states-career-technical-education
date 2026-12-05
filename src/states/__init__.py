@@ -78,9 +78,9 @@ def to_text(raw: bytes, fmt: str, doc_type: str, *, jurisdiction: str,
         text = docx_to_text(raw)
         return _cut_word(text, slice_) if slice_ else text
     if fmt == "xlsx":
-        # A slice of a workbook is a sheet: {"sheet": "<name as the workbook names it>"}.
-        sheet = (slice_ or {}).get("sheet")
-        return xlsx_to_text(raw, [sheet] if sheet else None)
+        if slice_:
+            raise ValueError(f"no slice for an Excel workbook ({jurisdiction!r}): the whole workbook is mirrored")
+        return xlsx_to_text(raw)
     h = hook(jurisdiction, "to_text")
     text = h(raw, fmt, doc_type, slice_, host) if h else None
     if text is not None and slice_ and fmt == "html":

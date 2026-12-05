@@ -139,20 +139,15 @@ def _open(raw: bytes) -> None:
         raise ValueError("a macro-enabled workbook (.xlsm) is not read")
 
 
-def xlsx_to_text(raw: bytes, sheets: list[str] | None = None) -> str:
-    """The text of every visible sheet in workbook order (only `sheets`, in workbook order, when given): a line
+def xlsx_to_text(raw: bytes) -> str:
+    """The text of every visible sheet in workbook order: a line
     with the sheet's name, then each row that has text with its cells joined by ' | '."""
     _open(raw)
     wb = openpyxl.load_workbook(io.BytesIO(raw), data_only=True)
     _check_cached(raw, wb)
-    if sheets:
-        missing = [n for n in sheets if n not in wb.sheetnames]
-        if missing:
-            raise ValueError(f"the workbook has no sheet {', '.join(map(repr, missing))} "
-                             f"(it has {', '.join(map(repr, wb.sheetnames))})")
     blocks, rows = [], 0
     for ws in wb.worksheets:
-        if ws.sheet_state != "visible" or (sheets and ws.title not in sheets):
+        if ws.sheet_state != "visible":
             continue
         lines = _rows(ws)
         rows += len(lines)

@@ -72,11 +72,9 @@ def _conversion_notes(src: dict, fmt: str, text: str) -> str:
                 "style is read as a line. Running headers and footers and pictures are not read. Headings "
                 "carry no markup.")
     if fmt == "xlsx":
-        sheet = (src.get("slice") or {}).get("sheet")
         return ("Text read from the Excel workbook (.xlsx) with openpyxl (src/xlsx_reader.py): "
-                + (f"only the sheet '{sheet}' (the entry's slice), under a line that names it. " if sheet else
-                   "every visible sheet in workbook order, each under a line naming the sheet as the workbook names it. ")
-                + "Each row that has text is one line, its cells joined by ' | ' (a row with no text is left out; "
+                "every visible sheet in workbook order, each under a line naming the sheet as the workbook names it. "
+                "Each row that has text is one line, its cells joined by ' | ' (a row with no text is left out; "
                   "an empty cell between two filled ones is kept so columns stay aligned); a merged cell is written "
                   "once, where the merge starts. Cell text is as the workbook stores it, whitespace inside a cell "
                   "collapsed to one space; a formula is read as the result the workbook cached, never as the formula; "
