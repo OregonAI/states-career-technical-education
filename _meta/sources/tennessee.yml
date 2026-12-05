@@ -1,0 +1,800 @@
+# Tennessee seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04, or from the link targets
+# printed in those bytes; no drift run was made. The one address not printed in fetched bytes is the plan PDF's own, which is the ticket's lead and was
+# fetched and checked (it is the plan: its title, 'Strengthening Career and Technical Education in Tennessee', and its 2024-2028 period are printed in it).
+# Tennessee files Perkins alone (Perkins-only plan; cover items G and H are marked 'No'), so its plan is cut from the Department of Education's own PDF,
+# not from the DOL WIOA portal. The PDF is read by src/states/tennessee.py (shared readers: src/perkins_pdf.py, src/ingest_common.py).
+# Plan slices (slice: section_start, section_end_before) are whole printed lines of `pdftotext -layout` output of the file at `url`; a marker ending in a
+# newline is the whole printed line. The state's to_text hook cuts at the first occurrence of section_start and stops before the next section_end_before;
+# '(end of file)' as section_end_before runs the cut to the last line. The plan's large section and appendix headings (for example 'Section III') are not
+# in the PDF's text layer, so those documents are titled from the heading seen on the page image and cut at the first printed line under it.
+# The federal Plan Guide's prompts in II.A to II.D are listed line by line in the hook and left out of the text (spec, Perkins plans 2).
+# What was blocked: no host refused (tn.gov answered 200 to the plan and five other PDFs). Three requests to www.tn.gov ended in a connection reset by
+# peer and two in 404; they are held as stubs or in left_out. Addresses printed in fetched pages: the plan's links, read from its text and its link annotations,
+# and the Local Application Guide's links, read from its link annotations (pdftohtml -xml); every address that is seeded, stubbed or left out below comes from
+# one of those. The statute addresses and most State Board policy and rule addresses are not printed in any fetched page, so none was requested: see left_out.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
+sources:
+- id: tn-perkins-plan-cover
+  sha256: "437f31999641d5b93954f7c33783210809a412c802246b4336d4393d56fa5ed9"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24_Perkins_V_State_Plan_2-2.pdf
+  format: pdf
+  citation: Tennessee Perkins V State Plan, FY 2024-28 (Strengthening Career and Technical Education in Tennessee, April 2024),
+    title page, overview of CTE in Tennessee, purpose and vision, requirements of the plan and Section I cover page
+  title: Overview and Section I—Cover Page
+  identity_text: Strengthening Career and Technical Education in Tennessee
+  doc_type: perkins_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, the eligible agency that submits the plan to the U.S. Department of Education
+  tags:
+  - governance
+  - programs-of-study
+  - career-advising
+  - work-based-learning
+  - credentials
+  - special-populations
+  - educators
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: 'Tennessee Department of Education | 2024-2028
+
+      '
+    section_end_before: 'A. Plan Development and Coordination
+
+      '
+  why_relevant: 'Tennessee files Perkins V as a Perkins-only plan (cover items G and H are marked ''No'' for a WIOA combined plan),
+    so the source of record is the Department of Education''s own file, one PDF, cut at the plan''s own sections (spec, Perkins
+    plans 1, 4). The title page and table of contents, the state''s definition of CTE and its 16 career clusters, the plan''s
+    purpose, its vision and its three priority areas (elementary and middle grades career awareness, advanced CTE programs, STEM
+    integration), the 4-year plan period (July 1, 2024 through June 30, 2028) and Section I: eligible agency (the Department of
+    Education, not a state board), the State Director for CTE and the signature date (March 29, 2024). The plan''s title on the
+    cover is not in the PDF''s text layer; it is printed again in the text of the overview.'
+  currency_note: 'Read from the plan PDF named in the ticket and fetched through the Fetcher on 2026-12-04 (93 pages; every page
+    footed ''April 2024''; the cover block prints that the plan ''will be in effect from July 1, 2024, through June 30, 2028,
+    unless otherwise amended'' and the cover page is dated March 29, 2024). Whether the U.S. Department of Education approved
+    this plan, and whether a later plan or revision exists, is UNVERIFIED: no page that lists the Department''s CTE plans was
+    fetched (its address is not printed in the plan and the ticket gives none).'
+- id: tn-perkins-plan-a
+  sha256: "437f31999641d5b93954f7c33783210809a412c802246b4336d4393d56fa5ed9"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24_Perkins_V_State_Plan_2-2.pdf
+  format: pdf
+  citation: Tennessee Perkins V State Plan, FY 2024-28 (Strengthening Career and Technical Education in Tennessee, April 2024),
+    II.A Plan Development and Coordination
+  title: A. Plan Development and Coordination
+  doc_type: perkins_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, the eligible agency that submits the plan to the U.S. Department of Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: 'A. Plan Development and Coordination
+
+      '
+    section_end_before: 'B. Program Administration and Implementation
+
+      '
+  why_relevant: 'Block II.A: how the plan was developed with stakeholders (the named partner groups and the meeting timeline from
+    spring 2023), the consultation with the Tennessee Board of Regents on the reserve and administration split (no unresolved
+    objections), and the opportunities for public comment (town halls in the eight regions, an electronic survey, and the comment
+    period of January 29 through March 29, 2024). The federal Plan Guide''s prompts are left out.'
+  currency_note: 'Read from the plan PDF named in the ticket and fetched through the Fetcher on 2026-12-04 (93 pages; every page
+    footed ''April 2024''; the cover block prints that the plan ''will be in effect from July 1, 2024, through June 30, 2028,
+    unless otherwise amended'' and the cover page is dated March 29, 2024). Whether the U.S. Department of Education approved
+    this plan, and whether a later plan or revision exists, is UNVERIFIED: no page that lists the Department''s CTE plans was
+    fetched (its address is not printed in the plan and the ticket gives none).'
+- id: tn-perkins-plan-b
+  sha256: "437f31999641d5b93954f7c33783210809a412c802246b4336d4393d56fa5ed9"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24_Perkins_V_State_Plan_2-2.pdf
+  format: pdf
+  citation: Tennessee Perkins V State Plan, FY 2024-28 (Strengthening Career and Technical Education in Tennessee, April 2024),
+    II.B Program Administration and Implementation
+  title: B. Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, the eligible agency that submits the plan to the U.S. Department of Education
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: 'B. Program Administration and Implementation
+
+      '
+    section_end_before: 'C. Fiscal Responsibility
+
+      '
+  why_relevant: 'Block II.B: the state''s vision and goals for workforce development, joint planning with the workforce system,
+    use of State leadership funds, the programs of study (the state-level programs and the CTE Program of Study Matrix, the process
+    for approving locally developed programs of study and special courses, size, scope and quality indicators, dual enrollment
+    and early postsecondary opportunities, the local application and the comprehensive local needs assessment), the strategies
+    for special populations and the preparation of CTE teachers and faculty. The federal Plan Guide''s prompts are left out; the
+    four numbered item titles stay.'
+  currency_note: 'Read from the plan PDF named in the ticket and fetched through the Fetcher on 2026-12-04 (93 pages; every page
+    footed ''April 2024''; the cover block prints that the plan ''will be in effect from July 1, 2024, through June 30, 2028,
+    unless otherwise amended'' and the cover page is dated March 29, 2024). Whether the U.S. Department of Education approved
+    this plan, and whether a later plan or revision exists, is UNVERIFIED: no page that lists the Department''s CTE plans was
+    fetched (its address is not printed in the plan and the ticket gives none).'
+- id: tn-perkins-plan-c
+  sha256: "437f31999641d5b93954f7c33783210809a412c802246b4336d4393d56fa5ed9"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24_Perkins_V_State_Plan_2-2.pdf
+  format: pdf
+  citation: Tennessee Perkins V State Plan, FY 2024-28 (Strengthening Career and Technical Education in Tennessee, April 2024),
+    II.C Fiscal Responsibility
+  title: C. Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, the eligible agency that submits the plan to the U.S. Department of Education
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: 'C. Fiscal Responsibility
+
+      '
+    section_end_before: 'D. Accountability for Results
+
+      '
+  why_relevant: 'Block II.C: the criteria and process for approving eligible recipients for funds, how the Perkins V allotment
+    is divided (State administration, State leadership, local funds, the reserve) and distributed among the secondary and postsecondary
+    levels and consortia, the allocation formulas and minimum awards (the state does not seek a waiver of either formula), the
+    reserve fund awards and the maintenance-of-effort baseline. The federal Plan Guide''s prompts are left out.'
+  currency_note: 'Read from the plan PDF named in the ticket and fetched through the Fetcher on 2026-12-04 (93 pages; every page
+    footed ''April 2024''; the cover block prints that the plan ''will be in effect from July 1, 2024, through June 30, 2028,
+    unless otherwise amended'' and the cover page is dated March 29, 2024). Whether the U.S. Department of Education approved
+    this plan, and whether a later plan or revision exists, is UNVERIFIED: no page that lists the Department''s CTE plans was
+    fetched (its address is not printed in the plan and the ticket gives none).'
+- id: tn-perkins-plan-d
+  sha256: "437f31999641d5b93954f7c33783210809a412c802246b4336d4393d56fa5ed9"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24_Perkins_V_State_Plan_2-2.pdf
+  format: pdf
+  citation: Tennessee Perkins V State Plan, FY 2024-28 (Strengthening Career and Technical Education in Tennessee, April 2024),
+    II.D Accountability for Results
+  title: D. Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, the eligible agency that submits the plan to the U.S. Department of Education
+  tags:
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: 'D. Accountability for Results
+
+      '
+    section_end_before: 'A. Statutory Assurances
+
+      '
+  why_relevant: 'Block II.D: the program quality indicator the state selects (5S3, work-based learning), the State-determined
+    performance levels and the procedure for setting them, the definition of each secondary and postsecondary indicator, the response
+    to public comment on the levels, and how the state addresses disparities and gaps in performance (the improvement and corrective-action
+    timeline for subrecipients). The federal Plan Guide''s prompts are left out.'
+  currency_note: 'Read from the plan PDF named in the ticket and fetched through the Fetcher on 2026-12-04 (93 pages; every page
+    footed ''April 2024''; the cover block prints that the plan ''will be in effect from July 1, 2024, through June 30, 2028,
+    unless otherwise amended'' and the cover page is dated March 29, 2024). Whether the U.S. Department of Education approved
+    this plan, and whether a later plan or revision exists, is UNVERIFIED: no page that lists the Department''s CTE plans was
+    fetched (its address is not printed in the plan and the ticket gives none).'
+- id: tn-perkins-plan-iii
+  sha256: "437f31999641d5b93954f7c33783210809a412c802246b4336d4393d56fa5ed9"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24_Perkins_V_State_Plan_2-2.pdf
+  format: pdf
+  citation: Tennessee Perkins V State Plan, FY 2024-28 (Strengthening Career and Technical Education in Tennessee, April 2024),
+    Section III Assurances, Certifications, and Other Forms
+  title: Section III—Assurances, Certifications, and Other Forms
+  identity_text: Statutory Assurances
+  doc_type: perkins_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, the eligible agency that submits the plan to the U.S. Department of Education
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: 'A. Statutory Assurances
+
+      '
+    section_end_before: 'Fiscal Year (FY):
+
+      '
+  why_relevant: 'Section III: the statutory assurances (Perkins V section 122), the EDGAR certifications under 34 CFR 76.104 and
+    the list of the other forms the eligible agency certifies (SF 424B, SF LLL, ED 80-0013 and the GEPA 427 form), which the plan
+    lists by address and does not reproduce. The section heading is not in the PDF''s text layer (page image viewed 2026-12-04).
+    The assurances are the Act''s own wording and stay; they are not Plan Guide prompts.'
+  currency_note: 'Read from the plan PDF named in the ticket and fetched through the Fetcher on 2026-12-04 (93 pages; every page
+    footed ''April 2024''; the cover block prints that the plan ''will be in effect from July 1, 2024, through June 30, 2028,
+    unless otherwise amended'' and the cover page is dated March 29, 2024). Whether the U.S. Department of Education approved
+    this plan, and whether a later plan or revision exists, is UNVERIFIED: no page that lists the Department''s CTE plans was
+    fetched (its address is not printed in the plan and the ticket gives none).'
+- id: tn-perkins-plan-iv
+  sha256: "437f31999641d5b93954f7c33783210809a412c802246b4336d4393d56fa5ed9"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24_Perkins_V_State_Plan_2-2.pdf
+  format: pdf
+  citation: Tennessee Perkins V State Plan, FY 2024-28 (Strengthening Career and Technical Education in Tennessee, April 2024),
+    Section IV Budget
+  title: Section IV—Budget
+  identity_text: Total Perkins V Allocation
+  doc_type: perkins_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, the eligible agency that submits the plan to the U.S. Department of Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: 'Fiscal Year (FY):
+
+      '
+    section_end_before: 'Form B: Secondary
+
+      '
+  why_relevant: 'Section IV: the budget table (line numbers 1 to 13: State administration 5 percent, State leadership 10 percent
+    with its secondary and postsecondary split, the fixed leadership amounts of $45,000, $50,000 and $60,000, local formula distribution
+    85 percent, the reserve 15 percent and its secondary and postsecondary split), with its dollar amounts printed as $N/A until
+    the annual award is known. The section heading is not in the PDF''s text layer (page image viewed 2026-12-04).'
+  currency_note: 'Read from the plan PDF named in the ticket and fetched through the Fetcher on 2026-12-04 (93 pages; every page
+    footed ''April 2024''; the cover block prints that the plan ''will be in effect from July 1, 2024, through June 30, 2028,
+    unless otherwise amended'' and the cover page is dated March 29, 2024). Whether the U.S. Department of Education approved
+    this plan, and whether a later plan or revision exists, is UNVERIFIED: no page that lists the Department''s CTE plans was
+    fetched (its address is not printed in the plan and the ticket gives none).'
+- id: tn-perkins-plan-v
+  sha256: "437f31999641d5b93954f7c33783210809a412c802246b4336d4393d56fa5ed9"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24_Perkins_V_State_Plan_2-2.pdf
+  format: pdf
+  citation: Tennessee Perkins V State Plan, FY 2024-28 (Strengthening Career and Technical Education in Tennessee, April 2024),
+    Section V State Determined Performance Levels
+  title: Section V—State Determined Performance Levels (SDLP)
+  identity_text: 'Form B: Secondary'
+  doc_type: perkins_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, the eligible agency that submits the plan to the U.S. Department of Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: 'Form B: Secondary
+
+      '
+    section_end_before: 'The Tennessee Department of Education would like to thank the many stakeholders who provided
+
+      '
+  why_relevant: 'Section V, Form B: the baseline levels and the FY2024 to FY2027 State-determined performance levels for the secondary
+    indicators (1S1 to 5S2) and for the combined postsecondary and adult indicators (1P1 to 3S1 as printed). The section heading
+    is not in the PDF''s text layer (page image viewed 2026-12-04).'
+  currency_note: 'Read from the plan PDF named in the ticket and fetched through the Fetcher on 2026-12-04 (93 pages; every page
+    footed ''April 2024''; the cover block prints that the plan ''will be in effect from July 1, 2024, through June 30, 2028,
+    unless otherwise amended'' and the cover page is dated March 29, 2024). Whether the U.S. Department of Education approved
+    this plan, and whether a later plan or revision exists, is UNVERIFIED: no page that lists the Department''s CTE plans was
+    fetched (its address is not printed in the plan and the ticket gives none).'
+- id: tn-perkins-plan-ack
+  sha256: "437f31999641d5b93954f7c33783210809a412c802246b4336d4393d56fa5ed9"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24_Perkins_V_State_Plan_2-2.pdf
+  format: pdf
+  citation: Tennessee Perkins V State Plan, FY 2024-28 (Strengthening Career and Technical Education in Tennessee, April 2024),
+    Acknowledgments and Additional Contact Information
+  title: Acknowledgments and Additional Contact Information
+  identity_text: would like to thank the many stakeholders
+  doc_type: perkins_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, the eligible agency that submits the plan to the U.S. Department of Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: 'The Tennessee Department of Education would like to thank the many stakeholders who provided
+
+      '
+    section_end_before: 'Common Acronyms and Terms
+
+      '
+  why_relevant: The plan's acknowledgments (the partner organizations, the districts and colleges that contributed, the sources)
+    and its contact information for secondary education (the Department of Education) and for postsecondary and adult education
+    (the Tennessee Board of Regents). Names and addresses are printed as published.
+  currency_note: 'Read from the plan PDF named in the ticket and fetched through the Fetcher on 2026-12-04 (93 pages; every page
+    footed ''April 2024''; the cover block prints that the plan ''will be in effect from July 1, 2024, through June 30, 2028,
+    unless otherwise amended'' and the cover page is dated March 29, 2024). Whether the U.S. Department of Education approved
+    this plan, and whether a later plan or revision exists, is UNVERIFIED: no page that lists the Department''s CTE plans was
+    fetched (its address is not printed in the plan and the ticket gives none).'
+- id: tn-perkins-plan-app-a
+  sha256: "437f31999641d5b93954f7c33783210809a412c802246b4336d4393d56fa5ed9"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24_Perkins_V_State_Plan_2-2.pdf
+  format: pdf
+  citation: Tennessee Perkins V State Plan, FY 2024-28 (Strengthening Career and Technical Education in Tennessee, April 2024),
+    Appendix A Acronyms, Terms, and Definitions
+  title: 'Appendix A: Acronyms, Terms, and Definitions'
+  identity_text: Common Acronyms and Terms
+  doc_type: perkins_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, the eligible agency that submits the plan to the U.S. Department of Education
+  tags:
+  - accountability
+  - programs-of-study
+  - special-populations
+  - credentials
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: 'Common Acronyms and Terms
+
+      '
+    section_end_before: 'The annual Perkins V State award will be distributed based on this funding summary and distribution
+
+      '
+  why_relevant: 'Appendix A: the acronym list and the plan''s definitions (for example the CTE concentrator, program of study,
+    size, scope and quality, special populations, work-based learning and the definition of each performance indicator). The appendix
+    heading is not in the PDF''s text layer (page image viewed 2026-12-04); the PDF''s table of contents words it ''Appendix A:
+    Acronyms, Definitions, and Terms''.'
+  currency_note: 'Read from the plan PDF named in the ticket and fetched through the Fetcher on 2026-12-04 (93 pages; every page
+    footed ''April 2024''; the cover block prints that the plan ''will be in effect from July 1, 2024, through June 30, 2028,
+    unless otherwise amended'' and the cover page is dated March 29, 2024). Whether the U.S. Department of Education approved
+    this plan, and whether a later plan or revision exists, is UNVERIFIED: no page that lists the Department''s CTE plans was
+    fetched (its address is not printed in the plan and the ticket gives none).'
+- id: tn-perkins-plan-app-b
+  sha256: "437f31999641d5b93954f7c33783210809a412c802246b4336d4393d56fa5ed9"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24_Perkins_V_State_Plan_2-2.pdf
+  format: pdf
+  citation: Tennessee Perkins V State Plan, FY 2024-28 (Strengthening Career and Technical Education in Tennessee, April 2024),
+    Appendix B Perkins V Funding Summary and Distribution Chart
+  title: 'Appendix B: Perkins V Funding Summary and Distribution Chart'
+  identity_text: The annual Perkins V State award will be distributed
+  doc_type: perkins_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, the eligible agency that submits the plan to the U.S. Department of Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: 'The annual Perkins V State award will be distributed based on this funding summary and distribution
+
+      '
+    section_end_before: 'The 2025 Perkins V Basic Local Application Guide was released in January 2024 may be found online at
+
+      '
+  why_relevant: 'Appendix B: the funding summary (local funds at no less than 85 percent of the award, the shares for basic program
+    improvement and the reserve, State funds, additional funding controls). Section D, the Perkins V Distribution Chart on PDF
+    page 85, is a picture with no text layer (page image viewed 2026-12-04) and adds no text here. The appendix heading is not
+    in the text layer either.'
+  currency_note: 'Read from the plan PDF named in the ticket and fetched through the Fetcher on 2026-12-04 (93 pages; every page
+    footed ''April 2024''; the cover block prints that the plan ''will be in effect from July 1, 2024, through June 30, 2028,
+    unless otherwise amended'' and the cover page is dated March 29, 2024). Whether the U.S. Department of Education approved
+    this plan, and whether a later plan or revision exists, is UNVERIFIED: no page that lists the Department''s CTE plans was
+    fetched (its address is not printed in the plan and the ticket gives none).'
+- id: tn-perkins-plan-app-c
+  sha256: "437f31999641d5b93954f7c33783210809a412c802246b4336d4393d56fa5ed9"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24_Perkins_V_State_Plan_2-2.pdf
+  format: pdf
+  citation: Tennessee Perkins V State Plan, FY 2024-28 (Strengthening Career and Technical Education in Tennessee, April 2024),
+    Appendix C Perkins V Guide for Local Implementation
+  title: 'Appendix C: Perkins V Guide for Local Implementation'
+  identity_text: Basic Local Application Guide
+  doc_type: perkins_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, the eligible agency that submits the plan to the U.S. Department of Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: 'The 2025 Perkins V Basic Local Application Guide was released in January 2024 may be found online at
+
+      '
+    section_end_before: 'The Comprehensive Local Needs Assessment (CLNA) Guide may be found online at FY24 Perkins V_CTE
+
+      '
+  why_relevant: 'Appendix C: one sentence that points to the 2025 Perkins V Basic Local Application Guide (FY25), which is its
+    own document in this corpus (tn-local-application-guide-fy25); the plan does not reproduce the guide. The appendix heading
+    is not in the PDF''s text layer (page image viewed 2026-12-04).'
+  currency_note: 'Read from the plan PDF named in the ticket and fetched through the Fetcher on 2026-12-04 (93 pages; every page
+    footed ''April 2024''; the cover block prints that the plan ''will be in effect from July 1, 2024, through June 30, 2028,
+    unless otherwise amended'' and the cover page is dated March 29, 2024). Whether the U.S. Department of Education approved
+    this plan, and whether a later plan or revision exists, is UNVERIFIED: no page that lists the Department''s CTE plans was
+    fetched (its address is not printed in the plan and the ticket gives none).'
+- id: tn-perkins-plan-app-d
+  sha256: "437f31999641d5b93954f7c33783210809a412c802246b4336d4393d56fa5ed9"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24_Perkins_V_State_Plan_2-2.pdf
+  format: pdf
+  citation: Tennessee Perkins V State Plan, FY 2024-28 (Strengthening Career and Technical Education in Tennessee, April 2024),
+    Appendix D Comprehensive Local Needs Assessment and Local Application Guide
+  title: 'Appendix D: Comprehensive Local Needs Assessment and Local Application Guide'
+  identity_text: Comprehensive Local Needs Assessment (CLNA) Guide
+  doc_type: perkins_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, the eligible agency that submits the plan to the U.S. Department of Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: 'The Comprehensive Local Needs Assessment (CLNA) Guide may be found online at FY24 Perkins V_CTE
+
+      '
+    section_end_before: 'The 2025 Perkins V Reserve Consolidated Grant Application and Guide may be found online at
+
+      '
+  why_relevant: 'Appendix D: two sentences that point to the Comprehensive Local Needs Assessment (CLNA) Guide, which is a stub
+    in this corpus (tn-clna-guide, its address answered 404), and to the Basic Local Application Guide. The appendix heading is
+    not in the PDF''s text layer (page image viewed 2026-12-04).'
+  currency_note: 'Read from the plan PDF named in the ticket and fetched through the Fetcher on 2026-12-04 (93 pages; every page
+    footed ''April 2024''; the cover block prints that the plan ''will be in effect from July 1, 2024, through June 30, 2028,
+    unless otherwise amended'' and the cover page is dated March 29, 2024). Whether the U.S. Department of Education approved
+    this plan, and whether a later plan or revision exists, is UNVERIFIED: no page that lists the Department''s CTE plans was
+    fetched (its address is not printed in the plan and the ticket gives none).'
+- id: tn-perkins-plan-app-e
+  sha256: "437f31999641d5b93954f7c33783210809a412c802246b4336d4393d56fa5ed9"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24_Perkins_V_State_Plan_2-2.pdf
+  format: pdf
+  citation: Tennessee Perkins V State Plan, FY 2024-28 (Strengthening Career and Technical Education in Tennessee, April 2024),
+    Appendix E Perkins V Reserve Consolidated Grant and Application Guide
+  title: 'Appendix E: Perkins V Reserve Consolidated Grant and Application Guide'
+  identity_text: Reserve Consolidated Grant Application and Guide
+  doc_type: perkins_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, the eligible agency that submits the plan to the U.S. Department of Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: 'The 2025 Perkins V Reserve Consolidated Grant Application and Guide may be found online at
+
+      '
+    section_end_before: 'The 2023-24 Perkins V approved programs of study and CTE courses may be found online at
+
+      '
+  why_relevant: 'Appendix E: one sentence that points to the 2025 Perkins V Reserve Consolidated Grant Application and Guide,
+    which is a stub in this corpus (tn-perkins-reserve-grant-fy25). The appendix heading is not in the PDF''s text layer (page
+    image viewed 2026-12-04).'
+  currency_note: 'Read from the plan PDF named in the ticket and fetched through the Fetcher on 2026-12-04 (93 pages; every page
+    footed ''April 2024''; the cover block prints that the plan ''will be in effect from July 1, 2024, through June 30, 2028,
+    unless otherwise amended'' and the cover page is dated March 29, 2024). Whether the U.S. Department of Education approved
+    this plan, and whether a later plan or revision exists, is UNVERIFIED: no page that lists the Department''s CTE plans was
+    fetched (its address is not printed in the plan and the ticket gives none).'
+- id: tn-perkins-plan-app-f
+  sha256: "437f31999641d5b93954f7c33783210809a412c802246b4336d4393d56fa5ed9"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24_Perkins_V_State_Plan_2-2.pdf
+  format: pdf
+  citation: Tennessee Perkins V State Plan, FY 2024-28 (Strengthening Career and Technical Education in Tennessee, April 2024),
+    Appendix F Perkins V Programs of Study
+  title: 'Appendix F: Perkins V Programs of Study'
+  identity_text: approved programs of study and CTE courses
+  doc_type: perkins_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, the eligible agency that submits the plan to the U.S. Department of Education
+  tags:
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: 'The 2023-24 Perkins V approved programs of study and CTE courses may be found online at
+
+      '
+    section_end_before: 'Taking purposeful steps to improve deficit areas and move forward with the revised state plan,
+
+      '
+  why_relevant: 'Appendix F: two sentences that point to the 2023-24 CTE Program of Study Matrix (a stub in this corpus, tn-cte-program-of-study-matrix)
+    and to the 2024-25 programs of study guide (tn-cte-programs-of-study-2024-25). The appendix heading is not in the PDF''s text
+    layer (page image viewed 2026-12-04).'
+  currency_note: 'Read from the plan PDF named in the ticket and fetched through the Fetcher on 2026-12-04 (93 pages; every page
+    footed ''April 2024''; the cover block prints that the plan ''will be in effect from July 1, 2024, through June 30, 2028,
+    unless otherwise amended'' and the cover page is dated March 29, 2024). Whether the U.S. Department of Education approved
+    this plan, and whether a later plan or revision exists, is UNVERIFIED: no page that lists the Department''s CTE plans was
+    fetched (its address is not printed in the plan and the ticket gives none).'
+- id: tn-perkins-plan-app-g
+  sha256: "437f31999641d5b93954f7c33783210809a412c802246b4336d4393d56fa5ed9"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24_Perkins_V_State_Plan_2-2.pdf
+  format: pdf
+  citation: Tennessee Perkins V State Plan, FY 2024-28 (Strengthening Career and Technical Education in Tennessee, April 2024),
+    Appendix G Perkins V State Implementation Plans
+  title: 'Appendix G: Perkins V State Implementation Plans'
+  identity_text: Taking purposeful steps to improve deficit areas
+  doc_type: perkins_plan
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, the eligible agency that submits the plan to the U.S. Department of Education
+  tags:
+  - accountability
+  - educators
+  - special-populations
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: 'Taking purposeful steps to improve deficit areas and move forward with the revised state plan,
+
+      '
+    section_end_before: (end of file)
+  why_relevant: 'Appendix G: the statewide improvement plan for the core indicators of performance where the state missed its
+    levels (STEM and project-based learning, special populations supports, regional professional development, revisions to CTE
+    courses and teaching endorsements, the CLNA review at study councils, Ready Graduate) and its timeline of action items from
+    March 2024 to August 2024, with the team responsible for each. The appendix heading is not in the PDF''s text layer (page
+    image viewed 2026-12-04).'
+  currency_note: 'Read from the plan PDF named in the ticket and fetched through the Fetcher on 2026-12-04 (93 pages; every page
+    footed ''April 2024''; the cover block prints that the plan ''will be in effect from July 1, 2024, through June 30, 2028,
+    unless otherwise amended'' and the cover page is dated March 29, 2024). Whether the U.S. Department of Education approved
+    this plan, and whether a later plan or revision exists, is UNVERIFIED: no page that lists the Department''s CTE plans was
+    fetched (its address is not printed in the plan and the ticket gives none).'
+- id: tn-local-application-guide-fy25
+  sha256: "66bdb6d404b8558801abdc21fd16c7e805878d5c1b6e70084e55032c654aea61"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/cte/Local_Application_Guide_FY25_FINAL.pdf
+  format: pdf
+  citation: Tennessee Department of Education, Local Application Guide 2024-25 (FY25), January 2024
+  title: Local Application Guide 2024-25 (FY25)
+  identity_text: Local Application Guide
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, Division of College, Career and Technical Education
+  tags:
+  - funding
+  - accountability
+  - programs-of-study
+  - governance
+  - level-secondary
+  why_relevant: 'The Department''s guide to the Perkins V Basic local application for 2024-25 (FY25): the definitions, the local
+    application training, the compliance requirements (Core Indicators of Performance improvement plan, safe harbor, CTE director
+    employment standard, programs of study and consortium eligibility, assurances and conditions), the local application components,
+    theory of action, budget and submission, and the appendices (CLNA section, performance indicators, professional development,
+    state plan priorities, uses of funds). The state plan prints its address in Appendices C and D as the guide for local implementation,
+    so it is mirrored as the procedure the plan makes the local application. The PDF''s screenshots of the ePlan system (on PDF
+    pages 8, 10 and 12 to 20; the images on pages 8, 12 and 14 were viewed on 2026-12-04 and are ePlan menus, the others were
+    not individually viewed) are pictures and add no text here. This is the FY25 edition the plan prints; no page that would show
+    a newer edition was fetched, so whether a later guide has replaced it is UNVERIFIED.'
+  currency_note: Fetched through the Fetcher on 2026-12-04 from the address Appendices C and D of the state plan print; the cover
+    prints 'Local Application Guide 2024-25 (FY25) Division of College, Career and Technical Education | January 2024'.
+- id: tn-expenditure-local-implementation-guide
+  sha256: "1bbf5782e7815c435e5396e46592824389fbcdbe39ab11804f80dd47c2bb60ad"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/cte/ExpenditureandLocalImplementationGuide.pdf
+  format: pdf
+  citation: Tennessee Department of Education, Expenditure and Local Implementation Guide (Strengthening Career and Technical
+    Education in Tennessee, Perkins V), January 2024
+  title: Expenditure and Local Implementation Guide
+  identity_text: Expenditure and Local Implementation Guide
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education, Division of College, Career and Technical Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  why_relevant: 'The Department''s guidance on spending local Perkins V funds (16 pages, January 2024 on its cover): sources of
+    local funding, basic cost principles, local uses of funds, budget line items, allowable and unallowable expenditures, draw-down
+    frequency and frequently asked questions. The Local Application Guide tells eligible recipients to use it (link read from
+    that PDF''s annotation), so it is mirrored as the procedure for Perkins expenditure. Whether a later edition exists is UNVERIFIED.'
+  currency_note: Fetched through the Fetcher on 2026-12-04 from the address the Local Application Guide's link annotation prints.
+- id: tn-special-courses-guidance-2024-25
+  sha256: "9576511d530b7bfc9404755e047b21a91630026a4b8b8455e9b1451521bb24e3"
+  url: https://www.tn.gov/content/dam/tn/education/course-code/LEA_Guidance_Special%20Courses_2024-25.pdf
+  format: pdf
+  citation: Tennessee Department of Education, Special Courses and Special Programs of Study Application Guidance 2024-2025,
+    January 2024
+  title: Special Courses and Special Programs of Study Application Guidance 2024-2025
+  identity_text: Application Guidance 2024-2025
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  why_relevant: 'The process the state plan (II.B.2.B, the process for approving locally developed programs of study) names for
+    a local education agency to apply for a special program of study through the CCTE division, with the Department''s review
+    and the State Board of Education''s final approval (nine pages). The guide covers special elective courses under State Board
+    Policy 3.201 as well as special programs of study; it is mirrored whole, because the program-of-study steps are not set
+    apart from the course steps. The PDF''s pictures (a stock photograph on page 2 and screenshots of the ePlan system on pages
+    4 to 8; the pictures on pages 2 and 4 were viewed on 2026-12-04, the others were not individually viewed) add no text here.'
+  currency_note: Fetched through the Fetcher on 2026-12-04 from the address the state plan's link prints; the cover prints January
+    2024 and a February 15, 2024 deadline. Whether a later edition exists is UNVERIFIED.
+- id: tn-sbe-policy-3-201-special-courses
+  sha256: "8ad1b721743e81d774b562f05a019eb6a8b99bff3cf5f457a708b11016ddbb96"
+  url: https://www.tn.gov/content/dam/tn/stateboardofeducation/documents/2022-sbe-meetings/october-28%2c-2022-sbe-meeting/10-28-22%20IV%20C%20Special%20Courses%20Policy%203.201%20Clean.pdf
+  format: pdf
+  citation: Tennessee State Board of Education, Special Courses Policy 3.201 (October 2022, revised)
+  title: Special Courses Policy 3.201
+  identity_text: SPECIAL COURSES
+  doc_type: policy
+  jurisdiction: tennessee
+  issuing_body: Tennessee State Board of Education
+  tags:
+  - program-approval
+  - level-secondary
+  why_relevant: 'The State Board policy under which an LEA or public charter school applies for approval of a special course and
+    the Department recommends it to the Board (one page, headed ''October, 2022 (Revised)''). The Special Courses and Special
+    Programs of Study Application Guidance 2024-2025 links this file as ''Special Courses Policy 3.201'', and the state plan names
+    the State Board''s final approval of special programs of study. The file sits in the Board''s October 28, 2022 meeting materials
+    (as a clean copy), so whether a later revision has replaced it is UNVERIFIED.'
+  currency_note: Fetched through the Fetcher on 2026-12-04 from the address the Special Courses guidance's link annotation prints.
+- id: tn-cte-programs-of-study-2024-25
+  sha256: "357cdca3b61a4271555eb26d108d2dfd614f3cfba42889533e8d82b16a1c4bb3"
+  url: https://www.tn.gov/content/dam/tn/education/ccte/Course_and_Program_of_Study_Guide_TISA_2024-25_School_Year_Feb-2024.pdf
+  format: pdf
+  citation: Tennessee Department of Education, 2024-25 CTE Programs of Study (February 2024)
+  title: 2024-25 CTE Programs of Study
+  identity_text: 2024-25 CTE Programs of Study
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education
+  tags:
+  - programs-of-study
+  - credentials
+  - credit-transfer
+  - level-secondary
+  - level-middle-grades
+  why_relevant: The table of the state's CTE programs of study by career cluster, year 1 to year 4, with the course codes and
+    the dual enrollment options at each step (56 pages). The state plan calls the programs of study and courses published annually
+    'the CTE Program of Study Matrix' and names this file in Appendix F as 'the draft of 2024-25 Perkins V approved programs of
+    study and CTE courses'; eligible recipients must offer at least two compliant programs of study, and the plan encourages the
+    approved ones. Read as a designation list the plan makes the reference for Perkins funding. The file is a table, so the PDF's
+    layout text keeps its columns on one printed line. This is the February 2024 edition the plan prints; the plan calls it a
+    draft and no page that would show a later edition was fetched, so whether it is the edition in force is UNVERIFIED.
+  currency_note: Fetched through the Fetcher on 2026-12-04 from the address Appendix F of the state plan prints.
+- id: tn-cte-program-of-study-matrix
+  url: https://www.tn.gov/content/dam/tn/education/ccte/Course_and_Program_of_Study_Matrix_TISA.pdf
+  format: pdf
+  citation: Tennessee Department of Education, CTE Program of Study Matrix (2023-24 Perkins V approved programs of study and CTE
+    courses)
+  title: CTE Program of Study Matrix
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education
+  tags:
+  - programs-of-study
+  - level-secondary
+  - level-middle-grades
+  why_relevant: The matrix the state plan says publishes the secondary programs of study, courses and standards annually (the
+    plan's 2023-24 edition). The 2024-25 edition is held as tn-cte-programs-of-study-2024-25.
+  stub: true
+  stub_reason: One request through the corpus Fetcher on 2026-12-04 to the address the state plan prints (Appendix F, and II.B.2)
+    ended in a connection reset by peer (ConnectError, errno 104) before any response. It was not retried and no other route was
+    used. The Local Application Guide (a page fetched in this run) prints a second address for the matrix,
+    https://www.tn.gov/content/dam/tn/education/ccte/Course_and_Program_of_Study_Matrix_TISA_BW.pdf (a black-and-white edition);
+    one request to it ended in the same connection reset (errno 104) and was not retried. Whether either file is still served
+    is UNVERIFIED; the owner can supply a working address or the file.
+- id: tn-clna-guide
+  url: https://www.tn.gov/content/dam/tn/education/ccte/FY24%20Perkins%20V_CTE%20CLNA%20Guide%20(3)%20(3).pdf
+  format: pdf
+  citation: Tennessee Department of Education, FY24 Perkins V CTE Comprehensive Local Needs Assessment (CLNA) Guide
+  title: Comprehensive Local Needs Assessment (CLNA) Guide
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  why_relevant: The CLNA guide the state plan requires eligible recipients to use (Perkins V section 134(c)).
+  stub: true
+  stub_reason: 'The address the state plan prints (Appendix D, as the file name ''FY24 Perkins V_CTE CLNA Guide (3) (3).pdf'',
+    the link target read from the PDF''s annotation) answered 404 Not Found to one request through the corpus Fetcher on 2026-12-04.
+    A 404 is not a withdrawal: the guide may have been moved or replaced, and the plan''s Section II.B.2.H and Appendix D still
+    point to it. The owner can supply the current address.'
+- id: tn-perkins-reserve-grant-fy25
+  url: https://www.tn.gov/content/dam/tn/education/ccte/PRG_GRANT_FY25.pdf
+  format: pdf
+  citation: Tennessee Department of Education, 2025 Perkins V Reserve Consolidated Grant Application and Guide
+  title: Perkins V Reserve Consolidated Grant Application and Guide (FY25)
+  doc_type: procedure
+  jurisdiction: tennessee
+  issuing_body: Tennessee Department of Education
+  tags:
+  - funding
+  - level-secondary
+  why_relevant: The application and guide for the competitive Perkins V Reserve grant (the plan's Appendix E).
+  stub: true
+  stub_reason: One request through the corpus Fetcher on 2026-12-04 to the address the state plan prints (Appendix E) ended in
+    a connection reset by peer (ConnectError, errno 104) before any response. It was not retried and no other route was used.
+    Whether the file is still served is UNVERIFIED; the owner can supply a working address or the file.
+left_out:
+- text: 'https://publications.tnsosfiles.com/pub/execorders/exec-orders-lee101.pdf (Executive Order No. 101, ''An Order to Establish
+    the Tennessee Nuclear Energy Advisory Council'', printed in the state plan''s Section II.B.1). Fetched on 2026-12-04: it creates
+    a nuclear energy advisory council; the only education words in its four pages are a seat for higher education interests and
+    a study of ''regulatory, workforce, or education barriers'' to nuclear industry growth, and none of the terms in cte_terms
+    appears, so it fails the inclusion test (subject). Out.'
+- text: 'https://www.tn.gov/content/dam/tn/education/ccte/2022-23_CIP_Data.pdf (Tennessee Core Indicators of Performance data
+    for Perkins, 2022-23 CTE concentrators, one page, linked in the state plan). Fetched on 2026-12-04: it reports measured results
+    against the state-determined levels. A report of measured results, not an instrument that binds anyone. Out.'
+- text: https://stateoftennessee.formstack.com/forms/perkinsvstateplan (the electronic survey for public comment on the plan,
+    January 29 to March 29, 2024). A closed comment survey, a form to be filled in and not an instrument; the comment period it
+    served has ended. Not fetched.
+- text: 'https://apply07.grants.gov/apply/forms/sample/SFLLL_1_2-V1.2.pdf, https://www2.ed.gov/fund/grant/apply/appforms/sf424b.pdf
+    and https://www2.ed.gov/fund/grant/apply/appforms/ed80-013.pdf (the federal forms Section III, C lists: SF LLL, SF 424B, ED
+    80-0013). Federal forms and blank templates; out by type. Not fetched. The GEPA 427 form is listed without an address.'
+- text: https://www.tn.gov/thec/research/supply-and-demand.html (the THEC supply and demand report, linked in the state plan).
+    A research report page of another agency, not a CTE instrument. Not fetched.
+- text: https://www.congress.gov/115/crpt/srpt434/CRPT-115srpt434.pdf (the Senate committee report on Perkins V, cited in the
+    plan's footnote 5). A federal document, not a state instrument (the spec puts federal requirements out). Not fetched.
+- text: 'Tennessee Code Annotated: the state plan cites T.C.A. 49-6-412 (career interest and aptitude surveys, grades 7-8) and
+    says Tennessee ''state law'' governs the six-year personal learning plan and the dissemination of approved career pathways,
+    but the plan prints no address for the Code. The Special Courses guidance (fetched 2026-12-04) prints two advance.lexis.com
+    document addresses, each a search-session link (it carries a prid and a pdteaserkey parameter) whose section it does not name
+    in the text; they are not requested here (session-keyed addresses, whose target is unknown without a request that may meet a
+    Lexis terms or login page), and its text cites T.C.A. 49-6-1019 and 49-6-2206, which concern course content, not CTE. Not seeded.
+    The owner must supply the official address of the CTE provisions of Title 49 (secondary) and the postsecondary CTE provisions
+    (where the plan''s ''TCAT'' certificates are governed), and which sections are CTE law.'
+- text: 'Tennessee State Board of Education rules and policies: the plan cites the ''TSBE high school policy 2.103'' (graduation
+    requirements and the elective focus, three-credit CTE focus), the State Board''s approval of special courses and programs
+    of study, teacher endorsements for CTE, and the occupational license pathway. The address of Special Courses Policy 3.201 is
+    printed in the Special Courses guidance and is seeded (tn-sbe-policy-3-201-special-courses). No fetched page prints an address
+    for policy 2.103 or the CTE teacher licensure rules, so they were not requested. The owner must supply the State Board''s policy
+    and rules addresses (policy 2.103 and the CTE teacher licensure rules) and which are CTE-specific slices.'
+- text: 'https://publications.tnsosfiles.com/rules/0520/0520-12/0520-12-04.20220810.pdf (State Board rule chapter 0520-12-04,
+    Prohibited Concepts in Instruction; printed as a link in the Special Courses guidance; fetched 2026-12-04, 200, ten pages).
+    Its subject is the concepts that may not be taught in public school instruction, and none of the terms in cte_terms is its
+    subject, so it fails the inclusion test (subject). Out.'
+- text: 'https://eplan.tn.gov/ addresses (the ePlan grants and applications system, with a session-keyed login address and a
+    document-library link, printed in the Special Courses guidance). A login-based application system, not a published instrument.
+    Not requested.'
+- text: 'Tennessee Board of Regents and Tennessee Higher Education Commission instruments for the postsecondary and adult CTE
+    side (the plan names the TBR as its partner for postsecondary and adult education and prints a TBR contact for it): no address
+    is printed in a page fetched in this run, so no TBR policy or THEC rule was found or requested. The owner must supply the
+    TBR policy-and-guidelines address and the CTE-relevant items.'
+- text: 'https://www.tn.gov/education/educators/career-and-technical-education/cte-accountability-and-data-reporting.html (the
+    Accountability and Data Reporting page, printed four times as a link in the Local Application Guide, which says the Expenditure
+    and Local Implementation Guide is under ''Other Resources'' on it). One request through the Fetcher on 2026-12-04 answered
+    404 Not Found, so it is not seeded as a watch_only index entry (it would watch a dead page). A 404 is not a withdrawal: the
+    page may have moved. No other index page was found: the ticket gives no path for the Department''s CTE page or the page that
+    lists the Perkins V plan, and no fetched page links one. The owner must supply the current addresses of the CTE accountability
+    and data-reporting page, the plan page and the CTE policy and guidance page.'
+- text: 'http://www.tntransferpathway.org/ (printed four times in the Local Application Guide; fetched 2026-12-04, served at
+    https://www.tntransferpathway.org/, 200). The student-facing site of the Tennessee Transfer Pathway: a menu of majors and
+    institutions and an explanation of the associate-to-bachelor transfer guarantee, with no CTE instrument in it. It names credit
+    transfer but is a catalogue for students, not a policy or procedure. Not seeded. The owner may want the transfer guarantee
+    policy itself (credit-transfer); this page does not print its address.'
+- text: 'https://www.tn.gov/content/dam/tn/education/ccte/eps/credentials/cte_sic_AmericanWeldingSociety.pdf (printed in a public
+    comment in the state plan''s Appendix A, split over two printed lines; fetched 2026-12-04, 200, two pages). The Department''s
+    requirements sheet for one state-promoted industry credential (AWS Certified Welder: exam details and testing sites). One sheet
+    of a list the Department keeps; the address of the list itself is not printed in any fetched page, and seeding one sheet would
+    be an arbitrary pick. Not seeded. The owner must supply the address of the state-promoted industry credential list so every
+    sheet can be seeded as a procedure (credentials).'
+- text: 'https://www.whitehouse.gov/invest/ (printed in the plan''s Section II.B.1 as a source for the claim about industry additions).
+    A federal executive-branch web page, not a state instrument. Not fetched.'
