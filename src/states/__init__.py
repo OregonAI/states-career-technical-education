@@ -6,7 +6,7 @@ hooks it needs. Every hook is optional; a state whose sources are all PDFs and W
 
     to_text(raw, fmt, doc_type, slice_, host) -> str | None
         Bytes to the text committed as `<id>.txt`, for the formats this state's sources need beyond
-        PDF and Word (those are shared). None: the state has no cleanup for this combination.
+        PDF, Word and Excel (those are shared). None: the state has no cleanup for this combination.
         Also called for a PDF source that carries a `slice` (a document that is part of a title
         PDF); None there is a refusal.
     check_identity(src, text, what_is) -> bool
@@ -38,6 +38,8 @@ import pkgutil
 from src.ingest_common import (_EFFECTIVE_LABEL, _LONG_DATE, _MONTHS, _US_DATE,
                                _printed_version, _squash, pdf_to_text)
 from corpus_toolkit.docx_to_text import docx_to_text
+from src.perkins_pdf import cut_lines
+from src.xlsx_reader import xlsx_to_text
 
 UNHANDLED = object()      # an `effective_date` hook's answer for "not mine: read the label"
 
@@ -73,7 +75,12 @@ def to_text(raw: bytes, fmt: str, doc_type: str, *, jurisdiction: str,
     if fmt == "pdf":
         return pdf_to_text(raw, no_text_pages)
     if fmt == "docx":
-        return docx_to_text(raw)
+        text = docx_to_text(raw)
+        return _cut_word(text, slice_) if slice_ else text
+    if fmt == "xlsx":
+        if slice_:
+            raise ValueError(f"no slice for an Excel workbook ({jurisdiction!r}): the whole workbook is mirrored")
+        return xlsx_to_text(raw)
     h = hook(jurisdiction, "to_text")
     text = h(raw, fmt, doc_type, slice_, host) if h else None
     if text is not None and slice_ and fmt == "html":
@@ -91,6 +98,21 @@ def to_text(raw: bytes, fmt: str, doc_type: str, *, jurisdiction: str,
         raise ValueError(f"no to_text for format {fmt!r} with doc_type {doc_type!r}"
                          + ("" if h else f" ({jurisdiction!r} has no module in src/states/)"))
     return text
+
+
+def _cut_word(text: str, slice_: dict) -> str:
+    """A document that is part of a Word file (a section of a general rule or plan): the run of the toolkit's
+    text from the line(s) `section_start` prints to the line(s) `section_end_before` prints after it, as for a
+    PDF slice. A marker is whole lines, so a contents row that only begins with the same words is not a
+    heading; one that is not printed is an error, so a cut is never a guess."""
+    lines = text.split("\n")
+    a, b = cut_lines(lines, slice_, what="Word file")
+    want = [_squash(m) for m in slice_["section_start"].split("\n") if m.strip()]
+    used = [_squash(l) for l in lines if l.strip()]
+    if sum(used[i:i + len(want)] == want for i in range(len(used) - len(want) + 1)) > 1:
+        raise ValueError(f"section_start {slice_['section_start']!r} is printed more than once in the Word file, "
+                         f"so which one starts the cut would be a guess")
+    return "\n".join(lines[a:b]).strip("\n") + "\n"
 
 
 def effective_date(text: str, doc_type: str = "", jurisdiction: str = "") -> str | None:
@@ -143,7 +165,7 @@ def check_identity(src: dict, text: str, fmt: str | None = None) -> None:
     `default_identity`. `fmt` words the refusal ("PDF" or "page"); it defaults to the seed
     entry's declared format."""
     fmt = fmt or src.get("format") or "html"
-    what_is = {"pdf": "PDF", "docx": "Word file"}.get(fmt, "page")
+    what_is = {"pdf": "PDF", "docx": "Word file", "xlsx": "Excel workbook"}.get(fmt, "page")
     h = hook(src["jurisdiction"], "check_identity")
     if h and h(src, text, what_is):
         return

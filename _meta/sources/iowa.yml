@@ -511,10 +511,12 @@ sources:
     that prints its own adoption: ''approved by the State Board of Education on March 23, 2023''. The standards are the content that
     a secondary program in the service area must teach (rule 281 IAC 46.6 asks for competencies aligned with state standards).'
 - id: ia-cte-approved-secondary-cip-codes
+  sha256: "e58e85e18b38fc40b51e146b9417868523576a2b4d3f43337226af0243c40fe0"
   url: https://educate.iowa.gov/media/7536/download?inline
   format: xlsx
   citation: Iowa Department of Education, approved subset of CTE CIP codes for secondary programs
   title: Approved Secondary CTE CIP Codes
+  identity_text: Iowa Career and Technical Education CIP Codes (AY 2026-2027)
   doc_type: procedure
   jurisdiction: iowa
   issuing_body: Iowa Department of Education
@@ -523,17 +525,19 @@ sources:
   - program-approval
   - level-secondary
   recheck: quarterly
-  stub: true
-  stub_reason: A spreadsheet (.xlsx). The Fetcher returned it with HTTP 200 on 2026-12-04 and the bytes are an Excel 2007+ workbook;
-    this corpus cannot read spreadsheets (src/ingest.py refuses xlsx), so no document is written from it. A stub until a spreadsheet
-    reader exists.
   why_relevant: The Department's list of the CIP codes a secondary CTE program may use ('The Department of Education has approved a
     subset of CTE CIP codes appropriate for secondary'), a designation list on the Programs of Study page.
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 655,934 bytes, an Excel 2007+ workbook;
+    visible sheets: Introduction; Agriculture; Applied Sciences; Business; Health Sciences; Human Services; Information Systems).'
 - id: ia-irc-list-by-content-area
+  sha256: "693077cc705b5945bdd7edeeddeaaeea04d49b571a8453b09e572f6095d3541d"
   url: https://educate.iowa.gov/media/12815/download?inline
   format: xlsx
   citation: Iowa Department of Education, 2026-27 Approved IRC List by Content Area
   title: 2026-27 Approved IRC List by Content Area
+  identity_text: 'Iowa''s 2026-2027 Industry-Recognized Credential List
+  
+    Questions/comments'
   doc_type: procedure
   jurisdiction: iowa
   issuing_body: Iowa Department of Education
@@ -541,17 +545,20 @@ sources:
   - credentials
   - level-secondary
   recheck: quarterly
-  stub: true
-  stub_reason: A spreadsheet (.xlsx). The Fetcher returned it with HTTP 200 on 2026-12-04 and the bytes are an Excel 2007+ workbook;
-    this corpus cannot read spreadsheets (src/ingest.py refuses xlsx), so no document is written from it. A stub until a spreadsheet
-    reader exists.
   why_relevant: The state-approved list of industry-recognized credentials for secondary students, which Iowa Code 256.9 has the Department
     develop and which the diploma seal follows.
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 604,068 bytes, an Excel 2007+ workbook;
+    visible sheets: Purpose; Agriculture; Applied Sciences; Business; Human Services; Health Sciences; Information Systems; Career Prep
+    IRCs; New for 2026-2027).'
 - id: ia-irc-list-by-tier
+  sha256: "c4bec40b3e0a9eab7bdbc5b4712d4ed39bc960be143adb2898f14471c6ccc053"
   url: https://educate.iowa.gov/media/12816/download?inline
   format: xlsx
   citation: Iowa Department of Education, 2026-27 Approved IRC List by Tier Level
   title: 2026-27 Approved IRC List by Tier Level
+  identity_text: 'Iowa''s 2026-2027 Industry-Recognized Credential List
+  
+    Questions/comments'
   doc_type: procedure
   jurisdiction: iowa
   issuing_body: Iowa Department of Education
@@ -559,11 +566,9 @@ sources:
   - credentials
   - level-secondary
   recheck: quarterly
-  stub: true
-  stub_reason: A spreadsheet (.xlsx). The Fetcher returned it with HTTP 200 on 2026-12-04 and the bytes are an Excel 2007+ workbook;
-    this corpus cannot read spreadsheets (src/ingest.py refuses xlsx), so no document is written from it. A stub until a spreadsheet
-    reader exists.
   why_relevant: The same approved IRC list ordered by tier level.
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 306,106 bytes, an Excel 2007+ workbook;
+    visible sheets: Purpose; Tier 1; Tier 2; Tier 3; New for 2026-2027).'
 - id: ia-secondary-cte-self-study-template
   url: https://docs.google.com/document/d/1hMl6fyFllHi75bRy8tQOHTgRZK4G5LUAXF_ApuKjG_s/copy
   format: html

@@ -17,7 +17,7 @@
 # ending in a newline is a whole printed line. The state's to_text hook cuts at the first occurrence of section_start and stops before the next section_end_before
 # (Series 2000 rule 2120.3; seven entries of the 223-page Licensing Rules).
 # Proficiency summaries: 21 PDFs the CTE page links, each a competency list the State Board approves under rule 2383.1 (the approval date is not printed).
-# The two credential lists and the program quality chart are Excel workbooks (no reader): stubs. Two forms are stubs.
+# The two credential lists and the program quality chart are Excel workbooks; the tier 1 list and the program quality minimums are documents since the Excel reader, tier 2 is a stub held for the owner (see its reason). Two forms are stubs.
 # No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms ("career and technical education", "technical education" (which
 # Vermont's "career technical education" contains), "CTE", "program of study", "work-based learning").
 sources:
@@ -1186,10 +1186,12 @@ sources:
     fetched through the Fetcher on 2026-12-04). When the State Board approved this edition is not printed: UNVERIFIED.'
   jurisdiction: vermont
 - id: vt-cte-tier-1-list
+  sha256: "d44d89c6c73f2f1f99e1e32d6150005615ec58593151c94593fc69d81ce39212"
   url: https://education.vermont.gov/sites/aoe/files/documents/edu-website-safety-foundation-ircs-tier-1-sy-2026-27.xlsx
   format: xlsx
   citation: Vermont Agency of Education, Vermont CTE Programs Approved Safety/Foundation Credentials (Tier 1), SY 2026-27
   title: Vermont CTE Programs Approved Safety/Foundation Credentials (Tier 1) SY 2026-27
+  identity_text: Safety or Foundation Credential (Tier 1)
   doc_type: procedure
   issuing_body: Vermont Agency of Education
   tags:
@@ -1197,12 +1199,11 @@ sources:
   - program-approval
   - level-secondary
   recheck: quarterly
-  stub: true
-  stub_reason: 'An Excel workbook (.xlsx): this corpus has no .xlsx reader (Word and PDF only), so the file was not fetched.
-    Its address is the one the Agency''s page prints (document page https://education.vermont.gov/documents/safety-foundation-tier-1-list).'
   why_relevant: The approved safety and foundation credential list per CTE program area, which the Agency's credential sheet
     ties to the safety program required by rule 2378.1.
   jurisdiction: vermont
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 38,382 bytes, an Excel 2007+ workbook;
+    visible sheets: Safety Foundation Tier 1). The workbook prints no school year; the address names it 2026-27.'
 - id: vt-cte-tier-2-list
   url: https://education.vermont.gov/sites/aoe/files/documents/edu-post-secondary-credentials-tier-2-irc-sy-2026-27.xlsx
   format: xlsx
@@ -1217,16 +1218,20 @@ sources:
   - level-postsecondary
   recheck: quarterly
   stub: true
-  stub_reason: 'An Excel workbook (.xlsx): this corpus has no .xlsx reader (Word and PDF only), so the file was not fetched.
-    Its address is the one the Agency''s page prints (document page https://education.vermont.gov/documents/edu-post-secondary-credentials-tier-2-irc).'
+  stub_reason: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 36,561 bytes, an Excel 2007+ workbook
+    with one sheet). The workbook''s only sheet is named ''Tier 2 IRCs SY25-26'' and the file prints no other year, while this entry (from
+    the Agency''s page) is the SY 2026-27 list; the bytes may be last year''s list under this year''s file name, so no document is written
+    from them until the owner or the Agency confirms. The earlier reason (no Excel reader) no longer applies.'
   why_relevant: The approved postsecondary industry-recognized credentials per CTE program area (a designation list the Agency's
     credential sheet makes the standard for state-approved programs).
   jurisdiction: vermont
 - id: vt-cte-program-quality-minimums
+  sha256: "2362cea707a42f2b8c1d588ea58f6e092fce2d13000f9f89a29f41e3267d8b62"
   url: https://education.vermont.gov/sites/aoe/files/documents/edu-program-quality-minimums.xlsx
   format: xlsx
   citation: Vermont Agency of Education, Program Quality Minimums Chart, SY 2026-2027
   title: Program Quality Minimums Chart SY 2026-2027
+  identity_text: How to Use the PQM Minimum Chart
   doc_type: procedure
   issuing_body: Vermont Agency of Education
   tags:
@@ -1234,12 +1239,12 @@ sources:
   - accountability
   - level-secondary
   recheck: quarterly
-  stub: true
-  stub_reason: 'An Excel workbook (.xlsx): this corpus has no .xlsx reader (Word and PDF only), so the file was not fetched.
-    Its address is the one the Agency''s page prints (document page https://education.vermont.gov/document/program-quality-minimums-chart).'
   why_relevant: The minimum program quality requirements for each CTE program of study; the Agency's CTE page says state-approved
     CTE programs must meet them.
   jurisdiction: vermont
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 30,079 bytes, an Excel 2007+ workbook;
+    visible sheets: How to Use the PQM Chart; PQM Chart). The workbook prints no school year; the address records the chart as Program
+    Quality Minimums, SY 2026-2027 (the seed title).'
 - id: vt-cte-new-program-interest-form
   url: https://forms.office.com/Pages/ResponsePage.aspx?id=O5O0IK26PEOcAnDtzHVZxhRSI3LzJkJFkE1B0-6uuOBURU1RQjBIMDZBVEVPMkkxTUQzMFlITjVLRS4u
   format: html

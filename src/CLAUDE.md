@@ -7,7 +7,7 @@
 - **One module per state: `src/states/<state>.py`**, found by name (no registry to edit). It defines only the
   hooks the state needs (the contract is in `src/states/__init__.py`). It imports from the shared modules and
   the toolkit (`corpus_toolkit.docx_to_text` for Word), never from another state or `ingest.py`; cleanup two states need moves to
-  a shared module beside `ingest_common.py`. PDFs and Word files are shared; there is no OCR yet, so a scanned PDF is a stub.
+  a shared module beside `ingest_common.py`. PDFs, Word files and Excel workbooks are shared; there is no OCR yet, so a scanned PDF is a stub.
 - **Shared readers (#87), one copy each; a state passes in only what its source differs on:**
   `ingest_common.py` (whole PDFs, dates, identity text); `html_reader.py` (the HTML tree: `parse`, `find`, `render`);
   `dol_portal.py` (a Perkins block on the DOL WIOA State Plan Portal: `portal_to_text` with the state's prompt rule,

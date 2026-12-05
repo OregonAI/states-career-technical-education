@@ -1691,7 +1691,7 @@ sources:
   - level-postsecondary
   stub: true
   stub_reason: 'A blank form or template: out by type (spec, Out: kept as stubs). Linked from the Perkins Local Application
-    page under ''Required Local Application Documents and Templates''. A spreadsheet; the corpus has no xlsx reader.'
+    page under ''Required Local Application Documents and Templates''. A spreadsheet; the corpus reads Excel workbooks (src/xlsx_reader.py), so the stub is by type only.'
   why_relevant: A document each consortium must submit with its Perkins local application; listed on the page.
   jurisdiction: minnesota
   recheck: monthly
@@ -1710,8 +1710,7 @@ sources:
   - level-postsecondary
   stub: true
   stub_reason: 'A blank form or template: out by type (spec, Out: kept as stubs). Linked from the Perkins Local Application
-    page under ''Required Local Application Documents and Templates''. The page links it with no link text. A spreadsheet;
-    the corpus has no xlsx reader.'
+    page under ''Required Local Application Documents and Templates''. The page links it with no link text. A spreadsheet; the corpus reads Excel workbooks (src/xlsx_reader.py), so the stub is by type only.'
   why_relevant: A document each consortium must submit with its Perkins local application; listed on the page.
   jurisdiction: minnesota
   recheck: monthly

@@ -1,7 +1,7 @@
 """Seams: src.ingest.derive / check for the instruments an agency publishes only as a Word file (.docx).
 The reader is the toolkit's (corpus_toolkit.docx_to_text, ADR-0020); its own behaviour is tested there. These
-are the tests of this repo's use of it: the Word path goes through it, an Excel or PowerPoint file is
-refused with a clear error, and ingest and --check work for a Word file. Text is one line per paragraph,
+are the tests of this repo's use of it: the Word path goes through it, a PowerPoint file is
+refused (an Excel file is read by src/xlsx_reader.py) with a clear error, and ingest and --check work for a Word file. Text is one line per paragraph,
 heading, list item and table row, cells joined by ` | `.
 
 The fixture is real bytes fetched 2026-11-11 through the toolkit Fetcher: WaTech's Metadata Standard 187.10
@@ -151,11 +151,49 @@ def test_the_word_path_reads_through_the_toolkit_reader(monkeypatch):
     assert seen == [METADATA]
 
 
-@pytest.mark.parametrize("part,fmt", [("xl/workbook.xml", "xlsx"), ("ppt/presentation.xml", "pptx")])
-def test_an_excel_or_powerpoint_file_is_refused_whatever_the_manifest_declares(part, fmt):
+@pytest.mark.parametrize("part,fmt", [("ppt/presentation.xml", "pptx")])
+def test_a_powerpoint_file_is_refused_whatever_the_manifest_declares(part, fmt):
     buf = BytesIO()
     with zipfile.ZipFile(buf, "w") as z:
         z.writestr("[Content_Types].xml", "<Types/>")
         z.writestr(part, "<x/>")
     with pytest.raises(ValueError, match=f"{fmt} is not a format this corpus can read"):
         ing.derive(dict(SRC, format="docx"), buf.getvalue())     # declared Word: the bytes decide
+
+# ---- a slice of a Word file (issue #103): the cut is made over the toolkit's text, by printed lines ----
+
+def _slice_text(slice_):
+    return states.to_text(METADATA, "docx", "procedure", jurisdiction="washington", slice_=slice_)
+
+
+@needs_pandoc
+def test_a_word_slice_is_the_run_between_two_printed_lines():
+    whole = states.to_text(METADATA, "docx", "procedure", jurisdiction="washington")
+    cut = _slice_text({"section_start": "Statutory Authority", "section_end_before": "Standard"})
+    lines = cut.splitlines()
+    assert lines[0] == "Statutory Authority"
+    assert lines[-1].startswith("This standard applies to state of Washington executive branch agencies")
+    assert "Purpose" not in lines and "Standard" not in lines
+    assert cut != whole and cut in whole                       # a verbatim run of the whole file's text
+
+
+@needs_pandoc
+def test_a_word_slice_marker_that_is_not_printed_is_refused():
+    with pytest.raises(ValueError, match="not printed"):
+        _slice_text({"section_start": "No such heading", "section_end_before": "Standard"})
+    with pytest.raises(ValueError, match="not printed after"):
+        _slice_text({"section_start": "Statutory Authority", "section_end_before": "No such heading"})
+
+
+@needs_pandoc
+def test_a_word_slice_marker_matches_a_whole_line_not_the_start_of_one():
+    # "Standard" also begins the title line "Standard 187.10 - Metadata Standard": the title is not the heading.
+    cut = _slice_text({"section_start": "Standard", "section_end_before": "Metadata Basic Standard"})
+    assert cut.splitlines()[0] == "Standard"
+
+
+@needs_pandoc
+def test_a_word_slice_start_marker_printed_more_than_once_is_refused():
+    # "Element | Description | Format/Example" is printed three times in the file: which one starts the cut is a guess.
+    with pytest.raises(ValueError, match="printed more than once"):
+        _slice_text({"section_start": "Element | Description | Format/Example", "section_end_before": "Revision History"})

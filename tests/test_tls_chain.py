@@ -33,3 +33,14 @@ def test_each_supplement_records_its_host_source_and_measurement():
         assert f"# TLS chain supplement for {f.stem}\n" in head, f.name
         assert "Retrieved " in head and "http://" in head, f.name
         assert "this intermediate ALONE, no root   REFUSED" in head, f.name
+
+
+def test_new_york_education_department_site_has_its_supplement():
+    # www.nysed.gov sends its leaf without the GlobalSign intermediate that issued it.
+    f = META / "tls-chain" / "www.nysed.gov.pem"
+    assert f.is_file(), "missing _meta/tls-chain/www.nysed.gov.pem"
+    probe = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+    probe.load_verify_locations(cafile=str(f))
+    (cert,) = probe.get_ca_certs()
+    names = [v for rdn in cert["subject"] for (k, v) in rdn if k == "commonName"]
+    assert names == ["GlobalSign GCC R46 OV TLS CA 2025"]

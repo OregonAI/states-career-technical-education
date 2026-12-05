@@ -65,9 +65,6 @@ def test_a_plain_list_nested_inside_another_element_gets_no_marker_either():
     assert "Application available no later than: November 1" in lines           # a list-unstyled list inside a paragraph
 
 
-@pytest.mark.xfail(strict=True, reason="src/html_reader.py writes 'n. ' for every <ol> and ignores its type attribute, so "
-                   "the page's lettered lists (a., b.) are numbered 1., 2.; ma-603-cmr-4 is a stub until the shared reader "
-                   "keeps the printed marker. When this test passes, lift the stub.")
 def test_a_lettered_ordered_list_keeps_the_letters_the_page_prints():
     line = next(l for l in cmr(CMR4).splitlines() if "Seeks resources from business" in l)
     assert line.strip().startswith("a. ")

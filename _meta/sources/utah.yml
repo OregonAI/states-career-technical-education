@@ -986,8 +986,7 @@ sources:
   - level-secondary
   - level-postsecondary
   stub: true
-  stub_reason: 'An Excel template (.xlsx): a blank template is a stub (spec, Out) and the corpus has no
-    .xlsx reader. Not requested in this run; the title is the link text on the Perkins V page.'
+  stub_reason: 'An Excel template (.xlsx): a blank template is a stub (spec, Out) and it is out by type, not for want of an Excel reader. Not requested in this run; the title is the link text on the Perkins V page.'
   why_relevant: Spreadsheet template for the equipment inventory.
 - id: ut-ushe-board-policies
   url: https://public.powerdms.com/Uta7295

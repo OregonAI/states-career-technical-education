@@ -41,6 +41,15 @@ def test_a_page_that_declares_windows_1252_is_read_as_windows_1252():
                           host="www.legislature.mi.gov") == "the Governor\u2019s order\n"
 
 
+def test_an_order_that_prints_its_effective_date_gives_it():
+    # "the provisions of this Executive Order are effective July 1, 2007 at 12:01 a.m."
+    assert states.effective_date(to_text("eo-2007-04.html"), "executive_order", "michigan") == "2007-07-01"
+
+
+def test_a_statute_gets_no_effective_date_from_the_order_hook():
+    assert states.effective_date("effective July 1, 2007", "statute", "michigan") is None
+
+
 def test_an_order_with_no_effective_date_label_gives_none():
     assert states.effective_date(to_text("eo-2000-07.html"), "executive_order", "michigan") is None
 
@@ -60,9 +69,7 @@ def test_an_order_must_print_its_number_and_title():
         states.check_identity(src("Executive Order No. 2000-7", "Something Else Entirely"), text)
 
 
-def test_the_shared_reader_still_collapses_eo_2007_4_which_is_why_it_is_a_stub():
-    # The stub mi-eo-2007-04 says the shared reader renders its layout table as a few lines. When this fails the reader
-    # can read the page: take the entry off its stub and ingest it.
+def test_the_shared_reader_reads_eo_2007_4_as_paragraphs_not_a_few_lines():
     from src import html_reader
     lines = html_reader.render(html_reader.parse((FIX / "eo-2007-04.html").read_bytes()))
-    assert len(lines) < 10
+    assert len(lines) > 20

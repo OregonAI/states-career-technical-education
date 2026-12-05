@@ -208,7 +208,8 @@ def _check_plan_slice(src, text, what_is):
     """A sliced Perkins plan entry is the cited cut of Indiana's plan: the text begins at the entry's heading, and
     prints something only Indiana's plan prints. The shared check finds `identity_text` in the text, which for a block
     is its heading (the Plan Guide's own block name) and for the budget is a line item every state's form prints; Word
-    bytes (another state's Appendix H) never reach the slice, so the check must refuse them here."""
+    bytes (another state's Appendix H) are cut by the shared reader's Word slice first, which refuses a text that does not print
+    the heading; the identity check behind it, and the mark below, refuse it too."""
     start = src["slice"]["section_start"]
     first = next((l for l in text.split("\n") if l.strip()), "")
     if not first.startswith(start):

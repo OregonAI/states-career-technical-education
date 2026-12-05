@@ -19,11 +19,10 @@ status: current
 content_mode: verbatim
 conversion_notes: 'Text taken from DESE''s page. The page''s main content column only (the site menus,
   side navigation, header and footer are not read), one line per paragraph, heading, list item and table
-  row (a table row''s cells are joined by '' | ''; an ordered list is numbered 1., 2. in order whatever
-  marker the page prints, because the shared reader ignores a list''s type, and a list that prints its
-  own (a), (b) labels gets none added). The screen-reader-only expansion DESE sets before an abbreviation
-  is hidden on the page and is not read; the abbreviation is. Links are read as their text: their targets
-  are not kept. The page''s own ''Last Updated'' line is kept.'
+  row (a table row''s cells are joined by '' | ''; an ordered list item carries the marker the page prints
+  for it: 1., a., A., i. or I.; a list that prints its own (a), (b) labels gets none added). The screen-reader-only
+  expansion DESE sets before an abbreviation is hidden on the page and is not read; the abbreviation is.
+  Links are read as their text: their targets are not kept. The page''s own ''Last Updated'' line is kept.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -78,4 +77,4 @@ Last Updated: December 22, 2025
 
 ## Curator notes
 
-Text taken from DESE's page. The page's main content column only (the site menus, side navigation, header and footer are not read), one line per paragraph, heading, list item and table row (a table row's cells are joined by ' | '; an ordered list is numbered 1., 2. in order whatever marker the page prints, because the shared reader ignores a list's type, and a list that prints its own (a), (b) labels gets none added). The screen-reader-only expansion DESE sets before an abbreviation is hidden on the page and is not read; the abbreviation is. Links are read as their text: their targets are not kept. The page's own 'Last Updated' line is kept.
+Text taken from DESE's page. The page's main content column only (the site menus, side navigation, header and footer are not read), one line per paragraph, heading, list item and table row (a table row's cells are joined by ' | '; an ordered list item carries the marker the page prints for it: 1., a., A., i. or I.; a list that prints its own (a), (b) labels gets none added). The screen-reader-only expansion DESE sets before an abbreviation is hidden on the page and is not read; the abbreviation is. Links are read as their text: their targets are not kept. The page's own 'Last Updated' line is kept.

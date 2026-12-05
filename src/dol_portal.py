@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import difflib
 import html as html_mod
+import itertools
 import re
 from dataclasses import dataclass
 from html.parser import HTMLParser
@@ -50,7 +51,11 @@ def portal_to_text(raw: bytes, prompt=None) -> str:
 
 # ---- the prompt filter: text the state pasted from the portal's own prompt ----------------------------------
 
-_MARKER = re.compile(r"^(?:\d{1,2}|[a-z]|[ivx]{1,4})\.\s+", flags=re.I)
+# a typed list marker (`1.`, `b.`, `ii.`) or a Guide item code (`II.B.2.c.vi.`: Virginia typed these before its pasted prompts)
+_MARKER = re.compile(r"^(?:[iv]{2,3}\.[a-d]\.(?:[a-z0-9]{1,4}\.)*|[iv]\.[a-d]\.(?:[a-z0-9]{1,4}\.)+|(?:\d{1,2}|[a-z]|[ivx]{1,4})\.)\s+", flags=re.I)
+_GUIDE_CODE = re.compile(r"^[IV]{1,3}\.[A-D]\.(?:[a-z0-9]{1,4}\.)*\s+")     # `II.B.2.c.vi.`: the Guide's own item code
+_LABELLED_NEAR = 0.8    # the Guide's code vouches for a block, so its words need only be most of one of the prompt's blocks
+_FOOTNOTE_MARK = re.compile(r"^\d{1,2} (?=[a-z])")   # a footnote's number typed ahead of its text (`7 Based on the context`)
 _GAP = "\x00"
 _MIN_WORDS = 5          # a shorter block ("Yes.", "Describe") could be the state's own words
 _NEAR = 0.95            # the state retyped a prompt and changed a word or two (observed: 0.97 to 0.99)
@@ -92,29 +97,36 @@ def _in_prompt(seg: str, prompt_text: str, prompt_segs: list[str]) -> bool:
                                   for p in prompt_segs)
 
 
+def _resembles(seg: str, prompt_segs: list[str]) -> bool:
+    """All but a fifth of a block's words are one of the prompt's own blocks."""
+    return any(difflib.SequenceMatcher(None, seg, p, autojunk=False).ratio() >= _LABELLED_NEAR for p in prompt_segs)
+
+
 def _words(text: str) -> list[str]:
     """The words of a line as `_segments` counts them."""
     return [w for w in re.sub(r"[^a-z0-9 ]", " ", _squash(text)).split() if len(w) > 1 or w.isdigit()]
 
 
-def _lead_run(words: list[str], prompt_words: list[str]) -> int:
-    """How many of the leading `words` are the prompt's own: the run of the prompt's words the paragraph begins
-    with, a change of up to `_GAP_WORDS` words in a row allowed between runs of `_RUN_WORDS` or more. 0 when
-    the paragraph does not begin with the prompt."""
+def _lead_run(words: list[str], prompt_words: list[str]) -> tuple[int, int]:
+    """How many of the leading `words` are the prompt's own, and where in the prompt's words the run ends: the run of
+    the prompt's words the paragraph begins with, a change of up to `_GAP_WORDS` words in a row allowed between runs of
+    `_RUN_WORDS` or more. (0, 0) when the paragraph does not begin with the prompt."""
     blocks = [b for b in difflib.SequenceMatcher(None, words, prompt_words, autojunk=False).get_matching_blocks() if b.size]
     if not blocks or blocks[0].a > 1:
-        return 0
+        return 0, 0
     end, prompt_end = 0, blocks[0].b
     for b in blocks:
         a_gap, b_gap = b.a - end, b.b - prompt_end
         if (a_gap or b_gap) and (a_gap > _GAP_WORDS or b_gap > _GAP_WORDS or b.size < _RUN_WORDS):
             break
         end, prompt_end = b.a + b.size, b.b + b.size
-    return end
+    return end, prompt_end
 
 
-def _cut_lead(line: str, prompt_words: list[str]) -> str:
-    """`line` without the run of the prompt it begins with (the state's own words after it are kept, whole)."""
+def _cut_lead(line: str, prompt_words: list[str], block_ends: frozenset) -> str:
+    """`line` without the run of the prompt it begins with (the state's own words after it are kept, whole), when the
+    run ends where a block of the prompt ends: a pasted prompt is a whole block, and a state's own sentence that opens
+    with a dozen words of the Guide's wording and goes on in its own (a bullet of its activities) stops mid-block."""
     tokens = line.split()
     per_token = [_words(t) for t in tokens]
     if tokens and _MARKER.match(tokens[0] + " "):
@@ -123,8 +135,8 @@ def _cut_lead(line: str, prompt_words: list[str]) -> str:
     words = [w for ws in per_token for w in ws]
     if len(words) < _LEAD_WORDS:
         return line
-    end = _lead_run(words, prompt_words)
-    if end < _LEAD_WORDS:
+    end, prompt_end = _lead_run(words, prompt_words)
+    if end < _LEAD_WORDS or prompt_end not in block_ends:
         return line
     used, i = 0, 0
     while i < len(tokens) and used < end:
@@ -174,11 +186,19 @@ def _is_heading(n, segs: list[str]) -> bool:
             and not text.endswith(_HEADING_END) and _set_in(n, {"strong", "b", "u"}))
 
 
+OVERLAP_NOTES = (" The reader also drops a block that opens with the Guide's own item code (`II.B.2.c.`) and is the Guide's words or most of "
+                 "them, one whose footnote number the state typed ahead of the Guide's footnote, and a lead-in line of under five "
+                 "words that reads on into a dropped block after it; a run of the prompt at the head of a paragraph is cut only "
+                 "where it ends at the end of one of the prompt's blocks, so a bullet of the state's own that opens in the Guide's "
+                 "words is kept whole. An image with no alternative text is written as [Image].")
+
+
 @dataclass(frozen=True)
 class OverlapPrompt:
     """The rule for the Plan Guide's prompt pasted into a state's answer: a paragraph or list item is dropped when its
     words are a run of the portal's own prompt (or all but a word or two of one of its blocks), and a paragraph that
-    begins with a run of twelve words or more of the prompt has the run cut and the state's words after it kept. A
+    begins with a run of twelve words or more of the prompt that ends where one of the prompt's blocks ends has the run cut and
+    the state's words after it kept (a run that stops inside a block is the state's own sentence in the Guide's wording). A
     paragraph with a short line of its own among prompt lines is kept whole, and so is a paragraph that is only a heading
     the state set (`_is_heading`). The one thing the states differ on:
     `bold_italic` also drops a paragraph set wholly in bold italics, the mark Minnesota used for a pasted prompt (60 of
@@ -190,6 +210,15 @@ class OverlapPrompt:
         prompt_segs = _segments(prompt) if prompt is not None else []
         prompt_text = " ".join(prompt_segs)
         prompt_words = prompt_text.split()
+        block_ends = frozenset(itertools.accumulate(len(seg.split()) for seg in prompt_segs))
+
+        def _pasted(segs):
+            # every line of a paragraph is a block of its own: a short one ("Secondary", typed by the state after a line
+            # break under a pasted prompt) is the state's own heading, not a run of the prompt, so it keeps the paragraph
+            if segs and all(len(seg.split()) >= _MIN_WORDS and _in_prompt(seg, prompt_text, prompt_segs) for seg in segs):
+                return True
+            words = " ".join(segs).split()
+            return len(words) >= _LEAD_WORDS and _lead_run(words, prompt_words)[0] == len(words)
 
         def is_prompt(n):
             if n.tag not in ("p", "li"):
@@ -199,14 +228,35 @@ class OverlapPrompt:
                 return True
             if _is_heading(n, segs):
                 return False
-            # every line of a paragraph is a block of its own: a short one ("Secondary", typed by the state after a line
-            # break under a pasted prompt) is the state's own heading, not a run of the prompt, so it keeps the paragraph
-            if segs and all(len(seg.split()) >= _MIN_WORDS and _in_prompt(seg, prompt_text, prompt_segs) for seg in segs):
-                return True
-            words = " ".join(segs).split()
-            return len(words) >= _LEAD_WORDS and _lead_run(words, prompt_words) == len(words)
+            if _GUIDE_CODE.match(n.text()) and segs and all(_in_prompt(seg, prompt_text, prompt_segs) or _resembles(seg, prompt_segs)
+                                                              for seg in segs):
+                return True           # a typed Guide item code and the Guide's words (the state changed some: `its` for `the eligible agency's`)
+            return _pasted(segs) or (bool(segs) and _FOOTNOTE_MARK.match(segs[0]) is not None and _pasted([_FOOTNOTE_MARK.sub("", segs[0])] + segs[1:]))
 
-        return is_prompt, (lambda line: _cut_lead(line, prompt_words))
+        # a short block (`PUBLIC COMMENT.—`, under the five words a state's own line could be) that reads on into the
+        # pasted block after it, in the prompt's own order, is that block's lead-in
+        blocks = [n for n in hr.find_all(answer, lambda n: n.tag in ("p", "li")) if n.text().strip()]
+        verdict = [is_prompt(n) for n in blocks]
+        printed = _squash(prompt.text()).lower() if prompt is not None else ""
+
+        def _own_label(n):
+            # the state's own outline label: a typed marker the Guide does not print before these words (Ohio's `j.`, the
+            # Guide's is `4.`), or a list item set in bold (its number is the state's list: Texas's `3.`); not the Guide's
+            # own title pasted ahead of its prompt (`4. Preparing Teachers and Faculty`, which the Guide prints)
+            text = _squash(n.text())
+            if _MARKER.match(text):
+                return text.lower() not in printed
+            return n.tag == "li" and _set_in(n, {"strong", "b", "u"})
+
+        lead_ins = set()
+        for i in range(len(blocks) - 1):
+            segs, after = _segments(blocks[i]), _segments(blocks[i + 1])
+            if (not verdict[i] and verdict[i + 1] and segs and after and len(segs) == 1 and 0 < len(segs[0].split()) < _MIN_WORDS
+                    and not _is_heading(blocks[i], segs) and not _own_label(blocks[i])
+                    and segs[0] + " " + " ".join(after[0].split()[:_RUN_WORDS]) in prompt_text):
+                lead_ins.add(id(blocks[i]))
+
+        return (lambda n: id(n) in lead_ins or is_prompt(n)), (lambda line: _cut_lead(line, prompt_words, block_ends))
 
 
 # ---- the page title and the answer as a stream of lines ---------------------------------------------------

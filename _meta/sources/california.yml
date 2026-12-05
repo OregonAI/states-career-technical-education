@@ -3,7 +3,7 @@
 # Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-03, with one exception: the urls of the three statute stubs ca-ec-12053, ca-ec-53070 and ca-ec-88827
 # are the Legislature's standard leginfo section addresses, built by the curator from the section numbers the Federal Perkins V State Plan cites, because no fetched page links them (each stub_reason says so). No drift run was made.
 # California files Perkins alone (cover Items G and H: 'No' to a WIOA combined plan), so its plan is the Department of Education's own Word file, not a DOL portal section. That file cannot be cut at the Plan Guide's
-# blocks by this ingester (the shared reader ignores a slice for a Word file), so the plan is a stub with that reason (see its stub_reason and the build report).
+# blocks by this ingester (the shared reader now cuts a Word file by a slice, but no snapshot of the plan was kept, so a slice cannot be chosen from its text without a fetch), so the plan is a stub with that reason (see its stub_reason and the build report).
 # Blocked: leginfo.legislature.ca.gov (every Education Code address) and govt.westlaw.com (the California Code of Regulations) answered a Cloudflare managed challenge, so statutes are stubs and no rule is seeded; eight pages of
 # www.cde.ca.gov answered a Radware captcha page. None was retried or reached any other way. See left_out.
 # The Commission on Teacher Credentialing's leaflets are html pages whose article is read between the page title and the 'Last Updated' line (src/states/california.py); its host is served by the toolkit's curl transport after a
@@ -44,10 +44,10 @@ sources:
     with the federal prompt wording left out (spec, Perkins plans 1 and 2); the file marks the blocks (I. Cover Page; II.
     Narrative Descriptions: Introduction and Preview, A to D; III. Assurances; IV. Budget; V. State Determined Performance
     Levels; Appendices A to E) and prints each federal prompt, then ''Response:'', then the state''s answer. The shared reader
-    in src/states/__init__.py (to_text) returns the whole file for a Word source and ignores `slice`, and a state module has
-    no hook on that path, so only the whole 57,000-word file could be committed, and with every federal prompt in it. That
-    is a defect in shared code, recorded in the build report and not edited in this state''s PR. A stub until a Word slice
-    path exists. The file is also the pre-submission draft: cover Item I reads ''This section will be updated once the Governor''s
+    in src/states/__init__.py (to_text) now cuts a Word source by its `slice` (whole printed lines), but this entry has no slice
+    seeded and no snapshot of the file was kept, so the markers cannot be chosen without a fetch; and a slice cuts a run of the
+    file, it does not remove the federal prompts printed inside each block. Held whole, the file would put the whole 57,000-word
+    file in the corpus with every federal prompt. A stub until the file is fetched again and a cut that leaves out the prompts is agreed. The file is also the pre-submission draft: cover Item I reads ''This section will be updated once the Governor''s
     signature is obtained'' and the date line reads ''Date: TBD''. An approved final copy was not found on the Department''s
     page.'
   why_relevant: 'California''s federal Perkins V State Plan for FY 2024-27 as the Department of Education posts it (April

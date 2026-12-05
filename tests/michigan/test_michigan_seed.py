@@ -22,14 +22,15 @@ def test_every_seeded_section_has_an_id_and_url_naming_its_section_number():
         assert s["identity_text"], f"{s['id']}: the section's printed caption is what the page must print"
 
 
-def test_the_stubs_are_the_perkins_plan_the_host_refused_and_the_order_the_shared_reader_cannot_read():
+def test_the_only_stub_is_the_perkins_plan_the_host_refused_and_the_order_is_a_document():
+    # Executive Order No. 2007-4 was a stub until the shared reader could read its layout table (#97); its snapshot
+    # was restored from git history on 2026-12-05 and the order became a document.
     stubs = {s["id"]: s for s in SEED if s.get("stub")}
-    assert sorted(stubs) == ["mi-eo-2007-04", "mi-perkins-plan"]
+    assert sorted(stubs) == ["mi-perkins-plan"]
     plan = stubs["mi-perkins-plan"]
     assert "403" in plan["stub_reason"] and "NOT confirmed" in plan["stub_reason"]
     assert plan["doc_type"] == "perkins_plan" and plan["issuing_body"]
-    order = stubs["mi-eo-2007-04"]
-    assert "layout table" in order["stub_reason"] and "html_reader" in order["stub_reason"]
+    order = next(s for s in SEED if s["id"] == "mi-eo-2007-04")
     assert order["doc_type"] == "executive_order" and order["url"].endswith("objectName=2007-EO-04")
 
 

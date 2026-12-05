@@ -80,13 +80,7 @@ sources:
   identity_text: 'Plan: Pennsylvania PYs 2024-2027'
   recheck: quarterly
   stub: true
-  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins
-    plans 2). The shared portal reader (src/dol_portal.py OverlapPrompt) leaves a fragment of a Guide prompt in this block''s
-    text: the state retyped a prompt with different Text Box numbers, the reader''s cut removed its head and kept the tail (''3
-    for the requirements of the comprehensive local needs assessment under section 134(c) of Perkins V. See Text Box 5 ...'').
-    The block was read on 2026-12-04 through the Fetcher at the address above (200, the block''s own page); nothing refused.
-    A stub until the shared reader matches a retyped prompt, or the owner waives the rule for this block (recorded in the fix
-    report as a decision).'
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2). The shared portal reader (src/dol_portal.py OverlapPrompt) leaves a fragment of a Guide prompt in this block''s text: the state retyped a prompt with different Text Box numbers, the reader''s cut removed its head and kept the tail (''3 for the requirements of the comprehensive local needs assessment under section 134(c) of Perkins V. See Text Box 5 ...''). The block was read on 2026-12-04 through the Fetcher at the address above (200, the block''s own page); nothing refused. A stub until the shared reader matches a retyped prompt, or the owner waives the rule for this block (recorded in the fix report as a decision). Update (owner decision, 2026-12-05): Restored from git history on 2026-12-05, commit 5efc9c7, sha256 3741fc02aa8c8b8ccff4d754541db8a3f384c77488c881c03b7972c45f2f8726, originally fetched 2026-12-04: the snapshot _meta/snapshots/pa-perkins-plan-b.html (and its .txt) is back, byte for byte, not fetched again; its toolkit content hash equals the seed baseline recorded at that commit. The snapshot was fetched on 2026-12-04 and git keeps no file dates, so whoever lifts this stub must first set the snapshot''s modification time to that day (touch -d ''2026-12-04 12:00'' _meta/snapshots/pa-perkins-plan-b.html), because the ingester takes `retrieved` for a new document from that time and would otherwise stamp the day of the lift. The .txt beside it is the earlier reader''s output, kept as restored (the ingest gate derives documents, not stubs), not today''s reader''s. Read from that snapshot in a scratch run, the fixed reader leaves one Guide line, ''G. Include a copy of the comprehensive local needs assessment template and/or guidelines that the eligible agency will require ...''.'
   why_relevant: 'Block II.B: the state''s CTE workforce strategy and goals, joint planning with the State Workforce Development
     Board, State leadership funds, the career and technical programs and programs of study (SOAR articulation, program approval
     under 22 Pa. Code Chapter 339), the local application and comprehensive local needs assessment, the definition of size, scope
@@ -114,14 +108,7 @@ sources:
   identity_text: 'Plan: Pennsylvania PYs 2024-2027'
   recheck: quarterly
   stub: true
-  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins
-    plans 2). In this block the state pasted the Guide''s accountability prompts (items such as ''(d) Accountability for Results'',
-    ''(1) Identify and include at least one (1) of the following indicators'', ''(5) Describe the procedure'', ''7. Provide a written
-    response'' and 14 lines ending ''of Perkins V)'') into its fiscal answer, and the shared portal reader (src/dol_portal.py
-    OverlapPrompt) compares a narrative only with the portal''s prompt for the block it reads, so it keeps them. The block was
-    read on 2026-12-04 through the Fetcher at the address above (200, the block''s own page); nothing refused. A stub until the
-    shared reader can match prompts across blocks, or the owner waives the rule for this block (recorded in the fix report as
-    a decision).'
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2). In this block the state pasted the Guide''s accountability prompts (items such as ''(d) Accountability for Results'', ''(1) Identify and include at least one (1) of the following indicators'', ''(5) Describe the procedure'', ''7. Provide a written response'' and 14 lines ending ''of Perkins V)'') into its fiscal answer, and the shared portal reader (src/dol_portal.py OverlapPrompt) compares a narrative only with the portal''s prompt for the block it reads, so it keeps them. The block was read on 2026-12-04 through the Fetcher at the address above (200, the block''s own page); nothing refused. A stub until the shared reader can match prompts across blocks, or the owner waives the rule for this block (recorded in the fix report as a decision). Update (owner decision, 2026-12-05): Restored from git history on 2026-12-05, commit 5efc9c7, sha256 2617d221b395faf86865d32856e29680b692d6aeb397bef03b0f945cda79baa9, originally fetched 2026-12-04: the snapshot _meta/snapshots/pa-perkins-plan-c.html (and its .txt) is back, byte for byte, not fetched again; its toolkit content hash equals the seed baseline recorded at that commit. The snapshot was fetched on 2026-12-04 and git keeps no file dates, so whoever lifts this stub must first set the snapshot''s modification time to that day (touch -d ''2026-12-04 12:00'' _meta/snapshots/pa-perkins-plan-c.html), because the ingester takes `retrieved` for a new document from that time and would otherwise stamp the day of the lift. Read from that snapshot in a scratch run, the fixed reader still leaves the block d prompts the state pasted (about 15 lines from ''(1) Identify and include at least one (1) of the following indicators ...'' to ''(8) Describe how the eligible agency will address disparities or gaps in performance ...''), because it compares an answer only with its own block''s prompt.'
   why_relevant: 'Block II.C: how PDE approves eligible recipients and distributes Perkins V funds (secondary formula, postsecondary
     and adult allocation, consortia, waivers, the reserve and state leadership funds), the fiscal rules for recipients, and the
     plan''s budget statements. Pennsylvania files Perkins in a WIOA combined plan (its plan page lists the Perkins partner program),
@@ -905,7 +892,7 @@ left_out:
     (the page is watched; the requirement is held in 22 Pa. Code 4.31(a) and the rule PDFs). Not seeded: ''A Guide to Student Occupational
     Competency Testing in Pennsylvania'' (the page says it was developed to help schools meet the requirement, so it is assistance
     and not an instrument; not fetched), the Pennsylvania Skills Certificate brochure, and the 2025 statewide, LEA and CIP occupational
-    testing data (.xlsx; data, and this corpus has no .xlsx reader).'
+    testing data (.xlsx; data, out by spec).'
 - text: 'PDE CTE Teacher Certification page: Chapter 49 (Subchapter C seeded) and the Occupational Competency Assessment Policy
     Manual (seeded) are the instruments; ''Career and Technical Certification'' (a PDE certification page under Educators, not
     fetched), ''Act 48 Continuing Professional Education'' (general teacher continuing education), the three Professional Personnel

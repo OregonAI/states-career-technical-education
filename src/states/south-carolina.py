@@ -145,17 +145,19 @@ def check_identity(src, text, what_is):
 _MONTH_YEAR = rf"(?:{_MONTHS})\s+\d{{4}}"
 _REVISION = re.compile(rf"^\s*(Revision\s+\d+(?:\.\d+)*\s*[\u2013-]\s*{_MONTH_YEAR})\s*$", flags=re.M)
 _UPDATED = re.compile(rf"^\s*Updated\s+({_MONTH_YEAR})\s*$", flags=re.M)
-_ALONE = re.compile(rf"^\s*({_MONTH_YEAR})\s*$", flags=re.M)
+_ALONE = re.compile(rf"^\s*((?:{_MONTHS}),?\s+\d{{4}})\s*$", flags=re.M)
+_FULL_DATE_ALONE = re.compile(rf"^\s*((?:{_MONTHS})\s+\d{{1,2}},\s+\d{{4}})\s*$", flags=re.M)
 _FOOTER = re.compile(rf"\|\s*({_MONTH_YEAR})\s*$", flags=re.M)
 
 
 def source_version(text, doc_type, fmt):
     """The month a PDF prints about itself, as printed: a guide's `Updated June 2026` or `Revision 1.4 - November 2026`
-    (the first in the file), the plan's `April 2026` under each page, a notice's `| May 2022` footer. A page of the Code
+    (the first in the file), the plan's `April 2026` under each page, a handbook's `April, 2026` cover line, a notice's
+    `| May 2022` footer, and last of all a cover that prints only a full date (`January 30, 2025`). A page of the Code
     and a rule print none (None: the shared reader answers)."""
-    if fmt != "pdf" or doc_type not in ("procedure", "perkins_plan"):
+    if fmt not in ("pdf", "docx") or doc_type not in ("procedure", "perkins_plan"):
         return None
-    for pattern in (_REVISION, _UPDATED, _ALONE, _FOOTER):
+    for pattern in (_REVISION, _UPDATED, _ALONE, _FOOTER, _FULL_DATE_ALONE):
         if m := pattern.search(text):
             return " ".join(m.group(1).split())
     return None
@@ -176,7 +178,14 @@ def notes(src, fmt, text):
 _SCREENSHOT_PAGES = {"sc-scde-cte-student-reporting-procedures-2026-27": (10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 26)}
 
 
-_LAYOUT_NOTES = {"sc-scde-perkins-v-nontraditional-programs": (
+_EXTRA_NOTES = {"sc-scde-school-counseling-career-guidance-model-2026": (
+    " Held whole on the owner's decision of 2026-12-05. It is the state's pre-K-12 school counseling and career guidance "
+    "framework for all students (academic, career and character domains, with the SC Character Education Act), not a CTE-only "
+    "instrument. Measured on its 47-page text, as whole words or phrases ('CTE' case-sensitive, the rest ignoring case): "
+    "'CTE' 3 (all on PDF page 20), 'career and technical education' 1 (a staff title in the acknowledgements), 'vocational' 1 "
+    "and 'work-based learning' 10 (12 counting a hyphen broken across a line). It cites S.C. Code Ann. 59-59-70, 59-59-100 "
+    "and 59-59-120 and does not cite 59-59-40."),
+    "sc-scde-perkins-v-nontraditional-programs": (
     " The list is a table in two columns, programs nontraditional for females on the left and for males on the right; "
     "pdftotext -layout keeps them side by side by position on each printed line, so a male-column row can sit between "
     "female-column rows, and a program title that wraps continues on the next line.")}
@@ -185,7 +194,7 @@ _LAYOUT_NOTES = {"sc-scde-perkins-v-nontraditional-programs": (
 def extra_notes(src, fmt, text, eff, version):
     """For a slice: the two printed markers it was cut between, and that what is outside them is not part of the document.
     For a PDF with screenshots: the pages they are on."""
-    out = _LAYOUT_NOTES.get(src["id"], "")
+    out = _EXTRA_NOTES.get(src["id"], "")
     if pages := _SCREENSHOT_PAGES.get(src["id"]):
         out += (f" PDF pages {', '.join(str(p) for p in pages[:-1])} and {pages[-1]} hold screenshots of the PowerSchool "
                 f"CTE page (dropdown lists and a Quick Export dialog); the pictures have no text layer and add no text here.")

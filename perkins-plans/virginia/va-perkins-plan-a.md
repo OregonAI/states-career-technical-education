@@ -28,7 +28,13 @@ conversion_notes: 'Text taken from the portal node for the block: the plan and s
   word, are a run of the prompt, or all but a word or two of one of the prompt''s own blocks (a change
   of up to two words in a row inside the run, such as a footnote mark''s digit, is tolerated). A paragraph
   that begins with a run of twelve or more of the prompt''s words and goes on with the state''s own has
-  the run cut and the state''s own words kept whole. Images are written as [Image: alternative text].'
+  the run cut and the state''s own words kept whole. Images are written as [Image: alternative text].
+  The reader also drops a block that opens with the Guide''s own item code (`II.B.2.c.`) and is the Guide''s
+  words or most of them, one whose footnote number the state typed ahead of the Guide''s footnote, and
+  a lead-in line of under five words that reads on into a dropped block after it; a run of the prompt
+  at the head of a paragraph is cut only where it ends at the end of one of the prompt''s blocks, so a
+  bullet of the state''s own that opens in the Guide''s words is kept whole. An image with no alternative
+  text is written as [Image].'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -108,4 +114,4 @@ The public had the opportunity to comment on the draft Plan from February 28 –
 
 ## Curator notes
 
-Text taken from the portal node for the block: the plan and section names and the node heading the page prints, then the state's narrative (the node's current answer), one line per paragraph, list item ('- ' or 'n. ') and table row (cells joined by ' | '). The federal Plan Guide's prompt, which the portal prints apart from the answer, is left out, and so is each paragraph or list item of the narrative that repeats it (Virginia pasted many of the prompts into its answer, with the Guide's item numbers): a block whose words, ignoring case, punctuation, a leading item number and any one-letter word, are a run of the prompt, or all but a word or two of one of the prompt's own blocks (a change of up to two words in a row inside the run, such as a footnote mark's digit, is tolerated). A paragraph that begins with a run of twelve or more of the prompt's words and goes on with the state's own has the run cut and the state's own words kept whole. Images are written as [Image: alternative text].
+Text taken from the portal node for the block: the plan and section names and the node heading the page prints, then the state's narrative (the node's current answer), one line per paragraph, list item ('- ' or 'n. ') and table row (cells joined by ' | '). The federal Plan Guide's prompt, which the portal prints apart from the answer, is left out, and so is each paragraph or list item of the narrative that repeats it (Virginia pasted many of the prompts into its answer, with the Guide's item numbers): a block whose words, ignoring case, punctuation, a leading item number and any one-letter word, are a run of the prompt, or all but a word or two of one of the prompt's own blocks (a change of up to two words in a row inside the run, such as a footnote mark's digit, is tolerated). A paragraph that begins with a run of twelve or more of the prompt's words and goes on with the state's own has the run cut and the state's own words kept whole. Images are written as [Image: alternative text]. The reader also drops a block that opens with the Guide's own item code (`II.B.2.c.`) and is the Guide's words or most of them, one whose footnote number the state typed ahead of the Guide's footnote, and a lead-in line of under five words that reads on into a dropped block after it; a run of the prompt at the head of a paragraph is cut only where it ends at the end of one of the prompt's blocks, so a bullet of the state's own that opens in the Guide's words is kept whole. An image with no alternative text is written as [Image].

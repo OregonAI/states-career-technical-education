@@ -128,3 +128,64 @@ def test_only_a_state_that_names_bold_italics_as_its_prompt_mark_drops_a_paragra
     own = "<p><strong><em>Our own words set in bold italics.</em></strong></p>"
     assert "Our own words set in bold italics." not in with_paragraph(own, bold_italic=True)
     assert "Our own words set in bold italics." in with_paragraph(own)
+
+
+# ---- the prompt rule on the blocks stubbed for it in #97 (real bytes: the committed snapshots) -------------------------
+
+def va(block):
+    return lines_of(f"va-perkins-plan-{block}")
+
+
+def test_a_bullet_of_the_states_own_that_begins_in_the_guides_words_is_kept_whole():
+    """Virginia's block b lists the State Leadership activities, and the first bullet starts with a dozen words of the
+    Guide's own wording and goes on in the state's. The run is not a whole block of the prompt, so it is not a pasted
+    prompt followed by an answer and nothing is cut from the bullet."""
+    lines = va("b")
+    assert ("- Preparation for nontraditional fields in current and emerging professions, programs for special populations, "
+            "and other activities that expose students, including special populations, to high-skill, high-wage, or "
+            "in-demand occupations that result in postsecondary certificates") in " ".join(lines)
+    assert ("- Include the opportunity for secondary education students to participate in dual or concurrent enrollment "
+            "programs or other ways to acquire postsecondary education credits.") in lines
+
+
+def test_the_guide_item_labels_the_state_typed_before_its_prompts_do_not_hide_them():
+    """Virginia typed the Guide's own item codes (`II.B.2.c.vi.`) before the prompts it pasted into block b."""
+    lines = va("b")
+    assert not [l for l in lines if l.startswith("II.B.")]
+
+
+def test_a_footnote_number_the_state_typed_before_the_guides_footnote_does_not_hide_it():
+    """South Dakota's block b pastes the Guide's footnote about the `section 132` typographical error as two paragraphs, the
+    first headed by the footnote's number (`7`, set in spaces, not the portal's `1`)."""
+    lines = lines_of("sd-perkins-plan-b")
+    assert not [l for l in lines if "typographical error" in l or l.startswith(("134. Therefore", "Therefore, eligible agencies"))]
+
+
+def test_the_words_a_state_set_before_a_pasted_text_box_are_dropped_with_it_when_they_read_on_into_it():
+    """Texas's block d pastes the Guide's Text Box 7 with its lead-in `PUBLIC COMMENT.—` in a list of its own: three
+    words, and a state's own three words stay (`Secondary`), but these read on into the box that follows in the prompt."""
+    lines = lines_of("tx-perkins-plan-d")
+    assert not [l for l in lines if "PUBLIC COMMENT" in l or "Text Box 7" in l]
+    assert "TEA solicited public comment regarding SDPLs from February 9, 2024–April 9, 2024, per section 113(b)(3)(B)." in lines
+
+
+def test_a_heading_the_state_numbered_in_its_own_outline_is_kept_though_it_reads_on_into_the_guides_prompt():
+    """Ohio's block b heads the item `j. Preparing Teachers and Faculty` (its own outline letter; the Guide prints `4.`),
+    two blocks after its own `i.Meeting the Needs of Special Populations`, and the Guide's prompt follows. Texas's block b
+    sets the same title as a bold list item numbered `3.`. The Guide's own `4. Preparing Teachers and Faculty` pasted
+    ahead of its prompt (Alabama) is still dropped with it."""
+    oh = lines_of("oh-perkins-plan-b")
+    assert "j. Preparing Teachers and Faculty" in oh
+    assert any(l.startswith("i.") and "Meeting the Needs of Special Populations" in l for l in oh)
+    tx = lines_of("tx-perkins-plan-b")
+    assert "3. Preparing Teachers and Faculty" in tx
+    al = lines_of("al-perkins-plan-b")
+    assert "4. Preparing Teachers and Faculty" not in al
+
+
+def test_initials_such_as_i_d_are_not_taken_for_a_typed_list_marker():
+    """`I.D.` and `v.a.` are words, not a Guide item code; `II.D.` and `I.B.2.` are (the Guide's items run II.B to II.D)."""
+    for text in ("I.D. cards are required ", "v.a. benefits are listed "):
+        assert not dol_portal._MARKER.match(text), text
+    for text in ("II.D. Accountability for Results ", "II.B.2.c. Describe ", "1. Describe ", "ii. Describe ", "i. Describe "):
+        assert dol_portal._MARKER.match(text), text

@@ -41,17 +41,16 @@ def _plan_text(block):
                           jurisdiction="virginia", host="wioaplans.dol.gov")
 
 
-@pytest.mark.parametrize("block", "bcd")
+@pytest.mark.parametrize("block", "cd")
 def test_a_stubbed_plan_block_keeps_its_snapshot(block):
     entry = next(s for s in ENTRIES if s["id"] == f"va-perkins-plan-{block}")
     assert entry["stub"] is True and (SNAP / f"va-perkins-plan-{block}.html").is_file()
 
 
-def test_blocks_b_and_c_still_leave_plan_guide_prompt_lines_in_the_text():
-    b, c = _plan_text("b").splitlines(), _plan_text("c").splitlines()
-    assert "II.B.2.c. Describe how the eligible agency will-" in b
-    assert any(l.startswith("II.C.4. Provide the specific dollar allocations") for l in c)
+def test_block_c_still_leaves_the_reserve_funds_prompt_that_no_portal_prompt_prints():
+    c = _plan_text("c").splitlines()
     assert any(l.startswith("II.C.8. If the eligible agency will award reserve funds") for l in c)
+    assert not any(l.startswith(("II.C.4.", "II.C.6.a.")) for l in c)           # the Guide's item codes are read since #97
 
 
 def test_block_d_still_loses_a_line_that_is_virginias_own():
@@ -61,10 +60,11 @@ def test_block_d_still_loses_a_line_that_is_virginias_own():
     assert line not in _plan_text("d")       # ... and the shared reader drops it as a repeat of the Plan Guide's wording
 
 
-def test_block_b_still_cuts_words_from_a_bullet_that_is_virginias_own():
-    raw = (SNAP / "va-perkins-plan-b.html").read_text(encoding="utf-8")
-    assert "Preparation for nontraditional fields in current and emerging professions" in raw
-    assert "Preparation for nontraditional fields in current and emerging professions" not in _plan_text("b")
+def test_block_b_is_a_document_that_keeps_the_bullets_of_virginias_own_that_open_in_the_guides_words():
+    assert any(s["id"] == "va-perkins-plan-b" for s in SEED)
+    text = _plan_text("b")
+    assert "- Preparation for nontraditional fields in current and emerging professions" in text
+    assert not [l for l in text.splitlines() if l.startswith("II.B.")]
 
 
 def test_block_a_keeps_every_word_of_virginias_answer():

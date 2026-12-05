@@ -2,9 +2,9 @@
 # Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
 # Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
 # Massachusetts files Perkins alone (the plan's cover page answers "No" to a WIOA combined plan), so its plan is DESE's own Word file, held whole as one
-# document: the shared Word reader (corpus_toolkit.docx_to_text) ignores a slice, and that file prints the Plan Guide's prompts inline, so they are in the text.
+# document: the shared Word reader now cuts a Word file by a slice, but no slice is seeded for this plan (none has been chosen), and that file prints the Plan Guide's prompts inline, so they are in the text.
 # DESE's CTE pages share one template; the regulation, DESE's pages and the General Laws pages are read by src/states/massachusetts.py. A General Laws chapter is
-# one document made of the chapter's index page and every section page it lists (the snapshot bundles them). 603 CMR 4.00 and M.G.L. c. 74 are stubs (see their stub_reason); their readers stay in the module.
+# one document made of the chapter's index page and every section page it lists (the snapshot bundles them). M.G.L. c. 74 is a stub (see its stub_reason); its reader stays in the module.
 # No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
 sources:
 - id: ma-perkins-plan
@@ -112,6 +112,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-603-cmr-4
+  sha256: "04713cb691a2f851c6fdd3f59379f4ce8a898062f9f07fb68c03145fb32c4241"
   url: https://www.doe.mass.edu/lawsregs/603cmr4.html?section=all
   format: html
   citation: 603 CMR 4.00
@@ -127,8 +128,6 @@ sources:
   - special-populations
   - level-secondary
   - level-postsecondary
-  stub: true
-  stub_reason: 'src/html_reader.py writes ''n. '' for every <ol> and ignores its type attribute, so 603 CMR 4.00''s 26 lettered and roman lists (138 items: ''a.'', ''b.'', ''i.'', ''ii.'' on the page) would be numbered 1., 2. in the mirrored text, which does not match the page. A shared reader that gets the bytes wrong makes the source a stub; the reader is not copied or edited here. Fetched 2026-12-04 and read; the page is 603 CMR 4.00, last amended May 20, 2025. The state module keeps the regulation''s hooks and a strict xfail test (test_a_lettered_ordered_list_keeps_the_letters_the_page_prints) that passes when html_reader keeps the printed marker; lift the stub then.'
   why_relevant: 'The Board''s whole regulation on career technical education (every section is CTE): purpose and definitions (4.01-4.02),
     program approval criteria and operational requirements including organization, advisory committees, programs of study, admissions
     and the weighted lottery (4.03), approval procedures and policies including closure plans (4.04), program outcomes (4.05),
@@ -665,8 +664,7 @@ sources:
   - program-approval
   - level-secondary
   stub: true
-  stub_reason: 'An Excel workbook: this corpus''s ingester reads no spreadsheet (src/ingest.py refuses xlsx; the toolkit lists
-    it as unsupported). Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It is the list of designated
+  stub_reason: 'An Excel workbook: this corpus reads Excel workbooks (src/xlsx_reader.py), so the reader is not what stops it. It was held back in the Excel pass for the owner to decide whether it is an instrument. Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It is the list of designated
     Innovation Career Pathways (district, high school, city, MassHire board, sector, designation year). Linked from DESE''s Innovation
     Career Pathways page.'
   why_relevant: 'Schools and districts that have received the Innovation Career Pathways designation: linked from the official
@@ -684,8 +682,7 @@ sources:
   - funding
   - level-secondary
   stub: true
-  stub_reason: 'An Excel workbook: this corpus''s ingester reads no spreadsheet (src/ingest.py refuses xlsx; the toolkit lists
-    it as unsupported). Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It holds the school year 2026-2027
+  stub_reason: 'An Excel workbook: this corpus reads Excel workbooks (src/xlsx_reader.py), so the reader is not what stops it. It was held back in the Excel pass for the owner to decide whether it is an instrument. Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It holds the school year 2026-2027
     average tuition cost by district behind a district selector. Linked from DESE''s CTE admissions page.'
   why_relevant: 'Career Technical Education Chapter 74 Nonresident Tuition Rates for School Year 2026-2027: linked from the official
     DESE page named in the reason; held as a stub so the instrument is known and its place is recorded.'
@@ -702,8 +699,7 @@ sources:
   - career-advising
   - level-middle-grades
   stub: true
-  stub_reason: 'An Excel workbook: this corpus''s ingester reads no spreadsheet (src/ingest.py refuses xlsx; the toolkit lists
-    it as unsupported). Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It lists the districts that must
+  stub_reason: 'An Excel workbook: this corpus reads Excel workbooks (src/xlsx_reader.py), so the reader is not what stops it. It was held back in the Excel pass for the owner to decide whether it is an instrument. Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It lists the districts that must
     have a Middle School Pathway Exploration Policy. Linked from DESE''s Middle School Pathway Awareness page.'
   why_relevant: 'Districts for Middle School Pathway Exploration Policies: linked from the official DESE page named in the reason;
     held as a stub so the instrument is known and its place is recorded.'

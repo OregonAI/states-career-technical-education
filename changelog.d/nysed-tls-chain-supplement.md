@@ -1,0 +1,2 @@
+type: Added
+TLS chain supplement for www.nysed.gov, whose server omits its intermediate certificate, so the corpus Fetcher refused the New York State Education Department's site (`_meta/tls-chain/www.nysed.gov.pem`, corpus-toolkit ADR-0012). The file is the one intermediate that host's certificate names (GlobalSign GCC R46 OV TLS CA 2025, valid to 2029-06-23), fetched on 2026-12-05 from the address in that certificate, with the measurement in its header. No document is added by this change; the New York sources stay stubs until they are fetched.

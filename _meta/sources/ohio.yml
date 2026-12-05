@@ -143,13 +143,7 @@ sources:
   identity_text: 'Plan: Ohio PYs 2026-2027 (Mod)'
   recheck: quarterly
   stub: true
-  stub_reason: 'The portal node (https://wioaplans.dol.gov/node/689101, fetched through the Fetcher on 2026-12-04, HTTP 200, the
-    block''s own page) is read by the shared reader src/dol_portal.py, whose prompt filter leaves three lines of the Plan Guide''s
-    prompt in the text: Ohio retyped the quality-indicator options (a, b and c, ''the percentage of career-technical education
-    concentrators ...'') into its answer with ''CTE'' spelled out, which falls under the filter''s similarity threshold. The spec
-    leaves the Guide''s prompt wording out (Perkins plans 2), the shared reader is not edited and no private reader is written
-    here, so the block is held as a stub until the shared reader drops these lines (recorded in shared_defects of the build
-    and fix reports).'
+  stub_reason: 'The portal node (https://wioaplans.dol.gov/node/689101, fetched through the Fetcher on 2026-12-04, HTTP 200, the block''s own page) is read by the shared reader src/dol_portal.py, whose prompt filter leaves three lines of the Plan Guide''s prompt in the text: Ohio retyped the quality-indicator options (a, b and c, ''the percentage of career-technical education concentrators ...'') into its answer with ''CTE'' spelled out, which falls under the filter''s similarity threshold. The spec leaves the Guide''s prompt wording out (Perkins plans 2), the shared reader is not edited and no private reader is written here, so the block is held as a stub until the shared reader drops these lines (recorded in shared_defects of the build and fix reports). Update (owner decision, 2026-12-05): Restored from git history on 2026-12-05, commit 767466a, sha256 221c78e886e2d8d8793a3e45d0175096f7a973271d817c7e00eeffdf3d7e99d7, originally fetched 2026-12-04: the snapshot _meta/snapshots/oh-perkins-plan-d.html (and its .txt) is back, byte for byte, not fetched again; its toolkit content hash equals the seed baseline recorded at that commit. The snapshot was fetched on 2026-12-04 and git keeps no file dates, so whoever lifts this stub must first set the snapshot''s modification time to that day (touch -d ''2026-12-04 12:00'' _meta/snapshots/oh-perkins-plan-d.html), because the ingester takes `retrieved` for a new document from that time and would otherwise stamp the day of the lift. The .txt beside it is the earlier reader''s output, kept as restored (the ingest gate derives documents, not stubs), not today''s reader''s. Read from that snapshot in a scratch run, the fixed reader still leaves the options ''a. the percentage of career-technical education concentrators ...'', ''b.'' and ''c.'' and the line ''b. an explanation for the State determined levels of performance that meet each of the statutory requirements in Text Box 8.'' in the text.'
   why_relevant: 'Block II.D: Ohio''s program quality indicator (concentrators who participated in work-based learning, 250 hours)
     and technical skill attainment measure with their numerators and denominators, the state determined levels of performance
     and how the public commented on them (the levels themselves are published as charts that are images on the portal), the alignment
@@ -1083,10 +1077,12 @@ sources:
     page links as 'CTE Licensure Guide' (30 pages; PDF created 2026-01-15). The cover prints 'August 2025'; the page footers print
     'Rev. Oct. 2025'.
 - id: oh-ode-program-assessment-matrix
+  sha256: "a853fa0d3575886d57bac3b79e819c020c6f86fdb52e410a1b8b710423cc78e0"
   url: https://education.ohio.gov/getattachment/Topics/Career-Tech/CTE-Data-and-Accountability/Career-Technical-Education-Program-and-Assessment/FY27-Program-Matrix-FINAL.xlsx.aspx?lang=en-US
   format: xlsx
   citation: Ohio Department of Education and Workforce, FY27 Career-Technical Education Program and Assessment Matrix
   title: FY27 Program and Assessment Matrix
+  identity_text: 2026-2027 Career-Technical Education (CTE) Program and Assessment Matrix
   doc_type: procedure
   jurisdiction: ohio
   issuing_body: Ohio Department of Education and Workforce
@@ -1097,13 +1093,14 @@ sources:
   - level-secondary
   - level-middle-grades
   recheck: quarterly
-  stub: true
-  stub_reason: An Excel workbook (.xlsx) and this corpus has no .xlsx reader (src/CLAUDE.md; spec, Word and PDF only). The Department's
-    'Career-Technical Education Program and Assessment Matrix' page (fetched through the Fetcher on 2026-12-04) links the FY25,
-    FY26 and FY27 matrices as final files and an FY28 matrix as DRAFT, all .xlsx; the file itself was not downloaded.
   why_relevant: 'The matrix of approved programs and the end-of-course test each requires: the page says it is for ''designing
     programs, submitting program approval applications and for EMIS data reporting'', and the size, scope and quality page and
     rule 3301-61-03 make the approved program list and the required tests binding on providers.'
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 165,299 bytes, an Excel 2007+ workbook;
+    visible sheets: FY27 Matrix Information; FY27 CT Program Matrix; FY27 CT Assessment Matrix; FY27 VM Courses (Middle Grades); FY27
+    CBI; FY27 FCS GRADS; FY27 FCS Assessment Matrix; FY27 ICO; Added Codes for FY27; Deleted Codes for FY27; FY27 Non Trad Concentrators;
+    Added Codes for FY28; Deleted Codes for FY28). The workbook''s tabs for fiscal year 2028 (''Added Codes for FY28'' and ''Deleted Codes
+    for FY28'') are read with the rest; the Department''s page labels its FY28 matrix a draft.'
 - id: oh-ode-cte-36-form
   url: https://education.ohio.gov/getattachment/Topics/Career-Tech/start-a-new-cte-program/CTE-Teacher-Prep-and-Licensure/CTE-36-Qualification-Evaluation-Form.pdf.aspx?lang=en-US
   format: pdf
