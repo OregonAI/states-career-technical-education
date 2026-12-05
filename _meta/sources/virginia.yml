@@ -46,6 +46,7 @@ sources:
     (Mod)', the replaced edition, which is not seeded (spec, Perkins plans 3).  The portal prints the federal Plan Guide prompts and the state's answer apart; the
     prompts are left out (spec, Perkins plans 2).
 - id: va-perkins-plan-b
+  sha256: "31db65bc460bc20efe45614be933fd8aa83830fa741fad4ffbb2a4da8e73dae3"
   url: https://wioaplans.dol.gov/node/544206
   format: html
   citation: Virginia PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, b. Program Administration and Implementation
@@ -74,21 +75,6 @@ sources:
   why_relevant: 'Block II.B (the largest block, about 17,000 words of the state''s narrative): the state''s vision and use of State leadership funds, the 17 career
     clusters, programs of study and the process for approving them, the local application and comprehensive local needs assessment, special populations, and the recruitment
     and preparation of CTE teachers and faculty, for the secondary system (VDOE) and the postsecondary system (VCCS).'
-  stub: true
-  stub_reason: 'The node was fetched through the Fetcher on 2026-12-04 (HTTP 200, plan line and section line as expected) and read with the shared portal reader (src/dol_portal.py
-    OverlapPrompt). The text it writes still contains 20 lines of Plan Guide prompt wording that is not Virginia''s answer (the state pasted the Guide''s prompts
-    into its answer with the Guide''s own item numbers and the reader keeps a prompt that its filter does not match whole), for example "II.B.2.b. Describe the process
-    and criteria to be used for approving locally developed programs of study or career pathways, ..." (three times), "II.B.2.c. Describe how the eligible agency
-    will-" (seven times), "II.B.2.b.ii. expand access to career and technical education for special populations; and", "II.B.2.c.vi. support effective and meaningful
-    collaboration between secondary schools, postsecondary institutions, and employe...", "II.B.3. Meeting the Needs of Special Populations", "II.B.3.a.iv. will be
-    provided with appropriate accommodations." and "II.B.4. Preparing Teachers and Faculty". The same read also drops words that are Virginia''s own: the first bullet
-    under ''The VCCS uses State Leadership funds ... These activities include:'' (''Preparation for nontraditional fields in current and emerging professions, programs
-    for special populations, ... to high-skill, high-wage,'') is cut to its tail (''or in-demand occupations that result in postsecondary certificates ...''), and
-    a bullet of the programs-of-study list (''Include the opportunity for secondary education students to participate in dual or concurrent enrollment programs or
-    other ways to acquire postsecondary education credits.'') is cut to the fragment ''or other ways to acquire postsecondary education credits.'' The spec leaves
-    Guide prompts out and keeps the state''s own words, the shared reader may not be patched or copied here, so the block is held as a stub; the snapshot of the fetched
-    bytes is kept at _meta/snapshots/va-perkins-plan-b.html. It is a shared-reader gap (reported in the build report); the block becomes a document when the reader
-    is fixed.'
 - id: va-perkins-plan-c
   url: https://wioaplans.dol.gov/node/544491
   format: html
@@ -113,13 +99,7 @@ sources:
   why_relevant: 'Block II.C: how VDOE and the VCCS approve local applications, the 85/15 secondary and postsecondary distribution of the Perkins State allocation
     and the allocation formulas, the dollar allocations, the state''s fiscal effort and the statement that Virginia will not request a waiver.'
   stub: true
-  stub_reason: 'The node was fetched through the Fetcher on 2026-12-04 (HTTP 200, plan line and section line as expected) and read with the shared portal reader (src/dol_portal.py
-    OverlapPrompt). The text it writes still contains Plan Guide prompt wording that is not Virginia''s answer, three lines the state retyped and the portal''s own
-    prompt does not carry: "II.C.4. Provide the specific dollar allocations made available by the eligible agency for career and technical education programs and
-    programs of study ...", "II.C.6.a. include a proposal for such an alternative formula." and "II.C.8. If the eligible agency will award reserve funds to eligible
-    recipients under section 112 (c) of Perkins V, describe the process and criteria for awarding those funds." The spec leaves Guide prompts out and keeps the state''s
-    own words, the shared reader may not be patched or copied here, so the block is held as a stub; the snapshot of the fetched bytes is kept at _meta/snapshots/va-perkins-plan-c.html.
-    It is a shared-reader gap (reported in the build report); the block becomes a document when the reader is fixed.'
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2). The node was fetched through the Fetcher on 2026-12-04 (HTTP 200); the snapshot is kept at _meta/snapshots/va-perkins-plan-c.html and is read with src/dol_portal.py OverlapPrompt. After the 2026-12 reader fix (#97) the Guide item codes II.C.4. and II.C.6.a. are dropped with their prompts and one Guide prompt is left in the text: ''II.C.8. If the eligible agency will award reserve funds to eligible recipients under section 112 (c) of Perkins V, describe the process and criteria for awarding those funds.'' The portal''s own prompts do not print that item (the code II.C.8 is the Guide''s, the portal''s block c prompt ends at its item 8, the fiscal effort), so the reader has nothing to match it with. A stub until the owner decides where the Guide''s reserve-funds prompt is taken from, or waives the rule for this block.'
 - id: va-perkins-plan-d
   url: https://wioaplans.dol.gov/node/544776
   format: html
@@ -145,13 +125,7 @@ sources:
     attainment 5S4), the proposed state determined performance levels for 2024-2025 for each secondary and postsecondary core indicator, the public comment process
     and the response to the four comments received.'
   stub: true
-  stub_reason: 'The node was fetched through the Fetcher on 2026-12-04 (HTTP 200, plan line and section line as expected) and read with the shared portal reader (src/dol_portal.py
-    OverlapPrompt). The read drops two items that are Virginia''s own text because they repeat the Plan Guide''s wording: the indicator definition under "Core Indicator
-    of Performance 5S3: Program Quality – Participated in Work-based Learning" ("The percentage of CTE concentrators graduating from high school having participated
-    in work-based learning.", while the same kind of line under 5S1 is kept), and the first bullet of the postsecondary stakeholder survey list ("- meet the requirements
-    of the law;", leaving two of its three bullets). The document would not be Virginia''s complete answer. The spec leaves Guide prompts out and keeps the state''s
-    own words, the shared reader may not be patched or copied here, so the block is held as a stub; the snapshot of the fetched bytes is kept at _meta/snapshots/va-perkins-plan-d.html.
-    It is a shared-reader gap (reported in the build report); the block becomes a document when the reader is fixed.'
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2), and by the rule that the state''s own words are kept. The node was fetched through the Fetcher on 2026-12-04 (HTTP 200); the snapshot is kept at _meta/snapshots/va-perkins-plan-d.html. The reader (src/dol_portal.py OverlapPrompt, after the 2026-12 fix #97) still drops two lines that are Virginia''s own because they repeat the Guide''s wording: the indicator definition under ''Core Indicator of Performance 5S3: Program Quality - Participated in Work-based Learning'' (''The percentage of CTE concentrators graduating from high school having participated in work-based learning.'', while the same kind of line under 5S1 is kept), and the first bullet of the postsecondary stakeholder survey list (''- meet the requirements of the law;''). A rule that keeps them (an unlabelled prompt line between the state''s own paragraphs, or a list not wholly prompt) also puts prompt wording back into the existing documents of other states, so it was not adopted. The document would not be Virginia''s complete answer. A stub until the owner decides which way those lines go.'
 - id: va-perkins-plan-cover-assurances-budget
   url: https://www2.ed.gov/about/offices/list/ovae/index.html
   format: html

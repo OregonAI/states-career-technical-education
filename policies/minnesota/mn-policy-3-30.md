@@ -17,7 +17,8 @@ source_version: 'Date of Last Review: 06/22/22'
 status: current
 content_mode: verbatim
 conversion_notes: 'Text taken from the page''s main content region: its heading and body, one line per
-  paragraph, heading, list item (''- '') and table row (cells joined by '' | ''); an image that has alternative
+  paragraph, heading, list item (''- '' for a bullet; an ordered item carries the marker the page prints
+  for it: 1., a., A., i. or I.) and table row (cells joined by '' | ''); an image that has alternative
   text is written as [Image: alt text]. The site header, page-menu dropdown, feedback panel, banner carousel,
   footer and scripts are removed.'
 last_verified: ''
@@ -104,4 +105,4 @@ Additional HISTORY.
 
 ## Curator notes
 
-Text taken from the page's main content region: its heading and body, one line per paragraph, heading, list item ('- ') and table row (cells joined by ' | '); an image that has alternative text is written as [Image: alt text]. The site header, page-menu dropdown, feedback panel, banner carousel, footer and scripts are removed.
+Text taken from the page's main content region: its heading and body, one line per paragraph, heading, list item ('- ' for a bullet; an ordered item carries the marker the page prints for it: 1., a., A., i. or I.) and table row (cells joined by ' | '); an image that has alternative text is written as [Image: alt text]. The site header, page-menu dropdown, feedback panel, banner carousel, footer and scripts are removed.

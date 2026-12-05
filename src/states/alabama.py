@@ -163,7 +163,7 @@ def notes(src, fmt, text):
                 "whose words, ignoring case, punctuation, a leading item number and any one-letter word, are a run of the "
                 "prompt, or all but a word or two of one of the prompt's own blocks (a change of up to two words in a row inside "
                 "the run, such as a footnote mark's digit, is tolerated). A paragraph that begins with a run of twelve or more of "
-                "the prompt's words and goes on with the state's own has the run cut and the state's own words kept whole. Images are written as [Image: alternative text].")
+                "the prompt's words and goes on with the state's own has the run cut and the state's own words kept whole. Images are written as [Image: alternative text]." + dol_portal.OVERLAP_NOTES)
     return None
 
 

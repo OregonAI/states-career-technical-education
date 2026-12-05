@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1643,
+ "n_nodes": 1646,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -6923,6 +6923,12 @@
    "path": "perkins-plans/south-dakota/sd-perkins-plan-a.md"
   },
   {
+   "id": "sd-perkins-plan-b",
+   "title": "b. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/south-dakota/sd-perkins-plan-b.md"
+  },
+  {
    "id": "sd-perkins-plan-d",
    "title": "d. Accountability for Results",
    "doc_type": "perkins_plan",
@@ -7037,6 +7043,12 @@
    "path": "perkins-plans/texas/tx-perkins-plan-a.md"
   },
   {
+   "id": "tx-perkins-plan-d",
+   "title": "d. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/texas/tx-perkins-plan-d.md"
+  },
+  {
    "id": "ut-perkins-plan-a",
    "title": "a. Plan Development and Consultation",
    "doc_type": "perkins_plan",
@@ -7089,6 +7101,12 @@
    "title": "a. Plan Development and Consultation",
    "doc_type": "perkins_plan",
    "path": "perkins-plans/virginia/va-perkins-plan-a.md"
+  },
+  {
+   "id": "va-perkins-plan-b",
+   "title": "b. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/virginia/va-perkins-plan-b.md"
   },
   {
    "id": "wa-perkins-plan-ii-a",

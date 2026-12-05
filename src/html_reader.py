@@ -89,10 +89,33 @@ class TreeBuilder(HTMLParser):
         self.stack[-1].children.append(data)
 
 
-def parse(raw: bytes) -> Node:
+_BROWSER_LABELS = {"iso-8859-1": "cp1252", "iso8859-1": "cp1252", "latin1": "cp1252", "latin-1": "cp1252", "l1": "cp1252",
+                   "us-ascii": "cp1252", "ascii": "cp1252"}   # the WHATWG Encoding Standard reads these as windows-1252
+
+
+def decode(raw: bytes) -> str:
+    """The page's text: UTF-8 when the bytes start with its byte order mark (the mark is dropped and wins over any
+    declaration); else in the charset the page declares in its first 4096 bytes, where iso-8859-1, latin1 and us-ascii
+    are read as windows-1252, as browsers read them; else UTF-8; else (bytes that are not UTF-8 and a page that says
+    nothing, as browsers read it) Windows-1252."""
+    if raw.startswith(b"\xef\xbb\xbf"):
+        return raw[3:].decode("utf-8", errors="replace")
     m = re.search(rb"charset=[\"']?([\w-]+)", raw[:4096])
+    if m:
+        label = m.group(1).decode().lower()
+        try:
+            return raw.decode(_BROWSER_LABELS.get(label, label), errors="replace")
+        except LookupError:                            # a name Python does not know
+            pass
+    try:
+        return raw.decode("utf-8")
+    except UnicodeDecodeError:
+        return raw.decode("cp1252", errors="replace")
+
+
+def parse(raw: bytes) -> Node:
     tb = TreeBuilder()
-    tb.feed(raw.decode(m.group(1).decode() if m else "utf-8", errors="replace"))
+    tb.feed(decode(raw))
     tb.close()
     return tb.root
 
@@ -123,6 +146,64 @@ def list_start(value) -> int:
     `<ol start="n">`), or 1 when there is none or it is not a whole number."""
     m = re.fullmatch(r"-?\d+", (value or "").strip())
     return int(m.group()) if m else 1
+
+
+_CSS_LIST_STYLE = re.compile(r"(?:^|;)\s*list-style(?:-type)?\s*:[^;]*?\b(none|decimal|(?:lower|upper)-(?:alpha|latin|roman))\b", flags=re.I)
+_TYPE_STYLE = {"1": "decimal", "a": "lower-alpha", "A": "upper-alpha", "i": "lower-roman", "I": "upper-roman"}
+_ROMAN = (("m", 1000), ("cm", 900), ("d", 500), ("cd", 400), ("c", 100), ("xc", 90), ("l", 50), ("xl", 40),
+          ("x", 10), ("ix", 9), ("v", 5), ("iv", 4), ("i", 1))
+
+
+def list_style(node) -> str | None:
+    """How a list or item numbers itself, as the page declares it: the CSS `list-style-type` of its `style` attribute
+    (`none`, `decimal`, `lower-alpha`, `upper-alpha`, `lower-latin`, `upper-latin`, `lower-roman`, `upper-roman`) or,
+    for an `ol`, its `type` attribute (`1`, `a`, `A`, `i`, `I`). None when the page declares none (the browser's
+    default: decimal in an `ol`, a bullet in a `ul`). A style set in a stylesheet or by class name is not read."""
+    if m := _CSS_LIST_STYLE.search(node.attrs.get("style") or ""):
+        return m.group(1).lower().replace("latin", "alpha")
+    if node.tag == "ol":
+        return _TYPE_STYLE.get((node.attrs.get("type") or "").strip())
+    return None
+
+
+def ordinal(number: int, style: str) -> str:
+    """`number` as a list counter in a CSS counter style: `decimal` (also the fallback), `lower-alpha` and `upper-alpha`
+    (`a` to `z`, then `aa`, `ab`), `lower-roman` and `upper-roman`. A number below 1 is written in decimal, as CSS does."""
+    if number < 1 or style not in ("lower-alpha", "upper-alpha", "lower-roman", "upper-roman"):
+        return str(number)
+    out, n = "", number
+    if style.endswith("alpha"):
+        while n:
+            n, r = divmod(n - 1, 26)
+            out = chr(97 + r) + out
+    else:
+        for sym, value in _ROMAN:
+            while n >= value:
+                out, n = out + sym, n - value
+    return out.upper() if style.startswith("upper") else out
+
+
+_MIN_LAYOUT_PARAGRAPHS = 3
+
+
+def is_layout_table(t) -> bool:
+    """True for a table that lays out the page rather than holding data: one the page marks `role="presentation"` or
+    `role="none"`, or a `border="0"` table with no header cell (`th`) of its own in which a cell that spans
+    columns (`colspan` 2 or more) holds `_MIN_LAYOUT_PARAGRAPHS` paragraphs or more of its own (Michigan's
+    executive-order pages set the whole order in such a cell). A data table's cells hold a line or a few, whatever
+    their width (Arkansas's licence tables, exported from Word, are borderless and set each cell's text in `<p>`s, up
+    to four in a cell), so those stay rows. What is in a table nested in this one
+    is that table's."""
+    if (t.attrs.get("role") or "").strip().lower() in ("presentation", "none"):
+        return True
+    if (t.attrs.get("border") or "").strip() != "0":
+        return False
+
+    def own(n, tag):                                   # elements of `tag` in `n`, not counting nested tables
+        return [x for c in n.children if isinstance(c, Node) and c.tag != "table"
+                for x in ([c] if c.tag == tag else []) + own(c, tag)]
+    spanning = [c for c in own(t, "td") if list_start(c.attrs.get("colspan")) >= 2]
+    return not own(t, "th") and any(len(own(c, "p")) >= _MIN_LAYOUT_PARAGRAPHS for c in spanning)
 
 
 @dataclass(frozen=True)
@@ -180,9 +261,10 @@ class Writer:
         if tag == "br":
             self.flush()
         elif tag == "img":
-            if (n.attrs.get("alt") or "").strip():
+            alt = n.attrs.get("alt")
+            if alt is None or alt.strip():           # no alt attribute at all: disclose the picture; `alt=""` is decorative
                 self.flush()
-                self.cur.append("[Image: " + n.attrs["alt"].strip() + "]")
+                self.cur.append("[Image: " + alt.strip() + "]" if alt is not None else "[Image]")
                 self.flush()
         elif tag == "table":
             self.flush()
@@ -195,7 +277,8 @@ class Writer:
                 if isinstance(li, Node) and li.tag == "li" and not self.skip(li):
                     counter += 1
                     self.flush()
-                    self.marker = f"{counter}. " if tag == "ol" else "- "
+                    style = list_style(li) or list_style(n)
+                    self.marker = None if style == "none" else f"{ordinal(counter, style)}. " if tag == "ol" else "- "
                     self.walk(li)
                     self.flush()
                     self.marker = None
@@ -231,6 +314,8 @@ class Writer:
             self.walk(n)
 
     def table(self, t):
+        if is_layout_table(t):
+            return self.layout_table(t)
         for part in t.children:
             if not isinstance(part, Node) or part.tag in SKIP or self.skip(part):
                 continue
@@ -244,6 +329,21 @@ class Writer:
                 for tr in part.children:
                     if isinstance(tr, Node) and tr.tag == "tr" and not self.skip(tr):
                         self.row(tr)
+
+    def layout_table(self, t):
+        """A layout table holds the page, not data: each cell is read as the blocks inside it, in order."""
+        rows = [c for c in t.children if isinstance(c, Node) and c.tag == "tr"]
+        for part in t.children:
+            if isinstance(part, Node) and part.tag in TABLE_PARTS:
+                rows += [c for c in part.children if isinstance(c, Node) and c.tag == "tr"]
+        for tr in rows:
+            if self.skip(tr):
+                continue
+            for cell in tr.children:
+                if isinstance(cell, Node) and cell.tag in ("td", "th") and not self.skip(cell):
+                    self.flush()
+                    self.walk(cell)
+                    self.flush()
 
     def row(self, tr):
         cells = []

@@ -11,13 +11,14 @@ issuing_body: Minnesota State System Office, Academic Affairs Division (Career a
 source_url: https://www.minnstate.edu/system/cte/operational-guide/section-10-monitoring.html
 source_format: html
 retrieved: '2026-11-19'
-source_sha256: 037db03e880f42e62f9a5dca4570103534307848615cc2f04c71e43a2da6ebb7
+source_sha256: 37ddb4e979493b3ba275cb06fd181c47d61720b73f31e43a5ab7b76b068b634f
 effective_date: '2026-07-01'
 source_version: ''
 status: current
 content_mode: verbatim
 conversion_notes: 'Text taken from the page''s main content region: its heading and body, one line per
-  paragraph, heading, list item (''- '') and table row (cells joined by '' | ''); an image that has alternative
+  paragraph, heading, list item (''- '' for a bullet; an ordered item carries the marker the page prints
+  for it: 1., a., A., i. or I.) and table row (cells joined by '' | ''); an image that has alternative
   text is written as [Image: alt text]. The site header, page-menu dropdown, feedback panel, banner carousel,
   footer and scripts are removed.'
 last_verified: ''
@@ -134,12 +135,12 @@ Evidence submitted by Minnesota State and MDE grant accountants
 2. Postsecondary fiscal desk audit results.
 Evidence to submit for monitoring
 1. A summary of the process used to determine if expenditures:
-  1. Are expended only for allowable activities;
-  2. Are spent according to the approved budget;
-  3. Are used to supplement and not supplant;
-  4. Ensure no goods or services are made with a debarred or suspended party;
-  5. Ensure no funds are used for incentives, inducements, or relocation; and
-  6. Ensure no funds are used for lobbying.
+  a. Are expended only for allowable activities;
+  b. Are spent according to the approved budget;
+  c. Are used to supplement and not supplant;
+  d. Ensure no goods or services are made with a debarred or suspended party;
+  e. Ensure no funds are used for incentives, inducements, or relocation; and
+  f. Ensure no funds are used for lobbying.
 Compliance 2.2
 The consortium maintains a combined inventory of equipment purchased with federal Perkins funds, which is validated and reconciled at least every two years. All equipment purchased with federal dollars must have specially marked asset tags.
 - A single consolidated inventory is on file.
@@ -241,11 +242,11 @@ A self-evaluation of each consortium program of study is recommended to be compl
   - Professional Development for Knowledgeable Experts
 Evidence to submit for monitoring
 1. If a self-evaluation rubric was completed, submit:
-  1. Self-evaluation rubric, Part C and Part D of the User Guide, for one state-recognized program of study.
-  2. Summary of how the rubric was completed, including when and who was involved, such as meeting minutes.
+  a. Self-evaluation rubric, Part C and Part D of the User Guide, for one state-recognized program of study.
+  b. Summary of how the rubric was completed, including when and who was involved, such as meeting minutes.
 2. If self-evaluation rubrics have not been completed for state-recognized programs of study, submit:
-  1. Summary of how the consortium ensures alignment with the local labor market and between secondary and postsecondary clusters and pathways to shape local planning and budgeting.
-  2. Evidence of what was done, such as meeting minutes.
+  a. Summary of how the consortium ensures alignment with the local labor market and between secondary and postsecondary clusters and pathways to shape local planning and budgeting.
+  b. Evidence of what was done, such as meeting minutes.
 Compliance 5.2
 The consortium has established six State-Recognized Programs of Study that represent at least four different career fields, with no more than one brokered with institutions outside the consortium. Each program of study must meet the seven minimum requirements for State-Recognized Programs of Study.
 - S-R POS and Funding POS spreadsheet is on file and updated annually with the local application in May of each year.
@@ -307,4 +308,4 @@ Date of Last Review: 0/0/0
 
 ## Curator notes
 
-Text taken from the page's main content region: its heading and body, one line per paragraph, heading, list item ('- ') and table row (cells joined by ' | '); an image that has alternative text is written as [Image: alt text]. The site header, page-menu dropdown, feedback panel, banner carousel, footer and scripts are removed.
+Text taken from the page's main content region: its heading and body, one line per paragraph, heading, list item ('- ' for a bullet; an ordered item carries the marker the page prints for it: 1., a., A., i. or I.) and table row (cells joined by ' | '); an image that has alternative text is written as [Image: alt text]. The site header, page-menu dropdown, feedback panel, banner carousel, footer and scripts are removed.

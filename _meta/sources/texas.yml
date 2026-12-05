@@ -3,7 +3,7 @@
 # Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04, or is an address
 # those bytes print; no drift run was made.
 # Texas files Perkins in a WIOA combined plan (Texas PYs 2026-2027 (Mod), a 2 Year Modification), so its plan blocks are read from the DOL WIOA
-# portal nodes the plan page prints (dol_portal, shared). Of the four blocks, a is a document; b, c and d are stubs because the shared portal
+# portal nodes the plan page prints (dol_portal, shared). Of the four blocks, a and d are documents; b and c are stubs because the shared portal
 # reader leaves federal Plan Guide wording in them (see each stub_reason). TEA's own 2024-2028 plan PDF is left out (see left_out).
 # Texas's statute host (statutes.capitol.texas.gov) and the Secretary of State's rules viewer (texas-sos.appianportalsgov.com) are JavaScript
 # applications that served no text, and the older rules host (texreg.sos.state.tx.us) did not resolve, so statutes and the Coordinating Board's
@@ -75,16 +75,7 @@ sources:
     and preparation. Texas files Perkins in a WIOA combined plan (a 2 Year Modification), one document per Plan Guide block as
     the portal publishes them (spec, Perkins plans 1).'
   stub: true
-  stub_reason: 'The portal node was fetched through the Fetcher on 2026-12-04 and the reader leaves federal Plan Guide wording
-    in the block: Texas pasted the Guide''s ''Text Box'' statutory excerpts into its answer, and the portal''s list markup scrambles
-    their numbering. Text Box 1 (Statutory Requirements for State plan Consultation) at the ''Text Box 1:'' line, Text Box 2 (Required
-    Uses of State Leadership Funds) at the ''Text Box 2:'' line, and Text Box 4 (Statutory Requirements of Local Applications)
-    and its continuation run into the narrative; the OverlapPrompt rule of src/dol_portal.py (shared, not edited) drops only part
-    of them, leaving fragments such as ''USC 3151(e)(2)), and other partners, will provide'', ''(c) informed the selection of the
-    specific CTE programs and activities selected to be funded;'' and ''7. a description of how the eligible recipient will provide
-    students participating in CTE programs with the opportunity to gain postsecondary credit''. The Guide''s wording may not stay
-    in a document (spec, Perkins plans 2), and no state-level cut of those boxes is reliable. The snapshot is kept in _meta/snapshots/.
-    A stub until the shared reader can drop the Guide''s text boxes.'
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2). The portal node was fetched through the Fetcher on 2026-12-04; the snapshot is kept in _meta/snapshots/tx-perkins-plan-b.html. Texas pasted the Guide''s Text Boxes 1, 2 and 4 into its answer with changes (the statute''s (i), (ii) lettering becomes the portal''s list numbers, ''career and technical education'' becomes ''CTE'', words are missing), so after the 2026-12 reader fix (#97) about 40 lines of them are left in the text: the ''Text Box 1: ...'' title and its items from ''1. IN GENERAL.-'' to ''2. prior to submission of the plan to the Secretary.'' (lines 71 to 87 of the derived text), the ''Text Box 2: ...'' title and its item ''1. recruiting, preparing, or retaining CTE teachers ...'' (lines 144 to 146), and the ''Text Box 4'' items (lines 430 to 444, the ''(continued)'' title at line 438). The reader matches a pasted block only when it is all but a word or two of the portal''s own; no rule cuts these reliably. A stub until the owner chooses a rule for retyped statutory text boxes.'
 - id: tx-perkins-plan-c
   url: https://wioaplans.dol.gov/node/688866
   format: html
@@ -109,15 +100,9 @@ sources:
     of effort. Texas files Perkins in a WIOA combined plan (a 2 Year Modification), one document per Plan Guide block as the portal
     publishes them (spec, Perkins plans 1).'
   stub: true
-  stub_reason: 'The portal node was fetched through the Fetcher on 2026-12-04 and the reader leaves federal Plan Guide wording
-    in the block: Texas retyped two of the Guide''s prompts into its answer, the sub-item ''1. each eligible recipient will enhance
-    academic achievement;'' (under the Guide''s ''Describe the criteria and process for how the eligible agency will approve eligible
-    recipients for funds under this Act, including how'') and the prompt ''6. If the eligible agency will award reserve funds to
-    eligible recipients under Section 112(c) of Perkins V, describe the process and criteria for awarding those funds.'' The OverlapPrompt
-    rule of src/dol_portal.py (shared, not edited) does not drop them (the first is under the rule''s length floor; the second
-    is not in the portal''s prompt for this node). The Guide''s wording may not stay in a document (spec, Perkins plans 2). The
-    snapshot is kept in _meta/snapshots/. A stub until the shared reader can drop retyped prompts.'
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2). The portal node was fetched through the Fetcher on 2026-12-04; the snapshot is kept in _meta/snapshots/tx-perkins-plan-c.html. After the 2026-12 reader fix (#97) three lines of Guide wording are left in the text: ''1. each eligible recipient will enhance academic achievement;'' (a sub-item Texas retyped under the Guide''s criteria prompt, under the reader''s five-word floor for a line that could be the state''s own), ''Also indicate if this is a waiver request for which you received approval under the prior Carl D. Perkins CTE Act of 2006 (Perkins IV).'' (the Guide''s sentence with ''Career and Technical Education'' changed to ''CTE'', too different to match) and ''6. If the eligible agency will award reserve funds to eligible recipients under Section 112(c) of Perkins V, describe the process and criteria for awarding those funds.'' (no block''s prompt on the portal carries that item). A stub until those lines can be told from Texas''s words.'
 - id: tx-perkins-plan-d
+  sha256: "3c9385d39cc1c14fe41db0f257d5e7383ea95e8087895741bd55f53455bb2a52"
   url: https://wioaplans.dol.gov/node/689151
   format: html
   citation: Texas PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, d. Accountability
@@ -140,13 +125,6 @@ sources:
     determined performance levels were set, and how TEA monitors recipients and addresses gaps in performance. Texas files Perkins
     in a WIOA combined plan (a 2 Year Modification), one document per Plan Guide block as the portal publishes them (spec, Perkins
     plans 1).'
-  stub: true
-  stub_reason: 'The portal node was fetched through the Fetcher on 2026-12-04 and the reader leaves federal Plan Guide wording
-    in the block: Texas pasted the Guide''s ''Text Box 7: Statutory Requirements for Consultation on State Determined Performance
-    Levels (SDPLs)'' (PUBLIC COMMENT.-, IN GENERAL.-, WRITTEN COMMENTS.- ... Section 113(b)(3)(B) of Perkins V) at the end of its
-    narrative, and the OverlapPrompt rule of src/dol_portal.py (shared, not edited) drops all of it except the heading line ''2.
-    PUBLIC COMMENT.-'', which stays in the block''s text. The Guide''s wording may not stay in a document (spec, Perkins plans
-    2). The snapshot is kept in _meta/snapshots/. A stub until the shared reader can drop the Guide''s text boxes.'
 - id: tx-perkins-plan-portal
   url: https://perkins.ed.gov/
   format: html
@@ -1152,13 +1130,13 @@ left_out:
     documents (forms such as H and I would stay stubs by type) is the owner''s decision. The file''s permission flags forbid copying
     text (copy:no, AES encryption with an empty user password); poppler''s pdftotext read it without complaint, and nothing here
     was extracted to the repository.'
-- text: 'Blocks b (Program Administration and Implementation), c (Fiscal Responsibility) and d (Accountability for Results) of the
-    portal plan are stubs, not left out: see their entries. The stub reasons name the Plan Guide lines the shared portal reader
-    leaves in each (block b: the ''Text Box 1'', ''Text Box 2'' and ''Text Box 4 (continued)'' statutory excerpts and fragments
-    of them; block c: two retyped prompts; block d: the ''Text Box 7'' heading line ''2. PUBLIC COMMENT.-'' and the box it heads,
-    dropped by the reader except for that line). Block d also prints a table of Texas''s monitoring requirements that quotes Perkins
-    V section 134(b)(5)(A) and (B) in the Guide''s own words and the indicator descriptions tables with Texas''s numerators and
-    denominators; those are statute and Texas''s own filled tables and would not alone have stopped the block.'
+- text: 'Blocks b (Program Administration and Implementation) and c (Fiscal Responsibility) of the portal plan are stubs, not left
+    out: see their entries. The stub reasons name the Plan Guide lines the shared portal reader leaves in each (block b: the
+    ''Text Box 1'', ''Text Box 2'' and ''Text Box 4 (continued)'' statutory excerpts and fragments of them; block c: three
+    retyped Guide lines). Block d (Accountability for Results) is a document since the shared reader drops its ''Text Box 7''
+    heading line ''2. PUBLIC COMMENT.-'' with the box it heads (#97). Block d also prints a table of Texas''s monitoring
+    requirements that quotes Perkins V section 134(b)(5)(A) and (B) in the Guide''s own words and the indicator descriptions
+    tables with Texas''s numerators and denominators; those are statute and Texas''s own filled tables and are kept.'
 - text: 'The Workforce Education Course Manual (WECM), the list of workforce (CTE) courses of Texas public community, technical and
     state colleges that the THECB CTE Guidelines (seeded, tx-thecb-cte-guidelines) make the basis of a CTE program (''A CTE program
     consists of a coherent sequence of Workforce Education Course Manual'' courses) and whose Advisory Committee procedure the Guidelines

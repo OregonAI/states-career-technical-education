@@ -177,7 +177,7 @@ def notes(src, fmt, text):
                 "a word or two of one of the prompt's own blocks (a change of up to two words in a row inside the run, such as a "
                 "footnote mark's digit, is tolerated). A paragraph that begins with a run of twelve or more of the prompt's words "
                 "and goes on with the state's own has the run cut and the state's own words kept whole. Images are written as "
-                "[Image: alternative text].")
+                "[Image: alternative text]." + dol_portal.OVERLAP_NOTES)
     if host == LAW and src["doc_type"] == "statute":
         out = ("Text taken from the section page of the Virginia Law portal (law.lis.virginia.gov): the section's heading, its "
                "text and its history note (the acts that enacted and amended it), one line per paragraph. Left out: the page's "
