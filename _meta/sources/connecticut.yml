@@ -7,10 +7,15 @@
 # section_end_before line, and the value "(end of file)" runs the last block (Appendix O) to the end. Sections III (assurances) and IV (budget form)
 # and Appendix E (a blank form) are not documents (see left_out and the stub ct-perkins-plan-app-e). The PDF has no federal Plan Guide prompt layer to cut.
 # The six statute sections are cut from one chapter page of the General Statutes (https://www.cga.ct.gov/current/pub/chap_164.htm, Chapter 164,
-# 'Educational Opportunities', revised to January 1, 2025), read through the Fetcher on 2026-12-04 after PR #90 added the host's TLS chain supplement;
-# each section's slice runs from the line that begins its 'Sec. n.' heading to the line before the next section's heading. The page says to see
-# the 2026 Supplement for statutes amended in the 2025 sessions: the Supplement's chapter 164 page (https://www.cga.ct.gov/2026/sup/chap_164.htm,
-# read the same day) prints none of these six sections, so the 2025 text stands. eregulations.ct.gov answered 403, so no regulation text was read.
+# 'Educational Opportunities'), read through the Fetcher on 2026-12-04 after PR #90 added the host's TLS chain supplement; the chapter page prints
+# no edition label (the committed snapshots are that page, sha256 fd006ff9f39e7f874fba8d772801950a7fb57b33ffcd57601dd8f0187ab6caaa).
+# Each section's slice runs from the line that begins its 'Sec. n.' heading to the line before the next section's heading, or before a Part heading
+# if one comes first. Read the same day but not kept in the repo (they are not documents; the sha256 of the bytes read is given so the claims can be
+# checked against a fresh fetch): the Legislature's titles page (https://www.cga.ct.gov/current/pub/titles.htm?ver=25, sha256
+# f5ce9d0c8d1a8e3fc4be839304bbad2646fbce4d2807ff3cf42e0a546bfbb5ea) printed "Revised to January 1, 2025"; the chapter page's own note says to see the
+# 2026 Supplement (revised to January 1, 2026) for statutes amended in the 2025 sessions, and the Supplement's chapter 164 page
+# (https://www.cga.ct.gov/2026/sup/chap_164.htm, sha256 149e95830ccf848ff20a2c4da824b74237c5229ddb3fac7be82eaec27041a7d0, 43 sections) prints
+# none of these six sections, so the chapter page's text stands. eregulations.ct.gov answered 403, so no regulation text was read.
 # No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
 sources:
 - id: ct-perkins-plan-cover
@@ -1042,11 +1047,12 @@ left_out:
 - text: 'Statements in the plan that the corpus could not check: the PDF''s cover shows the Governor''s joint signature and a
     signing date only as images; ED''s approval of the plan is not on the page the plan was fetched from (the page labels the
     file ''approved''); and any revision between the previous plan and this one was not looked for beyond the Perkins V page (UNVERIFIED).'
-- text: 'Other sections of General Statutes chapter 164 that print a term in cte_terms (measured on 2026-12-04 from the chapter page read through the
-    Fetcher, outside the History notes and session-law source lines; not seeded, so the owner decides which enter). Likely CTE law: 10-18e (uniform
+- text: 'Other sections of General Statutes chapter 164 that print a term in cte_terms (57 other sections, measured on 2026-12-04 from the committed chapter page snapshot: a section whose text, outside its
+    History note and session-law source line, contains a cte_terms entry, case-insensitive except acronyms, repealed and name-substitution sections included; not seeded, so the owner decides which enter). Likely CTE law: 10-18e (uniform
     standards and curriculum for career technical education), 10-20b to 10-20e (Connecticut career certificate: compliance, issuance, grants), 10-21j
     (Connecticut Apprenticeship and Education Committee), 10-21n, and the Technical Education and Career System sections 10-95, 10-95a, 10-95e, 10-95h to
     10-95l, 10-95n to 10-95u, 10-96c, 10-97 to 10-97b, 10-98a, 10-98b, 10-99, 10-99f to 10-99i (the state technical high schools'' board, superintendent,
-    budget, audits and plans). Probably a passing mention only: 10-15d, 10-15f, 10-15l, 10-16b, 10-17a, 10-19d, 10-19e, 10-21q, 10-55, 10-65a, 10-66p,
+    budget, audits and plans). Probably a passing mention only: 10-15d, 10-15f, 10-15l, 10-16b, 10-16p, 10-17a, 10-19d, 10-19e, 10-21q, 10-55, 10-65a, 10-66p,
     10-67, 10-69 (adult education), 10-74d, 10-76i, 10-76q, 10-76oo, 10-76pp, 10-94e. 10-21, 10-98 and 10-95f are repealed or a name substitution.
+    The 2026 Supplement amends 10-21j, 10-95r and 10-98b (it prints them: seeded later, they need the Supplement''s text, not the chapter page''s).
     Sections 10-20a, 10-21a, 10-21g, 10-64, 10-65 and 10-65b are seeded.'

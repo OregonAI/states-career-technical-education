@@ -1,8 +1,8 @@
 """Seam: src.states.to_text, check_identity and the snapshot hook for a section of the General Statutes of Connecticut on
 www.cga.ct.gov. The fixture is real bytes fetched 2026-12-04 through the corpus Fetcher from
-https://www.cga.ct.gov/current/pub/chap_164.htm (Chapter 164, Educational Opportunities, 1.5 MB, revised to January 1,
-2025): the page head, six table-of-contents lines and the sections 10-20a, 10-21a and 10-65b, with the start of the
-section after each, cut out unchanged."""
+https://www.cga.ct.gov/current/pub/chap_164.htm (Chapter 164, Educational Opportunities, 1.5 MB; the page prints no edition label):
+the page head, six table-of-contents lines and the sections 10-20a, 10-21a, 10-65b, 10-66 and the start of 10-66a, with the
+start of the section after each (and the Part IVa heading between 10-66 and 10-66a), cut out unchanged."""
 from pathlib import Path
 
 import pytest
@@ -52,9 +52,19 @@ def test_a_character_reference_is_read_as_the_character():
     assert "&#x" not in text
 
 
-def test_a_cut_that_stops_before_a_part_heading_does_not_take_the_heading_with_it():
+def test_the_cut_stops_at_the_next_sections_heading():
     text = section(PAGE, "Sec. 10-65b.", "Sec. 10-66.")
-    assert "PART IV" not in text and not text.rstrip().endswith("Sec. 10-66.")
+    assert text.splitlines()[0].startswith("Sec. 10-65b.") and not text.rstrip().endswith("Sec. 10-66.")
+    assert not any(l.startswith("Sec. 10-66.") for l in text.splitlines())
+
+
+def test_a_part_heading_after_the_section_is_not_taken_into_its_cut():
+    """The page prints `PART IVa*` and its name (and a front note) between the end of section 10-66 and the heading of
+    10-66a: those are the next Part's, not text of 10-66."""
+    text = section(PAGE, "Sec. 10-66.", "Sec. 10-66a.")
+    lines = text.splitlines()
+    assert lines[0].startswith("Sec. 10-66. Regulations.") and lines[-1].startswith("History: ")
+    assert "PART IVa" not in text and "REGIONAL EDUCATIONAL SERVICE CENTERS" not in text and "*Cited." not in text
 
 
 def test_a_start_the_page_does_not_print_is_refused():
@@ -113,9 +123,16 @@ def test_a_statute_prints_no_effective_date_and_no_edition_the_chapter_page_does
 def test_the_conversion_notes_say_what_the_page_is_and_what_was_left_out_of_the_cut():
     text = section(PAGE, "Sec. 10-21a.", "Sec. 10-21b.")
     notes = ingest.conversion_notes(SRC, "html", text)
-    assert "General Statutes" in notes and "revised to January 1, 2025" in notes
+    assert "General Statutes" in notes
     assert "Sec. 10-21a." in notes and "Sec. 10-21b." in notes
     assert "navigation" in notes
+
+
+def test_the_conversion_notes_say_only_what_the_chapter_page_prints_about_its_edition():
+    """The chapter page prints no edition of its own; its one dated note is about the 2026 Supplement."""
+    notes = ingest.conversion_notes(SRC, "html", section(PAGE, "Sec. 10-21a.", "Sec. 10-21b."))
+    assert "January 1, 2025" not in notes and "current edition" not in notes
+    assert "2026 Supplement, revised to January 1, 2026" in notes
 
 
 class FakeFetcher:

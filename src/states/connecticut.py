@@ -45,12 +45,15 @@ def plan_pdf_to_text(raw: bytes, slice_: dict) -> str:
 
 # ---- the General Statutes: one section cut from the Legislature's chapter page ---------------------------
 
+_PART_HEADING = re.compile(r"^PART [IVXLC]+[a-z]*\*?$")      # the page's `h3.part-no` line, e.g. `PART IVa*`
+
+
 def statute_page_to_text(raw: bytes, slice_: dict) -> str:
     """A chapter page of www.cga.ct.gov (`chap_164.htm`) holds every section of the chapter, each a `<p>` that opens with
     its `Sec. n. Catchline.` heading, then its paragraphs, its session-law source line and its History note. The page
     prints each heading twice, as a link in its table of contents and as the section; the table of contents lines and
     the navigation tables between sections are not text of the law and are skipped. The cut is the lines from the one
-    line that begins `section_start` to the line before the first later line that begins `section_end_before`."""
+    line that begins `section_start` to the line before the first later line that begins `section_end_before`, or before a Part heading if one comes first."""
     tree = html_reader.parse(raw)
     if html_reader.find(tree, lambda n: "catchln" in n.classes) is None:
         raise ValueError("no section text (a `catchln` heading) in the page: this is not a General Statutes chapter page, "
@@ -64,6 +67,11 @@ def statute_page_to_text(raw: bytes, slice_: dict) -> str:
     stop = next((i for i in range(first[0] + 1, len(lines)) if lines[i].startswith(end)), None)
     if stop is None:
         raise ValueError(f"{end!r} does not begin a line after {start!r}: the cut would be a guess")
+    # A section that is last in its Part is followed by the next Part's heading (`PART IVa*`, its name, a front note)
+    # before the next section's own heading: those lines are not the section's text.
+    part = next((i for i in range(first[0] + 1, stop) if _PART_HEADING.match(lines[i])), None)
+    if part is not None:
+        stop = part
     return "\n".join(lines[first[0]:stop]) + "\n"
 
 
@@ -93,8 +101,7 @@ def notes(src, fmt, text):
     if fmt == "html" and src["doc_type"] == "statute" and src.get("slice"):
         sl = src["slice"]
         return (f"Text of {src['citation']} as the Connecticut General Assembly's chapter page on www.cga.ct.gov prints it "
-                f"(the General Statutes of Connecticut, revised to January 1, 2025, which the Legislature's titles page "
-                f"labels as its current edition), read with the shared HTML reader: one line per paragraph, links read as "
+                f"(the General Statutes of Connecticut; the page prints no edition label of its own), read with the shared HTML reader: one line per paragraph, links read as "
                 f"the words they enclose. The chapter page holds many sections; this document is the lines from the one that "
                 f"begins '{sl['section_start']}' to the line before the first later line that begins '{sl['section_end_before']}', "
                 f"so it carries the section's session-law source line and History note. The page's table of contents lines "

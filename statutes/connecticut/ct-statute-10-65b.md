@@ -17,15 +17,14 @@ source_version: ''
 status: current
 content_mode: verbatim
 conversion_notes: 'Text of Conn. Gen. Stat. Sec. 10-65b as the Connecticut General Assembly''s chapter
-  page on www.cga.ct.gov prints it (the General Statutes of Connecticut, revised to January 1, 2025, which
-  the Legislature''s titles page labels as its current edition), read with the shared HTML reader: one
-  line per paragraph, links read as the words they enclose. The chapter page holds many sections; this
-  document is the lines from the one that begins ''Sec. 10-65b.'' to the line before the first later line
-  that begins ''Sec. 10-66.'', so it carries the section''s session-law source line and History note.
-  The page''s table of contents lines and navigation tables (''Return to Chapter Table of Contents'')
-  are not text of the law and are left out. The page''s own note says readers should refer to the 2026
-  Supplement, revised to January 1, 2026, for statutes amended, repealed or added during the 2025 legislative
-  sessions.'
+  page on www.cga.ct.gov prints it (the General Statutes of Connecticut; the page prints no edition label
+  of its own), read with the shared HTML reader: one line per paragraph, links read as the words they
+  enclose. The chapter page holds many sections; this document is the lines from the one that begins ''Sec.
+  10-65b.'' to the line before the first later line that begins ''Sec. 10-66.'', so it carries the section''s
+  session-law source line and History note. The page''s table of contents lines and navigation tables
+  (''Return to Chapter Table of Contents'') are not text of the law and are left out. The page''s own
+  note says readers should refer to the 2026 Supplement, revised to January 1, 2026, for statutes amended,
+  repealed or added during the 2025 legislative sessions.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -56,4 +55,4 @@ History: P.A. 93-410 effective July 1, 1993; P.A. 97-290 added provision on shar
 
 ## Curator notes
 
-Text of Conn. Gen. Stat. Sec. 10-65b as the Connecticut General Assembly's chapter page on www.cga.ct.gov prints it (the General Statutes of Connecticut, revised to January 1, 2025, which the Legislature's titles page labels as its current edition), read with the shared HTML reader: one line per paragraph, links read as the words they enclose. The chapter page holds many sections; this document is the lines from the one that begins 'Sec. 10-65b.' to the line before the first later line that begins 'Sec. 10-66.', so it carries the section's session-law source line and History note. The page's table of contents lines and navigation tables ('Return to Chapter Table of Contents') are not text of the law and are left out. The page's own note says readers should refer to the 2026 Supplement, revised to January 1, 2026, for statutes amended, repealed or added during the 2025 legislative sessions.
+Text of Conn. Gen. Stat. Sec. 10-65b as the Connecticut General Assembly's chapter page on www.cga.ct.gov prints it (the General Statutes of Connecticut; the page prints no edition label of its own), read with the shared HTML reader: one line per paragraph, links read as the words they enclose. The chapter page holds many sections; this document is the lines from the one that begins 'Sec. 10-65b.' to the line before the first later line that begins 'Sec. 10-66.', so it carries the section's session-law source line and History note. The page's table of contents lines and navigation tables ('Return to Chapter Table of Contents') are not text of the law and are left out. The page's own note says readers should refer to the 2026 Supplement, revised to January 1, 2026, for statutes amended, repealed or added during the 2025 legislative sessions.
