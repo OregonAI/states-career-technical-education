@@ -89,13 +89,22 @@ class TreeBuilder(HTMLParser):
         self.stack[-1].children.append(data)
 
 
+_BROWSER_LABELS = {"iso-8859-1": "cp1252", "iso8859-1": "cp1252", "latin1": "cp1252", "latin-1": "cp1252", "l1": "cp1252",
+                   "us-ascii": "cp1252", "ascii": "cp1252"}   # the WHATWG Encoding Standard reads these as windows-1252
+
+
 def decode(raw: bytes) -> str:
-    """The page's text: in the charset it declares in its first 4096 bytes, else UTF-8, else (bytes that are not
-    UTF-8 and a page that says nothing, as browsers read it) Windows-1252."""
+    """The page's text: UTF-8 when the bytes start with its byte order mark (the mark is dropped and wins over any
+    declaration); else in the charset the page declares in its first 4096 bytes, where iso-8859-1, latin1 and us-ascii
+    are read as windows-1252, as browsers read them; else UTF-8; else (bytes that are not UTF-8 and a page that says
+    nothing, as browsers read it) Windows-1252."""
+    if raw.startswith(b"\xef\xbb\xbf"):
+        return raw[3:].decode("utf-8", errors="replace")
     m = re.search(rb"charset=[\"']?([\w-]+)", raw[:4096])
     if m:
+        label = m.group(1).decode().lower()
         try:
-            return raw.decode(m.group(1).decode(), errors="replace")
+            return raw.decode(_BROWSER_LABELS.get(label, label), errors="replace")
         except LookupError:                            # a name Python does not know
             pass
     try:

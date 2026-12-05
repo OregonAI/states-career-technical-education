@@ -182,3 +182,15 @@ def test_a_page_that_declares_windows_1252_is_read_as_windows_1252():
 
 def test_a_utf8_page_with_no_declaration_is_read_as_utf8():
     assert html_reader.render(html_reader.parse("<p>it’s</p>".encode("utf-8"))) == ["it’s"]
+
+
+def test_a_page_that_declares_iso_8859_1_is_read_as_windows_1252_as_browsers_do():
+    """Browsers read the labels iso-8859-1, latin1 and us-ascii as windows-1252, so 0x92 is a curly quote, not a control."""
+    for label in ("iso-8859-1", "ISO-8859-1", "latin1", "us-ascii"):
+        raw = b'<meta http-equiv="Content-Type" content="text/html; charset=' + label.encode() + b'"><p>it\x92s \xe9</p>'
+        assert html_reader.render(html_reader.parse(raw)) == ["it’s é"], label
+
+
+def test_a_utf8_byte_order_mark_wins_over_a_declared_iso_8859_1():
+    raw = b'\xef\xbb\xbf<meta charset="iso-8859-1"><p>it\xe2\x80\x99s</p>'
+    assert html_reader.render(html_reader.parse(raw)) == ["it’s"]
