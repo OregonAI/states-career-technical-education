@@ -1,0 +1,1103 @@
+# South Carolina seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Two addresses were not copied from fetched bytes: the Perkins Web Portal stub (https://perkins.ed.gov/, typed from the address every other state's
+# seed list uses) and the Code of Laws index watch entry's host (the page prints the relative link /code/statmast.php; the host is the
+# page's own, scstatehouse.gov). Neither was requested.
+# South Carolina files Perkins alone (a Perkins-only plan; the ticket's lead says its WIOA plan is combined without Perkins), so the plan is cut
+# from SCDE's own PDF, not from the DOL WIOA portal. The plan page's address (the host and path SCDE's Perkins V page prints for it) serves the 24-page PDF directly (application/pdf).
+# The Code of Laws urls are the General Assembly's chapter pages (scstatehouse.gov/code/t59cNNN.php, printed as links on the Title 59 index);
+# a chapter is one entry only where every section is CTE (Title 59, Chapters 53, 54 and 59), a section is one entry where only that section is.
+# The Code of Regulations urls are the General Assembly's chapter PDF (the index prints 'Chapter 43.pdf'); the chapter's HTML link answered 404.
+# A rule is one entry; a CTE provision inside a general rule (43-64(H), 43-234, 43-172) is one entry per provision, cut by printed lines and
+# cited with its subdivision (S.C. Code Regs. 43-234(V)(B)(3)). All of them are cut from the one Chapter 43 snapshot.
+# Slices (slice: section_start, section_end_before): for a Code page, the section heading that begins the section and the heading of the
+# next section; for a PDF, whole printed lines of `pdftotext -layout` output (spacing, case and dash style ignored), and
+# '(end of file)' as the end means the last line. The state's to_text hook cuts at the first line that begins or matches the start
+# and stops before the next line that begins or matches the end.
+# Plan blocks: SCDE's plan prints no Plan Guide prompts (the PDF has no prompt styling), so no wording was left out. The six
+# documents together are the whole 24-page PDF (a test compares their words with the whole file's).
+# A host that refused: none. Every request answered 200 except coderegs/c043.php (404). No retries, no other client.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
+sources:
+- id: sc-perkins-plan-2026-front
+  sha256: a8635bef5c0618522a224d9eee7787295d25884a60edb36263dfc91675adef86
+  url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/perkins-v/perkins-v-state-plan/
+  format: pdf
+  citation: South Carolina Perkins V State Plan, Annual Revision 2026 (April 2026; OMB 1830-0029), cover page, contents and foreword
+  title: 'Perkins V State Plan Annual Revision 2026: cover page, contents and foreword'
+  identity_text: SC State Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, the eligible agency, with the South Carolina Technical College System (the
+    plan names both as its developers)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'Perkins V State Plan
+
+      Annual Revision 2026'
+    section_end_before: A. Plan Development and Consultation
+  why_relevant: The plan's cover page (title, OMB number 1830-0029, April 2026, the State Superintendent of Education), its contents
+    and the foreword that states the Office of Career Readiness's vision and mission. The foreword is the state's own text and
+    is not a Plan Guide block; it is held whole so that the six documents together are the whole 24-page file.
+- id: sc-perkins-plan-2026-a
+  sha256: a8635bef5c0618522a224d9eee7787295d25884a60edb36263dfc91675adef86
+  url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/perkins-v/perkins-v-state-plan/
+  format: pdf
+  citation: South Carolina Perkins V State Plan, Annual Revision 2026 (April 2026; OMB 1830-0029), A. Plan Development and Consultation
+  title: A. Plan Development and Consultation
+  identity_text: SC State Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, the eligible agency, with the South Carolina Technical College System (the
+    plan names both as its developers)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: A. Plan Development and Consultation
+    section_end_before: B. Program Administration and Implementation
+  why_relevant: 'Block A of the annual revision: the plan limits the FY 2026 revision to budgetary allocations, names SCDE and
+    the SC Technical College System as developers, and describes the Perkins State Plan Advisory Committee and the 2019 outreach.'
+- id: sc-perkins-plan-2026-b
+  sha256: a8635bef5c0618522a224d9eee7787295d25884a60edb36263dfc91675adef86
+  url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/perkins-v/perkins-v-state-plan/
+  format: pdf
+  citation: South Carolina Perkins V State Plan, Annual Revision 2026 (April 2026; OMB 1830-0029), B. Program Administration and
+    Implementation
+  title: B. Program Administration and Implementation
+  identity_text: SC State Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, the eligible agency, with the South Carolina Technical College System (the
+    plan names both as its developers)
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - special-populations
+  - educators
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: B. Program Administration and Implementation
+    section_end_before: C. FISCAL RESPONSIBILITY
+  why_relevant: 'Block B: the state''s vision, the EEDA career cluster framework and programs of study, the Comprehensive Local
+    Needs Assessment, work-based learning, size, scope and quality standards for secondary and postsecondary programs, special
+    populations and the preparation of teachers and faculty.'
+- id: sc-perkins-plan-2026-c
+  sha256: a8635bef5c0618522a224d9eee7787295d25884a60edb36263dfc91675adef86
+  url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/perkins-v/perkins-v-state-plan/
+  format: pdf
+  citation: South Carolina Perkins V State Plan, Annual Revision 2026 (April 2026; OMB 1830-0029), C. Fiscal Responsibility
+  title: C. FISCAL RESPONSIBILITY
+  identity_text: SC State Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, the eligible agency, with the South Carolina Technical College System (the
+    plan names both as its developers)
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: C. FISCAL RESPONSIBILITY
+    section_end_before: D. ACCOUNTABILITY FOR RESULTS
+  why_relevant: 'Block C: the local application process, the 10/5/85 split of Title I funds, the 68 percent secondary and 32 percent
+    postsecondary local distribution and the allocation formulas.'
+- id: sc-perkins-plan-2026-d
+  sha256: a8635bef5c0618522a224d9eee7787295d25884a60edb36263dfc91675adef86
+  url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/perkins-v/perkins-v-state-plan/
+  format: pdf
+  citation: South Carolina Perkins V State Plan, Annual Revision 2026 (April 2026; OMB 1830-0029), D. Accountability for Results
+  title: D. ACCOUNTABILITY FOR RESULTS
+  identity_text: SC State Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, the eligible agency, with the South Carolina Technical College System (the
+    plan names both as its developers)
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: D. ACCOUNTABILITY FOR RESULTS
+    section_end_before: 'APPENDIX A: BUDGET FORM'
+  why_relevant: 'Block D: the secondary and postsecondary core indicators of performance and the state''s definitions, data collection
+    and reporting (PowerSchool, GAPS, the SCTCS data system), and the plan''s reference list.'
+- id: sc-perkins-plan-2026-appendix-a
+  sha256: a8635bef5c0618522a224d9eee7787295d25884a60edb36263dfc91675adef86
+  url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/perkins-v/perkins-v-state-plan/
+  format: pdf
+  citation: 'South Carolina Perkins V State Plan, Annual Revision 2026 (April 2026; OMB 1830-0029), Appendix A: Budget Form'
+  title: 'APPENDIX A: BUDGET FORM'
+  identity_text: SC State Perkins V Plan
+  doc_type: perkins_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, the eligible agency, with the South Carolina Technical College System (the
+    plan names both as its developers)
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: 'APPENDIX A: BUDGET FORM'
+    section_end_before: (end of file)
+  why_relevant: 'Appendix A: the FY 2026 budget form (total Perkins V allocation of $24,612,626.00, state administration, state
+    leadership, local formula distribution and the state match). It is a text table in the PDF, so it is held here rather than
+    as a stub.'
+- id: sc-perkins-plan-portal
+  url: https://perkins.ed.gov/
+  format: html
+  citation: South Carolina Perkins V State Plan, cover page and assurances, as filed in the Perkins Web Portal
+  title: 'South Carolina Perkins V State Plan: cover page and assurances as filed in the Perkins Web Portal'
+  doc_type: perkins_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education; filed with the U.S. Department of Education, Office of Career, Technical,
+    and Adult Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The cover page and assurances of a Perkins V plan submission are filed in ED''s Perkins Web Portal, which needs
+    a log-in (every state''s seed list stubs it at this address). Not requested in this run: no page fetched here prints the address,
+    and a host''s root is not requested unprinted. SCDE''s PDF prints a cover page (held as sc-perkins-plan-2026-front) and the
+    FY 2026 budget form (sc-perkins-plan-2026-appendix-a) as text; the assurances are not in it. A stub until the portal exports
+    are obtained (spec, Perkins plans 4; #11).'
+  why_relevant: The assurances and certifications are required parts of the plan submission (federal Plan Guide) that SCDE does
+    not publish.
+- id: sc-code-59-53
+  sha256: 64c69f4441119524a3b54f87d9db70134e30ce53cb0c3e7d285c807f58c91cc5
+  url: https://www.scstatehouse.gov/code/t59c053.php
+  format: html
+  citation: S.C. Code Ann. Title 59, Chapter 53
+  title: Technical and Vocational Education and Training (S.C. Code Ann. Title 59, Chapter 53)
+  identity_text: TECHNICAL AND VOCATIONAL EDUCATION AND TRAINING
+  doc_type: statute
+  jurisdiction: south-carolina
+  issuing_body: South Carolina General Assembly, Legislative Services Agency (the Code of Laws website)
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  why_relevant: The chapter that creates the State Board for Technical and Comprehensive Education and gives it jurisdiction over
+    the state-supported technical institutions and their programs (Article 1), the technical college area commissions, and, in
+    Article 21, the secondary career and technology education program (the State Board of Education as the State Board of Career
+    and Technology Education, state funds, joint career and technology schools). Taken whole because the chapter is titled and
+    built as the state's technical and vocational education law; the sections that come with it and are not CTE (Article 23, the
+    Motorcycle Safety Instruction Program, and the bond and enterprise campus provisions) are recorded in left_out.
+- id: sc-code-59-54
+  sha256: df7ca2535e8e61d101df38029ad049946728499113ed77e66221aa53096a28c0
+  url: https://www.scstatehouse.gov/code/t59c054.php
+  format: html
+  citation: S.C. Code Ann. Title 59, Chapter 54
+  title: South Carolina Employment Revitalization Act (S.C. Code Ann. Title 59, Chapter 54)
+  identity_text: SOUTH CAROLINA EMPLOYMENT REVITALIZATION ACT
+  doc_type: statute
+  jurisdiction: south-carolina
+  issuing_body: South Carolina General Assembly, Legislative Services Agency (the Code of Laws website)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  why_relevant: 'Creates the area occupational training advisory committees and the State Occupational Training Advisory Committee
+    to coordinate career, technical, occupational and adult education, and requires memoranda of agreement between each technical
+    college commission and the local school boards of its service area. Taken whole: every section is about that coordination.'
+- id: sc-code-59-59
+  sha256: 0aac92b6f3f8aee7bc2a55e9dccb92048479b8c55887064abba8006b23dcdb92
+  url: https://www.scstatehouse.gov/code/t59c059.php
+  format: html
+  citation: S.C. Code Ann. Title 59, Chapter 59
+  title: South Carolina Education and Economic Development Act (S.C. Code Ann. Title 59, Chapter 59)
+  identity_text: South Carolina Education and Economic Development Act
+  doc_type: statute
+  jurisdiction: south-carolina
+  issuing_body: South Carolina General Assembly, Legislative Services Agency (the Code of Laws website)
+  tags:
+  - programs-of-study
+  - career-advising
+  - educators
+  - governance
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The Education and Economic Development Act: the career cluster system and clusters of study in high school, individual
+    graduation plans, the guidance and counseling model, career specialists and their training. The state plan names it (S.C. Code
+    Ann. 59-59-130) as the base of the state''s career cluster framework. Taken whole, with the sections that are not CTE recorded
+    in left_out (spec, Corpus rules 4): at-risk students (59-59-55, 59-59-150), parent counseling conferences (59-59-160), articulation
+    agreements (59-59-210) and private and home schools (59-59-240). Inclusion rests on the career cluster system and the state
+    plan''s naming of the chapter, not on a cte_terms hit: the chapter prints ''career and technology education'' twice and ''workforce
+    education'' once.'
+- id: sc-code-59-5-61
+  sha256: 51444314e6ff93ba023d75e474e5bfd81ef2366a71623f58ee175841976e419a
+  url: https://www.scstatehouse.gov/code/t59c005.php
+  format: html
+  citation: S.C. Code Ann. § 59-5-61
+  title: Secondary occupational career and technology education courses for school district
+  identity_text: Secondary occupational career and technology education courses for school district
+  doc_type: statute
+  jurisdiction: south-carolina
+  issuing_body: South Carolina General Assembly, Legislative Services Agency (the Code of Laws website)
+  tags:
+  - program-approval
+  - governance
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: SECTION 59-5-61.
+    section_end_before: SECTION 59-5-63.
+  why_relevant: The State Board of Education, through school districts and area career and technology centers, establishes secondary
+    occupational CTE courses under its guidelines and standards and approves them. A one-section slice of Chapter 5 (State Board
+    of Education), which is otherwise general education law.
+- id: sc-code-59-5-65
+  sha256: 51444314e6ff93ba023d75e474e5bfd81ef2366a71623f58ee175841976e419a
+  url: https://www.scstatehouse.gov/code/t59c005.php
+  format: html
+  citation: S.C. Code Ann. § 59-5-65
+  title: Powers and responsibilities of State Board of Education
+  identity_text: Powers and responsibilities of State Board of Education
+  doc_type: statute
+  jurisdiction: south-carolina
+  issuing_body: South Carolina General Assembly, Legislative Services Agency (the Code of Laws website)
+  tags:
+  - governance
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: SECTION 59-5-65.
+    section_end_before: SECTION 59-5-67.
+  why_relevant: The State Board's powers include regulations that require each secondary school district to establish defined career
+    and technology programs (item 6) and a duty to consult Clemson's Department of Agricultural Education on any Perkins state
+    plan (item 16). The section is held whole because its items are one list; a one-section slice of Chapter 5.
+- id: sc-code-59-20-40
+  sha256: 0945b4c3d02dbdc860374d828cef28c5d947f64a76bc8768eae799b2e15e49cf
+  url: https://www.scstatehouse.gov/code/t59c020.php
+  format: html
+  citation: S.C. Code Ann. § 59-20-40
+  title: Determination of annual allocations
+  identity_text: Determination of annual allocations
+  doc_type: statute
+  jurisdiction: south-carolina
+  issuing_body: South Carolina General Assembly, Legislative Services Agency (the Code of Laws website)
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: SECTION 59-20-40.
+    section_end_before: SECTION 59-20-41.
+  why_relevant: 'The Education Finance Act''s weighting table, which carries the cost weights for pre-career and technology (1.20)
+    and career and technology (1.29) pupils. A one-section slice of Chapter 20, which is otherwise general K-12 finance. The listed
+    term that admits it is ''vocational'', which the section prints only in an Effect of Amendment note (2005: ''Career and Technology''
+    substituted for ''Vocational''); the table rows themselves say ''Career and technology'', which is not a listed term.'
+- id: sc-reg-43-63
+  sha256: cf3bbb6cbc90653485afeccb6d5294728185bd5fff3a69bb4c4b29e187817dfc
+  url: https://www.scstatehouse.gov/coderegs/Chapter 43.pdf
+  format: pdf
+  citation: S.C. Code Regs. 43-63
+  title: Requirements for Career and Technology Education Work-Based Certification (S.C. Code Regs. 43-63)
+  identity_text: Requirements for Career and Technology Education Work–Based Certification
+  doc_type: rule
+  jurisdiction: south-carolina
+  issuing_body: South Carolina State Board of Education (regulations posted by the General Assembly's Legislative Services Agency)
+  tags:
+  - educators
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 43–63. Requirements for Career and Technology Education Work–Based Certification.
+    section_end_before: 43–64. Requirements for Certification at the Advanced Level.
+  why_relevant: 'The State Board''s regulation on certifying career and technology education teachers from industry work experience:
+    the program areas covered, application and documentation, the levels of certification, student teaching, additional areas and
+    the induction requirements. The chapter is one 174-page PDF; the rule is cut at its printed heading and the heading of 43-64.'
+- id: sc-reg-43-236
+  sha256: cf3bbb6cbc90653485afeccb6d5294728185bd5fff3a69bb4c4b29e187817dfc
+  url: https://www.scstatehouse.gov/coderegs/Chapter 43.pdf
+  format: pdf
+  citation: S.C. Code Regs. 43-236
+  title: Career or Technology Centers/Comprehensive High Schools (S.C. Code Regs. 43-236)
+  identity_text: Career or Technology Centers/Comprehensive High Schools
+  doc_type: rule
+  jurisdiction: south-carolina
+  issuing_body: South Carolina State Board of Education (regulations posted by the General Assembly's Legislative Services Agency)
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 43–236. Career or Technology Centers/Comprehensive High Schools.
+    section_end_before: 43–237.1. Adult Education Program.
+  why_relevant: 'The State Board''s regulation on what career or technology centers and comprehensive high schools must offer:
+    career majors in the state''s clusters, a full complement of courses in at least two clusters, and completer status for an
+    approved sequence of at least three Carnegie Units.'
+- id: sc-reg-43-64-h
+  sha256: "cf3bbb6cbc90653485afeccb6d5294728185bd5fff3a69bb4c4b29e187817dfc"
+  url: https://www.scstatehouse.gov/coderegs/Chapter 43.pdf
+  format: pdf
+  citation: S.C. Code Regs. 43-64(H)
+  title: Career and Technology (CTE) Center Director certification (S.C. Code Regs. 43-64(H))
+  identity_text: Career and Technology (CTE) Center Director
+  doc_type: rule
+  jurisdiction: south-carolina
+  issuing_body: South Carolina State Board of Education (regulations posted by the General Assembly's Legislative Services Agency)
+  tags:
+  - educators
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: H.      Career and Technology (CTE) Center Director
+    section_end_before: II.    INSTRUCTIONAL SERVICE FIELDS
+  why_relevant: 'The one subsection of 43-64 (certification at the advanced level, otherwise general administrator certification)
+    that adds certification as a CTE Center Director: the principal and teaching fields or experience a director needs. Cut from
+    the printed subsection heading to the line before the next heading (II. Instructional Service Fields).'
+- id: sc-reg-43-234-ii-h-3
+  sha256: "cf3bbb6cbc90653485afeccb6d5294728185bd5fff3a69bb4c4b29e187817dfc"
+  url: https://www.scstatehouse.gov/coderegs/Chapter 43.pdf
+  format: pdf
+  citation: S.C. Code Regs. 43-234(II)(H)(3)
+  title: Locally designed CATE courses (S.C. Code Regs. 43-234(II)(H)(3))
+  identity_text: Locally designed Career and Technical Education (CATE) courses
+  doc_type: rule
+  jurisdiction: south-carolina
+  issuing_body: South Carolina State Board of Education (regulations posted by the General Assembly's Legislative Services Agency)
+  tags:
+  - program-approval
+  - funding
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: '3. Locally designed Career and Technical Education (CATE) courses funded with state or federal
+
+      CATE monies must be approved by the SCDE’s CATE office.'
+    section_end_before: I. A school may award credit for the American Sign Language course as the required unit in a
+  why_relevant: 'The one item of 43-234 (Defined Program, Grades 9-12 and Graduation Requirements, otherwise general graduation
+    law) on course approval: a locally designed CATE course funded with state or federal CATE money must be approved by SCDE''s
+    CATE office. Two printed lines.'
+- id: sc-reg-43-234-v-a
+  sha256: "cf3bbb6cbc90653485afeccb6d5294728185bd5fff3a69bb4c4b29e187817dfc"
+  url: https://www.scstatehouse.gov/coderegs/Chapter 43.pdf
+  format: pdf
+  citation: S.C. Code Regs. 43-234(V)(A)
+  title: Career clusters (S.C. Code Regs. 43-234(V)(A))
+  identity_text: Career Clusters
+  doc_type: rule
+  jurisdiction: south-carolina
+  issuing_body: South Carolina State Board of Education (regulations posted by the General Assembly's Legislative Services Agency)
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: A.   Career Clusters
+    section_end_before: 'B.     Schools must also offer instruction in each of the following areas:'
+  why_relevant: The paragraph of 43-234 that requires school districts to use the state's career clusters for reporting and lists
+    them (it prints sixteen; SCDE's Programs page announces the move to fourteen). Cut from the paragraph heading to the line before
+    V(B).
+- id: sc-reg-43-234-v-b-3
+  sha256: "cf3bbb6cbc90653485afeccb6d5294728185bd5fff3a69bb4c4b29e187817dfc"
+  url: https://www.scstatehouse.gov/coderegs/Chapter 43.pdf
+  format: pdf
+  citation: S.C. Code Regs. 43-234(V)(B)(3)
+  title: Career and technology education instruction requirement (S.C. Code Regs. 43-234(V)(B)(3))
+  identity_text: 'Career and technology education: Schools must offer CATE courses'
+  doc_type: rule
+  jurisdiction: south-carolina
+  issuing_body: South Carolina State Board of Education (regulations posted by the General Assembly's Legislative Services Agency)
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: '3. Career and technology education: Schools must offer CATE courses. Students who plan to'
+    section_end_before: '4. Driver education: Schools must provide a complete program of driver education, including'
+  why_relevant: The one item of 43-234 that requires every school to offer CATE courses and defines a CATE program as at least
+    three units in an approved sequence leading to a career goal. Three printed lines.
+- id: sc-reg-43-234-vii-b
+  sha256: "cf3bbb6cbc90653485afeccb6d5294728185bd5fff3a69bb4c4b29e187817dfc"
+  url: https://www.scstatehouse.gov/coderegs/Chapter 43.pdf
+  format: pdf
+  citation: S.C. Code Regs. 43-234(VII)(B)
+  title: Career and technology education completers (S.C. Code Regs. 43-234(VII)(B))
+  identity_text: Career and Technology Education Completers
+  doc_type: rule
+  jurisdiction: south-carolina
+  issuing_body: South Carolina State Board of Education (regulations posted by the General Assembly's Legislative Services Agency)
+  tags:
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: B.        Career and Technology Education Completers
+    section_end_before: C.        Student Records
+  why_relevant: The paragraph of 43-234 that defines a career and technology education completer (a CIP-coded student with at least
+    three CATE units leading to a career goal) and requires each district to survey completers' placement ten months after graduation.
+- id: sc-reg-43-172-i-b-4
+  sha256: "cf3bbb6cbc90653485afeccb6d5294728185bd5fff3a69bb4c4b29e187817dfc"
+  url: https://www.scstatehouse.gov/coderegs/Chapter 43.pdf
+  format: pdf
+  citation: S.C. Code Regs. 43-172(I)(B)(4)
+  title: Specific qualifications criteria for career and technical education (S.C. Code Regs. 43-172(I)(B)(4))
+  identity_text: Specific qualifications criteria for career and technical education
+  doc_type: rule
+  jurisdiction: south-carolina
+  issuing_body: South Carolina State Board of Education (regulations posted by the General Assembly's Legislative Services Agency)
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 4.   Specific qualifications criteria for career and technical education
+    section_end_before: II.    Audits
+  why_relevant: 'The item of 43-172 (Accounting and Reporting, otherwise general pupil accounting and finance) that sets when a
+    pupil counts as a career and technical education pupil: membership of at least 250 minutes of instructional time a week in
+    an approved program. Cut from the item heading to the line before II. Audits; the rest of the rule is general and is not held.'
+- id: sc-scde-perkins-v-guidelines
+  sha256: 8913ba403f1245e20fb7b505788547569db4f9b19a8557dbe6f28ef47eb9e242
+  url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/perkins-v-guidelines/
+  format: pdf
+  citation: SCDE Office of Career Readiness, CTE Federal Perkins V Guidelines (updated June 2026)
+  title: CTE Federal Perkins V Guidelines
+  identity_text: CTE Federal Perkins V Guidelines
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career Readiness
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  why_relevant: SCDE's statewide guidelines for school districts and multi-district career centers on the Perkins V local application,
+    allowed and disallowed uses of funds, budget function numbers, subprogram and object codes, and monitoring. Linked from the
+    Perkins V page.
+- id: sc-scde-supplementing-versus-supplanting
+  sha256: 5db189dd0f09c8ddc63d780dcceac072bb65dd403a1b3bcd12024336ed0cf21c
+  url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/cte-local-application/supplanting-versus-supplementing-funds-document/
+  format: pdf
+  citation: SCDE, Supplementing Versus Supplanting (Perkins Act funds)
+  title: Supplementing Versus Supplanting
+  identity_text: SUPPLEMENTING VERSUS SUPPLANTING
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career Readiness
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  why_relevant: A one-page notice to awarded applicants of the supplement-not-supplant rule for Perkins funds and the presumption
+    of supplanting. Listed on SCDE's CTE Local Application page.
+- id: sc-scde-cate-equipment-guidelines
+  sha256: 5cd3732f59a7495d3c1d9daf9a5226c02a24557c8b81cd37ed5f9386a7c1ee69
+  url: https://ed.sc.gov/sites/scdoe/assets/File/programs-services/162/documents/CATEEquipmentGuidelinesRevised10312.docx
+  format: docx
+  citation: SCDE Office of Career and Technology Education, Management Guidelines for CATE Equipment
+  title: Management Guidelines for CATE Equipment
+  identity_text: MANAGEMENT GUIDELINES for CATE EQUIPMENT
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career and Technology Education
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  why_relevant: OCTE's policy and procedures for the management and disposition of career and technology education equipment bought
+    with federal or state funds; they bind the LEA (school district or multi-district career center). Linked from SCDE's CTE Administrative
+    Provisions page.
+- id: sc-scde-wbl-implementation-guide-2026-27
+  sha256: f47761b65e3090859a7848a4de09cf63610aed98a658c352ef7b1bcd72d82580
+  url: https://ed.sc.gov/instruction/career-and-technical-education/career-guidance/work-based-learning/2026-27-scde-wbl-implementation-guide/
+  format: pdf
+  citation: SCDE Office of Career Readiness, South Carolina Work-Based Learning Implementation Guide, 2026-27 academic year
+  title: South Carolina Work-Based Learning Implementation Guide 2026-27
+  identity_text: South Carolina Work-Based Learning Implementation Guide
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career Readiness
+  tags:
+  - work-based-learning
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The state-approved work-based learning definitions, the CTE internship credit-bearing course guidelines and codes,
+    the Career Ready accountability qualifiers and the documentation and PowerSchool reporting they require. Linked from the Work-Based
+    Learning page.
+- id: sc-scde-cte-student-reporting-procedures-2026-27
+  sha256: f9a456876631d8dbc33666b2ba85d49750a9f03b186890e38fe238a8c5991e55
+  url: https://ed.sc.gov/instruction/career-and-technical-education/performance-accountability/cte-data-collection-and-reporting/2026-27-student-reporting-procedures-guide/
+  format: pdf
+  citation: SCDE Office of Career Readiness, Student Reporting Procedures Guide for PowerSchool Data Entry (updated November 2026)
+  title: Student Reporting Procedures Guide for PowerSchool Data Entry
+  identity_text: Student Reporting Procedures Guide for PowerSchool Data Entry
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career Readiness
+  tags:
+  - accountability
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The primary source for CTE PowerSchool reporting requirements: deadlines, field definitions, CTE programs, concentrators
+    and completers, certifications and tiers. The 2026-27 edition is held; the page''s earlier editions are replaced.'
+- id: sc-scde-cte-course-and-program-guide-2026-27
+  sha256: cedba5e5a748e79a4f3d95f13cfa70fc5ecd8ab6529104cf48d3d2b8fb0b3649
+  url: https://ed.sc.gov/instruction/career-and-technical-education/performance-accountability/cte-data-collection-and-reporting/2026-27-career-and-technical-education-course-and-program-guide/
+  format: pdf
+  citation: SCDE Office of Career Readiness, Career and Technical Education Course and Program Guide (updated October 2026)
+  title: Career and Technical Education Course and Program Guide
+  identity_text: Career and Technical Education Course and Program Guide
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career Readiness
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The list of CTE clusters, programs and courses with their course codes, CIP codes and concentrator courses, the
+    rules for new and renewed innovative courses and programs, and the approved three-unit programs.
+- id: sc-scde-modernized-cte-programs-guide
+  sha256: 0e0ca401922a1f278341a50b133950822e80040cf12705c3902872c59831453b
+  url: https://ed.sc.gov/instruction/career-and-technical-education/performance-accountability/cte-data-collection-and-reporting/modernized-cte-programs-guide/
+  format: pdf
+  citation: SCDE Office of Career Readiness, South Carolina Modernized Career and Technical Education Programs (September 2026,
+    Revision 1.4, November 2026)
+  title: South Carolina Modernized Career and Technical Education Programs
+  identity_text: South Carolina Modernized Career and Technical Education Programs
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career Readiness
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The official reference for the state's recognized modernized CTE programs, by career cluster. Students entering
+    high school in 2027-28 and later must follow them to be completers.
+- id: sc-scde-tiered-certification-framework-guide
+  sha256: 829023d4a7c481b36c15b4ba44500ee45f1775c389f6d2b8a774cb3442a2fcfc
+  url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/tiered-certification-framework-guide-2-5-2026/
+  format: pdf
+  citation: SCDE Office of Career Readiness, Tiered Certification Framework Guide (updated February 2026)
+  title: Tiered Certification Framework Guide
+  identity_text: Tiered Certification Framework Guide
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career Readiness
+  tags:
+  - credentials
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The tier descriptors for industry certifications, the career readiness requirements and the four-step review and
+    approval process (SCDE, the Department of Employment and Workforce, a Technical Advisory Committee and the Education Oversight
+    Committee) for adding or removing a certification on the approved list.
+- id: sc-scde-perkins-v-nontraditional-programs
+  url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/perkins-v-nontraditional-crosswalk-list/
+  format: pdf
+  citation: SCDE, Nontraditional CTE Programs (Perkins V; the Perkins V Nontraditional Crosswalk List)
+  title: Nontraditional CTE Programs
+  identity_text: Nontraditional CTE Programs
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education
+  tags:
+  - special-populations
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The list of CIP-coded programs that are nontraditional for females and for males. Linked from SCDE's Programs,
+    Courses, and Credentials page; the state plan says nontraditional participation crosswalks were refined under Perkins V (block
+    B) and reports a nontraditional program enrollment indicator (block D). The page links no newer list.
+  stub: true
+  stub_reason: 'The list is a two-column table (programs nontraditional for females on the left, for males on the right). The shared
+    PDF reader (pdftotext -layout) interleaves the columns: male-column rows come out between female-column rows and a title that
+    wraps is split from its CIP code (for example ''Computer and Information Systems'' / ''111003'' / ''Security/Information Assurance''),
+    so the text is not the table. A known shared-reader gap (two-column PDFs), held as a stub, not patched. The file was fetched
+    on 2026-12-04 and is not held; the 2019 date is not printed in it (its file properties give CreationDate 2019-10-08 and ModDate
+    2023-04-05).'
+- id: sc-scde-cte-local-plan-assurances
+  url: https://ed.sc.gov/sites/scdoe/assets/File/programs-services/162/documents/Assurances91412.pdf
+  format: pdf
+  citation: SCDE CTE Local Plan Assurances (PDF, created 2012-09-24)
+  title: Career and Technology Education Local Plan Assurances
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: An agreement an applicant signs ('IT IS AGREED AND UNDERSTOOD THAT:'), so it is out by type (agreements are stubs,
+    spec Scope). It also cites Perkins IV (2006) and OMB Circular A-133, so it is not clear that it is the current form. Fetched
+    through the Fetcher on 2026-12-04 (200, application/pdf, 3 pages) from the link on SCDE's CTE Administrative Provisions page;
+    not written as a document.
+  why_relevant: The local plan assurances the CTE Administrative Provisions page asks recipients of local plan funds to provide.
+- id: sc-scde-program-of-study-form
+  url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/program-of-study-form/
+  format: docx
+  citation: SCDE Program of Study Form (linked from the Perkins V and CTE Local Application pages)
+  title: Program of Study Form
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A blank form (the CTE Local Application page lists it as a Word file dated 4/30/21), so it is out by type (forms
+    and blank templates are stubs, spec Scope). The address is the link printed on SCDE's Perkins V page, fetched 2026-12-04; the
+    form itself was not requested.
+  why_relevant: The form that records a state-approved program of study; the Perkins V Guidelines require each recipient to have
+    at least one.
+- id: sc-scde-fy26-consortium
+  url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/cte-local-application/fy-23-consortium-agreement/
+  format: pdf
+  citation: SCDE CTE Local Application, FY26 Consortium (PDF 7/05/2022 as listed; the link's address names an FY23 consortium agreement)
+  title: FY26 Consortium
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A consortium agreement between recipients, so it is out by type (agreements are stubs, spec Scope). The address
+    is the link printed on SCDE's CTE Local Application page, fetched 2026-12-04; the file itself was not requested.
+  why_relevant: The consortium agreement a group of recipients uses to pool Perkins funds.
+- id: sc-scde-wbl-training-agreement
+  url: https://ed.sc.gov/instruction/career-and-technical-education/career-guidance/work-based-learning/work-based-learning-training-agreement-and-evaluation-plan-sheet/
+  format: pdf
+  citation: SCDE Work Based Learning Training Agreement and Evaluation Plan sheet
+  title: Work Based Learning - Training Agreement and Evaluation Plan sheet
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education
+  tags:
+  - work-based-learning
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: A form that the student, employer and school sign, so it is out by type (agreements and forms are stubs, spec Scope).
+    The address is the link printed on SCDE's Work-Based Learning page, fetched 2026-12-04; the file itself was not requested.
+  why_relevant: The training agreement and evaluation plan that the WBL Implementation Guide requires as documentation of evidence.
+- id: sc-scde-approved-tiered-certification-list
+  url: https://docs.google.com/spreadsheets/d/1j4Wn_tF7qB6ZBXKHsVsJmj9puhUHzY7M/edit?usp=sharing&ouid=100510109500105069025&rtpof=true&sd=true
+  format: xlsx
+  citation: SCDE South Carolina Approved Tiered Certification List (approved by the Education Oversight Committee)
+  title: South Carolina Approved Tiered Certification List
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, with the Education Oversight Committee
+  tags:
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: SCDE's CTE Data Collection and Reporting page links the list only as a Google Sheets edit address (docs.google.com),
+    not an official state host; the shared readers have no spreadsheet reader and the Fetcher sends GET only. The address was not
+    requested. The 2026-27 Student Reporting Procedures Guide and the Tiered Certification Framework Guide, held as documents,
+    describe the list.
+  why_relevant: The list of industry certifications with their tiers that counts toward a student's career readiness and CTE accountability.
+- id: watch-sc-scde-perkins-v-page
+  url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/perkins-v/
+  format: html
+  citation: SCDE, Perkins V page
+  title: Perkins V
+  doc_type: perkins_plan
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The plan page of record: its first resource is the ''Perkins V State Plan (PDF 04/26)'' and it lists the CTE Administration
+    team''s Perkins V Guidelines, CLNA, local application, monitoring and program of study form. A new plan or revision shows up
+    here first.'
+- id: watch-sc-scde-cte-administration
+  url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/
+  format: html
+  citation: SCDE, CTE Administration page
+  title: CTE Administration
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'SCDE''s CTE Administration page: the Perkins program, local plan and funding, data collection and reporting and
+    LEA monitoring (every link reconciled in seeded, stubbed or left_out).'
+- id: watch-sc-scde-cte-local-application
+  url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/cte-local-application/
+  format: html
+  citation: SCDE, CTE Local Application page
+  title: CTE Local Application
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education
+  tags:
+  - funding
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The local plan and funding page: the Perkins guidelines, consortium, users guide, supplanting notice, budget spreadsheet,
+    program of study form and GAPS guide.'
+- id: watch-sc-scde-cte-administrative-provisions
+  url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/cte-administrative-provisions/
+  format: html
+  citation: SCDE, CTE Administrative Provisions page
+  title: CTE Administrative Provisions
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The page that requires local plan assurances and lists the CATE equipment guidelines, local plan assurances and
+    the student reporting procedures.
+- id: watch-sc-scde-cte-data-collection
+  url: https://ed.sc.gov/instruction/career-and-technical-education/performance-accountability/cte-data-collection-and-reporting/
+  format: html
+  citation: SCDE, CTE Data Collection and Reporting page
+  title: CTE Data Collection and Reporting
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education
+  tags:
+  - accountability
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The index of the Student Reporting Procedures Guide editions, the CTE Course and Program Guide, the Modernized
+    CTE Programs Guide and FAQ and the Tiered Certification Framework materials and list.
+- id: watch-sc-scde-cate-programs
+  url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/
+  format: html
+  citation: SCDE, CTE Programs page
+  title: Programs
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education
+  tags:
+  - programs-of-study
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The page that announces the move from 16 to 14 career clusters and lists the program-approval materials (the CTE
+    Program Review Handbook, the New and Renewal CTE Innovative Course and Program Application Guidelines, High Quality Measures,
+    the New Cluster Framework), the Student Reporting Procedures Guide, the Course and Program Guide and the Modernized Programs
+    Guide. The row-by-row list of what is not yet held is in left_out.
+- id: watch-sc-scde-programs-and-courses
+  url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/
+  format: html
+  citation: SCDE, Programs, Courses, and Credentials page
+  title: Programs, Courses, and Credentials
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education
+  tags:
+  - programs-of-study
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The index of the nontraditional crosswalk list, CTE course delivery methods, priority standards, career clusters,
+    course standards and student organizations.
+- id: watch-sc-scde-work-based-learning
+  url: https://ed.sc.gov/instruction/career-and-technical-education/career-guidance/work-based-learning/
+  format: html
+  citation: SCDE, Work-Based Learning page
+  title: Work-Based Learning
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education
+  tags:
+  - work-based-learning
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The page that links the yearly Work-Based Learning Implementation Guide and the training agreement.
+- id: watch-sc-scde-technical-skill-assessments
+  url: https://ed.sc.gov/instruction/career-and-technical-education/performance-accountability/career-and-technical-education-technical-skill-assessments/
+  format: html
+  citation: SCDE, CTE Technical Skill Assessments page
+  title: Career and Technical Education Technical Skill Assessments
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education
+  tags:
+  - credentials
+  - accountability
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The page that names the state-approved technical skill assessment for each program of study; see left_out for why
+    it is watched and not held.
+- id: watch-sc-sbe-regulations-table-of-contents
+  url: https://ed.sc.gov/state-board/state-board-of-education/about-state-board/regulations-table-of-contents/
+  format: html
+  citation: State Board of Education, Regulations Table of Contents (SCDE)
+  title: Regulations Table of Contents
+  doc_type: rule
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The State Board of Education's own index of its regulations in Chapter 43 of the Code of Regulations, with each
+    rule's effective date; every row is reconciled in sources or left_out.
+- id: watch-sc-code-of-regulations
+  url: https://www.scstatehouse.gov/coderegs/statmast.php
+  format: html
+  citation: General Assembly, South Carolina Code of Regulations index
+  title: Code of Regulations
+  doc_type: rule
+  jurisdiction: south-carolina
+  issuing_body: South Carolina General Assembly, Legislative Services Agency
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The Legislative Services Agency's index of every chapter of the Code of Regulations, by agency; the source of the
+    Chapter 43 PDF.
+- id: watch-sc-code-of-laws
+  url: https://www.scstatehouse.gov/code/statmast.php
+  format: html
+  citation: General Assembly, South Carolina Code of Laws index
+  title: Code of Laws
+  doc_type: statute
+  jurisdiction: south-carolina
+  issuing_body: South Carolina General Assembly, Legislative Services Agency
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The index of every title of the Code of Laws. Every General Assembly page fetched in this run links it as 'Code
+    of Laws'. Only Title 59 was opened; a title outside 59 that holds CTE law would be found from here.
+- id: watch-sc-code-title-59
+  url: https://www.scstatehouse.gov/code/title59.php
+  format: html
+  citation: General Assembly, Code of Laws Title 59 index
+  title: Code of Laws Title 59 EDUCATION
+  doc_type: statute
+  jurisdiction: south-carolina
+  issuing_body: South Carolina General Assembly, Legislative Services Agency
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The index of the chapters of Title 59 (Education), the title that holds the state's CTE statutes.
+- id: watch-sc-sbe-model-policies
+  url: https://ed.sc.gov/policy/state-board-policy/
+  format: html
+  citation: State Board of Education, State Board Policy (model policies) page
+  title: State Board Policy
+  doc_type: policy
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The State Board's page of binding model policies. On 2026-12-04 it lists three (Cell Phone, School Board Livestream,
+    Unencumbered Time), none on CTE; a new CTE model policy would show up here.
+left_out:
+- text: 'Perkins V plan, other files: SCDE''s Perkins V page (fetched 2026-12-04) lists one plan file, ''Perkins V State Plan (PDF
+    04/26)'', and nothing else for the plan. The plan itself says it is an annual revision limited to the FY 2026 budget and ''the
+    sole modification to the approved four-year Perkins V State Plan''; it names the 2019 Transition Plan (July 1, 2019 to June
+    30, 2020, approved by ED in July 2019) as its base. That base plan is not posted on SCDE''s page and no fetched page links
+    it, so it is not held; spec, Perkins plans 3, says each year''s plan replaces the last under the same ids. South Carolina''s
+    2024 WIOA combined plan is not a source: the ticket''s lead says it is combined without Perkins and no 2026 node exists; the
+    DOL portal was not requested.'
+- text: 'Perkins V page resources that are not South Carolina instruments: Perkins Collaborative Resource Network (cte.ed.gov),
+    Perkins V Text (congress.gov), the Advance CTE summary and implementation resources (acteonline.org, careertech.org). Federal
+    or third-party, so out (spec, Scope: Perkins V itself is in federal-reference; Corpus rules 2: official state host only).'
+- text: 'S.C. Code Ann. Title 59, Chapter 53, sections that come with the chapter and are not CTE law, held inside sc-code-59-53
+    (the chapter is taken whole, spec Corpus rules 4, as the state''s technical and vocational education law, and the out-of-scope
+    sections that come with it are recorded here): Article 23 (59-53-2010 to 59-53-2050, the Motorcycle Safety Instruction Program,
+    about 320 words), Article 2 (59-53-150 to 59-53-168, bond issues of the technical colleges, about 2,900 words), and the Enterprise
+    Campus Authority provisions (59-53-440 to 59-53-500, 59-53-1725, 59-53-1780 to 59-53-1787, Article 27 at 59-53-2400 to 59-53-2470,
+    Article 27 about 2,350 words). Articles 3 to 20 create the area commissions of individual technical colleges, about 16,000
+    of the document''s 31,084 words; the spec''s out-of-scope line covers instruments of individual colleges, and these are state
+    statutes that create them, so they stay. They stay in the document so that the chapter is whole and in source order. OWNER
+    DECISION: if the chapter is read as only Article 1 (the State Board for Technical and Comprehensive Education, about 3,550
+    words) and Article 21 (Career and Technology Training, about 4,070 words), the document should be replaced by two section slices;
+    the word counts are from the page text of 2026-12-04.'
+- text: 'S.C. Code Ann. Title 59, Chapter 59 (the Education and Economic Development Act), sections that come with the chapter
+    and are not CTE law, held inside sc-code-59-59 (the chapter is taken whole, spec Corpus rules 4, as the career cluster and
+    career guidance act): 59-59-55 (model for addressing at-risk students), 59-59-150 (regulations for identifying at-risk students),
+    59-59-160 (parental participation and annual parent counseling conferences), 59-59-210 (review of articulation agreements between
+    school districts and institutions of higher learning, the subject of the planned articulation corpus) and 59-59-240 (private
+    and home schools). The chapter prints only three cte_terms hits (''career and technology education'' twice, ''workforce education''
+    once); the term ''career cluster'' is not in cte_terms, and adding it would admit the cluster provisions of every other state''s
+    general education law. OWNER DECISION: add the term, or replace the chapter with section slices.'
+- text: 'S.C. Code Ann. Title 59, chapters other than 5, 20, 53, 54 and 59: the Title 59 index (fetched 2026-12-04) lists 107 chapters.
+    Chapters 18, 21, 25, 26, 29, 39 and 103 were fetched and searched for the CTE terms (career and technology, career and technical,
+    vocational, technical education, career education, work-based, career specialist, career cluster, career center, apprentice);
+    their CTE mentions are incidental to general education law and are not cut. The other 95 chapters were not opened (55 to 58
+    are covered in the next item): their titles on the index name no CTE subject (spec, Scope: general K-12 finance, graduation
+    requirements and teacher licensure are out except CTE-specific provisions).'
+- text: 'S.C. Code Ann. § 59-25-60 (non-teaching occupational experience credit; its only CTE reference is the clause ''Except
+    for individuals seeking work-based certification''), § 59-39-100 (uniform diplomas and the employability credential; general
+    graduation law, one mention of career and technology), § 59-18-920 (report cards for charter, alternative, and career and technology
+    schools; report-card law), § 59-18-325 (college entrance and career readiness assessments; general accountability law): fetched
+    and read in the chapter pages, one CTE reference each, general education law, not cut. The owner may add any as a section slice.'
+- text: 'S.C. Code Ann. Title 59, Chapter 55 (Junior College Courses), 56 and 57 (higher education commissions), 58 (Nonpublic
+    Post-Secondary Institution Licensing) and 103 (State Commission on Higher Education): not CTE law by title or, for 103, read
+    and found general higher education; academic program approval is corpus 3''s (spec, Scope). Chapter 58 is licensing of nonpublic
+    institutions, not CTE.'
+- text: 'Other South Carolina titles of the Code of Laws (for example Title 41, Labor, and Title 13, Commerce): the General Assembly''s
+    Code of Laws index is linked as ''Code of Laws'' on every General Assembly page fetched in this run and is watched as watch-sc-code-of-laws,
+    but it was not opened: the build pass took Title 59 only, and a fetch in the fix pass was refused by a local permission prompt
+    (not by the host). No title other than 59 was examined. Apprenticeship law is in no corpus (spec, Scope). The next pass should
+    open the index and decide whether any title outside 59 holds CTE law.'
+- text: 'Code of Regulations Chapter 43 (State Board of Education), the Regulations Table of Contents''s other rows, each fetched
+    and printed in the PDF, none cut: educator certification and employment rows (43-50 Persons Required to Hold a Teaching Certificate,
+    43-51, 43-52, 43-53, 43-55, 43-56, 43-57, 43-57.1, 43-57.2, 43-57.5, 43-58, 43-58.1, 43-62 Areas of Certification, 43-64 (apart
+    from subsection H, held as sc-reg-43-64-h), 43-90, 43-205, 43-205.1, 43-206, 43-207, 43-209, 43-210) are general teacher licensure,
+    out except the CTE rule held as sc-reg-43-63 (spec, Scope); 43-51 and 43-50 each name work-based or Trade and Industrial teachers
+    in a sentence of a general rule.'
+- text: 'Code of Regulations Chapter 43, rows on instructional materials, transport, testing, finance, safety, and student programs:
+    43-70, 43-71, 43-73, 43-80, 43-100, 43-161, 43-165.1, 43-166, 43-167, 43-168, 43-169, 43-170, 43-171.1, 43-172, 43-188, 43-220,
+    43-229, 43-231, 43-232, 43-237.1 (Adult Education Program, corpus 2), 43-238, 43-240, 43-241, 43-242, 43-243, 43-243.1, 43-243.2,
+    43-244, 43-244.1, 43-246, 43-248, 43-258.1, 43-259 (Adult Education, corpus 2), 43-260, 43-261, 43-262, 43-262.4, 43-264.1,
+    43-265, 43-267, 43-268, 43-272, 43-272.2, 43-273, 43-274, 43-274.1, 43-279, 43-300, 43-302, 43-303, 43-307, 43-601: general
+    education law with no CTE subject.'
+- text: 'Code of Regulations 43-234 (Defined Program, Grades 9-12 and Graduation Requirements), 43-172 (Accounting and Reporting)
+    and 43-64 (Requirements for Certification at the Advanced Level) are general graduation, finance and administrator-certification
+    rules; their CTE provisions are held as section slices, cited with their subdivision: sc-reg-43-234-ii-h-3, sc-reg-43-234-v-a,
+    sc-reg-43-234-v-b-3, sc-reg-43-234-vii-b, sc-reg-43-172-i-b-4 and sc-reg-43-64-h. 43-235 (Employability Credential for Students
+    with Disabilities) is a special education credential rule, not held. The rest of each rule is general law and is not held.
+    Other mentions of career and technology in these rules (for example 43-234''s diploma units and dual credit paragraphs) are
+    incidental to general graduation law.'
+- text: 'Code of Regulations chapters other than 43: the General Assembly''s Code of Regulations index (fetched 2026-12-04) lists
+    them by agency. Chapter 62 (State Commission on Higher Education) and Chapter 47 (Department of Employment and Workforce) were
+    not opened. No chapter title names CTE; the owner may point to any. The State Board for Technical and Comprehensive Education''s
+    regulations, if any, are not in the index by that name. The chapter-43 HTML page (coderegs/c043.php, the index''s ''HTML''
+    link) answered 404 on 2026-12-04 and was not requested again; the same chapter''s PDF, linked beside it, is the source.'
+- text: 'State Board of Education model policies: the State Board Policy page (fetched 2026-12-04) lists three binding model policies
+    (Electronic Communication Device Policy, School Board Livestream Policy, Model Policy for Unencumbered Time), none on CTE;
+    the page is watched (watch-sc-sbe-model-policies). The State Board''s other pages (Policy & Legislative, Regulations Under
+    Review) were not opened.'
+- text: 'Executive orders: the Governor''s office pages are not linked from any page fetched in this run, so no address was printed
+    and none was requested; no executive order on CTE is known. The owner must supply the address of the Governor''s executive
+    order index if South Carolina has one in force on CTE.'
+- text: 'South Carolina Technical College System (SCTCS) and State Board for Technical and Comprehensive Education policy and procedure:
+    the only SCTCS address printed on any fetched page is the PDF of Procedure 3-1-101.1, in the plan''s reference list. The procedure
+    library page that would index the rest is not printed, so it was not requested; no SCTCS board policy, procedure, program approval
+    or Perkins postsecondary guidance is held. This is the largest gap in the South Carolina set: the postsecondary half of CTE
+    governance (program approval at the system level, the Perkins postsecondary allocation and local application) is in SCTCS''s
+    library. The owner must supply the library address.'
+- text: 'SCTCS Procedure 3-1-101.1, ''Structure of Baccalaureate Degree, Associate Degree, Diploma, and Certificate Programs''
+    (fetched 2026-12-04, 4 pages, approved March 26, 2019, reviewed April 27, 2021; https://www.sctechsystem.edu/faculty-and-staff/policies-and-procedures/procedures/3-1-101.1.pdf):
+    the plan cites it as ''Procedure 3-1-101.1: Program planning, development, and approval'' and uses it to define the postsecondary
+    credential for indicator 2P1. It prints none of the CTE terms: it sets credit-hour ranges, titles and approval bodies for all
+    degree, diploma and certificate programs in the colleges, which is academic program structure and approval, corpus 3''s subject
+    (spec, Boundaries). The title the plan prints is not the title the file prints. Left out, not stubbed; the owner may overrule.'
+- text: 'SCDE CTE Local Application Users Guide (PDF, ''Updated April 2026'', 18 pages, fetched 2026-12-04): a screen-by-screen
+    guide to the GAPS web application (account creation, finance section, budget entry); its ''Local Use of Perkins (Federal) funds''
+    and ''Subprograms and Uses of Funds'' pages repeat the Perkins V Guidelines, held. A software user manual, not a binding procedure.'
+- text: 'SCDE Modernized CTE Program FAQ (PDF, 5 pages, fetched 2026-12-04, ''Modernized CTE Program Development and Approval Process''):
+    answers to questions about the program review. Explanatory, not an instrument; the Modernized CTE Programs Guide it explains
+    is held. The owner may add it.'
+- text: 'SCDE Tiered Certification Framework 1-Pager (PDF, 1 page, fetched 2026-12-04): a one-page summary of the Tiered Certification
+    Framework Guide, held.'
+- text: 'SCDE CTE Courses Methods of Delivery (PDF, 20 pages, July 1, 2021, fetched 2026-12-04): describes the three instructional
+    delivery methods and lists course by method; it prints no must or shall and no instrument makes it binding that was found.
+    Left out as descriptive. The owner may add it as a procedure.'
+- text: 'SCDE pages fetched and read as navigation or explanation, holding no instrument of their own: Programs, Courses, and Credentials
+    (watched), CTE Administration (watched), CTE Administrative Provisions (watched), Performance Accountability, Perkins V Accountability
+    (lists the federal core indicators 1S1 to 5S4 and 1P1 to 3P1 as links to cte.ed.gov and a Local Improvement Plan Form), Comprehensive
+    Local Needs Assessment (CLNA), Local Educational Agency (LEA) Monitoring, SC Career Guidance Model and Resources (a resource
+    landing page: external links and grade-band exercise pages; the model itself is a separate page, see the item on it), CTE Teacher
+    Certification (explains work-based certification, which is the rule held as sc-reg-43-63) and the State Board of Education
+    page.'
+- text: 'SCDE CTE Technical Skill Assessments page (fetched 2026-12-04; watched as watch-sc-scde-technical-skill-assessments):
+    for each cluster, the program-of-study assessments, a named SCDE or vendor contact with telephone and e-mail, and proctor and
+    testing-information forms. It is the designation of the state-approved technical skill assessments but is mixed with staff
+    contact details and forms; not held. The owner may add it as a designation list.'
+- text: 'SCDE pages linked from fetched pages and not requested (a form, a list of people or a frame for a file, or an earlier
+    edition): CTE Local Application sub-pages FY 24 Perkins Guidelines (an acrobat.adobe.com review link), CTE EIA Budget Spreadsheet
+    (xlsx; no spreadsheet reader), FY 26 GAPS Quick Start Guide; LEA Monitoring sub-pages (OCR Monitor Assignment List, the 2026-2027
+    CTE Monitoring Schedule, Maintenance of Effort (MOE), Employee Time Certification, CTE Technical Assistance Review Checklist,
+    Time and Effort Sample, SCDE Time and Effort Guidance, Sample Job Description with Percentages); Career Readiness contacts
+    and CTE Career Center Directors; CTE Priority Standards 2020; Career Clusters; CTE Student Organizations; Special Populations
+    and Nontraditional Programs; Career Cluster Guides, Career Specialist Toolkit, SC Virtual Career Guidance WBL Tool Kit and
+    Regional Career Specialist Roster; the 2022-23, 2023-24, 2024-25 and 2025-26 Student Reporting Procedures Guides (replaced
+    by the 2026-27 edition, held; in force only); the archived 2025-26 South Carolina Approved Tiered Certification List (a Google
+    Sheet); South Carolina Artificial Intelligence Framework and K-12 Computer Science pages; CTE Administrative Provisions'' CATE
+    Progress Report; CTE course standards. The owner may add any.'
+- text: 'CTE course standards: SCDE''s CTE Course Standards page (fetched 2026-12-04) says ''Satchel is now the official repository
+    for all South Carolina Career and Technical Education (CTE) course standards'' and prints only the bare host name standards.ed.sc.gov
+    (no path, no link). The root of a host is not requested unprinted. The standards are the curriculum content of each CTE course
+    and are not held. The owner must supply the address of the course standards if they are wanted.'
+- text: 'Local-recipient and district instruments, individual colleges and school districts (spec, Scope): not seeded.'
+- text: 'Student Reporting Procedures Guide parts moved out: SCDE''s CTE Data Collection and Reporting page says the Student Reporting
+    Procedures Guide''s content was divided: its CTE Course and Program content and its Tiered Certification content were moved
+    to their own guides; all three are held (sc-scde-cte-student-reporting-procedures-2026-27, sc-scde-cte-course-and-program-guide-2026-27,
+    sc-scde-tiered-certification-framework-guide).'
+- text: 'SCDE''s Programs page (programs-and-courses/cate-programs, watched as watch-sc-scde-cate-programs), rows of its Programs
+    list that the page printed on 2026-12-04 and that were not requested: CTE Program Review Handbook; New CTE Innovative Program
+    Application Guidelines and Instructions; New CTE Innovative Course Application Guidelines and Instructions; Renewal CTE Innovative
+    Course Application Guidelines and Instructions; CTE Innovative Course Application Signature Page; 3rd Year Innovative Course
+    Renewal Summary Template; High Quality Measures; CTE New Cluster Framework; Expanding Dual Credit CTE Completer; CTE Program
+    Proposals June 15 Update; SC Business and Industry Toolkit; and the page''s two further rows, CTE Courses via VirtualSC and
+    the instructions for pulling a list of CTE dual enrollment courses from the Course Code Database in Satchel. Each is a page
+    under the Programs page''s own path (https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/
+    followed by cte-program-review-handbook/, new-cte-innovative-program-application-guidelines-and-instructions/, new-cte-innovative-course-application-guidelines-and-instructions/,
+    renewal-cte-innovative-course-application-guidelines-and-instructions/, cte-innovative-course-application-signature-page/,
+    3rd-year-innovative-course-renewal-summary-template/, high-quality-measures/, cte-new-cluster-framework/, expanding-dual-credit-cte-completer/,
+    cte-program-proposals-june-15-update/, sc-business-and-industry-toolkit/, cate-courses-via-virtualsc/ and cte-dual-enrollment-courses-in-satchel-instructions/),
+    as printed on the Programs page. The Program Review Handbook, the New CTE Innovative Program and Course Application Guidelines,
+    the Renewal Guidelines, High Quality Measures and the New Cluster Framework are the state''s program-approval procedures (playbook,
+    What to find, 6) and probably belong in the corpus; the signature page and the renewal template are forms (stubs). They are
+    NOT held: the build pass read the list and handled only the Tiered, nontraditional and Methods of Delivery rows, and the fix
+    pass could not fetch them (a local permission prompt refused the fetch; the host did not). The next pass should fetch each
+    through make_fetcher, check the bytes, and seed or stub it. This is the largest open item in the South Carolina set.'
+- text: 'SCDE''s Work-Based Learning page (watched as watch-sc-scde-work-based-learning), two rows printed on 2026-12-04 and not
+    requested: ''WBL Crosswalk'' (SC Work-Based Learning: Crosswalk with SC High School Credential''s Work Experiences Guide) and
+    ''Proviso 1A.5 WBL'' (2026 Proviso 1A.5 Work-Based Learning Annual Report), pages under that page''s path ending wbl-crosswalk/
+    and proviso-1a-5-wbl/. The crosswalk may be a procedure; the proviso report is a report on a budget proviso (Proviso 1A.5 of
+    the state appropriations act) and is probably out as a report, but neither was opened, so neither is judged. A fetch in the
+    fix pass was refused by a local permission prompt. The proviso itself, which is the instrument, was not found.'
+- text: 'SC School Counseling and Career Guidance Model (June 2026): the CTE home page fetched 2026-12-04 links it (a page under
+    education-and-economic-development-act-eeda/career-specialist-services/, ending school-counseling-and-career-guidance-model-june-2026/).
+    Statute 59-59-40, held in sc-code-59-59, requires the guidance and counseling model, so this is the document the statute names
+    and probably belongs in the corpus. It was not requested (a fetch in the fix pass was refused by a local permission prompt;
+    the host did not refuse). The earlier statement that the model is not posted as a document was wrong. The next pass should
+    fetch it, check the bytes and seed or stub it.'
