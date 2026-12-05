@@ -1,0 +1,1242 @@
+# Utah seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Utah files Perkins in a WIOA combined plan (Utah PYs 2026-2027 (Mod)), so the plan is the four Perkins blocks (a to d) from the DOL WIOA portal,
+# one document per block; the cover page, assurances and budget are a stub. Utah's own plan PDF repeats the narrative and is not mirrored (left_out).
+# USBE rules are the Board's rule pages (schools.utah.gov/adminrules/R277-NNN.php): the rule text is the first tab's content block.
+# Utah Code is read from the Legislature's own PDF of each section or part. le.utah.gov serves a shell page for a section whose script (versionArr,
+# versionDefault) names the current version file, and that version file prints the PDF's file name; so each statute url is built from that printed
+# pattern (the page's own markup and script), and the version, with its effective date, is part of the file name. A shell page is watched for each
+# statute (watch-ut-code-*): a new version shows there. These are addresses built from a pattern printed by fetched pages, as the playbook allows.
+# What was blocked: no host refused. rules.utah.gov challenged the Python client and the curl transport (ADR-0018) got a redirect page, not a rule;
+# www.utech.edu failed DNS. The Board of Higher Education's policy library is a script shell with no text (stub).
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
+sources:
+- id: ut-perkins-plan-a
+  sha256: "c99cf98ec78e14500fdae836a19c9afb87a1ee05d58c80d560e187adcd7e7777"
+  url: https://wioaplans.dol.gov/node/688301
+  format: html
+  citation: Utah PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education
+    Program, a. Plan Development and Consultation
+  title: a. Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), the eligible agency; filed in the WIOA Combined
+    State Plan 'Utah PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - accountability
+  - special-populations
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Utah PYs 2026-2027 (Mod)'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Utah PYs 2026-2027
+    (Mod)', a 2 Year Modification of the Combined Plan, section 'Perkins Career and Technical Education
+    Program') fetched through the Fetcher on 2026-12-04. The portal page does not show an approval status.
+    Utah's own PDF of its Perkins V plan (submitted April 2020, updated for the performance targets in
+    2024) prints the same narrative; it is not mirrored (see left_out). The portal prints the federal
+    Plan Guide prompts apart from the state's answer; they are left out (spec, Perkins plans 2).
+  recheck: quarterly
+  why_relevant: 'Utah files Perkins in a WIOA combined plan (the Perkins partner program is named in the
+    plan''s type list on the portal), one document per Plan Guide block as the portal publishes them (spec,
+    Perkins plans 1). Block II.A: the three planning committees and six working committees (Local Application
+    Development, Needs Assessment, Accountability and Data, Stakeholder Work and Public Hearings, Pathways/POS
+    Development, Writing Team), the required stakeholder groups, the dated consultation events from 2018,
+    the participating agencies and the public comment schedule.'
+- id: ut-perkins-plan-b
+  sha256: "f8c089ff89a051f5d7b528206a6065d065ebc91045ff640834a793c7037112a8"
+  url: https://wioaplans.dol.gov/node/688586
+  format: html
+  citation: Utah PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education
+    Program, b. Program Administration and Implementation
+  title: b. Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), the eligible agency; filed in the WIOA Combined
+    State Plan 'Utah PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Utah PYs 2026-2027 (Mod)'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Utah PYs 2026-2027
+    (Mod)', a 2 Year Modification of the Combined Plan, section 'Perkins Career and Technical Education
+    Program') fetched through the Fetcher on 2026-12-04. The portal page does not show an approval status.
+    Utah's own PDF of its Perkins V plan (submitted April 2020, updated for the performance targets in
+    2024) prints the same narrative; it is not mirrored (see left_out). The portal prints the federal
+    Plan Guide prompts apart from the state's answer; they are left out (spec, Perkins plans 2).
+  recheck: quarterly
+  why_relevant: 'Utah files Perkins in a WIOA combined plan (the Perkins partner program is named in the
+    plan''s type list on the portal), one document per Plan Guide block as the portal publishes them (spec,
+    Perkins plans 1). Block II.B: the state''s vision, secondary and postsecondary programs of study and
+    the regional pathway agreements, CTE student organizations, articulation, special populations, non-discrimination
+    (Methods of Administration) and the preparation of teachers and faculty.'
+- id: ut-perkins-plan-c
+  sha256: "6562873cbf43f520d1c2eeee76ab0c5f76489493aa46a24cfdaf14118756bd2e"
+  url: https://wioaplans.dol.gov/node/688871
+  format: html
+  citation: Utah PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education
+    Program, c. Fiscal Responsibility
+  title: c. Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), the eligible agency; filed in the WIOA Combined
+    State Plan 'Utah PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - accountability
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Utah PYs 2026-2027 (Mod)'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Utah PYs 2026-2027
+    (Mod)', a 2 Year Modification of the Combined Plan, section 'Perkins Career and Technical Education
+    Program') fetched through the Fetcher on 2026-12-04. The portal page does not show an approval status.
+    Utah's own PDF of its Perkins V plan (submitted April 2020, updated for the performance targets in
+    2024) prints the same narrative; it is not mirrored (see left_out). The portal prints the federal
+    Plan Guide prompts apart from the state's answer; they are left out (spec, Perkins plans 2).
+  recheck: quarterly
+  why_relevant: 'Utah files Perkins in a WIOA combined plan (the Perkins partner program is named in the
+    plan''s type list on the portal), one document per Plan Guide block as the portal publishes them (spec,
+    Perkins plans 1). Block II.C: annual local applications, program approval criteria, the distribution
+    of funds to secondary and postsecondary eligible recipients, the use of reserve funds and the state''s
+    fiscal effort.'
+- id: ut-perkins-plan-d
+  sha256: "11d92bc2243df25ac10ce1b34d0c170adf7df90370fb2ca89f43f134ea69e8f3"
+  url: https://wioaplans.dol.gov/node/689156
+  format: html
+  citation: Utah PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education
+    Program, d. Accountability for Results
+  title: d. Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), the eligible agency; filed in the WIOA Combined
+    State Plan 'Utah PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Utah PYs 2026-2027 (Mod)'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Utah PYs 2026-2027
+    (Mod)', a 2 Year Modification of the Combined Plan, section 'Perkins Career and Technical Education
+    Program') fetched through the Fetcher on 2026-12-04. The portal page does not show an approval status.
+    Utah's own PDF of its Perkins V plan (submitted April 2020, updated for the performance targets in
+    2024) prints the same narrative; it is not mirrored (see left_out). The portal prints the federal
+    Plan Guide prompts apart from the state's answer; they are left out (spec, Perkins plans 2).
+  recheck: quarterly
+  why_relevant: 'Utah files Perkins in a WIOA combined plan (the Perkins partner program is named in the
+    plan''s type list on the portal), one document per Plan Guide block as the portal publishes them (spec,
+    Perkins plans 1). Block II.D: the secondary program quality indicator (work-based learning) and the
+    additional indicators, and Utah''s performance on the core indicators.'
+- id: watch-ut-perkins-plan-page
+  url: https://wioaplans.dol.gov/node/585416
+  format: html
+  citation: Utah PYs 2026-2027 (Mod), WIOA State Plan Portal plan page
+  title: 'Utah PYs 2026-2027 (Mod): plan page on the WIOA State Plan Portal'
+  doc_type: perkins_plan
+  issuing_body: U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - combined-plan
+  recheck: monthly
+  watch_only: true
+  why_relevant: The plan page that lists the Perkins blocks (nodes 688301, 688586, 688871, 689156) and
+    names the Perkins partner program. A change here (a new Mod, a new edition, a new block) raises a
+    review of the seed list.
+  jurisdiction: utah
+- id: ut-perkins-plan-cover-assurances-budget
+  url: https://wioaplans.dol.gov/node/590546
+  format: html
+  citation: Utah PYs 2026-2027 (Mod), Perkins V cover page, assurances and certifications, budget
+  title: 'Perkins V state plan: cover page, assurances and certifications, and budget'
+  doc_type: perkins_plan
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - governance
+  - funding
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan are required by the federal Plan Guide and are filed in
+    ED''s Perkins Web Portal (spec, Perkins plans 4; #11). The DOL portal plan page for Utah (https://wioaplans.dol.gov/node/585416)
+    and its common-elements node (this address), fetched through the Fetcher on 2026-12-04, list only
+    the Perkins narrative blocks a to d for Perkins; no cover page, assurances or budget node. Utah''s
+    own plan PDF prints a 2020 version of these parts; it is not mirrored (see left_out). A stub until
+    the portal exports are obtained. The url is the plan''s Common Elements partner-program node (section
+    ''I. Combined Plan Partner Program(s)''), which prints no cover page, assurances or budget: it is the
+    nearest portal page, not a link to the instrument.'
+  why_relevant: Cover page, assurances and certifications and the budget are required parts of the plan
+    submission that Utah does not publish on the DOL portal.
+  jurisdiction: utah
+- id: ut-r277-911
+  sha256: "f866d8b880bef03310373c6786c047bc567653a2db21488980ecfb58bd26131c"
+  url: https://schools.utah.gov/adminrules/R277-911.php
+  format: html
+  citation: Utah Admin. Code R277-911
+  title: R277-911. Secondary Career and Technical Education.
+  doc_type: rule
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - accountability
+  - educators
+  - level-secondary
+  currency_note: 'Read from the Board''s rule page fetched through the Fetcher on 2026-12-04 (the rule
+    text panel). The Board''s Program Approval page links the Office of Administrative Rules address rules.utah.gov/publicat/code/r277/r277-911.htm;
+    it answered (through the curl transport, ADR-0018, after it challenged the Python client) a 1,008-byte
+    redirect page whose meta refresh prints https://adminrules.utah.gov/public/rule/R277-911/Current%20Rules.
+    That eRules address was not requested: the Board''s own page is an official source of the same rule.
+    The Board''s Rules in Process page (fetched 2026-12-04) lists R277-911 as a rule in process; this
+    is the rule as currently posted (Date of Last Change August 7, 2026).'
+  recheck: quarterly
+  why_relevant: 'The Board''s rule for secondary CTE: definitions, how the Board approves CTE programs
+    and how an LEA applies and is reviewed annually (by May 1), maintenance of effort, the minimum requirements
+    for approved programs, school district technical centers, disbursement of CTE funds, skill-certification
+    funding, CTE directors, and corrective action. Section 53E-3-507 and 53F-2-311 are its authority.'
+- id: ut-r277-914
+  sha256: "b8b9b5acca38406ffeda439560c46d24bfc541b67e835c1429936d5157aae91c"
+  url: https://schools.utah.gov/adminrules/R277-914.php
+  format: html
+  citation: Utah Admin. Code R277-914
+  title: R277-914. Career and Technical Student Organizations.
+  doc_type: rule
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - governance
+  - funding
+  - programs-of-study
+  - level-secondary
+  currency_note: 'Read from the Board''s rule page fetched through the Fetcher on 2026-12-04 (the rule
+    text panel). The Board''s Program Approval page links the Office of Administrative Rules address rules.utah.gov/publicat/code/r277/r277-911.htm;
+    it answered (through the curl transport, ADR-0018, after it challenged the Python client) a 1,008-byte
+    redirect page whose meta refresh prints https://adminrules.utah.gov/public/rule/R277-911/Current%20Rules.
+    That eRules address was not requested: the Board''s own page is an official source of the same rule. '
+  recheck: quarterly
+  why_relevant: How the Board approves and funds the state's CTE student organizations (CTSOs), implementing
+    Section 53E-3-507.
+- id: ut-r277-915
+  sha256: "683651558ef32595499ce6ce8d708d8542a0637e1e64dae9bfa7022cea55643f"
+  url: https://schools.utah.gov/adminrules/R277-915.php
+  format: html
+  citation: Utah Admin. Code R277-915
+  title: R277-915. Work-based Learning Programs.
+  doc_type: rule
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - work-based-learning
+  - governance
+  - level-secondary
+  currency_note: 'Read from the Board''s rule page fetched through the Fetcher on 2026-12-04 (the rule
+    text panel). The Board''s Program Approval page links the Office of Administrative Rules address rules.utah.gov/publicat/code/r277/r277-911.htm;
+    it answered (through the curl transport, ADR-0018, after it challenged the Python client) a 1,008-byte
+    redirect page whose meta refresh prints https://adminrules.utah.gov/public/rule/R277-911/Current%20Rules.
+    That eRules address was not requested: the Board''s own page is an official source of the same rule.
+    The Board''s Rules in Process page (fetched 2026-12-04) lists R277-915 as a rule in process, with
+    a second item on its pending list; this is the rule as currently posted (Date of Last Change May 24,
+    2022).'
+  recheck: quarterly
+  why_relevant: Standards for LEA work-based learning programs and internships (an LEA's policy on training,
+    transportation, supervision and insurance), implementing Section 53G-7-902.
+- id: ut-r277-731
+  sha256: "36c9007d8bdaf1caf8248614745e7a6f247e5a864a89451d628b437b305d6972"
+  url: https://schools.utah.gov/adminrules/R277-731.php
+  format: html
+  citation: Utah Admin. Code R277-731
+  title: R277-731. Applied Professional Education Experience (APEX) Grant Program Policy.
+  doc_type: rule
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - funding
+  - work-based-learning
+  - programs-of-study
+  - level-secondary
+  currency_note: 'Read from the Board''s rule page fetched through the Fetcher on 2026-12-04 (the rule
+    text panel). The Board''s Program Approval page links the Office of Administrative Rules address rules.utah.gov/publicat/code/r277/r277-911.htm;
+    it answered (through the curl transport, ADR-0018, after it challenged the Python client) a 1,008-byte
+    redirect page whose meta refresh prints https://adminrules.utah.gov/public/rule/R277-911/Current%20Rules.
+    That eRules address was not requested: the Board''s own page is an official source of the same rule. '
+  recheck: quarterly
+  why_relevant: How LEAs and CTE regional consortia qualify for and administer APEX grants for catalyst
+    centers that give profession-based learning, aligned with the CTE Quality Standards and R277-911 (Section
+    53F-5-224).
+- id: ut-r277-705-6
+  sha256: "a30d17dad2335509be1a2a96a144c5eb9d2d161b0905eac37f70f3ce94bf96d7"
+  url: https://schools.utah.gov/adminrules/R277-705.php
+  format: html
+  citation: Utah Admin. Code R277-705-6
+  title: R277-705-6. Career Development Credentials.
+  doc_type: rule
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - special-populations
+  - credentials
+  - work-based-learning
+  - level-secondary
+  slice:
+    section_start: "R277-705-6."
+    section_end_before: "R277-705-7."
+  currency_note: 'Read from the Board''s rule page fetched through the Fetcher on 2026-12-04 (the rule text panel). The page holds the whole rule, general education law; this document is the one section of it that carries CTE provisions, cut as a section slice (spec, Out: general education law), with the rule''s title lines and authority lines.'
+  recheck: quarterly
+  why_relevant: 'The CTE provisions of the Board''s graduation rule: the Career Development Credential for a student with an IEP or Section 504 plan requires 0.5 credit in a CTE Work Based Learning internship and verified concentration in a CTE pathway. The rest of R277-705 is general graduation law (left_out).'
+- id: ut-r277-309-4
+  sha256: "9ae0a47cd9332629510af757952e363dc7cf767cd3d0ea722737760f2948d82c"
+  url: https://schools.utah.gov/adminrules/R277-309.php
+  format: html
+  citation: Utah Admin. Code R277-309-4
+  title: R277-309-4. Appropriate Licenses, License Areas of Concentration, and Endorsements.
+  doc_type: rule
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education
+  tags:
+  - educators
+  - level-secondary
+  slice:
+    section_start: "R277-309-4."
+    section_end_before: "KEY:"
+  currency_note: 'Read from the Board''s rule page fetched through the Fetcher on 2026-12-04 (the rule text panel). The page holds the whole rule, general education law; this document is the one section of it that carries CTE provisions, cut as a section slice (spec, Out: general education law), with the rule''s title lines and authority lines.'
+  recheck: quarterly
+  why_relevant: 'The CTE provisions of the Board''s teacher-assignment rule: an educator assigned to teach a career and technical education class holds a secondary or a career and technical education license area of concentration with the endorsements the section names. The rest of R277-309 is general educator licensure (left_out).'
+- id: ut-code-53e-3-507
+  sha256: "f8ae63b17bb60efc3959850eb2ce6c70bf043816c26cd45b5874c81e493846e9"
+  url: https://le.utah.gov/xcode/Title53E/Chapter3/C53E-3-S507_2025101420251206.pdf
+  format: pdf
+  citation: Utah Code 53E-3-507
+  title: Powers of the state board.
+  doc_type: statute
+  jurisdiction: utah
+  issuing_body: Utah Legislature, Office of Legislative Research and General Counsel (publisher of the
+    Utah Code)
+  tags:
+  - governance
+  - program-approval
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  identity_text: 53E-3-507 Powers of the state board.
+  currency_note: 'The Legislature''s own PDF of the section''s current version (Effective 10/14/2025 printed
+    in the PDF), fetched through the Fetcher on 2026-12-04. The address was built from the page https://le.utah.gov/xcode/Title53E/Chapter3/53E-3-S507.html:
+    its script prints the version file name (C53E-3-S507_2025101420251206.html), the version file prints
+    the PDF''s file name, and the version file name carries the effective date, so a new version has a
+    new address. The section''s page is watched (watch-ut-code-53e-3-507) to show a new version.'
+  recheck: quarterly
+  why_relevant: 'The State Board of Education''s CTE powers: it shall establish minimum standards for
+    CTE programs, administer federal and state CTE funds, cooperate with the Board of Higher Education
+    and technical colleges so that secondary students have access to CTE there, and report annually on
+    how secondary CTE needs are met. Subsection (5), the parent notice for health care occupation clinical
+    experiences, is part of the section.'
+- id: ut-code-53e-3-515
+  sha256: "7fbb84e6ffb772854c4e07c459850ab0697556332f934e9f1be696651fcbc9ec"
+  url: https://le.utah.gov/xcode/Title53E/Chapter3/C53E-3-S515_2019051420190514.pdf
+  format: pdf
+  citation: Utah Code 53E-3-515
+  title: Hospitality and Tourism Management Career and Technical Education Pilot Program.
+  doc_type: statute
+  jurisdiction: utah
+  issuing_body: Utah Legislature, Office of Legislative Research and General Counsel (publisher of the
+    Utah Code)
+  tags:
+  - programs-of-study
+  - level-secondary
+  identity_text: 53E-3-515 Hospitality and Tourism Management Career and Technical Education Pilot Program.
+  currency_note: 'The Legislature''s own PDF of the section''s current version (Effective 5/14/2019 printed
+    in the PDF), fetched through the Fetcher on 2026-12-04. The address was built from the page https://le.utah.gov/xcode/Title53E/Chapter3/53E-3-S515.html:
+    its script prints the version file name (C53E-3-S515_2019051420190514.html), the version file prints
+    the PDF''s file name, and the version file name carries the effective date, so a new version has a
+    new address. The section''s page is watched (watch-ut-code-53e-3-515) to show a new version.'
+  recheck: quarterly
+  why_relevant: 'Creates the Hospitality and Tourism Management CTE Pilot Program for grades 9 to 12:
+    the instruction an LEA may offer, the state board''s selection of curriculum providers and of participating
+    LEAs, and its annual report.'
+- id: ut-code-53f-2-311
+  sha256: "05bbfc4d0e2c5db32dcf8d26b6468d98fc40ca791c7e9cfa6cc80f4787815a5c"
+  url: https://le.utah.gov/xcode/Title53F/Chapter2/C53F-2-S311_2026050620260701.pdf
+  format: pdf
+  citation: Utah Code 53F-2-311
+  title: Weighted pupil units for career and technical education programs -- Funding of approved programs
+    -- Performance measures -- Qualifying criteria.
+  doc_type: statute
+  jurisdiction: utah
+  issuing_body: Utah Legislature, Office of Legislative Research and General Counsel (publisher of the
+    Utah Code)
+  tags:
+  - funding
+  - program-approval
+  - accountability
+  - work-based-learning
+  - level-secondary
+  identity_text: 53F-2-311
+  currency_note: 'The Legislature''s own PDF of the section''s current version (Effective 7/1/2026 printed
+    in the PDF), fetched through the Fetcher on 2026-12-04. The address was built from the page https://le.utah.gov/xcode/Title53F/Chapter2/53F-2-S311.html:
+    its script prints the version file name (C53F-2-S311_2026050620260701.html), the version file prints
+    the PDF''s file name, and the version file name carries the effective date, so a new version has a
+    new address. The section''s page is watched (watch-ut-code-53f-2-311) to show a new version.'
+  recheck: quarterly
+  why_relevant: 'The state''s secondary CTE funding formula: weighted pupil units for approved CTE programs
+    (hours of membership in grades 9 to 12), administrative and per-school weights, CTE centers, performance-measure
+    funding (up to 20 percent), and the criteria for qualifying. R277-911 implements it.'
+- id: ut-code-53f-5-224
+  sha256: "c5bdb7ad714f4bf669ed97cfcc124e75b1896e4e9f1b341bbf2c0e8d008b5871"
+  url: https://le.utah.gov/xcode/Title53F/Chapter5/C53F-5-S224_2026050620260506.pdf
+  format: pdf
+  citation: Utah Code 53F-5-224
+  title: Applied Professional Education Experience Grant Program.
+  doc_type: statute
+  jurisdiction: utah
+  issuing_body: Utah Legislature, Office of Legislative Research and General Counsel (publisher of the
+    Utah Code)
+  tags:
+  - funding
+  - work-based-learning
+  - programs-of-study
+  - level-secondary
+  identity_text: 53F-5-224 Applied Professional Education Experience Grant Program.
+  currency_note: 'The Legislature''s own PDF of the section''s current version (Effective 5/6/2026 printed
+    in the PDF), fetched through the Fetcher on 2026-12-04. The address was built from the page https://le.utah.gov/xcode/Title53F/Chapter5/53F-5-S224.html:
+    its script prints the version file name (C53F-5-S224_2026050620260506.html), the version file prints
+    the PDF''s file name, and the version file name carries the effective date, so a new version has a
+    new address. The section''s page is watched (watch-ut-code-53f-5-224) to show a new version.'
+  recheck: quarterly
+  why_relevant: Creates the APEX grant program for LEA catalyst centers (profession-based learning aligned
+    with career pathways), defines the consortium by the CTE geographic planning region, and sets grant
+    criteria; R277-731 implements it.
+- id: ut-code-53e-10-310
+  sha256: "77829e65cbb8d27a34651a706cec436b02041b06d09d130321c1e4621665c7df"
+  url: https://le.utah.gov/xcode/Title53E/Chapter10/C53E-10-S310_2026050620260701.pdf
+  format: pdf
+  citation: Utah Code 53E-10-310
+  title: Utah first credential program.
+  doc_type: statute
+  jurisdiction: utah
+  issuing_body: Utah Legislature, Office of Legislative Research and General Counsel (publisher of the
+    Utah Code)
+  tags:
+  - credentials
+  - programs-of-study
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  identity_text: 53E-10-310 Utah first credential program.
+  currency_note: 'The Legislature''s own PDF of the section''s current version (Effective 7/1/2026 printed
+    in the PDF), fetched through the Fetcher on 2026-12-04. The address was built from the page https://le.utah.gov/xcode/Title53E/Chapter10/53E-10-S310.html:
+    its script prints the version file name (C53E-10-S310_2026050620260701.html), the version file prints
+    the PDF''s file name, and the version file name carries the effective date, so a new version has a
+    new address. The section''s page is watched (watch-ut-code-53e-10-310) to show a new version.'
+  recheck: quarterly
+  why_relevant: 'The first credential program: the First Credential Oversight Committee, the master credential
+    list the state board maintains (industry-recognized credentials, weighted by wage, pathway, portability
+    and stackability), credential approval, LEA implementation and performance funding, with CTE specialists
+    on the committee and a Career and Technical Education Pathway among the routes to the credential.
+    The section sits in the concurrent enrollment part of its chapter; the credential list and CTE pathways
+    are its subject here.'
+- id: ut-code-53h-3-608
+  sha256: "02dd7604a4fbfac29fb804c09458b08c3ca43493c58ee8c0a10099a923fda1f1"
+  url: https://le.utah.gov/xcode/Title53H/Chapter3/C53H-3-S608_2025101420251206.pdf
+  format: pdf
+  citation: Utah Code 53H-3-608
+  title: Geographic service areas for degree-granting institutions that provide technical education.
+  doc_type: statute
+  jurisdiction: utah
+  issuing_body: Utah Legislature, Office of Legislative Research and General Counsel (publisher of the
+    Utah Code)
+  tags:
+  - governance
+  - level-postsecondary
+  - level-adult
+  identity_text: 53H-3-608
+  currency_note: 'The Legislature''s own PDF of the section''s current version (Effective 10/14/2025 printed
+    in the PDF), fetched through the Fetcher on 2026-12-04. The address was built from the page https://le.utah.gov/xcode/Title53H/Chapter3/53H-3-S608.html:
+    its script prints the version file name (C53H-3-S608_2025101420251206.html), the version file prints
+    the PDF''s file name, and the version file name carries the effective date, so a new version has a
+    new address. The section''s page is watched (watch-ut-code-53h-3-608) to show a new version.'
+  recheck: quarterly
+  why_relevant: Assigns the school districts each degree-granting institution (Snow College Richfield
+    campus, Utah State University regional institutions, and others) serves for technical education, the
+    counterpart to the technical colleges' service areas in 53H-3-1202.
+- id: ut-code-53h-3-part-12
+  sha256: "8af56312b63ec39cd24dbf7d4947404297427ca4ef44ec5418eedeb98d6d410c"
+  url: https://le.utah.gov/xcode/Title53H/Chapter3/C53H-3-P12_2025101420251206.pdf
+  format: pdf
+  citation: Utah Code 53H-3-1201 to 53H-3-1204 (Title 53H, Chapter 3, Part 12)
+  title: Part 12 Technical Colleges
+  doc_type: statute
+  jurisdiction: utah
+  issuing_body: Utah Legislature, Office of Legislative Research and General Counsel (publisher of the
+    Utah Code)
+  tags:
+  - governance
+  - program-approval
+  - level-postsecondary
+  - level-adult
+  - level-secondary
+  identity_text: Part 12 Technical Colleges
+  currency_note: The Legislature's own PDF of the part's current version (Effective 10/14/2025 printed
+    in the PDF), fetched through the Fetcher on 2026-12-04, built from the part page https://le.utah.gov/xcode/Title53H/Chapter3/53H-3-P12.html
+    as for the other statutes. The part page is watched (watch-ut-code-53h-3-part-12).
+  recheck: quarterly
+  why_relevant: 'The Utah System of Technical Colleges in statute: the technical colleges'' service areas,
+    their duties (technical education at low cost to adults and no tuition to secondary students, cooperation
+    with school districts, an annual report to the board on secondary access), what they may and may not
+    offer, and the name changes from the applied technology colleges. Section 53H-3-1201 is printed as
+    Reserved.'
+- id: watch-ut-code-53e-3-507
+  url: https://le.utah.gov/xcode/Title53E/Chapter3/53E-3-S507.html
+  format: html
+  citation: Utah Code 53E-3-507, page on le.utah.gov
+  title: 'Utah Code 53E-3-507: page that lists the current version'
+  doc_type: statute
+  issuing_body: Utah Legislature, Office of Legislative Research and General Counsel (publisher of the
+    Utah Code)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Legislature's page for 53E-3-507. It is a shell whose script lists the section's versions
+    (versionArr); a new version, which has a new file name, shows here and means the seeded PDF is no
+    longer the current text.
+  jurisdiction: utah
+- id: watch-ut-code-53e-3-515
+  url: https://le.utah.gov/xcode/Title53E/Chapter3/53E-3-S515.html
+  format: html
+  citation: Utah Code 53E-3-515, page on le.utah.gov
+  title: 'Utah Code 53E-3-515: page that lists the current version'
+  doc_type: statute
+  issuing_body: Utah Legislature, Office of Legislative Research and General Counsel (publisher of the
+    Utah Code)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Legislature's page for 53E-3-515. It is a shell whose script lists the section's versions
+    (versionArr); a new version, which has a new file name, shows here and means the seeded PDF is no
+    longer the current text.
+  jurisdiction: utah
+- id: watch-ut-code-53f-2-311
+  url: https://le.utah.gov/xcode/Title53F/Chapter2/53F-2-S311.html
+  format: html
+  citation: Utah Code 53F-2-311, page on le.utah.gov
+  title: 'Utah Code 53F-2-311: page that lists the current version'
+  doc_type: statute
+  issuing_body: Utah Legislature, Office of Legislative Research and General Counsel (publisher of the
+    Utah Code)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Legislature's page for 53F-2-311. It is a shell whose script lists the section's versions
+    (versionArr); a new version, which has a new file name, shows here and means the seeded PDF is no
+    longer the current text.
+  jurisdiction: utah
+- id: watch-ut-code-53f-5-224
+  url: https://le.utah.gov/xcode/Title53F/Chapter5/53F-5-S224.html
+  format: html
+  citation: Utah Code 53F-5-224, page on le.utah.gov
+  title: 'Utah Code 53F-5-224: page that lists the current version'
+  doc_type: statute
+  issuing_body: Utah Legislature, Office of Legislative Research and General Counsel (publisher of the
+    Utah Code)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Legislature's page for 53F-5-224. It is a shell whose script lists the section's versions
+    (versionArr); a new version, which has a new file name, shows here and means the seeded PDF is no
+    longer the current text.
+  jurisdiction: utah
+- id: watch-ut-code-53e-10-310
+  url: https://le.utah.gov/xcode/Title53E/Chapter10/53E-10-S310.html
+  format: html
+  citation: Utah Code 53E-10-310, page on le.utah.gov
+  title: 'Utah Code 53E-10-310: page that lists the current version'
+  doc_type: statute
+  issuing_body: Utah Legislature, Office of Legislative Research and General Counsel (publisher of the
+    Utah Code)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Legislature's page for 53E-10-310. It is a shell whose script lists the section's
+    versions (versionArr); a new version, which has a new file name, shows here and means the seeded PDF
+    is no longer the current text.
+  jurisdiction: utah
+- id: watch-ut-code-53h-3-608
+  url: https://le.utah.gov/xcode/Title53H/Chapter3/53H-3-S608.html
+  format: html
+  citation: Utah Code 53H-3-608, page on le.utah.gov
+  title: 'Utah Code 53H-3-608: page that lists the current version'
+  doc_type: statute
+  issuing_body: Utah Legislature, Office of Legislative Research and General Counsel (publisher of the
+    Utah Code)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Legislature's page for 53H-3-608. It is a shell whose script lists the section's versions
+    (versionArr); a new version, which has a new file name, shows here and means the seeded PDF is no
+    longer the current text.
+  jurisdiction: utah
+- id: watch-ut-code-53h-3-part-12
+  url: https://le.utah.gov/xcode/Title53H/Chapter3/53H-3-P12.html
+  format: html
+  citation: Utah Code Part 12 (53H-3-1201 to 1204), page on le.utah.gov
+  title: 'Utah Code Part 12 (53H-3-1201 to 1204): page that lists the current version'
+  doc_type: statute
+  issuing_body: Utah Legislature, Office of Legislative Research and General Counsel (publisher of the
+    Utah Code)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Legislature's page for Part 12 (53H-3-1201 to 1204). It is a shell whose script lists
+    the section's versions (versionArr); a new version, which has a new file name, shows here and means
+    the seeded PDF is no longer the current text.
+  jurisdiction: utah
+- id: ut-cte-new-program-approval
+  sha256: "5b76ed1dff1c823471be01fe4a6558919929d6338917caf023c065543e8ba5a9"
+  url: https://schools.utah.gov/cte/_cte/programapproval/NewCTEProgramApproval.pdf
+  format: pdf
+  citation: USBE CTE Program Approval Process and Application
+  title: CTE Program Approval Process and Application
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - program-approval
+  - governance
+  - level-secondary
+  currency_note: 'No instrument was found that incorporates this document by reference: the Board''s Documents
+    Incorporated by Reference page (fetched 2026-12-04) lists none for R277-911, 914, 915 or 731. It is
+    seeded as the issuing office''s published requirement for the process the rule requires; the owner
+    decides whether it stays (see the report). The file includes the blank application form (pages 3 to
+    5); its text is read with the rest. Page 1 carries the CTE logo as a picture (page image viewed 2026-12-04),
+    which is not transcribed.'
+  recheck: quarterly
+  why_relevant: 'How a school or LEA applies for state approval of a new CTE program: the minimum program
+    requirements (a state-approved pathway, two concentrating courses, a CTSO, six courses and two program
+    areas), the yearly timeline from the May 1 application, and the application form. Linked as the approval
+    process from the Board''s Program Approval page.'
+- id: ut-cte-size-scope-quality
+  sha256: "2b80834aa3f9e4808fa8974421e4176414240c90d0e0d07ff795f971f3a9e1df"
+  url: https://schools.utah.gov/cte/_cte/funding/federal/SizeScopeQuality.pdf
+  format: pdf
+  citation: USBE Perkins V Size, Scope, and Quality
+  title: Perkins V Size, Scope, and Quality
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - funding
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  currency_note: 'No instrument was found that incorporates this document by reference: the Board''s Documents
+    Incorporated by Reference page (fetched 2026-12-04) lists none for R277-911, 914, 915 or 731. It is
+    seeded as the issuing office''s published requirement for the process the rule requires; the owner
+    decides whether it stays (see the report).'
+  recheck: quarterly
+  why_relevant: The size, scope and quality a secondary or postsecondary program must have to receive
+    Perkins funds in Utah (minimum funding, pathways from two clusters, CTSOs, six approved courses; postsecondary
+    hour thresholds approved by the Perkins Executive Committee), under section 135(b) of Perkins V.
+- id: ut-cte-quality-review-administration
+  sha256: "9942dbb0c2b2c009cf1ecae669899039bc9059de3dfc552566478dcfae7ffb95"
+  url: https://schools.utah.gov/cte/_cte/programapproval/ProgramQualityReviewAdministration.pdf
+  format: pdf
+  citation: USBE CTE Administration - Program Approval and Quality Review
+  title: CTE Administration - Program Approval and Quality Review
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - program-approval
+  - accountability
+  - educators
+  - level-secondary
+  currency_note: 'The Board''s Program Approval page links this file as the ''Program of Quality Review,
+    CTE Administration'' evaluation document. Page 1 carries the CTE logo as a picture (page image viewed
+    2026-12-04), not transcribed. No instrument was found that incorporates this document by reference:
+    the Board''s Documents Incorporated by Reference page (fetched 2026-12-04) lists none for R277-911,
+    914, 915 or 731. It is seeded as the issuing office''s published requirement for the process the rule
+    requires; the owner decides whether it stays (see the report).'
+  recheck: quarterly
+  why_relevant: The standards against which an LEA's CTE administration is self-evaluated, visited on
+    site and reviewed for four-year CTE program approval (for example the qualifications of the CTE director,
+    citing R277-911), with the improvement plan that follows a deficiency.
+- id: ut-perkins-equipment-guidance
+  sha256: "aabd88ec7b3b697a454b559ad9282cd2c1f288751af98aa04586097c7147bcbb"
+  url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVEquipmentPurchaseTrackingDisposal.pdf
+  format: pdf
+  citation: USBE Perkins V Equipment Purchase, Tracking, & Disposal Guidance (July 31 2026)
+  title: Perkins V Equipment Purchase, Tracking, & Disposal Guidance
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  currency_note: A memorandum dated July 31 2026 as printed; linked under 'Helps' on the Board's Perkins
+    V page. Its date is the memorandum's date, not an effective date, and is not set as one. pdfimages
+    lists one page-size picture on each page (letterhead; not viewed), which is not transcribed.
+  recheck: quarterly
+  why_relevant: USBE's memorandum to CTE directors, educators and procurement officers on buying, tracking
+    and disposing of equipment bought with Perkins V funds (2 CFR 200 definitions, thresholds, inventory
+    and disposal).
+- id: ut-perkins-uas-guidance
+  sha256: "bbf8e28dd57e65a52edc642eafa530152148183a8e0a0f03f52ab18ca0a2a0b8"
+  url: https://schools.utah.gov/cte/_cte/perkins/UASGuidance.pdf
+  format: pdf
+  citation: 'USBE Memorandum for Record: Guidance for Perkins on Unmanned Aircraft Systems (UAS) Procurement
+    and Compliance (7 May 2026)'
+  title: Guidance for Perkins on Unmanned Aircraft Systems (UAS) Procurement and Compliance
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  currency_note: A memorandum for record dated 7 May 2026 as printed; linked under 'Helps' on the Board's
+    Perkins V page. Its date is not an effective date and is not set as one. Each page carries a page-size
+    picture; page 1 was viewed 2026-12-04 and shows the USBE letterhead, which is not transcribed (the
+    other pages' pictures were not viewed).
+  recheck: quarterly
+  why_relevant: USBE's CTE guidance on procuring unmanned aircraft systems (drones) with Perkins funds
+    after the FCC's equipment-authorization actions (FCC 25-1086 / DA-26-22).
+- id: ut-perkins-cdl-review
+  sha256: "dc904ab3b8c22e52be6e49f3e2ee86ded6a9e6754154b8b4f865fbbff4ff7544"
+  url: https://schools.utah.gov/cte/_cte/perkins/MORRequiredReviewCDL.pdf
+  format: pdf
+  citation: 'USBE Memorandum: Required Review of Commercial Driver''s License (CDL) Training Programs
+    (25 August 2026)'
+  title: Required Review of Commercial Driver's License (CDL) Training Programs
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - program-approval
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  currency_note: A memorandum dated 25 August 2026 as printed; linked under 'Helps' on the Board's Perkins
+    V page. Its date is not an effective date and is not set as one. pdfimages lists 153 pictures of about
+    10 pixels (bullet glyphs; not viewed), not transcribed.
+  recheck: quarterly
+  why_relevant: USBE's memorandum to LEAs and institutions of higher education requiring a review of CDL
+    training programs offered under Perkins-funded CTE.
+- id: ut-cte-pathways-list-2026
+  url: https://schools.utah.gov/cte/_cte/pathways/PathwaysList2026.pdf
+  format: pdf
+  citation: USBE Utah CTE Career Pathways, School Year 2026-2027
+  title: 'Utah CTE Career Pathways: Pathways to College & Career Readiness, School Year 2026-2027'
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - programs-of-study
+  - level-secondary
+  stub: true
+  stub_reason: 'The PDF is marked with an owner password that sets copy:no (pdfinfo: ''Encrypted: yes
+    (print:yes copy:no ...)'', fetched through the Fetcher on 2026-12-04). poppler reads its text, but
+    the owner set the permission against copying, so the file is held as a stub until the owner decides
+    whether it is mirrored. This is not one of the spec''s stub reasons (Corpus rules 6): the file is public
+    and fully readable, and it is held only because of the publisher''s copy permission (see the report). One page, 189 words.'
+  why_relevant: The list of state-recognized CTE career clusters and pathways for 2026-2027 that approved
+    programs must offer (R277-911, Perkins programs of study).
+- id: ut-perkins-methods-of-administration
+  url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVMethods.pdf
+  format: pdf
+  citation: USBE State of Utah Methods of Administration Plan (revised 2020; USBE approved September 3,
+    2020)
+  title: Methods of Administration Plan
+  doc_type: policy
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - governance
+  - special-populations
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'The PDF is marked with an owner password that sets copy:no (pdfinfo: ''Encrypted: yes
+    (print:yes copy:no ...)'', fetched through the Fetcher on 2026-12-04). poppler reads its text, but
+    the owner set the permission against copying, so the file is held as a stub until the owner decides
+    whether it is mirrored. This is not one of the spec''s stub reasons (Corpus rules 6): the file is public
+    and fully readable, and it is held only because of the publisher''s copy permission (see the report). Eight pages.'
+  why_relevant: 'Utah''s civil rights compliance plan for CTE subrecipients (OCR Methods of Administration
+    Guidelines): oversight and technical assistance.'
+- id: ut-cte-quality-review-specialist
+  url: https://schools.utah.gov/cte/_cte/programapproval/ProgramQualityReviewSpecialist.pdf
+  format: pdf
+  citation: USBE Utah CTE Program of Quality Review, Specialist Evaluation
+  title: 'Program of Quality Review: Specialist Evaluation'
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - program-approval
+  - accountability
+  - level-secondary
+  stub: true
+  stub_reason: 'The PDF is marked with an owner password that sets copy:no (pdfinfo: ''Encrypted: yes
+    (print:yes copy:no ...)'', fetched through the Fetcher on 2026-12-04). poppler reads its text, but
+    the owner set the permission against copying, so the file is held as a stub until the owner decides
+    whether it is mirrored. This is not one of the spec''s stub reasons (Corpus rules 6): the file is public
+    and fully readable, and it is held only because of the publisher''s copy permission (see the report). Four pages.'
+  why_relevant: The standards the state CTE specialist applies in an on-site review of an LEA's CTE program,
+    the companion of ut-cte-quality-review-administration.
+- id: ut-cte-credentials-of-value
+  url: https://schools.utah.gov/cte/_cte/pathways/CredentialsOfValue.pdf
+  format: pdf
+  citation: 'USBE Career and Technical Education: Credentials of Value (CTE Skill Certificate Exams)'
+  title: Credentials of Value
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - credentials
+  - level-secondary
+  stub: true
+  stub_reason: The two pages are a grid of about nine columns of course and exam names set side by side
+    across the page; the shared PDF reader (pdftotext -layout) prints the columns interleaved on each
+    line (known gap, wave 5), so the list would not be a faithful copy. Held as a stub, not patched locally.
+  why_relevant: The list of CTE skill certificate exams and industry exams that earn skill-certification
+    funding under R277-911-8, by career cluster.
+- id: ut-cte-state-funding-minimum-requirements
+  url: https://schools.utah.gov/cte/_cte/perkins/CTEStateFundingMinimumRequirements.pdf
+  format: pdf
+  citation: 'USBE State Funding - HS Programs: Minimum requirement for approved CTE program'
+  title: State Funding - HS Programs
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - funding
+  - program-approval
+  - level-secondary
+  stub: true
+  stub_reason: 'The one page is a slide whose table is a picture (pdfimages lists two images; the page
+    image was viewed 2026-12-04): the text layer holds only the heading and the footer. There is no OCR.
+    The same minimums are printed in R277-911.'
+  why_relevant: The table of minimum requirements (WPU, CTSO, cluster areas, courses, pathway concentration
+    and completion) for an approved high school CTE program or tech center.
+- id: ut-perkins-local-application-consortium-fy2027
+  url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVApplicationConsortium2027.pdf
+  format: pdf
+  citation: 'USBE Perkins V Local Application: Consortium, Fiscal Year 2027'
+  title: 'Perkins V Local Application: Consortium, Fiscal Year 2027'
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A blank application form with a cover page and entry fields (fetched through the Fetcher
+    on 2026-12-04): a form or template is a stub (spec, Out).'
+  why_relevant: Perkins V local application form for eligible recipients.
+- id: ut-perkins-local-application-single-entity-fy2027
+  url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVApplicationSingleEntity2027.pdf
+  format: pdf
+  citation: 'USBE Perkins V Local Application: Single Entity, Fiscal Year 2027'
+  title: 'Perkins V Local Application: Single Entity, Fiscal Year 2027'
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A blank application form with a cover page and entry fields (fetched through the Fetcher
+    on 2026-12-04): a form or template is a stub (spec, Out).'
+  why_relevant: Perkins V local application form for eligible recipients.
+- id: ut-perkins-local-application-special-project-fy2027
+  url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVApplicationSpecialProject2027.pdf
+  format: pdf
+  citation: USBE Special Project Grant FY27 Application
+  title: Special Project Grant FY27 Application
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A blank application form with a cover page and entry fields (fetched through the Fetcher
+    on 2026-12-04): a form or template is a stub (spec, Out).'
+  why_relevant: Perkins V local application form for eligible recipients.
+- id: ut-perkins-capital-equipment-request
+  url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVCapitalEquipment2027.pdf
+  format: pdf
+  citation: USBE Capital Equipment Approval Request
+  title: Capital Equipment Approval Request
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A blank form or worksheet to be filled in (fetched through the Fetcher on 2026-12-04):
+    a form or template is a stub (spec, Out).'
+  why_relevant: Form an LEA submits for prior approval of a capital equipment purchase under Perkins.
+- id: ut-perkins-needs-assessment-worksheets
+  url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVNeedsAssessmentWorksheets2025.pdf
+  format: pdf
+  citation: USBE FY25 Comprehensive Local Needs Assessment Worksheets (Appendix A)
+  title: FY25 Comprehensive Local Needs Assessment Worksheets (Appendix A)
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A blank form or worksheet to be filled in (fetched through the Fetcher on 2026-12-04):
+    a form or template is a stub (spec, Out).'
+  why_relevant: Worksheets for the comprehensive local needs assessment.
+- id: ut-perkins-data-review-improvement-plan
+  url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVDataReviewImprovementPlan.pdf
+  format: pdf
+  citation: USBE Perkins Performance LDPLs Data Review
+  title: Perkins Performance LDPLs Data Review
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A blank form or worksheet to be filled in (fetched through the Fetcher on 2026-12-04):
+    a form or template is a stub (spec, Out).'
+  why_relevant: Form an LEA completes for each missed local performance level.
+- id: ut-cte-regional-pathway-agreement
+  url: https://schools.utah.gov/cte/_cte/pathways/RegionPathwayAgreement.pdf
+  format: pdf
+  citation: USBE Regional Career Pathway/Program of Study (POS) Agreement
+  title: Regional Career Pathway/Program of Study (POS) Agreement
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A two-page blank agreement with entry fields (fetched through the Fetcher on 2026-12-04):
+    a form or template is a stub (spec, Out).'
+  why_relevant: The blank agreement form that secondary and postsecondary partners sign for a region's
+    pathway.
+- id: ut-perkins-equipment-inventory-template
+  url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVEquipmentInventoryTemplate.xlsx
+  format: xlsx
+  citation: USBE Perkins V Equipment and Supplies Requirements (Inventory Template)
+  title: Equipment and Supplies Requirements (Inventory Template)
+  doc_type: procedure
+  jurisdiction: utah
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'An Excel template (.xlsx): a blank template is a stub (spec, Out) and the corpus has no
+    .xlsx reader. Not requested in this run; the title is the link text on the Perkins V page.'
+  why_relevant: Spreadsheet template for the equipment inventory.
+- id: ut-ushe-board-policies
+  url: https://public.powerdms.com/Uta7295
+  format: html
+  citation: Utah Board of Higher Education Policies (PowerDMS public site)
+  title: Utah Board of Higher Education policy library
+  doc_type: policy
+  jurisdiction: utah
+  issuing_body: Utah Board of Higher Education
+  tags:
+  - governance
+  - program-approval
+  - level-postsecondary
+  - level-adult
+  stub: true
+  stub_reason: The address, which the Board's site (ushe.edu, linked from higheredutah.org; both fetched
+    2026-12-04) labels 'Policies', answered 200 with a 2,404-byte script shell (a PowerDMS application
+    with no policy text, as fetched through the Fetcher). No policy address was printed in the pages fetched,
+    so no CTE-specific policy could be named.
+  why_relevant: The Utah Board of Higher Education's policy library, which would hold its policies on
+    the technical colleges and technical education.
+- id: watch-ut-usbe-cte-home
+  url: https://schools.utah.gov/cte/index.php
+  format: html
+  citation: USBE, Career and Technical Education (CTE) home page
+  title: Career and Technical Education (CTE)
+  doc_type: procedure
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: USBE's CTE home page and the navigation to every CTE page reconciled here (Perkins V,
+    Program Approval, Funding, Educator Endorsements, Pathways, Work-Based Learning, First Credential).
+  jurisdiction: utah
+- id: watch-ut-usbe-perkins-v
+  url: https://schools.utah.gov/cte/perkinsv
+  format: html
+  citation: USBE, Perkins V page
+  title: Perkins V
+  doc_type: perkins_plan
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - governance
+  - combined-plan
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The eligible agency''s Perkins page: it links the Perkins V plan PDF, the Methods of
+    Administration plan, the local applications, forms, guidance (Helps), publications and performance
+    reports. Every link is reconciled in the seed list or left_out.'
+  jurisdiction: utah
+- id: watch-ut-usbe-program-approval
+  url: https://schools.utah.gov/cte/programapproval.php
+  format: html
+  citation: USBE, Program Approval page
+  title: Program Approval
+  doc_type: procedure
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - program-approval
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The page that states the CTE program approval process, the quality standards and the on-site
+    review, and links R277-911, the new-program application and the two review documents.
+  jurisdiction: utah
+- id: watch-ut-usbe-funding
+  url: https://schools.utah.gov/cte/funding.php
+  format: html
+  citation: USBE, CTE Funding page
+  title: Funding
+  doc_type: procedure
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - funding
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The page that links the federal and state CTE funding documents: Size, Scope and Quality,
+    the local applications and the allocation tables.'
+  jurisdiction: utah
+- id: watch-ut-usbe-educator-endorsements
+  url: https://schools.utah.gov/cte/educatorendorsements.php
+  format: html
+  citation: USBE, CTE Educator Endorsements page
+  title: Educator Endorsements
+  doc_type: procedure
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - educators
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The page that lists the CTE endorsement application for each endorsement area, the occupational
+    testing and the CTE Orientation course.
+  jurisdiction: utah
+- id: watch-ut-usbe-admin-rules
+  url: https://schools.utah.gov/adminrules/index.php
+  format: html
+  citation: USBE, Administrative Rules index (Effective Education Rules)
+  title: Administrative Rules
+  doc_type: rule
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The Board''s list of its effective rules, each by number and title: the rule index this
+    seed list was reconciled against row by row (R277-911, 914, 915 and 731 seeded; the rest in left_out
+    or out by subject).'
+  jurisdiction: utah
+- id: watch-ut-usbe-rules-in-process
+  url: https://schools.utah.gov/adminrules/administrativerules/rulesinprocess.php
+  format: html
+  citation: USBE, Rules in Process
+  title: Rules in Process
+  doc_type: rule
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Board's list of rules under review; on 2026-12-04 it lists R277-911 and R277-915.
+    An amendment becoming effective changes the seeded text.
+  jurisdiction: utah
+- id: watch-ut-usbe-documents-incorporated
+  url: https://schools.utah.gov/adminrules/administrativerules/documentsincorporated.php
+  format: html
+  citation: USBE, Documents Incorporated by Reference
+  title: Documents Incorporated by Reference
+  doc_type: rule
+  issuing_body: Utah State Board of Education (USBE), Career and Technical Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The list of documents the Board's rules incorporate; none is listed for R277-911, 914,
+    915 or 731 on 2026-12-04. A CTE document added there would be binding and would need a seed entry.
+  jurisdiction: utah
+left_out:
+- text: 'Utah''s own Perkins V plan PDF, https://schools.utah.gov/cte/_cte/perkins/PerkinsVPlan.pdf (linked
+    as ''Perkins V Plan'' on the Board''s Perkins V and Funding pages; 69 pages, cover ''Submitted: April
+    2020, Updated: Performance Targets 2024'', PDF modified 2025-10-28 per pdfinfo). Not mirrored: the
+    Perkins narrative sections it holds are the same text as the four portal blocks that are seeded (spot-checked
+    on the opening sentences of blocks a and b), the portal being the source of record for a combined
+    plan (spec, Perkins plans 4), and the file is marked with an owner password that sets copy:no (held for the owner''s decision, as the three copy:no
+    stubs are; not a spec reason for leaving a public file out). What
+    the PDF holds that the portal does not (a glossary of terms, assurances and certifications, a budget
+    and the state-determined performance levels) is the stub ut-perkins-plan-cover-assurances-budget.
+    The owner decides whether the PDF is mirrored as well.'
+- text: 'Local applications for fiscal year 2026 (Consortium, Single Entity and Special Project Grant:
+    PerkinsVApplicationConsortium2026.pdf, PerkinsVApplicationSingleEntity2026.pdf, PerkinsVApplicationSpecialProject2026.pdf),
+    linked on the Perkins V page: the year before the fiscal year 2027 forms, which are the stubs. Not
+    fetched. The Funding page''s ''Fiscal Year 2027, Local Application: Single Entity'' link points to
+    the 2026 file.'
+- text: 'Perkins V reports and publications linked on the Perkins V page: ''Utah Perkins V Performance:
+    Secondary Statewide 2025'' and ''2020 - 2024'', ''Postsecondary Statewide 2025'' and ''2020 - 2024''
+    (PerkinsVPerformanceSecondary2025.pdf, PerkinsVPerformanceSecondary.pdf, PerkinsVPerformancePostsecondary2025.pdf,
+    PerkinsVPerformancePostsecondary.pdf), ''Perkins V Data'' (GeneralPerkinsVData.pdf), ''Perkins V Major
+    Tenets'' (GeneralPerkinsVMajorTenets.pdf) and the ''Secondary Pathway Completion Infographic'' (SecondaryPathwayCompletionInfographic.pdf).
+    Out by type: reported data and publications, not instruments (spec, Out: self-reported reports). Not
+    fetched; the titles are the link texts.'
+- text: 'The Perkins V page''s Qualtrics surveys for the comprehensive local needs assessment (Business
+    and Industry, Families and Community, Secondary and Postsecondary Education, State and Government
+    Agencies) and the Program Approval page''s Educator Survey and Director Survey: survey forms on usbe.az1.qualtrics.com,
+    out by type (forms). Not requested.'
+- text: 'USBE Time and Effort General Guidance (https://schools.utah.gov/cte/_cte/perkins/TimeEffortGeneralGuidance.pdf,
+    11 pages, fetched 2026-12-04): general guidance on 2 CFR 200.430 time and effort certification for
+    every federal program; its text prints none of the CTE terms (''career and technical education'',
+    ''CTE'') and names Perkins V only in examples, so the inclusion test (domain.yml) is not met. Page
+    7 is two sample certification forms set as pictures.'
+- text: 'Perkins federal and state allocation tables on the Funding page (FederalBudget2025, 2026, 2027;
+    AllocationFederalBudget2025, 2026, 2027; state allocation tables AllocationOngoing, AllocationMaintenanceEffort,
+    AllocationSkills, AllocationSummerAgriculture, AllocationWorkBasedLearning for 2026 and 2027, AllocationComprehensiveCounseling2026,
+    all under /cte/_cte/funding/): yearly budget and allocation tables, data rather than an instrument
+    of this kind. Not fetched; the file names are those printed on the page.'
+- text: 'CTE educator endorsement application forms linked on https://schools.utah.gov/cte/educatorendorsements.php
+    (about 45 PDFs under /cte/_cte/endorsements/, one per endorsement area, for example FireScience.pdf,
+    fetched 2026-12-04 as a sample: an ''Endorsement Application'' form with entry fields, applicant signature
+    and the requirements for the associate and professional level), plus NOCTIOrderForm.pdf and PhotographyOrderForm.pdf:
+    forms, stubs by type (spec, Out). The endorsement requirements they print are CTE educator requirements;
+    the owner decides whether the requirement lists are wanted as documents. Only FireScience.pdf was
+    fetched; the other forms were not.'
+- text: 'USBE rules read and cut to their CTE-specific section only (spec, Out: general education law): R277-309
+    (Appropriate Licensing and Assignment of Teachers) is seeded as section R277-309-4 (ut-r277-309-4: CTE license
+    area of concentration for an educator assigned to a CTE class), and R277-705 (Secondary School Completion and
+    Diplomas) as section R277-705-6 (ut-r277-705-6: the Career Development Credential''s CTE Work Based Learning
+    internship and CTE pathway concentration). The other sections of those two rules are general education law and
+    are not mirrored. R277-309-2 (definition of license areas of concentration, which names career and technical
+    education) and R277-309-3(1) also print the phrase, but only in a list of areas shared with every other subject,
+    and are left to the rule''s own page. R277-311 (Specialized Endorsements; ''Career and Technical Education'' is one
+    of four license areas that may hold the driver education endorsement, R277-311-3(1)(d)) and R277-701 (Early
+    College Programs; CTE is one of eight subjects a concurrent enrollment course may be in, R277-701-8(6)(h)) are not CTE-specific sections, so no slice was cut. Fetched and read on 2026-12-04 to decide;
+    the owner may ask for more slices.'
+- text: 'USBE rules out by subject: R277-333 Registered Apprenticeship Program for Teachers (educator
+    preparation; apprenticeship is in no corpus), R277-438 Dual Enrollment (corpus 4), R277-733 Adult
+    Education Programs (corpus 2), R277-921 Strengthening College and Career Readiness Program (fetched
+    2026-12-04: it prints none of the CTE terms), R277-462 and R277-464 (school counseling, general),
+    and every other rule on the Board''s Effective Education Rules list (R277-100 to R277-933), which
+    neither names CTE in its title nor was found to be CTE law. Not fetched unless named above.'
+- text: 'R277-916 College and Career Awareness: named in the related-rules sidebar of R277-911 but absent
+    from the Board''s Effective Education Rules list on 2026-12-04, so not requested (an address built
+    from the rule number would be a guess).'
+- text: 'Utah Code sections found and not seeded: 53G-7-902 (Public or private school internships) and
+    53G-7-904 (Internship programs, background checks), the authority for R277-915, print ''work experience
+    and career exploration programs'' but none of the CTE terms in domain.yml (adding ''career exploration''
+    would admit unrelated provisions in other states); 53G-11-402 (background checks, general); 53H-13-202
+    (State online career counseling program; title only). Fetched 2026-12-04: 53G-7-902, 53G-7-904, 53G-11-402.
+    The Utah Code was walked by its title, chapter and part pages for Titles 53E, 53F and 53H only (Chapters
+    53E-3, 53E-10, 53F-2, 53H-1, 53H-3, 53H-4, 53H-5, 53H-13),
+    not by a search. Not walked: Title 53G was listed (its Chapters 1 to 11, among them Chapter 10, Curriculum
+    Participation and Requirements) but no 53G chapter page was opened; 53G sections were reached only
+    through three section links printed on rule pages (53G-7-902, 53G-7-904, 53G-11-402). Title 53E, Chapter 3,
+    Part 8 (Implementing Federal or National Education Programs) was listed on its chapter page and not opened. CTE provisions in sections
+    whose titles do not say so may have been missed, and Chapter 53H-1 (the Board of Higher Education''s
+    own powers) was listed but not read section by section. The owner may supply more.'
+- text: 'Utah Code Title 53H, Chapter 4 Parts 10 to 17 (the individual technical colleges'' sections)
+    and Title 53H, Chapter 3 other parts: institution-level or general higher education law, listed on
+    the chapter pages and not read; the system-wide technical college law is Part 12 (seeded). Title 53B,
+    which the Board''s pages and the plan still cite in places (for example 53B-16-402 on the Work-Based
+    Learning page), is not on the Code''s title list of 2026-12-04 (Title 53H, Higher Education, replaced
+    it).'
+- text: 'Utah''s other CTE-related web pages on schools.utah.gov, fetched 2026-12-04 and read: Special
+    Populations (/cte/specialpopulations.php), Articulation Agreements (/cte/pathways/articulationagreements.php),
+    Standards and Procedures (/cte/pathways/standardsprocedures.php, which names a Regional Pathway Implementation
+    Plan ''Guide'' it does not link), Work-Based Learning Law (/cte/wbl/law.php) and First Credential
+    Program (/cte/firstcredentialprogram/index.php, which links an Implementation Grant Application and
+    flyers): explanatory web pages that are not themselves instruments (the First Credential page''s grant
+    application is a form). The Work-Based Learning page cites superseded section numbers (53A-28-102).
+    Other navigation rows of the CTE home page were not opened: CTE Career Clusters, CTE Supporting Programs,
+    Directors Corner, Calendar, Publications (CTE Month, Print), Resources (Data Resources, Safety, Scholarships
+    and Tuition Awards, Summer Conference), Contact Us and the Work-Based Learning calendar, contact,
+    courses, listserv and resources pages.'
+- text: 'The Utah System of Higher Education''s Concurrent Enrollment Master List (https://ushe.edu/concurrent-enrollment-master-list/),
+    linked from the Articulation Agreements page and the plan: concurrent enrollment is corpus 4. Not
+    fetched. ushe.edu''s ''Program Alignment'' page was fetched 2026-12-04 and prints no CTE instrument.'
+- text: 'http://www.utech.edu/ (the Utah System of Technical Colleges site, printed in the plan''s block
+    b): the request failed DNS resolution through the Fetcher on 2026-12-04 (''Temporary failure in name
+    resolution''), so it is unreachable from this run; no address on it could be named. Any Board of Higher
+    Education or technical college policy on technical education is behind the stub ut-ushe-board-policies.'
+- text: 'The Board''s Rules in Process page lists R277-911 and R277-915 (amendments under review on 2026-12-04,
+    and R277-915 twice); the seeded text is the rule as currently posted. The Office of Administrative
+    Rules (adminrules.utah.gov) was not requested as a source for any rule: the only rule address any
+    fetched page printed there is the eRules page for R277-911 (in the redirect page rules.utah.gov answered),
+    and the Board''s own rule pages are an official source of the same text. Whether the eRules text differs
+    from the Board''s page is unverified.'
+- text: 'Executive orders in force on CTE: none seeded and none searched. No page fetched in this run
+    printed an address for the Governor''s executive orders, and an address built from an order number
+    or a site pattern would be a guess, so the owner must supply the address or confirm that no executive
+    order on CTE is in force. The same holds for the Utah Perkins Executive Committee''s own materials
+    and for the Utah Administrative Code titles of other agencies: no address was printed in a fetched
+    page.'
