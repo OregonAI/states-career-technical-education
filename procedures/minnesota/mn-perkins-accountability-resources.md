@@ -11,7 +11,7 @@ issuing_body: Minnesota State System Office, Academic Affairs Division (Career a
 source_url: https://www.minnstate.edu/system/cte/consortium-resources/accountabilityresources.html
 source_format: html
 retrieved: '2026-11-19'
-source_sha256: 2a7526d88f0ed418988d430a7704a145cc2b0dbd2014df99cd9ab4548edb2e7b
+source_sha256: fc2ab22789253ed5d3be1b67b576c6ef6892dea608980bd4099e4a8575ce37eb
 effective_date: null
 source_version: ''
 status: current
@@ -112,17 +112,17 @@ Year 4 | 2022–2024 |  |  |  |  |  | Enter | Track | Complete/Report
 Disaggregate Data Reporting
 Disaggregated data for participant and concentrator enrollment are reported by gender, race/ethnicity category and special population groups crossed with career clusters. For the accountability indicators, disaggregate data are reported by gender, race/ethnicity category, special population group and career clusters. Additional disaggregate data are only available through the system’s secure reporting site that requires system login credentials (Postsecondary Data Site).
 Special Population Groups
-1. Individuals with disabilities
-2. Individuals from economically disadvantaged families, including low-income youth and adults
-3. Individuals preparing for non-traditional field
-4. Single parents, including single pregnant women
-5. Out-of-workforce individuals
-6. English learners
-7. Homeless individuals described in section 725 of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11434a)
-8. Youth who are in, or have aged out of, the foster care system
-9. *Youth with a parent who—
-  1. Is a member of the armed forces (as such term is defined in section 101(a)(4) of title 10, United States Code); and
-  2. Is on active duty (as such term is defined in section 101(d)(1) of such title).
+A. Individuals with disabilities
+B. Individuals from economically disadvantaged families, including low-income youth and adults
+C. Individuals preparing for non-traditional field
+D. Single parents, including single pregnant women
+E. Out-of-workforce individuals
+F. English learners
+G. Homeless individuals described in section 725 of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11434a)
+H. Youth who are in, or have aged out of, the foster care system
+I. *Youth with a parent who—
+  i. Is a member of the armed forces (as such term is defined in section 101(a)(4) of title 10, United States Code); and
+  ii. Is on active duty (as such term is defined in section 101(d)(1) of such title).
 *Note that for postsecondary reporting, no data source has been identified for reporting on youth with a parent who is a member of the armed forces and is on active duty. Also note that “youth” includes only students between ages 14–24 in postsecondary Perkins V reporting.
 CIP Program
 This represents the CIP Code of the primary academic program in which concentrators in a cohort are being reported/included. The primary academic program is determined through a series of decisions based on the student’s declared majors and/or earned awards within the cohort timeframe, with Perkins-eligible status and the nontraditional status of a program influencing the priority given to a program if there are multiple majors declared or awards earned. An academic program is designated as a “CTE” program if the Perkins-eligible status connected to the CIP Code of the program is “Y”.

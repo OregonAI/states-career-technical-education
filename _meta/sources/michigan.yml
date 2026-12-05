@@ -508,14 +508,7 @@ sources:
   - level-postsecondary
   recheck: monthly
   stub: true
-  stub_reason: 'The page was fetched (HTTP 200, 2026-12-04) but the shared HTML reader (src/html_reader.py) cannot read it: the
-    whole order sits in one layout table cell, and the reader renders a table row as one line, so the 13,776-character order
-    comes out as 4 lines with the paragraphs run together and the archive''s release-date row cannot be dropped. Reading it
-    needs a layout-table option in the shared reader, which a state module may not add or copy (workflow rule, recorded in the
-    wave report as a shared defect). The evidence is tests/fixtures/michigan/eo-2007-04.html, cut from the fetched bytes. The
-    order is the Perkins eligible agency designation (the State Board of Education) and the move of secondary CTE to the
-    Department of Education, effective July 1, 2007. The Legislature also compiles it as E.R.O. No. 2007-1 at MCL 388.998 (not
-    seeded; see left_out).'
+  stub_reason: 'The page was fetched (HTTP 200, 2026-12-04) but the shared HTML reader (src/html_reader.py) cannot read it: the whole order sits in one layout table cell, and the reader renders a table row as one line, so the 13,776-character order comes out as 4 lines with the paragraphs run together and the archive''s release-date row cannot be dropped. Reading it needs a layout-table option in the shared reader, which a state module may not add or copy (workflow rule, recorded in the wave report as a shared defect). The evidence is tests/fixtures/michigan/eo-2007-04.html, cut from the fetched bytes. The order is the Perkins eligible agency designation (the State Board of Education) and the move of secondary CTE to the Department of Education, effective July 1, 2007. The Legislature also compiles it as E.R.O. No. 2007-1 at MCL 388.998 (not seeded; see left_out). Update (#97, 2026-12): src/html_reader.py now reads this layout table as paragraphs (a table is layout when it carries role=presentation or when it is borderless, has no header cell and has a column-spanning cell of three paragraphs or more). The snapshot _meta/snapshots/mi-eo-2007-04.html is not on main (withdrawn with the stub); tests/fixtures/michigan/eo-2007-04.html and git history (commit 1b68200) hold the same bytes (sha256 71a5dfc9...), but no snapshot was restored offline. To lift: restore or re-fetch the snapshot, delete this stub, run the ingester.'
   why_relevant: Designates the State Board of Education as Michigan's eligible agency under the Perkins Act and the sole state
     agency for CTE administration, delegates postsecondary CTE responsibilities to the Department of Labor and Economic Growth,
     and transfers administration of secondary CTE to the Department of Education, effective July 1, 2007. Held only as a stub

@@ -14,7 +14,7 @@ issuing_body: Alabama State Department of Education (ALSDE), with the Alabama Co
 source_url: https://wioaplans.dol.gov/node/688341
 source_format: html
 retrieved: '2026-11-20'
-source_sha256: 87df9004e7d9295a2461ddd85a721d2255b20b907626bdf6050f666e73cc4e33
+source_sha256: dfc82a43019e8368d2339ac430f9152d0701c6f80ee673856e9bb9be47a6e85e
 effective_date: null
 source_version: ''
 status: current
@@ -29,7 +29,12 @@ conversion_notes: 'Text taken from the portal node for the block: the plan and s
   blocks (a change of up to two words in a row inside the run, such as a footnote mark''s digit, is tolerated).
   A paragraph that begins with a run of twelve or more of the prompt''s words and goes on with the state''s
   own has the run cut and the state''s own words kept whole. Images are written as [Image: alternative
-  text].'
+  text]. The reader also drops a block that opens with the Guide''s own item code (`II.B.2.c.`) and is
+  the Guide''s words or most of them, one whose footnote number the state typed ahead of the Guide''s
+  footnote, and a lead-in line of under five words that reads on into a dropped block after it; a run
+  of the prompt at the head of a paragraph is cut only where it ends at the end of one of the prompt''s
+  blocks, so a bullet of the state''s own that opens in the Guide''s words is kept whole. An image with
+  no alternative text is written as [Image].'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -246,7 +251,6 @@ The Alabama Community College System’s Division of Adult Education works colla
 - Youth with a parent who is a member of the armed services and is on active duty
   - Students with IEPs will be provided accommodations based on the recommendations and requirements in the IEP and Career Tech Implementation Plan.
   - Students who are members of special populations, but do not have an IEP, an ELP, 504 plan, or other mandated plan for accommodations will be offered appropriate accommodations for their individual needs.
-4. Preparing Teachers and Faculty
 The Alabama Department of Education (ALSDE) will provide alternative methods of certification to recruit teachers from business and industry. ALSDE will utilize the Southern Regional Education Board (SREB) to implement Teach to Lead as Alabama’s New Teacher Institute professional development for teachers who choose to enter the teaching profession via alternate routes. Teach to Lead is divided into four learning institutes in which new teachers are able to learn teaching basics and how to accommodate special populations. In the annual Perkins electronic grant application, each eligible agency will be required to describe a plan to recruit, to retain, and to train personnel. ALSDE will offer support to LEAs through national, state, and regional conferences. Program specific specialists are available to provide technical assistance either at the request of a CTE director or after a Quality Assurance Visit. The Standards and Accountability section of the Career and Technical Section will coordinate technical assistance after Quality Assurance Visits (EQIP) to ensure any findings are addressed. The CTE section will coordinate with the Special Education Services Section to ensure accommodations and modifications are made to make CTE programs accessible to students with special needs. ALSDE will host an annual New Administrator’s Institute to support new career and technical education administrators and three meetings to support all career and technical education administrators.
 Alabama Community College System faculty will be given the opportunity to attend The Alabama Department of Education’s CTE Professional Development Conference. Several sessions are content specific and not only allow our ACCS faculty to be made aware of best practices, they are provided examples of how they can utilize them in their classrooms and labs.
 In addition, ACCS career and technical education instructional personnel are given opportunities to attend one- and two-day workshops, where they are able to collaborate on strategies they employ to best serve students, including those who are identified as being a part of a special population.
@@ -254,4 +258,4 @@ ACCS CTE deans and college financial personnel have two opportunities each year 
 
 ## Curator notes
 
-Text taken from the portal node for the block: the plan and section names and the node heading the page prints, then the state's narrative (the node's current answer), one line per paragraph, list item ('- ' or 'n. ') and table row (cells joined by ' | '). The federal Plan Guide's prompt, which the portal prints apart from the answer, is left out, and so is each paragraph or list item of the narrative that repeats it (Alabama pasted many of the prompts into its answer, with its own item numbers and sub-item letters): a block whose words, ignoring case, punctuation, a leading item number and any one-letter word, are a run of the prompt, or all but a word or two of one of the prompt's own blocks (a change of up to two words in a row inside the run, such as a footnote mark's digit, is tolerated). A paragraph that begins with a run of twelve or more of the prompt's words and goes on with the state's own has the run cut and the state's own words kept whole. Images are written as [Image: alternative text].
+Text taken from the portal node for the block: the plan and section names and the node heading the page prints, then the state's narrative (the node's current answer), one line per paragraph, list item ('- ' or 'n. ') and table row (cells joined by ' | '). The federal Plan Guide's prompt, which the portal prints apart from the answer, is left out, and so is each paragraph or list item of the narrative that repeats it (Alabama pasted many of the prompts into its answer, with its own item numbers and sub-item letters): a block whose words, ignoring case, punctuation, a leading item number and any one-letter word, are a run of the prompt, or all but a word or two of one of the prompt's own blocks (a change of up to two words in a row inside the run, such as a footnote mark's digit, is tolerated). A paragraph that begins with a run of twelve or more of the prompt's words and goes on with the state's own has the run cut and the state's own words kept whole. Images are written as [Image: alternative text]. The reader also drops a block that opens with the Guide's own item code (`II.B.2.c.`) and is the Guide's words or most of them, one whose footnote number the state typed ahead of the Guide's footnote, and a lead-in line of under five words that reads on into a dropped block after it; a run of the prompt at the head of a paragraph is cut only where it ends at the end of one of the prompt's blocks, so a bullet of the state's own that opens in the Guide's words is kept whole. An image with no alternative text is written as [Image].

@@ -128,3 +128,42 @@ def test_only_a_state_that_names_bold_italics_as_its_prompt_mark_drops_a_paragra
     own = "<p><strong><em>Our own words set in bold italics.</em></strong></p>"
     assert "Our own words set in bold italics." not in with_paragraph(own, bold_italic=True)
     assert "Our own words set in bold italics." in with_paragraph(own)
+
+
+# ---- the prompt rule on the blocks stubbed for it in #97 (real bytes: the committed snapshots) -------------------------
+
+def va(block):
+    return lines_of(f"va-perkins-plan-{block}")
+
+
+def test_a_bullet_of_the_states_own_that_begins_in_the_guides_words_is_kept_whole():
+    """Virginia's block b lists the State Leadership activities, and the first bullet starts with a dozen words of the
+    Guide's own wording and goes on in the state's. The run is not a whole block of the prompt, so it is not a pasted
+    prompt followed by an answer and nothing is cut from the bullet."""
+    lines = va("b")
+    assert ("- Preparation for nontraditional fields in current and emerging professions, programs for special populations, "
+            "and other activities that expose students, including special populations, to high-skill, high-wage, or "
+            "in-demand occupations that result in postsecondary certificates") in " ".join(lines)
+    assert ("- Include the opportunity for secondary education students to participate in dual or concurrent enrollment "
+            "programs or other ways to acquire postsecondary education credits.") in lines
+
+
+def test_the_guide_item_labels_the_state_typed_before_its_prompts_do_not_hide_them():
+    """Virginia typed the Guide's own item codes (`II.B.2.c.vi.`) before the prompts it pasted into block b."""
+    lines = va("b")
+    assert not [l for l in lines if l.startswith("II.B.")]
+
+
+def test_a_footnote_number_the_state_typed_before_the_guides_footnote_does_not_hide_it():
+    """South Dakota's block b pastes the Guide's footnote about the `section 132` typographical error as two paragraphs, the
+    first headed by the footnote's number (`7`, set in spaces, not the portal's `1`)."""
+    lines = lines_of("sd-perkins-plan-b")
+    assert not [l for l in lines if "typographical error" in l or l.startswith(("134. Therefore", "Therefore, eligible agencies"))]
+
+
+def test_the_words_a_state_set_before_a_pasted_text_box_are_dropped_with_it_when_they_read_on_into_it():
+    """Texas's block d pastes the Guide's Text Box 7 with its lead-in `PUBLIC COMMENT.—` in a list of its own: three
+    words, and a state's own three words stay (`Secondary`), but these read on into the box that follows in the prompt."""
+    lines = lines_of("tx-perkins-plan-d")
+    assert not [l for l in lines if "PUBLIC COMMENT" in l or "Text Box 7" in l]
+    assert "TEA solicited public comment regarding SDPLs from February 9, 2024–April 9, 2024, per section 113(b)(3)(B)." in lines
