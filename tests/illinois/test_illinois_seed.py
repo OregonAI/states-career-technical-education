@@ -97,7 +97,7 @@ def test_no_stub_header_or_left_out_item_says_the_general_assemblys_host_refuses
 
 def test_the_school_code_sections_are_cut_from_article_pages_on_www_ilga_gov_and_open_on_their_own_heading():
     ilcs = [s for s in SOURCES if s["id"].startswith("il-ilcs-")]
-    assert [s["citation"] for s in ilcs] == ["105 ILCS 5/2-3.210", "105 ILCS 5/10-19.05", "105 ILCS 5/27-610"]
+    assert [s["citation"] for s in ilcs] == ["105 ILCS 5/2-3.175", "105 ILCS 5/2-3.210", "105 ILCS 5/10-19.05", "105 ILCS 5/27-610"]
     for s in ilcs:
         assert not s.get("stub") and s["format"] == "html" and s["doc_type"] == "statute"
         assert s["url"].startswith("https://www.ilga.gov/legislation/ILCS/details?") and "ActID=1005" in s["url"]
@@ -118,3 +118,26 @@ def test_the_unseeded_school_code_and_rule_sections_are_named_with_their_reason(
     for name in ["2-3.175", "27-605", "27.500", "Postsecondary and Workforce Readiness Act", "Dual Credit Quality Act"]:
         assert name in text, name
     assert "renumbered" in text.lower() and "27-22.05" in text and "2-3.206" in text and "2-3.210" in text
+
+
+def test_2_3_175_is_held_under_the_apprenticeship_scope_rule_and_its_text_ties_to_school_and_college():
+    """Owner ruling 2026-12-05: held when apprenticeship is part of a secondary or postsecondary CTE program. The section's own
+    text (read from the held Article 2 page) has high school or college related instruction, a diploma and a graduation waiver."""
+    s = next(s for s in SOURCES if s["citation"] == "105 ILCS 5/2-3.175")
+    assert s["id"] == "il-ilcs-105-5-2-3-175" and not s.get("stub")
+    text = (ROOT / "_meta" / "snapshots" / f"{s['id']}.txt").read_text(encoding="utf-8")
+    assert text.startswith("(105 ILCS 5/2-3.175)\nSec. 2-3.175. Registered apprenticeship program.")
+    assert "met either by a high school or a public community college" in text and "high school diploma" in text
+    assert "2-3.176" not in text
+    other = next(s for s in SOURCES if s["citation"] == "105 ILCS 5/2-3.210")
+    assert s["url"] == other["url"]            # the same Article 2 page
+
+
+def test_27_605_and_27_500_are_left_out_with_the_owner_ruling_the_address_and_what_27_500_is():
+    items = [" ".join(i["text"].split()) for i in SEED["left_out"]]
+    t605 = next(i for i in items if "27-605" in i and "owner ruling 2026-12-05" in i)
+    assert "SeqStart=177500000" in t605           # the Article 27 page that prints it
+    t500 = next(i for i in items if "27.500" in i and "Group 5" in i)
+    assert "no address" in t500 and "not requested" in t500
+    assert "OPEN QUESTION FOR THE OWNER: the scope test is applied two ways" not in " ".join(items)
+    assert "apprenticeship scope rule" in " ".join(items)
