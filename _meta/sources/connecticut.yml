@@ -6,16 +6,20 @@
 # matched as whole lines ignoring case and spacing; the state's to_text hook cuts from the first such line to the line before the first later
 # section_end_before line, and the value "(end of file)" runs the last block (Appendix O) to the end. Sections III (assurances) and IV (budget form)
 # and Appendix E (a blank form) are not documents (see left_out and the stub ct-perkins-plan-app-e). The PDF has no federal Plan Guide prompt layer to cut.
-# The six statute sections are cut from one chapter page of the General Statutes (https://www.cga.ct.gov/current/pub/chap_164.htm, Chapter 164,
-# 'Educational Opportunities'), read through the Fetcher on 2026-12-04 after PR #90 added the host's TLS chain supplement; the chapter page prints
-# no edition label (the committed snapshots are that page, sha256 fd006ff9f39e7f874fba8d772801950a7fb57b33ffcd57601dd8f0187ab6caaa).
-# Each section's slice runs from the line that begins its 'Sec. n.' heading to the line before the next section's heading, or before a Part heading
-# if one comes first. Read the same day but not kept in the repo (they are not documents; the sha256 of the bytes read is given so the claims can be
+# The statute sections (40) are cut from the General Assembly's chapter 164, 'Educational Opportunities'. Thirty-seven are cut from the chapter page
+# (https://www.cga.ct.gov/current/pub/chap_164.htm), read through the Fetcher on 2026-12-04 after PR #90 added the host's TLS chain supplement; the page prints
+# no edition label (the committed snapshots are that page, sha256 fd006ff9f39e7f874fba8d772801950a7fb57b33ffcd57601dd8f0187ab6caaa). The first six (10-20a, 10-21a,
+# 10-21g, 10-64, 10-65, 10-65b) were seeded on 2026-12-04; 31 more were seeded on 2026-12-05 by owner decision from that same committed page, with no new
+# request. Each chapter-page slice runs from the line that begins its 'Sec. n.' heading to the line before the next heading ('Sec. n.' or a printed range
+# such as 'Secs. 10-95b to 10-95d.'), or before a Part heading if one comes first.
+# Three sections are cut from the 2026 Supplement's chapter 164 page instead (https://www.cga.ct.gov/2026/sup/chap_164.htm, sha256
+# 149e95830ccf848ff20a2c4da824b74237c5229ddb3fac7be82eaec27041a7d0, 43 sections, fetched through the Fetcher on 2026-12-05, one request, the same hash as on 2026-12-04):
+# 10-21j, 10-95r and 10-98b, because the Supplement prints them with a 2025 public act the chapter page predates, so the chapter page's text is not current.
+# The Supplement page is the snapshot of each of the three; 10-98b is the page's last section, so its slice ends at '(end of file)'.
+# Read the same day but not kept in the repo (they are not documents; the sha256 of the bytes read is given so the claims can be
 # checked against a fresh fetch): the Legislature's titles page (https://www.cga.ct.gov/current/pub/titles.htm?ver=25, sha256
 # f5ce9d0c8d1a8e3fc4be839304bbad2646fbce4d2807ff3cf42e0a546bfbb5ea) printed "Revised to January 1, 2025"; the chapter page's own note says to see the
-# 2026 Supplement (revised to January 1, 2026) for statutes amended in the 2025 sessions, and the Supplement's chapter 164 page
-# (https://www.cga.ct.gov/2026/sup/chap_164.htm, sha256 149e95830ccf848ff20a2c4da824b74237c5229ddb3fac7be82eaec27041a7d0, 43 sections) prints
-# none of these six sections, so the chapter page's text stands. eregulations.ct.gov answered 403, so no regulation text was read.
+# 2026 Supplement (revised to January 1, 2026) for statutes amended in the 2025 sessions. eregulations.ct.gov answered 403, so no regulation text was read.
 # No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
 sources:
 - id: ct-perkins-plan-cover
@@ -544,6 +548,23 @@ sources:
     section_start: O. Sample Career Pathway
     section_end_before: (end of file)
   why_relevant: 'Appendix O: a sample career pathway and the list of Connecticut dual credit opportunities for it.'
+- id: ct-statute-10-18e
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-18e
+  title: Uniform standards and curriculum for career technical education programs
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-18e.'
+    section_end_before: 'Sec. 10-18f.'
+  why_relevant: 'Requires the Department of Education to develop and update uniform standards and curriculum for all career technical education programs offered by local and regional boards of education, aligned with any relevant professional certification requirements, and to give those boards technical assistance.'
 - id: ct-statute-10-20a
   sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
   url: https://www.cga.ct.gov/current/pub/chap_164.htm
@@ -565,6 +586,78 @@ sources:
   why_relevant: Lets boards of education, the Technical Education and Career System, postsecondary institutions and regional educational
     service centers establish career pathway programs leading to a Connecticut career certificate, approved by the Commissioners
     of Education and Labor.
+- id: ct-statute-10-20b
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-20b
+  title: 'Connecticut career certificate. Compliance with state and federal laws and regulations. Student and employer requirements. Compensation'
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-20b.'
+    section_end_before: 'Sec. 10-20c.'
+  why_relevant: 'Sets the employment rules for students in a program leading to a Connecticut career certificate: state and federal employment law applies, students may not replace employees, and their employment is paid unless the Labor Commissioner approves a written request.'
+- id: ct-statute-10-20c
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-20c
+  title: 'Issuance of Connecticut career certification. Credit for program'
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - credentials
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-20c.'
+    section_end_before: 'Sec. 10-20d.'
+  why_relevant: 'Has the Commissioner of Education and the Labor Commissioner jointly issue the Connecticut career certificate to students who complete a career certificate program, and sets the elective credit for 120 hours of work-based instruction at the secondary level.'
+- id: ct-statute-10-20d
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-20d
+  title: Grants for support of Connecticut career certificate programs
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-20d.'
+    section_end_before: 'Sec. 10-20e.'
+  why_relevant: 'Authorizes grants, within appropriations, to postsecondary institutions, regional workforce development boards, regional educational service centers and others to support career certificate programs, allows repayment of misused grants and requires a biennial program evaluation report.'
+- id: ct-statute-10-20e
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-20e
+  title: Awarding of grants
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-20e.'
+    section_end_before: 'Sec. 10-20f.'
+  why_relevant: 'Tells each state agency that gives a grant to create jobs or provide job training to give priority to employers that establish programs leading to a Connecticut career certificate.'
 - id: ct-statute-10-21a
   sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
   url: https://www.cga.ct.gov/current/pub/chap_164.htm
@@ -602,6 +695,42 @@ sources:
     section_end_before: 'Sec. 10-21h.'
   why_relevant: A Department of Education pilot for job shadowing and internships for high school students and externships for
     teachers, including in the technical education and career schools.
+- id: ct-statute-10-21j
+  sha256: "266da3a6175e5e612efa41b2948bd38fc6c527c94fa1f56946f843b6a487faff"
+  url: https://www.cga.ct.gov/2026/sup/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-21j
+  title: Connecticut Apprenticeship and Education Committee
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - governance
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-21j.'
+    section_end_before: 'Sec. 10-21l.'
+  why_relevant: 'Sets up the Connecticut Apprenticeship and Education Committee to coordinate pre-apprenticeship and apprenticeship training integration and funding for career technical education programs in high schools and higher education, and has the Department of Education introduce students to those careers and write a best practices guide for boards of education. Cut from the 2026 Supplement, which amends it: the chapter page''s text is not current.'
+- id: ct-statute-10-21n
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-21n
+  title: Aviation or aerospace apprenticeship training program
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - work-based-learning
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-21n.'
+    section_end_before: 'Sec. 10-21o.'
+  why_relevant: 'Lets a local or regional board of education partner with aviation or aerospace employers to run an apprenticeship training program for its students that informs them of the programs of study at the CT Aero Tech School for Aviation Maintenance Technicians, and requires the board''s report to the education committee.'
 - id: ct-statute-10-64
   sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
   url: https://www.cga.ct.gov/current/pub/chap_164.htm
@@ -661,6 +790,476 @@ sources:
     section_end_before: 'Sec. 10-66.'
   why_relevant: Requires a board that operates a regional agricultural science and technology education center to provide the
     enrolled student's nonagricultural academic courses, and defines shared-time arrangements.
+- id: ct-statute-10-95
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-95
+  title: Technical Education and Career School System
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-95.'
+    section_end_before: 'Sec. 10-95a.'
+  why_relevant: 'Establishes the Technical Education and Career System: full-time comprehensive secondary education at technical high schools and part-time, evening and extracurricular programs in vocational, technical, technological and postsecondary education and training.'
+- id: ct-statute-10-95a
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-95a
+  title: Student activity programs at technical education and career schools
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - governance
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-95a.'
+    section_end_before: 'Secs. 10-95b to 10-95d.'
+  why_relevant: 'Requires a student activity program, athletic and nonathletic, at each technical education and career school, and allows state funds for it.'
+- id: ct-statute-10-95e
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-95e
+  title: 'Vocational Education Extension Fund. Apprenticeship account'
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - funding
+  - work-based-learning
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-95e.'
+    section_end_before: 'Sec. 10-95f.'
+  why_relevant: 'Has the executive director of the Technical Education and Career System establish the Vocational Education Extension Fund, with a vocational education extension account for preparatory and supplemental programs and an apprenticeship account for the proceeds and costs of apprenticeship programs.'
+- id: ct-statute-10-95h
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-95h
+  title: 'Legislative committees to meet to consider issues re the Technical Education and Career System and the state workforce. Required submissions'
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - accountability
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-95h.'
+    section_end_before: 'Sec. 10-95i.'
+  why_relevant: 'Requires the executive director to submit each year workforce-skills curriculum information, the employment status of students who complete an approved program of study, a resource assessment and each school''s staffing needs to the education, higher education and labor committees, which meet with the system''s leaders to consider them.'
+- id: ct-statute-10-95i
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-95i
+  title: 'Long-range plan of priorities and goals for the Technical Education and Career System. Trade programs. Capital improvement and capital equipment plan'
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-95i.'
+    section_end_before: 'Sec. 10-95j.'
+  why_relevant: 'Requires the system board to adopt a five-year long-range plan of priorities and goals, evaluate and reauthorize each trade program on a schedule, decide on new trade programs on set criteria and keep a rolling three-year capital improvement and equipment plan.'
+- id: ct-statute-10-95j
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-95j
+  title: Information on admissions, faculty and efforts to strengthen public awareness of the technical education and career schools and the role of school program advisory committees
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-95j.'
+    section_end_before: 'Sec. 10-95k.'
+  why_relevant: 'Lists what the board''s biennial report must summarize: admissions, recruitment and retention of faculty, public awareness of the system and the role of program advisory committees and employer participation.'
+- id: ct-statute-10-95k
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-95k
+  title: Biennial report to the General Assembly
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-95k.'
+    section_end_before: 'Sec. 10-95l.'
+  why_relevant: 'Requires the system board to submit a biennial summary report on the system to the education committee, with an analysis for each school whose enrollment is below a stated share of its capacity.'
+- id: ct-statute-10-95l
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-95l
+  title: Training programs for certified employees
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - educators
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-95l.'
+    section_end_before: 'Sec. 10-95m.'
+  why_relevant: 'Requires the superintendent of the system to provide in-service training for its certified teachers, administrators and pupil personnel and programs to enhance teachers'' knowledge and skill in their vocational or technical field.'
+- id: ct-statute-10-95n
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-95n
+  title: Military recruiting on campus
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - governance
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-95n.'
+    section_end_before: 'Sec. 10-95o.'
+  why_relevant: 'Requires each technical education and career school to give the armed forces access to directory information and on-campus recruiting to the extent federal law requires to prevent the loss of federal funds.'
+- id: ct-statute-10-95o
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-95o
+  title: 'Closure or suspension of operations of a technical education and career school; development of comprehensive plan; transportation of students'
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - governance
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-95o.'
+    section_end_before: 'Sec. 10-95p.'
+  why_relevant: 'Bars the executive director from closing or suspending a technical education and career school for more than six months without a comprehensive plan and the board''s public hearings, and makes the system responsible for transporting the affected students.'
+- id: ct-statute-10-95p
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-95p
+  title: Division of postsecondary educational programs
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - governance
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-95p.'
+    section_end_before: 'Sec. 10-95q.'
+  why_relevant: 'Establishes a division of postsecondary educational programs within the system to administer the postsecondary programs offered at its schools in the 2016-17 school year or approved by the board, and sets the admission requirement for those students.'
+- id: ct-statute-10-95q
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-95q
+  title: Superintendent of the Technical Education and Career System
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - governance
+  - educators
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-95q.'
+    section_end_before: 'Sec. 10-95r.'
+  why_relevant: 'Sets how the system''s superintendent is recommended by the board and hired by the executive director, the superintendent''s term and certification requirement, and the superintendent''s responsibility for the operation of the schools.'
+- id: ct-statute-10-95r
+  sha256: "266da3a6175e5e612efa41b2948bd38fc6c527c94fa1f56946f843b6a487faff"
+  url: https://www.cga.ct.gov/2026/sup/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-95r
+  title: Executive director of the Technical Education and Career System
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - governance
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-95r.'
+    section_end_before: 'Sec. 10-95v.'
+  why_relevant: 'Places the system under an executive director appointed by the Governor and sets the director''s duties: contracts, cooperative arrangements with boards of education, career schools, colleges and employers for vocational, technical, technological or postsecondary education and work experience, gifts, the master schedule and accreditation notices. Cut from the 2026 Supplement, which amends it: the chapter page''s text is not current.'
+- id: ct-statute-10-95s
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-95s
+  title: Technical Education and Career System board
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-95s.'
+    section_end_before: 'Sec. 10-95t.'
+  why_relevant: 'Sets up the eleven-member Technical Education and Career System board to advise the superintendent and executive director, and requires it to set student achievement goals and measure the performance of each technical education and career school.'
+- id: ct-statute-10-95t
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-95t
+  title: Plan to address vocational, technical and technological education, training and work experience for children in post-conviction justice system custody
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - special-populations
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-95t.'
+    section_end_before: 'Sec. 10-95u.'
+  why_relevant: 'Requires the system board and superintendent to submit a plan for vocational, technical and technological education, training and work experience for children in post-conviction justice system custody, with the chance to earn at least one graduation credit.'
+- id: ct-statute-10-95u
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-95u
+  title: Identification and creation or expansion of programs in critical construction trades
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-95u.'
+    section_end_before: 'Secs. 10-96 to 10-96b.'
+  why_relevant: 'Requires the system board, with the Labor Department, to identify careers in critical construction trades, plan new or expanded programs for them and post the list and the programs offered.'
+- id: ct-statute-10-96c
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-96c
+  title: Indemnification of persons making gifts to Technical Education and Career System
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-96c.'
+    section_end_before: 'Sec. 10-97.'
+  why_relevant: 'Lets the executive director indemnify a person who gives the system tangible property worth more than one thousand dollars for instructional purposes, except for misconduct or known hidden defects.'
+- id: ct-statute-10-97
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-97
+  title: Transportation to technical education and career schools
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-97.'
+    section_end_before: 'Sec. 10-97a.'
+  why_relevant: 'Requires boards of education to provide transportation to students attending a technical education and career school or an agricultural science and technology education center, with state reimbursement and a cap on the cost per student.'
+- id: ct-statute-10-97a
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-97a
+  title: Inspection of school buses in operation in Technical Education and Career System
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - governance
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-97a.'
+    section_end_before: 'Sec. 10-97b.'
+  why_relevant: 'Requires the superintendent of the system to arrange the annual inspection of the school buses in operation in the system.'
+- id: ct-statute-10-97b
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-97b
+  title: 'Replacement of school buses in service in Technical Education and Career System. Report'
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-97b.'
+    section_end_before: 'Sec. 10-98.'
+  why_relevant: 'Requires the executive director to replace system school buses that are twelve years or older or have been subject to out-of-service orders, and to report on replacements.'
+- id: ct-statute-10-98a
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-98a
+  title: 'Plan to assess workforce needs of community and utilities; curriculum modifications to address such needs'
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - governance
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-98a.'
+    section_end_before: 'Sec. 10-98b.'
+  why_relevant: 'Requires the principal of each technical education and career school to meet with the business community, utilities and colleges to plan an assessment of workforce needs and curriculum changes to meet them.'
+- id: ct-statute-10-98b
+  sha256: "266da3a6175e5e612efa41b2948bd38fc6c527c94fa1f56946f843b6a487faff"
+  url: https://www.cga.ct.gov/2026/sup/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-98b
+  title: Executive director to consult with Connecticut State Community College and certain boards of education re career technical education programs
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-98b.'
+    section_end_before: '(end of file)'
+  why_relevant: 'Requires the executive director to consult with Connecticut State Community College and with the local and regional boards of education that host a technical education and career school or offer career technical education programs, to establish partnerships, reduce redundancies, consolidate programs and fulfil workforce needs. Cut from the 2026 Supplement, which amends it: the chapter page''s text is not current.'
+- id: ct-statute-10-99
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-99
+  title: Industrial account
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-99.'
+    section_end_before: 'Secs. 10-99a to 10-99d.'
+  why_relevant: 'Sets the industrial account within the Vocational Education Extension Fund as a revolving account for the productive work of the system''s schools, and what happens to a balance above a stated amount.'
+- id: ct-statute-10-99f
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-99f
+  title: Budget for Technical Education and Career System
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-99f.'
+    section_end_before: 'Sec. 10-99g.'
+  why_relevant: 'Makes the system a separate budgeted agency with separate educational and noneducational accounts and gives priority to its educational and instructional staffing needs when allotments are reduced.'
+- id: ct-statute-10-99g
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-99g
+  title: Preparation and submission of operating budget for the Technical Education and Career System
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-99g.'
+    section_end_before: 'Sec. 10-99h.'
+  why_relevant: 'Sets how each school, the superintendent and the executive director prepare and submit the system''s school, education, central office and operating budgets, and requires the budgets to be posted.'
+- id: ct-statute-10-99h
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-99h
+  title: List re inventory of technical and vocational equipment, supplies and materials
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-99h.'
+    section_end_before: 'Sec. 10-99i.'
+  why_relevant: 'Requires the executive director to keep an inventory list of technical and vocational equipment, supplies and materials used in career technical education in each school and to consult it when budgeting, buying and sharing.'
+- id: ct-statute-10-99i
+  sha256: "5900dea6af5c730c9df5bdae08362a141ee535c4b3c50de952785943eacd36c2"
+  url: https://www.cga.ct.gov/current/pub/chap_164.htm
+  format: html
+  citation: Conn. Gen. Stat. Sec. 10-99i
+  title: Audits of the Technical Education and Career System
+  doc_type: statute
+  jurisdiction: connecticut
+  issuing_body: Connecticut General Assembly
+  tags:
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  slice:
+    section_start: 'Sec. 10-99i.'
+    section_end_before: 'Secs. 10-100 to 10-108.'
+  why_relevant: 'Has the Auditors of Public Accounts examine the system''s records and accounts as often as they deem necessary.'
 - id: ct-rule-10-66
   url: https://eregulations.ct.gov/
   format: html
@@ -1048,11 +1647,16 @@ left_out:
     signing date only as images; ED''s approval of the plan is not on the page the plan was fetched from (the page labels the
     file ''approved''); and any revision between the previous plan and this one was not looked for beyond the Perkins V page (UNVERIFIED).'
 - text: 'Other sections of General Statutes chapter 164 that print a term in cte_terms (57 other sections, measured on 2026-12-04 from the committed chapter page snapshot: a section whose text, outside its
-    History note and session-law source line, contains a cte_terms entry, case-insensitive except acronyms, repealed and name-substitution sections included; not seeded, so the owner decides which enter). Likely CTE law: 10-18e (uniform
-    standards and curriculum for career technical education), 10-20b to 10-20e (Connecticut career certificate: compliance, issuance, grants), 10-21j
-    (Connecticut Apprenticeship and Education Committee), 10-21n, and the Technical Education and Career System sections 10-95, 10-95a, 10-95e, 10-95h to
-    10-95l, 10-95n to 10-95u, 10-96c, 10-97 to 10-97b, 10-98a, 10-98b, 10-99, 10-99f to 10-99i (the state technical high schools'' board, superintendent,
-    budget, audits and plans). Probably a passing mention only: 10-15d, 10-15f, 10-15l, 10-16b, 10-16p, 10-17a, 10-19d, 10-19e, 10-21q, 10-55, 10-65a, 10-66p,
-    10-67, 10-69 (adult education), 10-74d, 10-76i, 10-76q, 10-76oo, 10-76pp, 10-94e. 10-21, 10-98 and 10-95f are repealed or a name substitution.
-    The 2026 Supplement amends 10-21j, 10-95r and 10-98b (it prints them: seeded later, they need the Supplement''s text, not the chapter page''s).
-    Sections 10-20a, 10-21a, 10-21g, 10-64, 10-65 and 10-65b are seeded.'
+    History note and session-law source line, contains a cte_terms entry, case-insensitive except acronyms, repealed and name-substitution sections included). On 2026-12-05 the owner approved seeding those
+    that are CTE instruments under the inclusion test (_meta/domain.yml): 34 of the 57 are seeded (10-18e; the career certificate sections 10-20b to 10-20e; 10-21j and 10-21n; and the Technical Education and Career
+    System sections 10-95, 10-95a, 10-95e, 10-95h to 10-95l, 10-95n to 10-95u, 10-96c, 10-97 to 10-97b, 10-98a, 10-98b, 10-99 and 10-99f to 10-99i), with the six seeded earlier (10-20a, 10-21a, 10-21g, 10-64, 10-65, 10-65b) making 40
+    sections held. The 2026 Supplement (revised to January 1, 2026) prints 10-21j, 10-95r and 10-98b, so those three are cut from the Supplement page, not the chapter page. The other 23 stay left out. Twenty print a listed term
+    only in passing, or apply to every school or program, so they go to general education law (spec, Out of scope): 10-15d (applies the education statutes to the Unified School Districts and the
+    Technical Education and Career System), 10-15f, 10-15l, 10-16b, 10-16p, 10-17a, 10-19d, 10-19e, 10-21q (also printed by the Supplement), 10-55 (a regional-school pupil attendance exception),
+    10-65a, 10-66p, 10-67, 10-69 (adult education), 10-74d, 10-76i, 10-76q (special education at the technical education and career schools: it governs special education, not a CTE program; the owner may add it),
+    10-76oo, 10-76pp and 10-94e (a ''career education program'' that is an alternative school, a term the list holds but not a CTE instrument). Three are repealed or a name substitution: 10-21, 10-98 and 10-95f.
+    The rest of the 10-95 to 10-99i range holds no instrument in force: the page prints 10-95b to 10-95d, 10-95m, 10-96 to 10-96b, 10-98 and 10-99a to 10-99d as repealed, 10-95f as a repealed name substitution, 10-95g as reserved,
+    and 10-99e and 10-100 to 10-108 as transferred to other chapters.
+    Two sections are new in the 2026 Supplement and are not on the chapter page, so they were not among the 57: 10-95v (airframe and powerplant certificate program instructors) and 10-95w (five-year capital plan for the Technical Education and Career System).
+    Both print ''Technical Education and Career System'' and would pass the inclusion test as the Technical Education and Career System''s own provisions. They are not seeded because the owner''s approval named the 57 sections of the chapter page; the owner may add them,
+    cut from the Supplement page the same way as 10-95r (a Supplement section is the current text).'
