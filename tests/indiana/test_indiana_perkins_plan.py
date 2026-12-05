@@ -121,9 +121,10 @@ OREGON_BUDGET = ROOT / "_meta" / "snapshots" / "or-perkins-plan-app-h.docx"     
 
 
 def test_another_states_perkins_budget_is_refused_for_the_budget_entry():
-    """Word bytes skip the slice (shared to_text), so only the identity check stands between Oregon's Appendix H, which
-    prints 'Total Perkins V Allocation' like every state's budget form, and Indiana's entry."""
-    with pytest.raises(ValueError, match="in-perkins-plan-budget"):
+    """Another state's budget form (Word bytes) is refused for Indiana's entry: the shared Word reader now honours the
+    entry's slice, and the slice's first line is not printed in Oregon's Appendix H (the identity check behind it
+    would refuse it too: it prints 'Total Perkins V Allocation' like every state's budget form)."""
+    with pytest.raises(ValueError, match="not printed in the Word file"):
         derive(SEEDED["in-perkins-plan-budget"], OREGON_BUDGET.read_bytes())
 
 
