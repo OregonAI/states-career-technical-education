@@ -1,6 +1,6 @@
 # South Carolina seed list: every instrument this state's part of the corpus holds or knows about.
 # Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
-# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04 (wave 8) or, for the 20 requests of the unreconciled-rows pass (ticket #63), on 2026-12-05; no drift run was made.
 # Two addresses were not copied from fetched bytes: the Perkins Web Portal stub (https://perkins.ed.gov/, typed from the address every other state's
 # seed list uses) and the Code of Laws index watch entry's host (the page prints the relative link /code/statmast.php; the host is the
 # page's own, scstatehouse.gov). Neither was requested.
@@ -10,7 +10,7 @@
 # a chapter is one entry only where every section is CTE (Title 59, Chapters 53, 54 and 59), a section is one entry where only that section is.
 # The Code of Regulations urls are the General Assembly's chapter PDF (the index prints 'Chapter 43.pdf'); the chapter's HTML link answered 404.
 # A rule is one entry; a CTE provision inside a general rule (43-64(H), 43-234, 43-172) is one entry per provision, cut by printed lines and
-# cited with its subdivision (S.C. Code Regs. 43-234(V)(B)(3)). All of them are cut from the one Chapter 43 snapshot.
+# cited with its subdivision (S.C. Code Regs. 43-234(V)(B)(3)). All of them are cut from the one Chapter 43 PDF. Every Chapter 43 snapshot PDF here holds those same bytes (one sha256): the six subdivision ids' snapshots are byte-for-byte copies of the PDF fetched on 2026-12-04, placed under their own ids without a new request (wave 8's fix pass could not fetch); the ingester then wrote their texts and documents from the copies.
 # Slices (slice: section_start, section_end_before): for a Code page, the section heading that begins the section and the heading of the
 # next section; for a PDF, whole printed lines of `pdftotext -layout` output (spacing, case and dash style ignored), and
 # '(end of file)' as the end means the last line. The state's to_text hook cuts at the first line that begins or matches the start
@@ -738,6 +738,149 @@ sources:
     requested. The 2026-27 Student Reporting Procedures Guide and the Tiered Certification Framework Guide, held as documents,
     describe the list.
   why_relevant: The list of industry certifications with their tiers that counts toward a student's career readiness and CTE accountability.
+- id: sc-scde-cte-program-review-handbook
+  sha256: "6352feb32fd0970238a5eed5421977d35b334c10c2d6b8ca4c95d25a65257afa"
+  url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/cte-program-review-handbook/
+  format: pdf
+  citation: SCDE Office of Career Readiness, South Carolina CTE Secondary Program Review Handbook (April 2026)
+  title: South Carolina Career and Technical Education Secondary Program Review Handbook
+  identity_text: Secondary Program Review Handbook
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career Readiness
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The procedure the Secondary Program Review Committee follows to review every approved secondary CTE program: the required statewide review lens, the five scored review sections, the evidence to use and the electronic submission of scores and recommendations. Linked from the Programs page.'
+- id: sc-scde-new-cte-innovative-program-application
+  sha256: "3cfe932b744f95ee777447514d0f2413081006c75b7aa04e604a11188f33f504"
+  url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/new-cte-innovative-program-application-guidelines-and-instructions/
+  format: pdf
+  citation: SCDE Office of Career Readiness, New CTE Innovative Program Application Instructions (PDF, no date printed)
+  title: New CTE Innovative Program Application Instructions
+  identity_text: New CTE Innovative Program Application Instructions
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career Readiness
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The guidelines and documentation a school district or multi-district career center must follow to obtain approval of a new innovative CTE program funded with Perkins or state EIA funds. Linked from the Programs page.
+- id: sc-scde-new-cte-innovative-course-application
+  sha256: "6ca8b1106edea7a8d068b5300031b822b91c9dc05ad00d564bae1704b1a2395c"
+  url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/new-cte-innovative-course-application-guidelines-and-instructions/
+  format: pdf
+  citation: SCDE Office of Career Readiness, New CTE Innovative Course Application Instructions (PDF, no date printed)
+  title: New CTE Innovative Course Application Instructions
+  identity_text: New CTE Innovative Course Application Instructions
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career Readiness
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The guidelines and documentation a district or career center must follow to obtain approval of a new innovative CTE course funded with Perkins or state EIA funds; the digital form is required from the 2026-2027 school year. Linked from the Programs page.
+- id: sc-scde-renewal-cte-innovative-course-application
+  sha256: "564cdb99aa938f7396f5d4fa56ff9b04ce93c56aa78454ef9adf597abbfaf062"
+  url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/renewal-cte-innovative-course-application-guidelines-and-instructions/
+  format: pdf
+  citation: SCDE Office of Career Readiness, Renewal CTE Innovative Course Application Instructions (PDF, no date printed)
+  title: Renewal CTE Innovative Course Application Instructions
+  identity_text: Renewal CTE Innovative Course Application Instructions
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career Readiness
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The annual renewal requirement for approved innovative CTE courses in their first three years, and the Renewal Cycle Summary the Office of Career Readiness reviews to approve a course as a state-level course, discontinue it or continue it as innovative. Linked from the Programs page.
+- id: sc-scde-high-quality-measures
+  sha256: "e2d4a8f6ad21754d74de89bd65314fe1e238d5f6e0c62d9e9d8e1abbfb4a3808"
+  url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/high-quality-measures/
+  format: docx
+  citation: SCDE Office of Career Readiness, Career and Technical Education High Quality Measures (updated June 2025)
+  title: Career and Technical Education High Quality Measures
+  identity_text: High Quality Measures
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career Readiness
+  tags:
+  - accountability
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The annual review of an LEA''s CTE programs against the High Quality Measures, which each district or multidistrict career center that receives federal or state CTE funds assures in its CTE local plan that it will use; its evidence list names the CLNA, the advisory council, the local application, equipment management, career majors, dual credit and data reporting. Linked from the Programs page.'
+- id: sc-scde-expanding-dual-credit-cte-completer
+  sha256: "59037b8374b19eae91cc5d46ddaa929ec931b1f7bbe60349d49c70b25820f0c3"
+  url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/expanding-dual-credit-cte-completer/
+  format: pdf
+  citation: SCDE Office of Career Readiness, Expanding Dual Credit Opportunities for Career and Technical Education (CTE) Completer Status (January 30, 2025)
+  title: Expanding Dual Credit Opportunities for Career and Technical Education (CTE) Completer Status
+  identity_text: Expanding Dual Credit Opportunities
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career Readiness
+  tags:
+  - credit-transfer
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The steps, program structure, application and Request for Addition Form for counting dual credit toward CTE completer status, issued under State Board of Education Regulation 43-234 (held in part as sc-reg-43-234-v-b-3 and sc-reg-43-234-vii-b). Linked from the Programs page and cited by the High Quality Measures.
+- id: sc-scde-school-counseling-career-guidance-model-2026
+  url: https://ed.sc.gov/instruction/career-and-technical-education/education-and-economic-development-act-eeda/career-specialist-services/school-counseling-and-career-guidance-model-june-2026/
+  format: pdf
+  citation: SCDE, School Counseling and Career Guidance Model (June 2026)
+  title: School Counseling and Career Guidance Model
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career Readiness
+  tags:
+  - career-advising
+  - work-based-learning
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'Held back pending the owner''s decision on scope; its snapshot (PDF and text) is kept in _meta/snapshots. The file (47 pages, ''June 2026'', fetched through the Fetcher on 2026-12-05, 200, application/pdf) is the state''s pre-K-12 school counseling and career guidance framework for all students (academic, career and character domains, with the SC Character Education Act), which spec Scope sends to the corpus that owns the subject unless a provision is CTE-specific. Measured on its text as whole words or phrases (CTE case-sensitive, the rest ignoring case): ''CTE'' 3 (all on PDF page 20, in the career specialists'' duty lists), ''career and technical education'' 1 (a staff title in the acknowledgements), ''vocational'' 1 and ''work-based learning'' 10 (12 counting a hyphen broken across a line). It cites S.C. Code Ann. 59-59-70, 59-59-100 and 59-59-120 and does not cite 59-59-40. The owner may promote it to a document or leave it out.'
+  why_relevant: 'The state''s school counseling and career guidance model, linked from the CTE home page; it sets the duties of school counselors, career specialists and Regional Career Specialists, including career-center and CTE services under Perkins V and the Education and Economic Development Act. Not held as a document pending the owner''s decision (see stub_reason).'
+- id: sc-scde-cte-innovative-course-application-signature-page
+  url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/cte-innovative-course-application-signature-page/
+  format: pdf
+  citation: SCDE CTE Innovative Course Application Signature Page (PDF, 2 pages)
+  title: CTE Innovative Course Application Signature Page
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career Readiness
+  tags:
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A blank page that applicants print, sign and upload (it asks for names and signatures under Required Signatures), so it is out by type (forms and blank templates are stubs, spec Scope). Fetched through the Fetcher on 2026-12-05 (200, application/pdf, 2 pages) from the address printed on SCDE''s Programs page; not written as a document.'
+  why_relevant: The page applicants sign and upload with the innovative course or program application.
+- id: sc-scde-3rd-year-innovative-course-renewal-summary-template
+  url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/3rd-year-innovative-course-renewal-summary-template/
+  format: xlsx
+  citation: SCDE 3rd Year Innovative Course Renewal Summary Template (Excel workbook)
+  title: 3rd Year Innovative Course Renewal Summary Template
+  doc_type: procedure
+  jurisdiction: south-carolina
+  issuing_body: South Carolina Department of Education, Office of Career Readiness
+  tags:
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A blank spreadsheet template a district fills in (the Renewal CTE Innovative Course Application Instructions, held, require the summary), so it is out by type (forms and blank templates are stubs, spec Scope), and the corpus has no spreadsheet reader. Fetched through the Fetcher on 2026-12-05 (200, an .xlsx workbook, 411,850 bytes) from the address printed on SCDE''s Programs page; not written as a document.'
+  why_relevant: 'The workbook a district completes for the Renewal Cycle Summary at the end of an innovative course''s third year.'
 - id: watch-sc-scde-perkins-v-page
   url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/perkins-v/
   format: html
@@ -824,7 +967,7 @@ sources:
   why_relevant: The page that announces the move from 16 to 14 career clusters and lists the program-approval materials (the CTE
     Program Review Handbook, the New and Renewal CTE Innovative Course and Program Application Guidelines, High Quality Measures,
     the New Cluster Framework), the Student Reporting Procedures Guide, the Course and Program Guide and the Modernized Programs
-    Guide. The row-by-row list of what is not yet held is in left_out.
+    Guide. Every row the page links is reconciled in this seed file as a document, a stub, a watched page or a left_out item (the Programs-page items in left_out name each printed address).
 - id: watch-sc-scde-programs-and-courses
   url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/
   format: html
@@ -908,7 +1051,7 @@ sources:
   recheck: quarterly
   watch_only: true
   why_relevant: The index of every title of the Code of Laws. Every General Assembly page fetched in this run links it as 'Code
-    of Laws'. Only Title 59 was opened; a title outside 59 that holds CTE law would be found from here.
+    of Laws'. Only Title 59 was opened (the index names titles, not chapters); a title outside 59 that holds CTE law would be found from here.
 - id: watch-sc-code-title-59
   url: https://www.scstatehouse.gov/code/title59.php
   format: html
@@ -981,11 +1124,7 @@ left_out:
     Post-Secondary Institution Licensing) and 103 (State Commission on Higher Education): not CTE law by title or, for 103, read
     and found general higher education; academic program approval is corpus 3''s (spec, Scope). Chapter 58 is licensing of nonpublic
     institutions, not CTE.'
-- text: 'Other South Carolina titles of the Code of Laws (for example Title 41, Labor, and Title 13, Commerce): the General Assembly''s
-    Code of Laws index is linked as ''Code of Laws'' on every General Assembly page fetched in this run and is watched as watch-sc-code-of-laws,
-    but it was not opened: the build pass took Title 59 only, and a fetch in the fix pass was refused by a local permission prompt
-    (not by the host). No title other than 59 was examined. Apprenticeship law is in no corpus (spec, Scope). The next pass should
-    open the index and decide whether any title outside 59 holds CTE law.'
+- text: 'Other South Carolina titles of the Code of Laws (for example Title 41, Labor and Employment, Title 40, Professions and Occupations, Title 13, Planning, Research and Development, and Title 46, Agriculture): the General Assembly''s Code of Laws index (watched as watch-sc-code-of-laws) was fetched through the Fetcher on 2026-12-05 (one request; the address the Title 59 pages print, /code/statmast.php, answered 200 at scstatehouse.gov/code/statmast after a redirect; the page says the Code is current through the 2026 Session). It lists Titles 1 to 63, each linked to a title page, and no title other than 59 is named for education or career and technical education. No title page other than 59 was opened: the index names titles only, not their chapters, so a title outside 59 that holds CTE law could be found only by opening title pages one by one, and none of those addresses is needed for a seeded instrument. Apprenticeship law is in no corpus (spec, Scope). The owner may point to a title or chapter.'
 - text: 'Code of Regulations Chapter 43 (State Board of Education), the Regulations Table of Contents''s other rows, each fetched
     and printed in the PDF, none cut: educator certification and employment rows (43-50 Persons Required to Hold a Teaching Certificate,
     43-51, 43-52, 43-53, 43-55, 43-56, 43-57, 43-57.1, 43-57.2, 43-57.5, 43-58, 43-58.1, 43-62 Areas of Certification, 43-64 (apart
@@ -1044,7 +1183,7 @@ left_out:
     (watched), CTE Administration (watched), CTE Administrative Provisions (watched), Performance Accountability, Perkins V Accountability
     (lists the federal core indicators 1S1 to 5S4 and 1P1 to 3P1 as links to cte.ed.gov and a Local Improvement Plan Form), Comprehensive
     Local Needs Assessment (CLNA), Local Educational Agency (LEA) Monitoring, SC Career Guidance Model and Resources (a resource
-    landing page: external links and grade-band exercise pages; the model itself is a separate page, see the item on it), CTE Teacher
+    landing page: external links and grade-band exercise pages; the model itself is a separate page, stubbed as sc-scde-school-counseling-career-guidance-model-2026, held back pending the owner''s decision on scope), CTE Teacher
     Certification (explains work-based certification, which is the rule held as sc-reg-43-63) and the State Board of Education
     page.'
 - text: 'SCDE CTE Technical Skill Assessments page (fetched 2026-12-04; watched as watch-sc-scde-technical-skill-assessments):
@@ -1071,33 +1210,6 @@ left_out:
     Procedures Guide''s content was divided: its CTE Course and Program content and its Tiered Certification content were moved
     to their own guides; all three are held (sc-scde-cte-student-reporting-procedures-2026-27, sc-scde-cte-course-and-program-guide-2026-27,
     sc-scde-tiered-certification-framework-guide).'
-- text: 'SCDE''s Programs page (programs-and-courses/cate-programs, watched as watch-sc-scde-cate-programs), rows of its Programs
-    list that the page printed on 2026-12-04 and that were not requested: CTE Program Review Handbook; New CTE Innovative Program
-    Application Guidelines and Instructions; New CTE Innovative Course Application Guidelines and Instructions; Renewal CTE Innovative
-    Course Application Guidelines and Instructions; CTE Innovative Course Application Signature Page; 3rd Year Innovative Course
-    Renewal Summary Template; High Quality Measures; CTE New Cluster Framework; Expanding Dual Credit CTE Completer; CTE Program
-    Proposals June 15 Update; SC Business and Industry Toolkit; and the page''s two further rows, CTE Courses via VirtualSC and
-    the instructions for pulling a list of CTE dual enrollment courses from the Course Code Database in Satchel. Each is a page
-    under the Programs page''s own path (https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/
-    followed by cte-program-review-handbook/, new-cte-innovative-program-application-guidelines-and-instructions/, new-cte-innovative-course-application-guidelines-and-instructions/,
-    renewal-cte-innovative-course-application-guidelines-and-instructions/, cte-innovative-course-application-signature-page/,
-    3rd-year-innovative-course-renewal-summary-template/, high-quality-measures/, cte-new-cluster-framework/, expanding-dual-credit-cte-completer/,
-    cte-program-proposals-june-15-update/, sc-business-and-industry-toolkit/, cate-courses-via-virtualsc/ and cte-dual-enrollment-courses-in-satchel-instructions/),
-    as printed on the Programs page. The Program Review Handbook, the New CTE Innovative Program and Course Application Guidelines,
-    the Renewal Guidelines, High Quality Measures and the New Cluster Framework are the state''s program-approval procedures (playbook,
-    What to find, 6) and probably belong in the corpus; the signature page and the renewal template are forms (stubs). They are
-    NOT held: the build pass read the list and handled only the Tiered, nontraditional and Methods of Delivery rows, and the fix
-    pass could not fetch them (a local permission prompt refused the fetch; the host did not). The next pass should fetch each
-    through make_fetcher, check the bytes, and seed or stub it. This is the largest open item in the South Carolina set.'
-- text: 'SCDE''s Work-Based Learning page (watched as watch-sc-scde-work-based-learning), two rows printed on 2026-12-04 and not
-    requested: ''WBL Crosswalk'' (SC Work-Based Learning: Crosswalk with SC High School Credential''s Work Experiences Guide) and
-    ''Proviso 1A.5 WBL'' (2026 Proviso 1A.5 Work-Based Learning Annual Report), pages under that page''s path ending wbl-crosswalk/
-    and proviso-1a-5-wbl/. The crosswalk may be a procedure; the proviso report is a report on a budget proviso (Proviso 1A.5 of
-    the state appropriations act) and is probably out as a report, but neither was opened, so neither is judged. A fetch in the
-    fix pass was refused by a local permission prompt. The proviso itself, which is the instrument, was not found.'
-- text: 'SC School Counseling and Career Guidance Model (June 2026): the CTE home page fetched 2026-12-04 links it (a page under
-    education-and-economic-development-act-eeda/career-specialist-services/, ending school-counseling-and-career-guidance-model-june-2026/).
-    Statute 59-59-40, held in sc-code-59-59, requires the guidance and counseling model, so this is the document the statute names
-    and probably belongs in the corpus. It was not requested (a fetch in the fix pass was refused by a local permission prompt;
-    the host did not refuse). The earlier statement that the model is not posted as a document was wrong. The next pass should
-    fetch it, check the bytes and seed or stub it.'
+- text: 'SCDE''s Programs page (programs-and-courses/cate-programs, watched as watch-sc-scde-cate-programs), rows that wave 8 left unreconciled, fetched through the Fetcher on 2026-12-05 (one request each, 3.5 seconds apart, every address copied from this seed file''s earlier text; all answered 200). Held as documents: CTE Program Review Handbook (sc-scde-cte-program-review-handbook), New CTE Innovative Program Application Guidelines and Instructions (sc-scde-new-cte-innovative-program-application), New CTE Innovative Course Application Guidelines and Instructions (sc-scde-new-cte-innovative-course-application), Renewal CTE Innovative Course Application Guidelines and Instructions (sc-scde-renewal-cte-innovative-course-application), High Quality Measures (sc-scde-high-quality-measures) and Expanding Dual Credit CTE Completer (sc-scde-expanding-dual-credit-cte-completer). Stubs: CTE Innovative Course Application Signature Page (sc-scde-cte-innovative-course-application-signature-page, a form), 3rd Year Innovative Course Renewal Summary Template (sc-scde-3rd-year-innovative-course-renewal-summary-template, a blank template) and the School Counseling and Career Guidance Model (sc-scde-school-counseling-career-guidance-model-2026, held back pending the owner''s decision on scope). Not held, each read, with the address the Programs page prints: CTE New Cluster Framework (https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/cte-new-cluster-framework/; a Word file of 856 words, counted without table borders: a table that maps each former career cluster and its CIP-coded programs to the 14 modernized clusters; it prints no must, shall or requirement and no instrument makes it binding, and the Modernized CTE Programs Guide, held, lists the programs by cluster; the owner may add it as a designation list); CTE Program Proposals June 15 Update (https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/cte-program-proposals-june-15-update/; PDF, 35 pages, ''April 2026'': the Career Cluster Specialists'' initial proposals to modernize programs, which ''served as an evidence‑based foundation for the formal external review process'', not an adopted instrument); SC Business and Industry Toolkit (https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/sc-business-and-industry-toolkit/; PDF, 3 pages: a list of national and state resource links); CTE Courses via VirtualSC (https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/cate-courses-via-virtualsc/; an HTML page of one sentence and one external link, no instrument); and CTE Dual Enrollment Courses in Satchel Instructions (https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/cte-dual-enrollment-courses-in-satchel-instructions/; PDF, 4 pages: steps for exporting a course list from the Course Code Database, a software how-to like the Local Application Users Guide).'
+- text: 'SCDE''s Programs page (programs-and-courses/cate-programs, watched as watch-sc-scde-cate-programs), the remaining rows of its list, read offline in this pass from wave 8''s copy of the page (fetched 2026-12-04; no new request), none of them requested: every row the page links is held, stubbed, watched or named here or in another item. Application forms (out by type, spec Scope; Formstack addresses as printed): 2026-27 Innovative CTE Course Application (https://scde.formstack.com/forms/cte_innovative_course_application), 2026-27 Innovative CTE Program Application (https://scde.formstack.com/forms/cte_innovative_program_application), Tiered Certification Application (https://scde.formstack.com/forms/sc_industry_certification_application_feedback_and_clarification_form) and CTE Dual Credit Course Equivalency Application (https://scde.formstack.com/forms/cte_dc_course_equivalency_application), plus the CTE listserv subscription form (https://scde.formstack.com/forms/career_and_technology_education_listserv_subscription). An earlier edition: WBL Implementation Guidelines (9/22/2025), printed as /instruction/career-and-technical-education/career-guidance/work-based-learning/wbl-implementation-guide-2022/2025-26-scde-wbl-implementation-guide-sept-2025 on ed.sc.gov; the 2026-27 edition is held (sc-scde-wbl-implementation-guide-2026-27); not opened. A row under the Programs page''s own path, not opened: Government and Public Administration, printed as /instruction/career-and-technical-education/programs-and-courses/cate-programs/government-and-public-administration/ on ed.sc.gov, labelled ''combined with Law, Public Safety, Corrections, & Security''. SCDE pages not opened (printed on ed.sc.gov as): /instruction/instructional-materials/current-approved-adoptions/supplemental-instructional-materials/; /instruction/career-and-technical-education/professional-development/cate-work-based-teacher-licensure/; /instruction/career-and-technical-education/cte-administration/local-educational-agency-lea-monitoring/cte-equipment-guidlines/; and the Course Code Database, https://sc-satchel.commongoodlt.com/ (Satchel, an external application). The fifteen cluster rows, each a page under https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/career-clusters/ (not opened; Career Clusters, listed in the item on SCDE pages linked and not requested): agricultural-education/, architecture-and-construction/, arts-av-technology-and-communications/, business-management-and-administration/, education-and-training-careers/, finance, health-science-education/, hospitality-and-tourism/, human-services/, information-technology/, law-public-safety-corrections-and-security/, manufacturing/, marketing/, science-technology-engineering-and-mathematics/, transportation-distribution-and-logistics/. Outside resource links (not state instruments; none opened), as printed: https://myworkforceconnection.org/wp-content/uploads/2022/02/Advisory-Committee-Brief-Jan-2022.pdf; https://www.ncpn.info/wp-content/uploads/2021/11/cp_adv_cmte_toolkit.pdf; https://www.acteonline.org/wp-content/uploads/2019/03/Program_Advisory_Tool_Kit_2017_597534_7.pdf; https://www.sreb.org/nrccte-math-cte-resources; https://vimeo.com/channels/1824062; https://scdirect.org/; https://www.acteonline.org/wp-content/uploads/2020/06/Pages-from-Planning_for_COVID-19-impacted_Year_FINAL_Facilities-Equipment-Technology-Materials.pdf; https://blog.schoolspecialty.com/how-to-equip-cte-learning-spaces-for-success/; https://cte.ed.gov/initiatives/employability-skills-framework; https://ccrscenter.org/sites/default/files/EmployabilitySkills_Handouts.pdf; https://newworldofwork.org/; https://www.battelleforkids.org/networks/p21/frameworks-resources. The page''s remaining links are two e-mail contacts (CareerReadiness@ed.sc.gov and wmccain@ed.sc.gov), the Adobe Reader download and the site''s navigation and footer. Rows already recorded elsewhere in this file: the Student Reporting Procedures Guide, the 2026-27 CTE Course and Program Guide, the Modernized CTE Programs Guide and the Tiered Certification Framework Guide (held), the Tiered Certification 1-Pager, CTE Courses Methods of Delivery, CTE Priority Standards, CTE Student Organizations, Special Populations and Nontraditional Programs, Career Cluster Guides and the CTE course standards (left_out items), the Perkins V Nontraditional Crosswalk List and the South Carolina Approved Tiered Certification List (stubs sc-scde-perkins-v-nontraditional-programs and sc-scde-approved-tiered-certification-list) and the Work-Based Learning page (watched).'
+- text: 'SCDE''s Work-Based Learning page (watched as watch-sc-scde-work-based-learning), the two rows that wave 8 left unreconciled, fetched through the Fetcher on 2026-12-05 from the addresses the page prints (the page itself was requested once to read them): ''WBL Crosswalk'' (wbl-crosswalk/, answered 200 with a PowerPoint file: a slide presentation, ''SC Work-Based Learning: Overview and Work Experiences Crosswalk'', that points to the Work-Based Learning Implementation Guide, held, for the criteria, and on slide 6 restates the Career Ready Qualifier requirements (''All of the above are required in order to count''); an explanatory training deck, not held because the Guide it points to is held and the corpus reads no PowerPoint files) and ''Proviso 1A.5 WBL'' (proviso-1a-5-wbl/, answered 200 with a 14-page PDF, ''SC Work-Based Learning Report ... Pursuant to Proviso 1A.5 (SDE-EIA): Work-Based Learning'', March 2026: the Department''s annual report on its use of the proviso''s funds, a report and not an instrument, not held). The proviso itself is a provision of the state appropriations act; no address for its text is printed on any page fetched, so it is not held and none was requested.'

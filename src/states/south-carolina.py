@@ -145,17 +145,19 @@ def check_identity(src, text, what_is):
 _MONTH_YEAR = rf"(?:{_MONTHS})\s+\d{{4}}"
 _REVISION = re.compile(rf"^\s*(Revision\s+\d+(?:\.\d+)*\s*[\u2013-]\s*{_MONTH_YEAR})\s*$", flags=re.M)
 _UPDATED = re.compile(rf"^\s*Updated\s+({_MONTH_YEAR})\s*$", flags=re.M)
-_ALONE = re.compile(rf"^\s*({_MONTH_YEAR})\s*$", flags=re.M)
+_ALONE = re.compile(rf"^\s*((?:{_MONTHS}),?\s+\d{{4}})\s*$", flags=re.M)
+_FULL_DATE_ALONE = re.compile(rf"^\s*((?:{_MONTHS})\s+\d{{1,2}},\s+\d{{4}})\s*$", flags=re.M)
 _FOOTER = re.compile(rf"\|\s*({_MONTH_YEAR})\s*$", flags=re.M)
 
 
 def source_version(text, doc_type, fmt):
     """The month a PDF prints about itself, as printed: a guide's `Updated June 2026` or `Revision 1.4 - November 2026`
-    (the first in the file), the plan's `April 2026` under each page, a notice's `| May 2022` footer. A page of the Code
+    (the first in the file), the plan's `April 2026` under each page, a handbook's `April, 2026` cover line, a notice's
+    `| May 2022` footer, and last of all a cover that prints only a full date (`January 30, 2025`). A page of the Code
     and a rule print none (None: the shared reader answers)."""
-    if fmt != "pdf" or doc_type not in ("procedure", "perkins_plan"):
+    if fmt not in ("pdf", "docx") or doc_type not in ("procedure", "perkins_plan"):
         return None
-    for pattern in (_REVISION, _UPDATED, _ALONE, _FOOTER):
+    for pattern in (_REVISION, _UPDATED, _ALONE, _FOOTER, _FULL_DATE_ALONE):
         if m := pattern.search(text):
             return " ".join(m.group(1).split())
     return None
