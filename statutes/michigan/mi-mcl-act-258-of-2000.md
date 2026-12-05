@@ -45,7 +45,7 @@ tags:
 
 ## At a glance
 
-The whole act: career and technical preparation enrollment options for high school pupils at postsecondary institutions (eligibility and readiness assessments, enrollment and payment, academic credit, information and counseling services, and the annual report). Executive Order No. 2007-4 (a stub) assigns the authority under it to the Department of Education.
+The whole act: career and technical preparation enrollment options for high school pupils at postsecondary institutions (eligibility and readiness assessments, enrollment and payment, academic credit, information and counseling services, and the annual report). Executive Order No. 2007-4 (held, mi-eo-2007-04) assigns the authority under it to the Department of Education.
 
 ## Full text
 

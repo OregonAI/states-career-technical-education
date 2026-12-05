@@ -6,6 +6,7 @@ from __future__ import annotations
 import re
 
 from src import html_reader
+from src.ingest_common import restored_note
 
 _WRAPPERS = {"sectionWrapper", "statuteWrapper"}
 
@@ -103,6 +104,14 @@ def check_identity(src, text, what_is):
     if src["doc_type"] == "executive_order":
         return _check_order(src, text, what_is)
     return False
+
+
+_RESTORED = {"mi-eo-2007-04": ("1b68200", "71a5dfc9f484a4798e8222148ea98a2b1c92d14c9dc2e45c6b375f364216d11f", "2026-12-04")}
+
+
+def extra_notes(src, fmt, text, eff, version):
+    """Where a snapshot restored from git history came from."""
+    return restored_note(*_RESTORED[src["id"]]) if src["id"] in _RESTORED else ""
 
 
 def notes(src, fmt, text):

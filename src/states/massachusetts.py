@@ -7,7 +7,7 @@ import re
 import urllib.parse
 
 from src import html_reader as hr
-from src.ingest_common import _squash
+from src.ingest_common import _squash, restored_note
 from src.states import UNHANDLED
 
 
@@ -227,11 +227,19 @@ def check_identity(src, text, what_is):
     return False
 
 
+_RESTORED = {"ma-603-cmr-4": ("cfaf30a", "a94a317624a7c8ea9fa6410f00a1e9ea0c61624eb10299b5cf8466a5a661d5f3", "2026-12-04")}
+
+
+def extra_notes(src, fmt, text, eff, version):
+    """Where a snapshot restored from git history came from."""
+    return restored_note(*_RESTORED[src["id"]]) if src["id"] in _RESTORED else ""
+
+
 def notes(src, fmt, text):
     dese = ("The page's main content column only (the site menus, side navigation, header and footer are not read), one "
             "line per paragraph, heading, list item and table row (a table row's cells are joined by ' | '; an ordered "
-            "list is numbered 1., 2. in order whatever marker the page prints, because the shared reader ignores a list's type, "
-            "and a list that prints its own (a), (b) labels gets none added). The "
+            "list item carries the marker the page prints for it: 1., a., A., i. or I.; a list that prints its own (a), (b) "
+            "labels gets none added). The "
             "screen-reader-only expansion DESE sets before an abbreviation is hidden on the page and is not read; the "
             "abbreviation is. Links are read as their text: their targets are not kept.")
     if src["doc_type"] == "rule":

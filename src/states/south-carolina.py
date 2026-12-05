@@ -178,7 +178,14 @@ def notes(src, fmt, text):
 _SCREENSHOT_PAGES = {"sc-scde-cte-student-reporting-procedures-2026-27": (10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 26)}
 
 
-_LAYOUT_NOTES = {"sc-scde-perkins-v-nontraditional-programs": (
+_LAYOUT_NOTES = {"sc-scde-school-counseling-career-guidance-model-2026": (
+    " Held whole on the owner's decision of 2026-12-05. It is the state's pre-K-12 school counseling and career guidance "
+    "framework for all students (academic, career and character domains, with the SC Character Education Act), not a CTE-only "
+    "instrument. Measured on its 47-page text, as whole words or phrases ('CTE' case-sensitive, the rest ignoring case): "
+    "'CTE' 3 (all on PDF page 20), 'career and technical education' 1 (a staff title in the acknowledgements), 'vocational' 1 "
+    "and 'work-based learning' 10 (12 counting a hyphen broken across a line). It cites S.C. Code Ann. 59-59-70, 59-59-100 "
+    "and 59-59-120 and does not cite 59-59-40."),
+    "sc-scde-perkins-v-nontraditional-programs": (
     " The list is a table in two columns, programs nontraditional for females on the left and for males on the right; "
     "pdftotext -layout keeps them side by side by position on each printed line, so a male-column row can sit between "
     "female-column rows, and a program title that wraps continues on the next line.")}

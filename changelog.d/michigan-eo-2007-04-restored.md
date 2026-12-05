@@ -1,0 +1,2 @@
+type: Added
+Michigan: Executive Order No. 2007-4 (Administrative Oversight of Career and Technical Education Programs) is now a document. Its snapshot was restored from git history (commit 1b68200, 2026-12-05), byte for byte, not fetched again; `retrieved` stays 2026-12-04, the day the page was fetched. The shared reader now reads its layout table as paragraphs. The "At a glance" sentences of three Michigan statutes that called the order a stub now name it as held.

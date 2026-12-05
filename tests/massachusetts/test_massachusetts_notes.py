@@ -21,3 +21,10 @@ def test_a_chapter_says_it_is_the_index_page_and_each_section_page_and_a_section
 
 def test_a_dese_page_says_abbreviation_expansions_hidden_from_view_are_not_read():
     assert "hidden" in notes("policy") and "links" in notes("policy").lower()
+
+
+def test_a_dese_page_note_says_an_ordered_item_keeps_the_marker_the_page_prints():
+    # The shared reader writes the marker a list declares (1., a., A., i., I.) since #97; the note used to say every
+    # ordered list was numbered 1., 2. whatever the page printed.
+    n = notes("rule")
+    assert "1., a., A., i. or I." in n and "whatever marker" not in n and "ignores a list's type" not in n

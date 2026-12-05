@@ -1,0 +1,2107 @@
+
+<!-- ####### DO NOT COPY TO PROD, MAKE CHANGES TO BOTH LOCATIONS SEPARATELY ###### -->
+<!doctype html>
+<html lang="en-US">
+	<head><meta charset="utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=11; IE=10; IE=9; IE=8; IE=7; IE=edge" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="description" content="The goal of the Massachusetts public K-12 education system is to prepare all students for success after high school. Massachusetts public school students are leading the nation in reading and math and are at the top internationally in reading, science, and math according to the national NAEP and international PISA assessments." /><meta name="keywords" content="Massachusetts Department of Elementary and Secondary Education, Massachusetts Department of Education, Elementary Education, Secondary Education, DOE, DESE, ESE, Massachusetts, public, education, K-12, curriculum, frameworks, learning, standards, school, choice, district, Turnaround, teaching, learning, instruction, testing, assessment, MCAS, elementary, secondary, NAEP, PISA, TIMSS, special, English, language, learners, students, disabilities, IEPs, adult, accountability, data, college, career, readiness, digital" /><meta name="author" content="Massachusetts Department of Elementary and Secondary Education" /><title>
+	603 CMR 4.00: Career Technical Education - Education Laws and Regulations
+</title><link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&amp;family=Libre+Baskerville:wght@700&amp;display=swap" rel="stylesheet" /><link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" /><link rel="stylesheet" type="text/css" href="/css/bootstrap/header.css" /><link rel="stylesheet" type="text/css" href="/css/bootstrap/main.css" /><link rel="stylesheet" type="text/css" href="/css/bootstrap/media.css" /><link rel="stylesheet" type="text/css" href="/css/bootstrap/footer.css" /><link href="/css/bootstrap/earlyliteracy.css" rel="stylesheet" type="text/css" /><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+		<!-- Added for Coveo cloud implementation  Ranga 08/12/2022-->
+		 <link rel="stylesheet" href="https://static.cloud.coveo.com/searchui/v2.10099/css/CoveoFullSearch.css" />
+		<script class="coveo-script" src="https://static.cloud.coveo.com/searchui/v2.10099/js/CoveoJsSearch.Lazy.min.js"></script>
+		<!--End  Added for Coveo cloud implementation  Ranga 08/12/2022-->
+			<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+			<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+			<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>  
+			<script src="https://kit.fontawesome.com/2fdc558176.js" crossorigin="anonymous"></script>
+			<script>
+					$(document).ready(function() {
+					$(".megamenu").on("click", function(e) {
+					e.stopPropagation();
+					});
+					});
+			</script>
+		<!-- Added for Coveo cloud implementation  Ranga 08/12/2022-->
+		<script>
+            document.addEventListener("DOMContentLoaded", () => {
+                const searchBoxRoot = document.getElementById("searchbox");
+                // 2. Configure a search endpoint
+                Coveo.SearchEndpoint.configureCloudV2Endpoint("", "xx721c88d7-596e-4345-b1f1-2a57d16fa992");
+                // 3. Initialize a Searchbox component
+                Coveo.initSearchbox(searchBoxRoot, "/search.html")
+            });
+        </script>
+		<!--End  Added for Coveo cloud implementation  Ranga 08/12/2022-->
+			<script>
+			        $(document).ready(function() {
+			            $('#arrowup').hide();
+			            $(window).scroll(function() {
+			
+			                if ($(this).scrollTop()>500)
+			                    {
+			                $('#arrowup').fadeIn();
+			                }
+			                else
+			                {
+			                $('#arrowup').fadeOut();
+			                }
+			                });
+			        });
+					
+<!-- ##### Function for School Finder Language selection to carryover from Profiles to DESE (/ccte/cvte/cte-families/...)##### -->
+					function openPdf(programPdfId) {
+					    //step 1: Get the language code passed from school finder.
+					    var languageCodeToUse = 'en';
+					    var localizeSelectedString = Localize.getLanguage();
+					
+					    if (null != localizeSelectedString && '' != localizeSelectedString) {
+					        languageCodeToUse = localizeSelectedString;
+					    }
+					
+					    var contentPdfLocation = "/ccte/cvte/cte-families/one-pager/" + programPdfId + ".pdf";
+					  
+					    //step 2 update the contentlink/pdf location based on language selected
+					    switch (languageCodeToUse) {
+					        case "es":
+					            contentPdfLocation=contentPdfLocation.replace('.pdf', '-es.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					        case "pt":
+					            contentPdfLocation = contentPdfLocation.replace('.pdf', '-pt.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					        case "ht":
+					            contentPdfLocation = contentPdfLocation.replace('.pdf', '-ht.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					        case "zh-Hans":
+					            contentPdfLocation = contentPdfLocation.replace('.pdf', '-zh-Hans.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					        case "vi":
+					            contentPdfLocation = contentPdfLocation.replace('.pdf', '-vi.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					        default:
+					            contentPdfLocation = contentPdfLocation.replace('.pdf', '-en.pdf')
+					            window.open(contentPdfLocation, '_blank');
+					            break;
+					    }
+					
+					    return false;
+					};
+            </script>
+<!-- ##### Localize Script -- NOTE Keys are different from DEV to PROD !!!!NEVER COPY!!!!  ##### -->
+			<script src="https://global.localizecdn.com/localize.js"></script>
+			<script>!function(a){if(!a.Localize){a.Localize={};for(var e=["translate","untranslate","phrase","initialize","translatePage","setLanguage","getLanguage","getSourceLanguage","detectLanguage","getAvailableLanguages","untranslatePage","bootstrap","prefetch","on","off","hideWidget","showWidget"],t=0;t<e.length;t++)a.Localize[e[t]]=function(){}}}(window);</script>
+
+			<script>
+					Localize.initialize({
+						key: '23exxAnas5CNs',
+						rememberLanguage: true,
+						autoApprove: true,
+					});
+			</script>
+	
+	<style>
+		.CoveoSearchButton {
+		  background-color: white;
+		  border: 1px solid #7e8c9a;
+		  border-left: none;
+		  text-decoration: none;
+		  text-align: center;
+		  vertical-align: middle;
+		  overflow: hidden;
+		  height: 50px;
+		  width: 60px;
+		  cursor: pointer;
+		  line-height: 0;
+		}
+		.CoveoSearchButton:hover .coveo-magnifier-circle-svg {
+		  fill: #1d4f76;
+		}
+		.CoveoSearchButton:hover {
+			background-color: #edf7fd;
+		}
+		.coveo-visible-to-screen-reader-only {
+			background-color: white;
+		}
+		
+	</style>
+			
+	
+       <script>
+              $(function () {
+                      setNavigation();
+              });
+              function setNavigation() {
+                      var path = window.location.pathname;
+                      path = path.replace(/\/$/, "");
+                      path = decodeURIComponent(path);
+
+                  $(".collapsable-nav-link a").each(function () {
+                             var href = $(this).attr('href');
+                             if (path.substring(0, href.length) === href) {
+                                    $(this).closest('li').addClass('active');
+									$(this).closest('ul').show();
+                             }
+				  });
+                  $(".left-nav-link").each(function () {
+                      var href = $(this).attr('href');
+                      if (path.substring(0, href.length) === href) {
+                          $(this).addClass('active');
+                      }
+                  });
+
+        }
+       </script>
+</head>
+
+	<body>
+			<nav class="skip-links" aria-label="Skip navigation links">
+				<a href="#main" class="skip-link">Skip to main content</a>
+				<a href="#footer" class="skip-link">Skip to footer</a>
+			</nav>
+			
+			<!-- Localize accessibility controls starts -->
+
+            <div id="lang-selector-fixed" role="application" aria-label="Language selector">
+  				<div class="custom-lang-selector" id="custom-lang-selector">
+			    <button id="lang-select-btn" type="button"
+			            aria-haspopup="listbox"
+			            aria-expanded="false"
+			            aria-describedby="lang-current-desc">
+			      <span class="lang-btn-icon" aria-hidden="true"></span>
+			      <span id="lang-current-text">English</span>
+			    </button>
+			    <!-- NVDA ignores aria-label on a button that has visible child text,
+			         but reliably reads aria-describedby â€” kept in sync by setCurrentLanguage() -->
+			    <span id="lang-current-desc" class="sr-only">
+			        Select language, current language English</span>
+			    <ul id="lang-dropdown" role="listbox" aria-label="Available languages"></ul>
+			  </div>
+			</div>
+
+<!-- Localize accessibility controls end -->
+			<div id="high"></div>
+			<!-- Google Analytics -->
+					<!-- Google tag (gtag.js) -->
+					<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZW6FX4NK09"></script>
+					<script>
+					  window.dataLayer = window.dataLayer || [];
+					  function gtag(){dataLayer.push(arguments);}
+					  gtag('js', new Date());
+					
+					  gtag('config', 'G-ZW6FX4NK09');
+					</script>
+
+			
+  		<form name="aspnetForm" method="post" action="./603cmr4.html?section=all" id="aspnetForm">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTY1MzY4MTA1N2RkJv71HM1rDVLXzwX/ibwOJ5i1BhgcBScloi3daSsdNH4=" />
+</div>
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="F3398D62" />
+</div>
+		<header>
+<!-- **** Utility Nav **** -->		
+		<div class="row" id="utility-bar">
+			<div class="col-md-4"> 
+				<a href="/"><img src="/images/logo-dese-master.png" alt="Link to Department of Elementary and Secondary Education Home" width="300" height="86" class="ml-1"/></a>
+			</div><!-- end of col-md-4 --> 	
+		
+			<div class="col-md-8 utility-bar">
+				<div class="d-flex justify-content-end mr-2 mt-5">
+					<div class="pt-2 pb-2 pr-2"><a href="https://gateway.edu.state.ma.us/">Security Portal</a></div>
+					<div class="pt-2 pb-2 pr-2"> | </div>
+					<div class="pt-2 pb-2 pr-2"><a href="https://profiles.doe.mass.edu/">School Profiles</a></div>
+				</div>
+			</div><!--col-md-8 -->  
+		</div><!--end of row  -->
+
+		
+<!-- **** Notification Bar **** -->
+
+		<div class="notification pt-3 pr-3 pl-3 pb-3" id="notification">
+			<div class="media">
+				<!-- <i class="fa fa-exclamation-triangle fa-xl mt-3 ml-4 mr-3" style="color:#ffffff;"></i>
+			
+					<div class="body-left">
+						<p><b>The School and District Profiles website will be unavailable from 3:00 PM ET on Monday, September 21, until 11:00 AM ET on Tuesday, September 22. Please visit the <a href="https://educationtocareer.data.mass.gov/" target="_blank" aria-describedby="externalWebsite" class="text-black"><span class="text-black">E2C Hub <i class="fas fa-external-link"></i></span></a> for data during that time. We apologize for the inconvenience.</b></p>
+					</div> -->
+			</div>
+		</div><!--end of notification -->
+
+
+<!-- **** Navigation Bar **** -->
+
+		<nav class="navbar navbar-expand-sm bg-color" aria-label="mega-menu" id="myHeader">
+			<div id="navbar">
+				<ul class="navbar-nav1">
+					<li class="nav-item dropdown megamenu-li">
+						<!-- ** Updated on 6/17/26 for screen reader accessibility ** -->
+						<div class="dropdown-toggle text-white" id="dropdown01" aria-haspopup="true">
+							<div class="menu-btn">
+								<button class="menu-button--burger ml-5" id="menuIconToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="dropdownMenu">
+									<i class="fa-solid fa-bars fa-lg mr-2" style="font-size: 28px;" aria-hidden="true"></i><span class="button-text">Menu</span>
+								</button>
+							</div>
+						</div>
+						<div id="menuStatus" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+						<div class="dropdown-menu megamenu" aria-labelledby="dropdown01">
+							<div class="row">
+								<div class="col-md-6 col-lg-3">
+									<nav aria-label="administration-finance">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/finance/">Administration and Finance</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/finance/accounting/default.html">Accounting and Auditing</a></li>
+													<li><a class="dropdown-item" href="/finance/chapter70/default.html">Chapter 70 Program</a></li>
+													<li><a class="dropdown-item" href="/ccte/policies/admissions/default.html">Chapter 74 Nonresident Tuition</a></li>
+													<li><a class="dropdown-item" href="/charter/finance/default.html">Charter Finance and Enrollment</a></li>
+													<li><a class="dropdown-item" href="/finance/ESEbudget/default.html"><span class="visually-hidden">Department of Elementary and Secondary Education </span><abbr>DESE</abbr> Budget</a></li>
+													<li><a class="dropdown-item" href="/federalgrants/">Federal Grant Programs</a></li>
+													<li><a class="dropdown-item" href="/cnp/">Food and Nutrition</a></li>
+													<li><a class="dropdown-item" href="/grants/">Grants/Funding Opportunities</a></li>
+													<li><a class="dropdown-item" href="/finance/schoolchoice/default.html">Inter-District School Choice</a></li>
+													<li><a class="dropdown-item" href="/finance/regional/default.html">Regional Districts</a></li>
+													<li><a class="dropdown-item" href="/finance/sbuilding/default.html">School Buildings</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/603cmr10.html">School Finance Regulations</a></li>
+													<li><a class="dropdown-item" href="/finance/circuitbreaker/default.html">Special Ed. Circuit Breaker</a></li>
+													<li><a class="dropdown-item" href="/finance/transportation/default.html">Transportation</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of administration-finance-nav  -->
+								<br />
+									<nav aria-label="commissioner-office">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/commissioner/">Commissioner's Office</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/commissioner/about.html">About the Commissioner</a></li>
+													<li><a class="dropdown-item" href="/commissioner/Back-to-School/default.html">Back to School</a></li>
+													<li><a class="dropdown-item" href="/commissioner/updates.html">Commissioner's Update</a></li>
+													<li><a class="dropdown-item" href="/commissioner/checklist.html">Education Leaders Checklist</a></li>
+													<li><a class="dropdown-item" href="/commissioner/spec-advisories/default.html">Special Advisories</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of commissioner-office-nav  -->
+								<br />
+									<nav aria-label="district-support">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/district-support.html">District Support</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/accountability/lists-tools/default.html">Accountability Lists, Materials, and Tools</a></li>
+													<li><a class="dropdown-item" href="/oases/">Approved Special Education Schools</a></li>
+													<li><a class="dropdown-item" href="/sip/">Boston Public Schools Systemic Improvement Plan (<abbr>SIP</abbr>)</a></li>
+													<li><a class="dropdown-item" href="/level5/">Chronically Underperforming Schools and Districts</a></li>
+													<li><a class="dropdown-item" href="/DataAccountability.html">Data and Accountability</a></li>
+													<li><a class="dropdown-item" href="/accountability/district-review/default.html">District Reviews</a></li>
+													<li><a class="dropdown-item" href="/accountability/district-review/reports.html">District Review Reports</a></li>
+													<li><a class="dropdown-item" href="/language-access/">Language Access</a></li>
+													<li><a class="dropdown-item" href="/leap/">Leading Educational Access Project (<abbr>LEAP</abbr>)</a></li>
+													<li><a class="dropdown-item" href="/sfss/">Multi-Tiered System of Support (<abbr>MTSS</abbr>)</a></li>
+													<li><a class="dropdown-item" href="/psm/">Public School Monitoring</a></li>
+													<li><a class="dropdown-item" href="https://profiles.doe.mass.edu/">School and District Profiles</a></li>
+													<li><a class="dropdown-item" href="/accountability/report-cards/default.html">School and District Report Cards</a></li>
+													<li><a class="dropdown-item" href="/specialeducation/">Special Education</a></li>
+													<li><a class="dropdown-item" href="/seis/">Special Education in Institutional Settings</a></li>
+													<li><a class="dropdown-item" href="/turnaround/">Statewide System of Support</a></li>
+													<li><a class="dropdown-item" href="/soa/">Student Opportunity Act</a>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of district-support-nav  -->
+									<br />
+								</div><!-- end of col-sm-6 col-lg-3  -->
+								
+								<div class="col-md-6 col-lg-3">
+									<nav aria-label="educational-options">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/educational-options.html">Educational Options</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/acls/">Adult and Community Learning Services</a></li>
+													<li><a class="dropdown-item" href="/alted/">Alternative Education</a></li>
+													<li><a class="dropdown-item" href="/ccte/courses-learning/advanced.html"><span class="visually-hidden">Advanced Placement </span><abbr>AP</abbr> Subsidy Program</a></li>
+													<li><a class="dropdown-item" href="/ccte/pathways/cte/default.html">Career Technical Education (<abbr>CTE</abbr>)</a></li>
+													<li><a class="dropdown-item" href="/charter/">Charter Schools</a></li>
+													<li><a class="dropdown-item" href="/ccte/">College Career, and Technical Education</a></li>
+													<li><a class="dropdown-item" href="/cmvs/">Commonwealth Virtual Schools</a></li>
+													<li><a class="dropdown-item" href="/ccte/sec-supports/massgrad/default.html">Dropout Prevention and Reengagement</a></li>
+													<li><a class="dropdown-item" href="/ccte/pathways/early-college/default.html">Early College</a></li>
+													<li><a class="dropdown-item" href="/edcollaboratives/">Educational Collaboratives</a></li>
+													<li><a class="dropdown-item" href="/families/">Family Portal</a></li>
+													<li><a class="dropdown-item" href="/hse/">High School Equivalency (<abbr>HSE</abbr>)</a></li>
+													<li><a class="dropdown-item" href="/homeschool/">Home Schooling</a></li>
+													<li><a class="dropdown-item" href="/ccte/pathways/innovation-pathways/default.html">Innovation Career Pathways</a></li>
+													<li><a class="dropdown-item" href="/finance/schoolchoice/default.html">Inter-District School Choice</a></li>
+													<li><a class="dropdown-item" href="http://www.massacademy.org/" target="_blank" aria-describedby="externalWebsite">Mass Academy of Math and Science at <span class="visually-hidden">Worcester Polytechnic Institute </span><abbr>WPI</abbr></a></li>
+													<li><a class="dropdown-item" href="/metco/"><span class="visually-hidden">Metropolitan Council for Educational Opportunity </span><abbr>METCO</abbr></a></li>
+													<li><a class="dropdown-item" href="/prs/">Problem Resolution System</a></li>
+													<li><a class="dropdown-item" href="https://profiles.doe.mass.edu/search/search_link.aspx?orgType=5,12&runOrgSearch=Y&leftNavId=11238">Public School Districts</a>
+													<li><a class="dropdown-item" href="/sfs/rhs/default.html">Recovery High Schools</a></li>
+													<li><a class="dropdown-item" href="https://profiles.doe.mass.edu/search/get_closest_orgs.aspx">School Finder</a></li>
+													<li><a class="dropdown-item" href="/redesign/">School Redesign</a></li>																	
+													<li><a class="dropdown-item" href="/sfs/">Student and Family Support</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of educational-options-nav  -->
+									<br />
+									<nav aria-label="instructional-support">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/instruction/">Instructional Support</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/csdp/roadmap/default.html">Acceleration Roadmap</a></li>
+													<li><a class="dropdown-item" href="/instruction/culturally-sustaining/default.html">Culturally and Linguistically Sustaining Practices</a></li>
+													<li><a class="dropdown-item" href="/instruction/curate/default.html"><span class="visually-hidden">Curriculum Ratings by Teachers </span><abbr>CURATE</abbr></a></li>
+													<li><a class="dropdown-item" href="/edeffectiveness/">Educator Effectiveness</a></li>
+													<li><a class="dropdown-item" href="/edeval/">Educator Evaluation</a></li>
+													<li><a class="dropdown-item" href="/licensure/">Educator Licensure</a></li>
+													<li><a class="dropdown-item" href="/edprep/">Educator Preparation</a></li>
+													<li><a class="dropdown-item" href="/amazingeducators/">Educator Recognition</a></li>
+													<li><a class="dropdown-item" href="/ele/">English Learner Education</a>
+													<li><a class="dropdown-item" href="/edeffectiveness/equitableaccess/default.html">Equitable Access</a></li>
+													<li><a class="dropdown-item" href="/edeffectiveness/mentor/default.html">Induction and Mentoring</a></li>
+													<li><a class="dropdown-item" href="/instruction/impd/default.html">Instructional Materials</a></li>
+													<li><a class="dropdown-item" href="/frameworks/default.html">Learning Standards</a></li>
+													<li><a class="dropdown-item" href="/instruction/literacy-humanities.html">Literacy and Humanities</a>
+													<li><a class="dropdown-item" href="/massliteracy/">Mass Literacy</a></li>
+													<li><a class="dropdown-item" href="/mtel/"><span class="visually-hidden">Massachusetts Tests for Educator Licensure </span><abbr>MTEL</abbr></a></li>
+													<li><a class="dropdown-item" href="/pal/"><span class="visually-hidden">Performance Assessment for Leaders </span><abbr>PAL</abbr></a></li>
+													<li><a class="dropdown-item" href="/pd/">Professional Development</a></li>
+													<li><a class="dropdown-item" href="/edeffectiveness/prof-learning/default.html">Professional Learning</a></li>
+													<li><a class="dropdown-item" href="/retell/"><span class="visually-hidden">Rethinking Equity and Teaching for English Language Learners </span><abbr>RETELL</abbr></a></li>
+													<li><a class="dropdown-item" href="/sfs/sel/default.html">Social and Emotional Learning</a></li>
+													<li><a class="dropdown-item" href="/stem/default.html"><span class="visually-hidden">Science, Technology Engineering, and Mathematics </span><abbr>STEM</abbr></a></li>
+													<li><a class="dropdown-item" href="/edeffectiveness/talent-guide/default.html">Talent Guide</a></li>
+													<li><a class="dropdown-item" href="/edeffectiveness/leadership/default.html">Teacher Leadership</a></li>
+													<li><a class="dropdown-item" href="/worldlanguages/">World Languages</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of instructional-support-nav  -->
+									<br />
+								</div><!-- end of col-sm-6 col-lg-3  -->
+								
+								<div class="col-md-6 col-lg-3">
+									<nav aria-label="kaleidoscope-collective">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/kaleidoscope/">Kaleidoscope Collective</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/kaleidoscope/overview.html">What is Deeper Learning?</a></li>
+													<li><a class="dropdown-item" href="/kaleidoscope/planning/default.html">Planning for Deeper Learning</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of kaleidoscope-collective-nav  -->
+									<br />
+									<nav aria-label="legal">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/lawsregs/">Legal</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/lawsregs/arbitration/default.html">Arbitration Awards</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/fedlaws.html">Federal Laws</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/advisories.html">Legal Advisories</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/litigation/default.html">Litigation Reports</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/statelaws.html">State Laws</a></li>
+													<li><a class="dropdown-item" href="/lawsregs/stateregs.html">State Regulations</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of legal-nav  -->
+									<br />
+									<nav aria-label="planning-research">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/research/">Planning and Research</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/research/success/default.html">Planning for Success</a></li>
+													<li><a class="dropdown-item" href="/research/research-eval.html">Research and Evaluation</a></li>
+													<li><a class="dropdown-item" href="/research/allocation/default.html">Resource Allocation</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of planning-research-nav  -->
+									<br />
+									<nav aria-label="strategic-initiatives">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/csi/">Strategic Initiatives</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/csi/dei.html"><span class="visually-hidden">Diversity, Equity, and Inclusion </span><abbr>DEI</abbr> Policies and Practices at <span class="visually-hidden">Department of Elementary and Secondary Education </span><abbr>DESE</abbr></a></li>
+													<li><a class="dropdown-item" href="/csi/diverse-workforce/default.html">Diverse Workforce</a></li>
+													<li><a class="dropdown-item" href="/csi/equitable-stu-access.html">Equitable Student Access</a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of strategic-initiatives-nav  -->
+									<br />
+									<nav aria-label="student-assessment">
+										<ul class="list-unstyled">
+											<li><h2 class="megamenu-font"><b><a href="/assessment/">Student Assessment</a></b></h2>
+												<ul class="list-unstyled">
+													<li><a class="dropdown-item" href="/scholarships/adams/default.html">John and Abigail Adams Scholarship</a></li>
+													<li><a class="dropdown-item" href="/mcas/default.html"><span class="visually-hidden">Massachusetts Comprehensive Assessment System </span><abbr>MCAS</abbr></a></li>
+													<li><a class="dropdown-item" href="/mcas/accessibility/default.html"><span class="visually-hidden">Massachusetts Comprehensive Assessment System </span><abbr>MCAS</abbr> Accessibility and Accommodations</a></li>
+													<li><a class="dropdown-item" href="/mcas/alt/default.html"><span class="visually-hidden">Massachusetts Comprehensive Assessment System </span><abbr>MCAS</abbr> Alternate Assessment</a></li>
+													<li><a class="dropdown-item" href="/mcas/natl-intl/default.html">National/International Tests</a></li>
+													<li><a class="dropdown-item" href="/mcas/parents/default.html">Parent/Guardian Information</a></li>
+													<li><a class="dropdown-item" href="/scholarships/mastery/default.html">Stanley Z. Koplik Award</a></li>
+													<li><a class="dropdown-item" href="/mcas/training.html">Training Opportunities</a></li>
+													<li><a class="dropdown-item" href="/mcas/TestingMatters.html">Why Testing Matters</a></li>
+													<li><a class="dropdown-item" href="/mcas/access/default.html"><span class="visually-hidden">World-Class Instructional Design and Assessment </span><abbr>WIDA</abbr> <span class="visually-hidden">Assessing Comprehension and Communication in English State-to-State </span><abbr>ACCESS</abbr></a></li>
+												</ul>
+											</li>
+										</ul>
+									</nav><!-- End of student-assessment-nav  -->
+									<br />
+								</div><!-- end of col-sm-6 col-lg-3  -->
+								
+								<div class="col-md-6 col-lg-3 bg-blue-color">
+									<nav aria-label="secondary">
+										<ul class="list-unstyled">
+											<li class="ml-1 pb-3"><a href="/bese/"><b class="megamenu-font">Board of Education</b></a></li>
+
+										
+											<li class="ml-1 pt-3"><a href="/news/"><b class="megamenu-font">News and Media</b></a></li>
+											<li class="ml-1 pt-3"><a href="/DataAccountability.html"><b class="megamenu-font">Data and Accountability</b></a></li>
+											<li class="ml-1 pt-3"><a href="/families/"><b class="megamenu-font">Family Portal</b></a></li>
+											<li class="ml-1 pt-3 pb-3"><a href="/EducatorsAdmins.html"><b class="megamenu-font">Educators and Administrators</b></a><br /><br /></li>
+
+
+											<li><b class="megamenu-font mt-5 mb-2" style="color:#facc8d;">Public Awareness Campaigns</b><br />
+												<a class="campaign-link" href="/amazingeducators/"><img src="/images/www/amazingeducators-menu-white.png" alt="Link to aMAzing Educators" width="100" class="mt-3 mb-3 ml-1"/></a>									
+												<a class="campaign-link" href="/kaleidoscope/overview.html"><img src="/images/www/deeperlearning-menu-white.png" alt="Link to Deeper Learning" width="100" class="mt-3 mb-3 ml-1"/></a>
+												<a class="campaign-link" href="/teach/"><img src="/images/www/teachmass-menu-white.png" alt="Link to Teach Massachusetts" width="100" class="mt-3 mb-3 ml-1"/></a></li>
+										</ul>
+									</nav><!-- End of secondary-nav  -->
+									<br />
+									
+									<div class="mt-3" id="most-requested-links">
+										<nav aria-label="most-requested">
+											<ul class="list-unstyled">
+												<li><b class="megamenu-font mt-5 mb-2" style="color:#facc8d;">Most Requested</b>
+													<ul class="list-unstyled">
+														<li><a class="dropdown-item" href="/licensure/">Licensure</a></li>
+														<li><a class="dropdown-item" href="/frameworks/">Learning Standards</a></li>
+														<li><a class="dropdown-item" href="/mcas/"><span class="visually-hidden">Massachusetts Comprehensive Assessment System </span><abbr>MCAS</abbr></a></li>
+														<li><a class="dropdown-item" href="/edeval/">Educator Evaluation</a></li>
+														<li><a class="dropdown-item" href="/mtel/"><span class="visually-hidden">Massachusetts Tests for Educator Licensure </span><abbr>MTEL</abbr></a></li>
+													</ul>
+												</li>
+											</ul>
+										</nav><!-- End of most-requested-nav  -->
+										<br />
+									</div><!-- end most-frequent --> 
+										
+										   
+								</div><!-- end of col-sm-6 col-lg-3  -->
+							</div><!-- end of row -->
+					</li>
+				</ul>
+    		</div><!-- End Navbar -->
+
+
+    		<!-- Search -->
+			<div class="mt-1 mr-1 menu-text--white ml-auto">
+				<!-- Added for Coveo cloud implementation  Ranga 08/12/2022-->
+				
+				<div id="searchbox">
+    <div class="CoveoAnalytics" data-search-hub="my_main_search_page_search_hub"></div>
+    <div class="CoveoSearchbox">
+	
+	
+	</div>
+  </div>
+				<!--End  Added for Coveo cloud implementation  Ranga 08/12/2022-->
+			</div>
+	
+		</nav><!-- end of nav -->
+		</header>
+
+
+		<main id="main" tabindex="-1">
+<!-- Start Main Content -->
+
+
+
+			<div>
+				
+
+<section class="programname" id="programname"><a href="/lawsregs/">Education Laws and Regulations</a></section>
+
+
+<section>
+
+	<div class="row">
+		<!-- Start Side Navigation -->
+		<div class="col-lg-3 mb-5">
+			<div class="left-nav-bgcolor" id="left-nav">
+				<ul class="nav flex-column ml-2 left-nav-border">
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/lawsregs/stateregs.html">State Regulations</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/lawsregs/statelaws.html">State Laws</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/lawsregs/fedlaws.html">Federal Laws</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/lawsregs/advisories.html">Legal Advisories</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/lawsregs/arbitration/default.html">Arbitration Awards</a></li>
+					
+					<li class="nav-item"><a class="nav-link text-white left-nav-link" href="/lawsregs/litigation/default.html">Litigation Reports</a></li>
+				</ul>
+			</div>
+		</div><!-- end div col-md-3-->
+		<!-- End Side Navigation -->
+		
+		
+		<!-- Start Main Content Column -->
+		<div class="col-md-9">
+		
+			
+
+			 
+	<meta name="MetaDate" content="Jun 16 2025 12:00AM" />	
+
+<!-- Start Content -->
+
+
+
+<h1>603 CMR 4.00: </h1>
+
+<h2>Career Technical Education</h2>
+
+<p><b>Section:</b></p>
+
+	<ul class="list-unstyled">
+		<li><a href="?section=01">4.01:</a> Purpose</li>
+		<li><a href="?section=02">4.02:</a> Definitions</li>
+		<li><a href="?section=03">4.03:</a> Program Approval Criteria and Operational Requirements</li>
+		<li><a href="?section=04">4.04:</a> Program Approval Procedures and Policies</li>
+		<li><a href="?section=05">4.05:</a> Program Outcomes</li>
+		<li><a href="?section=06">4.06:</a> Unpaid Off-Campus Construction and Maintenance Projects</li>
+		<li><a href="?section=07">4.07:</a> Types of Career Technical Teacher Licenses, Requirements for Licensure and Licenses Issued</li>
+		<li><a href="?section=08">4.08:</a> Types of Career Technical Administrator Licenses and Requirements for Licensure</li>
+		<li><a href="?section=09">4.09:</a> Types of Career Technical Cooperative Education Coordinator Licenses and Requirements for Licensure</li>
+		<li><a href="?section=10">4.10:</a> Professional Standards</li>
+		<li><a href="?section=11">4.11:</a> Extension of Preliminary Career Technical Teacher License</li>
+		<li><a href="?section=12">4.12:</a> Professional Career Technical Educator License Renewal and Professional Development</li>
+		<li><a href="?section=13">4.13:</a> General Provisions Regarding Educator Licensure</li>
+		<li><a href="?section=14">4.14:</a> Certificate of Occupational Proficiency</li>
+		<li><a href="?section=15">4.15:</a> Endorsements</li>
+		<li><a href="?section=16">4.16:</a> Pilot Programs</li>
+		<li><a href="?section=all">View All Sections</a></li>
+	</ul><br />
+
+<p>Most Recently amended by the Board of Elementary and Secondary Education: May 20, 2025</p>
+
+
+
+<hr />
+
+
+
+<!-- SECTION 4.01 -->
+
+<h3>4.01: Purpose</h3>
+
+<p>(1) 603 CMR 4.00 supervises the operation of public career technical education programs in the Commonwealth, and governs the operation and approval of secondary and postsecondary career technical education programs offered in public school districts. They govern the licensure of career technical education educators in public school districts.</p>
+
+<p>(2) <i>Purpose</i>. The purpose of 603 CMR 4.00 is to promote, for all career technical education programs, the scope and quality necessary to provide students with the knowledge and skills needed to compete in a dynamic, global workplace and in postsecondary education including registered apprenticeship programs.</p>
+
+
+
+<!-- SECTION 4.02 -->
+
+<h3>4.02: Definitions</h3>
+ 
+<p><b>Administrator Performance Assessment:</b> The assessment required for the Initial Career Technical Education Superintendent/Assistant Superintendent and the Initial Career Technical Education Principal/Assistant Principal licenses pursuant to 603 CMR 4.08.</p>
+
+<p><b>Bilingual Education:</b> An educational program that involves teaching academic content in two languages, English and another language. Program types determine the varying amounts of each language used in instruction. Bilingual education programs include dual language education or two-way immersion and transitional bilingual education programs, as defined in M.G.L. c. 71A, &sect; 2, and any other bilingual program types that may be approved by the Department.</p>
+
+<p><b>Board:</b> The Massachusetts Board of Elementary and Secondary Education.</p>
+
+<p><b>Career Technical Education:</b> For purposes of Sheltered English Immersion, career technical education shall include programs approved under M.G.L. c. 74; programs that meet the definition of career and technical education listed in the Carl D. Perkins Career and Technical Education Improvement Act of 2006, 20 U.S.C. &sect; 2302(5), as amended by the Strengthening Career and Technical Education for the 21st Century Act and its implementing regulations; and any other programs that may be designated by the Commissioner.</p>
+
+<p><b>Career Technical Education Framework:</b> Framework approved by the Commissioner, consisting of six strands representing all aspects of the industry that students in the career technical education program are preparing to enter.</p>
+
+<p><b>Career Technical Education Teacher:</b> For purposes of Sheltered English Immersion, a teacher of a career technical education subject in career technical education at the secondary level.</p>
+
+<p><b>Career Technical Literacy Skills Test:</b> The test of communication and literacy skills required pursuant to 603 CMR 4.07(2), 4.08(6) and 4.09(2) and (3) and 4.13(4) and approved by the Board.</p>
+
+<p><b>Career Technical Subjects:</b> For purposes of Sheltered English Immersion, such subjects shall include automotive technology, carpentry, culinary arts, engineering, exploratory, masonry, information technology, and any other subjects listed by the Department in guidance.</p>
+
+<p><b>Certificate of Occupational Proficiency:</b> The Certificate issued pursuant to M.G.L. c. 69, &sect; 1D (iii). The Certificate of Occupational Proficiency shall include a determination that the recipient has demonstrated mastery of a core set of skills, competencies and knowledge in a particular trade or professional skill area set by established industry standards.</p>
+
+<p><b>Commissioner:</b> The Massachusetts Commissioner of Elementary and Secondary Education or their designee.</p>
+
+<p><b>Communication and Literacy Skills Test:</b> The test of communication and literacy skills required pursuant to 603 CMR 7.00: <i>Educator Licensure and Preparation Program Approval</i> and 603 CMR 4.08 and approved by the Board.</p>
+
+<p><b>Cooperative Education:</b> A career technical education program for students enrolled in programs approved pursuant to M.G.L. c. 74 that alternates study in school with a work-based learning opportunity in a related occupational field.</p>
+
+<p><b>Department:</b> The Massachusetts Department of Elementary and Secondary Education.</p>
+
+<p><b>District of residence:</b> The school district of the city or town where a student resides.</p>
+
+<p><b>Inactive Career Technical Education Educator License: </b>A professional career technical education educator license that is not renewed within the five-year validity period. A license that is not renewed is deemed inactive for five years.</p>
+
+<p><b>Individual Professional Development Plan:</b> A five-year plan developed by an educator that outlines the professional development activities for the renewal of the career technical education educator's professional license(s).</p>
+
+<p><b>Induction Program:</b> A planned program of professional support with a trained mentor for beginning educators during their first year of employment with a new license provided by the school district and approved by the Department.</p>
+
+<p><b>Initial Career Technical Educator License:</b> A career technical education educator license issued to a person who has met the requirements established by the Board for an Initial Career Technical Administrator or Cooperative Education Coordinator license. The Initial license is valid for five years of employment.</p>
+
+<p><b>Internship:</b> A planned program providing the candidate for the Initial Career Technical Education Supervisor/Director license and the Initial Career Technical Cooperative Education Coordinator license with on the job training with a trained mentor in the role of the license sought.</p>
+
+<p><b>Invalid Career Technical Education Educator License:</b> A professional career technical education educator license that is not renewed within the five-year validity period and that is not renewed within the five-year inactive period.</p>
+
+<p><b>Mentor:</b> An educator who has at least three full years of experience under an Initial or Professional license under 603 CMR 4.00 or 7.00: <i>Educator Licensure and Preparation Program Approval</i> and who has been trained to assist a beginning educator in the same professional role with their professional responsibilities and general school district procedures. In addition, a mentor may assist an experienced educator who is new to a school, subject area, or grade level. A mentor may also assist an educator who is participating in a performance assessment or a district-based program for licensure.</p>
+
+<p><b>National Occupational Program Approval Standards:</b> Those standards established by an organization that is nationally recognized by a specific industry or industry cluster, and that is involved in the accreditation, approval and/or certification of career technical education programs.</p>
+
+<p><b>Non-resident student:</b> A student who has been, or seeks to be, admitted to a state-designated program outside of their district of residence.</p>
+
+<p><b>Occupational Clusters:</b> A group of career technical education programs that share certain common skills.</p>
+
+<p><b>Pilot Career Technical Education Program:</b> A program approved by the Commissioner for the purpose of determining the feasibility of establishing a new career technical education program under M.G.L. c. 74.</p>
+
+<p><b>Postgraduate Students:</b> Adults who enroll in the technical education portion of a secondary state-designated career technical education program.</p>
+
+<p><b>Postsecondary Program:</b> A career technical education program at the grade 13 and/or grade 14 level.</p>
+
+<p><b>Preliminary Career Technical Education Teacher License:</b> A Career Technical Education Educator license issued to a person who has met the requirements established by the Board for the Preliminary Career Technical Education Teacher license. The Preliminary Career Technical Education Teacher license is valid for five years of employment and may be extended at the discretion of the Commissioner for one additional five-year employment period.</p>
+
+<p><b>Professional Career Technical Education Educator License:</b> A Career Technical Education Educator license issued to a person who has met the requirements established by the Board for a Professional Career Technical Education Teacher, Administrator or Cooperative Education Coordinator license. The Professional Career Technical Education Educator license is valid for five years and renewable for additional five-year terms pursuant to 603 CMR 4.12.</p>
+
+<p><b>Professional Development Point (PDP):</b> A unit of measurement of professional development activities. One clock hour of new employment experience is equivalent to one PDP. One semester hour is equivalent to 15 PDPs. One continuing education unit is equivalent to 10 PDPs. Professional development activities sponsored or approved by the Department and advanced academic and career technical education subject matter studies will receive 1.5 PDPs per clock hour. Refer to 603 CMR 4.12(8).</p>
+
+<p><b>Receiving school:</b> The school in which a nonresident seeks to enroll or enrolls.</p>
+
+<p><b>Related Instruction:</b> Instruction that introduces, explains and amplifies the conceptual and theoretical foundations of the knowledge and skills in the Career Technical Education Frameworks and the Massachusetts Curriculum Frameworks.</p>
+
+<p><b>School Committee:</b> A school committee or board of trustees of a school district or agricultural school or a board of trustees of an educational collaborative.</p>
+
+<p><b>Scope:</b> Curricular scope refers to the depth and breadth of skills and content addressed in that curriculum in total.</p>
+
+<p><b>Sequence:</b> Curricular sequence refers to the order in which the skills and content addressed in a program's curriculum are taught.</p>
+
+<p><b>Sheltered English Immersion (SEI):</b> Shall have the meaning set forth in M.G.L. c. 71A, &sect; 2.</p>
+
+<p><b>State-Designated Career Technical Education Educator:</b> A person employed in a school or school district under a Career Technical Education Educator license issued pursuant to 603 CMR 4.00.</p>
+
+<p><b>State-Designated Career Technical Education Program:</b> A program approved by the Commissioner pursuant to M.G.L. c.74 that provides instruction based on the Career Technical Education Frameworks and the Massachusetts Curriculum Frameworks.</p>
+
+<p><b>State-Designated Exploratory Program:</b> A program approved by the Commissioner that provides students an opportunity to explore career technical education programs.</p>
+
+<p><b>Waitlist:</b> A list of students who have completed the admissions application process to a school offering programs approved pursuant to M.G.L. c. 74 and are not selected for admission. A completed application means the student has submitted an application to the career technical education school or program, and the career technical education school or program has received the information it requires that is available.</p>
+
+<p><b>Weighted lottery system:</b> a lottery for admission to a career technical education school or program in which all students are entered, and students who meet additional permitted criteria are given one additional weight per criterion.  A student with a weight of two has twice the chance of being selected in the lottery as a student with a weight of one.</p>
+
+<p><b>Written and Performance Tests for Prospective Career Technical Education Teachers:</b> Tests in the subject matter the candidate for a career technical education teacher license will teach based on the applicable Career Technical Education Framework and the Massachusetts Curriculum Frameworks.</p>
+
+
+
+
+<!-- SECTION 4.03 -->
+
+<h3>4.03: Program Approval Criteria and Operational Requirements</h3>
+
+<p>Each school district requesting full approval of a state-designated career technical education program shall demonstrate that the program meets the following approval criteria:</p>
+
+<p>(1) <b>Organization</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Each career technical school district and agricultural school shall employ a career technical superintendent and career technical principal licensed pursuant to 603 CMR 4.00.</p></li>
+		<li><p>(b) Each school district that conducts five or more approved career technical education programs in public comprehensive high schools must employ a licensed career technical supervisor/director of career technical education to plan and supervise the programs. A supervisor/director of career technical education who is assigned to a single school within a district shall report to the principal of that school. The supervisor/director reports to the superintendent in cases where the supervisor/director supervises programs in more than one school in the district or supervises programs that are not under the principal.</p></li>
+		<li><p>(c) Each school district seeking approval for a career technical education program shall demonstrate that the program has been planned in consultation with the following advisory committees:</p>
+				<ol>
+					<li><p><b>Program Advisory Committee</b><br />Each school committee shall appoint a Program Advisory Committee for each program area under its control. The Program Advisory Committee shall consist of representatives of local business and industry related to the program, organized labor, postsecondary institutions, parents/guardians, students and representatives from registered apprenticeship programs if the program area has such registered programs; provided however, that no member of the school committee, or other school official or school personnel shall serve on the committee. Every effort shall be made to promote membership on the Advisory Committee that includes diverse perspectives, and reflects the communities eligible to be served by the school. The members shall appoint a facilitator who in most cases would be a program teacher or a program supervisor/director. The Program Advisory Committee shall meet at least twice per year. Meetings shall comply with the Open Meeting Law, M.G.L. c. 30A, &sect; 18&ndash;25. It shall be the responsibility of the Program Advisory Committee to advise, assist and support school personnel in order to improve planning, operation and evaluation in its program area. Such advice shall be based on adequate and timely information as to workforce and job development demands or job market trends, technological developments, training alternatives and other factors affecting the quality of the program.</p></li>
+					<li><p><b>General Advisory Committee</b><br />Each school committee shall appoint a General Advisory Committee for all career technical education programs under its control. The General Advisory Committee shall include, but not be limited to, chairpersons of the program advisory committees. Every effort shall be made to promote membership on the General Advisory Committee that includes diverse perspectives, and reflects the communities eligible to be served by the school. The General Advisory Committee shall meet at least twice per year, provided that one of the meetings is with the school committee. Meetings shall comply with the Open Meeting Law, M.G.L. c. 30A, &sect;&sect; 18&ndash;25. It shall be the responsibility of the General Advisory Committee to advise the school committee, based on adequate and timely information, as to the planning, operation and evaluation of career technical instruction provided by programs under its control. The chief administrative officer of the school committee, or designee, shall act as facilitator to the General Advisory Committee.</p></li>
+				</ol>
+			</li>
+	</ol>
+
+<p>(2) <b>Control.</b> Each school district that conducts one or more state-designated career technical education programs shall be under the control of a school committee.</p>
+
+<p>(3) <b>Location (Facilities) and Equipment</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Each career technical education program shall be conducted in facilities that meet current occupational standards.</p></li>
+		<li><p>(b) Equipment shall be industry validated to meet current occupational standards and be sufficient in quantity and variety to allow students to attain competencies necessary for the occupation and the Certificate of Occupational Proficiency and to enable each student, or student team, to work continuously.</p></li>
+		<li><p>(c) The facilities shall meet all applicable building and safety codes and shall be inspected by building and safety officials per applicable local, state and federal laws and regulations.</p></li>
+		<li><p>(d) The school shall develop and implement a comprehensive safety and health plan to safeguard the safety and health of all students and school personnel. The regulations of the Occupational Safety and Health Administration (OSHA) governing work sites shall serve as the minimum standards for safety in the career technical education program. The plan should include provisions for safety inspections of all facilities, safety training for all students and staff and the use, storage and disposal of toxic and hazardous materials.</p></li>
+	</ol>
+
+<p>(4) <b>Program of Study and Methods of Instruction</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) The program of study shall:</p>
+				<ol>
+					<li>be based on the applicable Career Technical Education Framework and the Massachusetts Curriculum Frameworks;</li>
+					<li>be of sufficient scope to address the applicable Career Technical Education Framework, and provide a minimum of 900 program hours, or as otherwise specified in the applicable Career Technical Education Framework;</li>
+					<li>include a sequence of courses building on past knowledge and skills across grade levels);</li>
+					<li>include competency-based applied learning that contributes to a student's higher order reasoning and problem solving skills;</li>
+					<li>integrate academic and technical instruction through the efforts of technical and academic teachers who share responsibility for the development of the knowledge and skills of their students;</li>
+					<li>be articulated, where appropriate, with postsecondary education programs including registered apprenticeship programs;</li>
+					<li>include program specific work-based experience wherever appropriate and feasible;</li>
+					<li>meet National Occupational Program Approval Standards as set forth in Department guidelines;</li>
+					<li>meet state board/agency approvals, accreditation association approvals as set forth in Department guidelines;</li>
+					<li>include related instruction that shall be primarily taught by licensed career technical education teachers in the specific program area. Academic teachers may assist in the delivery of related instruction components when their particular expertise will enhance the instruction;</li>
+					<li>be free of bias and stereotyping;</li>
+					<li>include a comprehensive safety and health plan, which includes safety training for all students and staff;</li>
+					<li>be taught by appropriately licensed teachers; and</li>
+					<li>be scheduled so that career technical shop instruction, if scheduled as a full school day, does not exceed ten consecutive full school days. Technical instruction scheduled for ten consecutive full school days or less must be scheduled for at least the same number of full school days of academic instruction before beginning another schedule of technical instruction.</li>
+				</ol><br />
+			</li>
+		<li><p>(b) A Program of Studies including both academic and technical programs and courses and the admission policy shall be published and a copy shall be provided to each student and parent/guardian.</p></li>
+		<li><p>(c) The career technical education program shall include a process for assessing and documenting the attainment by each student of the technical and academic competencies. Assessment methods may include portfolio and performance assessment.</p></li>
+		<li><p>(d) Career guidance and placement services shall be provided to each student, consistent with the requirements of 603 CMR 26.04, and shall include assessment of all career technical education students to determine individual technical and academic aptitude, interest and learning styles and assistance with the development of a four-year career plan based on the assessments. Services shall be provided to assist each student in making the transition to the workforce, postsecondary education and apprenticeship programs.</p></li>
+		<li><p>(e) School districts that offer five or more State-Designated Career Technical Education Programs shall provide a minimum of a one half year exploratory program approved by the Department for all incoming ninth graders. The programs shall meet the standards in the Department's guidelines for exploratory programs. The exploratory program must be based on the applicable Career Technical Education Framework and the Massachusetts Curriculum Frameworks. If a district no longer offers five or more programs approved pursuant to M.G.L. c. 74, it may not report itself as having an approved exploratory program, unless it is an agricultural school.</p></li>
+	</ol>
+
+<p>(5) <b>Qualifications of Personnel</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) All personnel in the career technical education program including academic teachers shall have an appropriate educator license and endorsement, if needed, in accordance with the requirements set forth in 603 CMR 4.00, 7.00: <i>Educator Licensure and Preparation Program Approval</i>, and 14.00: <i>Education of English Learners</i>.</p></li>
+		<li><p>(b) Non-licensed substitute teachers and teacher (instructional) aides shall be supervised by an appropriately licensed career technical education teacher while serving in a career technical facility and shall not be allowed to supervise students using hazardous equipment.</p></li>
+		<li><p>(c) The Commissioner may exempt a school district for any one school year from the requirement to employ individual career technical education personnel licensed under 603 CMR 4.00 upon the request of a superintendent for a waiver and demonstration to the Commissioner that the district has made a good-faith effort to hire licensed personnel. Persons employed under waivers must demonstrate that they are making continuous progress toward meeting the requirements for licensure in the field in which they are employed. During the time that a waiver is in effect, service of an employee of a school district to whom the waiver applies shall not be counted as service in acquiring Professional Technical Teacher status.</p></li>
+		<li><p>(d) The Commissioner may deem a district to have a critical shortage of licensed career technical education teachers for the purpose of M.G.L. c. 32, &sect; 91(e) upon request of a superintendent and demonstration that the district has made a good-faith effort to hire personnel who have not retired under M.G.L. c. 32. A district deemed to have a critical shortage of licensed technical teachers for the purposes of M.G.L. c. 32, &sect; 91(e) may employ retired career technical teachers subject to all laws, rules and regulations governing the employment of teachers. The period of determination of a critical shortage of licensed career technical teachers shall not exceed one year, but a district may seek to invoke this provision in consecutive years upon a new demonstration of a good-faith effort to hire personnel who have not retired. The Commissioner shall notify the Teachers' Retirement Board of each determination of a critical shortage made for the purposes of M.G.L. c. 32, &sect; 91(e). In each instance when, after a good-faith effort, a district is unable to hire a licensed career technical education teacher who has not retired under M.G.L. c. 32, the superintendent of the district has discretion to choose whether to seek a waiver, pursuant to 603 CMR 4.03(5)(c) or to seek a determination of critical shortage, pursuant to 603 CMR 4.03(5)(d).</p></li>
+		<li><p>(e) Persons with special expertise related to the career technical area of instruction who can strengthen the career technical education program may be employed without a career technical teacher license. Such persons shall work in concert with, and under the direct supervision of, an appropriately licensed career technical education teacher at all times.</p></li>
+		<li><p>(f) The qualifications of the Pilot Program Teacher(s) shall be subject to approval by the Commissioner according to industry standards. Employment as an approved Pilot Program Teacher may be counted towards Professional Teacher Status.</p></li>
+	</ol>
+
+<p>(6) <b>Admission of Students</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Career technical education schools and programs at comprehensive high schools shall develop and implement an admission policy that is consistent with federal and state law and any relevant guidelines issued by the Department or the U.S. Department of Education. Career technical education  schools and programs shall condition admission on a student having been promoted to the grade that they have been admitted to enter. Resident students who meet the minimum requirements for admission shall be admitted prior to acceptance of any non-resident students seeking the same program.</p></li>
+		<li><p>(b) Beginning with the 2025-2026 admissions cycle, for students entering in Fall 2026, where there are more applicants than available seats, students shall be accepted for admission by a lottery conducted by the career technical education school or program. All lotteries for career technical education school or program seats shall be conducted in a public place and with reasonable public notice given at least one week prior to the lottery. Such lotteries may be conducted electronically; provided that the methods must be shared publicly, the process must be fair, and selection must be random. If there is a local agreement among sending districts concerning seat allocation, career technical education schools and programs may run a lottery for each sending district, consistent with the seat allocation requirements of any local agreement.</p></li>
+		<li><p>(c) If a career technical education school or program holds at least two in-person information sessions and at least two virtual information sessions each school year, it may require applications for admission to contain an indication of student awareness in career technical education. Students must be able to demonstrate their awareness by any of the following: attendance at an open house or in-person or virtual student information session; participation in a tour of a career technical education school or program; completion of a video module created either by the school or program or by the Department regarding career technical education</i></b>; or other measure proposed by a career technical education school or program and approved by the Department.</p></li>
+		<li><p>(d) Career technical education schools and programs whose admission policies include criteria may only use one or more of the following criteria, and only as part of a weighted lottery system: </p>
+				<ol>
+					<li><p>student attendance: students with fewer than 27 unexcused, full-day absences over the 270 school days prior to the date of their application, provided that no data prior to an applicant's seventh grade year may be considered;</p></li>
+					<li><p>student discipline: students who have not been suspended or expelled pursuant to M.G.L. c.71 &sect;37H or &sect;37H1/2 for either of the following on school premises or at school-sponsored or school-related events over the 270 school days prior to the date of their application: possession of a dangerous weapon or assault of educational staff, provided that such suspensions or expulsions were in connection with felonies that have been adjudicated or in which the student has made an admission of guilt in court, provided that no data prior to an applicant's seventh grade year may be considered;</p></li>
+					<li><p>student interest: students who demonstrate an interest in pursuing career technical education. Students must be allowed to demonstrate their interest by participating in any of the following: a non-evaluative interview with a career technical education school or program staff member; submission of an audio or video presentation, personal essay, or letter of recommendation from a non-family member; or other measure proposed by a career technical education school or program and approved by the Department.</p></li>
+				</ol>
+			<p>All students who apply to a career technical education school or program will be entered into its lottery. Career technical education schools and programs that choose to use any of the above criteria will not score students on these criteria. A student who satisfies a criterion is assigned one additional weight in the lottery.</p>
+			</li>
+		<li><p>(e) Criteria shall be approved annually by the school's board of trustees or school committee. The superintendent of the career technical education school or program shall submit an annual attestation to the Department that the admissions policy of the school or program complies with federal and state law, including laws addressing discrimination on the basis of race, color, national origin, sex, gender identity, sexual orientation, religion, or disability.</p></li>
+		<li><p>(f) Each career technical education school and program shall submit its admissions, recruitment, and retention policy to the Department by November 1, 2025, and by November 1 of any subsequent years if the school or program has revised its policy. Each school and program shall annually publish it its admission, recruitment and retention policy in its Program of Studies, post a copy on the school website, and provide a copy to each student applicant and their parent/guardian. Career technical education schools and programs shall ensure that all admissions materials are in both English and the primary language of the home, if such primary language is other than English.</p>
+			<p>Each policy shall include the following:</p>
+				<ol>
+					<li>The process for application and admission to the school, as well as admission to particular programs within the school, including any criteria, lotteries, or other processes to be used in selecting students;</li>
+					<li>A plan that includes deliberate, specific strategies to promote equal educational opportunities and attract, enroll, and retain a student population that, when compared to students in similar grades in sending districts, has a comparable academic and demographic profile;</li>
+					<li>A description of the exploratory program, if such program is required by 603 CMR 4.03(4)(e); and</li>
+					<li>A process for prospective students and parents/guardians to appeal to the superintendent or their designee the decision to deny the prospective student admission to the school or program. The superintendent or their designee shall maintain documentation as to the specific admission requirements that were used to deny admission, and shall provide such documentation to the Department or to the prospective student's parent/guardian upon request.</li>
+				</ol><br />
+			</li>
+		<li><p>(g) Career technical education schools and programs shall maintain a record of all students who apply for admission, and students who enroll in the school, or are placed on a waitlist, and their admission criteria weight, if used, to facilitate an analysis and evaluation of the admissions system and its compliance with 603 CMR 4.03(6). The school or program shall provide such information to the Department upon request. Career technical education secondary schools that have more applicants than available seats shall also maintain a waitlist for the current school year for all students in the lottery who do not gain admission to the school, and report such data to the Department.</p>
+			<p>The Department will take actions it deems necessary to address cases where the admissions policies and practices of career technical education schools and programs do not comply with applicable state and federal laws and regulations, and order compliance actions, including revisions to, or replacement of, existing admission policies. Such intervention may include a requirement that such career technical education schools and programs shall not use criteria.</p>
+			</li>
+		<li><p>(h) Beginning in the 2025-2026 school year, all career technical schools will adhere to the following admissions cycle for school level admission: </p>
+				<ul class="list-none">
+					<li>Application available no later than: November 1</li>
+					<li>Application deadline not before January 1 and no later than March 1</li>
+				</ul><br />
+			<p>Applications received by the published deadline will be entered into the lottery. Applications received after the published deadline will be drawn from a lottery if additional seats become available in accordance with the district's published admission, recruitment, and retention policy.</p>
+			</li>
+		<li><p>(i) Access for Middle Schools Students. Sending districts shall offer career technical education schools and programs opportunities to provide middle school students with information about career technical education programs and careers on-site at their middle schools, as well as through mail and email, and through inclusion on their public facing websites, by October 15 of each school year. Sending districts may not count middle school student tours of career technical education schools or programs during the school day as unexcused absences if the career technical school or program confirms the student's participation, and may not withhold student access to tours of career technical education schools and programs during the school day. Beginning in the 2025-2026 school year, all sending districts will maintain a districtwide Middle School Pathway Exploration Policy that documents how middle school students in the district are made aware of and gain exposure to career technical education schools and programs available to them in their district, regional, agricultural, and other public high schools. The district policy shall include processes for: </p>
+				<ol>
+					<li>how the middle schools in a district will collaborate with career technical schools and programs in their district, regional, agricultural, and other public high schools to inform students about such opportunities to them;</li>
+					<li>how the district will provide all middle school students an opportunity to tour, during regular middle school hours, with the transportation costs to be assumed by the school hosting the tours; and</li>
+					<li>how the exploration and awareness of secondary school options including career technical education schools and programs is connected to a student's secondary and postsecondary academic and career planning;</li>
+				</ol><br />
+			<p>Middle School Pathway Exploration Policies must be submitted to the Department by November 1, 2025 and as amended. Annually, all districts will sign an attestation that the Middle School Pathway Exploration Policy is implemented. Districts will make their Middle School Pathway Exploration Policy available on the district website and provide written copies to students and parents, upon request. </p>
+			</li>
+		<li><p>(j) <b>Non-resident students.</b> Students who reside in cities and towns not maintaining state-designated career technical education programs in the career technical education program area sought by the student may apply for admission to a school of another city, town or district offering the desired instruction as set forth in M.G.L. c. 74, &sect; 7.</p>
+				<ol>
+					<li><p>Students who reside in cities and towns that do not maintain a ninth grade state-designated exploratory program may apply for admission to a school of another city, town or district offering a state-designated exploratory program. Ninth grade students who reside in cities and towns that offer a state-designated exploratory program shall attend the exploratory program provided by the district of residence; provided however, that students may apply for non-resident admission for the purpose of exploring aviation maintenance technology, or specialized agriculture and natural resources programs, or concentrations therein, designated by the Commissioner, and not available in the student's district of residence.</p></li>
+					<li><p>Non-resident students shall submit an application of admission to the receiving school no later than March 15 of the preceding school year and shall be subject to the admissions criteria of the receiving school. A non-resident student must submit the Chapter 74 Career Technical Education Program Non-resident Student Tuition Application to the district of residence no later than April 1 of the preceding school year. If the receiving school has a waitlist, resident students will be admitted via lottery before non-resident students may be admitted via lottery. If a student moves to a non-resident district after April 1, the student shall submit a new Chapter 74 Career Technical Education Program Non-resident Student Tuition Application to their district of residence as soon as practicable. Upon receipt of the application, the superintendent in the district of residence must either approve or disapprove the application and submit it to the receiving school and the non-resident student's parent/guardian within 10 school days of receipt. If the application is disapproved, the reason for disapproval must be clearly stated. The non-resident student's parent or guardian may request that the Department review the disapproval. The request for a review and any supporting documentation shall be submitted in writing to the Department no later than May 1, or in the event of a student move after April 1, within 14 school days of the application's disapproval. The decision of the Commissioner shall be final. In making the decision, the Commissioner shall take into consideration the following:</p>
+							<ol type="a">
+								<li>The availability of a comparable program that is closer in proximity to the non-resident student's residence.</li>
+								<li>Whether the cost of providing transportation to the non-resident student would exceed the resident district's prior-year average non-resident transportation cost.</li>
+								<li>The relative burdens on the student and their family, and the district of residence.</li>
+							</ol><br />
+						</li>
+					<li><p>Once a non-resident student has been accepted to a receiving school for an approved career technical education program and has been approved by the district of residence or the Department, the city or town of residence shall pay tuition to the receiving school at the rate established by the Department. The receiving school shall notify a non-resident student in writing that admission is program specific and that a change in program by a non-resident student will require the submission of a new state-designated Career Technical Education Program Non-resident Student Tuition Application. The non-resident student is entitled to the same rights and privileges of students who reside in the receiving school district, including the right to remain in the receiving school until completion of their secondary program, unless the student changes their program or moves out of their district of residence. If the non-resident student requires additional time to complete the program and a resident student would have been offered the right to continue until completion at the expense of member districts, the city or town of residence must continue to pay tuition for the additional time. If a non-resident student leaves the program but returns within one year, the student shall be entitled to be reinstated if that privilege would have been extended to a resident student. Schools must pro-rate the tuition if the student attends for less than a full year.</p></li>
+					<li><p>In instances where there is no tuition agreement in place between sending and receiving districts, the Commissioner shall establish tuition rates for the purposes of M.G.L. c. 74, s. 7C. In calculating and establishing said tuition rates the Commissioner:</p>
+							<ol type="a">
+								<li>Shall base the calculation on actual expenditures made by the receiving district during the most recent fiscal year for which such expenditures are available to the Department, adjusted for inflation in any subsequent year prior to the year of enrollment for which the tuition is to be paid. Said inflation adjustment shall be made in a manner consistent with calculations of inflation for foundation budgets pursuant to M.G.L. c. 70.</li>
+								<li>Shall establish a maximum tuition cap based on a percentage of the per pupil foundation budget rate for career technical education students. Beginning in fiscal year 2017 the established cap shall not exceed 125% of the per pupil foundation rate.</li>
+								<li>May, in instances where the receiving district has been authorized to operate a facility that serves a high percentage of non-resident students, establish a capital construction and renovation increment to be added to the tuitions paid on behalf of non-resident students attending the school. In calculating any such increments, the Commissioner shall use the actual expenditures for this purpose, as reported by the district for the year for which the non-resident tuition was calculated, divided by the total school enrollment. Students who reside in a city or town that is a member of a district which offers at least five approved career technical education programs shall not be required to pay more than 75% of the calculated per pupil amount. The capital construction and renovation increment shall not be subject to the cap established pursuant to 603 CMR 4.03 (6)(b)4.b.</li>
+								<li>May approve the addition of increments to tuitions for non-resident students enrolled in special education programming. Such increments must be consistent with those approved for use as part of school choice special education calculations pursuant to 603 CMR 10.00: School Finance. Any special education increment to non-resident tuitions shall not be subject to the cap established pursuant to 603 CMR 4.03 (6)(k)4.b.</li>
+							</ol><br />
+						</li>
+				</ol>
+			</li>
+		<li><p>(k) Each school shall have a code of conduct which shall include standards and procedures for suspension and expulsion of students in accordance with M.G.L c. 71, &sect; 37H. The code shall be published in the Student Handbook and a copy shall be provided to each student, parent/guardian. Expulsion for reasons not included in the code shall not be allowed.</p></li>
+		<li><p>(l) Each school with postsecondary career technical education programs shall develop and implement an admission policy for the postsecondary programs. The policy must be submitted to the Department prior to implementation, and as updated.</p></li>
+		<li><p>(m) Each school that admits postgraduate students shall develop and implement an admission policy for the postgraduate openings. The policy must be submitted to the Department prior to implementation, and as updated.</p></li>
+		<li><p>(n) In order to provide students and their parents with information on the availability of career technical education, a school shall release the names and addresses of grade 7 and grade 8 students no later than October 15 of each year to authorized school personnel of a regional career technical school education district if the city or town in which the school is located is a member of the regional career technical education school district; provided that the school shall give public notice that it releases this information and allows parents and eligible students, as defined by 603 CMR 23.02: Definition of Terms, a reasonable time after such notice to request that this information not be released without the prior consent of the eligible student or parent.</p></li>
+	</ol>
+
+<p>(7) <b>Employment of Students (Cooperative Education)</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Career Technical Cooperative Education Programs must be approved by the Department prior to implementation.</p></li>
+		<li><p>(b) Each approved program shall:</p>
+				<ol> 
+					<li>be supervised by a person holding a Career Technical Cooperative Education Coordinator license or Career Technical Education Teacher license in the cooperative education program area;</li>
+					<li>enroll only those students who are enrolled in an approved career technical education program and who have demonstrated the acquisition of the knowledge and skills in the applicable Career Technical Education Framework and the Massachusetts Curriculum Frameworks associated with at least one and one half years of full time study in the career technical cooperative education program area, and in no case enroll students earlier than midway through the junior year;</li>
+					<li>be offered only during time not scheduled for academic classes during the school year, and may include summer programs;</li>
+					<li>provide students the opportunity to acquire knowledge, and develop skills not acquirable in a school-based setting but acquirable in a work-based setting;</li>
+					<li>provide competency-based assessments;</li>
+					<li>provide students with continuous supervision by the employer;</li>
+					<li>provide students with career technical education credit;</li>
+					<li>provide a written agreement between the school, employer, student and parent/guardian delineating the conditions of the employment including, but not limited to, hours, wages and time-off. The agreement shall include the skills to be acquired by the student. The employer shall agree to meet all applicable requirements of state and federal labor laws and regulations including, but not limited to, those addressing worker compensation insurance, equal employment opportunity and occupational safety and health;</li>
+					<li>provide a safety and health orientation specific to the site for all employee-students; and</li>
+					<li>provide sufficient supervisory visit time between the student, employer and the school's cooperative education coordinator or appropriate career technical teacher. Supervision shall be coordinated to allow for the joint participation by all parties including the career technical teacher. The school's cooperative education coordinator or career technical education teacher shall conduct regular supervisory activities at the work site to see that the agreement is being followed and to update the student's competency attainment file.</li>
+				</ol>
+			</li>
+	</ol>
+
+<p>(8) <b>Expenditures</b><br />Each school that conducts one or more career technical education programs shall provide resources that are adequate to enable the programs to meet current industry and Occupational Safety and Health Administration (OSHA) regulations with respect to facilities, safety, equipment and supplies.</p>
+
+
+
+
+<!-- SECTION 4.04 -->
+
+<h3>4.04: Program Approval Procedures and Policies</h3>
+
+<p>(1) In order to receive vocational technical education program approval, the Superintendent shall submit an application to the Commissioner that provides clear evidence of secondary student and labor market demand for the program and demonstrates compliance with the approval criteria.</p>
+
+<p>(2) The Department shall periodically monitor compliance of an approved program with applicable laws and regulations.</p>
+
+<p>(3) The Commissioner may deny approval of, or revoke approval from, any program when the Commissioner determines that the program does not meet the requirements of one or more of the approval criteria set forth in 603 CMR 4.03, fails to meet the Program Outcome Standards under 603 CMR 4.05, or violates any provision of applicable laws and regulations.</p>
+
+	<ol class="list-none">
+		<li><p>(a) Any program that fails to demonstrate that it satisfies all of the requirements set forth in 603 CMR 4.03, or 603 CMR 4.05, or both shall be subject to review and possible revocation of approval.</p></li>
+		<li><p>(b) The Department may initiate a review of such a program and request a corrective action plan. The Department shall offer technical assistance where appropriate.</p></li>
+		<li><p>(c) The Superintendent shall submit a corrective action plan to the Department for programs that are under review. The Department will monitor progress in meeting the goals of the plan. If, after one year under review, a program has not made satisfactory progress, its approval may be revoked.</p></li>
+		<li><p>(d) The Commissioner may extend the review for a second year. The Commissioner will make the final determination regarding revocation of approval of an individual program.</p></li>
+	</ol>
+
+<p>(4) Substantial changes in any approved program shall be approved in writing by the Commissioner prior to implementation.</p>
+
+<p>(5) A school district that seeks to discontinue an approved vocational technical education program shall submit a closure plan to the Department that includes a timetable for program closure, information outreach to affected students and their parents/guardians, and options for students to complete the vocational technical education program.</p>
+
+<p>(6) With Department approval, a program that has been discontinued through an approved program closure may be offered as a regular education program.  A program whose approval has been revoked may not be offered as a regular education program.</p>
+
+<p>(7) A town that belongs to a regional vocational district may not offer an approved vocational technical program in its municipal high school if that program is offered in the regional district, unless the Commissioner approves an exception. Thus, an exception must be requested for projects which include programs that are duplicative of programs offered in a school district's member regional vocational technical school. In making the determination, the Commissioner will consider the district's statement of need and in addition, will seek comment on the district's request for an exception from the regional vocational school district school committee.</p>
+
+<p>(8) For the purpose of reporting student enrollment, approvals of new programs that are granted by the Commissioner on or before November 1 of any school year shall be retroactive to October 1 of that school year.</p>
+
+
+
+<!-- SECTION 4.05 -->
+
+<h3>4.05: Program Outcomes</h3>
+
+<p>The school district shall report program outcomes to the Department. Failure to meet program outcome standards may result in program approval being revoked pursuant to 603 CMR 4.04(3). Specific minimum outcome standards as percentages for each outcome will be set by the Board every three years. The required outcomes are:</p> 
+
+<p>(1) <b>Outcome I</b> &mdash; The percentage of vocational technical education students who receive a high school diploma.</p>
+
+<p>(2) <b>Outcome II</b> &mdash; Upon the development of the Certificate of Occupational Proficiency Assessment System, the percentage of vocational technical education students who receive a Certificate of Occupational Proficiency.</p>
+
+<p>(3) <b>Outcome III</b> &mdash; The percentage of vocational technical education program graduates who are employed in a field related to their program of study, in a military program related to their program of study, or who are enrolled in postsecondary education or advanced training related to their program of study twelve months after graduation.</p>
+
+
+
+<!-- SECTION 4.06 -->
+
+<h3>4.06: Unpaid Off-Campus Construction and Maintenance Projects</h3>
+
+<p>(1) 603 CMR 4.06 applies to off-campus construction and/or maintenance projects in which students acquire academic and vocational technical skills on an unpaid basis.</p></li>
+
+<p>(2) A licensed teacher in that approved vocational technical education program area shall provide continuous supervision at the job site.</p></li>
+
+<p>(3) School districts shall confirm that the school district has adequate liability coverage and that participating students have been provided with insurance coverage (either directly or through other acceptable alternatives such as municipal self-insurance) for: medical benefits, loss of life, dismemberment or loss of sight, liability coverage for bodily injury, assumption by the school district of the cost of any deductible.</p>
+
+<p>(4) Students shall not be required to waive their legal rights as a condition of participation in the project.</p>
+
+<p>(5) Only those students who are enrolled in an approved vocational technical education program and who have demonstrated those academic, technical and employability competencies associated with at least one and one half years of full time study in the vocational technical education program project area may participate in such projects, and in no case shall students be allowed to participate in such projects without a minimum enrollment of at least one year in the vocational technical program.</p>
+
+<p>(6) Prior to participation, students shall receive appropriate safety and health training and shall have demonstrated sufficient safety competency attainment as determined by the school district. Projects shall comply with the standards set forth in M.G.L. c. 149 and the regulations of the Occupational Safety and Health Administration (OSHA) regarding workplace safety and health.</p>
+
+
+
+
+<!-- SECTION 4.07 -->
+
+<h3>4.07: Types of Career Technical Teacher Licenses, Requirements for Licensure, and Licenses Issued</h3>
+
+<p>(1) <b>Types</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Preliminary</p></li>
+		<li><p>(b) Professional</p></li>
+	</ol>
+
+<p>(2) <b>Requirements for the Preliminary Vocational Technical Teacher License</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Evidence of sound moral character.</p></li>
+		<li><p>(b) Education:</p>
+				<ol>
+					<li><p>Candidates for the following licenses must document an associate degree or higher degree related to the subject matter and skills they will teach:</p>
+							<ol type="a">
+								<li>Dental Assisting</li>
+								<li>Design &amp; Visual Communications</li>
+								<li>Drafting</li>
+								<li>Electronics</li>
+								<li>Hospitality Management</li>
+								<li>Programming and Web Development</li>
+								<li>Information Support Services &amp; Networking</li>
+								<li>Medical Assisting</li>
+								<li>Medical Laboratory Technology</li>
+								<li>Business Technology</li>
+								<li>Radio and Television Broadcasting</li>
+								<li>Telecommunications - Fiber Optics</li>
+								<li>Criminal Justice</li>
+								<li>Robotics &amp; Automation Technology</li>
+							</ol><br />
+						</li>
+					<li><p>Candidates for the following licenses must document a bachelor's degree or higher degree related to the subject matter and skills they will teach:</p>
+							<ol type="a">
+								<li>Animal Science</li>
+								<li>Biotechnology</li>
+								<li>Early Education and Care</li>
+								<li>Engineering Technology</li>
+								<li>Environmental Science & Technology</li>
+								<li>Health Assisting</li>
+								<li>Horticulture</li>
+								<li>Marketing</li>
+								<li>Surgical Technology</li>
+								<li>Practical Nursing (LPN)</li>
+							</ol><br />
+						</li>
+					<li><p>All other vocational technical teacher license candidates must document a high school diploma or the equivalent.</p></li>
+				</ol>
+			</li>
+		<li><p>(c) Massachusetts and/or federal government or industry issued licenses or certifications required by industry or government to work in the technical area and by the Department to teach the vocational technical subject matter and skills as set forth in Department guidelines.</p></li>
+		<li><p>(d) Achieving passing scores on the written and performance tests in the vocational technical subject matter and skills the candidate will teach.</p></li>
+		<li><p>(e) Achieving a passing score on either the Vocational Technical Literacy Skills Test or the Communication and Literacy Skills Test.</p></li>
+		<li><p>(f) Employment Experience: All vocational technical teacher license candidates must document employment experience directly related to the subject matter and skills they will teach.</p>
+				<ol>
+					<li><p>Candidates for a vocational technical teacher license for which a bachelor's degree is required must document a minimum of three years of full-time employment experience, provided however, that a master's degree related to the subject matter and skills to be taught may substitute for one of the three years of required employment experience.</p></li>
+					<li><p>Candidates for a vocational technical teacher license for which an associate degree is required must document a minimum of four years of full-time employment experience, provided however, that a bachelor's degree related to the subject matter and skills to be taught may substitute for one of the four years of required employment experience and a master's degree related to the subject matter and skills to be taught may substitute for one of the four years of required employment experience.</p></li>
+					<li><p>Vocational technical teacher candidates who are required to possess a minimum of a high school diploma must document a minimum of five years of full-time employment experience, provided however, that an associate degree related to the subject matter and skills to be taught may substitute for one of the five years of employment experience and a bachelor's degree related to the subject matter and skills to be taught may substitute for two of the five years of required employment experience.</p></li>
+					<li><p>Actual time spent on cooperative education employment by a graduate of a vocational technical education program may be counted toward meeting a portion of the employment experience requirement.</p></li>
+				</ol>
+			</li>
+	</ol>
+
+<p>(3) <b>Sheltered English Immersion Endorsement for Preliminary Vocational Technical Teacher License.</b></p>
+
+<p>Starting on July 1, 2021, a career vocational technical teacher who is assigned to provide sheltered English instruction to an English learner shall either hold a Sheltered English Immersion (SEI) Teacher Endorsement or earn such endorsement within one year from the date of the assignment pursuant to 603 CMR 14.08(3). 603 CMR 4.07(3) shall not apply to career vocational technical teachers who are required to obtain the SEI Endorsement in accordance with 603 CMR 14.08(2).</p>
+
+<p>(4) <b>Requirements for the Professional Vocational Technical Teacher License</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Evidence of sound moral character.</p></li>
+		<li><p>(b) Possession of a Preliminary Vocational Technical Teacher License pursuant to 603 CMR 4.00.</p></li>
+		<li><p>(c) Massachusetts and/or federal government or industry issued licenses or certifications required by industry or government to work in the technical program area and by the Department to teach the vocational technical subject matter and skills as set forth in Department guidelines.</p></li>
+		<li><p>(d) Completion of a one-year induction program with a trained mentor.</p></li>
+		<li><p>(e) The completion of at least three full years of employment in the role of licensed vocational technical teacher in the program area of the license.</p></li>
+		<li><p>(f) Starting July 1, 2021, possession of an SEI Teacher Endorsement.</p></li>
+		<li><p>(g) The completion of 36 college degree credits or the equivalent as follows:</p>
+				<ol>
+					<li>18 college degree credits in professional education courses approved by the Department. These courses shall address the Professional Standards for Vocational Technical Teachers set forth in 603 CMR 4.10.</li>
+					<li>One of the following:
+							<ol>
+								<li>Possession of a bachelor's degree; or</li>
+								<li>18 college credits in the following areas:
+										<ol type="i">
+											<li>Three college degree credits in English.</li>
+											<li>Three college degree credits in mathematics.</li>
+											<li>Three college degree credits in science.</li>
+											<li>Nine college degree credits in coursework, which may include courses related to the vocational technical education subject, additional English, mathematics, or science courses.</li>
+										</ol><br />
+								</li>
+							</ol>
+					</li>
+					<li>Educators who possess a higher degree than the one required to obtain the Preliminary license as outlined in 603 CMR 4.07(2)(b) may have the degree accepted in lieu of the college degree credits in 603 CMR 4.07(4)(g)(2)(2).</li>
+					<li>College degree credits earned through the completion of a Sheltered English Immersion course may be counted towards the college degree credits required by 603 CMR 4.07(4)(g)2.</li>
+					<li>In lieu of the requirements of 603 CMR 4.07(4)(g)(1), educators seeking a Professional license for a vocational license field that is operated only at the postsecondary level must complete 6 credits as outlined in Department guidance.</li>
+				</ol>
+			</li>
+	</ol>
+
+<p>(5) <b>Vocational Technical Teacher Licenses Issued.</b> Licenses listed under the following occupational clusters may be issued.</p>
+
+	<ol class="list-none"> 
+		<li><p>(a) <b>Agriculture and Natural Resources Cluster.</b></p>
+				<ol>
+					<li>Agricultural Mechanics</li>
+					<li>Animal Science</li>
+					<li>Environmental Science &amp; Technology</li>
+					<li>Horticulture</li>
+				</ol><br />
+			</li>
+		<li><p>(b) <b>Arts and Communication Services Cluster.</b></p>
+				<ol>
+					<li>Design &amp; Visual Communications</li>
+					<li>Graphic Communications</li>
+					<li>Radio and Television Broadcasting</li>
+				</ol><br />
+			</li>
+		<li><p>(c) <b>Business and Consumer Services Cluster.</b></p>
+				<ol>
+					<li>Cosmetology</li>
+					<li>Fashion Technology</li>
+					<li>Marketing</li>
+					<li>Business Technology</li>
+				</ol><br />
+			</li>
+		<li><p>(d) <b>Construction Cluster.</b></p>
+				<ol>
+					<li>Building and Property Maintenance</li>
+					<li>Cabinetmaking</li>
+					<li>Carpentry</li>
+					<li>Electricity</li>
+					<li>Heating - Air Conditioning - Ventilation - Refrigeration</li>
+					<li>Mason and Tile Setting</li>
+					<li>Painting and Design Technologies</li>
+					<li>Plumbing</li>
+					<li>Sheet Metalworking</li>
+					<li>Construction Craft Laborer</li>
+				</ol><br />
+			</li>
+		<li><p>(e) <b>Manufacturing, Engineering &amp; Technological Cluster.</b></p>
+				<ol>
+					<li>Biotechnology</li>
+					<li>Drafting</li>
+					<li>Electronics</li>
+					<li>Engineering Technology</li>
+					<li>Advanced Manufacturing Technology</li>
+					<li>Major Appliance Installation/Repairing</li>
+					<li>Metal Fabrication &amp; Joining Technologies</li>
+					<li>Stationary Engineering</li>
+					<li>Telecommunications - Fiber Optics</li>
+					<li>Welding</li>
+					<li>Robotics &amp; Automation Technology</li>
+				</ol><br />
+			</li>
+		<li><p>(f) <b>Health Services Cluster.</b></p>
+				<ol>
+					<li>Dental Assisting</li>
+					<li>Health Assisting</li>
+					<li>Medical Assisting</li>
+					<li>Medical Laboratory Technology</li>
+					<li>Surgical Technology</li>
+					<li>Practical Nursing (LPN)</li>
+				</ol><br />
+			</li>
+		<li><p>(g) <b>Hospitality and Tourism Cluster.</b></p>
+				<ol>
+					<li>Baking</li>
+					<li>Culinary Arts</li>
+					<li>Hospitality Management</li>
+				</ol><br />
+			</li>
+		<li><p>(h) <b>Education Cluster.</b></p>
+				<ol>
+					<li>Early Education and Care</li>
+				</ol><br />
+			</li>
+		<li><p>(i) <b>Information Technology Services Cluster</b>.</p>
+				<ol>
+					<li>Programming &amp; Web Development</li>
+					<li>Information Support Services &amp; Networking</li>
+				</ol><br />
+			</li>	
+		<li><p>(j) <b>Transportation Cluster.</b></p>
+				<ol>
+					<li>Automotive Collision Repair and Refinishing</li>
+					<li>Automotive Technology</li>
+					<li>Aviation Maintenance Technology</li>
+					<li>Diesel Technology</li>
+					<li>Marine Service Technology</li>
+					<li>Power Equipment Technology</li>
+				</ol><br />
+			</li>
+		<li><p>(k) <b>Legal and Protective Services.</b></p>
+				<ol>
+					<li>Criminal Justice</li>
+				</ol>
+			</li>
+	</ol>
+
+
+
+
+<!--SECTION 4.08 -->
+
+<h3>4.08: Types of Career Technical Administrator Licenses and Requirements for Licensure</h3>
+
+<p>(1) <b>Types</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Initial</p></li>
+		<li><p>(b) Professional</p></li>
+	</ol>
+
+<p>(2) <b>Requirements for the Initial Vocational Technical Superintendent/Assistant Superintendent License</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Evidence of sound moral character.</p></li>
+		<li><p>(b) Evidence that the candidate meets the current requirements for the Initial Superintendent/Assistant Superintendent license under 603 CMR 7.00: <i>Educator Licensure and Preparation Program Approval</i>.</p></li>
+		<li><p>(c) Completion of at least three full years of employment in vocational technical education or career and technical education or workforce training acceptable to the Department.</p></li>
+	</ol>
+
+<p>(3) <b>Requirements for the Professional Vocational Technical Superintendent/Assistant Superintendent License</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Evidence of sound moral character.</p></li>
+		<li><p>(b) Possession of an Initial Vocational Technical Superintendent/Assistant Superintendent license pursuant to 603 CMR 4.00.</p></li>
+		<li><p>(c) Completion of a one-year induction program with a trained mentor.</p></li>
+		<li><p>(d) Completion of at least three full years of employment under the Initial Vocational Technical Superintendent/Assistant Superintendent license.</p></li>
+	</ol>
+
+<p>(4) <b>Requirements for the Initial Vocational Technical Principal/Assistant Principal License</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Evidence of sound moral character.</p></li>
+		<li><p>(b) Evidence that the candidate meets the current requirements for the Initial Principal/Assistant Principal license under 603 CMR 7.00.</p></li>
+		<li><p>(c) Completion of at least three full years of employment in vocational technical education or career and technical education or workforce training acceptable to the Department.</p></li>
+		<li><p>(d) Starting July 1, 2021, possession of an SEI Administrator or SEI Teacher Endorsement.</p></li>
+	</ol>
+
+<p>(5) <b>Requirements for the Professional Vocational Technical Principal/Assistant Principal License</b></p>
+
+	<ol class="list-none"> 
+		<li><p>(a) Evidence of sound moral character.</p></li>
+		<li><p>(b) Possession of an Initial Vocational Technical Principal/Assistant Principal license pursuant to 603 CMR 4.00.</p></li>
+		<li><p>(c) Completion of a one-year induction program with a trained mentor.</p></li>
+		<li><p>(d) Completion of at least three full years of employment under the Initial Vocational Technical Principal/Assistant Principal license.</p></li>
+	</ol>
+
+<p>(6) <b>Requirements for the Initial Vocational Technical Supervisor/Director License</b></p>
+
+	<ol class="list-none"> 
+		<li><p>(a) Evidence of sound moral character.</p></li>
+		<li><p>(b) Possession of a bachelor's degree.</p></li>
+		<li><p>(c) Possession of a Professional Vocational Technical Teacher or Professional Vocational Technical Principal/Assistant Principal license or Professional Vocational Technical Superintendent/Assistant Superintendent license pursuant to 603 CMR 4.00.</p></li>
+		<li><p>(d) Completion of at least three full years of employment in vocational technical education in a role in which the candidate holds a license.</p></li>
+		<li><p>(e) Completion of a Department-approved one-year supervisory internship based on the Professional Standards for Vocational Technical Administrators set forth in 603 CMR 4.10 in the Supervisor/Director role with a trained mentor.</p></li>
+		<li><p>(f) Achieving a passing score on either the Vocational Technical Literacy Skills test or the Communication and Literacy Skills Test pursuant to 603 CMR 7.00: <i>Educator Licensure and Preparation Program Approval</i>.</p></li>
+		<li><p>(g) Starting July 1, 2021, possession of an SEI Administrator or SEI Teacher Endorsement.</p></li>
+	</ol>
+
+<p>(7) <b>Requirements for the Professional Vocational Technical Supervisor/Director License</b>.</p>
+
+	<ol class="list-none"> 
+		<li><p>(a) Evidence of sound moral character.</p></li>
+		<li><p>(b) Possession of an Initial Vocational Technical Supervisor/Director Administrator license pursuant to 603 CMR 4.00.</p></li>
+		<li><p>(c) Completion of a one-year induction program with a trained mentor.</p></li>
+		<li><p>(d) Completion of at least three full years of employment in the role of licensed vocational technical supervisor/director.</p></li>
+	</ol><br />
+
+<p><b>Validity</b> The Vocational Technical Supervisor/Director Administrator license is valid for employment as a vocational technical supervisor/director, director, coordinator, department head, division head and curriculum specialist. Persons employed for one-half time or more in these roles must be licensed as a Vocational Technical Supervisor/Director as set forth in 603 CMR 4.08 (6) or (7).</p>
+
+
+
+<!-- SECTION 4.09 -->
+
+<h3>4.09: Types of Career Technical Cooperative Education Coordinator Licenses and Requirements for Licensure</h3>
+
+<p>(1) <b>Types</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Initial</p></li>
+		<li><p>(b) Professional</p></li>
+	</ol>
+
+<p>(2) <b>Requirements for the Initial Vocational Technical Cooperative Education Coordinator License &mdash; Option I</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Evidence of sound moral character.</p></li>
+		<li><p>(b) Possession of a Professional Vocational Technical Teacher or Professional Vocational Technical Administrator license pursuant to 603 CMR 4.00, or Professional Guidance Counselor license pursuant to 603 CMR 7.00: <i>Educator Licensure and Preparation Program Approval</i>.</p></li>
+		<li><p>(c) Completion of a Department-approved one-year supervisory internship based on the Professional Standards for Vocational Technical Cooperative Education Coordinators set forth in 603 CMR 4.10 in the Vocational Technical Cooperative Education Coordinator role with a trained mentor.</p></li>
+		<li><p>(d) Achieving a passing score on either the Vocational Technical Literacy Skills Test or the Communication and Literacy Skills Test pursuant to 603 CMR 7.00.</p></li>
+	</ol>
+
+<p>(3) <b>Requirements for the Initial Vocational Technical Cooperative Education Coordinator License &mdash; Option II</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) A high school diploma, the equivalent, or higher degree.</p></li>
+		<li><p>(b) Evidence of sound moral character.</p></li>
+		<li><p>(c) Completion of at least five years, full-time, employment experience in business or industry in a role related to workforce education and training acceptable to the Department.</p></li>
+		<li><p>(d) Completion of a Department-approved one-year supervisory internship based on the Professional Standards for Vocational Technical Cooperative Education Coordinators set forth in 603 CMR 4.10 in the Vocational Technical Cooperative Education Coordinator role with a trained mentor.</p></li>
+		<li><p>(e) Achieving a passing score on either the Vocational Technical Literacy Skills Test or the Communication and Literacy Skills Test pursuant to 603 CMR 7.00.</p></li>
+	</ol>
+
+<p>(4) <b>Requirements for the Professional Vocational Technical Cooperative Education Coordinator License</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Evidence of sound moral character.</p></li>
+		<li><p>(b) Possession of an Initial Vocational Technical Cooperative Education Coordinator license pursuant to 603 CMR 4.00.</p></li>
+		<li><p>(c) Completion of a one-year induction program with a trained mentor.</p></li>
+		<li><p>(d) The completion of at least three full years of employment in the role of licensed Vocational Technical Cooperative Education Coordinator.</p></li>
+	</ol>
+
+
+
+<!-- SECTION 4.10 -->
+
+<h3>4.10: Professional Standards</h3>
+
+<p>(1) <b>Professional Standards for Vocational Technical Teachers</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) <b>Application.</b> The Standards for Vocational Technical Teachers define pedagogical and other professional knowledge and skills required for all such teachers. These standards are used by teacher preparation providers in preparing their candidates, by the Department in reviewing courses seeking approval, and by the Department as a basis of written and performance assessments of candidates. Candidates shall demonstrate that they meet the Standards:</p>
+				<ol>
+					<li><p>by passing the written and performance tests required for the preliminary license; and</p></li>
+					<li><p>as part of the preparation for the professional license.</p></li>
+				</ol>
+			</li>
+		<li><p>(b) <b>Standards</b></p>
+				<ol>
+					<li><b>Plans Curriculum and Instruction</b>
+							<ol type="a">
+								<li><p>Seeks resources from business, industry, colleagues, families and the community to enhance learning. Coordinates with academic teachers to integrate subject matter to fulfill the goals of the learning standards in the Massachusetts Curriculum Frameworks and the Vocational Technical Education Frameworks.</p></li>
+								<li><p>Draws on the vocational technical competencies of the applicable Vocational Technical Education Framework and Massachusetts Curriculum Frameworks to plan activities addressing standards that will advance students' level of subject matter knowledge and skills.</p></li>
+								<li><p>Plans and provides instruction combining manipulative skills with the technical knowledge needed to perform job tasks.</p></li> 
+								<li><p>Plans student activities to include, but not be limited to, research, documentation, task performance, record keeping and evaluation of job performance.</p></li> 
+								<li><p>Plans and uses work-based activities to enhance student learning.</p></li>
+								<li><p>Draws on results of formal and informal assessments as well as knowledge of human development and student learning styles to plan learning activities appropriate for the full range of students within a classroom and laboratory.</p></li>
+								<li><p>Uses effective strategies and techniques for making content accessible to English learners.</p></li>
+								<li><p>Uses instructional planning, materials, and student engagement approaches that support students of diverse cultural and linguistic backgrounds, strengths, and challenges.</p></li>
+								<li><p>Demonstrates knowledge of the differences among social, academic and technical language and the importance of these differences in planning.</p></li>
+								<li><p>Creates and maintains a safe and collaborative learning environment that values diversity and motivates students to meet high standards of conduct, effort and performance.</p></li>
+								<li><p>Collaborates with families, recognizing the significance of native language and culture to create and implement strategies for supporting student learning and development both at home and at school.</p></li>
+								<li><p>Plans units of study with clear objectives and relevant measurable outcomes.</p></li>
+								<li><p>Plans the pedagogy appropriate to the specific discipline and to the age, cognitive level and learning styles of the students in the classroom and laboratory.</p></li> 
+								<li><p>Develops student career decision-making and employability skills by creating opportunities for students to gain understanding of workplace cultures and expectations.</p></li>
+								<li><p>Incorporates appropriate technology and media in planning the unit of study.</p></li>
+								<li><p>Uses information in Individualized Education Programs (IEPs) to plan strategies for integrating students with disabilities into general education classrooms and laboratories.</p></li>
+								<li><p>Develops a sequential curriculum design that promotes the identification of academic subject area skills utilized within the vocational technical discipline.</p></li>
+								<li><p>Plans and provides a sequential scope of technical knowledge instruction in the areas of materials, processes and procedures of the technical discipline.</p></li>
+								<li><p>Develops a curriculum that supports the successful transition of students from secondary to postsecondary education including registered apprenticeship programs.</p></li>
+							</ol>
+						</li>
+					<li><p><b>Delivers Effective Instruction</b></p>
+							<ol type="a">
+								<li><p>Communicates high standards and expectations:</p>
+										<ol class="list-none">
+											<li><p>(i) Makes learning objectives clear to students.</p></li>
+											<li><p>(ii) Communicates clearly in writing and speaking.</p></li>
+											<li><p>(iii) Uses engaging ways to begin a new unit of study.</p></li>
+											<li><p>(iv) Builds on students' prior knowledge and experience.</p></li>
+										</ol>
+									</li>
+								<li><p>Communicates high standards and expectations when carrying out the unit of study:</p>
+										<ol class="list-none">
+											<li><p>(i) Uses a balanced approach to teaching skills and concepts of reading, writing and speaking.</p></li>
+											<li><p>(ii) Employs a variety of teaching techniques from more teacher-directed strategies such as direct instruction and practice to less teacher-directed approaches such as discussion, problem solving, applied learning, cooperative learning, and research projects (among others) as they apply to the subject matter and skills being taught.</p></li>
+											<li><p>(iii) Employs a variety of reading and writing strategies for addressing learning objectives.</p></li>
+											<li><p>(iv) Relates appropriate science, technology/engineering and mathematics concepts to the vocational technical program.</p></li>
+											<li><p>(v) Uses questioning to stimulate thinking and encourages all students to respond.</p></li>
+											<li><p>(vi) Uses instructional technology appropriately.</p></li>
+										</ol>
+									</li>
+								<li><p>Communicates high standards and expectations when extending and completing the unit of study:</p>
+										<ol class="list-none">
+											<li><p>(i) Assigns and evaluates homework that furthers student learning.</p></li>
+											<li><p>(ii) Provides ongoing feedback to students on their progress.</p></li>
+											<li><p>(iii) Provides varied opportunities for students to achieve competence.</p></li>
+											<li><p>(iv) Communicates high standards and expectations when evaluating student learning.</p></li>
+											<li><p>(v) Measures student achievement of, and progress toward, the learning objectives with a variety of formal and informal assessments and uses results to plan further instruction.</p></li>
+											<li><p>(vi) Translates evaluations of student work into records that accurately convey the level of student achievement to students, parents or guardians and school personnel.</p></li>
+										</ol>
+									</li>
+							</ol></li>
+					<li><p><b>Manages Classroom Climate and Operation</b></p>
+							<ol type="a">
+								<li><p>Creates a safe environment conducive to learning.</p></li>
+								<li><p>Creates a physical environment appropriate to a wide range of learning activities.</p></li>
+								<li><p>Assures that students have adequate training in health and safety issues pertaining to the vocational technical program and that safety guidelines are followed at all times.</p></li>
+								<li><p>Maintains appropriate standards of behavior and mutual respect.</p></li>
+								<li><p>Manages classroom routines and procedures without loss of significant instructional time.</p></li>
+							</ol>
+						</li>
+					<li><p><b>Promotes Equity</b></p>
+							<ol type="a">
+								<li><p>Encourages all students to believe that effort is a key to achievement.</p></li>
+								<li><p>Promotes achievement by all students without exception.</p></li>
+								<li><p>Assesses the significance of student differences in home experiences, knowledge, learning skills, learning pace and proficiency in the English language for learning curriculum and uses professional judgment to determine if instructional adjustments are necessary.</p></li>
+								<li><p>Develops students' character, leadership and sound personal, social and civic values and ethics.</p></li>
+							</ol>
+						</li>
+					<li><p><b>Meets Professional Responsibilities</b></p>
+							<ol type="a">
+								<li><p>Understands his or her legal and moral responsibilities.</p></li>
+								<li><p>Conveys knowledge of and enthusiasm for her/his technical discipline to students.</p></li>
+								<li><p>Remains current in research or developments in the vocational technical discipline and exercises judgment in accepting findings as valid for application in classroom and laboratory practice.</p></li>
+								<li><p>Collaborates with colleagues to improve instruction, assessment and student achievement. Involves parents/guardians in their child's learning and communicates clearly with them. Develops partnerships with business and industry to extend and enrich the learning opportunities available to students.</p></li>
+								<li><p>Assists in the development of partnerships with postsecondary institutions and apprenticeship programs for the development and implementation of high school to postsecondary education and apprenticeship programs.</p></li>
+								<li><p>Makes appropriate use of the Program Advisory Committee to improve the vocational technical program and incorporate modern workplace skills.</p></li>
+								<li><p>Makes appropriate use of vocational technical student organizations to improve student learning and develop student leadership skills.</p></li>
+								<li><p>Reflects upon his or her teaching experience, identifies areas for further professional development as part of a professional development plan that is linked to grade level, school, and district goals and is receptive to suggestions for growth.</p></li>
+								<li><p>Understands legal and ethical issues as they apply to responsible and acceptable use of the Internet and other resources.</p></li>
+							</ol>
+						</li>
+				</ol>
+			</li>
+	</ol>
+
+<p>(2) <b>Professional Standards for Vocational Technical Administrators</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) <b>Application.</b> The Standards for Vocational Technical Administrators define pedagogical and other professional knowledge and skills required for all administrators. The Professional Standards for Administrators set forth in 603 CMR 7.00: <i>Educator Licensure and Preparation Program Approval</i> also apply to Vocational Technical Administrators. Candidates shall demonstrate that they meet the Standards by passing the Administrator Performance Assessment for the Initial license, as a part of the induction phase of the preparation for the Professional license.</p></li>
+		<li><p>(b) <b>Standards.</b></p>
+				<ol>
+					<li><p><b>Leadership</b></p>
+							<ol type="a">
+								<li><p>Articulates the role of vocational technical education in the United States.</p></li>
+								<li><p>Articulates the vision and mission of vocational technical education.</p></li>
+								<li><p>Reviews, evaluates, revises and initiates vocational technical education programs on the basis of sound labor market information and input from advisory committees.</p></li>
+								<li><p>Understands how to connect the curriculum to authentic learning experiences.</p></li>
+								<li><p>Leads staff in effective curriculum development activities and helps staff to align curriculum with the Vocational Technical Education Frameworks and the Massachusetts Curriculum Frameworks.</p></li>
+								<li><p>Leads staff in the development and implementation of high school to postsecondary education including registered apprenticeship programs.</p></li>
+								<li><p>Leads staff in the development of integrated academic and technical instruction.</p></li>
+								<li><p>Leads staff in the development and implementation of a comprehensive school improvement plan based upon sound data analysis and the school vision statement.</p></li>
+							</ol>
+						</li>
+					<li><p><b>Safety and Health</b><br />Understands safety and health requirements of vocational technical education and assures that the school develops and follows an appropriate health and safety plan.</p></li>
+					<li><p><b>Promotes Equity</b></p>
+							<ol type="a">
+								<li><p>Assures presence and quality of educational programs that address the needs, interests and abilities of all students.</p></li>
+								<li><p>Provides programs or activities that help all students acquire a positive civic identity and see themselves as integral members of our civic communities.</p></li>
+								<li><p>Fosters understanding that effort is a key factor in achievement.</p></li>
+								<li><p>Helps all students see themselves as unique individuals responsible for their own actions.</p></li>
+								<li><p>Assures high academic expectations for all students.</p></li>
+								<li><p>Holds teachers, students and self to high standards of performance and behavior.</p></li>
+								<li><p>Promotes use of effective strategies and techniques for making content accessible to English learners.</p></li>
+							</ol>
+						</li>
+					<li><p><b>Community Involvement</b></p>
+							<ol type="a">
+								<li><p>Develops partnerships with business and industry, postsecondary institutions, and apprenticeship programs to extend and enrich the learning opportunities available to students.</p></li>
+								<li><p>Makes appropriate use of the general advisory committee to continually improve vocational technical education programs and incorporate current workplace skills.</p></li>
+							</ol>
+						</li>
+					<li><p><b>Professional Responsibilities</b><br />Understands the laws and regulations that govern vocational technical education.</p></li>
+				</ol>
+			</li>
+	</ol>
+
+<p>(3) <b>Professional Standards for Vocational Technical Cooperative Education Coordinators</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) <b>Application.</b> The Standards for Vocational Technical Cooperative Education Coordinators define pedagogical and other professional knowledge and skills required for all Cooperative Education Coordinators. Candidates shall demonstrate that they meet the Standards as part of the induction phase of the preparation for the Professional license.</p></li>
+		<li><p>(b) <b>Standards.</b></p>
+				<ol>
+					<li><p><b>Implements curriculum and instruction during the Cooperative Education Program.</b></p>
+							<ol type="a">
+								<li><p>Draws on the Vocational Technical Education Frameworks and the Massachusetts Curriculum Frameworks to plan the cooperative program.</p></li>
+								<li><p>Combines manipulative skills with the technical knowledge needed to perform job tasks during the cooperative education program.</p></li> 
+								<li><p>Provides student activities that include, but are not be limited to, research, documentation, task performance, record keeping and evaluation of job performance during the cooperative education program.</p></li> 
+								<li><p>Draws on results of formal and informal assessments as well as knowledge of human development and student learning styles to provide learning activities that are appropriate for students during the cooperative education program.</p></li>
+								<li><p>Seeks resources to enhance learning. Cooperates with academic teachers to integrate academic and technical education to the greatest possible extent during the cooperative education program.</p></li>
+								<li><p>Uses information in Individualized Education Programs (IEPs) to plan strategies for integrating students with disabilities into cooperative education programs.</p></li>
+								<li><p>Develops a cooperative education program that supports the successful transition of students from secondary to postsecondary education including registered apprenticeship programs.</p></li>
+							</ol></li>
+					<li><p><b>Promotes the Delivery of Effective Instruction</b></p>
+							<ol type="a">
+								<li><p>Communicates high standards and expectations when implementing the cooperative education program:</p>
+										<ol class="list-none">
+											<li><p>(i) Makes learning objectives clear to students.</p></li>
+											<li><p>(ii) Communicates clearly in writing and speaking.</p></li>
+											<li><p>(iii) Builds on students' prior knowledge and experience.</p></li>
+											<li><p>(iv) Relates appropriate science, technology/engineering and mathematics concepts to the cooperative education program.</p></li>
+										</ol>
+									</li>
+								<li><p>Communicates high standards and expectations when conferencing with students:</p>
+										<ol class="list-none">
+											<li><p>(i) Provides ongoing feedback to students on their progress.</p></li>
+											<li><p>(ii) Provides opportunities for students to achieve competence.</p></li>
+											<li><p>(iii) Communicates high standards and expectations when evaluating student learning.</p></li>
+											<li><p>(iv) Measures student achievement of, and progress toward, the learning objectives with a variety of formal and informal assessments and uses results to plan further instruction.</p></li>
+											<li><p>(v) Translates evaluations of student work into records that convey the level of student achievement to students, parents or guardians and school personnel.</p></li>
+										</ol>
+									</li>
+							</ol>
+						</li>
+					<li><p><b>Promotes Safety</b></p>
+							<ol type="a">
+								<li><p>Provides students with adequate training in safety and health issues pertaining to the vocational technical program and promotes safety guidelines to be followed at all times.</p></li>
+								<li><p>Encourages appropriate standards of behavior and mutual respect.</p></li>
+							</ol>
+						</li>
+					<li><p><b>Promotes Equity</b></p>
+							<ol type="a">
+								<li><p>Requires all employers to adhere to non-discrimination and equal opportunity requirements.</p></li>
+								<li><p>Encourages all students to believe that effort is a key to achievement.</p></li>
+								<li><p>Promotes achievement by all students without exception.</p></li>
+								<li><p>Assesses the significance of student differences in home experiences, knowledge, learning skills, learning pace and proficiency in the English language for learning curriculum and uses professional judgment to determine if adjustments are necessary during the cooperative education program.</p></li>
+								<li><p>Develops students' self-awareness and confidence, character, leadership and sound personal, social and civic values and ethics.</p></li>
+							</ol>
+						</li>
+					<li><p><b>Meets Professional Responsibilities</b></p>
+							<ol type="a">
+								<li><p>Understands his or her legal and moral responsibilities.</p></li>
+								<li><p>Develops partnerships with business and industry to extend and enrich the learning opportunities available to students.</p></li>
+								<li><p>Collaborates with colleagues to improve instruction, assessment and student achievement.</p></li>
+								<li><p>Involves parents in their child's activities and performance and communicates clearly with them.</p></li>
+								<li><p>Requires that cooperative education employers abide by Child Labor laws as they apply to the cooperative education program.</p></li>
+								<li><p>Assists in the development of partnerships with postsecondary institutions and apprenticeship programs for the development and implementation of high school to postsecondary education including registered apprenticeship programs.</p></li>
+								<li><p>Makes appropriate use of the program advisory committee to continually improve the cooperative education program.</p></li>
+								<li><p>Reflects critically upon his or her professional experience, identifies areas for further professional development as part of a professional development plan that is linked to school and district goals and is receptive to suggestions for growth.</p></li>
+								<li><p>Assesses the success of the program annually through aggregate data analysis and evaluation.</p></li>
+							</ol>
+						</li>
+				</ol>
+			</li>
+	</ol>
+
+
+
+<!-- SECTION 4.11 -->
+
+<h3>4.11: Extension of Preliminary Career Technical Teacher License</h3>
+
+<p>(1) An educator may request to extend a Preliminary license one time for an additional five years of employment. The decision of the Commissioner shall be final.</p>
+
+<p>(2) In order to be eligible for such an extension the candidate shall:</p>
+
+	<ol class="list-none">
+		<li><p>(a) Present evidence of sound moral character.</p></li>
+		<li><p>(b) Have been employed for five years under a valid Preliminary license or employed in their fifth year under a valid Preliminary license.</p></li>
+		<li><p>(c) Submit a plan outlining how the candidate will fulfill the requirements for a Professional license.</p></li>
+		<li><p>(d) Maintain the Massachusetts and/or federal government or industry issued licenses or certifications required to obtain a Preliminary Vocational Technical Teacher license.</p></li>
+	</ol>
+
+
+
+<!-- SECTION 4.12 -->
+
+<h3>4.12: Professional Career Technical Educator License Renewal and Professional Development</h3>
+
+<p>(1) All Full Approvals issued under previous regulations shall be deemed comparable to professional licenses on September 1, 2003 and must be renewed five years from the licensee's next birthday.</p>
+
+<p>(2) The Professional Vocational Technical Educator license is valid for five years and is renewable for additional five-year terms.</p>
+
+<p>(3) The decision of the Commissioner shall be final.</p>
+
+<p>(4) <b>Application Process.</b> All applicants for license renewal shall submit the following to the Department:</p>
+
+	<ol class="list-none">
+		<li><p>(a) completed application.</p></li>
+		<li><p>(b) required fee.</p></li>
+		<li><p>(c) evidence of sound moral character.</p></li>
+		<li><p>(d) (for teachers) &mdash; evidence of the possession of Massachusetts and/or national professional government or industry issued licenses or certifications required by the government or industry to work in the technical program area and by the Department to teach in the vocational technical program area as set forth in Department guidelines.</p></li>
+		<li><p>(e) statement, signed under penalties of perjury, that the candidate has successfully completed the requisite number of PDPs under a professional development plan.</p></li>
+		<li><p>(f) Applicants who are employed by Massachusetts public schools shall submit a supervisor's endorsement of the completed professional development plan, unless the educator receives an approval of a modification or waiver of this requirement by 603 CMR 4.12(7).</p></li>
+	</ol>
+
+<p>(5) <b>Documentation and Record Keeping</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Each vocational technical educator shall maintain the following materials to verify completion of license renewal requirements:</p>
+				<ol>
+					<li><p>an individual professional development plan, to be achieved over the five year period, that includes the educator's goals for strengthening content area knowledge and professional skills resulting in improvements in teaching.</p></li> 
+					<li><p>reasonable documentation that validates the completion of each activity and the number of points accrued.</p></li> 
+					<li><p>record log of completed license renewal activities, that at a minimum includes the topic and type of professional activities completed, the dates of such activities and the number of points completed.</p></li>
+				</ol></li>
+		<li><p>(b) Each vocational technical educator shall maintain the documentation, record log, professional development plan and application for five years from the date of license renewal. This documentation is subject to audit by the Department and review by the vocational technical educator's supervisor.</p></li>
+	</ol>
+
+<p>(6) <b>Reconsideration</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) An applicant for license renewal may request that the Commissioner reconsider the Department's decision not to renew such applicant's license. An applicant may also appeal a supervisor's decision not to approve or endorse a professional development plan to the Commissioner after seeking any review available at the local school district pursuant to 603 CMR 4.12(8)(g). The applicant shall submit a written request for reconsideration to the Commissioner within 30 days of the date that the applicant received notice that his or her application for license renewal has been denied or that the individual professional development plan was rejected at the highest available level of local review. The decision of the Commissioner shall be final.</p></li>
+	</ol>
+
+<p>(7) <b>Hardship Waiver or Modification</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Upon a showing of extreme hardship, the Commissioner may waive or modify the requirement of completion of the requisite number of PDPs as set forth in 603 CMR 4.12. A showing of extreme hardship may include serious illness or other catastrophic circumstances that are beyond the control of the educator. No modification or waiver will be granted without satisfactory evidence that the educator has made a good faith effort to obtain the required number of PDPs but that extreme hardship has prevented the educator from doing so.</p></li>
+		<li><p>(b) The Commissioner, in his or her discretion, may impose reasonable conditions upon any modification or waiver granted.</p></li>
+		<li><p>(c) The decision of the Commissioner shall be final.</p></li>
+	</ol>
+
+<p>(8) <b>Professional Development Points (PDPs):</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Educators applying to renew a primary Professional Vocational Technical Teacher license are required to complete at least 150 PDPs including:</p>
+				<ol>
+					<li><p>Starting July 1, 2021, at least 15 PDPs related to SEI, English as a second language or Bilingual Education.</p></li>
+					<li><p>Starting July 1, 2021, at least 15 PDPs related to training in strategies for effective schooling for students with disabilities and instruction of students with diverse learning styles.</p></li>
+					<li><p>At least 10 PDPs in the subject matter knowledge and skills of the license.</p></li>
+					<li><p>At least 10 PDPs in pedagogy.</p></li>
+					<li><p>At least 10 PDPs in academic and vocational technical curriculum integration.</p></li>
+					<li><p>At least 10 PDPs in safety and health.</p></li>
+				</ol>
+			</li>
+		<li><p>(b) For an educator who holds more than one license, the primary license is the license so designated by the educator. Educators must complete an additional 30 PDPs with at least 15 PDPs in subject matter knowledge and skills for each additional educator license to be renewed.</p></li>
+		<li><p>(c) Educators applying to renew a primary Professional Vocational Technical Administrator or Professional Vocational Technical Cooperative Education Coordinator license are required to complete at least 150 PDPs.</p>
+				<ol>
+					<li><p>Starting July 1, 2021, for Professional Vocational Technical Administrator and Professional Vocational Technical Cooperative Education Coordinator licenses, 15 PDPs must be related to training in strategies for effective schooling for students with disabilities and instruction of students with diverse learning styles.</p></li>
+					<li><p>Starting July 1, 2021, for Professional Vocational Technical Administrator licenses, 15 PDPs must be related to SEI, English as a Second Language, or Bilingual Education.</p></li>
+					<li><p>Starting July 1, 2021, for Professional Vocational Technical Administrator licenses and Vocational Technical Cooperative Education Coordinator licenses, 15 PDPs in content, as outlined in the Chapter 74 Guide for Professional Vocational Technical Educator License Renewal.</p></li>
+				</ol>
+			</li>
+		<li><p>(d) Professional development must include an additional 30 PDPs in the area of any additional educator license to be renewed.</p></li>
+		<li><p>(e) Professional development points may be earned by vocational technical educators in the following ways:</p>
+				<ol>
+					<li><p>Registered providers may award PDPs to license holders who complete a professional development activity and demonstrate proficiency in the relevant area through an appropriate end-of-course assessment.</p></li>
+					<li><p>PDPs may be awarded by, or under the auspices of, the Department, school districts, or educational collaboratives upon an educator's completion of a professional development activity.</p></li>
+					<li><p>Educators may accrue up to 75 PDPs through educator-designed professional development such as new employment activities (work experience) as outlined in Department guidelines. One clock hour of new employment experience will equal one PDP.</p></li>
+					<li><p>Achieving an additional occupational technical license or certificate approved by the Commissioner in a licensed occupation will earn a vocational technical teacher a maximum of 50 PDPs in the technical subject matter and skills of the educator's license as outlined in Department guidelines.</p></li>
+					<li><p>Achieving a passing score on a validated performance assessment approved by the Commissioner will earn a vocational technical teacher a maximum of 50 PDPs in the subject matter and skills of the license as set forth in Department guidelines.</p></li>
+				</ol>
+			</li>
+		<li><p>(f) The Department shall develop and maintain a registry of professional development providers to facilitate access to information about professional development programs.</p></li>
+		<li><p>(g) Approval of Professional Development Plans. Vocational Technical educators employed in a Massachusetts public school must obtain approval of their proposed professional development plans from their supervisors by the timelines set out in 603 CMR 4.12(8)(g).</p>
+				<ol>
+					<li><p>Approval for proposed individual professional development plans shall be from the vocational technical educator's direct supervisor or an appropriate designee. In most instances, this will mean that the plans of teachers and other educators who report to the principal will be approved by the principal, a principal's plan will be approved by the superintendent, and a superintendent's plan will be approved by the chairperson of the school committee.</p></li> 
+					<li><p>Approval of a plan shall be based on whether the PDPs in the plan are consistent with the educational needs of the school and/or district and whether the plan is designed to enhance the ability of the educator to improve student learning. A supervisor may consider whether the plan requires an educator to earn PDPs regularly throughout the five year period when evaluating a plan.</p></li> 
+					<li><p>Approval of individual professional development plans shall not be unreasonably withheld. In the event that a plan is rejected by a supervisor, teachers and other educators who report to the principal may seek review of the denial from the superintendent, principals may seek review from the school committee chairperson, and superintendents may seek review from the Department. An educator may then seek additional review from the Department, according to the provisions of 603 CMR 4.12(6).</p></li>
+					<li><p>A supervisor shall review each individual professional development plan at least every two years. A supervisor shall review the professional development plan of any educator new to the district or school within three months of the educator's beginning employment in the new position. A supervisor may require an educator to amend the plan or may withdraw approval for a plan that had been previously approved, provided, however, that any PDPs that were earned consistently with an approved plan shall be deemed approved in applying for license renewal. Any PDPs that are earned prior to the approval of a plan may be subject to disapproval, if in the opinion of the educator's supervisor, the PDPs are not consistent with the educational improvement goals of the school and/or district.</p></li>
+					<li><p>Vocational technical educators who are employed in a Massachusetts public school shall include in their license renewal application their supervisor's approval of their completed professional development plans. A supervisor's approval will indicate that the supervisor has reviewed the log of professional development activities maintained by the educator to confirm that the reported activities are consistent with the approved professional development plan. Vocational technical educators who are not employed in Massachusetts public schools at the time that they apply for license renewal shall submit their plans directly to the Department, without a supervisor's endorsement.</p></li>
+				</ol>
+			</li>
+	</ol>
+
+ <b>(9) <b>Inactive and Invalid Licenses</b></b>
+ 
+	<ol class="list-none">
+		<li><p>(a) A professional license that is not renewed within the five-year validity period is deemed inactive for a period of five years. At the end of that time, the license is invalid, except as provided in 603 CMR 4.12(9)(b) or (c).</p></li>
+		<li><p>(b) An educator who is not currently employed in a position requiring licensure and who is to be employed in a position for which he or she holds an inactive license, shall have two years from the start of such employment to complete the professional development requirements for the professional license.</p></li>
+		<li><p>(c) An educator who is currently employed in a position requiring licensure for which he or she holds an active license, and who is to be employed in a position for which he or she holds an inactive additional license, shall have two years from the start of such employment to complete the professional development requirements for the inactive license. The educator may renew such additional license upon the completion of 30 PDPs, provided that the educator has renewed his or her primary license.</p></li>
+		<li><p>(d) An educator may not be employed under an inactive license, except as provided in 603 CMR 4.12(9)(b) or (c), until he or she renews the license, unless the school district receives a waiver from the Department pursuant to 603 CMR 4.03. An educator may not be employed under an invalid license, until he or she renews the license, unless the school district receives a waiver from Department pursuant to 603 CMR 4.03(5)(c).</p></li>
+		<li><p>(e) If a license has become inactive or invalid under 603 CMR 4.12(9)(a), the educator may renew the license after completing the license renewal and professional development requirements contained in 603 CMR 4.12(8)(a).</p></li>
+	</ol>
+
+<p>(10) <b>Failure to Satisfy Renewal Requirements</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) If the Department determines that the educator has failed to demonstrate that the educator has met the requirements to renew the license, the educator's license will be deemed inactive.</p></li>
+		<li><p>(b) Before the Department deems the license inactive, it shall notify the educator in writing that the Department intends to deem the license inactive and of the educators right to request a hearing before the Commissioner in accordance with M.G.L. c. 30A and 801 CMR 1.00: Standard Adjudicatory Rules of Practice and Procedure. This notice shall operate as a notice of the action and does not operate as an order to show cause.</p></li>
+		<li><p>(c) The educator shall have 21 days from receipt of the notice to make a written request for a hearing. If the Commissioner does not receive a written request for a hearing in accordance with 603 CMR 4.12(10)(a) and (b), the educator's license shall be deemed to be inactive and the educator shall be so notified by return mail.</p></li>
+		<li><p>(d) Hearing.</p>
+				<ol>
+					<li><p>If the Commissioner receives a request for a hearing from the educator in accordance with 603 CMR 44.11(3), the Commissioner or his designee shall schedule a hearing. The hearing shall be conducted in accordance with the requirements of M.G.L. c. 30A and 801 CMR 1.00. At such hearing, the educator shall bear the burden of proof. The hearing shall not be open to the public unless the educator requests a public hearing.</p></li> 
+					<li><p>The Commissioner or his designee shall issue a written decision determining whether or not the educator's license shall be deemed inactive. The decision shall comply with the requirements of M.G.L. c. 30A, &sect;11 and 801 CMR 1.00.</p></li>
+					<li><p>The Commissioner shall send a copy of the decision to the educator along with a notice informing the educator of the right to appeal in accordance with the provisions of M.G.L. c. 30A, &sect; 14.</p></li>
+				</ol>
+			</li>
+	</ol>
+
+
+
+<!-- SECTION 4.13 AMENDMENT -->
+
+<h3>4.13: General Provisions Regarding Educator Licensure</h3>
+
+<p>(1) <b>Fees.</b> License fees will be charged for each original license and each renewal or extension.</p>
+
+<p>(2) <b>Previous Employment.</b> Previous employment in any role covered by the licenses issued under 603 CMR 4.00 does not exempt a candidate from the provisions of 603 CMR 4.00.</p>
+
+<p>(3) <b>Additional Licenses for teachers.</b> Teachers holding vocational technical teacher licenses may earn additional Vocational Technical licenses as follows:</p>
+
+	<ul class="list-none">
+		<li><p>New Field: Teachers holding a Preliminary or a Professional Vocational Technical license will qualify for a different license by achieving passing scores on the appropriate written and performance tests, showing proof of appropriate employment experiences and state, national and/or industry licenses and/or certifications as required by the Department in 603 CMR 4.00.</p></li>
+	</ul>
+
+<p>(4) <b>New Field for Vocational Administrators.</b> Licensed Vocational Administrators may earn additional vocational administrator licenses of the same type by meeting the following requirements:</p>
+
+	<ol class="list-none">
+		<li><p>(a)	Vocational Superintendent/Assistant Superintendent, 9&ndash;14, by:</p>
+				<ol>
+					<li><p>Completing one of the following:</p>
+							<ol type="i">
+								<li><p>Three years of full-time employment under a valid Vocational Principal/Assistant Principal, 9&ndash;14, license, or</p></li>
+								<li><p>ii.	An internship of 300 hours in the role of the license sought.</p></li>
+							</ol>
+						</li>
+					<li><p>Achieving a passing score on the Communication and Literacy Skills Test pursuant to 603 CMR 7.00: <i>Educator Licensure and Preparation Program Approval</i>.</p></li>
+					<li><p>Demonstrating successful application of the Professional Standards for Administrators as set forth in 603 CMR 7.10 through completion of a Performance Assessment for Initial License. Administrators who successfully complete a Performance Assessment for Initial License to obtain their current administrator license are not required to complete an additional Performance Assessment for Initial License.</p></li>
+				</ol>
+			</li>
+		<li><p>(b)	Vocational Principal/Assistant Principal, 9&ndash;14, by:</p>
+				<ol>
+					<li><p>Completing one of the following:</p>
+							<ol type="i">
+								<li><p>Three years of full-time employment under a valid Vocational Administrator license, or</p></li>
+								<li><p>An internship of 300 hours in the role of the license sought.</p></li>
+							</ol></li>
+					<li><p>Achieving a passing score on the Communication and Literacy Skills Test pursuant to 603 CMR 7.00: <i>Educator Licensure and Preparation Program Approval</i>.</p></li>
+					<li><p>Demonstrating successful application of the Professional Standards for Administrators as set forth in 603 CMR 7.10 through completion of a Performance Assessment for Initial License. Administrators who successfully complete a Performance Assessment for Initial License to obtain their current administrator license are not required to complete an additional Performance Assessment for Initial License.</p></li>
+				</ol>
+			</li>
+		<li><p>(c)	Vocational Supervisor/Director, 9&ndash;14, by:</p>
+				<ol>
+					<li><p>Completing one of the following:</p>
+							<ol type="i">
+								<li><p>Three years of full-time employment under a valid Vocational Administrator license or</p></li>
+								<li><p>An internship of 300 hours in the role of the supervisor/director license sought.</p></li>
+							</ol></li>
+					<li><p>Possessing a Vocational Technical Educator license at the Professional stage.</p></li>
+					<li><p>Achieving a passing score on one of the following:</p>
+							<ol type="i">
+								<li>The Communication and Literacy Skills Test, pursuant to 603 CMR 7.00: <i>Educator Licensure and Preparation Program Approval</i>; or</li>
+								<li>The Vocational Technical Literacy Skills Test.</li>
+							</ol></li>
+				</ol>
+			</li>
+	</ol>
+
+<p>(5) <b>Prerequisite Licenses.</b> The requirement that an applicant for vocational technical educator licensure hold a Massachusetts vocational technical educator license may be waived by the Department for an applicant who has earned an equivalent license based on the same level of preparation in another state or jurisdiction.</p>
+
+<p>(6) <b>Reconsideration.</b> An applicant for vocational technical educator licensure may request that the Commissioner reconsider the Department's decision not to issue a license. The applicant shall submit a written request for reconsideration to the Commissioner within 30 days of the date that the applicant received notice that his or her application for licensure was denied. The decision of the Commissioner shall be final.</p>
+
+<p>(7) <b>License Actions.</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) <b>Grounds for License Action</b>.</p>
+				<ol>
+					<li><p>The Commissioner may impose discipline including, but not limited to, issuing a reprimand, suspending or limiting, either indefinitely or for a fixed period of time, or revoking a license if, after investigation, any of the following is determined:</p>
+							<ol type="a">
+								<li><p>The license was obtained through fraud or misrepresentation of a material fact;</p></li>
+								<li><p>The holder of the license is unfit to perform the duties for which the license was granted;</p></li>
+								<li><p>The holder of the license has pleaded guilty, received deferred adjudication, or been convicted in a court of law of a crime involving moral turpitude or of any other crime of such nature that in the opinion of the Commissioner the license holder discredits the profession, brings the license into disrepute, or lacks good moral character;</p></li> 
+								<li><p>The holder has had one or more licenses or certificates denied, revoked, suspended, surrendered, reprimanded, or otherwise limited in another jurisdiction or by another licensing body for reasons that are sufficient for limitation of a Massachusetts license, regardless of whether or not the holder obtained a Massachusetts license through the NASDTEC Interstate Agreement;</p></li>
+								<li><p>There exists other good cause to impose discipline including, but not limited to, gross misconduct or negligence in the conduct of the license holder's professional duties and obligations, willful action in violation of Board regulations or Department orders, commitment of an offense against any law of the Commonwealth related to the license holder's professional duties and responsibilities, or dismissal for just cause from a position in a school or child care facility.</p></li>
+							</ol>
+						</li>
+					<li><p>If any of the grounds in 603 CMR 4.13(7)(a)1 are determined, the Commissioner may deny an applicant for a license or put limitations on a license that may include, but are not limited to:</p>
+							<ol type="a">
+								<li><p>Restrictions on the ages of students with whom the certificate or license holder may work;</p></li>
+								<li><p>Additional supervision requirements;</p></li>
+								<li><p>Education, counseling, or psychiatric evaluation requirements; and</p></li> 
+								<li><p>Notification to the employer of the circumstances surrounding the Commissioner's decision to put limitations on the license holder.</p></li>
+							</ol>
+						</li>
+				</ol>
+			</li>
+		<li><p>(b) <b>Procedure.</b> No discipline may be imposed, other than by agreement, under 603 CMR 4.13(7)(a)1 until:</p>
+				<ol>
+					<li><p>The Department has determined that there is probable cause to impose discipline for one or more of the grounds set forth in 603 CMR 4.13(7)(a); and</p></li> 
+					<li><p>The Department sends written notice to the license holder of its determination of probable cause and of the holder's right to request a hearing before the Commissioner in accordance with M.G.L. c. 30A and 801 CMR 1.00: <i>Standard Adjudicatory Rules of Practice and Procedure</i>. Notice shall inform the license holder that he or she may retain an attorney to represent him or her, and be sent by certified mail and regular mail to the holder's last known address. The holder shall have 21 days from receipt of the notice to make a written request for a hearing. If no written request for a hearing is received by the Commissioner in accordance with the above, the discipline requested in the notice of probable cause shall be deemed to be imposed, and the holder shall be so notified by certified mail.</p></li>
+				</ol>
+			</li>
+		<li><p>(c) <b>Surrender.</b> A license holder may surrender a license by submitting documentation to the Commissioner in an approved manner. If a license holder surrenders a license after the Department has found probable cause to impose a sanction, the surrender will be treated as a revocation unless the Commissioner determines another disposition is warranted.</p></li>
+		<li><p>(d) <b>Hearing.</b></p>
+				<ol>
+					<li><p>If the Commissioner receives a request for a hearing from the license holder in accordance with 603 CMR 4.13(7)(b), the Commissioner or their designee shall schedule a hearing no later than 60 days after receipt of the request. The hearing shall be conducted in accordance with M.G.L. c. 30A and 801 CMR 1.00: Standard Adjudicatory Rules of Practice and Procedure. The hearing shall not be open to the public unless the license holder requests a public hearing.</p></li> 
+					<li><p>Within 30 days of the date the hearing concludes, the Commissioner or their designee shall render a written decision determining whether or not the holder's license shall be revoked, suspended, or limited. The decision shall comply with the requirements of M.G.L. c. 30A, &sect; 11 and 801 CMR 1.00: <i>Standard Adjudicatory Rules of Practice and Procedure</i>.</p></li> 
+					<li><p>The Commissioner shall send a copy of the decision to the license holder along with a notice informing him or her of the right of appeal in accordance with the provisions of M.G.L. c. 30A, &sect; 14.</p></li>
+				</ol>
+			</li>
+		<li><p>(e) <b>Notice of License Action.</b> The Department sends notice of educator license sanctions to appropriate entities including, but not limited to, superintendents of Massachusetts schools, heads of charter and virtual schools, and the National Association of State Directors of Teacher Education and Certification.</p></li>
+		<li><p>(f) <b>Reinstatement.</b></p>
+				<ol>
+					<li>A person whose license has been revoked in accordance with 603 CMR 4.13(7) may again be licensed in Massachusetts only upon a 2/3 vote by the Board.</li>
+					<li>The Department may reinstate a suspended license upon determination by the	 Commissioner that the condition causing the suspension has been corrected.</li>
+					<li>License limitations or conditions shall remain in effect as determined by the Commissioner.</li>
+				</ol><br />
+			</li>
+		<li><p>(g) <b>Administrators' Obligation to Report and Produce Documents.</b> Any administrator who has dismissed, declined to renew the employment of, or obtained the resignation of any educator for any of the reasons cited in 603 CMR 4.13(7)(a) shall report in writing such resignation or dismissal and the reason therefore to the Commissioner within 30 days. This obligation to report also applies when an administrator acquires relevant information after an educator's dismissal, resignation, or non-renewal. Upon request, administrators shall provide the Department with all relevant information and documents requested in connection with an investigation. Failure to make the required reports or to provide requested information or documents shall be grounds on which the Commissioner may impose discipline on the administrator's license.</p></li>
+		<li><p>(h) <b>License Holder's or Applicant's Obligation to Report.</b> Any license holder or applicant for a license who has been convicted of a crime in a court of law shall notify the Commissioner of such conviction in writing within ten days of the conviction. The term "convicted of a crime" shall include any guilty verdict, admission to or finding of sufficient facts, and any plea of guilty or nolo contendere, whether or not a sentence has been imposed. Any license holder or applicant for a license who is the subject of an enforcement action by the Massachusetts Ethics Commission shall notify the Commissioner of such action in writing within ten days of such action. Any license holder or applicant for a license who has surrendered an educator license or any other license or certificate to practice any profession or who has had any license or certificate revoked, suspended, or limited in any jurisdiction or by any agency shall notify the Commissioner of such action in writing within ten days of such action. Failure to do so shall be grounds on which the Commissioner may revoke the holder's license or deny an application for licensure.</p></li>
+		<li><p>(i) <b>Records.</b> Nothing herein shall be construed to require the Department to disclose, under the Massachusetts public records law M.G.L. c. 66, &sect; 10 and M.G.L. c. 4, &sect; 7 clause Twenty-sixth, any information, documents, or evidence sought by or provided to the Commissioner pursuant to his responsibilities under 603 CMR 4.13(7) until final disposition of the matter. Any personnel information provided by an administrator pursuant to 603 CMR 4.13(7)(g) shall be considered personnel information within the meaning of M.G.L. c. 4, &sect; 7 clause Twenty-sixth(c).</p></li>
+		<li><p>(j) <b>License Denial.</b> The Commissioner may deny an applicant's application for a license for the reasons set forth above and for reasons enumerated in 603 CMR 4.00. If the Commissioner denies an application for a license, an applicant may request reconsideration by the Commissioner under 603 CMR 4.13(6) in the manner determined by the Commissioner.</p></li>
+	</ol>
+
+<p>(8) <b>General Provisions for Employment</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) <b>Legal Employment:</b> To be eligible for employment by a school district in any position covered by 603 CMR 4.00, a person must have been granted a vocational technical educator license by the Commissioner that is appropriate for the role or be serving under an exemption according to the provisions of 603 CMR 4.00 for that role. Other professional staff in the school or school district required to be licensed under 603 CMR 7.00 shall be so licensed.</p></li>
+		<li><p>(b) <b>Sheltered English Immersion:</b></p>
+				<ol>
+					<li><p>Starting on July 1, 2021, no career vocational technical teacher shall be assigned to provide sheltered English instruction to an English learner unless such teacher either holds an SEI Teacher Endorsement or will earn an SEI Teacher Endorsement within one year from the date of the assignment.</p></li>
+					<li><p>Starting on July 1, 2021, no principal, assistant principal, or supervisor/director shall supervise or evaluate a career vocational technical teacher who provides sheltered English instruction to an English learner unless such principal, assistant principal, or supervisor/director either holds an SEI Teacher or SEI Administrator Endorsement or will earn such endorsement within one year of the commencement of such supervision or evaluation.</p></li>
+					<li><p>Any career vocational technical teacher, principal, assistant principal, or supervisor/director who supervises or evaluates a career vocational technical teacher who provides sheltered English instruction to an English learner and who fails to obtain an SEI endorsement within the time period designated for his or her cohort established by 603 CMR 14.08(2), will not be eligible to advance or renew his or her license until such individual obtains the SEI endorsement. Provided however, in accordance with 603 CMR 14.08(2), upon a showing of hardship, the Department may grant an educator an extension of time beyond the date specified in 603 CMR 14.08(2).</p></li>
+				</ol>
+			</li>
+		<li><p>(c) <b>Bilingual Education:</b></p>
+				<ol>
+					<li><p>A career vocational technical teacher assigned to provide instruction to an English learner in a bilingual education setting, such as dual language education or two-way immersion program, or transitional bilingual education program, must be properly qualified in the field and grade level of the assignment, and hold the appropriate endorsement, as follows:</p>
+							<ol type="a">
+								<li><p>A career vocational technical teacher responsible for the instructional component provided in a language other than English must hold the Bilingual Education Endorsement.</p></li>
+								<li><p>A career vocational technical teacher responsible for the instructional component provided in English must hold the Bilingual Education Endorsement or the SEI Endorsement.</p></li>
+							</ol>
+						</li>
+					<li><p>A principal, assistant principal, or supervisor/director who supervises or evaluates a career vocational technical teacher assigned to provide instruction to an English learner in a bilingual education setting, such as dual language education or a two-way immersion program, or a transitional bilingual education program, must hold the Bilingual Education Endorsement or the SEI Endorsement.</p></li>
+					<li><p>For purposes of 603 CMR 4.13(8)(c)1-2, a valid Transitional Bilingual Education license or Transitional Bilingual Learning endorsement issued by the Department, shall be deemed the equivalent of the Bilingual Education Endorsement.</p></li>
+					<li><p>The Commissioner may issue a waiver to a school district, including a charter school and an educational collaborative, from the educator qualification requirements in 603 CMR 4.13(8)(c)1.a, upon request of the superintendent or charter school leader and demonstration that the school district, charter school or educational collaborative has made a good faith effort to hire personnel with the Bilingual Education Endorsement, and has been unable to find a candidate with the Bilingual Education Endorsement who is qualified for the position. Provided that the submission requirements in 603 CMR 14.04(4) shall continue to apply to any school district or charter school that intends to offer a new Sheltered English Immersion or alternative English learner education program and that applies for a waiver under this subsection. Starting July 1, 2021, persons employed under a waiver must demonstrate that they meet the requirement in 603 CMR 4.15(3)(a)1 and any other requirements established by the Department. The waiver shall be valid for a period of one school year and may be renewed at the Commissioner's discretion.</p></li>
+				</ol>
+			</li>
+		<li><p>(d) <b>District Requirements</b>. Nothing in 603 CMR 4.00 shall be construed to prevent a school district from prescribing additional qualifications beyond those established in 603 CMR 4.00.</p></li>
+		<li><p>(e) <b>Preliminary Licenses</b>. Persons holding Preliminary licenses are permitted to seek employment in teaching positions requiring licensure in school districts that have an approved induction program for the Preliminary license.</p></li>
+	</ol>
+
+<p>(9) <b>Role.</b> The role covered by each license is defined by the title and requirements of the vocational technical educator license. Superintendents and principals intending to employ a professional educator in a role not obviously defined by an existing license must determine the most appropriate vocational technical educator license by comparing the actual duties and responsibilities of that role with the vocational technical educator license requirements.</p>
+
+<p>(10) <b>Public Record.</b> Each school district shall maintain as a public record, in a central location or in each school, a list of all staff members whose employment is governed by 603 CMR 4.00, indicating the role in which each is employed and the credential that authorizes such employment.</p>
+
+<p>(11) <b>Waivers.</b> A school district may submit in writing a proposal for approval by the Commissioner for the satisfaction of any requirement in 603 CMR 4.00 in a manner different from that specified in 603 CMR 4.00. The Commissioner may approve such proposal if it shows substantial promise of contributing to improvements in the methods for meeting the goals of 603 CMR 4.00 and if such proposal does not conflict with any provision of law. No such proposal shall be implemented until approved by the Commissioner.</p>
+
+<p>(12) <b>Commissioner's Determination.</b> The Commissioner, for good cause, may determine which specific requirements for licensure set forth in 603 CMR 4.07, 4.08, 4.09, 4.11, 4.12 and 4.13 (3) and (4) shall apply and/or be modified for applicants who have submitted evidence that they have either substantially met the requirements for licensure prior to a change in the regulations or that they would have met the requirements but were unable to do so because of extreme hardship. No modification of the requirements will be granted without satisfactory evidence that the applicant has made a good faith effort to complete the requirements for licensure. The Commissioner, at his discretion, may impose reasonable conditions upon any modification granted. The decision of the Commissioner shall be final.</p>
+
+<p>(13) Individuals who apply for and complete all requirements for Vocational Technical Education licensure prior to July 1, 2021, may qualify for that license by meeting the requirements under 603 CMR 4.00 in effect prior to June 26, 2018.</p>
+
+
+
+<!-- SECTION 4.14 **NEW 07-12-06 -->
+
+<h3>4.14: Certificate of Occupational Proficiency</h3>
+
+<p>(1) <b>Criteria for Candidacy for the Certificate of Occupational Proficiency</b><br />In order to qualify as a candidate for the Certificate of Occupational Proficiency in a specific vocational technical education program, a student must possess a portfolio containing at a minimum a competency profile demonstrating the acquisition of the knowledge and skills associated with at least two years of full-time study in the program, as well as a career plan, safety credential and a resume.</p>
+
+<p>(2) <b>Criteria for Receiving the Certificate of Occupational Proficiency</b><br />In order to receive the Certificate of Occupational Proficiency, a student must qualify as a candidate for the Certificate of Occupational Proficiency, have acquired a state competency determination for high school graduation, and be in good standing to graduate from the high school in which they are enrolled.</p>
+
+
+
+<!-- SECTION 4.15 **NEW 07-12-18 -->
+
+<h3>4.15: Endorsements</h3>
+
+<p>Endorsements issued by the Department under 603 CMR 4.15 do not constitute a license.</p>
+
+<p>(1) <b>SEI Teacher Endorsement:</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) SEI Teacher Endorsement is to be awarded upon a demonstration of the subject matter knowledge and skill requirements set forth in 603 CMR 4.10(1)(b)1.g. through-k. and 603 CMR 4.15(1)(b) through one of the following:</p>
+				<ol>
+					<li><p>Successful completion of a Department-approved course of study specific to providing sheltered English instruction. The Department will issue guidelines to govern approval of this course of study.</p></li>
+					<li><p>Passing a Department-approved assessment.</p></li>
+					<li><p>Attainment of a bachelor's degree in a major approved by the Department, or other graduate level training approved by the Department.</p></li>
+					<li><p>Possession of an English as a Second Language license or an English Language Learners license.</p></li>
+				</ol>
+			</li>
+		<li><p>(b) <b>Subject Matter Knowledge:</b></p>
+				<ol>
+					<li><p>The basic structure and functions of language.</p></li>
+					<li><p>Second language acquisition factors as they affect access to the Massachusetts standards.</p></li>
+					<li><p>Social-cultural, affective, political, and other salient factors in second language acquisition.</p></li>
+					<li><p>SEI principles and typologies: General academic and domain-specific discourse practices relevant to the grade level (k-5 or secondary), English proficiency level, and content area (English language arts and history; science and mathematics; other content areas).</p></li>
+					<li><p>Implementation of strategies for coordinating SEI and English language development instruction for English learners.</p></li>
+					<li><p>Federal and Massachusetts laws and regulations pertaining to English learners.</p></li>
+					<li><p>Understanding of diversity and background of English learner populations, including family systems, and communities, and their impact on teaching and learning.</p></li>
+					<li><p>Theory, research, and practice of reading and writing for English learners. Practices and approaches for developing reading and writing skills and comprehension in English for English learners who are at different levels of English language proficiency.</p></li>
+					<li><p>The role of oral language development in literacy development for English learners.</p></li>
+					<li><p>Formative and summative assessments for English learners.</p></li>
+					<li><p>Literacy and academic language development. The role of vocabulary development in accessing academic language.</p></li>
+				</ol>
+			</li>
+	</ol>
+
+<p>(2) <b>SEI Administrator Endorsement:</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) SEI Administrator Endorsement is to be awarded upon demonstration of the subject matter and skill requirements set forth in 603 CMR 4.10(2)(b)3.g. and 603 CMR 4.15(2)(b) through one of the following:</p>
+				<ol>
+					<li><p>Successful completion of a Department-approved course of study for administrators specific to sheltered English instruction. The Department will issue guidelines to govern approval of this course of study.</p></li>
+					<li><p>Possession of an SEI Teacher Endorsement.</p></li>
+				</ol>
+			</li>
+		<li><p>(b) <b>Subject Matter Knowledge:</b></p>
+				<ol>
+					<li><p>Understanding of diversity and background of English learner populations, including family systems, neighborhoods, and communities, and their impact on teaching and learning.</p></li>
+					<li><p>Knowledge of how to build a culture of equity and inclusiveness for linguistically and culturally diverse populations.</p></li>
+					<li><p>Implementation of strategies for coordinating SEI and English language development instruction for English learners.</p></li>
+					<li><p>Demonstrates an understanding of the use of best practices for sheltering content for, and teaching academic language to, English learners in the classroom.</p></li>
+					<li><p>Understanding of the challenges that English learners face in the mastery of academic language and of the skills to shelter content and scaffold instruction to promote the academic achievement of English learners.</p></li>
+				</ol>
+			</li>
+	</ol>
+
+<p>(3) <b>Bilingual Education Endorsement:</b></p>
+
+	<ol class="list-none">
+		<li><p>(a) Bilingual Education Endorsement is to be awarded to educators who meet all of the following requirements:</p>
+				<ol>
+					<li><p>A passing score on a foreign language test acceptable to the Department in the relevant foreign language.</p></li>
+					<li><p>Demonstration of the subject matter knowledge and skill requirements set forth in 603 CMR 4.15(3)(b), through one of the following:</p>
+							<ol type="a">
+								<li><p>Successful completion of a Department-approved course of study for providing bilingual education. The Department shall issue guidelines for approval of this course of study.</p></li>
+								<li><p>A passing score on a test acceptable to the Department.</p></li>
+							</ol>
+						</li>
+					<li><p>Completion of 75 hours of field-based experience in a Pre-K through grade 12 dual language education or two-way immersion program, transitional bilingual education program, or other bilingual education setting.</p></li>
+				</ol>
+			</li>
+		<li><p>(b) <b>Subject Matter Knowledge:</b></p>
+				<ol>
+					<li><p>Knowledge of the foundations of bilingual education, including dual language education or two-way immersion and transitional bilingual education, as defined in M.G.L. c. 71A, &sect; 2, and the concepts of bilingualism and biculturalism.</p></li>
+					<li><p>Bilingual language acquisition factors as they affect access to the Massachusetts content and language standards.</p></li>
+					<li><p>Social-cultural, social-emotional, political, and other salient factors in bilingual language acquisition.</p></li>
+					<li><p>Implementation of strategies for coordinating non-English partner language instruction and English language development instruction for English learners.</p></li>
+					<li><p>Practices and approaches of teaching reading and writing in two languages, including the importance of oral language development as a foundation for literacy.</p></li>
+					<li><p>Practices and approaches for assessing content knowledge, reading and writing skills and comprehension in English and the non-English partner language for English learners who are at different levels of proficiency in English and the non-English partner language.</p></li>
+					<li><p>Understanding and implementation of culturally relevant teaching materials and practices.</p></li>
+				</ol>
+			</li>
+		<li><p>(c) A candidate who fulfills the requirement in 603 CMR 4.15(3)(a)1 and has at least three years of prior employment experience in a dual language education or two-way immersion program, transitional bilingual education program, or other bilingual education setting, and who can demonstrate that he or she meets the subject matter knowledge and skills requirements set forth in 603 CMR 4.15(3)(b), will be exempt from the requirements set forth in 603 CMR 4.15(3)(a)2. and 3. if he or she applies to the Department and completes all of the requirements for the Bilingual Education Endorsement by June 30, 2020.</p></li>
+		<li><p>(d) A candidate who was prepared outside of Massachusetts shall not be required to complete the requirements set forth in 603 CMR 4.15(3)(a)2. and 3. if such candidate can provide documentation of one of the following:</p>
+				<ol>
+					<li><p>Completion of an educator preparation program that includes the equivalent of the Department-approved course of study specific to providing services to English learners and is either state-approved under the National Association of State Directors of Teacher Education and Certification (NASDTEC) Interstate Agreement or has been accredited by a national organization accepted by the Commissioner.</p></li>
+					<li><p>Possession of an out-of-state license/certificate/endorsement that is comparable to the Bilingual Education Endorsement issued by a state with which Massachusetts has signed the NASDTEC Interstate Agreement or other agreement accepted by the Commissioner.</p></li>
+				</ol>
+			</li>
+		<li><p>(e) <b>Renewal.</b> The Bilingual Education Endorsement shall be valid for five years and may be renewed for successive five-year terms upon successful completion of 15 professional development points (PDPs) in the content area related to 603 CMR 4.15(3)(b). The 15 PDPs may be included in the total number of PDPs necessary for license renewal pursuant to 603 CMR 4.12(8).</p></li>
+	</ol>
+
+
+
+<!-- SECTION 4.16 **NEW 02-25-2020 -->
+
+<h3>4.16: Pilot Programs</h3>
+
+<p>The Commissioner may approve the establishment of a pilot vocational technical education program in an emerging occupation that demonstrates labor market and student demand. The purpose of a Pilot Program is to determine the feasibility and cost of establishing the new vocational technical education program under M.G.L. c. 74.</p>
+
+<p>(1) To be approved as a Pilot Program, the program must provide evidence of:</p>
+
+	<ol class="list-none">
+		<li><p>(a) Establishment of a preliminary advisory committee;</p></li>
+		<li><p>(b) Submission of Program Needs-Analysis completed in collaboration with the Department and the preliminary advisory committee;</p></li>
+		<li><p>(c) Labor Market Feasibility and Student Demand; and</p></li>
+		<li><p>(d) A Plan to satisfy the requirements of 603 CMR 4.00, including a program budget showing the program has sufficient financial resources to sustain long-term technical alignment to required industry standards.</p></li>
+	</ol>
+
+<p>(2) Once approved as a Pilot Program, the program must:</p>
+
+	<ol class="list-none">
+		<li><p>(a) Submit Progress Reports/Program Evaluations every six months; and</p></li>
+		<li><p>(b) Complete the Pilot Program Process within a six year period, starting from the date students are enrolled in the approved Pilot Program. Extensions may be granted to a district by the Commissioner upon satisfactory evidence of the need for an extension.</p></li>
+	</ol>
+
+<p>(3) Should the district decide to discontinue the Pilot Program, the district will submit a program closure plan in accordance with 603 CMR 4.04(5).</p>
+
+<p>(4) The qualifications of the Pilot Program Teacher(s) shall be subject to approval by the Commissioner, according to industry standards.</p>
+
+<p>(5) Teacher(s) delivering instruction in the Pilot Program will:</p>
+
+	<ol class="list-none">
+		<li><p>(a) Participate in the development of the field-specific Written and Performance Tests for Prospective Vocational Technical Education Teachers. Such educators will be exempt from taking said tests in order to earn their preliminary license; and</p></li>
+		<li><p>(b) Be eligible for Chapter 74 Program licensure when the Pilot Program receives approval as a vocational technical education program under M.G.L. c. 74 and the teacher submits appropriate licensure documentation to the Department.</p></li>
+		<li><p>(c) Employment as an approved Pilot Program Teacher may be counted towards Professional Teacher Status.</p></li>
+	</ol>
+
+<p>(6) Within three to six years from the date on which the Pilot Program is established, the Commissioner will determine whether the program should be approved as a new program under M.G.L. c. 74. In making a determination, the Commissioner shall take into consideration:</p>
+
+	<ol class="list-none">
+		<li><p>(a) The alignment of the program with state initiatives including workforce needs and identified in-demand occupations;</p></li>
+		<li><p>(b) The costs of establishing the program under M.G.L. c. 74;</p></li>
+		<li><p>(c) Labor market projections; and</p></li>
+		<li><p>(d) The district's ability to sustain the program. </p></li>
+	</ol>
+
+<p>(7) If the Commissioner approves the Pilot Program as a new program under M.G.L. c. 74, the program must establish its new program state components within 2 years from the date of approval. New program state components will be developed dependent upon appropriate state funding and may include:</p>
+
+	<ol class="list-none">
+		<li><p>(a) The establishment of appropriate vocational technical teacher licensure standards aligned to industry standards;</p></li>
+		<li><p>(b) Identification of requirements for the program license;</p></li>
+		<li><p>(c) Creation of the vocational written and performance tests in the vocational technical subject matter and skills the candidate will teach; and</p></li>
+		<li><p>(d) The development of a statewide Vocational Technical Education Framework for the specific program.</p></li>
+	</ol>
+	
+<p>(8) Once the Commissioner approves the Pilot Program as a new program under M.G.L. c. 74, the district that operates the Pilot Program may apply to receive full program approval pursuant to M.G.L. c. 74. Those districts that do not receive M.G.L. c. 74 program approval may continue to operate the program as a non-Chapter 74 career and technical education program, provided the program meets the definition of career and technical education programs.</p>
+
+
+
+<hr />
+
+<!--Start Page specific links-->
+<p><small><b>Disclaimer</b>:<br />For an official copy of these regulations, please contact the State House Bookstore, at 617-727-2834 or visit <a href="https://www.sec.state.ma.us/divisions/bookstore/bookstore.htm" target="_blank" aria-describedby="externalWebsite">Massachusetts State Bookstore <i class="fa-regular fa-arrow-up-right-from-square"></i></a>.</small></p>
+<!--End Page specific links-->
+
+
+<!-- End Content -->
+
+			
+			<div class="space"></div>
+			<div class="space"></div>
+			
+			
+			    <p id="last-updated-date"><small> Last Updated: June 16, 2025</small></p>
+			
+			
+		</div><!-- end of col-md-9 -->
+		<!-- End Main Content Column -->
+	
+	</div><!-- end of row -->
+	
+	<div class="space"></div>
+
+</section><!-- end of section -->
+
+
+
+				
+			</div>
+
+
+			<span id="externalWebsite" class="visually-hidden">This link will take you to an external website which may or may not be accessible and WCAG 2.1 compliant</span>
+			<!-- End Page Content -->
+
+
+
+		</main><!-- end of main content -->
+
+
+		<!-- Arrow Up - Top of page -->
+		<div id="arrowup"><a href="#high" aria-label="Top of Page" class="text-dkteal"><i class="fas fa-solid fa-arrow-up text-dkteal"></i> Top</a></div>
+		
+		<footer id="footer" tabindex="-1">
+			<section class="bg-dkgray">
+				<div class="container">
+				<div class="row py-3">
+					<div class="col-lg-3">
+						<h2 class="fs-6 text-white">About this Site</h2>
+						<nav aria-label="footer-about">
+							<ul class="footer-ul">
+								<li><a href="/resources/A-Zindex.html">A-Z Site Index</a></li>
+								<li><a href="/resources/designED-playbook/default.html"><span class="visually-hidden">Department of Elementary and Secondary Education </span><abbr>DESE</abbr> DesignED Playbook</a></li>
+								<li><a href="https://www.mass.gov/info-details/enterprise-digital-accessibility-statement?referring_site=dese_website&referring_org=departmentofelementaryandsecondaryeducation&referring_org_sec=eoe&referring_url={REF_URL}" id="DASlink" target="_blank" aria-describedby="externalWebsite">Digital Accessibility Statement</a></li>								
+								<li><a href="/resources/policy.html">Policies</a></li>
+							</ul>
+						</nav>	
+					</div>
+					<div class="col-lg-3">
+						<h2 class="fs-6 text-white"><span class="visually-hidden">Department of Elementary and Secondary Education </span><abbr>DESE</abbr> Offices</h2>
+						<nav aria-label="footer-offices">
+							<ul class="footer-ul">
+								<li><a href="/finance/">Administration & Finance</a></li>
+								<li><a href="/commissioner/">Commissioner's Office</a></li>
+								<li><a href="/district-support.html">District Support</a></li>
+								<li><a href="/educational-options.html">Educational Options</a></li>
+								<li><a href="/instruction/">Instructional Support</a></li>
+								<li><a href="/kaleidoscope/">Kaleidoscope Collective</a></li>
+								<li><a href="/lawsregs/">Legal</a></li>
+								<li><a href="/research/">Planning & Research</a></li>
+								<li><a href="/csi/">Strategic Initiatives</a></li>
+								<li><a href="/assessment/">Student Assessment</a></li>
+							</ul>
+						</nav>
+					</div>
+
+
+					<div class="col-lg-3">
+						<h2 class="fs-6 text-white">Comments/Questions</h2>
+						<nav aria-label="footer-comments">
+							<ul class="footer-ul">
+								<li><a href="/news/">Media and Public Records Requests</a></li>
+								<li><a href="/contact/">Contact the Department</a></li>
+								<li><a href="/bese/contactinfo.html">Contact the Board</a></li>
+								<li><a href="https://profiles.doe.mass.edu/search/search.aspx?leftNavId=11238">Contact a District or School</a></li>
+								<li><a href="/prs/">Problem Resolution</a></li>
+								<li><a href="/jobs/">Job Opportunities</a></li>
+							</ul>
+						</nav>
+					</div>
+					<div class="col-lg-3">
+						<h2 class="fs-6 text-white">Stay Connected</h2>
+						<nav aria-label="footer-stayconnected">
+							<ul class="footer-ul">
+								<li>
+									<i class="fa fa-twitter fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="https://twitter.com/maschoolsk12" target="_blank">Follow us on Twitter</a>
+								</li>
+								<li>
+									<i class="fa fa-facebook-square fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="https://www.facebook.com/MassachusettsDESE/" target="_blank">Like us on Facebook</a>
+								</li>
+								<li>
+									<i class="fa-brands fa-linkedin fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="https://www.linkedin.com/company/ma-department-of-elementary-and-secondary-education/" target="_blank">Connect with us on LinkedIn</a>
+								</li>
+								<li>
+									<i class="fa fa-youtube fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="https://www.youtube.com/user/massachusettsese" target="_blank">Watch us on YouTube</a>
+								</li>
+								<li>
+									<i class="fa fa-envelope fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="/news/newsletter-signup.aspx">Sign up to receive updates</a>
+								</li>
+								<li>
+									<i class="fa fa-calendar fa-lg" aria-hidden="true"></i>&nbsp;
+									<a href="/events.aspx">Register for a <span class="visually-hidden">Department of Elementary and Secondary Education </span><abbr>DESE</abbr> event</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+				</div><!-- end of row -->
+			</div><!-- end of container -->
+			</section><!-- end of section -->
+
+										  
+						   
+
+			<section class="container mb-5">
+				<div id="disclaimer">
+					<h2 class="fs-6 text-black mt-4">Contact Us</h2>
+								   
+							 
+			  
+
+					<address class="small">
+						<p>Massachusetts Department of Elementary and Secondary Education<br />
+							135 Santilli Highway, Everett, MA 02149</p>
+						<p>Voice: (781) 338-3000<br />
+							TTY: (800) 439-2370</p>
+					
+					<a href="/contact/dese-directions.html"><i class="fa-solid fa-location-dot"></i> Directions</a>
+					</address>
+					
+					<h2 class="fs-6 text-black mt-4">Disclaimer</h2>
+					<p><small>A reference in this website to any specific commercial products, processes, or services, or the use of any trade, firm, or corporation name is for the information and convenience of the public and does not constitute endorsement or recommendation by the Massachusetts Department of Elementary and Secondary Education.</small></p>
+
+																																																																																																								
+
+				</div><!-- end of disclaimer -->
+				
+			</section><!-- end of section -->
+		</footer><!-- end of footer -->		
+		</form>		
+				
+			<!-- Accordion -->
+			<script>
+			  document.addEventListener("DOMContentLoaded", function() {
+				const accordionButtons = document.querySelectorAll('#accordion .card-header button');
+
+				accordionButtons.forEach(button => {
+				  // Open the accordion section when the button is focused
+				  button.addEventListener('focus', function() {
+					const targetCollapse = document.querySelector(this.getAttribute('data-target'));
+					
+					if (!targetCollapse.classList.contains('show')) {
+					  $(targetCollapse).collapse('show');
+					}
+				  });
+
+				  // Allow Enter and Space keys to open/close the accordion
+				  button.addEventListener('keydown', function(event) {
+					if (event.key === 'Enter' || event.key === ' ') {
+					  event.preventDefault();
+					  this.click(); // Simulates a button click
+					}
+				  });
+
+				  // Move focus to first link inside the expanded section
+				  button.addEventListener('click', function() {
+					const targetCollapse = document.querySelector(this.getAttribute('data-target'));
+
+					// Wait for animation to complete, then move focus to first link in the expanded section
+					setTimeout(() => {
+					  const firstLink = targetCollapse.querySelector('a');
+					  if (firstLink) {
+						firstLink.focus();
+					  }
+					}, 300);
+				  });
+				});
+			  });
+			</script>			
+			
+			<script src="/css/bootstrap/menu.js"></script>
+			<script src="/jscripts/common.js"></script>
+			<script src="/jscripts/lang-widget.js"></script>
+			
+		
+	</body>
+</html>

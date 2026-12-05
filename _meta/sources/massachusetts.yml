@@ -4,7 +4,7 @@
 # Massachusetts files Perkins alone (the plan's cover page answers "No" to a WIOA combined plan), so its plan is DESE's own Word file, held whole as one
 # document: the shared Word reader now cuts a Word file by a slice, but no slice is seeded for this plan (none has been chosen), and that file prints the Plan Guide's prompts inline, so they are in the text.
 # DESE's CTE pages share one template; the regulation, DESE's pages and the General Laws pages are read by src/states/massachusetts.py. A General Laws chapter is
-# one document made of the chapter's index page and every section page it lists (the snapshot bundles them). 603 CMR 4.00 and M.G.L. c. 74 are stubs (see their stub_reason); their readers stay in the module.
+# one document made of the chapter's index page and every section page it lists (the snapshot bundles them). M.G.L. c. 74 is a stub (see its stub_reason); its reader stays in the module.
 # No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
 sources:
 - id: ma-perkins-plan
@@ -112,6 +112,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-603-cmr-4
+  sha256: "04713cb691a2f851c6fdd3f59379f4ce8a898062f9f07fb68c03145fb32c4241"
   url: https://www.doe.mass.edu/lawsregs/603cmr4.html?section=all
   format: html
   citation: 603 CMR 4.00
@@ -127,8 +128,6 @@ sources:
   - special-populations
   - level-secondary
   - level-postsecondary
-  stub: true
-  stub_reason: 'src/html_reader.py writes ''n. '' for every <ol> and ignores its type attribute, so 603 CMR 4.00''s 26 lettered and roman lists (138 items: ''a.'', ''b.'', ''i.'', ''ii.'' on the page) would be numbered 1., 2. in the mirrored text, which does not match the page. A shared reader that gets the bytes wrong makes the source a stub; the reader is not copied or edited here. Fetched 2026-12-04 and read; the page is 603 CMR 4.00, last amended May 20, 2025. The state module keeps the regulation''s hooks and a strict xfail test (test_a_lettered_ordered_list_keeps_the_letters_the_page_prints) that passes when html_reader keeps the printed marker; lift the stub then. Update (#97, 2026-12): src/html_reader.py now writes the list markers the page declares (type=a and i, list-style-type), and the xfail test is an ordinary passing test. The snapshot _meta/snapshots/ma-603-cmr-4.html is not on main (withdrawn with the stub); tests/fixtures/massachusetts/603cmr4-all.html and git history (commit cfaf30a) hold the same bytes (sha256 a94a317624a7c8ea9fa6410f00a1e9ea0c61624eb10299b5cf8466a5a661d5f3), but no snapshot was restored offline. To lift: restore or re-fetch the snapshot, delete this stub, run the ingester.'
   why_relevant: 'The Board''s whole regulation on career technical education (every section is CTE): purpose and definitions (4.01-4.02),
     program approval criteria and operational requirements including organization, advisory committees, programs of study, admissions
     and the weighted lottery (4.03), approval procedures and policies including closure plans (4.04), program outcomes (4.05),
