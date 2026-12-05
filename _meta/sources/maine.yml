@@ -1006,7 +1006,7 @@ sources:
   stub_reason: 'The CTE-specific provisions are Section 3 of a general teacher-credentialing file (Part II prints every certificate and endorsement;
     Section 3 ''Teachers and Educational Specialists: Career and Technical Education (CTE) Certificates and Endorsements'' begins at the file''s
     line 1361 of 2,114 in the toolkit''s text of it). Spec, Scope: general teacher licensure is out except its CTE-specific provisions, cut as section slices. The shared
-    Word reader (src/states/__init__.py to_text) reads a Word file whole and ignores a slice, and holding the whole file would admit all of the
+    Word reader (src/states/__init__.py to_text) now cuts a Word file by a slice (whole printed lines), but this entry has no slice seeded and no snapshot of the file was kept, so the section markers need a fetch; held whole, the file would admit all of the
     State''s general credentialing rules, so the entry is a stub; the file was fetched through the Fetcher on 2026-12-04 and read.'
   why_relevant: The CTE teacher endorsement (secondary CTE teacher, CTE cooperative education coordinator, Career Development Coordinator in CTE,
     Student Services Coordinator in CTE) and the CTE administrator certificates.

@@ -1115,7 +1115,7 @@ left_out:
   counted as CTE). Part CXV (Bulletin 741, Louisiana Handbook for School Administrators) holds CTE provisions inside a general
   handbook (section 2319 the Career Diploma, 2371 to 2397 on CTE course offerings, credit and career options, 3103 to 3113 on
   CTE teachers, scheduling, student organizations and work-based learning): the Word file on the Register''s page can only be
-  read whole (the shared reader ignores a slice, src/states/__init__.py), which would put the whole handbook in a CTE corpus,
+  read whole unless a slice is seeded (the shared reader now cuts a Word file by a slice, src/states/__init__.py, but no slice is seeded and no snapshot of the file is kept, so it needs a fetch), which would put the whole handbook in a CTE corpus,
   and the BESE PDF of it (bese.louisiana.gov/docs/default-source/policy-page/28v115-(2).pdf, fetched 2026-12-04, 107 pages)
   is set in two columns that pdftotext -layout interleaves, so a section cut would not be faithful. The same is true of Part
   CXXXI (Bulletin 746, teacher certification, which has CTE credentials; BESE posts only a Word file). The owner may decide

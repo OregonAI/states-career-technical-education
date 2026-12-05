@@ -1,2 +1,0 @@
-type: Fixed
-A Word source that carries a `slice` is now cut to it (`src/states/__init__.py` `to_text`: the run from the line `section_start` prints to the line `section_end_before` prints after it, whole lines, an unprinted marker an error) instead of being read whole with the slice ignored. No document changes: no seed entry slices a Word file yet. Doubled-layer and two-column PDFs and Excel files are still not read (issue #103).

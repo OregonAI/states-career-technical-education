@@ -128,6 +128,17 @@ def test_another_states_perkins_budget_is_refused_for_the_budget_entry():
         derive(SEEDED["in-perkins-plan-budget"], OREGON_BUDGET.read_bytes())
 
 
+def test_the_identity_check_still_refuses_another_states_budget_form_for_word_bytes():
+    """Even a text cut from Oregon's Appendix H at its own 'Fiscal Year' line (so the slice leg cannot refuse it) is
+    refused by the identity check, on Indiana's mark '$32,438,160'."""
+    from corpus_toolkit.docx_to_text import docx_to_text
+    lines = docx_to_text(OREGON_BUDGET.read_bytes()).split("\n")
+    start = next(i for i, l in enumerate(lines) if l.strip().startswith("Fiscal Year (FY)"))
+    cut = "\n".join(lines[start:])
+    with pytest.raises(ValueError, match=r"\$32,438,160"):
+        states.check_identity(SEEDED["in-perkins-plan-budget"], cut, "docx")
+
+
 def test_the_budget_entry_accepts_indianas_own_budget_page():
     states.check_identity(SEEDED["in-perkins-plan-budget"], plan(BUDGET), "pdf")
 

@@ -190,3 +190,10 @@ def test_a_word_slice_marker_matches_a_whole_line_not_the_start_of_one():
     # "Standard" also begins the title line "Standard 187.10 - Metadata Standard": the title is not the heading.
     cut = _slice_text({"section_start": "Standard", "section_end_before": "Metadata Basic Standard"})
     assert cut.splitlines()[0] == "Standard"
+
+
+@needs_pandoc
+def test_a_word_slice_start_marker_printed_more_than_once_is_refused():
+    # "Element | Description | Format/Example" is printed three times in the file: which one starts the cut is a guess.
+    with pytest.raises(ValueError, match="printed more than once"):
+        _slice_text({"section_start": "Element | Description | Format/Example", "section_end_before": "Revision History"})

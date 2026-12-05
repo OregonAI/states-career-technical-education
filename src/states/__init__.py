@@ -102,6 +102,11 @@ def _cut_word(text: str, slice_: dict) -> str:
     heading; one that is not printed is an error, so a cut is never a guess."""
     lines = text.split("\n")
     a, b = cut_lines(lines, slice_, what="Word file")
+    want = [_squash(m) for m in slice_["section_start"].split("\n") if m.strip()]
+    used = [_squash(l) for l in lines if l.strip()]
+    if sum(used[i:i + len(want)] == want for i in range(len(used) - len(want) + 1)) > 1:
+        raise ValueError(f"section_start {slice_['section_start']!r} is printed more than once in the Word file, "
+                         f"so which one starts the cut would be a guess")
     return "\n".join(lines[a:b]).strip("\n") + "\n"
 
 
