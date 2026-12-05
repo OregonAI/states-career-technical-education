@@ -1,0 +1,119 @@
+# West Virginia seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Discovery started from the ticket's one lead (the Council's old Perkins address, which redirects to wvctcs.edu) and followed only
+# links that pages fetched in this run print: the Perkins page, the Rules & Policies page, the Academic Affairs, Collaborative Reserve
+# Grant, Data & Publications, Articulation Agreements, Programs of Study, Workforce Pell, Council meetings and Proprietary Schools
+# pages, the sitemap, and the rule and grant PDFs those pages link. No page fetched printed an address for the Perkins V state plan,
+# for the West Virginia Code, for the State Board of Education's policies or for the Secretary of State's rule register, and an
+# address built from a pattern would be a guess, so none was requested: the plan is a stub and the statutes and State Board policies
+# are listed in left_out for the owner to supply addresses.
+# The Council's Rules & Policies page lists 38 rules (13 legislative, 25 procedural) but prints only the first ten and a "Load More"
+# button that loads the rest by script from the site's admin-ajax endpoint (the page prints the address and the action, not the
+# method; the script that sends the request was not fetched); the Fetcher sends GET only and runs no script, so the other 28
+# rows were not readable (see left_out). Of the ten printed rows, one is CTE law (Series 1, the Perkins V funding formula).
+# The Perkins page is the url of the plan stub, so it is not also a watch_only entry (the shared check refuses two entries on one url
+# unless both are stubs); a drift run watches only watch_only entries, so the owner should add a watch entry when the plan file is found.
+# No scope term was added to _meta/domain.yml. The Series 1 rule rests on terms already in cte_terms (it prints "program of study");
+# the Workforce Pell page prints none of them and is seeded under the spec's Boundaries table (docs/spec.md, "Workforce Pell program
+# approval | Here").
+sources:
+- id: wv-perkins-state-plan
+  url: https://wvctcs.edu/resources/carl-d-perkins-act/
+  format: html
+  citation: West Virginia Perkins V State Plan (WVCTCS and WVDE)
+  title: West Virginia Perkins V State Plan
+  doc_type: perkins_plan
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Community and Technical College System and West Virginia Department of Education (the eligible
+    agencies the Council's Perkins page names as having developed the plan)
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'No address for the plan file was found. The Council''s Perkins page (fetched 2026-12-04; the ticket''s old address
+    wvctcs.org/perkins redirects to the wvctcs.edu home page, and the page is linked from its Resources menu) says WVCTCS and WVDE
+    "developed the West Virginia Perkins V State Plan" but links no plan file: the only documents linked from it are the Perkins V Act
+    text on a third-party site and the Collaborative Reserve Grant page. No other page fetched in this run (Rules & Policies, Academic
+    Affairs, Data & Publications, Council meetings, the sitemap) links a plan. The ticket''s lead, a copy of the 2020 plan on a
+    U.S. Department of Education file store, names a file but no address that a fetched page prints, so it was not requested. Whether
+    the plan is Perkins-only or part of a combined WIOA plan was not checked (the DOL portal address is not printed on any page
+    fetched). The owner supplies the plan file address, or the Council posts one.'
+  why_relevant: West Virginia's Perkins V state plan is the document the corpus is built around (spec, Perkins plans), developed
+    jointly by the Community and Technical College System and the Department of Education; the plan itself could not be fetched.
+- id: wv-135csr1
+  sha256: "0be1c68b9eb03b372705396b97958fd07f443065315128443ebe07608f56e79d"
+  url: https://wvctcs.edu/wp-content/uploads/2023/07/Series-1-Final-File-2021.pdf
+  format: pdf
+  citation: 135CSR1 (Title 135, Series 1; W. Va. Code §18B-2B-6; effective July 7, 2021)
+  title: Strengthening Career and Technical Education for the 21st Century Act (Perkins V) Funding Formula for West Virginia
+    Council for Community and Technical College Education and West Virginia State Board of Education
+  identity_text: 135CSR1
+  doc_type: rule
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Council for Community and Technical College Education
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The procedural rule that divides West Virginia''s Perkins V funds between the State Board of Education (secondary) and
+    the Council for Community and Technical College Education (postsecondary): definitions (CTE program of study, concentrator, local
+    formula, reserve, leadership and administration funds), the split by the prior year''s concentrators in the Consolidated Annual
+    Report, the shared secondary and postsecondary Perkins director positions, and the three-year review of the formula. It is
+    row Series 1 of the Council''s Rules & Policies page (Procedural Rule, Perkins Formula, July 7, 2021), the only CTE row among
+    the ten the page prints. It repeals and replaces the Series 1 dated August 15, 2020.'
+- id: wv-ctcs-workforce-pell
+  sha256: "831cc99ab99eb9e8fe89b1e080314a517ae59534ab31622a1a82fade410cfe8c"
+  url: https://wvctcs.edu/workforce-pell/
+  format: html
+  citation: West Virginia Community and Technical College System, Workforce Pell page
+  title: Workforce Pell
+  doc_type: procedure
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Community and Technical College System
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  why_relevant: 'The state''s published process for approving a short-term program for Workforce Pell, which the spec''s Boundaries put
+    in this corpus: the six priority fields, the length and credential requirements (150 to 599 clock hours or 4 to 15 credit hours,
+    8 to under 15 weeks, a recognised credential, offered in its current form for more than 365 days), the steps from the inquiry to
+    the Governor''s Office decision and State certification, and the completion, placement and value-added standards a program must meet.
+    It is a web page, not a rule or a handbook, and no instrument makes it binding. It prints no term from cte_terms and is here because the spec''s Boundaries table puts Workforce Pell program approval in this corpus; the owner decides whether it stays (see the report).'
+- id: watch-wv-ctcs-rules-policies
+  url: https://wvctcs.edu/about/rules-policies/
+  format: html
+  citation: WVCTCS, Rules & Policies page
+  title: Rules & Policies
+  doc_type: rule
+  jurisdiction: west-virginia
+  issuing_body: West Virginia Council for Community and Technical College Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The Council''s rule index: 13 legislative and 25 procedural rules by series, each linked to its filed PDF, plus rules
+    open for public comment. Only the first ten rows are in the page''s HTML (the rest load by script from admin-ajax), so a drift run sees only those;
+    a new CTE rule, or a change to Series 1, shows up here first.'
+left_out:
+- text: "The West Virginia Code provisions that govern CTE were seen only as citations inside fetched rule and grant documents, never at an official address, so none is seeded and none was requested: W. Va. Code §18B-3C-4 (Community and Technical College CTE Consortia Planning Districts; cited by 135CSR1 sections 2.6 and 2.9), §18B-2B-6 (the Council's rulemaking authority, cited as the authority of 135CSR1), §18B-1-6 and §18B-1-3 (cited as authority by Series 3 and Series 10) and §18-2E-11 (cited by the FY2025 Collaborative Reserve Grant call for its workforce-need list). Secondary CTE statutes in Chapter 18 and the State Board of Education's CTE policies were not named by any fetched page. The owner must supply the official addresses of the Legislature's Code pages for these chapters and of the State Board's policy library; the seed list then adds them."
+- text: "The Council's rules shown on the Rules & Policies page but not CTE by title and text, not seeded: Series 2 (Legislative Rule, Performance-Based Funding Formula, April 16, 2023; fetched, 8 pages, the general performance-based funding formula for the colleges; it prints 'program of study' or 'programs of study' six times, in the definitions of 3.23 and 3.25 and in the State Priority Programs provisions of 4.7.4 to 4.7.7, but its subject is general college funding, not CTE or Perkins, and it names no Perkins funds), Series 3 (Procedural Rule, Conversion of Non-Credit Training Activities to College-Level Credit, February 28, 2008; fetched, 2 pages, general credit conversion with no CTE term; corpus 4 owns credit for prior learning), Series 4 (Procedural Rule, Rules, Guidelines, and Other Policy Statements by Governing Boards, May 5, 2013; fetched, no CTE term), Series 6 (Legislative Rule, Higher Education Accountability System, February 27, 2024; fetched, the general accountability system, no CTE term), Series 10 (Procedural Rule, Policy Regarding Program Review, September 30, 2005; fetched, review of existing academic programs, no CTE term), Series 5 (Legislative Rule, Employing and Evaluating Presidents, August 1, 2025), Series 8 (Legislative Rule, West Virginia Invests Grant, June 5, 2022; student aid, corpus 5) and Series 9 (Procedural Rule, Academic Freedom, Professional Responsibility, Promotion, and Tenure, January 23, 2009); the last three were not fetched, their titles show they are not CTE."
+- text: "Series 11 (Procedural Rule, Degree Designation, General Education Requirements, New Program Approval, and Discontinuance of Existing Programs, February 15, 2020; 135CSR11) was fetched (13 pages) and not seeded. Its subject is degree designation, general education and the approval and discontinuance of academic programs of every kind, which the spec's Boundaries give to corpus 3 (academic program approval); the Boundaries table sends a program-approval rule whole to this corpus only where the instrument is itself CTE program approval (the OAR 589-006-0300 case), and this rule is not. One provision of it is CTE program approval: section 4.2 says 'New occupational programs may be implemented by the community and technical colleges and do not require the approval of either the institutional governing board or the Council', and that institutions notify the Office of Academic Affairs at least 45 days before implementation with a Notice to Implement letter. The rule prints 'occupational program' five times and 'program of study' four times, both terms in cte_terms. This is a judgement call for the owner: seeding the whole rule here would put a document in this corpus that corpus 3 also claims, and the spec holds one document in exactly one corpus; a slice of section 4.2 is possible (the Fetcher returned the bytes on 2026-12-04)."
+- text: "The remaining 28 rows of the Rules & Policies list (the page counts 13 legislative and 25 procedural rules, and prints ten): the 'Load More' button loads them by script from the site's admin-ajax endpoint (the page prints the address and the action 'us_ajax_grid', not the method), and the Fetcher sends GET only and runs no script, so no row after Series 11 could be read. Rules the page links elsewhere without the list (Series 35, Proprietary Schools legislative rule, with its permit application packet, linked from the Academic Affairs and Proprietary Schools pages) were not fetched: a permit to operate a for-profit school is not CTE by title. A Council rule on CTE other than Series 1 (for example on Perkins or on the CTE consortia) may be among the hidden rows; the owner can supply the full list."
+- text: "The Perkins Collaborative Reserve Grant: the FY2025 Call for Proposals (6 pages, fetched), the informational flyer and the online application form, all linked from the Collaborative Reserve Grant page. A grant solicitation for one year whose application deadline (April 15, 2025, extended) has passed, issued jointly by WVDE and the Council; no instrument makes it a binding procedure and it is not in force as a standing rule. Not seeded; the page is not watched separately because the Perkins page links it."
+- text: "Programs of Study Guide (2026, a 'Choose Your Path' student guide listing the colleges' certificate and degree programs, linked from the Programs of Study page) and the page's interactive program navigator: a student-facing catalogue of institutional programs, not a designation list made binding by an instrument. Not seeded."
+- text: "Academic Affairs page documents: the Board of Governors Associate of Applied Science Degree Complete Handbook (a degree-completion handbook for adult learners, institutional coordinators), the Advanced Placement Guide and the Core Coursework Transfer Agreement (corpus 4: general credit and transfer), and the Student Complaint form (a form). Not seeded."
+- text: "The CTCS CSM Articulation Agreements (all institutions) PDF linked from the Articulation Agreements page: agreements among institutions, which the spec keeps as stubs at most and which are instruments of individual colleges; not seeded."
+- text: "Council meeting agendas and approved minutes (the Meetings, Agendas & Minutes page): a record of meetings, not an instrument. A Council policy approved at a meeting would show there, but none was identified. Not seeded."
+- text: "Other pages on the Council's site that the fetched menus link and that are outside CTE law or the corpus: Workforce Development (customized training, Learn & Earn, Rapid Response Advance Grant, Technical Program Development Grant, WV Ready, Apprenticeships in Motion; customized training and apprenticeship are in no corpus, and the grant pages were not fetched), Paying for College and the WV Invests grant (student aid, corpus 5), Data & Publications (the Explorer data portal), Students and Adult Learners pages, the college pages, news items, Complaints and the site policies."
+- text: "The Perkins V plan parts held only in the U.S. Department of Education's Perkins Web Portal (cover page, assurances, budget), which the spec (Perkins plans 4) keeps as stubs. No page fetched in this run prints the portal's address, so it was not requested and no stub was seeded; the owner supplies the address and the stub is added with it."
