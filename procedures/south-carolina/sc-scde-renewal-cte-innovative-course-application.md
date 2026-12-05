@@ -3,10 +3,10 @@ schema_version: 1
 corpus: states-career-technical-education
 jurisdiction: south-carolina
 id: sc-scde-renewal-cte-innovative-course-application
-title: Renewal CTE Innovative Course Application Guidelines and Instructions
+title: Renewal CTE Innovative Course Application Instructions
 doc_type: procedure
 citation: SCDE Office of Career Readiness, Renewal CTE Innovative Course Application Instructions (PDF,
-  created October 2026)
+  no date printed)
 authority_level: ''
 issuing_body: South Carolina Department of Education, Office of Career Readiness
 source_url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/renewal-cte-innovative-course-application-guidelines-and-instructions/
@@ -37,7 +37,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# Renewal CTE Innovative Course Application Guidelines and Instructions (SCDE Office of Career Readiness, Renewal CTE Innovative Course Application Instructions (PDF, created October 2026))
+# Renewal CTE Innovative Course Application Instructions (SCDE Office of Career Readiness, Renewal CTE Innovative Course Application Instructions (PDF, no date printed))
 
 ## At a glance
 

@@ -35,7 +35,7 @@ def test_a_source_that_prints_no_such_line_has_no_version_of_its_own():
     assert version("OFFICE OF CAREER AND TECHNOLOGY EDUCATION\n\nMANAGEMENT GUIDELINES for CATE EQUIPMENT\n") == ""
 
 
-# Printed lines of the files fetched 2026-12-04 (pdftotext -layout of the cover; pandoc plain text for the Word file).
+# Printed lines of the files fetched 2026-12-05 (pdftotext -layout of the cover; pandoc plain text for the Word file).
 def test_a_cover_month_printed_with_a_comma_is_its_version_as_printed():
     cover = ("South Carolina Career and\n   Technical Education\n  Secondary Program\n       Review\n       Handbook\n\n"
              "         April, 2026\n                    South Carolina CTE\n")
@@ -56,3 +56,14 @@ def test_a_word_file_prints_its_updated_month_on_the_cover_too():
 
 def test_a_full_date_inside_a_sentence_is_not_a_version():
     assert version("The plan was approved by ED on July 3, 2019 and amended later.\n") == ""
+
+
+def test_a_cover_month_wins_over_a_full_date_printed_in_a_page_footer():
+    # The School Counseling and Career Guidance Model prints `June 2026` on its cover and `September 16, 2026` in its footers.
+    text = ("School Counseling and\n Career Guidance Model\n\n          June 2026\n\nlater pages\n\n"
+            "  South Carolina Department of Education\n   September 16, 2026\n")
+    assert version(text) == "June 2026"
+
+
+def test_a_sentence_that_ends_a_line_with_a_full_date_is_not_a_version():
+    assert version("The plan was approved by the department on\nthe last day, July 3, 2019\n") == ""

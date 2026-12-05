@@ -5,8 +5,8 @@ jurisdiction: south-carolina
 id: sc-scde-new-cte-innovative-course-application
 title: New CTE Innovative Course Application Instructions
 doc_type: procedure
-citation: SCDE Office of Career Readiness, New CTE Innovative Course Application Instructions (PDF, created
-  March 2026)
+citation: SCDE Office of Career Readiness, New CTE Innovative Course Application Instructions (PDF, no
+  date printed)
 authority_level: ''
 issuing_body: South Carolina Department of Education, Office of Career Readiness
 source_url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/new-cte-innovative-course-application-guidelines-and-instructions/
@@ -37,7 +37,7 @@ tags:
 
 > **NON-AUTHORITATIVE.** This is a convenience copy for machine reading. The official text is published at the source URL above. Verify at source before relying on it.
 
-# New CTE Innovative Course Application Instructions (SCDE Office of Career Readiness, New CTE Innovative Course Application Instructions (PDF, created March 2026))
+# New CTE Innovative Course Application Instructions (SCDE Office of Career Readiness, New CTE Innovative Course Application Instructions (PDF, no date printed))
 
 ## At a glance
 
