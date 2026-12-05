@@ -1,9 +1,11 @@
-"""Connecticut: the Perkins V state plan's blocks cut from CSDE's one PDF, and the identity checks and printed
-dates for them. Whole PDFs are the shared reader's (`ingest_common`). Hooks are described in src/states/__init__.py."""
+"""Connecticut: the Perkins V state plan's blocks cut from CSDE's one PDF, the sections of the General Statutes cut from
+the Legislature's chapter pages, and the identity checks and printed dates for them. Whole PDFs are the shared reader's
+(`ingest_common`). Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
 import re
 
+from src import html_reader
 from src.ingest_common import _squash, pdf_to_text
 from src.states import UNHANDLED
 
@@ -41,15 +43,70 @@ def plan_pdf_to_text(raw: bytes, slice_: dict) -> str:
     return "\n".join(lines[first:stop]).strip("\n") + "\n"
 
 
+# ---- the General Statutes: one section cut from the Legislature's chapter page ---------------------------
+
+def statute_page_to_text(raw: bytes, slice_: dict) -> str:
+    """A chapter page of www.cga.ct.gov (`chap_164.htm`) holds every section of the chapter, each a `<p>` that opens with
+    its `Sec. n. Catchline.` heading, then its paragraphs, its session-law source line and its History note. The page
+    prints each heading twice, as a link in its table of contents and as the section; the table of contents lines and
+    the navigation tables between sections are not text of the law and are skipped. The cut is the lines from the one
+    line that begins `section_start` to the line before the first later line that begins `section_end_before`."""
+    tree = html_reader.parse(raw)
+    if html_reader.find(tree, lambda n: "catchln" in n.classes) is None:
+        raise ValueError("no section text (a `catchln` heading) in the page: this is not a General Statutes chapter page, "
+                         "or its layout changed")
+    lines = html_reader.render(tree, skip=lambda n: bool(n.classes & {"nav_tbl", "toc_catchln"}))
+    start, end = slice_["section_start"], slice_["section_end_before"]
+    first = [i for i, l in enumerate(lines) if l.startswith(start)]
+    if len(first) != 1:
+        raise ValueError(f"{start!r} begins {len(first)} lines of the page (expected one): the layout changed or the "
+                         f"slice is wrong")
+    stop = next((i for i in range(first[0] + 1, len(lines)) if lines[i].startswith(end)), None)
+    if stop is None:
+        raise ValueError(f"{end!r} does not begin a line after {start!r}: the cut would be a guess")
+    return "\n".join(lines[first[0]:stop]) + "\n"
+
+
+_SECTION_CITE = re.compile(r"Conn\. Gen\. Stat\. Sec\. (\d+[a-z]*-\d+[a-z]*)")
+
+
+def _check_statute(src, text, what_is):
+    m = _SECTION_CITE.fullmatch(src["citation"])
+    first = text.splitlines()[0] if text else ""
+    if not m or not _squash(first).startswith(_squash(f"Sec. {m.group(1)}.")) or _squash(src["title"]) not in _squash(first):
+        raise ValueError(f"{src['id']}: {what_is} is not the cited instrument: the cut opens {first[:70]!r}, not section "
+                         f"{m.group(1) if m else src['citation']!r} titled {src['title']!r}")
+    return True
+
+
 # ---- hooks (see src/states/__init__.py) ----------------------------------------------------------------
 
 def to_text(raw, fmt, doc_type, slice_, host):
     if fmt == "pdf" and doc_type == "perkins_plan" and slice_:
         return plan_pdf_to_text(raw, slice_)
+    if fmt == "html" and doc_type == "statute" and slice_:
+        return statute_page_to_text(raw, slice_)
+    return None
+
+
+def notes(src, fmt, text):
+    if fmt == "html" and src["doc_type"] == "statute" and src.get("slice"):
+        sl = src["slice"]
+        return (f"Text of {src['citation']} as the Connecticut General Assembly's chapter page on www.cga.ct.gov prints it "
+                f"(the General Statutes of Connecticut, revised to January 1, 2025, which the Legislature's titles page "
+                f"labels as its current edition), read with the shared HTML reader: one line per paragraph, links read as "
+                f"the words they enclose. The chapter page holds many sections; this document is the lines from the one that "
+                f"begins '{sl['section_start']}' to the line before the first later line that begins '{sl['section_end_before']}', "
+                f"so it carries the section's session-law source line and History note. The page's table of contents lines "
+                f"and navigation tables ('Return to Chapter Table of Contents') are not text of the law and are left out. "
+                f"The page's own note says readers should refer to the 2026 Supplement, revised to January 1, 2026, for "
+                f"statutes amended, repealed or added during the 2025 legislative sessions.")
     return None
 
 
 def check_identity(src, text, what_is):
+    if src["doc_type"] == "statute" and src.get("slice"):
+        return _check_statute(src, text, what_is)
     if src["doc_type"] == "perkins_plan" and src.get("slice"):
         # The file's identity was checked when it was cut. The block must print its own title as a line of its own
         # (the cover's table of contents prints every block title, but with a dot leader and a page number).
