@@ -310,3 +310,15 @@ def test_check_cli_runs_offline_and_passes_on_this_repo_whatever_it_holds():
     r = subprocess.run([sys.executable, "-m", "src.ingest", "--check"], cwd=ROOT, capture_output=True, text=True)
     assert r.returncode == 0, r.stdout + r.stderr
     assert re.search(r"ingest current: \d+ documents re-derived", r.stdout), r.stdout
+
+
+def test_a_page_with_a_byte_that_cannot_be_decoded_stops_the_source_by_name_and_offset():
+    """Washington's OSPI page, one byte windows-1252 leaves undefined spliced into its real bytes: derive stops with
+    the source's id and the byte's offset instead of committing a replacement character."""
+    from corpus_toolkit import config as config_mod
+    sources = [s for _, g in config_mod.load_source_manifest_group_files(ing.CONFIG) for s in (g.get("sources") or [])]
+    src = next(s for s in sources if s["id"] == "wa-ospi-cte-approval")
+    raw = (ROOT / "_meta" / "snapshots" / "wa-ospi-cte-approval.html").read_bytes()
+    at = raw.index(b"<body")
+    with pytest.raises(ValueError, match=rf"wa-ospi-cte-approval.*byte 0x81 at offset {at}"):
+        ing.derive(src, raw[:at] + b"\x81" + raw[at:])

@@ -4,6 +4,8 @@ Portal (https://wioaplans.dol.gov/), copied unchanged, so every expected line be
 `_meta/snapshots/mn-perkins-plan-a.txt`."""
 from pathlib import Path
 
+import pytest
+
 from src import html_reader
 
 FIXTURES = Path(__file__).resolve().parent / "fixtures" / "shared"
@@ -225,3 +227,29 @@ def test_text_already_decoded_is_read_as_it_is_and_not_decoded_again():
     """`parse_text` takes a page (or a cut of one) that is already text; a charset it happens to declare is not applied."""
     page = '<html><head><meta charset="iso-8859-1"></head><body><p>café ’</p></body></html>'
     assert html_reader.render(html_reader.parse_text(page)) == ["café ’"]
+
+
+def test_a_byte_the_declared_charset_cannot_decode_is_an_error_naming_the_charset_and_the_offset():
+    """The corpus mirrors verbatim: a replacement character would record that a source character was lost."""
+    raw = b'<html><head><meta charset="utf-8"></head><body><p>caf\xe9</p></body></html>'
+    with pytest.raises(html_reader.UndecodableBytes) as err:
+        html_reader.decode(raw)
+    assert "utf-8" in str(err.value) and f"offset {raw.index(b'caf') + 3}" in str(err.value)
+
+
+def test_a_byte_windows_1252_leaves_undefined_is_an_error_not_a_replacement_character():
+    raw = b"<p>no charset, not utf-8: \x81</p>"
+    with pytest.raises(html_reader.UndecodableBytes) as err:
+        html_reader.decode(raw)
+    assert "windows-1252" in str(err.value) and "offset 26" in str(err.value)
+
+
+def test_a_byte_order_mark_page_with_a_bad_byte_is_an_error_at_the_offset_in_the_whole_file():
+    raw = b"\xef\xbb\xbf<p>caf\xe9</p>"
+    with pytest.raises(html_reader.UndecodableBytes) as err:
+        html_reader.decode(raw)
+    assert "offset 9" in str(err.value)
+
+
+def test_windows_1252_text_with_no_declaration_still_decodes():
+    assert html_reader.decode(b"<p>caf\xe9 \x92</p>") == "<p>café ’</p>"

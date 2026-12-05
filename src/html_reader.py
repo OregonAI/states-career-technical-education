@@ -8,6 +8,7 @@ list item's marker, for a page whose stylesheet prints it differently), `link` (
 markup, whose number labels and headnotes are glued to the paragraph that follows)."""
 from __future__ import annotations
 
+import codecs
 import re
 from dataclasses import dataclass
 from html.parser import HTMLParser
@@ -94,24 +95,41 @@ _BROWSER_LABELS = {"iso-8859-1": "cp1252", "iso8859-1": "cp1252", "latin1": "cp1
                    "us-ascii": "cp1252", "ascii": "cp1252"}   # the WHATWG Encoding Standard reads these as windows-1252
 
 
+class UndecodableBytes(ValueError):
+    """A byte the page's charset cannot decode. The corpus mirrors a page verbatim, so the bytes are not guessed at and
+    not replaced (a replacement character would record that a source character was lost): the reader stops."""
+
+
+def _strict(raw: bytes, start: int, charset: str) -> str:
+    try:
+        return raw[start:].decode(charset)
+    except UnicodeDecodeError as e:
+        raise UndecodableBytes(f"byte 0x{raw[start + e.start]:02x} at offset {start + e.start} cannot be decoded as "
+                               f"{'windows-1252' if charset == 'cp1252' else charset}") from None
+
+
 def decode(raw: bytes) -> str:
     """The page's text: UTF-8 when the bytes start with its byte order mark (the mark is dropped and wins over any
     declaration); else in the charset the page declares in its first 4096 bytes, where iso-8859-1, latin1 and us-ascii
     are read as windows-1252, as browsers read them; else UTF-8; else (bytes that are not UTF-8 and a page that says
-    nothing, as browsers read it) Windows-1252."""
+    nothing, as browsers read it) Windows-1252. A byte the charset cannot decode raises `UndecodableBytes`, naming the
+    byte and its offset: it is never replaced."""
     if raw.startswith(b"\xef\xbb\xbf"):
-        return raw[3:].decode("utf-8", errors="replace")
+        return _strict(raw, 3, "utf-8")
     m = re.search(rb"charset=[\"']?([\w-]+)", raw[:4096])
     if m:
         label = m.group(1).decode().lower()
+        charset = _BROWSER_LABELS.get(label, label)
         try:
-            return raw.decode(_BROWSER_LABELS.get(label, label), errors="replace")
+            codecs.lookup(charset)
         except LookupError:                            # a name Python does not know
             pass
+        else:
+            return _strict(raw, 0, charset)
     try:
         return raw.decode("utf-8")
     except UnicodeDecodeError:
-        return raw.decode("cp1252", errors="replace")
+        return _strict(raw, 0, "cp1252")
 
 
 def parse_text(page: str) -> Node:
