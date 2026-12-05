@@ -10,3 +10,13 @@ State-specific fixtures go in `tests/fixtures/<state>/`.
 
 `dol-portal-mn-a.html` is the committed snapshot of Minnesota's Perkins plan block a on the DOL WIOA State Plan Portal
 (`_meta/snapshots/mn-perkins-plan-a.html`, fetched 2026-11-19), copied unchanged, for `tests/test_html_reader.py`.
+
+Fixtures for `tests/test_html_reader.py` cut unchanged (byte for byte) from committed snapshots or from a state's fixture
+that is itself a snapshot copy (#97):
+
+- `ma-603-cmr-4-letters.html`, `ma-603-cmr-4-lists.html`: lists from 603 CMR 4.00 (`tests/fixtures/massachusetts/603cmr4-all.html`, identical to the withdrawn `ma-603-cmr-4.html` snapshot), `<ol type="a">` and `<ol type="i">`.
+- `wa-sbctc-policy-4-20-10-list.html`: the first `<ol style="list-style-type: upper-alpha;">` of `_meta/snapshots/wa-sbctc-policy-4-20-10.html`.
+- `mn-procedure-3-36-1-nested-none.html`: the nested lists under "Subpart C" of `_meta/snapshots/mn-procedure-3-36-1.html` (`<li style="list-style-type: none;">` wrappers).
+- `mi-eo-2007-04-layout.html`: Michigan EO 2007-4 (`tests/fixtures/michigan/eo-2007-04.html`), a layout table that holds the whole order.
+- `mi-eo-2000-07-no-charset.html`: `_meta/snapshots/mi-eo-2000-07.html`, no charset declared, Windows-1252 bytes.
+- `sd-perkins-plan-b-image.html`: two paragraphs and the alt-less image between them from `_meta/snapshots/sd-perkins-plan-b.html`.

@@ -126,5 +126,51 @@ def test_a_table_the_page_marks_as_presentation_is_layout_whatever_its_border():
 
 
 def test_a_table_nested_in_a_layout_table_cell_is_read_once():
-    raw = b'<table border="0"><tbody><tr><td><p>before</p><table border="1"><tr><th>H</th></tr><tr><td>v</td></tr></table></td></tr></tbody></table>'
-    assert html_reader.render(html_reader.parse(raw)) == ["before", "H", "v"]
+    raw = b'<table border="0"><tbody><tr><td colspan="2"><p>before</p><p>and</p><p>after</p><table border="1"><tr><th>H</th></tr><tr><td>v</td></tr></table></td></tr></tbody></table>'
+    assert html_reader.render(html_reader.parse(raw)) == ["before", "and", "after", "H", "v"]
+
+
+# ---- images ---------------------------------------------------------------------------------------------------------
+
+def test_an_image_with_no_alt_attribute_is_disclosed_where_it_sits_in_the_text():
+    """South Dakota's block b holds its CTE Vision Framework as a picture with no alt attribute."""
+    lines = render_fixture("sd-perkins-plan-b-image.html")
+    assert lines[0] == "The state’s vision for CTE is"
+    assert lines[1] == "[Image]"
+    assert lines[2].startswith("Through this vision and goals")
+
+
+def test_an_image_the_page_marks_decorative_with_an_empty_alt_is_not_text():
+    assert html_reader.render(html_reader.parse(b'<p>a</p><img src="x.png" alt=""><p>b</p>')) == ["a", "b"]
+    assert html_reader.render(html_reader.parse(b'<p>a</p><img src="x.png" alt="A chart"><p>b</p>')) == ["a", "[Image: A chart]", "b"]
+
+
+def test_a_borderless_table_whose_cells_hold_only_text_is_data():
+    """Arkansas's licence table (ar-car-6-pt-300) has `border=0` and no header cell, and is a table of rows."""
+    raw = b'<table border="0"><tr><td>Program Area</td><td>Type</td></tr><tr><td>STEM</td><td>Permit</td></tr></table>'
+    assert html_reader.render(html_reader.parse(raw)) == ["Program Area | Type", "STEM | Permit"]
+
+
+def test_a_borderless_data_table_with_four_paragraphs_in_one_narrow_cell_is_still_data():
+    """ar-car-6-pt-300: the STEM row's licence cell is four `<p>`s."""
+    raw = (b'<table border="0"><tr><td><p>STEM</p></td><td><p>575 Drafting</p><p>606 Pre-Engineering</p><p>624 Biomedical</p>'
+           b'<p>627 Aviation</p></td></tr></table>')
+    assert html_reader.render(html_reader.parse(raw)) == ["STEM | 575 Drafting 606 Pre-Engineering 624 Biomedical 627 Aviation"]
+
+
+# ---- character sets -------------------------------------------------------------------------------------------------
+
+def test_a_page_that_declares_no_charset_and_is_not_utf8_is_read_as_windows_1252():
+    """Michigan's EO 2000-7 page declares no charset and holds Windows-1252 bytes (curly quotes)."""
+    raw = (FIXTURES / "mi-eo-2000-07-no-charset.html").read_bytes()
+    assert b"charset" not in raw[:4096].lower()
+    text = " ".join(html_reader.render(html_reader.parse(raw)))
+    assert "�" not in text
+
+
+def test_a_page_that_declares_windows_1252_is_read_as_windows_1252():
+    assert html_reader.render(html_reader.parse(b'<meta charset="windows-1252"><p>it\x92s</p>')) == ["it’s"]
+
+
+def test_a_utf8_page_with_no_declaration_is_read_as_utf8():
+    assert html_reader.render(html_reader.parse("<p>it’s</p>".encode("utf-8"))) == ["it’s"]

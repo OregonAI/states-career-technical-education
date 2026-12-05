@@ -89,10 +89,24 @@ class TreeBuilder(HTMLParser):
         self.stack[-1].children.append(data)
 
 
-def parse(raw: bytes) -> Node:
+def decode(raw: bytes) -> str:
+    """The page's text: in the charset it declares in its first 4096 bytes, else UTF-8, else (bytes that are not
+    UTF-8 and a page that says nothing, as browsers read it) Windows-1252."""
     m = re.search(rb"charset=[\"']?([\w-]+)", raw[:4096])
+    if m:
+        try:
+            return raw.decode(m.group(1).decode(), errors="replace")
+        except LookupError:                            # a name Python does not know
+            pass
+    try:
+        return raw.decode("utf-8")
+    except UnicodeDecodeError:
+        return raw.decode("cp1252", errors="replace")
+
+
+def parse(raw: bytes) -> Node:
     tb = TreeBuilder()
-    tb.feed(raw.decode(m.group(1).decode() if m else "utf-8", errors="replace"))
+    tb.feed(decode(raw))
     tb.close()
     return tb.root
 
@@ -160,15 +174,27 @@ def ordinal(number: int, style: str) -> str:
     return out.upper() if style.startswith("upper") else out
 
 
+_MIN_LAYOUT_PARAGRAPHS = 3
+
+
 def is_layout_table(t) -> bool:
     """True for a table that lays out the page rather than holding data: one the page marks `role="presentation"` or
-    `role="none"`, or a `border="0"` table with no header cell (`th`) of its own (one in a table nested in it is that table's). (Michigan's executive-order pages
-    set the whole order in the cell of such a table.) A table with a header cell, or with a border, is data."""
+    `role="none"`, or a `border="0"` table with no header cell (`th`) of its own in which a cell that spans
+    columns (`colspan` 2 or more) holds `_MIN_LAYOUT_PARAGRAPHS` paragraphs or more of its own (Michigan's
+    executive-order pages set the whole order in such a cell). A data table's cells hold a line or a few, whatever
+    their width (Arkansas's licence tables, exported from Word, are borderless and set each cell's text in `<p>`s, up
+    to four in a cell), so those stay rows. What is in a table nested in this one
+    is that table's."""
     if (t.attrs.get("role") or "").strip().lower() in ("presentation", "none"):
         return True
-    def has_header(n):
-        return any(isinstance(c, Node) and (c.tag == "th" or (c.tag != "table" and has_header(c))) for c in n.children)
-    return (t.attrs.get("border") or "").strip() == "0" and not has_header(t)
+    if (t.attrs.get("border") or "").strip() != "0":
+        return False
+
+    def own(n, tag):                                   # elements of `tag` in `n`, not counting nested tables
+        return [x for c in n.children if isinstance(c, Node) and c.tag != "table"
+                for x in ([c] if c.tag == tag else []) + own(c, tag)]
+    spanning = [c for c in own(t, "td") if list_start(c.attrs.get("colspan")) >= 2]
+    return not own(t, "th") and any(len(own(c, "p")) >= _MIN_LAYOUT_PARAGRAPHS for c in spanning)
 
 
 @dataclass(frozen=True)
@@ -226,9 +252,10 @@ class Writer:
         if tag == "br":
             self.flush()
         elif tag == "img":
-            if (n.attrs.get("alt") or "").strip():
+            alt = n.attrs.get("alt")
+            if alt is None or alt.strip():           # no alt attribute at all: disclose the picture; `alt=""` is decorative
                 self.flush()
-                self.cur.append("[Image: " + n.attrs["alt"].strip() + "]")
+                self.cur.append("[Image: " + alt.strip() + "]" if alt is not None else "[Image]")
                 self.flush()
         elif tag == "table":
             self.flush()
