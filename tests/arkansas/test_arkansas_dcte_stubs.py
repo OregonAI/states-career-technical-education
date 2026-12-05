@@ -39,3 +39,16 @@ def test_the_off_host_documents_the_dcte_pages_link_are_named_in_left_out_with_t
 def test_the_ade_home_page_is_recorded_as_read_and_holding_no_cte_instrument():
     assert "https://ade.arkansas.gov/" in TEXT and "dese.ade.arkansas.gov" in TEXT
     assert "refuses the hosts' TLS chain" not in TEXT
+
+
+def test_left_out_records_the_printed_addresses_of_the_off_host_files_the_owner_would_approve():
+    """Copied from the hrefs the DCTE pages printed on 2026-12-04, so the owner can approve an address."""
+    for address in ("https://drive.google.com/file/d/1-_UwLfVCFDJV5tYL_Y0JLcoZlEUvOSZ5/view?usp=sharing",
+                    "https://drive.google.com/file/d/1unwyjLMWHh_T70Pwx0hpH3VCtZSM6GUg/view?usp=drive_link",
+                    "https://drive.google.com/file/d/1od3ma5Q9yP6hb7A7I2OaPv1We_dmThOb/view",
+                    "https://drive.google.com/file/d/1FvQR41hWjxikYMiVUe659ec6epjjMvzh/view?usp=sharing",
+                    "https://drive.google.com/file/d/1aLstBWYggCE3eJ1SonEfb11flziEi7Wx/view?usp=sharing",
+                    "https://issuu.com/ardcte/docs/24-25_dcte_operational_guide",
+                    "https://issuu.com/ardcte/docs/v11-10.11.23_dcte_operational_guide_2023-2024?fr=xKAE9_zU1NQ",
+                    "https://dcte-admin.ade.arkansas.gov/docs/Resources/Arkansas%20CTE%20NonTrad%20Programs%202023[32].pdf"):
+        assert address in TEXT, address
