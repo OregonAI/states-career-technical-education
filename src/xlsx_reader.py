@@ -10,6 +10,10 @@ from decimal import ROUND_HALF_UP, Decimal
 import openpyxl
 
 
+HIDDEN_SHEET_PREFIX = "Sheet (hidden in the workbook): "
+HIDDEN_SKIPPED_PREFIX = "Hidden rows and columns with text, not mirrored: "
+
+
 def _covered(ws) -> set[tuple[int, int]]:
     """(row, column) of every merged cell except the one the merge starts at: a merged cell is written once."""
     covered = set()
@@ -35,23 +39,40 @@ def _hidden_columns(ws) -> set[int]:
 # section, a unit suffix) is not guessed at: the stored number is written as General would show it.
 _SIMPLE_FORMAT = re.compile(r'^(?P<cur>"?\$"?)?(?P<sep>#,##)?(?P<int>0+)(?:\.(?P<dec>0+))?(?P<pct>%)?$')
 
-# A date format that is only year, month and day tokens with separators: written as the cell shows it. A format with
-# a time, a weekday, a locale prefix, a quoted literal or an era is not guessed at: the date is written in ISO form.
-_DATE_TOKENS = re.compile(r"yyyy|yy|mmmm|mmm|mm|m|dd|d")
-_DATE_FORMAT = re.compile(r"^(?:yyyy|yy|mmmm|mmm|mm|m|dd|d|[-/. ,])+$")
+# A date format that is only year, month and day tokens with separators: written as the cell shows it. Only the
+# token runs below are rendered (yy, yyyy; m to mmmm; d, dd): a longer run (`dddd` is a weekday name, `mmmmm` a
+# one-letter month), a locale prefix, a quoted literal, a time or an era is not guessed at: the date is written in ISO.
+_RUNS = re.compile(r"y+|m+|d+|.")
+_ALLOWED = {"y": (2, 4), "m": (1, 2, 3, 4), "d": (1, 2)}
 _MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
            "November", "December"]
+# Built-in number formats Excel draws by locale; these workbooks were made in en-US, where 14 shows as m/d/yyyy and
+# 22 as m/d/yyyy h:mm (openpyxl names them mm-dd-yy and m/d/yy h:mm, which Excel does not show).
+_BUILTIN_EN_US = {14: "m/d/yyyy", 22: "m/d/yyyy h:mm"}
 
 
 def _date(v: datetime.datetime, fmt: str) -> str | None:
-    """The date as `fmt` shows it, or None when the format is not a plain date format."""
-    plain = fmt.split(";")[0].replace("\\", "")
-    if not _DATE_FORMAT.match(plain.lower()):
+    """The date as `fmt` shows it, or None when the format is not one this reader renders exactly."""
+    plain = fmt.split(";")[0].replace("\\", "").lower()
+    if plain == "m/d/yyyy h:mm":
+        return f"{v.month}/{v.day}/{v.year:04d} {v.hour}:{v.minute:02d}"
+    runs = _RUNS.findall(plain)
+    if not runs:
         return None
     parts = {"yyyy": f"{v.year:04d}", "yy": f"{v.year % 100:02d}", "mmmm": _MONTHS[v.month - 1],
              "mmm": _MONTHS[v.month - 1][:3], "mm": f"{v.month:02d}", "m": str(v.month),
              "dd": f"{v.day:02d}", "d": str(v.day)}
-    return _DATE_TOKENS.sub(lambda m: parts[m.group()], plain.lower())
+    out = []
+    for run in runs:
+        if run[0] in _ALLOWED:
+            if len(run) not in _ALLOWED[run[0]]:
+                return None
+            out.append(parts[run])
+        elif run in "-/. ,":
+            out.append(run)
+        else:
+            return None
+    return "".join(out)
 
 
 def _general(v: float | int) -> str:
@@ -84,7 +105,8 @@ def _cell_text(cell) -> str:
         return ""
     if isinstance(v, bool):
         shown = "TRUE" if v else "FALSE"
-    elif isinstance(v, datetime.datetime) and (plain := _date(v, cell.number_format)) is not None:
+    elif isinstance(v, datetime.datetime) and (
+            plain := _date(v, _BUILTIN_EN_US.get(cell._style.numFmtId, cell.number_format))) is not None:
         shown = plain
     elif isinstance(v, datetime.datetime):
         shown = v.date().isoformat() if v.time() == datetime.time(0) else v.isoformat(sep=" ")
@@ -97,26 +119,28 @@ def _cell_text(cell) -> str:
     return " ".join(shown.split())
 
 
-def _rows(ws) -> list[str]:
+def _rows(ws) -> tuple[list[str], int, int]:
+    """The sheet's lines, and how many hidden rows and hidden columns held text and were left out."""
     covered, hidden = _covered(ws), _hidden_columns(ws)
-    lines = []
+    lines, hidden_rows, hidden_cols = [], 0, set()
     for r, row in enumerate(ws.iter_rows(), 1):
+        texts = {c.column: _cell_text(c) for c in row if (r, c.column) not in covered}
         if ws.row_dimensions[r].hidden:
+            hidden_rows += any(texts.values())
             continue
-        cells = [_cell_text(c) for c in row if (r, c.column) not in covered and c.column not in hidden]
+        hidden_cols.update(col for col in hidden if texts.get(col))
+        cells = [t for col, t in texts.items() if col not in hidden]
         while cells and not cells[-1]:
             cells.pop()
         if cells:
             lines.append(" | ".join(cells))
-    return lines
+    return lines, hidden_rows, len(hidden_cols)
 
 
 def _check_cached(raw: bytes, wb) -> None:
     """A formula whose result the workbook did not save would be read as an empty cell: refuse the workbook."""
     formulas = openpyxl.load_workbook(io.BytesIO(raw))
     for ws in formulas.worksheets:
-        if ws.sheet_state != "visible":
-            continue
         for row in ws.iter_rows():
             for c in row:
                 if c.data_type == "f" and wb[ws.title][c.coordinate].value is None:
@@ -139,19 +163,28 @@ def _open(raw: bytes) -> None:
         raise ValueError("a macro-enabled workbook (.xlsm) is not read")
 
 
+def _plural(n: int, word: str) -> str:
+    return f"{n} {word}" + ("" if n == 1 else "s")
+
+
 def xlsx_to_text(raw: bytes) -> str:
-    """The text of every visible sheet in workbook order: a line
-    with the sheet's name, then each row that has text with its cells joined by ' | '."""
+    """The text of every visible sheet in workbook order, then every hidden sheet that has text under a line that
+    marks it hidden: a line with the sheet's name, then each row that has text with its cells joined by ' | '.
+    Hidden rows and columns are left out; a closing line counts those that held text."""
     _open(raw)
     wb = openpyxl.load_workbook(io.BytesIO(raw), data_only=True)
     _check_cached(raw, wb)
-    blocks, rows = [], 0
-    for ws in wb.worksheets:
-        if ws.sheet_state != "visible":
-            continue
-        lines = _rows(ws)
-        rows += len(lines)
-        blocks.append("\n".join([ws.title.strip(), *lines]))
-    if not rows:
+    blocks, shown_rows, skipped_rows, skipped_cols = [], 0, 0, 0
+    for ws in sorted(wb.worksheets, key=lambda w: w.sheet_state != "visible"):    # stable: workbook order within each
+        lines, hr, hc = _rows(ws)
+        skipped_rows, skipped_cols = skipped_rows + hr, skipped_cols + hc
+        if ws.sheet_state == "visible":
+            shown_rows += len(lines)
+            blocks.append("\n".join([ws.title.strip(), *lines]))
+        elif lines:
+            blocks.append("\n".join([f"{HIDDEN_SHEET_PREFIX}{ws.title.strip()}", *lines]))
+    if not shown_rows:
         raise ValueError("the workbook has no text in any visible sheet")
+    if skipped_rows or skipped_cols:
+        blocks.append(f"{HIDDEN_SKIPPED_PREFIX}{_plural(skipped_rows, 'row')}, {_plural(skipped_cols, 'column')}")
     return "\n\n".join(blocks) + "\n"

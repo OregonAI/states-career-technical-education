@@ -62,6 +62,17 @@ def conversion_notes(src: dict, fmt: str, text: str) -> str:
     return notes
 
 
+def _hidden_skipped(text: str) -> str:
+    """The notes sentence on hidden rows and columns, with the count the reader wrote at the end of the text."""
+    from src.xlsx_reader import HIDDEN_SKIPPED_PREFIX
+    for line in reversed(text.splitlines()):
+        if line.startswith(HIDDEN_SKIPPED_PREFIX):
+            rows, cols = (int(x.split()[0]) for x in line[len(HIDDEN_SKIPPED_PREFIX):].split(", "))
+            return (f"{rows} hidden row{'' if rows == 1 else 's'} and {cols} hidden column{'' if cols == 1 else 's'} "
+                    f"held text and were not mirrored (the last line of the text counts them).")
+    return "No hidden row or column held text."
+
+
 def _conversion_notes(src: dict, fmt: str, text: str) -> str:
     if fmt == "docx":
         return ("Text extracted from the Word file (.docx) with pandoc's docx reader, tracked changes accepted "
@@ -81,9 +92,11 @@ def _conversion_notes(src: dict, fmt: str, text: str) -> str:
                   "numbers follow their cell's format where it is a plain decimal, zero-padded, thousands-separated, dollar or "
                   "percent format (any other number format shows the stored number); a date is written as its cell's "
                   "format shows it where that format is only year, month and day (such as m/d/yyyy or mm-dd-yy), "
-                  "otherwise in ISO form (YYYY-MM-DD, with the time of day only when the cell has one). Hidden "
-                  "sheets, hidden rows and hidden columns are not read, because the published "
-                  "file does not show them. Comments, pictures, charts, headers and footers are not read.")
+                  "otherwise in ISO form (YYYY-MM-DD, with the time of day only when the cell has one). A hidden "
+                  "sheet that holds text is mirrored after the visible sheets, under a line "
+                  "'Sheet (hidden in the workbook): <name>'. Hidden rows and hidden columns are not read. "
+                  + _hidden_skipped(text) +
+                  " Comments, pictures, charts, headers and footers are not read.")
     if fmt == "pdf":
         pages = sorted(set(src.get("no_text_pages") or ()))
         return ("Text extracted with pdftotext -layout (page headers, footers and column layout "
