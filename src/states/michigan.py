@@ -41,15 +41,9 @@ _ORDER_FURNITURE = re.compile(r"(?:Release Date:|Last Update:|Copyright\s)")
 
 def order_html_to_text(raw: bytes) -> str:
     """The order as the archive's page prints it, one line per paragraph. The files are Windows-1252, some with no
-    charset declared, so they are decoded here (UTF-8 first, then Windows-1252) and handed to the shared reader as
-    UTF-8. Layout tables are read as blocks, not as one row; the page's release-date rows and copyright line are
+    charset declared; the shared reader decodes them (`html_reader.decode`). Layout tables are read as blocks, not as one row; the page's release-date rows and copyright line are
     dropped."""
-    try:
-        page = raw.decode("utf-8")
-    except UnicodeDecodeError:
-        page = raw.decode("cp1252", errors="replace")
-    page = re.sub(r"charset=[\w-]+", "charset=utf-8", page, count=1, flags=re.I)
-    lines = [ln for ln in html_reader.render(html_reader.parse(page.encode("utf-8")))
+    lines = [ln for ln in html_reader.render(html_reader.parse(raw))
              if not _ORDER_FURNITURE.match(ln.strip())]
     if not lines:
         raise ValueError("Michigan executive order page has no text")

@@ -4,6 +4,8 @@ Portal (https://wioaplans.dol.gov/), copied unchanged, so every expected line be
 `_meta/snapshots/mn-perkins-plan-a.txt`."""
 from pathlib import Path
 
+import pytest
+
 from src import html_reader
 
 FIXTURES = Path(__file__).resolve().parent / "fixtures" / "shared"
@@ -194,3 +196,66 @@ def test_a_page_that_declares_iso_8859_1_is_read_as_windows_1252_as_browsers_do(
 def test_a_utf8_byte_order_mark_wins_over_a_declared_iso_8859_1():
     raw = b'\xef\xbb\xbf<meta charset="iso-8859-1"><p>it\xe2\x80\x99s</p>'
     assert html_reader.render(html_reader.parse(raw)) == ["it’s"]
+
+
+def test_a_state_may_rewrite_the_marker_of_a_list_item_it_knows_the_page_prints_differently():
+    """`marker(list_node, text)` gets the marker the reader would write (`a. `, `1. `, `- `) and the list it belongs to, and
+    returns the one to write: Hawaii's UHCC pages print a list of class `paren-lower-alpha` as (a), (b)."""
+    raw = b'<ol class="paren-lower-alpha" type="a"><li>one</li><li>two</li></ol><ol><li>three</li></ol><ul><li>four</li></ul>'
+
+    def parenthesised(lst, text):
+        return f"({text[:-2]}) " if "paren-lower-alpha" in lst.classes else text
+    assert html_reader.render(html_reader.parse(raw), marker=parenthesised) == ["(a) one", "(b) two", "1. three", "- four"]
+    assert html_reader.render(html_reader.parse(raw)) == ["a. one", "b. two", "1. three", "- four"]
+
+
+def test_a_state_may_have_each_links_target_written_after_its_text():
+    """`link(a)` returns the text to write after a link's own text (or None for none): Kansas's Board of Regents pages
+    keep each link's address, in brackets, where the page prints the link."""
+    raw = (b'<p>See <a href="/rules/88-29a-1">the rule</a> and <a href="#top">the top</a>.</p>'
+           b'<table><tr><td><a href="https://example.test/x">form</a></td><td>plain</td></tr></table>')
+
+    def target(a):
+        href = a.attrs.get("href") or ""
+        return f" [{href}]" if href and not href.startswith("#") else None
+    assert html_reader.render(html_reader.parse(raw), link=target) == [
+        "See the rule [/rules/88-29a-1] and the top.", "form [https://example.test/x] | plain"]
+    assert html_reader.render(html_reader.parse(raw)) == ["See the rule and the top.", "form | plain"]
+
+
+def test_text_already_decoded_is_read_as_it_is_and_not_decoded_again():
+    """`parse_text` takes a page (or a cut of one) that is already text; a charset it happens to declare is not applied."""
+    page = '<html><head><meta charset="iso-8859-1"></head><body><p>café ’</p></body></html>'
+    assert html_reader.render(html_reader.parse_text(page)) == ["café ’"]
+
+
+def test_a_byte_the_declared_charset_cannot_decode_is_an_error_naming_the_charset_and_the_offset():
+    """The corpus mirrors verbatim: a replacement character would record that a source character was lost."""
+    raw = b'<html><head><meta charset="utf-8"></head><body><p>caf\xe9</p></body></html>'
+    with pytest.raises(html_reader.UndecodableBytes) as err:
+        html_reader.decode(raw)
+    assert "utf-8" in str(err.value) and f"offset {raw.index(b'caf') + 3}" in str(err.value)
+
+
+def test_a_byte_windows_1252_leaves_undefined_is_an_error_not_a_replacement_character():
+    raw = b"<p>no charset, not utf-8: \x81</p>"
+    with pytest.raises(html_reader.UndecodableBytes) as err:
+        html_reader.decode(raw)
+    assert "windows-1252" in str(err.value) and "offset 26" in str(err.value)
+
+
+def test_a_byte_order_mark_page_with_a_bad_byte_is_an_error_at_the_offset_in_the_whole_file():
+    raw = b"\xef\xbb\xbf<p>caf\xe9</p>"
+    with pytest.raises(html_reader.UndecodableBytes) as err:
+        html_reader.decode(raw)
+    assert "offset 9" in str(err.value)
+
+
+def test_windows_1252_text_with_no_declaration_still_decodes():
+    assert html_reader.decode(b"<p>caf\xe9 \x92</p>") == "<p>café ’</p>"
+
+
+def test_a_marker_rewrite_that_returns_an_empty_string_writes_no_marker():
+    """The `marker` contract: return the text to write, or "" to write none (the item is its text alone)."""
+    page = "<ol><li>one</li><li>two</li></ol><ul><li>three</li></ul>"
+    assert html_reader.render(html_reader.parse_text(page), marker=lambda lst, text: "") == ["one", "two", "three"]

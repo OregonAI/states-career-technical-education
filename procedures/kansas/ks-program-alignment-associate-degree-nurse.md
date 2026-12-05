@@ -11,7 +11,7 @@ issuing_body: Kansas Board of Regents, Postsecondary Technical Education Authori
 source_url: https://kansasregents.gov/workforce_development/program-alignment/associate_degree_nurse
 source_format: html
 retrieved: '2026-12-04'
-source_sha256: d9ad3fb083f6088ee94b4692c52a721b938596cb69010bc8164bfc0a27a98666
+source_sha256: 6628c44e74732ed96e717281ef9dced2348189218f39b29025bdb34c8db52ffd
 effective_date: null
 source_version: ''
 status: current
@@ -66,7 +66,7 @@ Courses | Credit Hours
 Anatomy & Physiology (KRSN BIO2020 or BIO2030) | 5-8 credit hours [https://kansasregents.org/academic_affairs/transfer-articulation]
 English Composition I (KRSN ENG1010) | 3 credit hours [https://kansasregents.org/academic_affairs/transfer-articulation]
 General Psychology (KRSN PSY1010) | 3 credit hours [https://kansasregents.org/academic_affairs/transfer-articulation]
-Microbiology (KRSN BIO2040)OrPathophysiology | 4-5 credit hours [https://kansasregents.org/academic_affairs/transfer-articulation]Or3-4 credit hours
+Microbiology (KRSN BIO2040) Or Pathophysiology | 4-5 credit hours [https://kansasregents.org/academic_affairs/transfer-articulation] Or 3-4 credit hours
 Program Electives | Up to 10 credit hours
 ADN Alignment Program Outcomes
 1. Integrate caring behaviors in practicing the art and science of nursing within a diverse population.

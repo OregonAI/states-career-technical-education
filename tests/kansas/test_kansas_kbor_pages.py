@@ -124,3 +124,27 @@ def test_an_ordered_list_that_starts_at_another_number_counts_from_it_and_a_bull
     raw = (b'<title>T</title><main><h1>Heading</h1><div class="com-content-article__body">'
            b'<ol start="3"><li>three</li><li>four</li></ol><ul><li>dot</li></ul></div></main>')
     assert page(raw, "procedure").splitlines() == ["Heading", "3. three", "4. four", "- dot"]
+
+
+# Three pages cut from the committed snapshots in the way the others are (the `<title>` and `<main>`, unchanged bytes).
+POLICE = (FIX / "alignment-police-science.html").read_bytes()
+NURSE = (FIX / "alignment-associate-degree-nurse.html").read_bytes()
+MLT = (FIX / "alignment-medical-laboratory-technology.html").read_bytes()
+
+
+def test_words_the_page_breaks_with_a_br_in_a_table_cell_are_not_run_together():
+    # The cell prints `Psychology<br /><strong><em>OR</em></strong> Mental Health`: three words, not `PsychologyOR`.
+    assert ("General Psychology/Abnormal Psychology OR Mental Health Crisis Response/Intervention | 3 credit hours"
+            in page(POLICE, "procedure").splitlines())
+
+
+def test_a_cell_with_br_breaks_and_a_link_keeps_its_words_apart_and_the_links_target_after_its_text():
+    assert ("Microbiology (KRSN BIO2040) Or Pathophysiology | 4-5 credit hours "
+            "[https://kansasregents.org/academic_affairs/transfer-articulation] Or 3-4 credit hours"
+            in page(NURSE, "procedure").splitlines())
+
+
+def test_a_row_whose_last_cell_is_empty_ends_in_its_bar_with_no_trailing_space():
+    lines = page(MLT, "procedure").splitlines()
+    assert "MLT Clinical Practicum |" in lines and "Or Clinical Internship I and II |" in lines
+    assert not any(l != l.rstrip() for l in lines)

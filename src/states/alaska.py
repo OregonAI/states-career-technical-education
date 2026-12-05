@@ -1,25 +1,17 @@
 """Alaska: the Legislature's print pages of the Alaska Statutes and the Administrative Code, the Governor's
 administrative order page, DEED's TSA list table, the Perkins V plan's blocks cut from DEED's one PDF, and the
 identity checks and printed dates for them. PDFs (whole) are the shared reader's (`ingest_common`), Word files the
-toolkit's (`corpus_toolkit.docx_to_text`). Hooks are described in src/states/__init__.py."""
+toolkit's (`corpus_toolkit.docx_to_text`). Page bytes are decoded by the shared reader (`html_reader.decode`: the print pages
+declare no charset, the statute pages are Windows-1252 and the Administrative Code pages UTF-8). Hooks are described in
+src/states/__init__.py."""
 from __future__ import annotations
 
 import html as html_mod
 import re
 
-from src import perkins_pdf
+from src import html_reader, perkins_pdf
 from src.ingest_common import _MONTHS as _MONTH_NAMES, MIN_PDF_WORDS, _squash
 from src.states import UNHANDLED
-
-
-def _decode(raw: bytes) -> str:
-    """The Legislature's print pages declare no charset. The statute pages are Windows-1252 (curly quotes are
-    0x93 and 0x94, the section sign 0xa7), the Administrative Code pages are UTF-8: UTF-8 first, and a byte
-    that is neither is an error, not a replacement character."""
-    try:
-        return raw.decode("utf-8")
-    except UnicodeDecodeError:
-        return raw.decode("cp1252")
 
 
 def _squash_line(s: str) -> str:
@@ -39,7 +31,7 @@ def akleg_html_to_text(raw: bytes) -> str:
     newlines inside <p>; markup, spacing and non-breaking spaces are removed and runs of white space (the
     indentation of a subparagraph) collapse to one space. The print page of a statute ends with the heading of
     the next article (`<h7>`); that heading is not part of the section and is dropped, one inside a range is kept."""
-    page = _decode(raw)
+    page = html_reader.decode(raw)
     page = re.sub(r"<h7[^>]*>(.*?)</h7>", lambda m: "\n" + _ARTICLE + m.group(1) + "\n", page, flags=re.S | re.I)
     page = re.sub(r"<br\s*/?>|</?(?:p|div|h[1-6])\b[^>]*>", "\n", page, flags=re.I)
     page = re.sub(r"<[^>]+>", "", page)
@@ -115,7 +107,7 @@ def order_html_to_text(raw: bytes) -> str:
     """The page's title (`<h1 class="entry-title">`) and its content block (`et_pb_post_content`, up to the sidebar
     column): one line per paragraph or <br>. The menus, the footer, scripts and the sidebar list of governors
     around them are not the order."""
-    page = _decode(raw)
+    page = html_reader.decode(raw)
     title = re.search(r'<h1 class="entry-title">(.*?)</h1>', page, flags=re.S)
     body = re.search(r'class="[^"]*\bet_pb_post_content\b[^"]*"[^>]*>', page)
     if not title or not body:
@@ -145,7 +137,7 @@ def tsa_html_to_text(raw: bytes) -> str:
     """The list's legend, then its table, one line per row with the cells joined by ' | '. The last column's link
     text is a placeholder (the header says the full url is in the downloadable file), so the link's target follows
     it in brackets. The portal's menus, buttons and footer around the form are not the list."""
-    page = _decode(raw)
+    page = html_reader.decode(raw)
     legend = re.search(r"<legend>(.*?)</legend>", page, flags=re.S)
     table = re.search(r"<table\b[^>]*>(.*?)</table>", page, flags=re.S)
     if not legend or not table:

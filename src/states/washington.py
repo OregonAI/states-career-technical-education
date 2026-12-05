@@ -1,113 +1,37 @@
 """Washington: the Legislature's RCW and WAC chapter pages (`full=true`), the SBCTC Policy Manual chapter pages,
 the DOL WIOA State Plan Portal's Perkins blocks and OSPI's web pages, with the identity checks and printed dates
 for each. PDFs are the shared reader's (`ingest_common`), Word files the toolkit's (`corpus_toolkit.docx_to_text`).
-Hooks are described in src/states/__init__.py. Page readers here are Washington's own: the pages are read once
-into lines by `_Lines`, a small block-level flattener, and each source then picks its region of the page."""
+Hooks are described in src/states/__init__.py. The pages are read once into lines by the shared HTML reader
+(`html_reader`, issue #100), and each source then picks its region of the page; what stays here is Washington's own:
+the regions, the section and policy cuts, and the rule that leaves out the Plan Guide's prompts the state pasted."""
 from __future__ import annotations
 
 import datetime
-import html as html_mod
 import re
-from html.parser import HTMLParser
 
+from src import html_reader as hr
 from src.ingest_common import _squash
 from src.states import UNHANDLED
 
 
-# `_decode` and `_clean` repeat oregon.py's `_decode` and `_clean_line`. Two states need them, so they belong in
-# ingest_common (src/CLAUDE.md); they stay state-local while the other state branches are open (shared code is not edited).
-def _decode(raw: bytes) -> str:
-    m = re.search(rb"charset=([\w-]+)", raw[:4096])
-    return raw.decode(m.group(1).decode() if m else "utf-8", errors="replace")
+# ---- every page is read by the shared HTML reader ------------------------------------------------
+
+# An empty cell at either end of a row leaves a pipe with whitespace on both sides after the reader joins the cells with
+# ' | '; a pipe the page prints at the start or end of a paragraph has none, and stays.
+_ROW_EDGES = re.compile(r"^(?:\s+\|)+\s*|\s*(?:\|\s+)+$")
 
 
-def _clean(s: str) -> str:
-    return " ".join(html_mod.unescape(s).replace("\xa0", " ").split())
-
-
-# ---- one flattener for every page ----------------------------------------------------------------
-
-_BLOCKS = {"p", "div", "h1", "h2", "h3", "h4", "h5", "h6", "li", "ul", "ol", "table", "thead", "tbody", "br",
-           "hr", "section", "article", "header", "footer", "main", "nav", "form", "dl", "dt", "dd", "blockquote",
-           "caption", "pre", "fieldset"}
-_SKIP = {"script", "style", "head", "title", "svg", "noscript", "template"}
-_VOID = {"br", "hr", "img", "input", "meta", "link", "col", "area", "base", "source", "wbr"}
-
-
-class _Lines(HTMLParser):
-    """HTML to lines: one line per block element or <br>; a table row is one line, its cells joined by ' | ' (empty
-    cells at either end of a row are layout and dropped); text of script, style, <head> and <title> (a page's own
-    or one embedded in a section) is not text. Links keep their text and lose their address."""
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.lines: list[str] = []
-        self._cur: list[str] = []
-        self._skip = 0
-        self._row: list[str] | None = None
-        self._cell: list[str] | None = None
-
-    def _flush(self):
-        line = _clean("".join(self._cur))
-        self._cur = []
-        if line:
-            self.lines.append(line)
-
-    def handle_starttag(self, tag, attrs):
-        if tag in _SKIP:
-            if tag not in _VOID:
-                self._skip += 1
-            return
-        if self._skip:
-            return
-        if tag == "tr":
-            self._flush()
-            self._row = []
-        elif tag in ("td", "th") and self._row is not None:
-            self._cell = []
-        elif tag in _BLOCKS and self._cell is None:
-            self._flush()
-
-    def handle_endtag(self, tag):
-        if tag in _SKIP:
-            self._skip = max(0, self._skip - 1)
-            return
-        if self._skip:
-            return
-        if tag in ("td", "th") and self._row is not None and self._cell is not None:
-            self._row.append(_clean("".join(self._cell)))
-            self._cell = None
-        elif tag == "tr" and self._row is not None:
-            cells = self._row
-            while cells and not cells[-1]:
-                cells.pop()
-            while cells and not cells[0]:
-                cells.pop(0)
-            if cells:
-                self.lines.append(" | ".join(cells))
-            self._row = None
-        elif tag in _BLOCKS and self._cell is None:
-            self._flush()
-
-    def handle_data(self, data):
-        if self._skip:
-            return
-        (self._cell if self._cell is not None else self._cur).append(data)
-
-    def close(self):
-        super().close()
-        self._flush()
-
-
-def _lines(fragment: str) -> list[str]:
-    p = _Lines()
-    p.feed(fragment)
-    p.close()
-    return p.lines
+def _lines(fragment: str, markers: bool = True) -> list[str]:
+    """HTML to lines, read by the shared reader (`html_reader`): one line per block element or <br>, a list item opening
+    with the marker the page prints for it (`- `, `1. `, `a. `; none when `markers` is false), a table row one line with
+    its cells joined by ' | '. Empty cells at either end of a row are layout (a spacer column) and are dropped. Links
+    keep their text and lose their address."""
+    lines = hr.render(hr.parse_text(fragment), marker=(lambda lst, text: text) if markers else (lambda lst, text: ""))
+    return [_ROW_EDGES.sub("", l) if "|" in l else l for l in lines]
 
 
 def _inline(fragment: str) -> str:
-    return " ".join(_lines(fragment))
+    return " ".join(_lines(fragment, markers=False))
 
 
 # ---- the Legislature's RCW and WAC chapter pages -------------------------------------------------
@@ -150,7 +74,7 @@ def legislature_html_to_text(raw: bytes, slice_: dict | None = None) -> str:
     """A whole chapter (`Chapter N RCW — CAPTION`, then `Last update: ...` where the page prints it, then every
     section), or the sections of a slice: from the heading of `section_start` to the section before `section_end_before`
     (a printed section number, or the text the page prints after the chapter for the last section)."""
-    page = _decode(raw)
+    page = hr.decode(raw)
     secs = _sections(page)
     if slice_:
         start, end = slice_["section_start"], slice_["section_end_before"]
@@ -190,7 +114,7 @@ def sbctc_policy_to_text(raw: bytes, slice_: dict) -> str:
     tables), cut from the line of the `section_start` heading to the line before the `section_end_before` heading.
     The page's navigation, search form and print button sit outside the accordion and are not read. Each marker
     is a whole line (`4.40 Professional-Technical Programs`) that must be printed exactly once."""
-    page = _decode(raw)
+    page = hr.decode(raw)
     start = page.find(_ACCORDION)
     if start < 0:
         raise ValueError("policy page has no accordion of policies: the page layout changed")
@@ -277,14 +201,15 @@ def portal_block_to_text(raw: bytes) -> str:
     previous year, the navigation and the footer are not the state's text and are not read. Washington also pasted the
     Plan Guide's prompts into its answer; a line of the answer that repeats the page's prompt is left out too (spec,
     Perkins plans 2), and the state's own words, outline headings and tables stay."""
-    page = _decode(raw)
+    page = hr.decode(raw)
     answer = _element(page, r'<div\s+class="plan-answer__value[^"]*"\s*>')
     body = _lines(answer) if answer is not None else []
-    if not body or body == ["Narrative not saved yet."]:
+    plain = _lines(answer, markers=False) if answer is not None else []      # what the state wrote, for the prompt rule
+    if not body or plain == ["Narrative not saved yet."]:
         raise ValueError("portal page has no answer (div.plan-answer__value is missing or says the narrative is not saved)")
-    prompt = _lines(_element(page, r'<div\s+class="plan-description[^"]*"\s*>') or "") + list(_OTHER_BLOCK_PROMPTS)
+    prompt = _lines(_element(page, r'<div\s+class="plan-description[^"]*"\s*>') or "", markers=False) + list(_OTHER_BLOCK_PROMPTS)
     prompt_words, prompt_shingles = "".join(_words(" ".join(prompt))), _shingles(_words(" ".join(prompt)))
-    body = [l for l in body if not _is_pasted_prompt(l, prompt_words, prompt_shingles)]
+    body = [l for l, p in zip(body, plain, strict=True) if not _is_pasted_prompt(p.strip(), prompt_words, prompt_shingles)]
     if not body:
         raise ValueError("portal page has no answer once the Plan Guide's prompts are left out")
     title = re.search(r"<title>(.*?)</title>", page, flags=re.S | re.I)
@@ -303,7 +228,7 @@ _NEWSLETTER = "Sign up for our email newsletters"
 def ospi_page_to_text(raw: bytes) -> str:
     """From the page heading (`<h1 class="title">`) to the end of `<main>`: the callout, the body and its tables. The
     newsletter sign-up link at the top of some pages is furniture and is not read."""
-    page = _decode(raw)
+    page = hr.decode(raw)
     start = page.find('<h1 class="title">')
     if start < 0:
         raise ValueError("OSPI page has no heading: the page layout changed")
@@ -513,7 +438,8 @@ def notes(src, fmt, text):
         return (f"The source serves each chapter of the Policy Manual as one page; this document is the policy text from the "
                 f"line '{sl['section_start']}' to the line before '{sl['section_end_before']}', as the page's policy accordion "
                 "prints it: headings, paragraphs, lists and the policy history table that follows the policies. One line per "
-                "block element or list item, a table row on one line with its cells joined by ' | '; links keep their text and "
+                "block element or list item (a list item opens with the marker a browser draws for it: `- `, a number or a letter), "
+                "a table row on one line with its cells joined by ' | '; links keep their text and "
                 "lose their address; the page's navigation, search form and print button are not read. The policy history "
                 "table is the page's table for the whole section it ends, so a row can concern a neighbouring policy outside the "
                 "slice; it prints revision dates, not an effective date, so none is recorded.")
@@ -523,10 +449,12 @@ def notes(src, fmt, text):
                 "list item or table row (cells joined by ' | '). The portal's federal prompt (its own element of the page), "
                 "the link to the previous year's narrative, the navigation and the footer are not read; the Plan Guide's prompts that the state "
                 "pasted into its own answer are left out too, recognised by their wording against the page's prompt (the state's "
-                "outline headings stay). List numbers and bullets that the browser draws "
-                "are not in the source and are not written; links keep their text and lose their address.")
+                "outline headings stay). A list item opens with the marker a browser draws for it (`- `, a number or a letter); "
+                "links keep their text and lose their address.")
     if src["doc_type"] == "procedure":
         return ("Text of the page's main region from its heading: the callout, the body and its tables, one line per block "
-                "element or list item, a table row on one line with its cells joined by ' | '. Links keep their text and lose "
-                "their address; the newsletter sign-up link, the site navigation and the footer are not read.")
+                "element or list item (a list item opens with the marker a browser draws for it: `- `, a number or a letter), a "
+                "table row on one line with its cells joined by ' | '; an image is written as [Image: alternative text], an image with `alt=\"\"` "
+                "is left out and an image with no `alt` attribute is written as [Image]. Links keep "
+                "their text and lose their address; the newsletter sign-up link, the site navigation and the footer are not read.")
     return None

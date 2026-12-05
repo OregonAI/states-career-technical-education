@@ -18,7 +18,8 @@ status: current
 content_mode: verbatim
 conversion_notes: Text taken from the policy page's heading and body (the part of <main> from its `h2`
   heading on; the site's menus and footer are not read), one line per paragraph, <br> or list item. An
-  ordered list's items carry the list marker a browser prints for them (I., A., 1., a.) and each list
+  ordered list's items carry the list marker a browser prints for them (I., A., 1., a.; (a) in the lists
+  the page's stylesheet prints in parentheses), a bulleted list's items open with `- `, and each list
   level is indented two spaces. Links are read as their text.
 last_verified: ''
 verified_by: ''
@@ -60,7 +61,7 @@ III. Executive Policy:
   A. Responsibility for planning, design, and establishment of programs leading to degrees and certificates resides within each college. It is the responsibility of each Chancellor to:
     1. Assure that each new degree or certificate program complies with the established mission of the college, the current UH Community Colleges strategic plan, all applicable University system policies, and any external requirements such as those required by accrediting and licensing bodies where appropriate; and
     2. Facilitate communication within the UHCC system and the broader University system by consulting in a timely manner with the Council of Community College Chancellors, University Council of Chancellors,
-Council of Chief Academic Officers (CCAO), and UHCC Vice Chancellors for Academic Affairs on all proposed new degree and certificate programs, and all major changes in degree requirements for existing programs.
+    Council of Chief Academic Officers (CCAO), and UHCC Vice Chancellors for Academic Affairs on all proposed new degree and certificate programs, and all major changes in degree requirements for existing programs.
     3. Assure that the institution requires of all academic and Career Technical Education (CTE) degree programs a component of General Education based on a carefully considered philosophy that is clearly stated in its catalog.
     4. Assure that all degree programs include focused study in at least one area of inquiry or in an established interdisciplinary core.
     5. Assure that students completing career technical education and occupational certificates demonstrate technical and professional competencies that meet employment and other applicable standards and are prepared for external licensure and certification.
@@ -119,4 +120,4 @@ No Exhibits and Appendices found
 
 ## Curator notes
 
-Text taken from the policy page's heading and body (the part of <main> from its `h2` heading on; the site's menus and footer are not read), one line per paragraph, <br> or list item. An ordered list's items carry the list marker a browser prints for them (I., A., 1., a.) and each list level is indented two spaces. Links are read as their text.
+Text taken from the policy page's heading and body (the part of <main> from its `h2` heading on; the site's menus and footer are not read), one line per paragraph, <br> or list item. An ordered list's items carry the list marker a browser prints for them (I., A., 1., a.; (a) in the lists the page's stylesheet prints in parentheses), a bulleted list's items open with `- `, and each list level is indented two spaces. Links are read as their text.

@@ -13,7 +13,7 @@ issuing_body: Washington Workforce Training and Education Coordinating Board (th
 source_url: https://wioaplans.dol.gov/node/688891
 source_format: html
 retrieved: '2026-11-19'
-source_sha256: 7d9a2bcb9ab528a308aedc7bb30f0e69fee65c87424b69553964f3c6c1d263fb
+source_sha256: 535f171dfcbf270bd3c622a0f667beedbc06314a15fc3e7b1b9c0f115496eb80
 effective_date: null
 source_version: PYs 2026-2027 (Mod)
 status: current
@@ -23,8 +23,8 @@ conversion_notes: 'Read from the Department of Labor WIOA State Plan Portal node
   one line per paragraph, list item or table row (cells joined by '' | ''). The portal''s federal prompt
   (its own element of the page), the link to the previous year''s narrative, the navigation and the footer
   are not read; the Plan Guide''s prompts that the state pasted into its own answer are left out too,
-  recognised by their wording against the page''s prompt (the state''s outline headings stay). List numbers
-  and bullets that the browser draws are not in the source and are not written; links keep their text
+  recognised by their wording against the page''s prompt (the state''s outline headings stay). A list
+  item opens with the marker a browser draws for it (`- `, a number or a letter); links keep their text
   and lose their address.'
 last_verified: ''
 verified_by: ''
@@ -94,8 +94,8 @@ SECONDARY
 The allocation model uses the Small Area Income and Poverty Estimates (SAIPE) on the Census website.
 Before any calculations are made, adjustments are made to the census data to account for non-census Local Education Agencies (LEAs) (State-Tribal Education Compacts and charter schools). These adjustments proportionally reduce 5-17 population counts and poverty counts of sending districts and assign those counts to the non-census LEAs that reside in the boundaries of the census LEA.
 The secondary distribution will be based on:
-70 percent – the number of 5 to 17 year-olds who reside in the school district from families with incomes below the poverty line (as defined by the Office of Management and Budget); and
-30 percent – the number of 5- to 17-year-olds who reside in the school district.
+- 70 percent – the number of 5 to 17 year-olds who reside in the school district from families with incomes below the poverty line (as defined by the Office of Management and Budget); and
+- 30 percent – the number of 5- to 17-year-olds who reside in the school district.
 After initial allocations are determined, school districts and non-census LEAs that do not serve high school students are not eligible for funding. Allocations from the non-high school districts are allocated to the districts in which those students are served.
 Skill Center allocations are determined by considering the share of skill center FTE of the total vocational FTE, as reported by each sending district. Allocations from the sending district are reduced by the same proportion and assigned to the skill center.
 FY 26 Secondary Allocations
@@ -429,4 +429,4 @@ Ten percent (10%) of the postsecondary Perkins Basic Grant is distributed using 
 
 ## Curator notes
 
-Read from the Department of Labor WIOA State Plan Portal node for this block of the plan: the page title, the `Narrative:` label, then the state's own answer, the page's `div.plan-answer__value`, one line per paragraph, list item or table row (cells joined by ' | '). The portal's federal prompt (its own element of the page), the link to the previous year's narrative, the navigation and the footer are not read; the Plan Guide's prompts that the state pasted into its own answer are left out too, recognised by their wording against the page's prompt (the state's outline headings stay). List numbers and bullets that the browser draws are not in the source and are not written; links keep their text and lose their address.
+Read from the Department of Labor WIOA State Plan Portal node for this block of the plan: the page title, the `Narrative:` label, then the state's own answer, the page's `div.plan-answer__value`, one line per paragraph, list item or table row (cells joined by ' | '). The portal's federal prompt (its own element of the page), the link to the previous year's narrative, the navigation and the footer are not read; the Plan Guide's prompts that the state pasted into its own answer are left out too, recognised by their wording against the page's prompt (the state's outline headings stay). A list item opens with the marker a browser draws for it (`- `, a number or a letter); links keep their text and lose their address.

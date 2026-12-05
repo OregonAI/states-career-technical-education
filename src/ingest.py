@@ -37,6 +37,7 @@ from corpus_toolkit.sources.fetch import UNSUPPORTED, FetchError, Fetcher, sniff
 from corpus_toolkit.sources.snapshots import record_snapshot, retrieved_date
 
 from src import states
+from src.html_reader import UndecodableBytes
 from src.ingest_common import CONFIG, ROOT, _printed_version
 from corpus_toolkit.docx_to_text import same_words
 from src.states import check_identity, effective_date, source_version, to_text
@@ -137,10 +138,13 @@ def derive(src: dict, raw: bytes) -> tuple[str, str]:
         raise ValueError(f"{fmt} is not a format this corpus can read")
     if fmt != declared:
         print(f"  {src['id']}: manifest says {declared}, bytes say {fmt} -- correct the manifest")
-    text = to_text(raw, fmt, src["doc_type"], jurisdiction=src["jurisdiction"],
-                   slice_=src.get("slice"),
-                   host=urllib.parse.urlsplit(src.get("url") or "").hostname or "",
-                   no_text_pages=src.get("no_text_pages") or ())
+    try:
+        text = to_text(raw, fmt, src["doc_type"], jurisdiction=src["jurisdiction"],
+                       slice_=src.get("slice"),
+                       host=urllib.parse.urlsplit(src.get("url") or "").hostname or "",
+                       no_text_pages=src.get("no_text_pages") or ())
+    except UndecodableBytes as e:                    # the corpus mirrors verbatim: never a replacement character
+        raise UndecodableBytes(f"{src['id']}: {e}") from None
     check_identity(src, text, fmt)
     return fmt, text
 

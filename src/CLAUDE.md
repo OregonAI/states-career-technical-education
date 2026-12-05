@@ -9,7 +9,7 @@
   the toolkit (`corpus_toolkit.docx_to_text` for Word), never from another state or `ingest.py`; cleanup two states need moves to
   a shared module beside `ingest_common.py`. PDFs, Word files and Excel workbooks are shared; there is no OCR yet, so a scanned PDF is a stub.
 - **Shared readers (#87), one copy each; a state passes in only what its source differs on:**
-  `ingest_common.py` (whole PDFs, dates, identity text); `html_reader.py` (the HTML tree: `parse`, `find`, `render`);
+  `ingest_common.py` (whole PDFs, dates, identity text); `html_reader.py` (the HTML tree: `decode` and `parse` for bytes, `parse_text` for a page or cut that is already text, `find`, `render` with its `skip`, `trim`, `glue`, `marker` ("" writes no marker) and `link` options; bytes the charset cannot decode raise `UndecodableBytes`, never U+FFFD);
   `dol_portal.py` (a Perkins block on the DOL WIOA State Plan Portal: `portal_to_text` with the state's prompt rule,
   `portal_blocks_to_text`); `perkins_pdf.py` (a Perkins plan cut from one PDF: layout pages, `pdftohtml` elements,
   `remove_prompt_lines`, `cut_between`, `cut_lines`; the state keeps its rule for which line is a Guide prompt).
