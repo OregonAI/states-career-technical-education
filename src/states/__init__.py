@@ -38,6 +38,7 @@ import pkgutil
 from src.ingest_common import (_EFFECTIVE_LABEL, _LONG_DATE, _MONTHS, _US_DATE,
                                _printed_version, _squash, pdf_to_text)
 from corpus_toolkit.docx_to_text import docx_to_text
+from src.perkins_pdf import cut_lines
 
 UNHANDLED = object()      # an `effective_date` hook's answer for "not mine: read the label"
 
@@ -73,7 +74,8 @@ def to_text(raw: bytes, fmt: str, doc_type: str, *, jurisdiction: str,
     if fmt == "pdf":
         return pdf_to_text(raw, no_text_pages)
     if fmt == "docx":
-        return docx_to_text(raw)
+        text = docx_to_text(raw)
+        return _cut_word(text, slice_) if slice_ else text
     h = hook(jurisdiction, "to_text")
     text = h(raw, fmt, doc_type, slice_, host) if h else None
     if text is not None and slice_ and fmt == "html":
@@ -91,6 +93,16 @@ def to_text(raw: bytes, fmt: str, doc_type: str, *, jurisdiction: str,
         raise ValueError(f"no to_text for format {fmt!r} with doc_type {doc_type!r}"
                          + ("" if h else f" ({jurisdiction!r} has no module in src/states/)"))
     return text
+
+
+def _cut_word(text: str, slice_: dict) -> str:
+    """A document that is part of a Word file (a section of a general rule or plan): the run of the toolkit's
+    text from the line(s) `section_start` prints to the line(s) `section_end_before` prints after it, as for a
+    PDF slice. A marker is whole lines, so a contents row that only begins with the same words is not a
+    heading; one that is not printed is an error, so a cut is never a guess."""
+    lines = text.split("\n")
+    a, b = cut_lines(lines, slice_, what="Word file")
+    return "\n".join(lines[a:b]).strip("\n") + "\n"
 
 
 def effective_date(text: str, doc_type: str = "", jurisdiction: str = "") -> str | None:
