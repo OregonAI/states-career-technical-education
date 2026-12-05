@@ -237,11 +237,22 @@ class OverlapPrompt:
         # pasted block after it, in the prompt's own order, is that block's lead-in
         blocks = [n for n in hr.find_all(answer, lambda n: n.tag in ("p", "li")) if n.text().strip()]
         verdict = [is_prompt(n) for n in blocks]
+        printed = _squash(prompt.text()).lower() if prompt is not None else ""
+
+        def _own_label(n):
+            # the state's own outline label: a typed marker the Guide does not print before these words (Ohio's `j.`, the
+            # Guide's is `4.`), or a list item set in bold (its number is the state's list: Texas's `3.`); not the Guide's
+            # own title pasted ahead of its prompt (`4. Preparing Teachers and Faculty`, which the Guide prints)
+            text = _squash(n.text())
+            if _MARKER.match(text):
+                return text.lower() not in printed
+            return n.tag == "li" and _set_in(n, {"strong", "b", "u"})
+
         lead_ins = set()
         for i in range(len(blocks) - 1):
             segs, after = _segments(blocks[i]), _segments(blocks[i + 1])
             if (not verdict[i] and verdict[i + 1] and segs and after and len(segs) == 1 and 0 < len(segs[0].split()) < _MIN_WORDS
-                    and not _is_heading(blocks[i], segs)
+                    and not _is_heading(blocks[i], segs) and not _own_label(blocks[i])
                     and segs[0] + " " + " ".join(after[0].split()[:_RUN_WORDS]) in prompt_text):
                 lead_ins.add(id(blocks[i]))
 

@@ -167,3 +167,17 @@ def test_the_words_a_state_set_before_a_pasted_text_box_are_dropped_with_it_when
     lines = lines_of("tx-perkins-plan-d")
     assert not [l for l in lines if "PUBLIC COMMENT" in l or "Text Box 7" in l]
     assert "TEA solicited public comment regarding SDPLs from February 9, 2024–April 9, 2024, per section 113(b)(3)(B)." in lines
+
+
+def test_a_heading_the_state_numbered_in_its_own_outline_is_kept_though_it_reads_on_into_the_guides_prompt():
+    """Ohio's block b heads the item `j. Preparing Teachers and Faculty` (its own outline letter; the Guide prints `4.`),
+    two blocks after its own `i.Meeting the Needs of Special Populations`, and the Guide's prompt follows. Texas's block b
+    sets the same title as a bold list item numbered `3.`. The Guide's own `4. Preparing Teachers and Faculty` pasted
+    ahead of its prompt (Alabama) is still dropped with it."""
+    oh = lines_of("oh-perkins-plan-b")
+    assert "j. Preparing Teachers and Faculty" in oh
+    assert any(l.startswith("i.") and "Meeting the Needs of Special Populations" in l for l in oh)
+    tx = lines_of("tx-perkins-plan-b")
+    assert "3. Preparing Teachers and Faculty" in tx
+    al = lines_of("al-perkins-plan-b")
+    assert "4. Preparing Teachers and Faculty" not in al
