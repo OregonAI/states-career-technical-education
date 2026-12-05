@@ -71,6 +71,6 @@ def test_the_monitoring_manuals_are_held_like_the_revision_workbook():
 
 def test_the_middle_grades_course_standards_are_held_and_tagged_for_the_middle_grades():
     held = [s for s in SEED if s["id"].startswith("ne-ms-") and not s.get("stub")]
-    assert len(held) == 8
+    assert len(held) == 10      # 8 read from PDFs and the two Excel workbooks (ne-ms-business-entrepreneurship-standards, ne-ms-keyboarding-standards)
     assert all("level-middle-grades" in s["tags"] for s in held)
     assert "level-middle-grades" in next(s for s in SEED if s["id"] == "ne-cte-administrators-guide")["tags"]

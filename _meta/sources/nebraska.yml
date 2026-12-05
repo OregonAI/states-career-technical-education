@@ -559,10 +559,12 @@ sources:
   recheck: quarterly
   why_relevant: 'NDE''s State Model Programs of Study page (education.ne.gov/nce/state-model-programs-of-study/, fetched 2026-12-04) lists this file under ''Middle School Career Field Standards and Resources'', Human Sciences and Education. The CTE Administrators'' Guide says middle grades CTE (grades 5-8) expenditures under Perkins and the State CTE Grant may be allowable for a course that meets industry standards, and that NDE''s programs of study site holds the middle school CTE information. A course standard NDE posts; it binds no one by itself (the Guide sets no rule that a middle school adopt it). The page''s ''Family and Consumer Sciences (FCS) 8'' link points to this file (its name carries the code 090006; the page''s labels give 090007 for FCS 8). 1 page.'
 - id: ne-ms-business-entrepreneurship-standards
+  sha256: "905c41160c87ac54d177695e1eccf719d000c4adc45b3e0aa6c4f2bf0d5b3aa6"
   url: https://www.education.ne.gov/wp-content/uploads/2023/08/32350_ExploratoryBusinessEntrepren-1.xlsx
   format: xlsx
   citation: 'Nebraska middle school CTE course standards: Exploration of Business and Entrepreneurship (032350) (file 32350_ExploratoryBusinessEntrepren-1.xlsx)'
   title: Exploration of Business and Entrepreneurship (032350)
+  identity_text: Exploration of Business & Entrepreneurship
   doc_type: procedure
   jurisdiction: nebraska
   issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
@@ -570,17 +572,19 @@ sources:
   - programs-of-study
   - level-middle-grades
   recheck: quarterly
-  stub: true
-  stub_reason: NDE's State Model Programs of Study page (https://www.education.ne.gov/nce/state-model-programs-of-study/, fetched 2026-12-04)
-    links this Excel file as 'Exploration of Business and Entrepreneurship (032350)' under the middle school career field standards. This corpus has no .xlsx reader (src/ingest.py
-    reads PDF, Word and HTML only); the file was not fetched. The owner may supply a PDF or text version.
   why_relevant: A middle school CTE course standard NDE posts for the Business Marketing and Management or Communication and Information
     Systems career field; its siblings on the same page are held as ne-ms-* documents.
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 76,392 bytes, an Excel 2007+ workbook;
+    visible sheets: Sheet1).'
 - id: ne-ms-keyboarding-standards
+  sha256: "d85af203df17fff9b7fb261807cc6313f51384dbdba29e1eddcc6cb2c965b482"
   url: https://www.education.ne.gov/wp-content/uploads/2023/08/33501_MS_Keyboarding.xlsx
   format: xlsx
   citation: 'Nebraska middle school CTE course standards: Keyboarding Applications (033501) (file 33501_MS_Keyboarding.xlsx)'
   title: Keyboarding Applications (033501)
+  identity_text: 'Keyboarding Applications
+  
+    Course Description'
   doc_type: procedure
   jurisdiction: nebraska
   issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
@@ -588,12 +592,10 @@ sources:
   - programs-of-study
   - level-middle-grades
   recheck: quarterly
-  stub: true
-  stub_reason: NDE's State Model Programs of Study page (https://www.education.ne.gov/nce/state-model-programs-of-study/, fetched 2026-12-04)
-    links this Excel file as 'Keyboarding Applications (033501)' under the middle school career field standards. This corpus has no .xlsx reader (src/ingest.py
-    reads PDF, Word and HTML only); the file was not fetched. The owner may supply a PDF or text version.
   why_relevant: A middle school CTE course standard NDE posts for the Business Marketing and Management or Communication and Information
     Systems career field; its siblings on the same page are held as ne-ms-* documents.
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 17,400 bytes, an Excel 2007+ workbook;
+    visible sheets: Course Content; Reference Sheet; Additional Sources; Contributors; Dates).'
 - id: ne-perkins-annual-grant-narrative
   url: https://www.education.ne.gov/wp-content/uploads/2026/01/FINAL_2025-2026Perkins-Annual-Narrative.docx
   format: docx
