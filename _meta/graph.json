@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1643,
+ "n_nodes": 1650,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -9215,10 +9215,28 @@
    "path": "procedures/south-carolina/sc-scde-cte-course-and-program-guide-2026-27.md"
   },
   {
+   "id": "sc-scde-cte-program-review-handbook",
+   "title": "South Carolina Career and Technical Education Secondary Program Review Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-cte-program-review-handbook.md"
+  },
+  {
    "id": "sc-scde-cte-student-reporting-procedures-2026-27",
    "title": "Student Reporting Procedures Guide for PowerSchool Data Entry",
    "doc_type": "procedure",
    "path": "procedures/south-carolina/sc-scde-cte-student-reporting-procedures-2026-27.md"
+  },
+  {
+   "id": "sc-scde-expanding-dual-credit-cte-completer",
+   "title": "Expanding Dual Credit Opportunities for Career and Technical Education (CTE) Completer Status",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-expanding-dual-credit-cte-completer.md"
+  },
+  {
+   "id": "sc-scde-high-quality-measures",
+   "title": "Career and Technical Education High Quality Measures",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-high-quality-measures.md"
   },
   {
    "id": "sc-scde-modernized-cte-programs-guide",
@@ -9227,10 +9245,34 @@
    "path": "procedures/south-carolina/sc-scde-modernized-cte-programs-guide.md"
   },
   {
+   "id": "sc-scde-new-cte-innovative-course-application",
+   "title": "New CTE Innovative Course Application Instructions",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-new-cte-innovative-course-application.md"
+  },
+  {
+   "id": "sc-scde-new-cte-innovative-program-application",
+   "title": "New CTE Innovative Program Application Instructions",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-new-cte-innovative-program-application.md"
+  },
+  {
    "id": "sc-scde-perkins-v-guidelines",
    "title": "CTE Federal Perkins V Guidelines",
    "doc_type": "procedure",
    "path": "procedures/south-carolina/sc-scde-perkins-v-guidelines.md"
+  },
+  {
+   "id": "sc-scde-renewal-cte-innovative-course-application",
+   "title": "Renewal CTE Innovative Course Application Guidelines and Instructions",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-renewal-cte-innovative-course-application.md"
+  },
+  {
+   "id": "sc-scde-school-counseling-career-guidance-model-2026",
+   "title": "School Counseling and Career Guidance Model",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-school-counseling-career-guidance-model-2026.md"
   },
   {
    "id": "sc-scde-supplementing-versus-supplanting",
