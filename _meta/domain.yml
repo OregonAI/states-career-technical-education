@@ -106,7 +106,13 @@ out_of_scope:
   - "owned by sibling corpora: academic program approval and applied-baccalaureate authorization (corpus 3)"
   - "owned by sibling corpora: student aid, including CTE scholarships paid to students (corpus 5)"
   - "owned by sibling corpora: adult education under WIOA Title II, including its integrated education and training (corpus 2)"
-  - "in no corpus: apprenticeship law and registration (the college-side rules on related instruction and credit stay in)"
+  - >-
+    in no corpus: general labour-side apprenticeship law and registration (the college-side rules on related instruction
+    and credit stay in). Apprenticeship scope rule, owner ruling 2026-12-05: A section is held when it governs
+    apprenticeship as part of a secondary or postsecondary CTE program; general labour-side apprenticeship law is left
+    out. The builder's reading, pending the owner: a section the rule would hold must also pass the term test (the
+    inclusion test above); ties that qualify are a school- or college-run program, related instruction given by a school
+    or college, and credit toward a diploma or degree
   - "in no corpus: WIOA Title I and eligible training provider lists"
   - "in no corpus: customized training for employers"
   - "general education law: general K-12 finance, graduation requirements and teacher licensure, except their CTE-specific provisions, cut as section slices"

@@ -15,8 +15,9 @@ SECTIONS = ["10-18e", "10-20a", "10-20b", "10-20c", "10-20d", "10-20e", "10-21a"
             "10-65b", "10-95", "10-95a", "10-95e", "10-95h", "10-95i", "10-95j", "10-95k", "10-95l", "10-95n", "10-95o",
             "10-95p", "10-95q", "10-95s", "10-95t", "10-95u", "10-96c", "10-97", "10-97a", "10-97b", "10-98a", "10-99",
             "10-99f", "10-99g", "10-99h", "10-99i"]
-# The 2026 Supplement amends these three: the chapter page's text is not current, so each is cut from the Supplement page.
-FROM_SUPPLEMENT = ["10-21j", "10-95r", "10-98b"]
+# The 2026 Supplement amends three of these (10-21j, 10-95r, 10-98b) and adds two (10-95v, 10-95w, owner ruling 2026-12-05):
+# the chapter page's text is not current or does not print them, so each is cut from the Supplement page.
+FROM_SUPPLEMENT = ["10-21j", "10-95r", "10-95v", "10-95w", "10-98b"]
 
 
 def _number(s):
@@ -25,7 +26,7 @@ def _number(s):
 
 def test_the_sections_are_held_not_stubbed_and_each_is_cut_from_the_page_that_has_its_current_text():
     assert sorted(_number(s) for s in STATUTES) == sorted(SECTIONS + FROM_SUPPLEMENT)
-    assert len(STATUTES) == 40
+    assert len(STATUTES) == 42
     for s in STATUTES:
         assert not s.get("stub") and "stub_reason" not in s and s["format"] == "html", s["id"]
         assert s["id"] == "ct-statute-" + _number(s)
@@ -65,7 +66,7 @@ def test_the_evidence_kept_only_outside_the_repo_is_named_by_its_hash():
     assert "f5ce9d0c8d1a8e3fc4be839304bbad2646fbce4d2807ff3cf42e0a546bfbb5ea" in TEXT      # titles page
 
 
-def test_the_supplement_page_is_now_a_snapshot_of_the_three_sections_it_amends_and_the_hash_still_names_it():
+def test_the_supplement_page_is_now_a_snapshot_of_the_five_sections_cut_from_it_and_the_hash_still_names_it():
     for n in FROM_SUPPLEMENT:
         raw = (ROOT / "_meta" / "snapshots" / f"ct-statute-{n}.html").read_bytes()
         assert hashlib.sha256(raw).hexdigest() == "149e95830ccf848ff20a2c4da824b74237c5229ddb3fac7be82eaec27041a7d0", n
@@ -73,7 +74,7 @@ def test_the_supplement_page_is_now_a_snapshot_of_the_three_sections_it_amends_a
 
 def test_no_section_cut_from_the_chapter_page_is_one_the_supplement_prints():
     """The Supplement prints only the sections the 2025 sessions amended, repealed or added: a section it prints is not
-    current in the chapter page, so it must be cut from the Supplement (the three above) or left out."""
+    current in the chapter page, so it must be cut from the Supplement (the five of FROM_SUPPLEMENT: three it amends, two it adds) or left out."""
     raw = (ROOT / "_meta" / "snapshots" / "ct-statute-10-21j.html").read_bytes().decode("utf-8", "replace")
     printed = set(re.findall(r'class="catchln" id="sec_(10-[0-9a-z]+)"', raw))
     assert printed >= set(FROM_SUPPLEMENT) and len(printed) == 43
@@ -108,7 +109,25 @@ def test_left_out_counts_the_other_chapter_sections_as_remeasured_and_names_the_
     assert not re.search(r"seeded later, they need the Supplement", LEFT_OUT)
 
 
-def test_left_out_names_the_two_sections_new_in_the_supplement_and_says_why_they_are_not_seeded():
-    assert "10-95v" in LEFT_OUT and "10-95w" in LEFT_OUT
-    assert "new in the 2026 Supplement" in LEFT_OUT and "not on the chapter page" in LEFT_OUT
-    assert "not seeded because the owner's approval named the 57 sections" in LEFT_OUT
+def test_the_two_sections_new_in_the_supplement_are_held_by_owner_ruling_and_cut_from_the_supplement_page():
+    held = {_number(s): s for s in STATUTES}
+    for n, end in [("10-95v", "Sec. 10-95w."), ("10-95w", "Sec. 10-98b.")]:
+        s = held[n]
+        assert s["url"] == SUPPLEMENT and s["slice"] == {"section_start": f"Sec. {n}.", "section_end_before": end}
+        assert "Technical Education and Career System" in (ROOT / "_meta" / "snapshots" / f"{s['id']}.txt").read_text(encoding="utf-8")
+    assert "owner ruling 2026-12-05" in LEFT_OUT and "10-95v" in LEFT_OUT and "10-95w" in LEFT_OUT
+    assert "not seeded because the owner's approval named the 57 sections" not in LEFT_OUT
+
+
+def test_10_76q_stays_out_by_owner_ruling_with_the_address_of_the_page_that_prints_it():
+    item = next(" ".join(i["text"].split()) for i in SEED["left_out"] if "10-76q" in i["text"] and "owner ruling 2026-12-05" in i["text"])
+    assert "/current/pub/chap_164.htm" in item and "special education" in item
+
+
+def test_the_apprenticeship_scope_open_question_is_closed_by_the_rule_and_cites_it():
+    assert "OPEN QUESTION FOR THE OWNER: the apprenticeship scope" not in LEFT_OUT
+    assert "apprenticeship scope rule" in LEFT_OUT and "_meta/domain.yml" in LEFT_OUT
+    assert {"10-21j", "10-21n"} <= {_number(s) for s in STATUTES}
+    flat = " ".join(LEFT_OUT.split())
+    assert "left out on the term test" in flat and "the rule alone may hold 10-21p; owner to confirm" in flat
+    assert "Left out under it" not in flat

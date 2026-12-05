@@ -12,7 +12,7 @@
 # Statutes: Public Act 104-0249 is held (its page on www.ilga.gov, read through the Fetcher on 2026-12-04 after PR #90 added the host's TLS chain
 # supplement); Public Act 104-0250 is held too, its page's struck-through words written as '[deleted: ...]' and its underlined additions as '[added: ...]'. The Public Community College
 # Act is a stub: its seeded address answers 404 on the site's current layout (see its stub_reason). On 2026-12-05 three School Code sections
-# (cut from the Compiled Statutes Article pages on www.ilga.gov) and two Administrative Code sections (23 Ill. Adm. Code 1.737 and 1.738, a page each on www.ilga.gov)
+# (cut from the Compiled Statutes Article pages on www.ilga.gov; a fourth, 105 ILCS 5/2-3.175, was added on 2026-12-05 by owner ruling from the held Article 2 page with no new request) and two Administrative Code sections (23 Ill. Adm. Code 1.737 and 1.738, a page each on www.ilga.gov)
 # were seeded and read through the Fetcher (11 requests, www.ilga.gov only; see left_out). No Governor's order is held.
 # ICCB's own site (www2.iccb.org and www.iccb.org addresses the plan and ISBE print) answered 404 on every request; its System Rules Manual is a stub, the rest see left_out.
 # Stubs: one ilga.gov statute (the Public Community College Act, see above), the ICCB rules (404), forms and templates, and one workbook. No scope term was added to _meta/domain.yml: every entry relies on
@@ -991,6 +991,23 @@ sources:
   why_relevant: ISBE's CTE page says that in accordance with Public Act 104-0249 ISBE released the Career and Technical Education
     Opportunity List, which lets companies and organizations apply to appear on ISBE's website as approved providers of externships,
     internships or volunteer opportunities for high school students in CTE pathways.
+- id: il-ilcs-105-5-2-3-175
+  sha256: "faec3fda7557d0f52d499bacdd2cb89eb6679d3eaab20a2b01718f4a759fe3a3"
+  url: https://www.ilga.gov/legislation/ILCS/details?MajorTopic=EDUCATION&Chapter=SCHOOLS&ActName=School Code.&ActID=1005&ChapterID=17&ChapAct=105+ILCS+5%2F&SeqStart=14200000&SeqEnd=40374609
+  format: html
+  citation: 105 ILCS 5/2-3.175
+  title: Registered apprenticeship program
+  doc_type: statute
+  jurisdiction: illinois
+  issuing_body: Illinois General Assembly
+  tags:
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  slice:
+    section_start: '(105 ILCS 5/2-3.175)'
+    section_end_before: '(105 ILCS 5/2-3.176)'
+  why_relevant: 'Defines a registered apprenticeship program for high school students (related technical classroom instruction met by a high school or a public community college, an industry-related occupational skills certificate and a high school diploma, possible postsecondary credit) and has the State Board of Education adopt rules letting students 16 or older in any high school take part, including a waiver of non-academic graduation requirements. Held by the apprenticeship scope rule (owner ruling 2026-12-05, _meta/domain.yml): the section governs apprenticeship as part of a secondary and postsecondary program. Read from the held Article 2 page; no new request.'
 - id: il-ilcs-105-5-2-3-210
   sha256: "faec3fda7557d0f52d499bacdd2cb89eb6679d3eaab20a2b01718f4a759fe3a3"
   url: https://www.ilga.gov/legislation/ILCS/details?MajorTopic=EDUCATION&Chapter=SCHOOLS&ActName=School Code.&ActID=1005&ChapterID=17&ChapAct=105+ILCS+5%2F&SeqStart=14200000&SeqEnd=40374609
@@ -1196,16 +1213,16 @@ left_out:
     to 27-605. A third change is not printed as a renumbering: Public Act 104-0249 adds its Section 2-3.206 to the School Code, but the compilation prints the section as
     2-3.210 (2-3.206 is ''Law enforcement referral report''), with no ''was'' note, and its Source line names Public Acts 104-249 and 104-852 (not 104-391). The match of 2-3.210 to
     104-0249''s Section 2-3.206 is by content (the section''s text is that act''s, word for word), not by anything the page says about a number, so the first build''s
-    105 ILCS 5/2-3.206 is held as 2-3.210. Named and not seeded: 105 ILCS 5/2-3.175 (registered apprenticeship program:
-    it prints a listed term, ''program of study'', only inside its definition of a registered apprenticeship program, and apprenticeship law and registration are
-    out of scope (_meta/domain.yml, out_of_scope); 27-610 cites it. OPEN QUESTION FOR THE OWNER: the scope test is applied two ways across the two states. Connecticut holds
-    10-21j (an apprenticeship committee) and 10-21n (a school board''s apprenticeship program for its students) because each prints a listed term; Illinois leaves out this
-    section, which defines a registered apprenticeship program, on the same test. Until the owner rules whether school-run or school-linked apprenticeship is in scope,
-    this one is not seeded and the Connecticut two are not removed); 105 ILCS 5/27-605 (the renumbered 27-22, required high school courses: general graduation
-    requirements that name career and technical education, and in the 2026 compilation vocational education, only as one of several courses a student may choose, and the
-    page prints several versions of the section''s text (it carries a ''(Text of Section from P.A. 104-803)'' version beside the other), so a cut would not be one text in force.
-    OPEN QUESTION FOR THE OWNER: whether to seed it anyway with every printed version, or leave it out as general education law; it is not seeded); 23 Ill. Adm. Code 27.500 (assignability, cited
-    in the teacher of record file: not named in the owner''s approval, and not read); and 105 ILCS 5/27-22 (renumbered, see above). The Postsecondary and Workforce Readiness
+    105 ILCS 5/2-3.206 is held as 2-3.210. Held by owner ruling 2026-12-05 under the apprenticeship scope rule (written once in _meta/domain.yml): 105 ILCS 5/2-3.175 (registered apprenticeship program: its text
+    ties the apprenticeship to a high school or public community college, a diploma and a graduation waiver, so it governs apprenticeship as part of a secondary and postsecondary program; Connecticut 10-21j and 10-21n
+    are held under the same rule). Named and not seeded: 105 ILCS 5/27-605 (the renumbered 27-22, required high school courses; printed at the School Code Article 27 page
+    https://www.ilga.gov/legislation/ILCS/details?MajorTopic=EDUCATION&Chapter=SCHOOLS&ActName=School Code.&ActID=1005&ChapterID=17&ChapAct=105+ILCS+5%2F&SeqStart=177500000&SeqEnd=193700000;
+    kept out by owner ruling 2026-12-05: general graduation requirements that name career and technical education, and in the 2026 compilation vocational education, only as one of several courses a student may choose,
+    and the page prints several versions of the section''s text (a ''(Text of Section from P.A. 104-803)'' version beside the other), so a cut would not be one text in force);
+    23 Ill. Adm. Code 27.500 (a section of Part 27 of Title 23; ISBE''s two-page teacher-of-record file, held as il-isbe-teacher-of-record-workplace-experience, says its assignability rules require the teacher of
+    record of a Group 5 CTE Workplace Experience course to hold credentials aligned to ISBE''s work-based learning expectations, and cites it with 23 Ill. Adm. Code 1.738 and the ISBE Work-Based Learning Manual, Appendix A.
+    There is no address for 27.500 printed in any held byte (the held Section 1.737 and 1.738 pages carry no link), so it was not requested: a guessed address is not allowed. It is not plainly CTE-specific on that evidence,
+    so it is left out by default (not requested, no network use in this run). The Title 23 part list was fetched by the earlier 2026-12-05 run but its bytes are not kept in the repo, so this run could not read an address from it; a later run that fetches that list may find the section; and 105 ILCS 5/27-22 (renumbered, see above). The Postsecondary and Workforce Readiness
     Act and the Dual Credit Quality Act (named in the plan) were not found: no section number or address for either was printed in any fetched byte, so none was requested.
     The Public Community College Act stays a stub: which of its sections are CTE is the owner''s choice. No ICCB rule was requested (ICCB''s site is not on www.ilga.gov).
     Part 1 of Title 23 lists 96 sections; only 1.737 and 1.738 were read.'
