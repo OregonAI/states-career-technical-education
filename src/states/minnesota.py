@@ -264,7 +264,8 @@ def notes(src, fmt, text):
                 "and so is each paragraph that is wholly bold italic, the state's mark for a pasted prompt, as the spec requires.")
     if host == "www.minnstate.edu":
         base = ("Text taken from the page's main content region: its heading and body, one line per paragraph, heading, "
-                "list item ('- ') and table row (cells joined by ' | '); an image that has alternative text is written "
+                "list item ('- ' for a bullet; an ordered item carries the marker the page prints for it: 1., a., A., i. or I.) "
+                "and table row (cells joined by ' | '); an image that has alternative text is written "
                 "as [Image: alt text]. The site header, page-menu dropdown, feedback panel, banner carousel, footer and scripts are removed.")
         if src.get("slice"):
             sl = src["slice"]

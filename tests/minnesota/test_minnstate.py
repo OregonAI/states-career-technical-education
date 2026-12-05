@@ -125,3 +125,9 @@ def test_a_whole_page_is_its_main_region_without_the_header_menu_feedback_panel_
     assert text.splitlines()[0] == "Section 4 - Minnesota Perkins Model"
     for furniture in ("Page Menu", "Apply Today", "Employee Resources", "jquery", "Submit Your Feedback"):
         assert furniture not in text
+
+
+def test_the_notes_describe_the_markers_an_ordered_list_prints():
+    """Procedure 3.36.1 prints `a.`, `A.` and `i.` for its lettered and roman lists (#97), so the notes name them."""
+    text = states.hook("minnesota", "notes")(dict(PROCEDURE_SRC, url="https://www.minnstate.edu/x.html"), "html", "")
+    assert "'- '" in text and "1., a., A., i. or I." in text
