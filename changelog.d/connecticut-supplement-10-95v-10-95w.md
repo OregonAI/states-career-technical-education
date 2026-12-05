@@ -1,0 +1,2 @@
+type: Added
+Connecticut: 2 statutes new in the 2026 Supplement of chapter 164, Sec. 10-95v (airframe and powerplant certificate program instructors in the Technical Education and Career System) and Sec. 10-95w (the system's five-year capital plan), by owner ruling of 2026-12-05. Each is cut from the Supplement page already held as a snapshot (sha256 149e9583...a7d0), so no request was made. Connecticut now holds 42 statute sections. Sec. 10-76q stays left out by the same ruling.
