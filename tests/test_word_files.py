@@ -1,7 +1,7 @@
 """Seams: src.ingest.derive / check for the instruments an agency publishes only as a Word file (.docx).
 The reader is the toolkit's (corpus_toolkit.docx_to_text, ADR-0020); its own behaviour is tested there. These
 are the tests of this repo's use of it: the Word path goes through it, a PowerPoint file is
-refused (an Excel file is read by src/xlsx_reader.py) with a clear error, and ingest and --check work for a Word file. Text is one line per paragraph,
+refused (an Excel file is read by the toolkit's xlsx_to_text) with a clear error, and ingest and --check work for a Word file. Text is one line per paragraph,
 heading, list item and table row, cells joined by ` | `.
 
 The fixture is real bytes fetched 2026-11-11 through the toolkit Fetcher: WaTech's Metadata Standard 187.10

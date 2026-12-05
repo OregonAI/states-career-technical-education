@@ -65,7 +65,7 @@ def conversion_notes(src: dict, fmt: str, text: str) -> str:
 
 def _hidden_skipped(text: str) -> str:
     """The notes sentence on hidden rows and columns, with the count the reader wrote at the end of the text."""
-    from src.xlsx_reader import HIDDEN_SKIPPED_PREFIX
+    from corpus_toolkit.xlsx_to_text import HIDDEN_SKIPPED_PREFIX
     for line in reversed(text.splitlines()):
         if line.startswith(HIDDEN_SKIPPED_PREFIX):
             rows, cols = (int(x.split()[0]) for x in line[len(HIDDEN_SKIPPED_PREFIX):].split(", "))
