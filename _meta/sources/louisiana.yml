@@ -902,10 +902,12 @@ sources:
   why_relevant: The form LCTCS provides for a college to request approval of a workforce program (industry-based credential
     or certificate of occupational completion).
 - id: la-wic-ibc-state-focus-list
+  sha256: "30a85f28541b12f488b446130b0df2d9cb23561f4d2063913d60894d65ddb7a6"
   url: https://www.laworks.net/Downloads/PR/WIC/IBC_StateFocusList.xlsx
   format: xlsx
   citation: Industry-Based Certification (IBC) State Focus List
-  title: IBC State Focus List (sheet 'State Focus List')
+  title: 'IBC State Focus List (workbook IBC_StateFocusList.xlsx: sheets ''State Focus List'' and ''LDOE Bundles'')'
+  identity_text: Louisiana Industry-Based Certification (IBC) State Focus List
   doc_type: procedure
   jurisdiction: louisiana
   issuing_body: Louisiana Workforce Investment Council (WIC), which LAC 28:CLXIII.101.C names as approving the statewide industry-based
@@ -914,16 +916,12 @@ sources:
   - credentials
   - level-secondary
   recheck: quarterly
-  stub: true
-  stub_reason: The list is published as a spreadsheet (.xlsx; the workbook has a sheet 'State Focus List' and a sheet 'LDOE
-    Bundles') and this corpus has no spreadsheet reader (src/ingest.py refuses xlsx). The file was fetched through the Fetcher
-    on 2026-12-04 (HTTP 200, 30,313 bytes) and its sheet names read. The spreadsheet address is printed on LDOE's Jump Start page
-    (doe.louisiana.gov/school-system-leaders/ccr/jump-start, fetched 2026-12-04), so fetching it was allowed. The PDF address that LCTCS's
-    Education, Training, and Student Affairs page prints ('IBC STATE FOCUS LIST', laworks.net .../IBC_StateFocusList.pdf) answered
-    404 on 2026-12-04; a 404 is not a withdrawal. A stub until a spreadsheet reader is added or the owner supplies a text form.
   why_relevant: The designation list that Bulletin 138 section 101.C makes binding for Jump Start (statewide industry-based
     certifications 'as approved by Louisiana's Workforce Investment Council') and that Bulletin 741 refers to as the industry-based
     certification state focus list.
+  currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 30,313 bytes, an Excel 2007+ workbook;
+    visible sheets: State Focus List; LDOE Bundles). The whole workbook is mirrored (the seed title named only its first sheet; the second,
+    ''LDOE Bundles'', prints ''Louisiana Industry-Based Certification Bundles'').'
 - id: watch-la-lac-index
   url: https://www.doa.la.gov/doa/osr/louisiana-administrative-code/
   format: html
