@@ -9,7 +9,8 @@ doc_type: policy
 citation: 'NYSED memo: Teaching staff who can deliver the instruction necessary to meet the CDOS Commencement
   Credential, the CDOS graduation pathway, and the 1.75 units of study in CTE required at the middle level'
 authority_level: ''
-issuing_body: New York State Education Department, Office of Career and Technical Education
+issuing_body: New York State Education Department, Office of Curriculum and Instruction and Office of
+  Career and Technical Education (CTE)
 source_url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/who-can-teach-cte-memo.pdf
 source_format: pdf
 retrieved: '2026-12-05'
@@ -18,9 +19,10 @@ effective_date: null
 source_version: July 2018
 status: current
 content_mode: verbatim
-conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
+conversion_notes: 'Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
-  letters).
+  letters). The text holds private-use characters, written as pdftotext extracted them from the PDF''s
+  symbol-font glyphs and not changed here (the words around them are intact): U+F0B7 x10.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -115,4 +117,4 @@ at emscurric@nysed.gov
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters).
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). The text holds private-use characters, written as pdftotext extracted them from the PDF's symbol-font glyphs and not changed here (the words around them are intact): U+F0B7 x10.

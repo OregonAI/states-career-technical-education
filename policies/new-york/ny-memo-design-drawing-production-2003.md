@@ -7,7 +7,8 @@ title: Design and Drawing for Production
 doc_type: policy
 citation: 'NYSED memo: Design and Drawing for Production'
 authority_level: ''
-issuing_body: New York State Education Department, Office of Career and Technical Education
+issuing_body: New York State Education Department, OFFICE OF ELEMENTARY, MIDDLE, SECONDARY AND CONTINUING
+  EDUCATION, ASSISTANT COMMISSIONER FOR CURRICULUM AND INSTRUCTIONAL SUPPORT
 source_url: https://www.nysed.gov/sites/default/files/career-technical-education/memo/design-and-drawing-for-production-memo-to-the-field-august-2003.pdf
 source_format: pdf
 retrieved: '2026-12-05'

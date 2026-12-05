@@ -8,7 +8,7 @@ doc_type: rule
 citation: '8 NYCRR 100.5(d)(6): Career and technical education program option'
 authority_level: ''
 issuing_body: New York State Education Department (Regulations of the Commissioner of Education)
-source_url: https://www.nysed.gov/standards-instruction/diploma-requirements-part-1005
+source_url: https://www.nysed.gov/standards-instruction/diploma-requirements-section-1005
 source_format: html
 retrieved: '2026-12-05'
 source_sha256: 33e68860d33c879b05b0e192ccfc3d65ba8794581934027b5266c06d16878fd9
@@ -22,9 +22,9 @@ conversion_notes: 'Text taken from the Department''s Part 100 page for the secti
   Career and technical education program option.'' to the line before ''7. Appeals process on Regents
   examinations passing score to meet Regents diploma requirements.'', one line per paragraph or list item,
   as the page prints them. The page''s menus, its contents list and its disclaimer are outside the cut.
-  The Department''s Part 100 page prints a disclaimer that its copy is unofficial and that the official
-  text is Title 8 of the Official Compilation of Codes, Rules and Regulations of the State of New York
-  and the State Register. The page prints no effective date.'
+  The Part 100 index page (watch-ny-part-100-index) printed this section''s address as https://www.nysed.gov/standards-instruction/diploma-requirements-part-1005,
+  which was requested once and redirected to the address in the url field, the page''s own canonical address
+  (its bytes print it). The page prints no effective date.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -89,4 +89,4 @@ The regulation that sets up the CTE program option: the specialized and integrat
 
 ## Curator notes
 
-Text taken from the Department's Part 100 page for the section (its own unofficial copy of 8 NYCRR; the page's disclaimer says the official text is Title 8 of the Official Compilation of Codes, Rules and Regulations of the State of New York and the State Register): the lines from '6. Career and technical education program option.' to the line before '7. Appeals process on Regents examinations passing score to meet Regents diploma requirements.', one line per paragraph or list item, as the page prints them. The page's menus, its contents list and its disclaimer are outside the cut. The Department's Part 100 page prints a disclaimer that its copy is unofficial and that the official text is Title 8 of the Official Compilation of Codes, Rules and Regulations of the State of New York and the State Register. The page prints no effective date.
+Text taken from the Department's Part 100 page for the section (its own unofficial copy of 8 NYCRR; the page's disclaimer says the official text is Title 8 of the Official Compilation of Codes, Rules and Regulations of the State of New York and the State Register): the lines from '6. Career and technical education program option.' to the line before '7. Appeals process on Regents examinations passing score to meet Regents diploma requirements.', one line per paragraph or list item, as the page prints them. The page's menus, its contents list and its disclaimer are outside the cut. The Part 100 index page (watch-ny-part-100-index) printed this section's address as https://www.nysed.gov/standards-instruction/diploma-requirements-part-1005, which was requested once and redirected to the address in the url field, the page's own canonical address (its bytes print it). The page prints no effective date.

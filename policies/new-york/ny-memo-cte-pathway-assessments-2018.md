@@ -7,7 +7,8 @@ title: Process for the approval of CTE Pathway Assessments
 doc_type: policy
 citation: 'NYSED memo: Process for the approval of CTE Pathway Assessments'
 authority_level: ''
-issuing_body: New York State Education Department, Office of Career and Technical Education
+issuing_body: New York State Education Department, Office of Curriculum and Instruction and Office of
+  Career and Technical Education (CTE)
 source_url: https://www.nysed.gov/sites/default/files/career-technical-education/memo/field-memo-cte-pathway-assessment-approval-2018.pdf
 source_format: pdf
 retrieved: '2026-12-05'

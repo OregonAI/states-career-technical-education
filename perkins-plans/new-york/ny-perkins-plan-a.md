@@ -11,7 +11,7 @@ issuing_body: New York State Education Department
 source_url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/final-revised-perkins-v-new-york-states-four-year-plan.pdf
 source_format: pdf
 retrieved: '2026-12-05'
-source_sha256: 230a3e81b6766d05f72388e9729068d9c244546b54d9fb44640fb03f3c30dbff
+source_sha256: ebdfdb521a7d8d55eaba450e8ee61a2c28668e1b1a4d31be2b42f182bbbaf4b3
 effective_date: null
 source_version: ''
 status: current
@@ -19,21 +19,26 @@ content_mode: verbatim
 conversion_notes: 'Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
   letters). This document is one block of the plan''s PDF: the printed lines from ''The University of
-  the State of New York'' to the line before ''B. PROGRAM ADMINISTRATION AND IMPLEMENTATION''. The lines
-  under each heading in which the plan retypes the federal Plan Guide''s prompts (italic type, ending
-  in a ''(Section 122(d)(n) of Perkins V)'' citation) are not mirrored: the Guide''s prompt wording is
-  left out of a plan''s text (spec, Perkins plans 2). The plan''s own headings, its answers, the Guide''s
-  statutory text boxes and the statutes it quotes stay; where the plan prints a Guide prompt as a heading
-  in its heading style, the heading stays. Read from the PDF that the Perkins Overview page (https://www.nysed.gov/career-technical-education/perkins-overview,
-  fetched through the Fetcher on 2026-12-05) links as ''Read the updated Perkins V State Plan here (11/1/24)''.
-  The cover prints ''New York State Perkins V Plan: 2020-21 to 2023-2024''; the PDF is 90 pages (created
-  2024-11-04 by its metadata) and says its revisions to the 2020-2024 plan went to the Board of Regents,
-  with public hearings on November 12 and December 3, 2024, and that revisions were to be submitted to
-  the U.S. Department of Education in May 2025. No page fetched in this run says the Department approved
-  a revised plan, and no page prints the ''New York State Perkins V Plan: 2025 Revised Edition'' title
-  the ticket''s search snippets showed: whether this is the plan in force is UNVERIFIED. The file name
-  (final-revised-perkins-v-new-york-states-four-year-plan.pdf) and the Overview page''s ''(11/1/24)''
-  are all the edition evidence.'
+  the State of New York'' to the line before ''B. PROGRAM ADMINISTRATION AND IMPLEMENTATION''. The federal
+  Plan Guide''s prompt wording, which the plan retypes under its headings, is not mirrored (spec, Perkins
+  plans 2): the lines were chosen by their place and type on each PDF page (src/states/new-york.py), most
+  in italic type and a few in regular type. The plan''s own headings, its answers, the Guide''s statutory
+  text boxes and the statutes it quotes stay. One line the plan sets in bold, the Guide''s instruction
+  under A3 (''You must include a summary of the above recommendations and the eligible agency''s response
+  to such recommendations in the State plan'', PDF page 9), is left out with them. Read from the PDF that
+  the Perkins Overview page (https://www.nysed.gov/career-technical-education/perkins-overview, fetched
+  through the Fetcher on 2026-12-05) links as ''Read the updated Perkins V State Plan here (11/1/24)''.
+  The cover prints ''New York State Perkins V Plan: 2020-21 to 2023-2024''. The PDF is 90 pages; its metadata
+  gives a creation date of 2024-11-04 (modified the same day), but its text is later than that date: under
+  ''Updated Revision Work 2025'' it reports the public hearings of November 12 and December 3, 2024 as
+  held, so the text reports hearings through 2024-12-03, and it refers to ''the May 2025 submission of
+  revisions to USDOE'' (the U.S. Department of Education). No page fetched in this run says the U.S. Department
+  of Education approved a revised plan, and no page prints the ''New York State Perkins V Plan: 2025 Revised
+  Edition'' title the ticket''s search snippets showed: whether this is the plan in force is UNVERIFIED.
+  The file name (final-revised-perkins-v-new-york-states-four-year-plan.pdf) and the Overview page''s
+  ''(11/1/24)'' are all the edition evidence. The text holds private-use characters, written as pdftotext
+  extracted them from the PDF''s symbol-font glyphs and not changed here (the words around them are intact):
+  U+F0A7 x3.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -337,9 +342,6 @@ review, two public hearings were conducted. One in-person hearing was held in Ne
 during the duration of the public comment period.
 
                                                                                       8
-
-          You must include a summary of the above recommendations and the eligible agency’s response
-          to such recommendations in the State plan [Sec. 122(a)(3)]
 
      SUMMARY OF PUBLIC COMMENTS
 
@@ -789,4 +791,4 @@ asked to address these special populations?
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). This document is one block of the plan's PDF: the printed lines from 'The University of the State of New York' to the line before 'B. PROGRAM ADMINISTRATION AND IMPLEMENTATION'. The lines under each heading in which the plan retypes the federal Plan Guide's prompts (italic type, ending in a '(Section 122(d)(n) of Perkins V)' citation) are not mirrored: the Guide's prompt wording is left out of a plan's text (spec, Perkins plans 2). The plan's own headings, its answers, the Guide's statutory text boxes and the statutes it quotes stay; where the plan prints a Guide prompt as a heading in its heading style, the heading stays. Read from the PDF that the Perkins Overview page (https://www.nysed.gov/career-technical-education/perkins-overview, fetched through the Fetcher on 2026-12-05) links as 'Read the updated Perkins V State Plan here (11/1/24)'. The cover prints 'New York State Perkins V Plan: 2020-21 to 2023-2024'; the PDF is 90 pages (created 2024-11-04 by its metadata) and says its revisions to the 2020-2024 plan went to the Board of Regents, with public hearings on November 12 and December 3, 2024, and that revisions were to be submitted to the U.S. Department of Education in May 2025. No page fetched in this run says the Department approved a revised plan, and no page prints the 'New York State Perkins V Plan: 2025 Revised Edition' title the ticket's search snippets showed: whether this is the plan in force is UNVERIFIED. The file name (final-revised-perkins-v-new-york-states-four-year-plan.pdf) and the Overview page's '(11/1/24)' are all the edition evidence.
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). This document is one block of the plan's PDF: the printed lines from 'The University of the State of New York' to the line before 'B. PROGRAM ADMINISTRATION AND IMPLEMENTATION'. The federal Plan Guide's prompt wording, which the plan retypes under its headings, is not mirrored (spec, Perkins plans 2): the lines were chosen by their place and type on each PDF page (src/states/new-york.py), most in italic type and a few in regular type. The plan's own headings, its answers, the Guide's statutory text boxes and the statutes it quotes stay. One line the plan sets in bold, the Guide's instruction under A3 ('You must include a summary of the above recommendations and the eligible agency's response to such recommendations in the State plan', PDF page 9), is left out with them. Read from the PDF that the Perkins Overview page (https://www.nysed.gov/career-technical-education/perkins-overview, fetched through the Fetcher on 2026-12-05) links as 'Read the updated Perkins V State Plan here (11/1/24)'. The cover prints 'New York State Perkins V Plan: 2020-21 to 2023-2024'. The PDF is 90 pages; its metadata gives a creation date of 2024-11-04 (modified the same day), but its text is later than that date: under 'Updated Revision Work 2025' it reports the public hearings of November 12 and December 3, 2024 as held, so the text reports hearings through 2024-12-03, and it refers to 'the May 2025 submission of revisions to USDOE' (the U.S. Department of Education). No page fetched in this run says the U.S. Department of Education approved a revised plan, and no page prints the 'New York State Perkins V Plan: 2025 Revised Edition' title the ticket's search snippets showed: whether this is the plan in force is UNVERIFIED. The file name (final-revised-perkins-v-new-york-states-four-year-plan.pdf) and the Overview page's '(11/1/24)' are all the edition evidence. The text holds private-use characters, written as pdftotext extracted them from the PDF's symbol-font glyphs and not changed here (the words around them are intact): U+F0A7 x3.

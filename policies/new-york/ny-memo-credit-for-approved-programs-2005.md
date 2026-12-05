@@ -7,7 +7,8 @@ title: Credit for Approved Career and Technical Education (CTE) Programs
 doc_type: policy
 citation: 'NYSED memo: Credit for Approved Career and Technical Education (CTE) Programs'
 authority_level: ''
-issuing_body: New York State Education Department, Office of Career and Technical Education
+issuing_body: New York State Education Department, Office for Elementary, Middle, Secondary and Continuing
+  Education
 source_url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/11-23-2005-memo-on-cte-credit.pdf
 source_format: pdf
 retrieved: '2026-12-05'

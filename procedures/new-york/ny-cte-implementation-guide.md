@@ -19,7 +19,8 @@ content_mode: verbatim
 conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
   letters). The PDF's metadata gives creation and modification dates of October 18, 2022; the file prints
-  no date. The Guidelines page (ny-cte-program-approval-guidelines) links it as the Implementation Guide.
+  no date. The Guidelines page (watch-ny-cte-program-approval-guidelines) links it as the Implementation
+  Guide.
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -1413,4 +1414,4 @@ CTE Technical Assistance Center
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). The PDF's metadata gives creation and modification dates of October 18, 2022; the file prints no date. The Guidelines page (ny-cte-program-approval-guidelines) links it as the Implementation Guide.
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). The PDF's metadata gives creation and modification dates of October 18, 2022; the file prints no date. The Guidelines page (watch-ny-cte-program-approval-guidelines) links it as the Implementation Guide.

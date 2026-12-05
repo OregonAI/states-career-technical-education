@@ -8,7 +8,8 @@ doc_type: policy
 citation: 'NYSED memo: Upcoming Changes Regarding the Collection of Career and Technical Education (CTE)
   Data'
 authority_level: ''
-issuing_body: New York State Education Department, Office of Career and Technical Education
+issuing_body: New York State Education Department, Information and Reporting Services (Director of Educational
+  Data and Research) and Curriculum and Instruction (Director of Curriculum and Instruction)
 source_url: https://www.nysed.gov/sites/default/files/career-technical-education/memo/upcoming-changes-regarding-cte-sirs-data-july-2019-memo.pdf
 source_format: pdf
 retrieved: '2026-12-05'

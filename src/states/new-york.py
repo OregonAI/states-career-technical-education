@@ -5,6 +5,7 @@ cuts the shared `perkins_pdf`. Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
 import re
+from collections import Counter
 
 from src import html_reader, perkins_pdf
 from src.ingest_common import _squash
@@ -33,9 +34,11 @@ def rule_page_to_text(raw: bytes, slice_: dict) -> str:
     is not printed is an error, and so is a `section_start` printed more than once: which one opens the cut would be a guess."""
     lines = html_reader.render(_content_column(raw))
     a, b = perkins_pdf.cut_lines(lines, slice_, what="page")
-    want = [_squash(m) for m in slice_["section_start"].split("\n") if m.strip()]
-    used = [_squash(line) for line in lines if line.strip()]
-    if sum(used[i:i + len(want)] == want for i in range(len(used) - len(want) + 1)) > 1:
+    try:                                              # the same marker once more after the first one: which opens the cut?
+        perkins_pdf.cut_lines(lines[a + 1:], {**slice_, "section_end_before": END_OF_FILE}, END_OF_FILE, what="page")
+    except ValueError:
+        pass
+    else:
         raise ValueError(f"section_start {slice_['section_start']!r} is printed more than once on the page, so which one "
                          f"starts the cut would be a guess")
     return "\n".join(line.strip() if i == 0 else line for i, line in enumerate(lines[a:b])).rstrip() + "\n"
@@ -58,8 +61,10 @@ _PROMPT_SPANS = {
     66: [(202, 466), (640, 700), (808, 828)], 67: [(138, 198), (318, 338), (413, 434)], 70: [(253, 294), (335, 355)],
     73: [(578, 658), (699, 820)],
 }
-# Two prompts (B2 h, C2) are retyped in the plan's regular type, not italic: read without the italic test.
-_PLAIN_PROMPT_SPANS = {50: [(961, 981)], 60: [(140, 160)]}
+# Prompts the plan retypes in its regular or bold type, not italic, are read without the italic test: B2 h and C2, the stem of B3 a
+# (PDF page 52, regular type), the D3 c prompt (page 68, regular type) and the Guide's bold instruction under A3 (page 9, "You must
+# include a summary of the above recommendations ... [Sec. 122(a)(3)]").
+_PLAIN_PROMPT_SPANS = {9: [(106, 126)], 50: [(961, 981)], 52: [(119, 139)], 60: [(140, 160)], 68: [(568, 678)]}
 END_OF_FILE = "(end of file)"
 _PLAN_BLOCKS = {                                    # the markers the plan's blocks are cut at (the seed entries' slices)
     ("The University of the State of New York", "B. PROGRAM ADMINISTRATION AND IMPLEMENTATION"),
@@ -171,20 +176,46 @@ def notes(src, fmt, text):
             "lead to are not part of the text.")
 
 
+_PRIVATE_USE = re.compile("[\ue000-\uf8ff]")
+
+
+def _private_use(text: str) -> str:
+    """The sentence on private-use characters (code points with no assigned meaning, which pdftotext writes for a symbol-font
+    glyph such as a list bullet): each by code point and count, kept as extracted. Empty when the text has none."""
+    found = sorted(Counter(_PRIVATE_USE.findall(text)).items())
+    if not found:
+        return ""
+    return (" The text holds private-use characters, written as pdftotext extracted them from the PDF's symbol-font glyphs and not "
+            "changed here (the words around them are intact): " + ", ".join(f"U+{ord(c):04X} x{n}" for c, n in found) + ".")
+
+
+def _plan_notes(sl: dict) -> str:
+    mark = lambda m: " ".join(m.split())
+    out = (f" This document is one block of the plan's PDF: the printed lines from '{mark(sl['section_start'])}' to the line "
+           + ("at the end of the file." if sl["section_end_before"] == END_OF_FILE else f"before '{mark(sl['section_end_before'])}'."))
+    if sl["section_end_before"] == END_OF_FILE:
+        return (out + " No prompt line is left out of this block: the Statutory Assurances and the EDGAR certifications are text the "
+                      "eligible agency certifies and are mirrored with the budget, the performance levels and the attachments. "
+                      "Pages 81 to 85 of the PDF hold screenshots of the public-hearing announcements; the PDF carries an OCR text "
+                      "layer over them, which is read as the file gives it, misreadings included (such as 'PERKINS V STATE P LAN "
+                      "PUB,LIC').")
+    out += (" The federal Plan Guide's prompt wording, which the plan retypes under its headings, is not mirrored (spec, Perkins plans "
+            "2): the lines were chosen by their place and type on each PDF page (src/states/new-york.py), most in italic type and a "
+            "few in regular type. The plan's own headings, its answers, the Guide's statutory text boxes and the statutes it quotes stay.")
+    if sl["section_start"] == "The University of the State of New York":
+        out += (" One line the plan sets in bold, the Guide's instruction under A3 ('You must include a summary of the above "
+                "recommendations and the eligible agency's response to such recommendations in the State plan', PDF page 9), is "
+                "left out with them.")
+    else:
+        out += (" A Guide prompt that the plan sets in its heading type, on the same printed line as the plan's own label, is not "
+                "removed (a line cut cannot separate the two): it stays in the text.")
+    return out
+
+
 def extra_notes(src, fmt, text, eff, version):
     out = ""
     if src["doc_type"] == "perkins_plan" and (sl := src.get("slice")):
-        mark = lambda m: " ".join(m.split())
-        out += (f" This document is one block of the plan's PDF: the printed lines from '{mark(sl['section_start'])}' to the line "
-                + ("at the end of the file." if sl["section_end_before"] == END_OF_FILE
-                   else f"before '{mark(sl['section_end_before'])}'.")
-                + " The lines under each heading in which the plan retypes the federal Plan Guide's prompts (italic type, ending in a "
-                  "'(Section 122(d)(n) of Perkins V)' citation) are not mirrored: the Guide's prompt wording is left out of a plan's "
-                  "text (spec, Perkins plans 2). The plan's own headings, its answers, the Guide's statutory text boxes and the statutes "
-                  "it quotes stay; where the plan prints a Guide prompt as a heading in its heading style, the heading stays.")
-        if sl["section_end_before"] == END_OF_FILE:
-            out += (" Pages 81 to 85 of the PDF hold screenshots of the public-hearing announcements; the PDF carries an OCR text layer "
-                    "over them, which is read as the file gives it, misreadings included (such as 'PERKINS V STATE P LAN PUB,LIC').")
+        out += _plan_notes(sl)
     if src.get("currency_note"):
         out += " " + src["currency_note"].strip()
-    return out
+    return out + _private_use(text)

@@ -9,10 +9,11 @@
 # manuals; the Middle Level and Technology Education pages printed the Part 100 index, which printed the addresses of sections 100.4 and 100.5 (the Department's own copies).
 # Two addresses the Middle Level and Technology Education pages print (/curriculum-instruction/1004-... and /1005-...) redirected to the Part 100 index and to the Standards and
 # Instruction home page, neither a regulation; the Part 100 index printed the section pages' addresses (/standards-instruction/...-part-1004 and -part-1005), which were requested
-# next and redirect to the pages' current addresses (-section-1004 and -section-1005): the source_url of the two rules is the address the index printed.
+# next and redirect to the pages' current addresses (-section-1004 and -section-1005): the url of the two rules is the address their bytes were served from (the page's own canonical address), as for Ohio, Rhode Island and Wisconsin; the index's address is named in each rule's currency_note.
 # New York files Perkins alone, so its plan is cut from the Department's own PDF, not from the DOL WIOA portal; the portal was not asked. The PDF marks the Plan Guide's blocks A to D,
-# so the plan is five documents (A, B, C, D and the forms and attachments), each cut at the plan's own heading lines (spec, Perkins plans 1); the Guide's prompt lines are left out by the
-# state's hook (src/states/new-york.py: the italic lines inside the vertical spans it lists, 192 printed lines). Each plan document's snapshot is the one PDF, as for North Dakota.
+# so the plan is five entries (A, B, C, D and the forms and attachments), each cut at the plan's own heading lines (spec, Perkins plans 1); the Guide's prompt lines are left out by the
+# state's hook (src/states/new-york.py: the lines inside the vertical spans it lists, 201 printed lines). Each plan entry's snapshot is the one PDF, as for North Dakota. Blocks B, C and D are stubs: the plan sets some Guide prompts in its heading type on the printed line of its own label, which a whole-line removal cannot separate (wave 7 and 8 rule); A and the forms and attachments are documents.
+# Fix pass 2026-12-05 (review of the first ingest): Guide prompt lines missed in plain or bold type were added to the hook; blocks B, C and D became stubs; issuing bodies were copied from the memos' heads; private-use characters are disclosed in the notes; the rules' url is the served address; six index and evidence pages are watched with snapshots (taken from the first pass's bytes, tied to its request log by address and length: no request was made in the fix pass); two thin pages (the program approval Guidelines page and the Archived Perkins Materials page) became watched pages.
 # Which plan is in force is not established by any fetched byte (see the currency_note of the plan documents): the PDF the Overview page calls the updated plan (11/1/24) is held.
 # Reproduction: the Department's terms of use (https://www.nysed.gov/terms-of-use, fetched 2026-12-05) grant permission to copy, use and distribute its materials for personal, private
 # and educational purposes, not for profit or commercial use, with credit to the Department, and print no notice against automated clients. This corpus is a non-commercial reference
@@ -49,19 +50,19 @@ sources:
     Department''s own posted PDF (spec, Perkins plans 1, 4). The 90-page file marks the Plan Guide''s blocks, so it is cut at its own block headings
     (spec, Perkins plans 1); this document is the cover, the table of contents and Part A of the plan: how the plan was developed with stakeholders,
     the consultation with the Governor and other state agencies, and the public comment on it, with the summary of public comments.'
-  currency_note: 'Read from the PDF that the Perkins Overview page (https://www.nysed.gov/career-technical-education/perkins-overview, fetched
-    through the Fetcher on 2026-12-05) links as ''Read the updated Perkins V State Plan here (11/1/24)''. The cover prints ''New York State Perkins
-    V Plan: 2020-21 to 2023-2024''; the PDF is 90 pages (created 2024-11-04 by its metadata) and says its revisions to the 2020-2024 plan went
-    to the Board of Regents, with public hearings on November 12 and December 3, 2024, and that revisions were to be submitted to the U.S. Department
-    of Education in May 2025. No page fetched in this run says the Department approved a revised plan, and no page prints the ''New York State
-    Perkins V Plan: 2025 Revised Edition'' title the ticket''s search snippets showed: whether this is the plan in force is UNVERIFIED. The file
-    name (final-revised-perkins-v-new-york-states-four-year-plan.pdf) and the Overview page''s ''(11/1/24)'' are all the edition evidence.'
+  currency_note: 'Read from the PDF that the Perkins Overview page (https://www.nysed.gov/career-technical-education/perkins-overview, fetched through the
+    Fetcher on 2026-12-05) links as ''Read the updated Perkins V State Plan here (11/1/24)''. The cover prints ''New York State Perkins V Plan: 2020-21 to
+    2023-2024''. The PDF is 90 pages; its metadata gives a creation date of 2024-11-04 (modified the same day), but its text is later than that date: under
+    ''Updated Revision Work 2025'' it reports the public hearings of November 12 and December 3, 2024 as held, so the text reports hearings through 2024-12-03,
+    and it refers to ''the May 2025 submission of revisions to USDOE'' (the U.S. Department of Education). No page fetched in this run says the U.S. Department
+    of Education approved a revised plan, and no page prints the ''New York State Perkins V Plan: 2025 Revised Edition'' title the ticket''s search snippets
+    showed: whether this is the plan in force is UNVERIFIED. The file name (final-revised-perkins-v-new-york-states-four-year-plan.pdf) and the Overview page''s
+    ''(11/1/24)'' are all the edition evidence.'
   jurisdiction: new-york
   slice:
     section_start: The University of the State of New York
     section_end_before: B. PROGRAM ADMINISTRATION AND IMPLEMENTATION
 - id: ny-perkins-plan-b
-  sha256: "010f87b626e1b94b18296f41df89c514353f4dcc1f0951e2710b340247d5d13f"
   url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/final-revised-perkins-v-new-york-states-four-year-plan.pdf
   format: pdf
   citation: 'New York State Perkins V Plan: 2020-21 to 2023-2024, Part B'
@@ -84,25 +85,36 @@ sources:
   - level-postsecondary
   - level-adult
   - level-middle-grades
+  stub: true
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2), as the
+    wave 7 and 8 stubs were. After src/states/new-york.py removes every Guide prompt line it can tell apart by place and type on the PDF page, this block
+    still carries Guide prompt wording that the plan sets in its heading type (19-point italic) on the same printed line as the plan''s own label, so removing
+    whole lines would also remove the state''s label, and the shared reader (src/perkins_pdf.py) removes whole lines only. The lines: B3a i (PDF page 52,
+    1 line, ''B3a i. will be provided with equal access to activities assisted under this Act;''), B3a ii (PDF page 55, 2 lines, from ''B3a ii. will not be
+    discriminated against on the basis of status as a member of a special'') and B3a v (PDF page 56, 2 lines, from ''B3a v. will be provided instruction and
+    work-based learning opportunities in integrated'', ending ''(Section 122(d)(9) of Perkins V)''). The owner has not ruled whether such lines stay as headings,
+    go with their labels, or are cut inside the line. The PDF was fetched through the Fetcher on 2026-12-05 (HTTP 200, 2,390,193 bytes, sha256 082b98b8b4feae7b7fbbfb941686135b04caec73a6148c9c7a753ef9ab9f04dc);
+    its snapshot is kept at _meta/snapshots/ny-perkins-plan-b.pdf (the same file as the other four blocks'' snapshots), and the module''s cut of this block
+    is tested, so the block can become a document once the owner rules.'
   why_relevant: 'New York files Perkins alone (WIOA 2024 is combined without Perkins, per the ticket), so the plan of record is the Education
     Department''s own posted PDF (spec, Perkins plans 1, 4). The 90-page file marks the Plan Guide''s blocks, so it is cut at its own block headings
     (spec, Perkins plans 1); this document is Part B of the plan: the state''s workforce development activities, its vision and strategy, the
     use of state leadership funds, the program approval process and criteria for locally developed programs of study, expanding access for special
     populations, employability skills, the section 122(d)(4)(C) items, dual enrollment, size, scope and quality definitions, special populations
     and the preparation of teachers and faculty.'
-  currency_note: 'Read from the PDF that the Perkins Overview page (https://www.nysed.gov/career-technical-education/perkins-overview, fetched
-    through the Fetcher on 2026-12-05) links as ''Read the updated Perkins V State Plan here (11/1/24)''. The cover prints ''New York State Perkins
-    V Plan: 2020-21 to 2023-2024''; the PDF is 90 pages (created 2024-11-04 by its metadata) and says its revisions to the 2020-2024 plan went
-    to the Board of Regents, with public hearings on November 12 and December 3, 2024, and that revisions were to be submitted to the U.S. Department
-    of Education in May 2025. No page fetched in this run says the Department approved a revised plan, and no page prints the ''New York State
-    Perkins V Plan: 2025 Revised Edition'' title the ticket''s search snippets showed: whether this is the plan in force is UNVERIFIED. The file
-    name (final-revised-perkins-v-new-york-states-four-year-plan.pdf) and the Overview page''s ''(11/1/24)'' are all the edition evidence.'
+  currency_note: 'Read from the PDF that the Perkins Overview page (https://www.nysed.gov/career-technical-education/perkins-overview, fetched through the
+    Fetcher on 2026-12-05) links as ''Read the updated Perkins V State Plan here (11/1/24)''. The cover prints ''New York State Perkins V Plan: 2020-21 to
+    2023-2024''. The PDF is 90 pages; its metadata gives a creation date of 2024-11-04 (modified the same day), but its text is later than that date: under
+    ''Updated Revision Work 2025'' it reports the public hearings of November 12 and December 3, 2024 as held, so the text reports hearings through 2024-12-03,
+    and it refers to ''the May 2025 submission of revisions to USDOE'' (the U.S. Department of Education). No page fetched in this run says the U.S. Department
+    of Education approved a revised plan, and no page prints the ''New York State Perkins V Plan: 2025 Revised Edition'' title the ticket''s search snippets
+    showed: whether this is the plan in force is UNVERIFIED. The file name (final-revised-perkins-v-new-york-states-four-year-plan.pdf) and the Overview page''s
+    ''(11/1/24)'' are all the edition evidence.'
   jurisdiction: new-york
   slice:
     section_start: B. PROGRAM ADMINISTRATION AND IMPLEMENTATION
     section_end_before: C. FISCAL RESPONSIBILITY
 - id: ny-perkins-plan-c
-  sha256: "010f87b626e1b94b18296f41df89c514353f4dcc1f0951e2710b340247d5d13f"
   url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/final-revised-perkins-v-new-york-states-four-year-plan.pdf
   format: pdf
   citation: 'New York State Perkins V Plan: 2020-21 to 2023-2024, Part C'
@@ -125,23 +137,33 @@ sources:
   - level-postsecondary
   - level-adult
   - level-middle-grades
+  stub: true
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2), as the
+    wave 7 and 8 stubs were. After src/states/new-york.py removes every Guide prompt line it can tell apart by place and type on the PDF page, this block
+    still carries Guide prompt wording that the plan sets in its heading type (19-point italic) on the same printed line as the plan''s own label, so removing
+    whole lines would also remove the state''s label, and the shared reader (src/perkins_pdf.py) removes whole lines only. The lines: C2a (PDF page 60, 4
+    lines, from ''C2a.Secondary: among career and technical education at the secondary level, or career and'') and C2b (PDF page 60, 4 lines, from ''C2b and
+    among any consortia that may be formed among secondary schools and eligible'', ending ''(Section 122(d)(8) of Perkins V)''). The owner has not ruled whether
+    such lines stay as headings, go with their labels, or are cut inside the line. The PDF was fetched through the Fetcher on 2026-12-05 (HTTP 200, 2,390,193
+    bytes, sha256 082b98b8b4feae7b7fbbfb941686135b04caec73a6148c9c7a753ef9ab9f04dc); its snapshot is kept at _meta/snapshots/ny-perkins-plan-c.pdf (the same
+    file as the other four blocks'' snapshots), and the module''s cut of this block is tested, so the block can become a document once the owner rules.'
   why_relevant: 'New York files Perkins alone (WIOA 2024 is combined without Perkins, per the ticket), so the plan of record is the Education
     Department''s own posted PDF (spec, Perkins plans 1, 4). The 90-page file marks the Plan Guide''s blocks, so it is cut at its own block headings
     (spec, Perkins plans 1); this document is Part C of the plan: how recipients are approved for funds, how section 111 funds are distributed
     between secondary and postsecondary, the allocation formulas, the waivers, the reserve fund and the state''s fiscal effort.'
-  currency_note: 'Read from the PDF that the Perkins Overview page (https://www.nysed.gov/career-technical-education/perkins-overview, fetched
-    through the Fetcher on 2026-12-05) links as ''Read the updated Perkins V State Plan here (11/1/24)''. The cover prints ''New York State Perkins
-    V Plan: 2020-21 to 2023-2024''; the PDF is 90 pages (created 2024-11-04 by its metadata) and says its revisions to the 2020-2024 plan went
-    to the Board of Regents, with public hearings on November 12 and December 3, 2024, and that revisions were to be submitted to the U.S. Department
-    of Education in May 2025. No page fetched in this run says the Department approved a revised plan, and no page prints the ''New York State
-    Perkins V Plan: 2025 Revised Edition'' title the ticket''s search snippets showed: whether this is the plan in force is UNVERIFIED. The file
-    name (final-revised-perkins-v-new-york-states-four-year-plan.pdf) and the Overview page''s ''(11/1/24)'' are all the edition evidence.'
+  currency_note: 'Read from the PDF that the Perkins Overview page (https://www.nysed.gov/career-technical-education/perkins-overview, fetched through the
+    Fetcher on 2026-12-05) links as ''Read the updated Perkins V State Plan here (11/1/24)''. The cover prints ''New York State Perkins V Plan: 2020-21 to
+    2023-2024''. The PDF is 90 pages; its metadata gives a creation date of 2024-11-04 (modified the same day), but its text is later than that date: under
+    ''Updated Revision Work 2025'' it reports the public hearings of November 12 and December 3, 2024 as held, so the text reports hearings through 2024-12-03,
+    and it refers to ''the May 2025 submission of revisions to USDOE'' (the U.S. Department of Education). No page fetched in this run says the U.S. Department
+    of Education approved a revised plan, and no page prints the ''New York State Perkins V Plan: 2025 Revised Edition'' title the ticket''s search snippets
+    showed: whether this is the plan in force is UNVERIFIED. The file name (final-revised-perkins-v-new-york-states-four-year-plan.pdf) and the Overview page''s
+    ''(11/1/24)'' are all the edition evidence.'
   jurisdiction: new-york
   slice:
     section_start: C. FISCAL RESPONSIBILITY
     section_end_before: 'PART D: ACCOUNTABILITY FOR RESULTS'
 - id: ny-perkins-plan-d
-  sha256: "010f87b626e1b94b18296f41df89c514353f4dcc1f0951e2710b340247d5d13f"
   url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/final-revised-perkins-v-new-york-states-four-year-plan.pdf
   format: pdf
   citation: 'New York State Perkins V Plan: 2020-21 to 2023-2024, Part D'
@@ -164,17 +186,33 @@ sources:
   - level-postsecondary
   - level-adult
   - level-middle-grades
+  stub: true
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2), as the
+    wave 7 and 8 stubs were. After src/states/new-york.py removes every Guide prompt line it can tell apart by place and type on the PDF page, this block
+    still carries Guide prompt wording that the plan sets in its heading type (19-point italic) on the same printed line as the plan''s own label, so removing
+    whole lines would also remove the state''s label, and the shared reader (src/perkins_pdf.py) removes whole lines only. The lines: D3b (PDF page 68, 2
+    lines, from ''D3 b an explanation for the State determined levels of performance that meet each of the'', ending ''(Section 113(b)(3)(A)(i)(III) of Perkins
+    V)''), and the footnote line ''27 statutory requirements for consultation on State determined performance levels under section 113(b)(3)(B) of Perkins
+    V) are:'', which is the tail of the removed D3a prompt sentence and now opens the footnote to Text Box 7. The owner has not ruled whether such lines stay
+    as headings, go with their labels, or are cut inside the line. Open question for the owner, not guessed: on PDF page 73 the module removes the italic
+    D5 prompt, whose last printed line is ''V) (minimum required set-asides, technical assistance)'' after the citation ''(Section 122(d)(11) of Perkins''.
+    The phrase ''(minimum required set-asides, technical assistance)'' follows the citation on the same line and may be NYSED''s own annotation and not Guide
+    wording; a whole-line removal cannot keep it, and no copy of the Plan Guide is fetched in this repo to settle it. The PDF was fetched through the Fetcher
+    on 2026-12-05 (HTTP 200, 2,390,193 bytes, sha256 082b98b8b4feae7b7fbbfb941686135b04caec73a6148c9c7a753ef9ab9f04dc); its snapshot is kept at _meta/snapshots/ny-perkins-plan-d.pdf
+    (the same file as the other four blocks'' snapshots), and the module''s cut of this block is tested, so the block can become a document once the owner
+    rules.'
   why_relevant: 'New York files Perkins alone (WIOA 2024 is combined without Perkins, per the ticket), so the plan of record is the Education
     Department''s own posted PDF (spec, Perkins plans 1, 4). The 90-page file marks the Plan Guide''s blocks, so it is cut at its own block headings
     (spec, Perkins plans 1); this document is Part D of the plan: the program quality indicator, the state determined performance levels and the
     procedure and public comment behind them, the written response to the comments, and how performance gaps will be addressed.'
-  currency_note: 'Read from the PDF that the Perkins Overview page (https://www.nysed.gov/career-technical-education/perkins-overview, fetched
-    through the Fetcher on 2026-12-05) links as ''Read the updated Perkins V State Plan here (11/1/24)''. The cover prints ''New York State Perkins
-    V Plan: 2020-21 to 2023-2024''; the PDF is 90 pages (created 2024-11-04 by its metadata) and says its revisions to the 2020-2024 plan went
-    to the Board of Regents, with public hearings on November 12 and December 3, 2024, and that revisions were to be submitted to the U.S. Department
-    of Education in May 2025. No page fetched in this run says the Department approved a revised plan, and no page prints the ''New York State
-    Perkins V Plan: 2025 Revised Edition'' title the ticket''s search snippets showed: whether this is the plan in force is UNVERIFIED. The file
-    name (final-revised-perkins-v-new-york-states-four-year-plan.pdf) and the Overview page''s ''(11/1/24)'' are all the edition evidence.'
+  currency_note: 'Read from the PDF that the Perkins Overview page (https://www.nysed.gov/career-technical-education/perkins-overview, fetched through the
+    Fetcher on 2026-12-05) links as ''Read the updated Perkins V State Plan here (11/1/24)''. The cover prints ''New York State Perkins V Plan: 2020-21 to
+    2023-2024''. The PDF is 90 pages; its metadata gives a creation date of 2024-11-04 (modified the same day), but its text is later than that date: under
+    ''Updated Revision Work 2025'' it reports the public hearings of November 12 and December 3, 2024 as held, so the text reports hearings through 2024-12-03,
+    and it refers to ''the May 2025 submission of revisions to USDOE'' (the U.S. Department of Education). No page fetched in this run says the U.S. Department
+    of Education approved a revised plan, and no page prints the ''New York State Perkins V Plan: 2025 Revised Edition'' title the ticket''s search snippets
+    showed: whether this is the plan in force is UNVERIFIED. The file name (final-revised-perkins-v-new-york-states-four-year-plan.pdf) and the Overview page''s
+    ''(11/1/24)'' are all the edition evidence.'
   jurisdiction: new-york
   slice:
     section_start: 'PART D: ACCOUNTABILITY FOR RESULTS'
@@ -207,13 +245,14 @@ sources:
     own posted PDF (spec, Perkins plans 1, 4). The 90-page file marks the Plan Guide's blocks, so it is cut at its own block headings (spec, Perkins
     plans 1); this document is the plan's assurances and certifications, its budget and state determined performance levels pages, Attachment
     1 (the public hearings) and the postsecondary allocation attachments.
-  currency_note: 'Read from the PDF that the Perkins Overview page (https://www.nysed.gov/career-technical-education/perkins-overview, fetched
-    through the Fetcher on 2026-12-05) links as ''Read the updated Perkins V State Plan here (11/1/24)''. The cover prints ''New York State Perkins
-    V Plan: 2020-21 to 2023-2024''; the PDF is 90 pages (created 2024-11-04 by its metadata) and says its revisions to the 2020-2024 plan went
-    to the Board of Regents, with public hearings on November 12 and December 3, 2024, and that revisions were to be submitted to the U.S. Department
-    of Education in May 2025. No page fetched in this run says the Department approved a revised plan, and no page prints the ''New York State
-    Perkins V Plan: 2025 Revised Edition'' title the ticket''s search snippets showed: whether this is the plan in force is UNVERIFIED. The file
-    name (final-revised-perkins-v-new-york-states-four-year-plan.pdf) and the Overview page''s ''(11/1/24)'' are all the edition evidence.'
+  currency_note: 'Read from the PDF that the Perkins Overview page (https://www.nysed.gov/career-technical-education/perkins-overview, fetched through the
+    Fetcher on 2026-12-05) links as ''Read the updated Perkins V State Plan here (11/1/24)''. The cover prints ''New York State Perkins V Plan: 2020-21 to
+    2023-2024''. The PDF is 90 pages; its metadata gives a creation date of 2024-11-04 (modified the same day), but its text is later than that date: under
+    ''Updated Revision Work 2025'' it reports the public hearings of November 12 and December 3, 2024 as held, so the text reports hearings through 2024-12-03,
+    and it refers to ''the May 2025 submission of revisions to USDOE'' (the U.S. Department of Education). No page fetched in this run says the U.S. Department
+    of Education approved a revised plan, and no page prints the ''New York State Perkins V Plan: 2025 Revised Edition'' title the ticket''s search snippets
+    showed: whether this is the plan in force is UNVERIFIED. The file name (final-revised-perkins-v-new-york-states-four-year-plan.pdf) and the Overview page''s
+    ''(11/1/24)'' are all the edition evidence.'
   jurisdiction: new-york
   slice:
     section_start: III. ASSURANCES, CERTIFICATIONS, AND OTHER FORMS
@@ -311,24 +350,6 @@ sources:
   - level-postsecondary
   why_relevant: 'The Department''s Adult Perkins page: the minimum allocation for adult Perkins funds, the state determined performance levels
     for the postsecondary and adult level, the application and the enrollment and placement reporting.'
-  jurisdiction: new-york
-- id: ny-perkins-archived
-  sha256: "1a0ee31f9dec734c888bfc0dbd68fe38b43ef1595fa2468ec69f9437179d5938"
-  url: https://www.nysed.gov/career-technical-education/archived-perkins-materials
-  format: html
-  citation: 'NYSED Office of Career and Technical Education: Archived Perkins Materials'
-  title: Archived Perkins Materials
-  doc_type: procedure
-  issuing_body: New York State Education Department, Office of Career and Technical Education
-  tags:
-  - funding
-  - accountability
-  - level-secondary
-  - level-postsecondary
-  - level-adult
-  - level-middle-grades
-  why_relevant: The Department's page of Perkins materials for earlier years and of the documents of the Perkins V State Plan revisions (the approved
-    2024-25 performance levels, the proposed levels, the public hearings notice).
   jurisdiction: new-york
 - id: ny-cte-important-dates
   sha256: "657617a8a7dfb2cc30a24b41b565e1316394042cef7f4eeb455567775f6df870"
@@ -445,20 +466,6 @@ sources:
   - level-secondary
   why_relevant: Questions and answers on the characteristics of an approved program, the self-study and external review, the length of approval
     and who may apply.
-  jurisdiction: new-york
-- id: ny-cte-program-approval-guidelines
-  sha256: "da3735167b6e607362c4e0abf2744e65802b782f10c50ec3010945862d563a74"
-  url: https://www.nysed.gov/career-technical-education/guidelines-cte-program-approval
-  format: html
-  citation: 'NYSED Office of Career and Technical Education: Guidelines for CTE Program Approval'
-  title: Guidelines for CTE Program Approval
-  doc_type: procedure
-  issuing_body: New York State Education Department, Office of Career and Technical Education
-  tags:
-  - program-approval
-  - level-secondary
-  why_relevant: 'The Department''s index page of its guidelines for CTE program approval: the Implementation Guide, the video tutorial, the workbook
-    and the program approval flyer.'
   jurisdiction: new-york
 - id: ny-cte-guideline-program-information
   sha256: "99d2282451c20da69ea0cf8397b3960854775d45c26927d71f24b534e8cb46ae"
@@ -659,7 +666,7 @@ sources:
   why_relevant: 'The Department''s guide for local programs seeking approval: for each element of the approval regulation, its definition, purpose
     and guidelines for practice.'
   jurisdiction: new-york
-  currency_note: The PDF's metadata gives creation and modification dates of October 18, 2022; the file prints no date. The Guidelines page (ny-cte-program-approval-guidelines)
+  currency_note: The PDF's metadata gives creation and modification dates of October 18, 2022; the file prints no date. The Guidelines page (watch-ny-cte-program-approval-guidelines)
     links it as the Implementation Guide.
 - id: ny-cte-nocti-cut-scores-2026
   sha256: "c5b48009f55bb1a2ad557e2b1eb661086c06e07c49ff431dc4bf2dfda25304ba"
@@ -919,7 +926,7 @@ sources:
   title: Teaching staff who can deliver the instruction necessary to meet the CDOS Commencement Credential, the CDOS graduation pathway, and the
     1.75 units of study in CTE required at the middle level
   doc_type: policy
-  issuing_body: New York State Education Department, Office of Career and Technical Education
+  issuing_body: New York State Education Department, Office of Curriculum and Instruction and Office of Career and Technical Education (CTE)
   tags:
   - educators
   - credentials
@@ -935,7 +942,7 @@ sources:
   citation: 'NYSED memo: Process for the approval of CTE Pathway Assessments'
   title: Process for the approval of CTE Pathway Assessments
   doc_type: policy
-  issuing_body: New York State Education Department, Office of Career and Technical Education
+  issuing_body: New York State Education Department, Office of Curriculum and Instruction and Office of Career and Technical Education (CTE)
   tags:
   - credentials
   - program-approval
@@ -949,7 +956,7 @@ sources:
   citation: 'NYSED memo: Credit for Approved Career and Technical Education (CTE) Programs'
   title: Credit for Approved Career and Technical Education (CTE) Programs
   doc_type: policy
-  issuing_body: New York State Education Department, Office of Career and Technical Education
+  issuing_body: New York State Education Department, Office for Elementary, Middle, Secondary and Continuing Education
   tags:
   - program-approval
   - credit-transfer
@@ -991,7 +998,8 @@ sources:
   citation: 'NYSED memo: Upcoming Changes Regarding the Collection of Career and Technical Education (CTE) Data'
   title: Upcoming Changes Regarding the Collection of Career and Technical Education (CTE) Data
   doc_type: policy
-  issuing_body: New York State Education Department, Office of Career and Technical Education
+  issuing_body: New York State Education Department, Information and Reporting Services (Director of Educational Data and Research) and Curriculum and Instruction
+    (Director of Curriculum and Instruction)
   tags:
   - accountability
   - level-secondary
@@ -1004,7 +1012,7 @@ sources:
   citation: 'NYSED memo: Reduction of Minimum Supervised Clinical Experience Hours in Secondary Nurse Aide Training Programs'
   title: Reduction of Minimum Supervised Clinical Experience Hours in Secondary Nurse Aide Training Programs
   doc_type: policy
-  issuing_body: New York State Education Department, Office of Career and Technical Education
+  issuing_body: New York State Education Department, OFFICE OF STANDARDS AND INSTRUCTIONAL PROGRAMS
   tags:
   - program-approval
   - work-based-learning
@@ -1074,7 +1082,8 @@ sources:
   citation: 'NYSED memo: Design and Drawing for Production'
   title: Design and Drawing for Production
   doc_type: policy
-  issuing_body: New York State Education Department, Office of Career and Technical Education
+  issuing_body: New York State Education Department, OFFICE OF ELEMENTARY, MIDDLE, SECONDARY AND CONTINUING EDUCATION, ASSISTANT COMMISSIONER FOR CURRICULUM
+    AND INSTRUCTIONAL SUPPORT
   tags:
   - programs-of-study
   - educators
@@ -1083,7 +1092,7 @@ sources:
   jurisdiction: new-york
 - id: ny-nycrr-100-5-d-6
   sha256: "7a868901e543f719f69717f2f69bef1c20002db1ab38d6e61ccfc513f376750e"
-  url: https://www.nysed.gov/standards-instruction/diploma-requirements-part-1005
+  url: https://www.nysed.gov/standards-instruction/diploma-requirements-section-1005
   format: html
   citation: '8 NYCRR 100.5(d)(6): Career and technical education program option'
   title: '8 NYCRR 100.5(d)(6): Career and technical education program option'
@@ -1100,15 +1109,16 @@ sources:
     clause (iv) the approval of CTE programs by the commissioner for five years on a self-study and an external committee. It is the rule the
     Department''s program approval guidelines cite as ''CR 100.5 (d)(6)''. The rest of section 100.5 (diploma requirements for all students) is
     not CTE and is not taken.'
-  currency_note: The Department's Part 100 page prints a disclaimer that its copy is unofficial and that the official text is Title 8 of the Official
-    Compilation of Codes, Rules and Regulations of the State of New York and the State Register. The page prints no effective date.
+  currency_note: The Part 100 index page (watch-ny-part-100-index) printed this section's address as https://www.nysed.gov/standards-instruction/diploma-requirements-part-1005,
+    which was requested once and redirected to the address in the url field, the page's own canonical address (its bytes print it). The page prints no effective
+    date.
   jurisdiction: new-york
   slice:
     section_start: 6. Career and technical education program option.
     section_end_before: 7. Appeals process on Regents examinations passing score to meet Regents diploma requirements.
 - id: ny-nycrr-100-4-c
   sha256: "b47f87f1eeef36694ad0cd7e80089e34be92db6493c5cfd1a6777d9b3ad7284b"
-  url: https://www.nysed.gov/standards-instruction/middle-level-grades-5-8-requirements-part-1004
+  url: https://www.nysed.gov/standards-instruction/middle-level-grades-5-8-requirements-section-1004
   format: html
   citation: '8 NYCRR 100.4(c): Units of study in grades 7 and 8'
   title: '8 NYCRR 100.4(c): Units of study in grades 7 and 8'
@@ -1122,8 +1132,9 @@ sources:
   why_relevant: 'The middle-level CTE requirement: subdivision (c) sets the units of study for grades 7 and 8, including career and technical
     education, and who must teach it, and (c)(3) lets the unit start in grade 5. The rest of section 100.4 is general middle-level program law
     and is not taken.'
-  currency_note: The Department's Part 100 page prints a disclaimer that its copy is unofficial and that the official text is Title 8 of the Official
-    Compilation of Codes, Rules and Regulations of the State of New York and the State Register. The page prints no effective date.
+  currency_note: The Part 100 index page (watch-ny-part-100-index) printed this section's address as https://www.nysed.gov/standards-instruction/middle-level-grades-5-8-requirements-part-1004,
+    which was requested once and redirected to the address in the url field, the page's own canonical address (its bytes print it). The page prints no effective
+    date.
   jurisdiction: new-york
   slice:
     section_start: c. Units of study in grades 7 and 8.
@@ -1276,10 +1287,124 @@ sources:
   stub: true
   stub_reason: 'Not fetched: a form or blank template, which the domain pack keeps as a stub, not a document (kept as stubs, not documents: interagency
     agreements and memorandums, and forms and blank templates). The address is printed on the Department''s page named below, fetched through
-    the Fetcher on 2026-12-05. Page: Guidelines for CTE Program Approval (ny-cte-program-approval-guidelines).'
+    the Fetcher on 2026-12-05. Page: Guidelines for CTE Program Approval (watch-ny-cte-program-approval-guidelines).'
   why_relevant: A workbook the Department offers schools to complete the program approval process; the page says it is not a regulatory document
     or an application.
   jurisdiction: new-york
+- id: watch-ny-cte-policy-and-guidance
+  url: https://www.nysed.gov/career-technical-education/cte-policy-and-guidance
+  format: html
+  citation: 'NYSED Office of Career and Technical Education: CTE Policy and Guidance'
+  title: CTE Policy and Guidance
+  doc_type: policy
+  jurisdiction: new-york
+  issuing_body: New York State Education Department, Office of Career and Technical Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The Department''s index of CTE memos and guidance (the memos held here and the ones left out, every row reconciled in held entries or left_out):
+    a new or replaced memo shows up here first.'
+  currency_note: Fetched once through the Fetcher on 2026-12-05 (HTTP 200, 76,140 bytes, sha256 2472bb119b3e5ce739862a2a49fbed00285d3f60b9980a2826ff31f035adc1c9).
+    The bytes are kept as _meta/snapshots/watch-ny-cte-policy-and-guidance.html as served, tied to the build's request log by address and length. No drift
+    run was made.
+- id: watch-ny-part-100-index
+  url: https://www.nysed.gov/standards-instruction/part-100-regulations-commissioner-education
+  format: html
+  citation: NYSED, Part 100 Regulations of the Commissioner of Education (index)
+  title: Part 100 Regulations of the Commissioner of Education
+  doc_type: rule
+  jurisdiction: new-york
+  issuing_body: New York State Education Department (Regulations of the Commissioner of Education)
+  tags:
+  - governance
+  - program-approval
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The Department's index of its copies of sections 100.1 to 100.6 and 100.20 of 8 NYCRR; it prints the addresses of the section pages that
+    8 NYCRR 100.4(c) and 100.5(d)(6) are cut from.
+  currency_note: Fetched once through the Fetcher on 2026-12-05 (requested as the redirect target of the Middle Level page's /curriculum-instruction/1004-...
+    address, HTTP 200, 56,266 bytes, sha256 ad4cfad5408615c431a7341e9bc16c66893d11af2bd3a7e174220f7418ecb8f2). The bytes are kept as _meta/snapshots/watch-ny-part-100-index.html
+    as served, tied to the build's request log by address and length. The address in the url field is the page's own canonical address; the request was
+    for /curriculum-instruction/1004-program-requirements-grades-5-through-8, which redirected here. No drift run was made.
+- id: watch-ny-technology-education-regulations
+  url: https://www.nysed.gov/career-technical-education/commissioners-regulations-relating-technology-education
+  format: html
+  citation: 'NYSED Office of Career and Technical Education: Commissioner''s Regulations Relating to Technology Education'
+  title: Commissioner's Regulations Relating to Technology Education
+  doc_type: rule
+  jurisdiction: new-york
+  issuing_body: New York State Education Department (Regulations of the Commissioner of Education)
+  tags:
+  - governance
+  - program-approval
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The Department's page that quotes the Commissioner's regulations on technology education (it quotes 8 NYCRR 100.4(c) and 100.5(b)(7)(iv));
+    a change shows the provisions to re-read.
+  currency_note: Fetched once through the Fetcher on 2026-12-05 (HTTP 200, 108,139 bytes, sha256 f17c04b794125202f8ec759894407c391039de70cfee2d08d60059f8d464e91d).
+    The bytes are kept as _meta/snapshots/watch-ny-technology-education-regulations.html as served, tied to the build's request log by address and length.
+    No drift run was made.
+- id: watch-ny-terms-of-use
+  url: https://www.nysed.gov/terms-of-use
+  format: html
+  citation: NYSED, Terms of Use
+  title: Terms of Use
+  doc_type: policy
+  jurisdiction: new-york
+  issuing_body: New York State Education Department
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The Department''s terms of use for www.nysed.gov: the evidence for the reproduction reading recorded in this file''s header (permission
+    to copy, use and distribute with credit to the Department). A changed text is a reason to ask the owner to read it again.'
+  currency_note: Fetched once through the Fetcher on 2026-12-05 (HTTP 200, 54,958 bytes, sha256 e4dd957c44af0f6e4c3a9292cfd14e9a0f1f0880f713ca568abdd347dd849a50).
+    The bytes are kept as _meta/snapshots/watch-ny-terms-of-use.html as served, tied to the build's request log by address and length. No drift run was
+    made.
+- id: watch-ny-cte-program-approval-guidelines
+  url: https://www.nysed.gov/career-technical-education/guidelines-cte-program-approval
+  format: html
+  citation: 'NYSED Office of Career and Technical Education: Guidelines for CTE Program Approval'
+  title: Guidelines for CTE Program Approval
+  doc_type: procedure
+  issuing_body: New York State Education Department, Office of Career and Technical Education
+  tags:
+  - program-approval
+  - level-secondary
+  why_relevant: 'The Department''s index page of its guidelines for CTE program approval: the Implementation Guide, the video tutorial, the workbook and
+    the program approval flyer.'
+  jurisdiction: new-york
+  recheck: quarterly
+  watch_only: true
+  currency_note: This page was a document (ny-cte-program-approval-guidelines) in the first New York ingest and became a watched index page in the fix pass
+    of 2026-12-05. It describes the Implementation Guide (held as ny-cte-implementation-guide), a presentation, the program approval workbook (a stub) and
+    a flyer, and holds no requirement or text of its own beyond those descriptions, so it is watched, not mirrored. Fetched once through the Fetcher on
+    2026-12-05 (HTTP 200, 74,354 bytes, sha256 242ce90dda0a1de7d95ecda395a8308eb4a0ba25995562057075e3e3039b0c0f); the bytes are kept as _meta/snapshots/watch-ny-cte-program-approval-guidelines.html
+    as served. No drift run was made.
+- id: watch-ny-perkins-archived
+  url: https://www.nysed.gov/career-technical-education/archived-perkins-materials
+  format: html
+  citation: 'NYSED Office of Career and Technical Education: Archived Perkins Materials'
+  title: Archived Perkins Materials
+  doc_type: procedure
+  issuing_body: New York State Education Department, Office of Career and Technical Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: The Department's page of Perkins materials for earlier years and of the documents of the Perkins V State Plan revisions (the approved 2024-25
+    performance levels, the proposed levels, the public hearings notice).
+  jurisdiction: new-york
+  recheck: quarterly
+  watch_only: true
+  currency_note: This page was a document (ny-perkins-archived) in the first New York ingest and became a watched index page in the fix pass of 2026-12-05.
+    It is a list of links to Perkins materials of earlier years and to the plan-revision documents, with the dates of the revision forums, and holds no
+    requirement of its own, so it is watched, not mirrored. Fetched once through the Fetcher on 2026-12-05 (HTTP 200, 84,235 bytes, sha256 5acc3a476f542e9647d9301c6743b928904ef5aae77a278620e896d242b313e0);
+    the bytes are kept as _meta/snapshots/watch-ny-perkins-archived.html as served. No drift run was made.
 left_out:
 - text: 'The ''Middle Level CTE Requirement'' instructional modules, 68 PDFs listed on the Middle Level CTE page (ny-cte-middle-level-requirement),
     not fetched this pass: curricular guidance modules (theme and content modules) for teachers, not the requirement, which is held as 8 NYCRR
@@ -1343,19 +1468,19 @@ left_out:
     Literacy <https://www.nysed.gov/sites/default/files/programs/career-technical-education/trade-financial-literacy.pdf>; Trade/Tech Problem
     Solving <https://www.nysed.gov/sites/default/files/programs/career-technical-education/trade-problem-solving.pdf>; Trade/Tech Sustainability
     <https://www.nysed.gov/sites/default/files/programs/career-technical-education/trade-sustainability.pdf>.'
-- text: 'Memos listed on the CTE Policy and Guidance page <https://www.nysed.gov/career-technical-education/cte-policy-and-guidance> (the Department''s
+- text: 'Memos listed on the CTE Policy and Guidance page (watch-ny-cte-policy-and-guidance) (the Department''s
     index of CTE memos) and not held: COVID-19 guidance, time-limited (2020 and 2021) and not known to be in force. Updated Guidance on Driver
     and Traffic Safety Education (6/11/21) <https://www.nysed.gov/sites/default/files/programs/career-technical-education/june-11-memo-dtse-guidance.pdf>;
     Clinical Hour Requirement for Health Science Programs during COVID-19 (8/28/20) <https://www.nysed.gov/sites/default/files/career-technical-education/memo/8-28-20-updated-health-occupations-memo.pdf>;
     Administering Technical Skills Assessments During COVID-19 (6/4/20) <https://www.nysed.gov/sites/default/files/programs/career-technical-education/6-4-20-memo-guidance-for-administration-of-exams-resulting-in-industry-recognized-credentials.pdf>.'
-- text: 'Memos listed on the CTE Policy and Guidance page <https://www.nysed.gov/career-technical-education/cte-policy-and-guidance> (the Department''s
+- text: 'Memos listed on the CTE Policy and Guidance page (watch-ny-cte-policy-and-guidance) (the Department''s
     index of CTE memos) and not held: Perkins 2021-22 and 2021 proposal memos, tied to a past program year or to a proposal to the U.S. Department
     of Education. Perkins 2021-22 Comprehensive Local Needs Assessment (CLNA) workbook posting and changes (8/26/21) <https://www.nysed.gov/sites/default/files/programs/career-technical-education/memo-updated-clna-workbook-posting.pdf>;
     Perkins V State Determined Performance Level Proposed Revisions (3/23/21) <https://www.nysed.gov/sites/default/files/programs/career-technical-education/3-23-21-memo-usde-request-sdpl-revisions.pdf>.'
-- text: 'Memos listed on the CTE Policy and Guidance page <https://www.nysed.gov/career-technical-education/cte-policy-and-guidance> (the Department''s
+- text: 'Memos listed on the CTE Policy and Guidance page (watch-ny-cte-policy-and-guidance) (the Department''s
     index of CTE memos) and not held: memo on the 2021 update of the Work-Based Learning Manual, replaced by the September 2024 manual (ny-wbl-manual).
     Updated Work-Based Learning Manual (9/2/21) <https://www.nysed.gov/sites/default/files/programs/career-technical-education/memo-to-field-re-updated-wbl-manual-9-2-21-v3.pdf>.'
-- text: 'Memos listed on the CTE Policy and Guidance page <https://www.nysed.gov/career-technical-education/cte-policy-and-guidance> (the Department''s
+- text: 'Memos listed on the CTE Policy and Guidance page (watch-ny-cte-policy-and-guidance) (the Department''s
     index of CTE memos) and not held: memo on FAA requirements for unmanned aircraft systems, not about CTE governance. New FAA requirements for
     the operation of unmanned aircraft systems (UAS) for recreational flyers (8/5/21) <https://www.nysed.gov/sites/default/files/programs/career-technical-education/8-5-21-memo-new-faa-requirements-for-the-operation-of-unmanned-aircraft-systems-uas-for-recreationa-flyers.pdf>.'
 - text: 'The 2021 to 2025 NOCTI cut score lists the CTE Program Approval page links: earlier years'' lists, replaced by the 2026 list (ny-cte-nocti-cut-scores-2026;
@@ -1364,11 +1489,11 @@ left_out:
     2023 NOCTI Cut Scores <https://www.nysed.gov/sites/default/files/programs/career-technical-education/new-york-nocti-cut-scores-2023.pdf>;
     2022 NOCTI Cut Scores <https://www.nysed.gov/sites/default/files/programs/career-technical-education/new-york-nocti-cut-scores-2022.pdf>;
     2021 NOCTI Cut Scores <https://www.nysed.gov/sites/default/files/programs/career-technical-education/new-york-nocti-cut-scores-2021.pdf>.'
-- text: 'Items the Guidelines for CTE Program Approval page (ny-cte-program-approval-guidelines) lists and that are not documents: the ''How to
+- text: 'Items the Guidelines for CTE Program Approval page (watch-ny-cte-program-approval-guidelines) lists and that are not documents: the ''How to
     Obtain a NYSED Approved CTE Program'' presentation (the page prints no address for it), and the one-page flyer <https://www.nysed.gov/sites/default/files/programs/career-technical-education/nysed-approved-cte-program-flyer.pdf>
     (a summary of the process, not fetched this pass). The program approval application forms (Part 1 and Part 2, initial and re-approval, the
     amendment form and its addendum) on the Applications page are blank forms and are not seeded.'
-- text: 'The Archived Perkins Materials page (ny-perkins-archived) lists, and this pass did not fetch: the 2025-2026 Perkins materials (allocations,
+- text: 'The Archived Perkins Materials page (watch-ny-perkins-archived) lists, and this pass did not fetch: the 2025-2026 Perkins materials (allocations,
     application guidance, applications), which the 2026-27 materials replace (spec, Corpus rules 8), and the documents of the Perkins V State
     Plan revision process (the approved 2024-25 performance levels, the table of contents of the revisions, the side-by-side of the revisions,
     the proposed performance levels for 2025-2028, the public hearings notice), which are drafts and notices around the plan the Department now
@@ -1441,7 +1566,7 @@ left_out:
 - text: The Career Awareness Resources page <https://www.nysed.gov/career-technical-education/career-awareness-resources> was fetched and is a
     list of third-party career exploration websites, not an instrument; it is not held. It prints the Education Law section 2-d address <https://www.nysenate.gov/legislation/laws/EDN/2-D>,
     which is the student data privacy law, not CTE law, and is not requested.
-- text: The Commissioner's Regulations Relating to Technology Education page <https://www.nysed.gov/career-technical-education/commissioners-regulations-relating-technology-education>
+- text: The Commissioner's Regulations Relating to Technology Education page (watch-ny-technology-education-regulations)
     was fetched; it quotes 8 NYCRR 100.4(c) and 100.5(b)(7)(iv) and is not held beside the sections themselves (ny-nycrr-100-4-c is held; 100.5(b)(7)(iv)(e)
     and (j), the Design and Drawing for Production and technology-education credit provisions, are not taken). It prints Title 8 on Westlaw <https://govt.westlaw.com/nycrr/Browse/Home/NewYork/NewYorkCodesRulesandRegulations?guid=I0e0f8c60aab711ddae51f9dc2e7e68c4&originationContext=documenttoc&transitionType=Default&contextData=(sc.Default)>
     and the Department of State's State Register <https://dos.ny.gov/state-register>; neither was requested.
@@ -1462,6 +1587,6 @@ left_out:
     would be a stub (''TLS chain incomplete'').'
 - text: 'The Perkins Overview page lists outside resources (the Perkins V law at congress.gov, summaries and resources of ACTE, Advance CTE, CCSSO,
     Excel in Ed and the Perkins Collaboration Resource Network, and others): none is a New York instrument and the federal law is held in federal-reference.
-    No index page is watched (no drift baseline was taken: no drift run was made).'
+    Six pages are watched, with their snapshots (watch-ny-cte-policy-and-guidance, watch-ny-part-100-index, watch-ny-technology-education-regulations, watch-ny-terms-of-use, watch-ny-cte-program-approval-guidelines and watch-ny-perkins-archived); no drift baseline was taken: no drift run was made.'
 - text: 'Persons'' names and contacts: the pages, memos and the approved-program list print staff and program contact names, email addresses and
     telephone numbers; they are published as printed (public record).'

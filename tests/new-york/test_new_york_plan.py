@@ -52,6 +52,15 @@ def test_a_prompt_that_continues_over_several_lines_and_pages_of_block_b_is_left
     assert "B2b i. Program Approval Process" in text
 
 
+def test_prompts_the_plan_retypes_in_plain_or_bold_type_are_left_out_too():
+    assert "B3a Describe the eligible agency" not in read(B) and "members of special populations—" not in read(B)
+    d = read(D)
+    assert "c. a description of how the State determined levels of performance set by the" not in d
+    assert "describe the process that will be used to establish a baseline for those levels" not in d
+    assert "You must include a summary of the above recommendations" not in read(A)
+    assert "SUMMARY OF PUBLIC COMMENTS" in read(A) and "D3c Description of SDPL alignment and baseline" in d
+
+
 def test_the_states_own_italic_text_and_the_statutes_quoted_in_it_are_not_taken_for_prompts():
     text = read(B)
     assert "Increase access to high-quality CTE programs" in text
@@ -78,7 +87,7 @@ def test_the_five_blocks_leave_no_line_of_the_plan_uncovered_and_no_line_in_two(
     from src import perkins_pdf
     printed = [line for page in perkins_pdf.layout_pages(PLAN) for line in page.split("\n") if line.strip()]
     held = [line for s in (A, B, C, D, FORMS) for line in read(s).splitlines() if line.strip()]
-    assert len(held) == len(printed) - 192          # 192 printed lines are the Guide's prompts (the spans in the module)
+    assert len(held) == len(printed) - 201          # 201 printed lines are the Guide's prompts (the spans in the module)
 
 
 def test_a_pdf_that_is_not_the_plan_is_refused_so_no_prompt_is_left_in_unseen():
@@ -106,3 +115,44 @@ def test_a_prompt_line_the_layout_text_does_not_print_is_an_error_so_the_guides_
     monkeypatch.setattr(module.perkins_pdf, "layout_pages", lambda raw: ["a layout the prompts are not printed in"] * 90)
     with pytest.raises(ValueError, match="not found in the layout text"):
         read(A)
+
+
+# ---- what a held plan document may still print -------------------------------------------------------------------------------
+import re
+
+import yaml
+
+CITED = re.compile(r"\(Section\s+\d+\s*\([a-z]\)[^)]*(?:\([^)]*\))*[^)]*of Perkins V\)\.?\s*$")
+
+
+def held_plan_documents():
+    seed = yaml.safe_load((ROOT / "_meta" / "sources" / "new-york.yml").read_text(encoding="utf-8"))["sources"]
+    held = [s["id"] for s in seed if s["doc_type"] == "perkins_plan" and not s.get("stub") and not s.get("watch_only")]
+    return {i: (ROOT / "perkins-plans" / "new-york" / f"{i}.md").read_text(encoding="utf-8") for i in held}
+
+
+def statutory_assurances(text):
+    """The Statutory Assurances list of the forms block: text the eligible agency certifies, each item citing the section of
+    Perkins V it restates. It is the one place a held plan document may print a line ending in such a citation."""
+    lines = text.splitlines()
+    a = next(i for i, line in enumerate(lines) if "A. Statutory Assurances" in line)
+    b = next(i for i, line in enumerate(lines) if "B. EDGAR Certifications" in line)
+    return set(lines[a:b])
+
+
+def test_no_line_ending_in_a_perkins_section_citation_survives_in_a_held_plan_document():
+    held = held_plan_documents()
+    assert held, "no plan document is held"
+    for sid, text in held.items():
+        body = text.split("## Full text", 1)[1].split("## Curator notes", 1)[0]
+        allowed = statutory_assurances(body) if sid.endswith("-forms") else set()
+        left = [line.strip() for line in body.splitlines() if CITED.search(line) and line not in allowed]
+        assert not left, (sid, left)
+
+
+def test_the_citation_test_sees_what_it_is_meant_to_see():
+    assert CITED.search("skills needed to succeed in the workplace. (Section 122(d)(8) of Perkins V)")
+    assert CITED.search("        laws, (Section 122(d)(10) of Perkins V).")
+    assert CITED.search("statutory requirements in (Section 113(b)(3)(A)(i)(III) of Perkins V)")
+    assert CITED.search("juvenile justice facilities. (Section 122 (d)(13)(D) of Perkins V)")
+    assert not CITED.search("The state meets Section 113(b)(3)(A)(i)(III) of Perkins V inasmuch as they")

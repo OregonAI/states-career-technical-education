@@ -8,7 +8,7 @@ doc_type: rule
 citation: '8 NYCRR 100.4(c): Units of study in grades 7 and 8'
 authority_level: ''
 issuing_body: New York State Education Department (Regulations of the Commissioner of Education)
-source_url: https://www.nysed.gov/standards-instruction/middle-level-grades-5-8-requirements-part-1004
+source_url: https://www.nysed.gov/standards-instruction/middle-level-grades-5-8-requirements-section-1004
 source_format: html
 retrieved: '2026-12-05'
 source_sha256: d8962a67ea4c271bb6104bcc1edeab1dc353aed4ddf438525c48fc6574358bf7
@@ -21,9 +21,10 @@ conversion_notes: 'Text taken from the Department''s Part 100 page for the secti
   of Codes, Rules and Regulations of the State of New York and the State Register): the lines from ''c.
   Units of study in grades 7 and 8.'' to the line before ''d. Grade 8 acceleration for diploma credit.'',
   one line per paragraph or list item, as the page prints them. The page''s menus, its contents list and
-  its disclaimer are outside the cut. The Department''s Part 100 page prints a disclaimer that its copy
-  is unofficial and that the official text is Title 8 of the Official Compilation of Codes, Rules and
-  Regulations of the State of New York and the State Register. The page prints no effective date.'
+  its disclaimer are outside the cut. The Part 100 index page (watch-ny-part-100-index) printed this section''s
+  address as https://www.nysed.gov/standards-instruction/middle-level-grades-5-8-requirements-part-1004,
+  which was requested once and redirected to the address in the url field, the page''s own canonical address
+  (its bytes print it). The page prints no effective date.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -81,4 +82,4 @@ c. Units of study in grades 7 and 8.
 
 ## Curator notes
 
-Text taken from the Department's Part 100 page for the section (its own unofficial copy of 8 NYCRR; the page's disclaimer says the official text is Title 8 of the Official Compilation of Codes, Rules and Regulations of the State of New York and the State Register): the lines from 'c. Units of study in grades 7 and 8.' to the line before 'd. Grade 8 acceleration for diploma credit.', one line per paragraph or list item, as the page prints them. The page's menus, its contents list and its disclaimer are outside the cut. The Department's Part 100 page prints a disclaimer that its copy is unofficial and that the official text is Title 8 of the Official Compilation of Codes, Rules and Regulations of the State of New York and the State Register. The page prints no effective date.
+Text taken from the Department's Part 100 page for the section (its own unofficial copy of 8 NYCRR; the page's disclaimer says the official text is Title 8 of the Official Compilation of Codes, Rules and Regulations of the State of New York and the State Register): the lines from 'c. Units of study in grades 7 and 8.' to the line before 'd. Grade 8 acceleration for diploma credit.', one line per paragraph or list item, as the page prints them. The page's menus, its contents list and its disclaimer are outside the cut. The Part 100 index page (watch-ny-part-100-index) printed this section's address as https://www.nysed.gov/standards-instruction/middle-level-grades-5-8-requirements-part-1004, which was requested once and redirected to the address in the url field, the page's own canonical address (its bytes print it). The page prints no effective date.
