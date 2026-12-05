@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1646,
+ "n_nodes": 1659,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -249,6 +249,42 @@
    "title": "A.R.S. 15-962.01: District additional assistance allocation for career technical education districts",
    "doc_type": "statute",
    "path": "statutes/arizona/az-ars-15-962-01.md"
+  },
+  {
+   "id": "ct-statute-10-20a",
+   "title": "Connecticut career certificate programs",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-20a.md"
+  },
+  {
+   "id": "ct-statute-10-21a",
+   "title": "Accredited courses offered by employers",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-21a.md"
+  },
+  {
+   "id": "ct-statute-10-21g",
+   "title": "“Generation Next” pilot program",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-21g.md"
+  },
+  {
+   "id": "ct-statute-10-64",
+   "title": "Establishment of regional agricultural science and technology education centers",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-64.md"
+  },
+  {
+   "id": "ct-statute-10-65",
+   "title": "Grants for constructing and operating agricultural science and technology education centers",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-65.md"
+  },
+  {
+   "id": "ct-statute-10-65b",
+   "title": "Provision of student's nonagricultural academic courses; shared-time arrangements",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-65b.md"
   },
   {
    "id": "de-14-1029",
@@ -615,6 +651,12 @@
    "title": "33-526: Workforce readiness and career technical education diploma",
    "doc_type": "statute",
    "path": "statutes/idaho/id-idc-33-526.md"
+  },
+  {
+   "id": "il-pa-104-0249",
+   "title": "Public Act 104-0249",
+   "doc_type": "statute",
+   "path": "statutes/illinois/il-pa-104-0249.md"
   },
   {
    "id": "in-ic-11-10-16",
@@ -9233,10 +9275,28 @@
    "path": "procedures/south-carolina/sc-scde-cte-course-and-program-guide-2026-27.md"
   },
   {
+   "id": "sc-scde-cte-program-review-handbook",
+   "title": "South Carolina Career and Technical Education Secondary Program Review Handbook",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-cte-program-review-handbook.md"
+  },
+  {
    "id": "sc-scde-cte-student-reporting-procedures-2026-27",
    "title": "Student Reporting Procedures Guide for PowerSchool Data Entry",
    "doc_type": "procedure",
    "path": "procedures/south-carolina/sc-scde-cte-student-reporting-procedures-2026-27.md"
+  },
+  {
+   "id": "sc-scde-expanding-dual-credit-cte-completer",
+   "title": "Expanding Dual Credit Opportunities for Career and Technical Education (CTE) Completer Status",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-expanding-dual-credit-cte-completer.md"
+  },
+  {
+   "id": "sc-scde-high-quality-measures",
+   "title": "Career and Technical Education High Quality Measures",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-high-quality-measures.md"
   },
   {
    "id": "sc-scde-modernized-cte-programs-guide",
@@ -9245,10 +9305,28 @@
    "path": "procedures/south-carolina/sc-scde-modernized-cte-programs-guide.md"
   },
   {
+   "id": "sc-scde-new-cte-innovative-course-application",
+   "title": "New CTE Innovative Course Application Instructions",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-new-cte-innovative-course-application.md"
+  },
+  {
+   "id": "sc-scde-new-cte-innovative-program-application",
+   "title": "New CTE Innovative Program Application Instructions",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-new-cte-innovative-program-application.md"
+  },
+  {
    "id": "sc-scde-perkins-v-guidelines",
    "title": "CTE Federal Perkins V Guidelines",
    "doc_type": "procedure",
    "path": "procedures/south-carolina/sc-scde-perkins-v-guidelines.md"
+  },
+  {
+   "id": "sc-scde-renewal-cte-innovative-course-application",
+   "title": "Renewal CTE Innovative Course Application Instructions",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-renewal-cte-innovative-course-application.md"
   },
   {
    "id": "sc-scde-supplementing-versus-supplanting",
