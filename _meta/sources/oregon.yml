@@ -1643,7 +1643,7 @@ sources:
     name carries 2026-27.
   currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 50,145 bytes, an Excel 2007+ workbook;
     visible sheets: Approved CTE IRC List; Removed or Denied IRCs). The workbook also holds a first sheet, ''Start Here!'', hidden in
-    the published file and holding one letter; it is not read.'
+    the published file and holding one letter; it is mirrored after the visible sheets, marked hidden.'
 - id: or-cte-policy-guidebook
   sha256: "ccf4576c4c7823036daa0aa1d9829685a7214f3380f3d811e2ab0707dc5e6d3d"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Documents/CTE%20Policy%20Guidebook.pdf

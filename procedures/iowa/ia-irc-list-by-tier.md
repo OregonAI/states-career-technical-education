@@ -25,8 +25,9 @@ conversion_notes: 'Text read from the Excel workbook (.xlsx) with openpyxl (src/
   numbers follow their cell''s format where it is a plain decimal, zero-padded, thousands-separated, dollar
   or percent format (any other number format shows the stored number); a date is written as its cell''s
   format shows it where that format is only year, month and day (such as m/d/yyyy or mm-dd-yy), otherwise
-  in ISO form (YYYY-MM-DD, with the time of day only when the cell has one). Hidden sheets, hidden rows
-  and hidden columns are not read, because the published file does not show them. Comments, pictures,
+  in ISO form (YYYY-MM-DD, with the time of day only when the cell has one). A hidden sheet that holds
+  text is mirrored after the visible sheets, under a line ''Sheet (hidden in the workbook): <name>''.
+  Hidden rows and hidden columns are not read. No hidden row or column held text. Comments, pictures,
   charts, headers and footers are not read.'
 last_verified: ''
 verified_by: ''
@@ -525,4 +526,4 @@ Reporting Code | Name of Credential | Issuing Organization(s) | Content Area | C
 
 ## Curator notes
 
-Text read from the Excel workbook (.xlsx) with openpyxl (src/xlsx_reader.py): every visible sheet in workbook order, each under a line naming the sheet as the workbook names it (spaces around the name dropped). Each row that has text is one line, its cells joined by ' | ' (a row with no text is left out; an empty cell between two filled ones is kept so columns stay aligned); a merged cell is written once, where the merge starts. Cell text is as the workbook stores it, whitespace inside a cell collapsed to one space; a formula is read as the result the workbook cached, never as the formula; numbers follow their cell's format where it is a plain decimal, zero-padded, thousands-separated, dollar or percent format (any other number format shows the stored number); a date is written as its cell's format shows it where that format is only year, month and day (such as m/d/yyyy or mm-dd-yy), otherwise in ISO form (YYYY-MM-DD, with the time of day only when the cell has one). Hidden sheets, hidden rows and hidden columns are not read, because the published file does not show them. Comments, pictures, charts, headers and footers are not read.
+Text read from the Excel workbook (.xlsx) with openpyxl (src/xlsx_reader.py): every visible sheet in workbook order, each under a line naming the sheet as the workbook names it (spaces around the name dropped). Each row that has text is one line, its cells joined by ' | ' (a row with no text is left out; an empty cell between two filled ones is kept so columns stay aligned); a merged cell is written once, where the merge starts. Cell text is as the workbook stores it, whitespace inside a cell collapsed to one space; a formula is read as the result the workbook cached, never as the formula; numbers follow their cell's format where it is a plain decimal, zero-padded, thousands-separated, dollar or percent format (any other number format shows the stored number); a date is written as its cell's format shows it where that format is only year, month and day (such as m/d/yyyy or mm-dd-yy), otherwise in ISO form (YYYY-MM-DD, with the time of day only when the cell has one). A hidden sheet that holds text is mirrored after the visible sheets, under a line 'Sheet (hidden in the workbook): <name>'. Hidden rows and hidden columns are not read. No hidden row or column held text. Comments, pictures, charts, headers and footers are not read.

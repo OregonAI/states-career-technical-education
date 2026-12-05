@@ -699,7 +699,7 @@ sources:
     approval, with the CIP codes each serves.
   currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 34,870 bytes, an Excel 2007+ workbook;
     visible sheets: Approved Credential List). The workbook also holds a second sheet, ''Credential Change Tracker'', that is hidden in
-    the published file (the file shows one tab and says so in its first line); it is not read.'
+    the published file (the file shows one tab and says so in its first line); it is mirrored after the visible sheet, marked hidden.'
 - id: nj-cip-code-deletion-chart
   sha256: "9996ef1330a7f2d0dada397a046d0fa9dc6a4a51f7cc32f6fb748d8ff784a605"
   url: https://www.nj.gov/education/cte/secondary/docs/CIP_Code_Deletion.xlsx
