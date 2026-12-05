@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1720,
+ "n_nodes": 1785,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -4307,6 +4307,18 @@
    "path": "rules/new-jersey/nj-njac-6a-9b-9-4.md"
   },
   {
+   "id": "ny-nycrr-100-4-c",
+   "title": "8 NYCRR 100.4(c): Units of study in grades 7 and 8",
+   "doc_type": "rule",
+   "path": "rules/new-york/ny-nycrr-100-4-c.md"
+  },
+  {
+   "id": "ny-nycrr-100-5-d-6",
+   "title": "8 NYCRR 100.5(d)(6): Career and technical education program option",
+   "doc_type": "rule",
+   "path": "rules/new-york/ny-nycrr-100-5-d-6.md"
+  },
+  {
    "id": "nc-sbccc-1d-300-10",
    "title": "1D SBCCC 300.10 Work-Based Learning",
    "doc_type": "rule",
@@ -5637,6 +5649,120 @@
    "title": "Degree Programs; General Community Colleges",
    "doc_type": "policy",
    "path": "policies/montana/mt-bor-policy-310-2.md"
+  },
+  {
+   "id": "ny-cte-career-financial-framework",
+   "title": "New York State Career and Financial Management Curricular Framework",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-cte-career-financial-framework.md"
+  },
+  {
+   "id": "ny-cte-career-plan",
+   "title": "Career Plan",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-cte-career-plan.md"
+  },
+  {
+   "id": "ny-cte-graduation-pathways",
+   "title": "Requirements for the CTE and CDOS Graduation Pathways, and CDOS Credential",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-cte-graduation-pathways.md"
+  },
+  {
+   "id": "ny-cte-middle-level-faq",
+   "title": "New York State Middle Level CTE Requirement FAQ",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-cte-middle-level-faq.md"
+  },
+  {
+   "id": "ny-cte-middle-level-requirement",
+   "title": "New York State Middle Level CTE Requirement",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-cte-middle-level-requirement.md"
+  },
+  {
+   "id": "ny-memo-barbering-programs-2014",
+   "title": "Implementing Secondary CTE Approved Barbering Programs",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-memo-barbering-programs-2014.md"
+  },
+  {
+   "id": "ny-memo-career-awareness-wbl-hours-2022",
+   "title": "Permanent Flexibility in the use of Career Awareness Experiences to meet work-based learning hours requirements",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-memo-career-awareness-wbl-hours-2022.md"
+  },
+  {
+   "id": "ny-memo-civil-rights-moa-2021",
+   "title": "Updated NYS Civil Rights Compliance Methods of Administration Plan",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-memo-civil-rights-moa-2021.md"
+  },
+  {
+   "id": "ny-memo-construction-code-compliance-2023",
+   "title": "19 NYCRR Part 1209 Regulations, Residential Code, Energy Code, and Uniform Construction Code Compliance for Construction Courses and Programs",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-memo-construction-code-compliance-2023.md"
+  },
+  {
+   "id": "ny-memo-credit-for-approved-programs-2005",
+   "title": "Credit for Approved Career and Technical Education (CTE) Programs",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-memo-credit-for-approved-programs-2005.md"
+  },
+  {
+   "id": "ny-memo-cte-data-collection-2019",
+   "title": "Upcoming Changes Regarding the Collection of Career and Technical Education (CTE) Data",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-memo-cte-data-collection-2019.md"
+  },
+  {
+   "id": "ny-memo-cte-pathway-assessments-2018",
+   "title": "Process for the approval of CTE Pathway Assessments",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-memo-cte-pathway-assessments-2018.md"
+  },
+  {
+   "id": "ny-memo-design-drawing-production-2003",
+   "title": "Design and Drawing for Production",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-memo-design-drawing-production-2003.md"
+  },
+  {
+   "id": "ny-memo-middle-level-teacher-certification-2019",
+   "title": "Clarification on July 2018 Memo Regarding Who Can Teach Middle Level CTE Courses to Meet the Middle Level Unit of Study Requirement",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-memo-middle-level-teacher-certification-2019.md"
+  },
+  {
+   "id": "ny-memo-nurse-aide-clinical-hours-2026",
+   "title": "Reduction of Minimum Supervised Clinical Experience Hours in Secondary Nurse Aide Training Programs",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-memo-nurse-aide-clinical-hours-2026.md"
+  },
+  {
+   "id": "ny-memo-registered-wbl-updates-2022",
+   "title": "Updates to Registered Work-Based Learning (WBL) Programs",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-memo-registered-wbl-updates-2022.md"
+  },
+  {
+   "id": "ny-memo-sced-codes-2022",
+   "title": "Additions to the New York State Course (SCED) Codes for CTE Courses",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-memo-sced-codes-2022.md"
+  },
+  {
+   "id": "ny-memo-who-can-teach-cte-2018",
+   "title": "Teaching staff who can deliver the instruction necessary to meet the CDOS Commencement Credential, the CDOS graduation pathway, and the 1.75 units of study in CTE required at the middle level",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-memo-who-can-teach-cte-2018.md"
+  },
+  {
+   "id": "ny-regents-policy-2001-cte",
+   "title": "2001 Regents Policy on CTE Program Approval",
+   "doc_type": "policy",
+   "path": "policies/new-york/ny-regents-policy-2001-cte.md"
   },
   {
    "id": "nd-board-monitoring-calendar",
@@ -6975,6 +7101,36 @@
    "title": "New Jersey States Determined Performance Levels (SDPL)",
    "doc_type": "perkins_plan",
    "path": "perkins-plans/new-jersey/nj-perkins-plan-sdpl.md"
+  },
+  {
+   "id": "ny-perkins-plan-a",
+   "title": "New York State Perkins V Plan: Plan Development and Consultation (Part A)",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/new-york/ny-perkins-plan-a.md"
+  },
+  {
+   "id": "ny-perkins-plan-b",
+   "title": "New York State Perkins V Plan: Program Administration and Implementation (Part B)",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/new-york/ny-perkins-plan-b.md"
+  },
+  {
+   "id": "ny-perkins-plan-c",
+   "title": "New York State Perkins V Plan: Fiscal Responsibility (Part C)",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/new-york/ny-perkins-plan-c.md"
+  },
+  {
+   "id": "ny-perkins-plan-d",
+   "title": "New York State Perkins V Plan: Accountability for Results (Part D)",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/new-york/ny-perkins-plan-d.md"
+  },
+  {
+   "id": "ny-perkins-plan-forms",
+   "title": "New York State Perkins V Plan: Assurances, Certifications, Forms, Performance Levels and Attachments",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/new-york/ny-perkins-plan-forms.md"
   },
   {
    "id": "nd-perkins-plan-a",
@@ -9315,6 +9471,240 @@
    "title": "Perkins-eligible programs at county colleges in New Jersey",
    "doc_type": "procedure",
    "path": "procedures/new-jersey/nj-perkins-eligible-college-programs.md"
+  },
+  {
+   "id": "ny-cte-3s1-instructions",
+   "title": "Instructions for Reporting 3S1 Post-Program Placement Data",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-3s1-instructions.md"
+  },
+  {
+   "id": "ny-cte-active-programs",
+   "title": "Active NYSED-Approved Secondary-Level CTE Programs",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-active-programs.md"
+  },
+  {
+   "id": "ny-cte-advisory-committees",
+   "title": "CTE Advisory Committees",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-advisory-committees.md"
+  },
+  {
+   "id": "ny-cte-guideline-employability-profile",
+   "title": "Employability Profile",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-guideline-employability-profile.md"
+  },
+  {
+   "id": "ny-cte-guideline-external-review",
+   "title": "External Review",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-guideline-external-review.md"
+  },
+  {
+   "id": "ny-cte-guideline-integrated-and-specialized-academics",
+   "title": "Integrated and Specialized Academics",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-guideline-integrated-and-specialized-academics.md"
+  },
+  {
+   "id": "ny-cte-guideline-postsecondary-articulation-agreement",
+   "title": "Postsecondary Articulation Agreement",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-guideline-postsecondary-articulation-agreement.md"
+  },
+  {
+   "id": "ny-cte-guideline-program-amendments",
+   "title": "Program Amendments",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-guideline-program-amendments.md"
+  },
+  {
+   "id": "ny-cte-guideline-program-content",
+   "title": "Program Content",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-guideline-program-content.md"
+  },
+  {
+   "id": "ny-cte-guideline-program-data",
+   "title": "Program Data",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-guideline-program-data.md"
+  },
+  {
+   "id": "ny-cte-guideline-program-faculty",
+   "title": "Program Faculty",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-guideline-program-faculty.md"
+  },
+  {
+   "id": "ny-cte-guideline-program-information",
+   "title": "Program Information",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-guideline-program-information.md"
+  },
+  {
+   "id": "ny-cte-guideline-self-study",
+   "title": "Self-Study",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-guideline-self-study.md"
+  },
+  {
+   "id": "ny-cte-guideline-technical-assessment",
+   "title": "Technical Assessment",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-guideline-technical-assessment.md"
+  },
+  {
+   "id": "ny-cte-guideline-technical-endorsement",
+   "title": "Technical Endorsement",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-guideline-technical-endorsement.md"
+  },
+  {
+   "id": "ny-cte-guideline-work-based-learning",
+   "title": "Work-Based Learning",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-guideline-work-based-learning.md"
+  },
+  {
+   "id": "ny-cte-implementation-guide",
+   "title": "Implementation Guide for CTE Program Approval",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-implementation-guide.md"
+  },
+  {
+   "id": "ny-cte-important-dates",
+   "title": "CTE Important Dates and Submission Deadlines",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-important-dates.md"
+  },
+  {
+   "id": "ny-cte-nocti-cut-scores-2026",
+   "title": "NOCTI Assessment Cut Scores 2026",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-nocti-cut-scores-2026.md"
+  },
+  {
+   "id": "ny-cte-program-approval-applications",
+   "title": "Applications for CTE Program Approval",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-program-approval-applications.md"
+  },
+  {
+   "id": "ny-cte-program-approval-faq",
+   "title": "CTE Program Approval FAQ",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-program-approval-faq.md"
+  },
+  {
+   "id": "ny-cte-program-approval-guidelines",
+   "title": "Guidelines for CTE Program Approval",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-program-approval-guidelines.md"
+  },
+  {
+   "id": "ny-cte-program-approval",
+   "title": "CTE Program Approval",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-program-approval.md"
+  },
+  {
+   "id": "ny-cte-wbl-programs",
+   "title": "Work-Based Learning (WBL) Programs",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-cte-wbl-programs.md"
+  },
+  {
+   "id": "ny-perkins-adult",
+   "title": "Adult Perkins",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-perkins-adult.md"
+  },
+  {
+   "id": "ny-perkins-application",
+   "title": "Perkins Application",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-perkins-application.md"
+  },
+  {
+   "id": "ny-perkins-archived",
+   "title": "Archived Perkins Materials",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-perkins-archived.md"
+  },
+  {
+   "id": "ny-perkins-clna",
+   "title": "Comprehensive Local Needs Assessment (CLNA)",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-perkins-clna.md"
+  },
+  {
+   "id": "ny-perkins-faq",
+   "title": "Perkins FAQ",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-perkins-faq.md"
+  },
+  {
+   "id": "ny-perkins-final-narrative",
+   "title": "Perkins Final Narrative",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-perkins-final-narrative.md"
+  },
+  {
+   "id": "ny-perkins-guidance",
+   "title": "Perkins V 2026-2027 Application Guidance",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-perkins-guidance.md"
+  },
+  {
+   "id": "ny-perkins-overview",
+   "title": "Perkins Overview",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-perkins-overview.md"
+  },
+  {
+   "id": "ny-perkins-page",
+   "title": "Perkins",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-perkins-page.md"
+  },
+  {
+   "id": "ny-wbl-cdos",
+   "title": "Work-Based Learning and CDOS",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-wbl-cdos.md"
+  },
+  {
+   "id": "ny-wbl-manual",
+   "title": "New York State Work-Based Learning Manual",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-wbl-manual.md"
+  },
+  {
+   "id": "ny-wbl-registered",
+   "title": "Registered Work-Based Learning Experiences",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-wbl-registered.md"
+  },
+  {
+   "id": "ny-wbl-registration-guide",
+   "title": "Work-Based Learning Registration Form Quick Reference Guide",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-wbl-registration-guide.md"
+  },
+  {
+   "id": "ny-wbl-teacher-extension",
+   "title": "Work-Based Learning Teacher Certification Extension",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-wbl-teacher-extension.md"
+  },
+  {
+   "id": "ny-wbl-unregistered",
+   "title": "Unregistered Work-Based Learning Experiences",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-wbl-unregistered.md"
   },
   {
    "id": "nc-cte-course-inventory",
