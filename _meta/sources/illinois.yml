@@ -10,11 +10,12 @@
 # section_end_before; the one block that runs to the last page ends at the sentinel `[end of the file]`. In the plan file the federal Plan
 # Guide's prompts (italic, and in two places body font ending in a `(State Plan Guide II...)` citation) are left out line by line.
 # Statutes: Public Act 104-0249 is held (its page on www.ilga.gov, read through the Fetcher on 2026-12-04 after PR #90 added the host's TLS chain
-# supplement). Public Act 104-0250 and the Public Community College Act are stubs: the first's page strikes through the words it deletes, which a plain-text
-# reading would keep, and the second's seeded address answers 404 on the site's current layout (see their stub_reason). No rule or Governor's order is
-# held, and no School Code or Administrative Code section is seeded (see left_out).
+# supplement); Public Act 104-0250 is held too, its page's struck-through words written as '[deleted: ...]' and its underlined additions as '[added: ...]'. The Public Community College
+# Act is a stub: its seeded address answers 404 on the site's current layout (see its stub_reason). On 2026-12-05 three School Code sections
+# (cut from the Compiled Statutes Article pages on www.ilga.gov) and two Administrative Code sections (23 Ill. Adm. Code 1.737 and 1.738, a page each on www.ilga.gov)
+# were seeded and read through the Fetcher (11 requests, www.ilga.gov only; see left_out). No Governor's order is held.
 # ICCB's own site (www2.iccb.org and www.iccb.org addresses the plan and ISBE print) answered 404 on every request; its System Rules Manual is a stub, the rest see left_out.
-# Stubs: two ilga.gov statutes (see above), the ICCB rules (404), forms and templates, and one workbook. No scope term was added to _meta/domain.yml: every entry relies on
+# Stubs: one ilga.gov statute (the Public Community College Act, see above), the ICCB rules (404), forms and templates, and one workbook. No scope term was added to _meta/domain.yml: every entry relies on
 # terms already in cte_terms.
 sources:
 - id: il-perkins-plan-cover
@@ -989,7 +990,84 @@ sources:
   why_relevant: ISBE's CTE page says that in accordance with Public Act 104-0249 ISBE released the Career and Technical Education
     Opportunity List, which lets companies and organizations apply to appear on ISBE's website as approved providers of externships,
     internships or volunteer opportunities for high school students in CTE pathways.
+- id: il-ilcs-105-5-2-3-210
+  sha256: "faec3fda7557d0f52d499bacdd2cb89eb6679d3eaab20a2b01718f4a759fe3a3"
+  url: https://www.ilga.gov/legislation/ILCS/details?MajorTopic=EDUCATION&Chapter=SCHOOLS&ActName=School Code.&ActID=1005&ChapterID=17&ChapAct=105+ILCS+5%2F&SeqStart=14200000&SeqEnd=40374609
+  format: html
+  citation: 105 ILCS 5/2-3.210
+  title: Career and technical education opportunity list
+  doc_type: statute
+  jurisdiction: illinois
+  issuing_body: Illinois General Assembly
+  tags:
+  - work-based-learning
+  - career-advising
+  - level-secondary
+  slice:
+    section_start: '(105 ILCS 5/2-3.210)'
+    section_end_before: '(105 ILCS 5/2-3.211)'
+  why_relevant: 'The School Code section, as compiled on the General Assembly''s site, that has the State Board of Education post a form for organizations to submit externship, internship and volunteer opportunities for high school students related to career and technical education career pathways, review and approve them, post the list and report annually. Public Act 104-0249 added it (as Section 2-3.206 of that act); its Source line also names Public Act 104-852.'
+- id: il-ilcs-105-5-10-19-05
+  sha256: "deff946581d8740aa56b38c15473061e315eb3e8f240d4cdee30ec1d564c4cf8"
+  url: https://www.ilga.gov/legislation/ILCS/details?MajorTopic=EDUCATION&Chapter=SCHOOLS&ActName=School Code.&ActID=1005&ChapterID=17&ChapAct=105+ILCS+5%2F&SeqStart=64700000&SeqEnd=91700000
+  format: html
+  citation: 105 ILCS 5/10-19.05
+  title: Daily pupil attendance calculation
+  doc_type: statute
+  jurisdiction: illinois
+  issuing_body: Illinois General Assembly
+  tags:
+  - work-based-learning
+  - level-secondary
+  slice:
+    section_start: '(105 ILCS 5/10-19.05)'
+    section_end_before: '(105 ILCS 5/10-19.1)'
+  why_relevant: 'Sets how a district counts a pupil''s attendance toward clock hours of school work, and lets the district count a Supervised Career Development Experience, a work-based learning experience, a youth apprenticeship or a blended learning program when an educator approves the student''s participation and learning outcomes. Public Act 104-0250 changed this section.'
+- id: il-ilcs-105-5-27-610
+  sha256: "cd4c33ea9d7c4ba232bced56ff144396c1a52ff790ab401118e73775a43ecc8c"
+  url: https://www.ilga.gov/legislation/ILCS/details?MajorTopic=EDUCATION&Chapter=SCHOOLS&ActName=School Code.&ActID=1005&ChapterID=17&ChapAct=105+ILCS+5%2F&SeqStart=177500000&SeqEnd=193700000
+  format: html
+  citation: 105 ILCS 5/27-610
+  title: Required course substitute
+  doc_type: statute
+  jurisdiction: illinois
+  issuing_body: Illinois General Assembly
+  tags:
+  - programs-of-study
+  - level-secondary
+  slice:
+    section_start: '(105 ILCS 5/27-610)'
+    section_end_before: '(105 ILCS 5/27-615)'
+  why_relevant: 'Lets a school board adopt a policy under which a high school student satisfies course or graduation requirements by completing a registered apprenticeship program or a related vocational or technical education course that holds at least half the content of the required course, with the parent''s written request. Renumbered from Section 27-22.05 by Public Act 104-391.'
+- id: il-rule-23-1-737
+  sha256: "71daa227ec4fae61b9cb4837c4e20658e1aa4c4f27b554f21a7a8cef6ff08aa9"
+  url: https://www.ilga.gov/commission/jcar/admincode/023/023000010G07370R.html
+  format: html
+  citation: 23 Ill. Adm. Code 1.737
+  title: 'Minimum Requirements for the Assignment of Teachers in Grades 9 through 12 Beginning July 1, 2004'
+  doc_type: rule
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - educators
+  - level-secondary
+  why_relevant: 'Sets who may be assigned to teach a content area in grades 9 to 12, including the endorsement a career and technical educator needs by program area, and lets a career and technical education teacher coordinate work-based experiences in the teacher''s program area (and outside it with the work-based learning designation of Section 1.738).'
+- id: il-rule-23-1-738
+  sha256: "fd7650d40d7679515cd58b97c1412ddf67220a71f961083337e0011e2fa332cd"
+  url: https://www.ilga.gov/commission/jcar/admincode/023/023000010G07380R.html
+  format: html
+  citation: 23 Ill. Adm. Code 1.738
+  title: 'Requirements for Work-Based Learning Beginning July 1, 2024'
+  doc_type: rule
+  jurisdiction: illinois
+  issuing_body: Illinois State Board of Education
+  tags:
+  - educators
+  - work-based-learning
+  - level-secondary
+  why_relevant: 'Requires the work-based learning designation in ELIS, earned by two approved courses or an approved module sequence, for an individual who coordinates or provides work-based learning experiences in career and technical education programs outside the program area for which the individual is qualified.'
 - id: il-pa-104-0250
+  sha256: "b428f0dd879a7131ef3118f93d11688c6774c20b62d1ac86facf14b3d24050b7"
   url: https://www.ilga.gov/Legislation/PublicActs/View/104-0250
   format: html
   citation: Public Act 104-0250
@@ -1000,16 +1078,9 @@ sources:
   tags:
   - work-based-learning
   - level-secondary
-  stub: true
-  stub_reason: 'The page (https://www.ilga.gov/Legislation/PublicActs/View/104-0250) answered the Fetcher with HTTP 200 on 2026-12-04, after PR #90 added
-    the host''s TLS chain supplement, but the act changes existing law (Section 10-19.05 of the School Code, 105 ILCS 5/10-19.05, in full) and the page shows
-    the words it deletes in strike-through and the words it adds underlined. Plain text keeps both (the page reads ''approved directed by an educator'' where
-    the act replaces ''directed'' with ''approved''), which is not the law the act enacts; no convention for marking struck words is decided, and the state
-    reader refuses such a page. No snapshot is kept (it is not a document); the full page as fetched is committed as the test fixture tests/fixtures/illinois/public-act-104-0250.html. A stub until the owner decides how deletions are written (a rule that would reach every
-    amendatory act) or supplies the enrolled text.'
   why_relevant: ISBE's CTE page says Public Act 104-0250 requires school districts to update their attendance policies to let students
-    take part in supervised conferences, competitions and work-based learning and have it counted in required clock hours. The
-    act's own text was not read.
+    take part in supervised conferences, competitions and work-based learning and have it counted in required clock hours.
+    It changes Section 10-19.05 of the School Code (held as il-ilcs-105-5-10-19-05); the page marks the words it strikes and adds.
 - id: il-pcca
   url: https://www.ilga.gov/Legislation/ILCS/Articles?ActID=1150&ChapterID=18&Chapter=HIGHER%20EDUCATION&MajorTopic=EDUCATION
   format: html
@@ -1116,19 +1187,27 @@ sources:
   why_relevant: Links ISBE's CTE licensing and endorsement guidance, the CTE licence form 73-23 and the application and renewal
     guides (fetched 2026-12-04).
 left_out:
-- text: 'Illinois statutes and administrative rules (the School Code, the Public Community College Act, 23 Illinois Administrative
-    Code Parts 1 and 27 and any ICCB rule): none is seeded. www.ilga.gov answered the Fetcher on 2026-12-04, after PR #90, on every request but one (the two
-    Public Act pages, the Illinois Compiled Statutes chapter index, the chapter 110 act list and the Public Community College Act page: HTTP 200; the old
-    address printed in the plan appendices: 404), so the host is no longer the obstacle. Public Act 104-0249 is held; 104-0250 and the Public Community College
-    Act are stubs with their reasons. Other instruments the fetched files cite and that would be sliced from the School Code and Administrative Code pages
-    once the owner approves them (the ILCS index prints /Legislation/ILCS/Chapters, chapter 105 Schools is ChapterID=17, and the Public Acts page prints
-    /agencies/JCAR/AdminCode for the rules; none was requested): 23 Ill. Adm. Code 1.737 and 1.738 (CTE educator work experience and the work-based
-    learning designation, cited in the ISBE licensing guidance and the teacher of record file), 23 Ill. Adm. Code 27.500 (assignability,
-    cited in the teacher of record file), 105 ILCS 5/27-610 (substituting apprenticeship or CTE courses for graduation requirements,
-    cited in the course substitution fact sheet), 105 ILCS 5/2-3.175, 105 ILCS 5/2-3.206 (the Section Public Act 104-0249 adds: the CTE opportunity list),
-    105 ILCS 5/10-19.05 (attendance credit for work-based learning, changed by Public Act 104-0250, cited in the STEAM Absence guidance), 105 ILCS 5/27-22
-    and 5/27-22.05 (cited in the matrices), the Postsecondary and Workforce Readiness Act, and the Dual Credit Quality Act (named in the plan). No section
-    number or address for the Postsecondary and Workforce Readiness Act or the Dual Credit Quality Act was printed in the fetched bytes.'
+- text: 'Illinois statutes and administrative rules. On 2026-12-05 the owner approved seeding the sections the first build named as likely next seeds. www.ilga.gov
+    answered the Fetcher on every request of that run (11 requests, one at a time and at least 4 seconds apart: the Illinois Compiled Statutes chapter index, the chapter 105 act list, the School Code article list, Articles 2, 10 and 27 of the School Code, the Administrative Code title list, the Title 23 part list, Part 1''s section list and the two section pages; HTTP 200 each), and every address came from the bytes of the page before it, or from a link printed in a committed fixture of 2026-12-04. Held: 105 ILCS 5/2-3.210 (the CTE opportunity list), 105 ILCS 5/10-19.05 (attendance
+    credit for work-based learning and the other activities in subsection (k)), 105 ILCS 5/27-610 (substituting a registered apprenticeship program or a vocational
+    or technical education course for a graduation requirement), 23 Ill. Adm. Code 1.737 and 1.738. The compilation prints two renumberings by Public Act 104-391
+    (effective 8-15-25), so two numbers the first build took from ISBE''s files changed: 27-22.05 is now 27-610, and 27-22 is a ''(Renumbered)'' stub that points
+    to 27-605. A third change is not printed as a renumbering: Public Act 104-0249 adds its Section 2-3.206 to the School Code, but the compilation prints the section as
+    2-3.210 (2-3.206 is ''Law enforcement referral report''), with no ''was'' note, and its Source line names Public Acts 104-249 and 104-852 (not 104-391). The match of 2-3.210 to
+    104-0249''s Section 2-3.206 is by content (the section''s text is that act''s, word for word), not by anything the page says about a number, so the first build''s
+    105 ILCS 5/2-3.206 is held as 2-3.210. Named and not seeded: 105 ILCS 5/2-3.175 (registered apprenticeship program:
+    it prints a listed term, ''program of study'', only inside its definition of a registered apprenticeship program, and apprenticeship law and registration are
+    out of scope (_meta/domain.yml, out_of_scope); 27-610 cites it. OPEN QUESTION FOR THE OWNER: the scope test is applied two ways across the two states. Connecticut holds
+    10-21j (an apprenticeship committee) and 10-21n (a school board''s apprenticeship program for its students) because each prints a listed term; Illinois leaves out this
+    section, which defines a registered apprenticeship program, on the same test. Until the owner rules whether school-run or school-linked apprenticeship is in scope,
+    this one is not seeded and the Connecticut two are not removed); 105 ILCS 5/27-605 (the renumbered 27-22, required high school courses: general graduation
+    requirements that name career and technical education, and in the 2026 compilation vocational education, only as one of several courses a student may choose, and the
+    page prints several versions of the section''s text (it carries a ''(Text of Section from P.A. 104-803)'' version beside the other), so a cut would not be one text in force.
+    OPEN QUESTION FOR THE OWNER: whether to seed it anyway with every printed version, or leave it out as general education law; it is not seeded); 23 Ill. Adm. Code 27.500 (assignability, cited
+    in the teacher of record file: not named in the owner''s approval, and not read); and 105 ILCS 5/27-22 (renumbered, see above). The Postsecondary and Workforce Readiness
+    Act and the Dual Credit Quality Act (named in the plan) were not found: no section number or address for either was printed in any fetched byte, so none was requested.
+    The Public Community College Act stays a stub: which of its sections are CTE is the owner''s choice. No ICCB rule was requested (ICCB''s site is not on www.ilga.gov).
+    Part 1 of Title 23 lists 96 sections; only 1.737 and 1.738 were read.'
 - text: 'Illinois Grant Accountability and Transparency Act (address printed in the plan: https://ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3559&ChapterID=7):
     a general grants-administration act the plan cites for the programmatic risk assessment; not CTE under the inclusion test.
     The ILCS and Administrative Code addresses printed in the ISBE Work-Based Learning Manual (child
