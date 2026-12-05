@@ -298,15 +298,6 @@ def test_check_reports_a_workbook_text_that_was_edited_by_hand(tmp_path):
     assert any("differs from to_text" in p for p in ing.check([SRC], cfg))
 
 
-def test_the_workbook_reader_and_its_dependency_are_pinned_exactly_in_requirements():
-    """CI installs `requirements.txt` in every job that imports src.ingest; an unpinned or missing reader would
-    turn every workbook text into a CI failure (or a silent change) without a line of this repo changing."""
-    root = Path(__file__).resolve().parent.parent
-    lines = [l.strip() for l in (root / "requirements.txt").read_text().splitlines() if l.strip() and not l.startswith("#")]
-    assert f"openpyxl=={openpyxl.__version__}" in lines
-    assert "openpyxl==3.1.5" in lines and "et_xmlfile==2.0.0" in lines
-
-
 def test_a_zero_padded_format_keeps_its_leading_zeros_as_a_cip_code_column_shows_them():
     def build(wb):
         ws = wb.active

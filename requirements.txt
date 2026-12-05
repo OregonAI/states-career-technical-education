@@ -4,14 +4,12 @@
 # pins (grouped, one PR per release — see the org preset in OregonAI/.github).
 #
 # [mcp,semantic]: every live corpus serves both the MCP server and semantic search; the
-# semantic arm needs numpy, which the extra carries.
-corpus-toolkit[mcp,semantic] @ git+https://github.com/OregonAI/corpus-toolkit@v1.40.1
+# semantic arm needs numpy, which the extra carries. [xlsx]: the toolkit's Excel reader
+# (corpus_toolkit.xlsx_to_text); the extra pins openpyxl==3.1.5, so this file no longer does.
+corpus-toolkit[mcp,semantic,xlsx] @ git+https://github.com/OregonAI/corpus-toolkit@v1.40.0
 
 # tests/ runner. Pinned so a pytest major cannot turn the suite red on its own.
 pytest==9.1.1
 
-# Excel files (.xlsx) are read by src/xlsx_reader.py with openpyxl (issue #103: the Excel stubs were blocked on a
-# reader). Pinned exactly: a new release can change how a cached value or a number format is read, which would
-# change committed text. et_xmlfile is openpyxl's own dependency, pinned too so CI installs what was tested.
-openpyxl==3.1.5
+# et_xmlfile is openpyxl's own dependency (installed by the xlsx extra), pinned here so CI installs what was tested.
 et_xmlfile==2.0.0
