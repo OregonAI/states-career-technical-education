@@ -51,3 +51,44 @@ def test_the_postsecondary_local_application_guidelines_are_held_not_stubbed():
     j = next(s for s in SOURCES if s["id"] == "il-perkins-plan-app-j")
     assert not j.get("stub") and j["slice"]["section_end_before"].startswith("Appendix K: ")
     assert squash(j["slice"]["section_start"]).startswith("appendix j: post secondary local application")
+
+
+# ---- the ilga.gov sources after PR #90 (the host's TLS chain supplement), read 2026-12-04 -------------------
+
+BY_ID = {s["id"]: s for s in SOURCES}
+LEFT_OUT = " ".join(" ".join(i["text"].split()) for i in SEED["left_out"])
+HEADER = (ROOT / "_meta" / "sources" / "illinois.yml").read_text(encoding="utf-8").split("\nsources:")[0]
+
+
+def reason(sid):
+    return " ".join(BY_ID[sid]["stub_reason"].split())
+
+
+def test_public_act_104_0249_is_held_as_a_document_read_from_its_own_page():
+    e = BY_ID["il-pa-104-0249"]
+    assert not e.get("stub") and "stub_reason" not in e and e["format"] == "html"
+    assert e["url"] == "https://www.ilga.gov/Legislation/PublicActs/View/104-0249"
+    assert "was not read" not in e["why_relevant"]
+
+
+def test_public_act_104_0250_stays_a_stub_because_its_page_strikes_deleted_words_through():
+    e = BY_ID["il-pa-104-0250"]
+    assert e["stub"] is True and e["issuing_body"]
+    r = reason("il-pa-104-0250")
+    assert "strike" in r and "10-19.05" in r and "TLS chain incomplete" not in r and "2026-12-04" in r
+
+
+def test_the_community_college_act_stub_names_the_404_and_the_address_the_site_now_serves_it_at():
+    e = BY_ID["il-pcca"]
+    assert e["stub"] is True and e["issuing_body"]
+    assert e["url"] == ("https://www.ilga.gov/Legislation/ILCS/Articles?ActID=1150&ChapterID=18"
+                        "&Chapter=HIGHER%20EDUCATION&MajorTopic=EDUCATION")
+    r = reason("il-pcca")
+    assert "404" in r and "ilcs3.asp?ActID=1150&ChapterID=18" in r and "Article II" in r and "TLS chain incomplete" not in r
+
+
+def test_no_stub_header_or_left_out_item_says_the_general_assemblys_host_refuses_any_more():
+    for text in (HEADER, LEFT_OUT, *(reason(s["id"]) for s in SOURCES if s.get("stub") and "ilga.gov" in s["url"])):
+        assert "refused the Fetcher on every request" not in text
+        assert "which this repo does not have" not in text
+        assert "TLS chain incomplete" not in text
