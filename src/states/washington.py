@@ -16,7 +16,9 @@ from src.states import UNHANDLED
 
 # ---- every page is read by the shared HTML reader ------------------------------------------------
 
-_ROW_EDGES = re.compile(r"^(?:\s*\|)+\s*|\s*(?:\|\s*)+$")
+# An empty cell at either end of a row leaves a pipe with whitespace on both sides after the reader joins the cells with
+# ' | '; a pipe the page prints at the start or end of a paragraph has none, and stays.
+_ROW_EDGES = re.compile(r"^(?:\s+\|)+\s*|\s*(?:\|\s+)+$")
 
 
 def _lines(fragment: str, markers: bool = True) -> list[str]:
@@ -205,9 +207,9 @@ def portal_block_to_text(raw: bytes) -> str:
     plain = _lines(answer, markers=False) if answer is not None else []      # what the state wrote, for the prompt rule
     if not body or plain == ["Narrative not saved yet."]:
         raise ValueError("portal page has no answer (div.plan-answer__value is missing or says the narrative is not saved)")
-    prompt = _lines(_element(page, r'<div\s+class="plan-description[^"]*"\s*>') or "") + list(_OTHER_BLOCK_PROMPTS)
+    prompt = _lines(_element(page, r'<div\s+class="plan-description[^"]*"\s*>') or "", markers=False) + list(_OTHER_BLOCK_PROMPTS)
     prompt_words, prompt_shingles = "".join(_words(" ".join(prompt))), _shingles(_words(" ".join(prompt)))
-    body = [l for l, p in zip(body, plain) if not _is_pasted_prompt(p.strip(), prompt_words, prompt_shingles)]
+    body = [l for l, p in zip(body, plain, strict=True) if not _is_pasted_prompt(p.strip(), prompt_words, prompt_shingles)]
     if not body:
         raise ValueError("portal page has no answer once the Plan Guide's prompts are left out")
     title = re.search(r"<title>(.*?)</title>", page, flags=re.S | re.I)

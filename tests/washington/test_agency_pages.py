@@ -308,3 +308,19 @@ def test_the_pasted_prompt_rule_reads_a_list_item_without_the_marker_the_reader_
     item = DOL_FULL.replace(b"<p style=\"font-weight: bold; \">Introduction</p>", (
         b"<p style=\"font-weight: bold; \">Introduction</p><ul><li>Describe opportunities for the public</li></ul>"), 1)
     assert "- Describe opportunities for the public" in dol(item).splitlines()
+
+
+def test_the_prompt_the_page_prints_is_read_without_list_markers_as_the_answer_is():
+    """Block a's prompt is an `<ol>`: the markers `1.` and `2.` would sit between its last words of item 1 and the first of
+    item 2. A line of the answer that repeats those words across the item boundary is the pasted prompt all the same."""
+    across = DOL_FULL.replace(b"<p style=\"font-weight: bold; \">Introduction</p>", (
+        b"<p style=\"font-weight: bold; \">Introduction</p><p>Perkins V. Consistent with section 122(e)(1).</p>"), 1)
+    assert "Perkins V. Consistent with section 122(e)(1)." not in dol(across).splitlines()
+
+
+def test_a_pipe_in_a_paragraph_is_text_and_stays_where_the_page_prints_it():
+    """Only the empty cells at either end of a table row (a spacer column) are layout; a pipe at the start or end of a
+    paragraph is the page's own."""
+    page = OSPI_APPROVAL.replace(b"</main>", b"<p>Home | About |</p><p>| leading pipe</p></main>", 1)
+    lines = text(page, "procedure", None, "ospi.k12.wa.us").splitlines()
+    assert "Home | About |" in lines and "| leading pipe" in lines
