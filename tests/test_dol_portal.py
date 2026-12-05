@@ -189,3 +189,13 @@ def test_initials_such_as_i_d_are_not_taken_for_a_typed_list_marker():
         assert not dol_portal._MARKER.match(text), text
     for text in ("II.D. Accountability for Results ", "II.B.2.c. Describe ", "1. Describe ", "ii. Describe ", "i. Describe "):
         assert dol_portal._MARKER.match(text), text
+
+
+def test_a_page_that_declares_iso_8859_1_is_read_as_windows_1252_as_browsers_do():
+    """The stream reader decodes with the shared `html_reader.decode`: a real block (de-perkins-plan-b) whose head
+    declares iso-8859-1, and whose answer holds the byte 0x92, shows the right single quotation mark a browser shows."""
+    raw = page("de-perkins-plan-b").replace(b"<head>", b'<head><meta charset="iso-8859-1">', 1)
+    at = raw.index(b'class="plan-answer__value')
+    end = raw.index(b">", at) + 1
+    raw = raw[:end] + b"<p>The state\x92s own sentence.</p>" + raw[end:]
+    assert "The state\u2019s own sentence." in dol_portal.portal_blocks_to_text(raw).splitlines()

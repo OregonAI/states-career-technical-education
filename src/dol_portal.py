@@ -261,11 +261,6 @@ class OverlapPrompt:
 
 # ---- the page title and the answer as a stream of lines ---------------------------------------------------
 
-def _decode(raw: bytes) -> str:
-    m = re.search(rb"charset=([\w-]+)", raw[:4096])
-    return raw.decode(m.group(1).decode() if m else "utf-8", errors="replace")
-
-
 def _clean_line(s: str) -> str:
     return " ".join(html_mod.unescape(s).replace("\xa0", " ").replace("​", "").split())
 
@@ -328,7 +323,7 @@ def portal_blocks_to_text(raw: bytes) -> str:
     without the node's UUID and the site name), the plan-modification label, the block's heading, and the state's
     answer (`plan-answer__value`). The federal prompt (`plan-description`), the plan navigation, the link to the
     earlier year's narrative and the rest of the page are not the state's text."""
-    page = _decode(raw)
+    page = hr.decode(raw)
     t = re.search(r"<title>(.*?)</title>", page, flags=re.S)
     title = _clean_line(t.group(1)) if t else ""
     if not _PORTAL_TITLE_TAIL.search(title):
