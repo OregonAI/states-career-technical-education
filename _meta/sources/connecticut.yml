@@ -1389,8 +1389,9 @@ sources:
   - level-postsecondary
   recheck: quarterly
   stub: true
-  stub_reason: 'A spreadsheet (fetched through the Fetcher on 2026-12-03, an Excel 2007+ file). The corpus reads PDF, Word and
-    HTML only: the toolkit lists xlsx as an unsupported format. A stub until a spreadsheet reader exists.'
+  stub_reason: 'A spreadsheet (fetched through the Fetcher on 2026-12-03, an Excel 2007+ file). The corpus has read
+    spreadsheets since 2026-12-05 (src/xlsx_reader.py), but this workbook''s bytes were not kept, so it stays a stub until
+    it is fetched again.'
   why_relevant: The list of CTE courses by career cluster, sub-cluster and SCED code. The plan's application (Appendix K) tells
     applicants to list only courses within the 14 approved career clusters, with their SCED codes, so the list designates which
     courses count.
@@ -1408,8 +1409,8 @@ sources:
   - level-postsecondary
   recheck: quarterly
   stub: true
-  stub_reason: A spreadsheet template (fetched through the Fetcher on 2026-12-03, an Excel 2007+ file). The corpus reads PDF,
-    Word and HTML only, and a blank template stays a stub (spec, Instrument types).
+  stub_reason: A spreadsheet template (fetched through the Fetcher on 2026-12-03, an Excel 2007+ file). A blank
+    template stays a stub (spec, Instrument types).
   why_relevant: A spreadsheet that CSDE's Perkins V page links as 'CLNA Appendix C', a workbook for the comprehensive local needs
     assessment.
 - id: ct-clna-update-template

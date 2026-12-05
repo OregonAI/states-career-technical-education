@@ -938,8 +938,9 @@ sources:
   - level-secondary
   - level-middle-grades
   stub: true
-  stub_reason: An Excel workbook (fetched 2026-12-04 as a 66,947-byte .xlsx, tabs by career area); this corpus reads no spreadsheet
-    (the toolkit lists xlsx among formats it does not read).
+  stub_reason: An Excel workbook (fetched 2026-12-04 as a 66,947-byte .xlsx, tabs by career area); the corpus has read
+    spreadsheets since 2026-12-05 (src/xlsx_reader.py), but this workbook's bytes were not kept, so it stays a stub until
+    it is fetched again.
   why_relevant: The credential list itself, by career area, linked from ISBE's CTE page as 'Industry Recognized Credentials (IRCs)'.
 - id: il-isbe-form-73-23
   url: https://www.isbe.net/Documents/73-23-cte-lic-cte-prov.pdf
