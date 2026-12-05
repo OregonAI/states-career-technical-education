@@ -235,6 +235,7 @@ def notes(src, fmt, text):
     if src["doc_type"] == "policy" and fmt == "html":
         return ("Text taken from the policy page's heading and body (the part of <main> from its `h2` heading on; the "
                 "site's menus and footer are not read), one line per paragraph, <br> or list item. An ordered list's "
-                "items carry the list marker a browser prints for them (I., A., 1., a.) and each list level is indented "
+                "items carry the list marker a browser prints for them (I., A., 1., a.; (a) in the lists the page's stylesheet "
+                "prints in parentheses), a bulleted list's items open with `- `, and each list level is indented "
                 "two spaces. Links are read as their text.")
     return None

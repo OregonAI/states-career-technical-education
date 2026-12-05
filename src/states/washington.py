@@ -454,6 +454,7 @@ def notes(src, fmt, text):
     if src["doc_type"] == "procedure":
         return ("Text of the page's main region from its heading: the callout, the body and its tables, one line per block "
                 "element or list item (a list item opens with the marker a browser draws for it: `- `, a number or a letter), a "
-                "table row on one line with its cells joined by ' | '; an image is written as [Image: alternative text]. Links keep "
+                "table row on one line with its cells joined by ' | '; an image is written as [Image: alternative text], an image with `alt=\"\"` "
+                "is left out and an image with no `alt` attribute is written as [Image]. Links keep "
                 "their text and lose their address; the newsletter sign-up link, the site navigation and the footer are not read.")
     return None

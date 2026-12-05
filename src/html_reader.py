@@ -4,8 +4,10 @@ list item opens with `- ` in a bullet list and `n. ` in a numbered one; a table 
 ` | `. Moved here from the copies in alabama.py, arkansas.py, florida.py, georgia.py and minnesota.py (issue #87): a
 state module never imports another state, so the reader lives beside `ingest_common`. What differs between states is
 passed in: `skip` (nodes the state does not read), `trim` (a rewrite of each line), `marker` (a rewrite of a
-list item's marker, for a page whose stylesheet prints it differently), `link` (text written after a link) and `glue` (Minnesota's Revisor
-markup, whose number labels and headnotes are glued to the paragraph that follows)."""
+list item's marker, for a page whose stylesheet prints it differently; an empty string writes no marker), `link` (text written after a link) and `glue` (Minnesota's Revisor
+markup, whose number labels and headnotes are glued to the paragraph that follows). `parse` takes a page's bytes
+and `decode`s them; `parse_text` takes a page, or a cut of one, that is already text and decodes nothing; bytes
+that their charset cannot decode raise `UndecodableBytes` and are never replaced."""
 from __future__ import annotations
 
 import codecs
@@ -247,7 +249,8 @@ class Writer:
     list, `n. ` in a numbered one); a table row is one line, its cells joined by ` | `. `trim(line)` rewrites
     each line of the main writer before its marker is added (a table cell is not trimmed). `glue` (a `Glue`)
     is for pages that set a label and its text in separate elements. `marker(list_node, text)` may return another
-    marker for a list item whose page prints it differently (the reader's own is `text`: `a. `, `1. `, `- `).
+    marker for a list item whose page prints it differently (the reader's own is `text`: `a. `, `1. `, `- `); it
+    returns "" for no marker at all.
     `link(a)` returns text to write after a link's own text (its address, for a state that keeps them), or None."""
 
     def __init__(self, skip=lambda n: False, trim=lambda line: line, glue: Glue | None = None,

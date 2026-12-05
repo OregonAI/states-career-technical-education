@@ -70,3 +70,10 @@ def test_an_ordered_list_in_the_policy_body_with_no_class_the_reader_knows_keeps
     raw = (b"<html><body><main><h2 class='text-gold-600'>1 Policy</h2><ol type='I'><li>First</li></ol>"
            b"<ul><li>Bullet</li></ul></main></body></html>")
     assert read(raw).splitlines() == ["1 Policy", "I. First", "- Bullet"]
+
+
+def test_the_conversion_note_names_the_markers_the_reader_writes():
+    """A list item opens with `I.`, `A.`, `1.`, `a.`, `(a)` (the stylesheet's `paren-*` lists) or `- ` (a bullet)."""
+    entry = {"id": "hi-uhcc-policy-5-203", "jurisdiction": "hawaii", "doc_type": "policy", "format": "html"}
+    note = states.hook("hawaii", "notes")(entry, "html", read())
+    assert "(a)" in note and "`- `" in note

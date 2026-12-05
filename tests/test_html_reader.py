@@ -253,3 +253,9 @@ def test_a_byte_order_mark_page_with_a_bad_byte_is_an_error_at_the_offset_in_the
 
 def test_windows_1252_text_with_no_declaration_still_decodes():
     assert html_reader.decode(b"<p>caf\xe9 \x92</p>") == "<p>café ’</p>"
+
+
+def test_a_marker_rewrite_that_returns_an_empty_string_writes_no_marker():
+    """The `marker` contract: return the text to write, or "" to write none (the item is its text alone)."""
+    page = "<ol><li>one</li><li>two</li></ol><ul><li>three</li></ul>"
+    assert html_reader.render(html_reader.parse_text(page), marker=lambda lst, text: "") == ["one", "two", "three"]

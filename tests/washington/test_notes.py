@@ -62,3 +62,8 @@ def test_a_policy_slice_and_an_ospi_page_say_a_list_item_opens_with_its_marker_a
     o = notes({"id": "x", "citation": "x"}, OSPI, "procedure", "ospi.k12.wa.us")
     assert "list item opens with" in p
     assert "list item opens with" in o and "[Image: alternative text]" in o
+
+
+def test_the_ospi_note_says_what_the_reader_does_with_an_image_that_has_no_alt_text_or_an_empty_one():
+    o = notes({"id": "x", "citation": "x"}, OSPI, "procedure", "ospi.k12.wa.us")
+    assert 'an image with `alt=""` is left out' in o and "an image with no `alt` attribute is written as [Image]" in o
