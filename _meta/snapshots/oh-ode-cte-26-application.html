@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html  lang="en-US">
+<head id="head"><title>
+	CTE-26 Application and Resources | Ohio Department of Education and Workforce
+</title><meta charset="UTF-8" /> 
+<link href="/CMSPages/GetResource.ashx?stylesheetname=ODE" type="text/css" rel="stylesheet"/>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script type="text/javascript" src="/CMSScripts/Custom/review.js"></script>
+<script type='text/javascript' src='/CMSScripts/Custom/modernizer.js'></script>
+<link href='https://fonts.googleapis.com/css?family=Open+Sans:400italic,400,600,700' rel='stylesheet' type='text/css'>
+<!--[if lt IE 9]> <script src="https://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.0/jquery-ui.min.js"></script>
+<script src="/CMSScripts/Custom/bootstrap-collapse.js" type="text/javascript"></script>
+<script type="text/javascript"> var my_jQuery = jQuery.noConflict(true); </script>
+<!-- Google Custom Search -->
+<script>
+ (function() {
+    var cx = '004090422369657135499:hp0hfptjhpg';
+    var gcse = document.createElement('script');
+    gcse.type = 'text/javascript';
+    gcse.async = true;
+    gcse.src = (document.location.protocol == 'https:' ? 'https:' : 'http:') +
+        '//www.google.com/cse/cse.js?cx=' + cx;
+    var s = document.getElementsByTagName('script')[0];
+    s.parentNode.insertBefore(gcse, s);
+  })();
+</script>
+<!-- Visted Links -->
+<script>
+  my_jQuery(document).ready(function() {
+    my_jQuery("a").click(function() {
+      try {
+        my_jQuery(this).addClass("visited_link");
+  	  sessionStorage.setItem(my_jQuery(this).attr("href"), "visited");
+      }
+      catch (e) {}
+    });
+  
+    my_jQuery("a").each(function() {
+      try {
+        if (sessionStorage.getItem(my_jQuery(this).attr("href")) == "visited") {
+  	  my_jQuery(this).addClass("visited-link");
+        }
+      }
+      catch (e) {}
+    });
+  });
+</script>
+<!-- SAFE signout link -->
+<script>
+  my_jQuery(document).ready(function() {
+    if (document.cookie.indexOf("ODESafe") >= 0) {
+       my_jQuery('#ODESafeSignout').text('Sign Out');
+    }
+  });
+</script>
+
+<!-- Mobile Toggle Navigation -->
+<script>
+my_jQuery(document).ready(function() {
+  my_jQuery("a.btn-navbar3").click(function() {
+  my_jQuery(".social").hide();
+  my_jQuery(".search").hide();
+  my_jQuery(".nav-collapse3").toggle('slide', { direction: "up" });
+  });
+  my_jQuery("a.btn-social").click(function() {
+  my_jQuery(".nav-collapse3").hide();
+  my_jQuery(".search").hide();
+  my_jQuery(".social").toggle('slide', { direction: "up" }); 
+  });
+  my_jQuery("a.btn-search").click(function() {
+  my_jQuery(".social").hide();
+  my_jQuery(".nav-collapse3").hide();
+  my_jQuery(".search").toggle('slide', { direction: "up" }); 
+  });
+  
+  my_jQuery('.main-sidebar .title').click(function () { 
+  my_jQuery(this).next('.main-sidebar .sidebar-content').toggle('slide', { direction: "up" });
+  });
+  
+  my_jQuery('.dropdown-toggle').click(function () { 
+  my_jQuery(this).next('.dropdown-menu').toggle('slide', { direction: "up" });
+  });
+});
+</script>
+
+<meta name="google-site-verification" content="0mCzx6tFdh1inyWFrED5Y14KUDzT-3I5sf9VA8S1d-g" />
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-THLJ8D');</script>
+<!-- End Google Tag Manager -->
+
+<!-- SiteImprove Analytics -->
+<script type="text/javascript">
+/*<![CDATA[*/
+(function() {
+var sz = document.createElement('script'); sz.type = 'text/javascript'; sz.async = true;
+sz.src = '//siteimproveanalytics.com/js/siteanalyze_77436.js';
+var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz, s);
+})();
+/*]]>*/
+</script> 
+
+<!-- Google Analytics -->
+<!--<script type='text/javascript'>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-11090294-1', 'auto');
+  ga('send', 'pageview');
+  </script>-->
+<script src="/CMSScripts/Custom/table_sort.js" type="text/javascript"></script> 
+<link href="/App_Themes/Default/Images/favicon.ico" type="image/x-icon" rel="shortcut icon"/>
+<link href="/App_Themes/Default/Images/favicon.ico" type="image/x-icon" rel="icon"/>
+</head>
+<body class="LTR Mozilla ENUS ContentBody" >
+    
+    <form method="post" action="/Topics/Career-Tech/CTE-26-Application-and-Resources" id="form">
+<div class="aspNetHidden">
+<input type="hidden" name="__CMSCsrfToken" id="__CMSCsrfToken" value="+IljMBG8Lx9WBvAy5rQgkyjUHcB/8cPb2RnR2FENDe6tyQCem7cnbzt4Ij1yNbDAcBVfW+F3SJi0heYXXnd/yIzo/UDkTLxw3sfnhInrZUQ=" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form'];
+if (!theForm) {
+    theForm = document.form;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZDdaSPHEMle1sxs6ITE2Y6exr6P7vv54XCX_WCdsPYBqv_ZTXcvOJ1kOey2QPZ2s0g2&amp;t=638883127099574018" type="text/javascript"></script>
+
+<input type="hidden" name="lng" id="lng" value="en-US" />
+<script type="text/javascript">
+	//<![CDATA[
+
+function PM_Postback(param) { if (window.top.HideScreenLockWarningAndSync) { window.top.HideScreenLockWarningAndSync(1080); } if(window.CMSContentManager) { CMSContentManager.allowSubmit = true; }; __doPostBack('m$am',param); }
+function PM_Callback(param, callback, ctx) { if (window.top.HideScreenLockWarningAndSync) { window.top.HideScreenLockWarningAndSync(1080); }if (window.CMSContentManager) { CMSContentManager.storeContentChangedStatus(); };WebForm_DoCallback('m$am',param,callback,ctx,null,true); }
+//]]>
+</script>
+<script src="/ScriptResource.axd?d=NJmAwtEo3Ipnlaxl6CMhvoxRBc5dgQSSwtScvKeTKpIqXl1faibpfBlMfgkV_FCD9gXs-ewm_ox0tsBKhl6Vw-GSt4aCRyn5GOu5xg920MeQbceoJ3BPBCAiTaSYUf4NKugCdrePqinlosMct80Zu_ygWFyOdt9-OppKhd_b15k1&amp;t=74a40145" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=dwY9oWetJoJoVpgL6Zq8OBfhx6fGfsvsbDEQaP9V5WrtFmbwp29PgfQhnkvm3oVplfHr1kZuxSxdRm-Dn7-T6e0dD7xL2WMh10Wj-zjoComOxMgswMvKqP4f170eBSmDC51tBJMmWbFfQOmN5bm4qwKCSrbyRTLmGJX6hDA9RAg1&amp;t=74a40145" type="text/javascript"></script>
+<script type="text/javascript">
+	//<![CDATA[
+
+var CMS = CMS || {};
+CMS.Application = {
+  "language": "en",
+  "imagesUrl": "/CMSPages/GetResource.ashx?image=%5bImages.zip%5d%2f",
+  "isDebuggingEnabled": false,
+  "applicationUrl": "/",
+  "isDialog": false,
+  "isRTL": "false"
+};
+
+//]]>
+</script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="A5343185" />
+	<input type="hidden" name="__SCROLLPOSITIONX" id="__SCROLLPOSITIONX" value="0" />
+	<input type="hidden" name="__SCROLLPOSITIONY" id="__SCROLLPOSITIONY" value="0" />
+</div>
+    <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('manScript', 'form', ['tctxM',''], [], [], 90, '');
+//]]>
+</script>
+
+    <div id="ctxM">
+
+</div>
+    
+<!--Adds language-->
+
+<!-- Google GA4 tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GKN5CQ138E"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  
+  gtag('config', 'G-GKN5CQ138E');
+</script>
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-THLJ8D"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<script>!function(){var t=function(t,e){e?window.open(t,e):window.location.href=t},e=function(t,e,n){t.addEventListener?t.addEventListener(e,n):t.attachEvent(“on”+e,function(){n.call(t)})};if(document.getElementsByTagName)for(var n=document.getElementsByTagName(“a”),i=document.domain.split(“.”).reverse()[1]+”.”+document.domain.split(“.”).reverse()[0],a=0;a<n.length;a++){var o=”string”==typeof n[a].getAttribute(“href”)?n[a].getAttribute(“href”):””,r=o.match(i);(o.match(/^https?\:/i)&&!r||o.match(/^mailto\:/i))&&e(n[a],”click”,function(e){var n=this.getAttribute(“href”),i=”string”==typeof this.getAttribute(“target”)?this.getAttribute(“target”):””;console.log(“add event”,n),ga(“send”,”event”,”outbound”,”click”,n,{hitCallback:t(n,i)},{nonInteraction:1}),e.preventDefault()})}}();</script>
+
+<div class="pt-s" id="translate-oh-banner">
+      <a href="#content" accesskey="c" class="skip-main">Skip to content</a> 
+      <a href="#main-content" accesskey="m" class="skip-main">Skip to main content</a>
+<div class="container">
+      
+      <!--GOOGLE TRANSLATE-->
+      <div id="google_translate_element" class="span4 mb-xs"></div>
+      
+      <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+      <script type="text/javascript">
+        function googleTranslateElementInit() {
+          new google.translate.TranslateElement({ pageLanguage: 'en', layout: google.translate.TranslateElement.FloatPosition.TOP_LEFT }, 'google_translate_element');
+          
+        }
+        
+        function triggerHtmlEvent(element, eventName) {
+          var event;
+          if (document.createEvent) {
+            event = document.createEvent('HTMLEvents');
+            event.initEvent(eventName, true, true);
+            element.dispatchEvent(event);
+          } else {
+            event = document.createEventObject();
+            event.eventType = eventName;
+            element.fireEvent('on' + event.eventType, event);
+          }
+        }
+        
+        jQuery('.lang-select').click(function () {
+          var theLang = jQuery(this).attr('data-lang');
+          jQuery('.goog-te-combo').val(theLang);
+          
+          //alert(jQuery(this).attr('href'));
+          window.location = jQuery(this).attr('href');
+          location.reload();
+          
+        });
+      </script>
+      
+      <div class="span8 pull-right mt-xs">  
+        <p class="float-right align-right" style="font-size: 92%; ">
+          <a href="https://ohid.ohio.gov/wps/portal/gov/ohid/login" style="color: #555;">Login</a> | 
+          <a href="https://ohio.gov/help-center/state-directory" target="_blank" style="color: #555;">State Agencies</a> | 
+          <a href="/Miscellaneous/Employees">Employees</a>
+          <a href="https://www.ohio.gov" target="_blank"><img class="ohio-logo" src="https://dam.assets.ohio.gov/image/upload/f_auto/q_auto/v1702331354/ohio.gov/assets/Logo_Assets/Ohio-Logo-dot%20Gov-HORZ-Red_Blue-RGB.png" height="20 px" width="87 px" alt="Ohio.gov" /></a></p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+
+
+<div class="container mt-s">
+  
+  <div class="span4" style="display: table; height: 100%;"><div class="logo" style="display: table-cell; vertical-align: bottom; "><a href="/"><img id="p_lt_ctl00_EditableImage_ucEditableImage_imgImage" src="/getmedia/1a84d840-f9ea-4b0c-ad2a-c537bda9d550/Edu-Workforce.aspx" alt="Ohio Department of Education" />
+
+</a></div></div>
+  <div class="span1"style="height: 100%;"></div>
+  <div class="span4"><div class="social"><ul>
+	<li><a href="https://public.govdelivery.com/accounts/OHED/subscriber/new" target="_blank"><img alt="Get Alerts" height="25" src="/getmedia/84bd0ae4-53d5-4dbe-9a4d-9e319bfdac09/govDel-grey-icon.aspx" style="height: 25px;" title="Get Alerts" /></a><span>Alerts</span></li>
+	<li><a href="https://www.facebook.com/OHEducation" target="_blank"><img alt="Facebook logo" height="25" src="/getmedia/6f16b6fc-3e28-4d2e-9460-f681fb1128b0/facebook-grey-icon.aspx" title="Facebook" width="25" /><span>Facebook</span></a></li>
+	<li><a href="https://twitter.com/OHEducation" target="_blank"><img alt="X logo" height="25" src="/getmedia/7f398255-1f19-4fb2-9960-4ebf895f4409/x-grey-icon.png.aspx" title="X" width="25" /><span>Twitter</span></a></li>
+	<li><a href="http://instagram.com/OHEducation" target="_blank"><img alt="Instagram logo" src="/getmedia/5eb5b069-054a-427f-902f-60bc7f6520ae/instagram-grey-icon.aspx" style="width: 25px; height: 25px;" title="Instagram_icon.png" /><span>Instagram</span></a></li>
+	<li><a href="http://www.linkedin.com/company/oheducation" target="_blank"><img alt="LinkedIn logo" height="25" src="/getmedia/6c9ea261-bb9c-447b-9c43-c975182d0446/linkedin-grey-icon.aspx" title="LinkedIn" width="25" /><span>LinkedIn</span></a></li>
+	<li><a href="http://www.youtube.com/user/OhioEdDept" target="_blank"><img alt="YouTube logo" height="25" src="/getmedia/e5840f5a-2fbf-4648-afcb-e2ee6567e993/youtube-grey-icon.aspx" title="YouTube" width="25" /><span>YouTube</span></a></li>
+</ul>
+</div></div>
+  <div class="span3 pull-right" style="vertical-align: bottom;"><div class="search" ><gcse:searchbox-only style=""></gcse:searchbox-only></div></div>   
+</div>
+</div>
+
+<div class="navbar navbar-inverse">
+  <div class="navbar-inner">
+    <div class="container">
+      <a class="btn btn-navbar3">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </a>
+      <a class="btn-search"></a>
+      <a class="btn-social">Follow</a>
+      <nav class="nav-collapse3">
+        <ul class="nav" >
+          <li class="home-link" title="home"><a href="/" role="img" aria-label="home"><span class="accessible-text">Home</span></a></li>
+          
+          <li class="dropdown"> 
+            <a href="#" class="dropdown-toggle">Administrators <b class="caret"></b><span class="accessible-text"> Opens menu.</span></a> 
+            <div class="dropdown-menu"> 
+              <ul> 
+                <li><a href="/Administrators">Superintendents</a></li> 
+                <li><a href="/Administrators/Ohio-Principal-Leadership-Supports">Principals</a></li> 
+                <li><a href="/Administrators">Treasurers</a></li> 
+              </ul> 
+            </div> 
+          </li> 
+          
+          <li><a href="/Teachers">Teachers</a></li>
+          <li><a href="/Parents">Parents</a></li>
+          <li class="dropdown">
+            <a href="#" class="dropdown-toggle">Topics <b class="caret"></b><span class="accessible-text"> Opens menu.</span></a>
+            <ul class="dropdown-menu">
+              
+                  <li><a href="/Topics/Career-Tech">Career Tech</a></li>
+                  <li><a href="/Topics/Chronic-Absenteeism">Chronic Absenteeism</a></li>
+                  <li><a href="/Topics/Community-Schools">Community Schools</a></li>
+                  <li><a href="/Topics/Data">Data</a></li>
+                  <li><a href="/Topics/Early-Learning">Early Learning</a></li>
+                  <li><a href="/Topics/Data/EMIS">EMIS</a></li>
+                  <li><a href="/Topics/Federal-Programs">Federal Programs</a></li>
+                  <li><a href="/Topics/Finance-and-Funding">Finance &amp; Funding</a></li>
+                  <li><a href="/Topics/What-s-Happening-with-Ohio-s-Graduation-Requiremen">Graduation Requirements</a></li>
+                  <li><a href="/Topics/Other-Resources/Gifted-Education">Gifted Education</a></li>
+                  <li><a href="/Topics/Student-Supports">Integrated Student Supports</a></li>
+                  <li><a href="/Topics/Learning-in-Ohio">Learning in Ohio</a></li>
+                  <li><a href="/Topics/Learning-in-Ohio/Literacy">Literacy</a></li>
+                  <li><a href="/Topics/Research-Evaluation-and-Advanced-Analytics">Research, Evaluation and Advanced Analytics</a></li>
+                  <li><a href="/Topics/Data/Report-Card-Resources">Report Card Resources</a></li>
+                  <li><a href="/Topics/District-and-School-Continuous-Improvement">School and District Improvement</a></li>
+                  <li><a href="/Topics/Finance-and-Funding/School-Transportation">School Transportation</a></li>
+                  <li><a href="/Topics/Special-Education">Special Education</a></li>
+                  <li><a href="/Topics/STEM-Science-Technology-Engineering-and-Mathem">STEM Education</a></li>
+                  <li><a href="http://education.ohio.gov/Topics/Student-Supports/Student-Wellness-and-Success">Student Wellness and Success</a></li>
+                  <li><a href="/Topics/Testing">Testing</a></li>
+                  <li><a href="/Topics/Ohio-Education-Options">Ohio's Education Options</a></li>
+                  <li><a href="/Miscellaneous/Sitemap" style="text-transform: uppercase; font-weight: 600;">Other Resources</a></li>
+                </ul>
+          </li>
+          <li class="dropdown">
+            <a href="#" class="dropdown-toggle" data-toggle="dropdown">How Do I? <b class="caret"></b><span class="accessible-text"> Opens menu.</span></a>
+            <div class="dropdown-menu">
+              <ul>
+                <li><a href="/Topics/Testing/Ohio-Options-for-Adult-Diploma">Get my Adult Diploma?</a></li>
+                <li><a href="/Topics/Ohio-s-New-Learning-Standards">Find Ohio's Learning Standards?</a></li>
+                <li><a href="http://reportcard.education.ohio.gov">View and compare district report cards?</a></li>
+                <li><a href="/Topics/What-s-Happening-with-Ohio-s-Graduation-Requiremen">Graduate from High School?</a></li>
+                <li><a href="/Topics/School-Choice">Understand the different school options?</a></li>
+                <li><a href="/Topics/Testing/Ohios-State-Test-in-ELA-Math-Science-SocialStudies/Sample-test-items-and-practice-tests">Find sample test questions?</a></li>
+                <li><a href="/Topics/Research-Evaluation-and-Advanced-Analytics">Use research and data to answer questions about education?</a></li> 
+<li><a href="/Topics/Finance-and-Funding/Finance-Data-and-Information/Field-Services-Area-Coordinators/Area-Coordinators-Directory">Contact my Area Coordinator?</a></li> 
+<li><a href="/How" style="text-transform: uppercase; font-weight: 600;">Find more</a></li>
+              </ul>
+            </div>
+          </li>
+          
+          <li class="nav-dk-bg"><a href="/About">About</a></li>
+          
+          <li class="nav-dk-bg"><a href="/Media">Media</a></li>
+          
+          <!---<li class="nav-dk-bg"><a href="/Media/Extra-Credit-Blog">Blog</a></li>--->
+          
+          <li class="nav-dk-bg"><a href="/Contact">Contact</a></li>
+          
+        </ul>
+      </nav><!--/.nav-collapse -->
+    </div>
+  </div>
+</div>
+<div id="content">
+  
+
+  <div style="width:100%;"><div class="container sub-header">
+<div class="row"><div class="span10">
+<div class="breadcrumbs">
+<a href="/">Home</a> > <a href="/Topics/Career-Tech" class="CMSBreadCrumbsLink">Career Tech</a> &gt; <span  class="CMSBreadCrumbsCurrentItem">Forms</span>
+</div>
+</div>
+</div>
+</div>
+
+
+<div class="container">
+  <div class="row">
+    <div class="span4"><div class="mobile-title"><h1>CTE-26 Application and Resources</h1></div><aside class="main-sidebar"><div class="sidebar-news">
+<div class="title"><h3>Latest News<span class="expand">+</span></h3></div>
+<div class="sidebar-content">
+  
+<article><a href="/Topics/Testing/News/Common-Application-for-the-2027-2028-List-of-Appro">Common Application for the 2027-2028 List of Approved Assessments Posted</a></article>
+<hr />
+<article><a href="/Topics/Testing/News/List-of-Approved-Assessments-for-2026-2027-Announc">List of Approved Assessments for 2026-2027 Announced</a></article>
+<hr />
+<article><a href="/Topics/Testing/News/State-Testing-Updates">State Testing Updates</a></article>
+<hr />
+
+
+<a class="more" href="/Miscellaneous/News?cat=66">
+View All News</a>
+</div>
+</div></aside><div class="contact-section">
+<h2>Contact Information</h2>
+  
+<h3>Ryan Curtis</h3>
+
+<p>Manager of Program Design<br />
+(P) 614-369-4061<br />
+<a href="mailto:ryan.curtis@education.ohio.gov">Ryan.Curtis@education.ohio.gov</a></p>
+
+<h3>Matthew Winkle</h3>
+
+<p>Associate Administrator<br />
+(P) 614-995-5286<br />
+<a href="mailto:Matthew.Winkle@education.ohio.gov">Matthew.Winkle@education.ohio.gov</a></p>
+
+
+</div></div>
+    <div class="span8 links" id="main-content" role="main"><h1 class="m-hide">CTE-26 Application and Resources</h1><!--PAGEWATCH--><div style="text-align: center;">
+<div style="text-align: left;">
+<p>The CTE-26 application allows schools and districts to apply for new career-technical education programs or renew existing programs. Schools must have an approved application to receive career-technical education funding.&nbsp;&nbsp;<a href="https://ohid.ohio.gov/home">OH|ID Portal&nbsp;</a>&nbsp;<a href="https://education.ohio.gov/getattachment/Topics/Career-Tech/CTE-26-Application-and-Resources/CTE-26AccessStepsLoginRoles.pdf.aspx?lang=en-US">Career-Technical Education Login Roles</a>.&nbsp;</p>
+
+<p>The application for the 2027&ndash;2028 school year is expected to open in November 2026. Schools and districts can access it through the <a href="https://ohid.ohio.gov/home" rel="noreferrer noopener" target="_blank">Ohio Digital Identity (OH|ID) Portal</a>. Users must have the correct <a href="https://education.ohio.gov/getattachment/Topics/Career-Tech/CTE-26-Application-and-Resources/CTE-26AccessStepsLoginRoles.pdf.aspx?lang=en-US" rel="noreferrer noopener" target="_blank">login roles</a> to access the application.</p>
+
+<p paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{16}" paraid="494534180">Schools and districts may apply for new programs or renew programs in the final year of approval. For example, programs approved from 2023 through 2027 must renew by June 30, 2027, to remain approved through 2032.&nbsp;</p>
+
+<p paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{20}" paraid="1813472818">Before applying, schools and districts should check their current applications in the CTE-26 system.&nbsp;</p>
+
+<h2 paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{22}" paraid="1096289147">Application Timeline</h2>
+
+<ol>
+	<li>
+	<p paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{26}" paraid="922538295">The following dates apply to new and renewal applications for career-field pathways, Career-Based Intervention, Family and Consumer Sciences, industry credential-only programs and innovative pathway programs.&nbsp;</p>
+	</li>
+	<li aria-setsize="-1" data-aria-level="1" data-aria-posinset="1" data-font="" data-leveltext="%1." data-list-defn-props="{&quot;335552541&quot;:0,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769242&quot;:[65533,0],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;%1.&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}" data-listid="2" role="listitem">
+	<p paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{30}" paraid="468908303"><strong>November 2026</strong>: The CTE-26 application is expected to open.&nbsp;</p>
+	</li>
+	<li aria-setsize="-1" data-aria-level="2" data-aria-posinset="2" data-font="Courier New" data-leveltext="o" data-list-defn-props="{&quot;335552541&quot;:1,&quot;335559685&quot;:1440,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Courier New&quot;,&quot;469769242&quot;:[9675],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;o&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}" data-listid="2" role="listitem">
+	<p paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{49}" paraid="853329096">Programs already approved by the Department will remain approved during that year if their approval period is still active.&nbsp;</p>
+	</li>
+	<li aria-setsize="-1" data-aria-level="2" data-aria-posinset="1" data-font="Courier New" data-leveltext="o" data-list-defn-props="{&quot;335552541&quot;:1,&quot;335559685&quot;:1440,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Courier New&quot;,&quot;469769242&quot;:[9675],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;o&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}" data-listid="2" role="listitem">
+	<p paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{47}" paraid="939200060">Schools and districts joining a new Career-Technical Planning District must have their programs reviewed by the lead district during their first year.&nbsp;</p>
+	</li>
+	<li aria-setsize="-1" data-aria-level="1" data-aria-posinset="4" data-font="" data-leveltext="%1." data-list-defn-props="{&quot;335552541&quot;:0,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769242&quot;:[65533,0],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;%1.&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}" data-listid="2" role="listitem">
+	<p paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{44}" paraid="633295797"><strong>July 1&ndash;August 15, 2027</strong>: Newly opened community schools may submit applications during this period. These schools must receive approval from their lead district and the Department.&nbsp;</p>
+	</li>
+	<li aria-setsize="-1" data-aria-level="2" data-aria-posinset="1" data-font="Courier New" data-leveltext="o" data-list-defn-props="{&quot;335552541&quot;:1,&quot;335559685&quot;:1440,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Courier New&quot;,&quot;469769242&quot;:[9675],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;o&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}" data-listid="2" role="listitem">
+	<p paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{42}" paraid="936986753">New career-technical education programs must receive approval from the lead district before the first year they request funding.&nbsp;</p>
+	</li>
+	<li aria-setsize="-1" data-aria-level="1" data-aria-posinset="3" data-font="" data-leveltext="%1." data-list-defn-props="{&quot;335552541&quot;:0,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769242&quot;:[65533,0],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;%1.&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}" data-listid="2" role="listitem">
+	<p paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{40}" paraid="1726389019"><strong>May 31, 2027</strong>: The Department will review approved applications and appeals. Schools and districts will be notified if their applications are approved or denied.&nbsp;</p>
+	</li>
+	<li aria-setsize="-1" data-aria-level="2" data-aria-posinset="3" data-font="Courier New" data-leveltext="o" data-list-defn-props="{&quot;335552541&quot;:1,&quot;335559685&quot;:1440,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Courier New&quot;,&quot;469769242&quot;:[9675],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;o&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}" data-listid="2" role="listitem">
+	<p paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{38}" paraid="1531422518">If the lead district denies an application or does not make a decision, the school or district may appeal to the Department by April 15, 2027.&nbsp;</p>
+	</li>
+	<li aria-setsize="-1" data-aria-level="2" data-aria-posinset="2" data-font="Courier New" data-leveltext="o" data-list-defn-props="{&quot;335552541&quot;:1,&quot;335559685&quot;:1440,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Courier New&quot;,&quot;469769242&quot;:[9675],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;o&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}" data-listid="2" role="listitem">
+	<p paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{36}" paraid="150549471">If denied, the lead district must notify the school or district by March 31, 2027.&nbsp;</p>
+	</li>
+	<li aria-setsize="-1" data-aria-level="2" data-aria-posinset="1" data-font="Courier New" data-leveltext="o" data-list-defn-props="{&quot;335552541&quot;:1,&quot;335559685&quot;:1440,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Courier New&quot;,&quot;469769242&quot;:[9675],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;o&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}" data-listid="2" role="listitem">
+	<p paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{34}" paraid="1135701740">If approved, the lead district must notify the Department by March 31, 2027.&nbsp;</p>
+	</li>
+	<li aria-setsize="-1" data-aria-level="1" data-aria-posinset="2" data-font="" data-leveltext="%1." data-list-defn-props="{&quot;335552541&quot;:0,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769242&quot;:[65533,0],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;%1.&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}" data-listid="2" role="listitem">
+	<p paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{32}" paraid="1397322308"><strong>March 31, 2027</strong>: Each Career-Technical Planning District lead district must approve or deny applications.&nbsp;</p>
+
+	<h2 paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{32}" paraid="1397322308">Application Resources&nbsp;</h2>
+
+	<p paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{55}" paraid="1959451875">The following resources explain the application process, program requirements and steps for approval.&nbsp;</p>
+
+	<p paraeid="{0cca198c-2aed-449b-9904-885b0f0dc642}{57}" paraid="477743913">&nbsp;</p>
+	</li>
+</ol>
+</div>
+</div>
+
+
+
+
+<!--/PAGEWATCH-->  <p class="modified-date">Last Modified: 11/23/2026 8:44:06 AM</p>
+      
+      <hr /></div>
+  </div>
+</div></div>
+</div>
+
+<footer>
+  <div class="footer-outer">
+    <div class="footer-inner">
+      <div class="container">
+        <div class="row footer4" style="margin: 5px auto;">
+          <div class="span12" style="margin-left: 0px;"><h3 class="mb pr-l pl-l">Ohio Department of Education and Workforce</h3>
+
+<div style="display: table; margin: 0 auto;">
+<ul>
+	<li><a href="/About/About-The-Director">Stephen D. Dackin</a>, Director</li>
+	<li>25 South Front Street, Columbus, Ohio 43215</li>
+</ul>
+</div>
+
+<div style="display: table; margin: 0 auto;">
+<ul>
+	<li>1-877-644-6338</li>
+	<li><a href="mailto:contact.center@education.ohio.gov">contact.center@education.ohio.gov</a></li>
+</ul>
+</div>
+
+<div style="display: table; margin: 0 auto;">
+<ul style="margin-left: 0px; margin-right: 0px;">
+	<li><a href="https://governor.ohio.gov/" target="_blank">Mike DeWine, Governor</a></li>
+	<li><a href="/Miscellaneous/Privacy">Privacy</a></li>
+	<li><a href="/Miscellaneous/Sitemap">Site Map</a></li>
+	<li><a href="https://checkbook.ohio.gov/" target="_blank">Ohio Checkbook</a></li>
+	<li><a href="https://public.govdelivery.com/accounts/OHED/subscriber/new">Sign-up for Alerts&nbsp;<img alt="Sign-up for Alerts" src="/getmedia/f49d0882-4943-44fe-829c-4cfb1a9a0870/Gov_Delivery_Icon.png.aspx" width="21" /></a></li>
+	<li class="footer-icon"><a href="https://www.facebook.com/pages/Ohio-Families-Education/117228291694042" target="_blank"><img alt="Facebook" height="21" src="/getmedia/080cbcfc-6b45-46ac-8690-23e8b310de8a/facebook-icon.aspx" title="Facebook" width="21" /></a></li>
+	<li class="footer-icon"><a href="https://twitter.com/OHEducation" target="_blank"><img alt="X" height="18" src="/getmedia/7f252aab-c70e-44c4-8f0e-03abeb75ed13/X-logo-black.png.aspx" title="X" width="18" /></a></li>
+	<li class="footer-icon"><a href="https://www.instagram.com/accounts/login/" target="_blank"><img alt="Instagram logo" height="21" src="/getmedia/4883b896-7466-4b17-8815-2a2f9e5a16e2/Instagram_icon.png.aspx" width="21" /></a></li>
+	<li class="footer-icon"><a href="https://www.linkedin.com/company/oheducation" target="_blank"><img alt="LinkedIn" height="20" src="/getmedia/91c06aac-b22a-49eb-b040-4d99fb34e52a/linkedin-icon.aspx" target="_blank" title="LinkedIn" width="21" /></a></li>
+	<li class="footer-icon"><a href="http://www.youtube.com/user/OhioEdDept" target="_blank"><img alt="YouTube" height="20" src="/getmedia/6f8845ae-cfae-4c74-9541-d40bd9d06cb6/youtube-icon.aspx" title="YouTube" width="21" /></a></li>
+</ul>
+</div>
+</div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom-outer">
+    <div  class="pt-xs pb-xs">
+      <p>The Ohio Department of Education and Workforce is an <a href="https://das.ohio.gov/employee-relations/office-of-opportunity-and-accessibility/eeo" target="_blank">equal opportunity employer</a> and provider of <a href="/getattachment/Home/Disability-Inclusion-Access.pdf.aspx?lang=en-US" target="_blank">ADA services.</a><br />
+The Department&#39;s <a href="/Miscellaneous/Notice-of-Non-Discrimination" target="_self">Notices of Non-Discrimination</a> applies to all programs and activities.</p>
+
+
+
+
+
+      <a class='reView' data-defaultText='Mobile View' data-coreText='Desktop View' href='#'>Desktop View</a>
+    </div>
+  </div>
+</footer>
+<!-- GovDelivery Subscription Overlay -->
+<script src='https://content.govdelivery.com/overlay/js/742.js'></script>
+<!-- End GovDelivery Overlay -->
+
+
+    
+    
+
+<script type="text/javascript">
+//<![CDATA[
+
+var callBackFrameUrl='/WebResource.axd?d=beToSAE3vdsL1QUQUxjWdY3G70jGO7BNesiFMzqR2Rq6GhrKR3HDMfV_XXvfkcWuaRGOIBBHLqO5qrdOXrs4sA2&t=638883127099574018';
+WebForm_InitCallback();
+theForm.oldSubmit = theForm.submit;
+theForm.submit = WebForm_SaveScrollPositionSubmit;
+
+theForm.oldOnSubmit = theForm.onsubmit;
+theForm.onsubmit = WebForm_SaveScrollPositionOnSubmit;
+//]]>
+</script>
+</form>
+</body>
+</html>

@@ -1,0 +1,1405 @@
+# Ohio seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Every address was either named by the ticket (the 2024 plan PDF and two portal nodes, for discovery) or printed in bytes fetched in this run:
+# the plan page, the career-tech pages and the CTE-26, size/scope/quality and licensure pages by the Department's own menus and link lists, the
+# four Perkins nodes by the portal's table of contents (node 585361), the Administrative Code and Revised Code pages by the codes.ohio.gov
+# menus, chapter and rule lists (the printed `/oac/3301-61-03` link redirected to rule-3301-61-03; no address was built from that pattern).
+# Ohio files Perkins in a WIOA combined plan (the 2024-2027 plan and its 2026-2027 modification, which names Carl D. Perkins Career and
+# Technical Education among its programs), so the plan's source of record is the DOL WIOA State Plan Portal (spec, Perkins plans 4): one document per
+# Plan Guide block (a to d) as the portal publishes them, from the latest filing 'Ohio PYs 2026-2027 (Mod)'. The Department's own 104-page
+# 'Ohio Perkins V Plan 2024' PDF is fetched and not seeded (left_out; owner question).
+# Statutes and rules are the codes.ohio.gov page of each section or rule (one entry each); only chapter 3303 (every section is CTE law) is one
+# chapter-page entry. Sections of chapters that are mostly general education law are single section pages (spec, Corpus rules 4).
+# One scope term was added to _meta/domain.yml: 'career-technical' (the spelling Ohio's sections use, e.g. 'career-technical educator license' in
+# section 3319.2212; it would admit that spelling in every state). Every other entry relies on terms already in cte_terms.
+sources:
+- id: oh-perkins-plan-a
+  sha256: "2548b2bf069d54fbf6bf6da010458c874676a18ad0363d2690ecca81505c1817"
+  url: https://wioaplans.dol.gov/node/688246
+  format: html
+  citation: Ohio PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, a. Plan Development
+    and Consultation
+  title: a. Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce (ODEW) with the Ohio Department of Higher Education (ODHE); filed in
+    the WIOA Combined State Plan 'Ohio PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - accountability
+  - special-populations
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Ohio PYs 2026-2027 (Mod)'
+  recheck: quarterly
+  why_relevant: 'Block II.A: how ODEW and ODHE developed the Perkins plan in three phases (topical workgroups from April and May
+    2019, an internal working group, a stakeholder committee), the stakeholder groups consulted, the public hearings and comment
+    periods, and a summary of the stakeholder engagement. Ohio files Perkins in a WIOA combined plan (the plan''s own list of
+    combined programs names Carl D. Perkins Career and Technical Education), one document per Plan Guide block as the portal publishes
+    them (spec, Perkins plans 1). The same plan''s Title II (adult education) sections go to corpus 2.'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Ohio PYs 2026-2027 (Mod)', section 'Perkins
+    Career and Technical Education Program') fetched through the Fetcher on 2026-12-04. The 2026-2027 Mod is the latest filing
+    in the ticket's leads and carries its own narrative for all four blocks; the earlier filing 'Ohio PYs 2024-2027' (portal node
+    452076) and the Department's 104-page 'Ohio Perkins V Plan 2024' PDF are not seeded (spec, Perkins plans 3; see left_out).
+    The portal page does not show an approval status. The portal prints the federal Plan Guide prompts and the state's answer
+    apart; the answer is the state's text and the prompts are left out (spec, Perkins plans 2).
+- id: oh-perkins-plan-b
+  sha256: "f93dd883b3b0327286b85f1072c1ac8d9d0ceb1ba1e1d722d7c88b1bbdc1c9a1"
+  url: https://wioaplans.dol.gov/node/688531
+  format: html
+  citation: Ohio PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, b. Program Administration
+    and Implementation
+  title: b. Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce (ODEW) with the Ohio Department of Higher Education (ODHE); filed in
+    the WIOA Combined State Plan 'Ohio PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Ohio PYs 2026-2027 (Mod)'
+  recheck: quarterly
+  why_relevant: 'Block II.B (the largest block, about 26,000 words of the state''s narrative): Ohio''s workforce development activities
+    (Career Connections, the OhioMeansJobs-Readiness Seal, work-based learning), the state''s vision and use of leadership funds,
+    programs of study and the process for approving them, the Quality Program Standards and Quality Program Review, size, scope
+    and quality, dual enrollment and credit transfer (CTAG, ITAG), special populations, and the recruitment and preparation of
+    CTE teachers and faculty. Ohio files Perkins in a WIOA combined plan, one document per Plan Guide block as the portal publishes
+    them (spec, Perkins plans 1). The same plan''s Title II (adult education) sections go to corpus 2.'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Ohio PYs 2026-2027 (Mod)', section 'Perkins
+    Career and Technical Education Program') fetched through the Fetcher on 2026-12-04. The 2026-2027 Mod is the latest filing
+    in the ticket's leads and carries its own narrative for all four blocks; the earlier filing 'Ohio PYs 2024-2027' (portal node
+    452076) and the Department's 104-page 'Ohio Perkins V Plan 2024' PDF are not seeded (spec, Perkins plans 3; see left_out).
+    The portal page does not show an approval status. The portal prints the federal Plan Guide prompts and the state's answer
+    apart; the answer is the state's text and the prompts are left out (spec, Perkins plans 2).
+- id: oh-perkins-plan-c
+  sha256: "18e3c29d234967163328be343b3343fc295d0fe109e10f0999fbbbe9397dae78"
+  url: https://wioaplans.dol.gov/node/688816
+  format: html
+  citation: Ohio PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, c. Fiscal Responsibility
+  title: c. Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce (ODEW) with the Ohio Department of Higher Education (ODHE); filed in
+    the WIOA Combined State Plan 'Ohio PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - governance
+  - program-approval
+  - special-populations
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Ohio PYs 2026-2027 (Mod)'
+  recheck: quarterly
+  why_relevant: 'Block II.C: the secondary and postsecondary local application approval process and criteria (the Comprehensive
+    Continuous Improvement Plan, comprehensive local needs assessment every two years), the allocation of Perkins funds between
+    secondary and postsecondary, the reserve fund (3 to 5 percent by competitive grant), and Ohio''s aggregate annual CTE expenditures.
+    Ohio files Perkins in a WIOA combined plan, one document per Plan Guide block as the portal publishes them (spec, Perkins
+    plans 1).'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Ohio PYs 2026-2027 (Mod)', section 'Perkins
+    Career and Technical Education Program') fetched through the Fetcher on 2026-12-04. The 2026-2027 Mod is the latest filing
+    in the ticket's leads and carries its own narrative for all four blocks; the earlier filing 'Ohio PYs 2024-2027' (portal node
+    452076) and the Department's 104-page 'Ohio Perkins V Plan 2024' PDF are not seeded (spec, Perkins plans 3; see left_out).
+    The portal page does not show an approval status. The portal prints the federal Plan Guide prompts and the state's answer
+    apart; the answer is the state's text and the prompts are left out (spec, Perkins plans 2).
+- id: oh-perkins-plan-d
+  url: https://wioaplans.dol.gov/node/689101
+  format: html
+  citation: Ohio PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, d. Accountability
+    for Results
+  title: d. Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce (ODEW) with the Ohio Department of Higher Education (ODHE); filed in
+    the WIOA Combined State Plan 'Ohio PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - work-based-learning
+  - credentials
+  - special-populations
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Ohio PYs 2026-2027 (Mod)'
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The portal node (https://wioaplans.dol.gov/node/689101, fetched through the Fetcher on 2026-12-04, HTTP 200, the
+    block''s own page) is read by the shared reader src/dol_portal.py, whose prompt filter leaves three lines of the Plan Guide''s
+    prompt in the text: Ohio retyped the quality-indicator options (a, b and c, ''the percentage of career-technical education
+    concentrators ...'') into its answer with ''CTE'' spelled out, which falls under the filter''s similarity threshold. The spec
+    leaves the Guide''s prompt wording out (Perkins plans 2), the shared reader is not edited and no private reader is written
+    here, so the block is held as a stub until the shared reader drops these lines (recorded in shared_defects of the build
+    and fix reports).'
+  why_relevant: 'Block II.D: Ohio''s program quality indicator (concentrators who participated in work-based learning, 250 hours)
+    and technical skill attainment measure with their numerators and denominators, the state determined levels of performance
+    and how the public commented on them (the levels themselves are published as charts that are images on the portal), the alignment
+    with other federal and state goals, and how the state will review performance gaps and withhold funds from a subrecipient.
+    Ohio files Perkins in a WIOA combined plan, one document per Plan Guide block as the portal publishes them (spec, Perkins
+    plans 1).'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Ohio PYs 2026-2027 (Mod)', section 'Perkins
+    Career and Technical Education Program') fetched through the Fetcher on 2026-12-04. The 2026-2027 Mod is the latest filing
+    in the ticket's leads and carries its own narrative for all four blocks; the earlier filing 'Ohio PYs 2024-2027' (portal node
+    452076) and the Department's 104-page 'Ohio Perkins V Plan 2024' PDF are not seeded (spec, Perkins plans 3; see left_out).
+    The portal page does not show an approval status. The portal prints the federal Plan Guide prompts and the state's answer
+    apart; the answer is the state's text and the prompts are left out (spec, Perkins plans 2).
+- id: oh-orc-3303
+  sha256: "f3969e116ee4377656fe8c6e468216d97c18a3e2d050911069f09f69d16d09e4"
+  url: https://codes.ohio.gov/ohio-revised-code/chapter-3303
+  format: html
+  citation: Ohio Revised Code chapter 3303
+  title: Vocational Education
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - funding
+  - educators
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'The whole of Ohio''s Vocational Education chapter (every section is CTE law): 3303.01 (the term ''vocational
+    education'' anywhere in the Revised Code means career-technical education), the acceptance of the federal Act and the cooperation
+    with the federal department (3303.02 to 3303.06), the Student pathways for career success grants (3303.07) and the supervisor
+    of agricultural education (3303.20). The chapter page prints all eight sections, each with its effective date.'
+- id: oh-orc-3311-16
+  sha256: "538c493cfbcad8f5e38bc05e6816313d2d1939fe3f3c1625a1a07c6ac35a36cc"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3311.16
+  format: html
+  citation: Ohio Revised Code section 3311.16
+  title: Plan for joint vocational school district.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Starts the creation of a joint vocational school district (the district type that delivers Ohio''s career-technical
+    education): a study and a plan by an initiating board or service center, and the department''s approval.'
+- id: oh-orc-3311-17
+  sha256: "327ca00892f0789ba31bedf7943ebd94d91541395dfe1b6148f56ad1d1c0e3a3"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3311.17
+  format: html
+  citation: Ohio Revised Code section 3311.17
+  title: Copy of plan to be filed with board of each district.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: After the Department approves a joint vocational school district plan, the initiating unit files it with each
+    district whose territory is included.
+- id: oh-orc-3311-18
+  sha256: "fc82fa35f3ec580f6e784d96e768f001c4d315179f35730af485aa802e320659"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3311.18
+  format: html
+  citation: Ohio Revised Code section 3311.18
+  title: Creation of joint vocational school districts.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'How joint vocational school districts are created: consent of each included district, the territory, and the
+    vote.'
+- id: oh-orc-3311-19
+  sha256: "4fbba984c0a38a91ecca631037d9452c1261bc6c2b61351d41ce75d4373843e7"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3311.19
+  format: html
+  citation: Ohio Revised Code section 3311.19
+  title: Joint vocational school district board of education.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The board of education of a joint vocational school district: how it is appointed, its management and control
+    of the district.'
+- id: oh-orc-3311-191
+  sha256: "e5d2f78eb7c1d450a31ad338ef88d4a89f80aca0b838b298621fb46f9b85804e"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3311.191
+  format: html
+  citation: Ohio Revised Code section 3311.191
+  title: Terms of additional members.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: Terms of additional members of a joint vocational school district board.
+- id: oh-orc-3311-211
+  sha256: "ba09200bcba36ff3b1df649434620706372402447fd4f6d7c01512034a6b2989"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3311.211
+  format: html
+  citation: Ohio Revised Code section 3311.211
+  title: Tuition - acceptance of funds.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: A joint vocational school district board may charge tuition for pupils of districts that are not part of it.
+- id: oh-orc-3311-212
+  sha256: "492e06fd403b404b7bf935d6b2f6fce167f1fca5b14a25cd92051dcc2e1a6379"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3311.212
+  format: html
+  citation: Ohio Revised Code section 3311.212
+  title: Use of buildings.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: Member districts and a joint vocational school district may agree to use each other's school buildings.
+- id: oh-orc-3311-213
+  sha256: "a19a4687f8c992c091a55054673cf37db520eb21838147ac9499e6489a19a40a"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3311.213
+  format: html
+  citation: Ohio Revised Code section 3311.213
+  title: Procedure for district to join existing joint vocational school district.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: How a district joins an existing joint vocational school district.
+- id: oh-orc-3311-214
+  sha256: "cb713aa13f80c8c53708f9a388183cf569e92f58811ad1c22f3b51d15c3e1588"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3311.214
+  format: html
+  citation: Ohio Revised Code section 3311.214
+  title: Procedure for merging existing joint vocational school districts.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: How joint vocational school districts merge into one new district, with the Department's approval.
+- id: oh-orc-3311-215
+  sha256: "e4214b32b0ce593ed956993dad4793ab5d517b5ca2a1254fe9e080063b338339"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3311.215
+  format: html
+  citation: Ohio Revised Code section 3311.215
+  title: Facilities of joint districts.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Facilities of joint vocational school districts may be used for post-high school, technical and retraining programs
+    of vocational education.
+- id: oh-orc-3311-217
+  sha256: "14261ed5b2a15af33bb657b47f911ea1a539d331a24b61af02893efaf05c14f0"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3311.217
+  format: html
+  citation: Ohio Revised Code section 3311.217
+  title: Dissolution of district.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: How a joint vocational school district is dissolved.
+- id: oh-orc-3311-218
+  sha256: "7362288bc34150cfade4c5ed5e3d01cd50303237bd31e2387637f749dc9714c1"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3311.218
+  format: html
+  citation: Ohio Revised Code section 3311.218
+  title: Sharing use of facilities, equipment or funds.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: A joint vocational school district may agree with a technical college district whose boundaries match it to share
+    facilities, equipment or funds.
+- id: oh-orc-3313-6031
+  sha256: "4c9babb28113f33bbbd50ad7e30b428b52c7e84b2b02d51a294f05aed6e26e6e"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3313.6031
+  format: html
+  citation: Ohio Revised Code section 3313.6031
+  title: Grade and class standing calculation for certain career-technical courses.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - credit-transfer
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: How grades and class standing are calculated for career-technical courses that qualify for college credit (CTAG
+    and ITAG courses), by every high school.
+- id: oh-orc-3313-831
+  sha256: "9c0aa4ca27bc2b1f41305562cc2f7520cef9fb89f789a46e25eed85082c75f56"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3313.831
+  format: html
+  citation: Ohio Revised Code section 3313.831
+  title: Career-technical cooperative education district.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: 'Career-technical cooperative education districts: member districts of the same compact career-technical education
+    provider may pool resources by identical resolutions.'
+- id: oh-orc-3313-90
+  sha256: "baef84f98b08bb268fec4397ff7fe50e1baf9b9bbb43d37a636494c271c0095a"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3313.90
+  format: html
+  citation: Ohio Revised Code section 3313.90
+  title: Career-technical education programs.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - program-approval
+  - funding
+  - educators
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: 'The core secondary CTE statute: each district''s career-technical education programs, the Department''s approval
+    of the plan so that no district is excluded, planning districts, the enrollment and teacher provisions.'
+- id: oh-orc-3313-901
+  sha256: "741e0b572114bc3aaac5292abc54014bfad4f04b415e27fa427ab2ab2785f865"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3313.901
+  format: html
+  citation: Ohio Revised Code section 3313.901
+  title: Courses at Ohio technical centers.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - credit-transfer
+  - level-secondary
+  - level-adult
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: A school district may contract with an Ohio technical center for its students' courses, with the Department's
+    approval.
+- id: oh-orc-3313-903
+  sha256: "7bacaba2160aa2c8e14d359351cf638025f64ac66081240e7d21a1f8bf8e5117"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3313.903
+  format: html
+  citation: Ohio Revised Code section 3313.903
+  title: Measures of skill attainment.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - credentials
+  - accountability
+  - level-secondary
+  recheck: monthly
+  why_relevant: The Department counts an industry-recognized credential or state license as a measure of skill attainment.
+- id: oh-orc-3313-904
+  sha256: "780c5fd5c7201f5be579d8d305877ece66718b19a198b28efbbe6b4fc3f06085"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3313.904
+  format: html
+  citation: Ohio Revised Code section 3313.904
+  title: Pre-apprenticeship training programs for career-technical education students.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - work-based-learning
+  - level-secondary
+  recheck: monthly
+  why_relevant: The Departments of Education and Workforce and of Job and Family Services set up a pre-apprenticeship training
+    option for career-technical education students.
+- id: oh-orc-3313-906
+  sha256: "f52925d4c3affd15824e0f8a747dd453ef73747b936238dc892103f8d79b7be4"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3313.906
+  format: html
+  citation: Ohio Revised Code section 3313.906
+  title: '[Enacted as R.C. 3313.905 by S.B. 166, 134th General Assembly and recodified as R.C. 3313.906 pursuant to R.C. 103.131]
+    Career-technical remote or digital learning.'
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: Each career-technical education program approved under section 3317.161 may provide remote or digital learning.
+- id: oh-orc-3313-91
+  sha256: "23eee14a7f9b82e80e922c3c45ea132f23fb7070adaf633a53705b9e7005a1e4"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3313.91
+  format: html
+  citation: Ohio Revised Code section 3313.91
+  title: Contract to purchase vocational education or vocational rehabilitation service.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: A school district may contract to purchase vocational education or vocational rehabilitation services.
+- id: oh-orc-3313-911
+  sha256: "f7fffedb2a0c16351d5b009f76311f4753d1aaa549e4c71308df4dd4893bb7d6"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3313.911
+  format: html
+  citation: Ohio Revised Code section 3313.911
+  title: Assigning district to a joint vocational district.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: The Department may assign a district to membership in a joint vocational school district.
+- id: oh-orc-3313-983
+  sha256: "ac6c363538903b0cfd397b6ba4f574577bc5115a3e72922df2dc4a3b8c4ca0ce"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3313.983
+  format: html
+  citation: Ohio Revised Code section 3313.983
+  title: Joint vocational school district to adopt policy for enrollment of students from adjacent or other district.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: A joint vocational school district adopts a policy for enrolling students from an adjacent or other district.
+- id: oh-orc-3314-086
+  sha256: "cdf225d1a204ab0eee054db05c86c2d0e82ea260be78d3ec3e4e50e9f31b2ebd"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3314.086
+  format: html
+  citation: Ohio Revised Code section 3314.086
+  title: Community schools; career-technical education.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: A community school may provide career-technical education in the manner section 3313.90 prescribes, and may contract
+    for it.
+- id: oh-orc-3314-087
+  sha256: "031e14f3f6f9c8f004de4d5dcd2123fd33f5bbc5921145623929b5616d42423a"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3314.087
+  format: html
+  citation: Ohio Revised Code section 3314.087
+  title: Simultaneous enrollment in career-technical program.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: Funding when a community school student is simultaneously enrolled in a career-technical program.
+- id: oh-orc-3314-089
+  sha256: "61b14fb80681349672a5b63218139fb34aea40a7a79b73a60fc68de4ea4f12af"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3314.089
+  format: html
+  citation: Ohio Revised Code section 3314.089
+  title: Community school career-technical education spending.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: A community school spends its career-technical education funds only for purposes the Department designates as
+    approved CTE expenses.
+- id: oh-orc-3317-012
+  sha256: "38e55e50b3ed529ab9334bdf9168299aff9700866565554231fa98d07cfd1740"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3317.012
+  format: html
+  citation: Ohio Revised Code section 3317.012
+  title: Joint vocational school district base cost.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: Base cost for joint vocational school districts (applies to fiscal years 2026 and 2027).
+- id: oh-orc-3317-014
+  sha256: "a16c90183a50461e51358a9aae0ea287639e03fd88c9cd81101427a015940036"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3317.014
+  format: html
+  citation: Ohio Revised Code section 3317.014
+  title: Career-tech education program funding.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - funding
+  - program-approval
+  - credentials
+  - work-based-learning
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: The funding multiples for the categories of career-technical education programs the Department approves under
+    section 3317.161.
+- id: oh-orc-3317-033
+  sha256: "f8b231b0bd37038a59269bb5980374f7dc32d4a69713842532729c1a8f436623"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3317.033
+  format: html
+  citation: Ohio Revised Code section 3317.033
+  title: Joint vocational district to maintain record of persons not eligible for inclusion in average daily membership.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: Each joint vocational school district keeps a record of enrolled persons who are not eligible for its average
+    daily membership.
+- id: oh-orc-3317-037
+  sha256: "3c8cbc42d4c7543f8b144c6b0f223141a62e26d6295535ad00c07816a90cddb0"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3317.037
+  format: html
+  citation: Ohio Revised Code section 3317.037
+  title: Attendance records for career-technical planning district.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - funding
+  - accountability
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: Attendance and enrollment records of a career-technical planning district, and contracting districts.
+- id: oh-orc-3317-05
+  sha256: "81babde87aba31a0870eddf5706027092f36c2819fc7df172e7ee76875eebcd7"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3317.05
+  format: html
+  citation: Ohio Revised Code section 3317.05
+  title: Calculating payments of approved career-technical education units.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - funding
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: How the Department calculates payments for approved career-technical education units.
+- id: oh-orc-3317-16
+  sha256: "f4109371ffb1f7ccd6fbefa24c7eb3656b379f80b1d6e371ef9e8223046a4b9b"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3317.16
+  format: html
+  citation: Ohio Revised Code section 3317.16
+  title: Computation and distribution of state core foundation funding to joint vocational school districts.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: Computation and distribution of state core foundation funding to joint vocational school districts.
+- id: oh-orc-3317-161
+  sha256: "bfdc36fa481207027e3fbe37408ee7fbc1dbea58e2122092e2fd68ff25209bf4"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3317.161
+  format: html
+  citation: Ohio Revised Code section 3317.161
+  title: Approval of career-technical education programs.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - program-approval
+  - governance
+  - funding
+  - credentials
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: 'How career-technical education programs are approved: the lead district''s decision criteria, the Department''s
+    approval, and the programs eligible for state funding.'
+- id: oh-orc-3317-162
+  sha256: "364d99c3b013da62cef145a5da41a2f304a2ea74449e1f1db40c4c594fd84c01"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3317.162
+  format: html
+  citation: Ohio Revised Code section 3317.162
+  title: Temporary transitional aid for joint vocational school districts.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: Temporary transitional aid for joint vocational school districts.
+- id: oh-orc-3317-163
+  sha256: "cdf757ad5841c38553c587de1c83471d1a769dd766474db7b710c663b8581629"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3317.163
+  format: html
+  citation: Ohio Revised Code section 3317.163
+  title: Career-technical education ADM calculation for students in credential-only programs.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - funding
+  - credentials
+  - level-secondary
+  recheck: monthly
+  why_relevant: The career-technical ADM calculation for students in credential-only programs of dropout prevention and recovery
+    community schools.
+- id: oh-orc-3317-164
+  sha256: "d5da2b13c0ac90711b49f344b8f192053b2988ae3b617ee104b539983b77f8a8"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3317.164
+  format: html
+  citation: Ohio Revised Code section 3317.164
+  title: '[Enacted as R.C. 3317.162 by S.B. 166, 134th General Assembly and recodified as R.C. 3317.164 pursuant to R.C. 103.131]
+    Business work-based learning financial incentives.'
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - work-based-learning
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: A program of financial incentives for businesses that provide work-based learning to students in approved career-technical
+    education programs.
+- id: oh-orc-3317-165
+  sha256: "0adff3a42d6c087b25d05749130399b2804633d50c0d55ff8af16514fe712bdb"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3317.165
+  format: html
+  citation: Ohio Revised Code section 3317.165
+  title: Joint vocational school district state share percentage calculation.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: State share percentage calculation for joint vocational school districts.
+- id: oh-orc-3319-229
+  sha256: "93ab9f32c1c5fa623ebbc59a531692f5642a0a3cda3023c945fb8ef5483aeef5"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3319.229
+  format: html
+  citation: Ohio Revised Code section 3319.229
+  title: Career-technical workforce development educator license.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - educators
+  - level-postsecondary
+  - level-secondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'The career-technical workforce development educator license: who may be issued the two-year and five-year licenses,
+    and the earlier professional career-technical teaching licenses.'
+- id: oh-orc-3319-2212
+  sha256: "be89c812e102da144d236e0bdd50552dd90d1f6d4de5124e83a355426f183ad7"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3319.2212
+  format: html
+  citation: Ohio Revised Code section 3319.2212
+  title: Career-technical licenses for teachers licensed in other areas.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: Career-technical educator licenses for teachers licensed in other areas.
+- id: oh-orc-3326-39
+  sha256: "c605aa63194eeb1ac91b2da670ad60b40750db542ee215c712caa9487ed582e4"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3326.39
+  format: html
+  citation: Ohio Revised Code section 3326.39
+  title: Expenditures of career-technical education funding.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: A STEM school spends its career-technical education funds only for purposes the Department designates as approved
+    CTE expenses.
+- id: oh-orc-3302-033
+  sha256: "6672ba3f47a9881560cfdaf12c53fc2c0e0abfe00270c87087ae7948311b735b"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3302.033
+  format: html
+  citation: Ohio Revised Code section 3302.033
+  title: Approval of report card for joint vocational school districts and other career-technical planning districts.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - accountability
+  - governance
+  - level-secondary
+  recheck: monthly
+  why_relevant: The Department approves a report card for joint vocational school districts and other career-technical planning
+    districts, in consultation with the Chancellor and the CTE associations.
+- id: oh-orc-3333-14
+  sha256: "19845a09fdd0457494c44a575703787ea2bb8d2419183195ea034b3f76e7683c"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3333.14
+  format: html
+  citation: Ohio Revised Code section 3333.14
+  title: Public post high school technical education programs.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Public post-high school technical education programs are operated by technical colleges, community colleges, university
+    branches and state universities.
+- id: oh-orc-3333-342
+  sha256: "57ad2284be3d6a9b3e3104650ba5d82600d7715aecddd98860424c406e975365"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3333.342
+  format: html
+  citation: Ohio Revised Code section 3333.342
+  title: Certificates of value.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - credentials
+  - program-approval
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: The Chancellor may designate a 'certificate of value' for a certificate program at an adult career-technical education
+    institution or state institution of higher education, on standards that include quality and transferable credit.
+- id: oh-orc-3333-94
+  sha256: "ed71510625b362d79a435995a9ad5b9f4387415433598ab66d3103eecc17b1d5"
+  url: https://codes.ohio.gov/ohio-revised-code/section-3333.94
+  format: html
+  citation: Ohio Revised Code section 3333.94
+  title: Inventory of credit and non-credit certificate programs and industry-recognized credentials; preferential funding.
+  doc_type: statute
+  jurisdiction: ohio
+  issuing_body: Ohio General Assembly (Ohio Revised Code, as published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - credentials
+  - governance
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: The Chancellor's inventory of credit and non-credit certificate programs and industry-recognized credentials,
+    with preferential funding, including Ohio technical centers' adult technical education.
+- id: oh-oac-3301-61-02
+  sha256: "bd068bcdc8cd056c2cf9ae205c4981651463c71bcf42d0edf3f28c223f10fa60"
+  url: https://codes.ohio.gov/ohio-administrative-code/rule-3301-61-02
+  format: html
+  citation: Ohio Administrative Code rule 3301-61-02
+  title: Career-technical education plan.
+  doc_type: rule
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce, State Board of Education (rules of the Ohio Administrative Code, as
+    published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: Each school district's plan to the Department for career-technical education for grades seven through twelve,
+    the five-year update of the program listing, and the Department's approval of revisions so that no district is left out of
+    the statewide plan.
+- id: oh-oac-3301-61-03
+  sha256: "1aa31f10502f0ab1728a1c41ecfcce3b3d7f2141620968a4c9f44a21b0f7690a"
+  url: https://codes.ohio.gov/ohio-administrative-code/rule-3301-61-03
+  format: html
+  citation: Ohio Administrative Code rule 3301-61-03
+  title: Criteria for career-technical programs.
+  doc_type: rule
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce, State Board of Education (rules of the Ohio Administrative Code, as
+    published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - program-approval
+  - governance
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - special-populations
+  - accountability
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: 'The criteria every career-technical program must meet: the 12 programs in at least 8 career fields minimum (10
+    programs for planning districts under 2,250 students in grades 7 to 12), the lead district''s deadlines and criteria for approval,
+    content standards, advisory committees, facilities, teachers and review.'
+- id: oh-oac-3301-61-06
+  sha256: "b0595cb8a8759b22d763ee16b9ba80f728a09af4ecce6172fa275a149b469ef2"
+  url: https://codes.ohio.gov/ohio-administrative-code/rule-3301-61-06
+  format: html
+  citation: Ohio Administrative Code rule 3301-61-06
+  title: Contracts between school districts for career-technical education.
+  doc_type: rule
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce, State Board of Education (rules of the Ohio Administrative Code, as
+    published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: The terms every contract between school districts for career-technical education programs must include (the approved
+    plan, how need and scope are assessed, cost per student and the transfer of funds, facilities, a term of at least five years).
+- id: oh-oac-3302-24-22
+  sha256: "f6a2da2fa7f1b11776217304660d01e48e7aee06f33099636d91ed4401784746"
+  url: https://codes.ohio.gov/ohio-administrative-code/rule-3302-24-22
+  format: html
+  citation: Ohio Administrative Code rule 3302-24-22
+  title: Career-technical workforce development teaching licenses.
+  doc_type: rule
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce, State Board of Education (rules of the Ohio Administrative Code, as
+    published by the Legislative Service Commission on codes.ohio.gov)
+  tags:
+  - educators
+  - level-secondary
+  - level-adult
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: The State Board of Education's rule for the two-year initial and five-year advanced career-technical workforce
+    development teaching licenses for grades four through twelve, implementing sections 3319.229 and 3319.2212.
+- id: oh-ode-cte-26-application
+  sha256: "417d5add7470fd691de728e03803467120102e7d88915b8f843cc7f0549c5a6c"
+  url: https://education.ohio.gov/Topics/Career-Tech/CTE-26-Application-and-Resources
+  format: html
+  citation: Ohio Department of Education and Workforce, CTE-26 Application and Resources
+  title: CTE-26 Application and Resources
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - program-approval
+  - funding
+  - governance
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The application every school or district files (CTE-26) to open or renew a career-technical education program:
+    it states that an approved application is required to receive CTE funding, the renewal cycle (programs approved 2023 through
+    2027 renew by June 30, 2027), the lead district''s March 31 deadline to approve or deny, and the appeal to the Department
+    by April 15. It is the procedure that rule 3301-61-03 and section 3317.161 make binding.'
+  currency_note: Read through the Fetcher on 2026-12-04 from the Department's own page.
+- id: oh-ode-size-scope-quality
+  sha256: "4609cf9573ed0b95873d8d9ce1ef3a2a8321700ca9742310f35ddfd4ae78e0d1"
+  url: https://education.ohio.gov/Topics/Career-Tech/Planning-Funding-and-Accountability/Size-Scope-and-Quality-of-Career-Technical-Educati
+  format: html
+  citation: Ohio Department of Education and Workforce, Size, Scope and Quality of Career-Technical Education Delivery
+  title: Size, Scope and Quality of Career-Technical Education Delivery
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - program-approval
+  - accountability
+  - programs-of-study
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'How Ohio applies section 135(b) of Perkins V: the 12/8 Rule from rule 3301-61-03, the definitions of enrollment,
+    programs and career fields, the scope requirements for a pathway (at least four courses, college credit and credential chances,
+    the matrix test) and the ''in compliance'' quality benchmark of the annual program review.'
+  currency_note: Read through the Fetcher on 2026-12-04 from the Department's own page.
+- id: oh-ode-innovative-pathway
+  sha256: "37fba5fa9d5002eddf91f934f5c545c08074ac91fd6c7c84e43a50ca4ffe146e"
+  url: https://education.ohio.gov/Topics/Career-Tech/Innovative-Pathway-Program
+  format: html
+  citation: Ohio Department of Education and Workforce, Innovative Pathway Program
+  title: Innovative Pathway Program
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The program-approval route for new pathways outside Ohio''s approved career fields: the business-and-industry
+    partnership criteria, the design criteria and the application and approval process.'
+  currency_note: Read through the Fetcher on 2026-12-04 from the Department's own page.
+- id: oh-ode-cte-community-schools
+  sha256: "331159bbfe56de3e18ee3ab98149026c7c5c6e304bb67afb63f40091619ed4f4"
+  url: https://education.ohio.gov/Topics/Career-Tech/Career-Tech-In-Community-Schools
+  format: html
+  citation: Ohio Department of Education and Workforce, Career Tech in Community Schools
+  title: Career Tech in Community Schools
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - program-approval
+  - governance
+  - credentials
+  - accountability
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: The Department's guidelines for what a community school's secondary career-technical education program must include
+    (advisory committee, program design, course of study, assessment, accreditation and credentials, core standards and performance
+    measures), under section 3314.086.
+  currency_note: Read through the Fetcher on 2026-12-04 from the Department's own page.
+- id: oh-ode-cbi-program-manual
+  sha256: "d7ab59ac6ef480ad3dd2ed393227f6e57397746d67b2fdf6037dc3e835ebba01"
+  url: https://education.ohio.gov/getattachment/Topics/Career-Tech/Career-based-Intervention-CBI/Career-Based-Intervention-Program-Manual-Final-2026.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Career-Based Intervention Program Manual (2026)
+  title: Career-Based Intervention Program Manual
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - program-approval
+  - special-populations
+  - educators
+  - work-based-learning
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The manual of operations for Career-Based Intervention, the career-technical program for students ages 12 to
+    21 in grades 7 to 12 who are disadvantaged or have disabilities: program criteria, the three required components, course and
+    instructor requirements, operations and administrative information.'
+  currency_note: Read through the Fetcher on 2026-12-04 from the file the Department's Career-Based Intervention page links as
+    'Career-Based Intervention Program Manual' (17 pages; PDF created 2026-05-19). The cover prints '2026'; the page footers print
+    'MANUAL OF OPERATIONS | APRIL 2023'.
+- id: oh-ode-clna-guidebook
+  sha256: "5f3cdeae821f85727e45e4094b999a4a7f605bd72034f38e913394986ac5f33c"
+  url: https://education.ohio.gov/getattachment/Topics/Career-Tech/CTE-Data-and-Accountability/Perkins-V-State-Plan/Carl-D-Perkins-V-State-Plan-Comprehensive-Local/CLNA-Guidebook-October-2023-HeartofitAll.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Comprehensive Local Needs Assessment Guidebook (October 2023)
+  title: Comprehensive Local Needs Assessment Guidebook 2025
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - accountability
+  - program-approval
+  - funding
+  - special-populations
+  - educators
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The Department''s guidebook for the Perkins V Comprehensive Local Needs Assessment and Local Application that
+    every recipient completes: the required stakeholders, the seven CLNA sections (student performance, size scope and quality,
+    labor market alignment, programs of study, educators, equity and access), the root cause analysis and the local application.'
+  currency_note: Read through the Fetcher on 2026-12-04 from the file the Department's Comprehensive Local Needs Assessment page
+    links as 'NEW FY25 Comprehensive Local Needs Assessment Guidebook with Questions' (34 pages; PDF created 2023-12-21). The
+    cover prints 'Guidebook 2025' and 'October 2023'.
+- id: oh-ode-cte-licensure-guide
+  sha256: "f9e3f7e2082d36bc60d34ecd863aa5d6771f3af499473646dcd5bc18ccf663fe"
+  url: https://education.ohio.gov/getattachment/Topics/Career-Tech/start-a-new-cte-program/CTE-Teacher-Prep-and-Licensure/CTE-Licensure-A-Guide-for-Licensing-Candidates-in-Career-Technical-Education-2025.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Guide for Appropriately Credentialling Candidates in Career-Technical
+    Education (August 2025)
+  title: Guide for Appropriately Credentialling Candidates in Career-Technical Education
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - educators
+  - program-approval
+  - level-secondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The Department''s guide for licensing career-technical teachers: the initial provisional and supplemental licenses,
+    the CTE-36 qualification evaluation and CTE-37 processes (including the panel of experts for work experience), renewal and
+    advancement to the advanced license, endorsements, middle school validation, temporary permits, industry-credential-only programs
+    and adult workforce education.'
+  currency_note: Read through the Fetcher on 2026-12-04 from the file the Department's Career Tech Teacher Preparation and Licenses
+    page links as 'CTE Licensure Guide' (30 pages; PDF created 2026-01-15). The cover prints 'August 2025'; the page footers print
+    'Rev. Oct. 2025'.
+- id: oh-ode-program-assessment-matrix
+  url: https://education.ohio.gov/getattachment/Topics/Career-Tech/CTE-Data-and-Accountability/Career-Technical-Education-Program-and-Assessment/FY27-Program-Matrix-FINAL.xlsx.aspx?lang=en-US
+  format: xlsx
+  citation: Ohio Department of Education and Workforce, FY27 Career-Technical Education Program and Assessment Matrix
+  title: FY27 Program and Assessment Matrix
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - program-approval
+  - programs-of-study
+  - accountability
+  - level-secondary
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: An Excel workbook (.xlsx) and this corpus has no .xlsx reader (src/CLAUDE.md; spec, Word and PDF only). The Department's
+    'Career-Technical Education Program and Assessment Matrix' page (fetched through the Fetcher on 2026-12-04) links the FY25,
+    FY26 and FY27 matrices as final files and an FY28 matrix as DRAFT, all .xlsx; the file itself was not downloaded.
+  why_relevant: 'The matrix of approved programs and the end-of-course test each requires: the page says it is for ''designing
+    programs, submitting program approval applications and for EMIS data reporting'', and the size, scope and quality page and
+    rule 3301-61-03 make the approved program list and the required tests binding on providers.'
+- id: oh-ode-cte-36-form
+  url: https://education.ohio.gov/getattachment/Topics/Career-Tech/start-a-new-cte-program/CTE-Teacher-Prep-and-Licensure/CTE-36-Qualification-Evaluation-Form.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, CTE-36 Qualification Evaluation Form
+  title: CTE-36 Qualification Evaluation Form
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - educators
+  - level-secondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form for a district to fill in (spec, Out: forms and blank templates are stubs). The Department''s Career Tech
+    Teacher Preparation and Licenses page (fetched through the Fetcher on 2026-12-04) links it as ''CTE-36 Qualification Evaluation
+    Form''; the licensure guide (oh-ode-cte-licensure-guide) describes how it is used.'
+  why_relevant: The form a district uses to evaluate a career-technical teacher candidate's qualifications for a provisional or
+    supplemental license.
+- id: oh-ode-panel-of-experts-form
+  url: https://education.ohio.gov/getattachment/Topics/Career-Tech/start-a-new-cte-program/CTE-Teacher-Prep-and-Licensure/Panel-of-Experts.pdf.aspx?lang=en-US
+  format: pdf
+  citation: Ohio Department of Education and Workforce, Panel of Experts Review Form
+  title: Panel of Experts - Review Form
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - educators
+  - level-secondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form to be filled in (spec, Out: forms and blank templates are stubs). The Department''s Career Tech Teacher
+    Preparation and Licenses page (fetched through the Fetcher on 2026-12-04) links it as ''Panel of Experts - Review Form'';
+    the licensure guide describes the panel process.'
+  why_relevant: The form on which a panel of experts validates a career-technical teacher candidate's equivalent work experience.
+- id: oh-sboe-ctwd-licenses
+  url: https://sboe.ohio.gov/educator-licensure/licensure-pathways/career-technical-workforce-development-(CTWD)-licenses
+  format: html
+  citation: State Board of Education of Ohio, Career-Technical Workforce Development (CTWD) Licenses page
+  title: Career-Technical Workforce Development (CTWD) Licenses
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: State Board of Education of Ohio
+  tags:
+  - educators
+  - level-secondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The page''s text is script-loaded: through the Fetcher on 2026-12-04 the bytes (397,139 of them) hold the site''s
+    menus and the page title, a list of four ''Related Laws & Forms'' links (ORC 3319.229, ORC 3319.2212, ORC 3301.80 and OAC
+    3302-24-22) and an ''Expand All Sections'' control, but none of the license instructions the sections would show. A reader
+    for the page would commit navigation, so it is a stub. The two statutes and the rule it links are seeded.'
+  why_relevant: The State Board of Education's instructions for applying for a career-technical workforce development teaching
+    license; the Department's Career Tech Teacher Preparation and Licenses page points teachers to it for the CTE-37 process.
+- id: watch-oh-ode-perkins-plan
+  url: https://education.ohio.gov/Topics/Career-Tech/CTE-Data-and-Accountability/Perkins-V-State-Plan
+  format: html
+  citation: Ohio Department of Education and Workforce, Perkins V State Plan page
+  title: Perkins V State Plan
+  doc_type: perkins_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The plan page of record: lists the ''Carl D. Perkins V State Plan'' PDF, the PY 2025-2026 state determined levels
+    notice and the Comprehensive Local Needs Assessment, Equity in Career Tech and High Quality Programs of Study pages. A new
+    plan, a revised levels file or a new resource shows up here first.'
+- id: watch-oh-wioa-plan-2026
+  url: https://wioaplans.dol.gov/node/585361
+  format: html
+  citation: U.S. Department of Labor WIOA State Plan Portal, Ohio PYs 2026-2027 (Mod)
+  title: Ohio PYs 2026-2027 (Mod)
+  doc_type: perkins_plan
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - governance
+  - combined-plan
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The combined plan''s index on the DOL portal: its table of contents links the four Perkins nodes held as oh-perkins-plan-a
+    to oh-perkins-plan-d. A new modification or a new Perkins node shows up here first.'
+- id: watch-oh-oac-3301-61
+  url: https://codes.ohio.gov/ohio-administrative-code/chapter-3301-61
+  format: html
+  citation: Ohio Administrative Code chapter 3301-61, Vocational Education (rule index)
+  title: Chapter 3301-61 | Vocational Education
+  doc_type: rule
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The rule index of the Department''s Vocational Education chapter: rules 3301-61-02, 3301-61-03 and 3301-61-06
+    (all seeded). A new or rescinded rule shows up here.'
+- id: watch-oh-oac-3302-24
+  url: https://codes.ohio.gov/ohio-administrative-code/chapter-3302-24
+  format: html
+  citation: Ohio Administrative Code chapter 3302-24, Licensing and Education Programs (rule index)
+  title: Chapter 3302-24 | Licensing and Education Programs
+  doc_type: rule
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - educators
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The State Board of Education's licensing rule index; rule 3302-24-22 (career-technical workforce development teaching
+    licenses) is the CTE rule in it and is seeded.
+- id: watch-oh-ode-career-tech
+  url: https://education.ohio.gov/Topics/Career-Tech
+  format: html
+  citation: Ohio Department of Education and Workforce, Career Tech page
+  title: Career Tech
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The Department''s CTE hub: links the start-a-program steps, the career fields, program enhancements, planning,
+    funding and accountability, standards and licensure, and contacts (every link reconciled in left_out or seeded).'
+- id: watch-oh-ode-planning-funding
+  url: https://education.ohio.gov/Topics/Career-Tech/Planning-Funding-and-Accountability
+  format: html
+  citation: Ohio Department of Education and Workforce, Planning, Funding and Accountability page
+  title: Planning, Funding and Accountability
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The index of size, scope and quality, CTAG/ITAG weighting, the Perkins V plan, CTE-26, the Innovative Pathway
+    program, the program matrix and quality program review.
+- id: watch-oh-ode-standards-licensure
+  url: https://education.ohio.gov/Topics/Career-Tech/Standards-Assessments-and-Licensure
+  format: html
+  citation: Ohio Department of Education and Workforce, Standards, Assessments and Licensure page
+  title: Standards, Assessments and Licensure
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The index of career-technical articulation verification, content standards revision, the assessment system, teacher
+    preparation and licensure and middle grade programming.
+- id: watch-oh-ode-career-fields
+  url: https://education.ohio.gov/Topics/Career-Tech/Career-Fields
+  format: html
+  citation: Ohio Department of Education and Workforce, Career Fields page
+  title: Career Fields
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The index of Ohio's 17 listed career fields, each page carrying its technical content standards, course titles
+    and outlines (not seeded; see left_out).
+- id: watch-oh-ctpd-map
+  url: https://education.ohio.gov/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Career-Tech-Planning-and-Funding
+  format: html
+  citation: Ohio Department of Education and Workforce, Career-Technical Education Perkins Planning and Funding page
+  title: Career-Technical Education Perkins Planning and Funding
+  doc_type: procedure
+  jurisdiction: ohio
+  issuing_body: Ohio Department of Education and Workforce
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The page that lists the career-technical planning districts (CTPDs) and their lead districts and the Perkins planning
+    and funding resources for them.
+left_out:
+- text: 'Perkins plan file: the one-page ''Public Comment for Annual Revisions to the State Determined Levels of Performance'' notice
+    for PY 2025-2026 (the Department''s Perkins V State Plan page links it; fetched through the Fetcher on 2026-12-04; PDF created
+    2025-02-28) is not seeded. It is a DRAFT released in February 2025 for a 30-day public comment period for a program year that
+    ended 30 June 2026, so it is not in force (spec, Corpus rules 8: in force only), and whether the levels were adopted as printed is
+    unverified. QUESTION FOR THE OWNER: hold it anyway as a historical record, as Alaska holds its draft revisions?'
+- text: 'Statutes read and dropped for using no CTE term (_meta/domain.yml, inclusion test): section 3313.6113 (industry-recognized
+    credentials committee; no term of cte_terms in its text) and section 3319.2213 (counselor training in building and construction
+    trades careers; its text has ''career pathways'' and ''apprenticeships'' only, and cte_terms has ''career pathway programs'' and
+    ''youth apprenticeship''). Their subject (credentials, career advising) is CTE-adjacent; adding a term that would admit them was
+    judged too wide.'
+- text: 'Perkins plan file: the Department''s own ''Carl D. Perkins V State Plan'' PDF (''Ohio Perkins V Plan 2024''; 104 pages,
+    PDF created 2024-03-27; https://education.ohio.gov/getattachment/Topics/Career-Tech/CTE-Data-and-Accountability/Perkins-V-State-Plan/Ohio-Perkins-V-Plan.pdf.aspx?lang=en-US,
+    fetched through the Fetcher on 2026-12-04, text read with pdftotext) is not seeded. Ohio filed Perkins in a WIOA combined
+    plan, so the DOL portal is the source of record (spec, Perkins plans 4) and each year''s plan replaces the last under the
+    same ids (Perkins plans 3); the latest portal filing, ''Ohio PYs 2026-2027 (Mod)'', carries its own narrative for all four
+    blocks. The PDF is the earlier edition''s text: it is introduced as the 2024 plan and its stakeholder text still cites hearings
+    on the ''four-year (FY2020-2023)'' plan. QUESTION FOR THE OWNER (the ticket asks it): whether the PDF, which has appendices
+    and layout the portal text lacks, should be held beside the portal blocks.'
+- text: 'Perkins plan, earlier portal filing: ''Ohio PYs 2024-2027'' (portal node 452076, fetched through the Fetcher on 2026-12-04)
+    with its own Perkins nodes (the portal page lists nodes 543851, 544136, 544421 and 544706 as its a to d narratives). Replaced
+    by the 2026-2027 Mod, which is seeded (spec, Perkins plans 3).'
+- text: 'Perkins plan, ED''s log-in portal: the cover page, assurances and certifications and the budget as filed are held only
+    in ED''s Perkins Web Portal. Neither the Department''s pages nor the DOL portal nodes fetched in this run print the portal''s
+    address, so it was not requested and no stub could be written with a true reason from this run''s bytes (spec, Perkins plans
+    4; #11). The 2024 PDF has an Appendix of assurances and budget pages that were not seeded for the same reason as the PDF. NEEDED FROM THE OWNER: the address of ED''s Perkins Web Portal page for Ohio (or the exports, #11); with it a stub like Florida''s fl-perkins-plan-portal can be written.'
+- text: 'Perkins plan, links that did not resolve: the CTE Assurances PDF that a plan block links (education.ohio.gov/getattachment/Topics/Career-Tech/CTE-26-Application-and-Resources/CTE-Assurances.pdf.aspx)
+    returned HTTP 404 on 2026-12-04 (a 404 is not a withdrawal; it is a form in any case); the plan page''s old address printed
+    by a portal block (education.ohio.gov/Topics/Career-Tech/CTE-Performance-Data-and-Accountability/Perkins-Resources/Carl-D-Perkins-V-State-Plan)
+    returned 404, and the current plan page, linked from the Department''s ''Planning, Funding and Accountability'' page, is watched;
+    www.ohiohighered.org/program-approval/public, printed in the 2024 PDF, failed DNS resolution (the host is unreachable; recorded,
+    not read from another host).'
+- text: 'Perkins V State Plan page (education.ohio.gov/Topics/Career-Tech/CTE-Data-and-Accountability/Perkins-V-State-Plan), rows
+    reconciled one by one. The PY 2025-2026 notice is left out (see its own item); the portal blocks that replace the ''Carl D. Perkins V State Plan'' file (not seeded, see above). ''Comprehensive Local Needs
+    Assessment'' (the guidebook is seeded as oh-ode-clna-guidebook; the page''s videos and Microsoft Forms quizzes are not instruments).
+    ''High Quality Programs of Study'' links the CTE-26 page (seeded). ''Supports in Career-Technical Education'' is the FY2027
+    CTE Access Grant announcement (a $320,000 grant award notice for manufacturing programs, with an application PDF): a time-limited
+    grant notice, left out. ''Equity in Career Tech'' and ''Perkins V Secondary CTE Follow-Up'' were linked by the page but not
+    fetched; ''Perkins State Determined Levels of Performance'' row is a heading.'
+- text: 'Department Career Tech pages fetched and read on 2026-12-04 and left out as guidance, news or navigation with no binding
+    instrument behind them: ''Career Pathways'' (an index of the career-field pathway pages, with grades 6-8 pathway text), ''Work-based
+    Learning'' and its overview PDF, ''Career-tech FAQ'', ''Career-Technical Education Admissions Criteria FAQ'' (a legal-advice
+    Q and A), ''Career Technical Articulation Verification'' (a transcript procedure that says it follows Ohio law; credit transfer
+    belongs to corpus 4 and the statute is held), ''Weighting Career-Technical Education Advance Standing (CTAG/ITAG)'' (guidance
+    for a district policy that section 3313.6031 requires; the statute is seeded), ''Career-Technical Education Assessment System''
+    (WebXam retake policy), ''Middle Grade Validation and Programming'' (links), ''Ohio''s Career-Technical Content Standards
+    Revision'' (a survey notice), ''Quality Program Review'' (workshop dates; the Quality Program Standards it applies are named
+    in the plan, no file for them was found on the pages), ''Career Pathway Support Networks'' (grant awards), ''Integrated Coursework
+    and Awarding Simultaneous Credit'' (guidance under section 3313.603; general K-12), ''Career Tech In Correctional Institutions''
+    (a description), ''HSE CTPD'' (a county list of voucher codes for the high school equivalence program), ''Career-Technical
+    Planning and Funding'' (watched; it lists the planning districts), ''Program Enhancements'', ''Planning, Funding and Accountability'',
+    ''Standards, Assessments and Licensure'' and ''Contacts and Resources'' (indexes, watched or reconciled here). The ''Expanding
+    Career-Technical Education in Ohio'' white paper, the ''Toolkit for Ohio CTE Expansion of Effective Access'' and the ''Secure
+    Data Center Reports'' file are linked but were not downloaded: a white paper, a toolkit and a data report, not instruments.'
+- text: 'Career fields: the Career Fields index lists 17 field pages (fetched: Career Fields index and the Agricultural and Environmental
+    Systems page; the other 16 pages were not fetched). Each page links its career field''s technical content standards (a PDF
+    and an Excel workbook), course titles and descriptions, course outlines (zip), units of instruction (zip) and a Webb''s Depth
+    of Knowledge file. Rule 3301-61-03(D)(5) makes the Department-approved career field technical content standards a criterion
+    of program approval, but they are per-pathway curriculum content and about 17 sets of files; not seeded in this build. QUESTION
+    FOR THE OWNER: seed the 17 sets of standards (and the Career-Based Intervention curriculum guide) as procedures, or leave
+    curriculum content out.'
+- text: 'Statutes read for terms and left out: chapter 3304 (Worker Retraining; its sections are vocational rehabilitation services
+    for people with disabilities, not CTE); chapter 3332 (Career Colleges and Schools: private career-school registration; listed
+    on title 33''s page, not fetched); chapter 3365 (College Credit Plus; dual credit is corpus 4); sections 3333.16, 3333.161
+    and 3333.168 (statewide course equivalency, articulation and guaranteed transfer pathways; corpus 4); sections 3333.97 and
+    3345.89 (accelerated college and career pathways program; dual credit, corpus 4); 3313.6013 (advanced standing programs for
+    college credit, corpus 4); 3333.0413, 3333.93, 3333.55, 3333.04, 3345.59, 3345.83 and 3333.71 to 3333.79 (workforce development
+    inventories, co-op and internship programs and workforce-education partnerships of colleges: they use ''workforce development''
+    and ''co-op'', not a term in cte_terms as a CTE provision); chapters 3357 and 3358 (technical college and state community
+    college organization: the organization of individual institutions, and their sections print no cte_terms term as a CTE provision);
+    chapter 3326 except section 3326.39 (STEM schools, not CTE); chapter 3314 except sections 3314.086, 3314.087 and 3314.089
+    (community schools in general); chapter 3312 (the educational regional service system, not CTE).'
+- text: 'Statute sections read and left out because only a part of them is CTE or they are general education law (spec, Out: general
+    education law, cut as section slices; no slice was cut in this build): 3313.603 (requirements for high school graduation,
+    29,000 characters, with CTE-specific divisions inside), 3313.6020 (policy on career advising for every district), 3313.607
+    (career plan and passport), 3313.6112 (OhioMeansJobs-readiness seal), 3313.6019 (a 2013 report on agricultural education),
+    3313.902 (adult dropout-recovery competency-based programs), 3313.981 (open enrollment reporting that mentions JVSD students),
+    3313.93 (occupational work adjustment laboratory wages, 1970), 3313.644 (contracts for training out-of-school youth and adults),
+    3317.02, 3317.03, 3317.011, 3317.022, 3317.023 and 3317.0110 (the general foundation funding formulas, in which career-technical
+    categories are a few lines of many), 3317.026 and 3317.18 to 3317.19, 3311.20, 3311.21 and 3311.216 (a JVSD''s bond issue,
+    tax levy and depositories: school finance), 3311.221, 3311.52 to 3311.54 (cooperative education school districts, a different
+    district type), 3302.03, 3302.043 and 3302.20, 3301.07, 3301.12, 3301.13, 3301.0711, 3301.0714 and 3301.17 (general powers
+    and duties of the Director with CTE as a few of many items), 3319.22 (educator licensure in general), 3319.2211, 3319.17 and
+    3319.65.'
+- text: 'Rules read and left out: chapter 3301-16 (High School Graduation: 3301-16-02, the honors diploma criteria, mentions career-technical
+    programs among many criteria; general), 3301-35 (operating standards for K-12), 3301-49-01 (competency guarantee policies),
+    3301-42 to 3301-45 (adult public secondary education and diplomas; adult education is corpus 2), 3333-1-04 and 3333-1-07 (new
+    degree approval; corpus 3), 3333-1-65 and 3333-1-65.1 to 3333-1-65.14 (College Credit Plus; corpus 4), 3333-1-63 (co-op/internship
+    program of colleges), 3333-1-90 (course and program sharing network of institutions of higher education, with career technical
+    centers in its definitions), 3333-1-16 (STEM public-private pilot), chapter 3302-24 apart from 3302-24-22 (educator licensing
+    in general; the chapter is watched), chapter 3332 rules (career colleges, not fetched), and the Department of Job and Family
+    Services'' Apprenticeship Council rules (OAC 5101:11; apprenticeship law is in no corpus).'
+- text: 'Executive orders: the Governor''s Executive Orders page (governor.ohio.gov/wps/portal/gov/governor/media/executive-orders,
+    printed in the footer menu of the Governor''s media page, fetched through the Fetcher on 2026-12-04) holds no list in its
+    bytes: the order list is script-loaded (the bytes carry the site menu and an ''Expand All Sections'' control). No executive
+    order on CTE could be identified or read, so none is seeded and the page is not watched (a watch of an empty shell would never
+    change). QUESTION FOR THE OWNER: whether an executive-order list is to be obtained another way.'
+- text: 'State Board of Education policy: sboe.ohio.gov''s CTWD license page is a stub (script-loaded text, see oh-sboe-ctwd-licenses).
+    No State Board resolution or policy on CTE was found on the pages fetched; the Board''s own page index was not fetched (its
+    address is printed only as sboe.ohio.gov/help-center and the license page).'
+- text: 'Higher education: the Ohio Department of Higher Education''s address (highered.ohio.gov) is printed only as links to
+    College Credit Plus and the Industry Credential Submission Form (a form) in portal blocks and the licensure page; no ODHE
+    page of CTE policy (Ohio technical center recognition, adult workforce education or the Perkins postsecondary application)
+    was linked by any page fetched, so none was requested. QUESTION FOR THE OWNER: supply the ODHE CTE policy and Perkins postsecondary
+    pages if they are wanted; the postsecondary Perkins plan text is in the portal blocks.'
+- text: 'Forms and tools linked from the Department''s pages and not seeded: the CTE-26 application itself (log-in only, through
+    the OH|ID portal; its login roles PDF is a how-to), the CTE-26 access steps PDF, the Directory of Universities with Career
+    Tech Programs, the Workforce Development teacher competencies PDFs, the Teaching Certificate and License Search and the Teacher
+    Licensure Course Status tool, the Innovative Pathway Application, the Career-Based Intervention Curriculum Guide and Curriculum
+    Resources (curriculum content), and the Industry Credential Submission Form linked from a portal block (a form at a SharePoint
+    address).'

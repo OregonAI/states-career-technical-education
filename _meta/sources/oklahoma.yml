@@ -1,0 +1,235 @@
+# Oklahoma seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Oklahoma files Perkins in a WIOA combined plan ('Oklahoma PYs 2026-2027 (Mod)', a 2 Year Modification; its plan type page lists the Perkins
+# partner program), so the plan is cut from the DOL WIOA State Plan Portal: one document per Plan Guide block (a to d), one portal node each.
+# The state typed the Plan Guide's item titles as the headings of its answers; they are kept (the portal's own prompt, printed apart from the
+# answer, is left out). The plan's charts and diagrams are images whose alt text names the image and gives no data; they are written as [Image: alt text].
+# NOT SEEDED, and why this file holds no statute, rule, board policy or procedure: no page the Fetcher returned in this run prints an official
+# address for one. The plan's own links to CareerTech pages (Perkins V performance data, regions, programs-of-study resources) answered 404, and
+# the portal pages link no statute, rule or policy site. Under the wave rules an address is not built from a pattern or taken from a research
+# note, and a host root is not requested unless a fetched page prints it; the owner must supply the addresses (see the build report).
+# The owner must supply addresses for: the Oklahoma statutes on career and technology education (70 O.S. 14-101 et seq.), the Oklahoma
+# Administrative Code rules of the Department (OAC Title 780), the Department's accreditation guidelines, and State Board policy and procedure.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
+sources:
+- id: ok-perkins-plan-a
+  sha256: "9bf7ef8aecde7762ad61759d2216dbdbd28f8b712afd9c6db56ae7f1e3dad781"
+  url: https://wioaplans.dol.gov/node/688251
+  format: html
+  citation: Oklahoma PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, a. Plan
+    Development and Consultation
+  title: a. Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education (ODCTE), the eligible agency; filed in the WIOA Combined
+    State Plan 'Oklahoma PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - accountability
+  - special-populations
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Oklahoma PYs 2026-2027 (Mod)'
+  recheck: quarterly
+  why_relevant: 'Block II.A: how ODCTE sought stakeholder input (advisory committees, surveys, CLNA training sessions with stakeholder
+    panels, town halls in four quadrants, 2023 and 2024 surveys and feedback sessions), what it changed as a result (work-based
+    learning, professional development, certification badges, the 85/15 secondary and postsecondary split), the Governor''s
+    input and the stakeholder procedures that apply to ODCTE and every local applicant. Oklahoma files Perkins in a WIOA
+    combined plan, one document per Plan Guide block as the portal publishes them (spec, Perkins plans 1). The same plan''s
+    Title II (adult education) sections go to corpus 2.'
+  currency_note: 'Read from the DOL WIOA State Plan Portal node for the block (plan ''Oklahoma PYs 2026-2027 (Mod)'', a 2 Year
+    Modification of the combined plan, section ''Perkins Career and Technical Education Program''), fetched through the Fetcher
+    on 2026-12-04. The Mod is the latest filing on the portal and restates every block in full; the text is dated 2024 throughout
+    (Governor input April 2, 2024). The page also offers ''View corresponding narrative from PYs 2024-2027'' (the earlier edition,
+    not seeded: spec, Perkins plans 3). The page shows no approval status. The portal prints the federal Plan Guide prompts and
+    the state''s answer apart; the answer is the state''s text and the prompts are left out (spec, Perkins plans 2). Seven survey
+    charts in the block are images and carry only alt text.'
+- id: ok-perkins-plan-b
+  sha256: "877f03c4e91525e4268b868b5aac6462fb738dd4a2ed4f3a5b63e3271901e0fe"
+  url: https://wioaplans.dol.gov/node/688536
+  format: html
+  citation: Oklahoma PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, b. Program
+    Administration and Implementation
+  title: b. Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education (ODCTE), the eligible agency; filed in the WIOA Combined
+    State Plan 'Oklahoma PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Oklahoma PYs 2026-2027 (Mod)'
+  recheck: quarterly
+  why_relevant: 'Block II.B (the largest block, about 10,000 words of the state''s narrative): the state''s vision and use of State
+    leadership funds, the programs and programs of study ODCTE supports, the process and criteria for approving locally developed
+    programs, career pathways, dual and concurrent enrollment, the local application and CLNA, size, scope and quality, special
+    populations, and preparing CTE teachers and faculty. Oklahoma files Perkins in a WIOA combined plan, one document per Plan
+    Guide block as the portal publishes them (spec, Perkins plans 1). The same plan''s Title II (adult education) sections go to
+    corpus 2.'
+  currency_note: 'Read from the DOL WIOA State Plan Portal node for the block (plan ''Oklahoma PYs 2026-2027 (Mod)''), fetched
+    through the Fetcher on 2026-12-04. See ok-perkins-plan-a for the edition and the prompt rule. The block links two CareerTech pages
+    (Perkins V performance data and regions); both answered 404 on 2026-12-04 and are in left_out. Fourteen images in the block (charts, the
+    program approval process diagram, size, scope and quality images) carry only alt text. Its item headings (the Guide''s item titles, typed by the state) are kept.'
+- id: ok-perkins-plan-c
+  sha256: "823552fad68d843c22e099eed981cce777fe86f9fe8e0dd86087f3acc9e3f91a"
+  url: https://wioaplans.dol.gov/node/688821
+  format: html
+  citation: Oklahoma PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, c. Fiscal
+    Responsibility
+  title: c. Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education (ODCTE), the eligible agency; filed in the WIOA Combined
+    State Plan 'Oklahoma PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - accountability
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Oklahoma PYs 2026-2027 (Mod)'
+  recheck: quarterly
+  why_relevant: 'Block II.C: how ODCTE approves eligible recipients, the distribution of funds between secondary and postsecondary
+    recipients and to consortia, school district boundary changes, waivers, reserve funds and the baseline for fiscal effort.
+    Oklahoma files Perkins in a WIOA combined plan, one document per Plan Guide block as the portal publishes them (spec,
+    Perkins plans 1). The same plan''s Title II (adult education) sections go to corpus 2.'
+  currency_note: 'Read from the DOL WIOA State Plan Portal node for the block (plan ''Oklahoma PYs 2026-2027 (Mod)''), fetched
+    through the Fetcher on 2026-12-04. See ok-perkins-plan-a for the edition and the prompt rule.'
+- id: ok-perkins-plan-d
+  sha256: "368632298b2c08bcd1ac24adf5b8f6b1c86ee48aa9df79037c1a479a54806d93"
+  url: https://wioaplans.dol.gov/node/689106
+  format: html
+  citation: Oklahoma PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, d. Accountability
+    for Results
+  title: d. Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education (ODCTE), the eligible agency; filed in the WIOA Combined
+    State Plan 'Oklahoma PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - special-populations
+  - work-based-learning
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Oklahoma PYs 2026-2027 (Mod)'
+  recheck: quarterly
+  why_relevant: 'Block II.D: the program quality indicator Oklahoma selected (work-based learning participation), the State
+    determined performance levels (Table 13), the procedure for setting them, public comment and how performance gaps are
+    addressed. Oklahoma files Perkins in a WIOA combined plan, one document per Plan Guide block as the portal publishes them
+    (spec, Perkins plans 1). The same plan''s Title II (adult education) sections go to corpus 2.'
+  currency_note: 'Read from the DOL WIOA State Plan Portal node for the block (plan ''Oklahoma PYs 2026-2027 (Mod)''), fetched
+    through the Fetcher on 2026-12-04. See ok-perkins-plan-a for the edition and the prompt rule. One image (the actual performance
+    levels, Table 14) is an image and carries only alt text.'
+- id: ok-perkins-plan-cover-assurances-budget
+  url: https://wioaplans.dol.gov/node/590496
+  format: html
+  citation: Oklahoma Perkins V State Plan, cover page, assurances and certifications, and budget (not on the DOL portal)
+  title: 'Oklahoma Perkins V State Plan: cover page, assurances and certifications, and budget'
+  doc_type: perkins_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education (ODCTE); filed with the U.S. Department of Education, Office
+    of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The DOL portal carries Oklahoma''s Perkins narrative only as blocks a to d. The plan type page (this url, fetched
+    through the Fetcher on 2026-12-04) lists Perkins as a combined-plan partner program and holds no cover page, assurances,
+    certifications or budget, and no fetched page links an address for them. Per the federal Plan Guide these parts are filed
+    in ED''s log-in portal, an address no page fetched in this run prints. A stub until the exports are obtained (spec, Perkins
+    plans 4; #11).'
+  why_relevant: Cover page, assurances and certifications and the budget are required parts of the plan submission (federal Plan
+    Guide) that Oklahoma does not publish on the DOL portal.
+- id: ok-perkins-appendix-c-clna-template
+  url: https://wioaplans.dol.gov/node/604746
+  format: html
+  citation: Oklahoma PYs 2026-2027 (Mod), Other Appendices, Appendix C, Perkins Application and CLNA templates
+  title: 'Appendix C: Perkins Application and CLNA templates'
+  doc_type: perkins_plan
+  jurisdiction: oklahoma
+  issuing_body: Oklahoma Department of Career and Technology Education (ODCTE); filed in the WIOA Combined State Plan 'Oklahoma
+    PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - funding
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A blank form: the Comprehensive Local Needs Assessment application and template that local applicants fill in
+    (stakeholder table, six steps with fields for the applicant''s answers, a completion checklist; 13 of its lines are images
+    of the rest of the form, such as the six-steps chart and the size review chart). Forms and blank templates are stubs (spec, Out). It is one part of the portal''s ''Other Appendices'' node
+    (read in full on 2026-12-04, about 80,000 words), whose other parts are the public comments on the plan modification and
+    the state''s responses to them.'
+  why_relevant: The template that Block II.B (items f and g) points to as the local application and needs assessment form.
+- id: watch-ok-perkins-plan-index
+  url: https://wioaplans.dol.gov/node/585366
+  format: html
+  citation: Oklahoma PYs 2026-2027 (Mod), WIOA State Plan Portal plan page
+  title: 'Oklahoma PYs 2026-2027 (Mod): plan page on the WIOA State Plan Portal'
+  doc_type: perkins_plan
+  jurisdiction: oklahoma
+  issuing_body: U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - combined-plan
+  recheck: monthly
+  watch_only: true
+  why_relevant: The plan page that lists the Perkins blocks (nodes 688251, 688536, 688821, 689106) and the Other Appendices node
+    (604746). A change here (a new Mod, a new edition, a new block) raises a review of the seed list.
+left_out:
+- text: 'Perkins plan, earlier edition: the portal''s ''View corresponding narrative from PYs 2024-2027'' links on each block (for
+    example /node/544141 on block b). The 2026-2027 Mod replaces that edition in place (spec, Perkins plans 3); git history is
+    the record. Not fetched.'
+- text: 'Plan page sections other than the Perkins blocks (WIOA Title I and Title II, Wagner-Peyser, Vocational Rehabilitation,
+    Jobs for Veterans State Grants, the economic analysis and common elements), seen on https://wioaplans.dol.gov/node/585366:
+    not Perkins; Title II goes to corpus 2 and Title I is in no corpus (spec, Out).'
+- text: 'Other Appendices node (node 604746), Appendix A (State Plan Modification Public Comments, a table of
+    individuals'' and organizations'' comments, mostly on the WIOA Title I waiver) and Appendix B (the state''s responses): public
+    comments and replies on the plan modification, not an instrument that binds CTE providers. Appendix C is the stub
+    ok-perkins-appendix-c-clna-template.'
+- text: 'CareerTech page https://oklahoma.gov/careertech/educators/legislation-assistance/perkins/grant-application-information/perkins-v-performance-data.html,
+    linked from Block II.B and the Other Appendices node: requested through the Fetcher on 2026-12-04 and answered 404. A 404 is not
+    a withdrawal; no document was available to seed.'
+- text: 'CareerTech page https://oklahoma.gov/careertech/educators/legislation-assistance/perkins/grant-application-information/regions.html,
+    linked from Block II.B: requested through the Fetcher on 2026-12-04 and answered 404. Not a withdrawal; no document was available
+    to seed.'
+- text: 'CareerTech page https://oklahoma.gov/careertech/educators/legislation-assistance/programs-of-study-resources.html, linked
+    from the Other Appendices node: requested through the Fetcher on 2026-12-04 and answered 404. Not a withdrawal; no document was
+    available to seed.'
+- text: 'Six regional workforce data PDFs (https://oklahoma.gov/content/dam/ok/en/careertech/educators/federal-legislation-assistance/perkins/grant-application/regions/workforce-data-central-region.pdf
+    and the green-country, northeast, south-central, southern and western files in the same folder), linked from Appendix C:
+    labor-market data reports for the local needs assessment, not instruments. Not fetched.'
+- text: 'Three Central Oklahoma Workforce Innovation Board letters and resolution (cowib.org, linked from the Other Appendices node):
+    instruments of a local workforce board, out (spec, Out). Not fetched.'

@@ -1,0 +1,1014 @@
+# Pennsylvania seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Pennsylvania files Perkins in the WIOA combined plan 'Pennsylvania PYs 2024-2027', so the plan is cut from the DOL WIOA State Plan Portal's four
+# Perkins block nodes (a to d) by the shared portal reader, not from PDE's March 2020 plan PDF (left out: the earlier edition this plan replaces, see left_out).
+# Addresses: PDE's pages and files were reached from PDE's own CTE page (the legacy education.pa.gov link the plan text prints redirected to the pa.gov
+# page); each sub-page address is the relative link that page printed, resolved against its host (pa.gov), and so is each file under /content/dam. The Pennsylvania Code
+# addresses are the ones the Code's own contents pages print (a chapter's contents page prints its section pages and its chapter PDF), reached from the
+# Chapter 49 address that PDE's CTE Teacher Certification page prints and from the Title 22 contents page.
+# Rules are held as whole chapter PDFs (Chapters 339 and 338), as one subchapter cut from a chapter PDF (Chapter 49, Subchapter C; the cut is the printed
+# lines from section_start to the line before section_end_before) and as section pages (22 Pa. Code 4.31 to 4.35: the Chapter 4 PDF is 20 MB and mostly
+# general education law, so the five CTE sections are held from their own pages).
+# The Public School Code (General Assembly's site, www.palegis.us) was not read: the session's permission layer denied the one request to that host, so the statute is a stub.
+# Forms and agreements are stubs (not fetched). No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms
+# ('career and technical education', 'vocational', 'program of study').
+sources:
+- id: pa-perkins-plan-a
+  sha256: "cd050c25b3c0971799c21a89a2e82fb215236ffe040d685a218b5178366e72a4"
+  url: https://wioaplans.dol.gov/node/543871
+  format: html
+  citation: Pennsylvania PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, a. Plan Development
+    and Consultation
+  title: a. Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania State Board for Career and Technical Education, the eligible agency, with the Pennsylvania Department
+    of Education (Bureau of Career and Technical Education) administering; filed in the WIOA Combined State Plan 'Pennsylvania
+    PYs 2024-2027' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - accountability
+  - special-populations
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Pennsylvania PYs 2024-2027'
+  recheck: quarterly
+  why_relevant: 'Block II.A: how PDE consulted stakeholders on the plan (a 146-member stakeholder committee, an initial convening
+    on March 19, 2019, three regional stakeholder sessions, public hearings and the 30-day public comment period January 2 to February
+    3, 2020), the consultation with other state agencies on the reserve for adult, postsecondary and secondary CTE, and the opportunities
+    for public comment. Pennsylvania files Perkins in a WIOA combined plan (its plan page lists the Perkins partner program), one
+    document per Plan Guide block as the portal publishes them (spec, Perkins plans 1, 4).'
+  currency_note: 'Read from the DOL WIOA State Plan Portal node for the block (plan ''Pennsylvania PYs 2024-2027'', a Combined
+    Plan; section ''Perkins Career and Technical Education Program''), fetched through the Fetcher on 2026-12-04. The portal prints
+    no approval status and no later plan or modification for Pennsylvania was found from the plan page (UNVERIFIED that none exists:
+    the portal''s plan search was not used). The narrative began as the Perkins V plan PDE wrote in 2020 and carries later revisions
+    (block c prints 2023-2024 fiscal figures and block d prints stakeholder consultation dated September 25 and November 6, 2023).
+    The March 2020 plan PDF on PDE''s site is the earlier edition that this portal plan replaces, so it is left out (see left_out).
+    The federal Plan Guide prompts the portal prints apart from the answer are left out (spec, Perkins plans 2).
+    Prompt wording the state pasted into its answer is dropped by the shared reader where it matches this block''s prompt; wording
+    of other blocks'' prompts that the state typed into this block may remain (see the curator notes).'
+- id: pa-perkins-plan-b
+  url: https://wioaplans.dol.gov/node/544156
+  format: html
+  citation: Pennsylvania PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, b. Program Administration
+    and Implementation
+  title: b. Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania State Board for Career and Technical Education, the eligible agency, with the Pennsylvania Department
+    of Education (Bureau of Career and Technical Education) administering; filed in the WIOA Combined State Plan 'Pennsylvania
+    PYs 2024-2027' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Pennsylvania PYs 2024-2027'
+  recheck: quarterly
+  stub: true
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins
+    plans 2). The shared portal reader (src/dol_portal.py OverlapPrompt) leaves a fragment of a Guide prompt in this block''s
+    text: the state retyped a prompt with different Text Box numbers, the reader''s cut removed its head and kept the tail (''3
+    for the requirements of the comprehensive local needs assessment under section 134(c) of Perkins V. See Text Box 5 ...'').
+    The block was read on 2026-12-04 through the Fetcher at the address above (200, the block''s own page); nothing refused.
+    A stub until the shared reader matches a retyped prompt, or the owner waives the rule for this block (recorded in the fix
+    report as a decision).'
+  why_relevant: 'Block II.B: the state''s CTE workforce strategy and goals, joint planning with the State Workforce Development
+    Board, State leadership funds, the career and technical programs and programs of study (SOAR articulation, program approval
+    under 22 Pa. Code Chapter 339), the local application and comprehensive local needs assessment, the definition of size, scope
+    and quality, special populations strategies, and the recruitment and preparation of CTE teachers, faculty and administrators.
+    Pennsylvania files Perkins in a WIOA combined plan (its plan page lists the Perkins partner program), one document per Plan
+    Guide block as the portal publishes them (spec, Perkins plans 1, 4).'
+- id: pa-perkins-plan-c
+  url: https://wioaplans.dol.gov/node/544441
+  format: html
+  citation: Pennsylvania PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, c. Fiscal Responsibility
+  title: c. Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania State Board for Career and Technical Education, the eligible agency, with the Pennsylvania Department
+    of Education (Bureau of Career and Technical Education) administering; filed in the WIOA Combined State Plan 'Pennsylvania
+    PYs 2024-2027' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - accountability
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Pennsylvania PYs 2024-2027'
+  recheck: quarterly
+  stub: true
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins
+    plans 2). In this block the state pasted the Guide''s accountability prompts (items such as ''(d) Accountability for Results'',
+    ''(1) Identify and include at least one (1) of the following indicators'', ''(5) Describe the procedure'', ''7. Provide a written
+    response'' and 14 lines ending ''of Perkins V)'') into its fiscal answer, and the shared portal reader (src/dol_portal.py
+    OverlapPrompt) compares a narrative only with the portal''s prompt for the block it reads, so it keeps them. The block was
+    read on 2026-12-04 through the Fetcher at the address above (200, the block''s own page); nothing refused. A stub until the
+    shared reader can match prompts across blocks, or the owner waives the rule for this block (recorded in the fix report as
+    a decision).'
+  why_relevant: 'Block II.C: how PDE approves eligible recipients and distributes Perkins V funds (secondary formula, postsecondary
+    and adult allocation, consortia, waivers, the reserve and state leadership funds), the fiscal rules for recipients, and the
+    plan''s budget statements. Pennsylvania files Perkins in a WIOA combined plan (its plan page lists the Perkins partner program),
+    one document per Plan Guide block as the portal publishes them (spec, Perkins plans 1, 4).'
+- id: pa-perkins-plan-d
+  sha256: "9000c4ab5b82c91ff7790103af3a68769d9740318e600b89b1dc9dc7a90047d0"
+  url: https://wioaplans.dol.gov/node/544726
+  format: html
+  citation: Pennsylvania PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, d. Accountability
+    for Results
+  title: d. Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania State Board for Career and Technical Education, the eligible agency, with the Pennsylvania Department
+    of Education (Bureau of Career and Technical Education) administering; filed in the WIOA Combined State Plan 'Pennsylvania
+    PYs 2024-2027' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - special-populations
+  - credentials
+  - work-based-learning
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Pennsylvania PYs 2024-2027'
+  recheck: quarterly
+  why_relevant: 'Block II.D: the program quality indicator PDE selected, the state determined levels of performance for the secondary
+    and postsecondary indicators, the public comment on them and PDE''s response, and how PDE will address disparities and gaps
+    in performance. Pennsylvania files Perkins in a WIOA combined plan (its plan page lists the Perkins partner program), one document
+    per Plan Guide block as the portal publishes them (spec, Perkins plans 1, 4).'
+  currency_note: 'Read from the DOL WIOA State Plan Portal node for the block (plan ''Pennsylvania PYs 2024-2027'', a Combined
+    Plan; section ''Perkins Career and Technical Education Program''), fetched through the Fetcher on 2026-12-04. The portal prints
+    no approval status and no later plan or modification for Pennsylvania was found from the plan page (UNVERIFIED that none exists:
+    the portal''s plan search was not used). The narrative began as the Perkins V plan PDE wrote in 2020 and carries later revisions
+    (block c prints 2023-2024 fiscal figures and block d prints stakeholder consultation dated September 25 and November 6, 2023).
+    The March 2020 plan PDF on PDE''s site is the earlier edition that this portal plan replaces, so it is left out (see left_out).
+    The federal Plan Guide prompts the portal prints apart from the answer are left out (spec, Perkins plans 2).
+    Prompt wording the state pasted into its answer is dropped by the shared reader where it matches this block''s prompt; wording
+    of other blocks'' prompts that the state typed into this block may remain (see the curator notes).'
+- id: pa-perkins-plan-portal
+  url: https://www2.ed.gov/about/offices/list/ovae/index.html
+  format: html
+  citation: Pennsylvania Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the Perkins
+    Web Portal
+  title: 'Pennsylvania Perkins V State Plan: cover page, assurances and certifications, and budget as filed in the Perkins Web
+    Portal'
+  doc_type: perkins_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education; filed with the U.S. Department of Education, Office of Career, Technical,
+    and Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan submission are filed in ED''s log-in Perkins Web Portal, which is not public (spec,
+    Perkins plans 4). The link given is the OCTAE office page that the footer of the DOL portal''s plan pages prints, not the Perkins
+    Web Portal: no page fetched in this run prints the Perkins Web Portal''s address and none was requested. PDE''s Perkins page
+    links no copy of the cover page, assurances or budget. A stub until the portal exports are obtained (#11).'
+  why_relevant: The cover page, assurances and certifications and the budget are required parts of the plan submission (federal
+    Plan Guide) that PDE does not publish.
+- id: pa-22-pa-code-ch-339
+  sha256: "021f053ac8438a1af699c691b2d772496848d708ca1782e29b39696977dd471d"
+  url: https://www.pacodeandbulletin.gov/secure/pacode/data/022/chapter339/022_0339.pdf
+  format: pdf
+  citation: 22 Pa. Code Chapter 339
+  title: Chapter 339. Vocational Education
+  doc_type: rule
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Code, Title 22 (Education regulations), as published by the Pennsylvania Code and Bulletin
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - educators
+  - career-advising
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'The Department''s CTE standards: the scope and operation of approved vocational education programs, program approval
+    and reapproval every five years, local and occupational advisory committees, admissions, program content, safety, cooperative
+    education, student organizations, guidance, teacher certification, learning environment and equipment, the subsidy for secondary
+    students, the technical institutes'' (TIs) postsecondary programs, evaluation, and noncompliance and appeal. The whole chapter
+    is CTE (spec, Corpus rules 4).'
+  currency_note: Read from the chapter PDF that the Code's Chapter 339 contents page links (24 pages), fetched through the Fetcher
+    on 2026-12-04. The contents page lists sections 339.1 to 339.62; the PDF's own contents list is the same. The PDF prints its
+    page heads and feet (serial page numbers) as extracted.
+- id: pa-22-pa-code-ch-338
+  sha256: "bc044bbe92ab049f8ca3a7804f2d85bff7ad75859c61e4744ae100b89638aff6"
+  url: https://www.pacodeandbulletin.gov/secure/pacode/data/022/chapter338/022_0338.pdf
+  format: pdf
+  citation: 22 Pa. Code Chapter 338
+  title: Chapter 338. Interim Standards for Technical College Programs
+  doc_type: rule
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Code, Title 22 (Education regulations), as published by the Pennsylvania Code and Bulletin
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - credentials
+  - credit-transfer
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: 'Standards and eligibility criteria for the technical college programs of institutions of higher education under
+    Article XIX-F of the School Code: program approval procedures, lead sponsor responsibilities, credentials and programs of study
+    in high demand occupations, transferability of credits, enrollment, tuition and fees, equipment and annual reporting.'
+  currency_note: 'Read from the chapter PDF that the Code''s Chapter 338 contents page links (8 pages), fetched through the Fetcher
+    on 2026-12-04. Included on the inclusion test''s term list (''program of study'', ''vocational''): the chapter prints programs
+    of study and vocational-technical schools, not the phrase ''career and technical education''. Whether the interim standards
+    are still in use is not stated by the Code page (UNVERIFIED).'
+- id: pa-22-pa-code-49-c
+  sha256: "be19a870fd830b3c9541336ce779d00823b639757c238dec142dcf0e844838b2"
+  url: https://www.pacodeandbulletin.gov/secure/pacode/data/022/chapter49/022_0049.pdf
+  format: pdf
+  citation: 22 Pa. Code Chapter 49, Subchapter C (§§ 49.131—49.164)
+  title: Subchapter C. Career and Technical Education Certification
+  doc_type: rule
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Code, Title 22 (Education regulations), as published by the Pennsylvania Code and Bulletin
+  tags:
+  - educators
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 'Subchapter C. CAREER AND TECHNICAL EDUCATION
+
+      CERTIFICATION'
+    section_end_before: 'Subchapter D. OUT-OF-STATE APPLICANTS
+
+      '
+  why_relevant: 'The certification of career and technical education teachers and administrators: basic requirements for baccalaureate
+    and nonbaccalaureate programs, types and levels of certificates, Career and Technical Instructional I and II, the Intern certificate,
+    the Day-to-Day Substitute permit, the Supervisor of Career and Technical Education and the Career and Technical Administrative
+    Director. The other subchapters of Chapter 49 are general teacher certification and are left out (see left_out).'
+  currency_note: 'Cut from the Chapter 49 PDF (56 pages) that the Code''s Chapter 49 contents page links, fetched through the Fetcher
+    on 2026-12-04; the subchapter''s own contents page (sections 49.131 to 49.164) lists the same sections. The PDF''s page feet
+    print ''No. 572 Jul. 22'' (the Pennsylvania Bulletin issue of the PDF''s last amendment): a later amendment would not show
+    here (UNVERIFIED).'
+- id: pa-22-pa-code-4-31
+  sha256: "867091dba425b07eed2842f1405a37cb5671d3d11b16c4bc1587c6faf8359afe"
+  url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter4/s4.31.html&d=reduce
+  format: html
+  citation: 22 Pa. Code § 4.31
+  title: Career and technical education
+  doc_type: rule
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Code, Title 22 (Education regulations), as published by the Pennsylvania Code and Bulletin
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - career-advising
+  - accountability
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The general rule for CTE in high school: courses in planned instruction format, the occupational competency assessment
+    (Pennsylvania Skills Certificate), programs as articulated series of academic and CTE courses, industry-recognized skills standards,
+    content based on occupational analysis, student records, safety education and admissions policies. One of the five sections
+    (4.31 to 4.35) that Chapter 4 groups under the heading ''Career and Technical Education''; the rest of Chapter 4 is general
+    education law (see left_out).'
+  currency_note: Read from the section page the Code's Chapter 4 contents page links, fetched through the Fetcher on 2026-12-04.
+    The page's Source note gives the amendments as printed.
+- id: pa-22-pa-code-4-32
+  sha256: "4a34fcf7c836355faeb816a1a86862e6efd9c1fc3813eef598303e8250702fdd"
+  url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter4/s4.32.html&d=reduce
+  format: html
+  citation: 22 Pa. Code § 4.32
+  title: Standards and reports
+  doc_type: rule
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Code, Title 22 (Education regulations), as published by the Pennsylvania Code and Bulletin
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  recheck: monthly
+  why_relevant: The Secretary's responsibility to promulgate standards for implementing section 4.31 and the annual report to the
+    State Board on CTE programs, including tech-prep and apprenticeship programs. One of the five sections (4.31 to 4.35) that
+    Chapter 4 groups under the heading 'Career and Technical Education'; the rest of Chapter 4 is general education law (see left_out).
+  currency_note: Read from the section page the Code's Chapter 4 contents page links, fetched through the Fetcher on 2026-12-04.
+    The page's Source note gives the amendments as printed.
+- id: pa-22-pa-code-4-33
+  sha256: "e63340f9629560475c745fb805afc695cec07c946a8e884ee0724f86feae772f"
+  url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter4/s4.33.html&d=reduce
+  format: html
+  citation: 22 Pa. Code § 4.33
+  title: Advisory committees
+  doc_type: rule
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Code, Title 22 (Education regulations), as published by the Pennsylvania Code and Bulletin
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: The local advisory committee a school district or area career and technical school (ACTS) must appoint, the ACTS
+    administrative committee and the occupational advisory committees. One of the five sections (4.31 to 4.35) that Chapter 4 groups
+    under the heading 'Career and Technical Education'; the rest of Chapter 4 is general education law (see left_out).
+  currency_note: Read from the section page the Code's Chapter 4 contents page links, fetched through the Fetcher on 2026-12-04.
+    The page's Source note gives the amendments as printed.
+- id: pa-22-pa-code-4-34
+  sha256: "84702aed7116d876bf649cd2f5e375e3ae2edb1916ac5680411dec620b614d32"
+  url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter4/s4.34.html&d=reduce
+  format: html
+  citation: 22 Pa. Code § 4.34
+  title: Programs and equipment
+  doc_type: rule
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Code, Title 22 (Education regulations), as published by the Pennsylvania Code and Bulletin
+  tags:
+  - governance
+  - program-approval
+  - career-advising
+  - level-secondary
+  recheck: monthly
+  why_relevant: Satellite CTE programs under a memorandum of understanding, CTE guidance services in each secondary school and
+    ACTS, and the test of appropriate equipment. One of the five sections (4.31 to 4.35) that Chapter 4 groups under the heading
+    'Career and Technical Education'; the rest of Chapter 4 is general education law (see left_out).
+  currency_note: Read from the section page the Code's Chapter 4 contents page links, fetched through the Fetcher on 2026-12-04.
+    The page's Source note gives the amendments as printed.
+- id: pa-22-pa-code-4-35
+  sha256: "6fc69ebd103d2e863926a6186488be88ad60b2aa6c73e5906ed8236c762bcc27"
+  url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter4/s4.35.html&d=reduce
+  format: html
+  citation: 22 Pa. Code § 4.35
+  title: ACTSs
+  doc_type: rule
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Code, Title 22 (Education regulations), as published by the Pennsylvania Code and Bulletin
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: ACTS attendance areas under the State Board of Career and Technical Education's plan, the establishment of ACTSs
+    and the articles of agreement for operating them. One of the five sections (4.31 to 4.35) that Chapter 4 groups under the heading
+    'Career and Technical Education'; the rest of Chapter 4 is general education law (see left_out).
+  currency_note: Read from the section page the Code's Chapter 4 contents page links, fetched through the Fetcher on 2026-12-04.
+    The page's Source note gives the amendments as printed.
+- id: pa-accreditation-guidelines
+  sha256: "a42826f9da5bd828b3cec2a53ef1e7acb50030b29ae3793c489638ae945b3819"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/career-and-technical-education/accreditation/accreditation%20guidelines.docx
+  format: docx
+  citation: Accreditation Guidelines for Pennsylvania Public Postsecondary Career and Technical Education
+  title: Accreditation Guidelines for Pennsylvania Public Postsecondary Career and Technical Education
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania State Board for Career and Technical Education; published by the Pennsylvania Department of Education,
+    Bureau of Career and Technical Education
+  tags:
+  - governance
+  - program-approval
+  - accountability
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  why_relevant: 'The State Board''s accreditation system for public postsecondary career and technical education institutions and
+    programs, which the State Board runs as a state agency recognised by the U.S. Department of Education: the objective, roles,
+    application, self-study, site evaluation, approval and appeal, complaint procedure, annual operational report, adding programs
+    and re-accreditation.'
+  currency_note: Read from the Word file that PDE's Accreditation System page links as 'Accreditation Guidelines for Pennsylvania
+    Public Postsecondary Career and Technical Education (Word)', fetched through the Fetcher on 2026-12-04. The page says new accreditation
+    applications would not be accepted until 2024 and lists the accredited institutions (held on the watched page, see left_out).
+    The file's appendices (application form, interview forms, annual report form) are part of the guidelines and are mirrored with
+    them.
+- id: pa-oca-policy-manual
+  sha256: "585c77d55628dff950c60a89fc498aa31e8cf2416e4f391a5fb7201a2e843df5"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/career-and-technical-education/cte-teacher-certification/occupational%20competency%20assessment%20policy%20manual.pdf
+  format: pdf
+  citation: Occupational Competency Assessment Policy Manual (August 2025)
+  title: Occupational Competency Assessment Policy Manual
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - educators
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The practices and procedures that ensure continuity among the institutions authorized to assess the occupational
+    competency of prospective career and technical education teachers: the certification requirements it restates (Intern, Instructional
+    I and II, letters of equivalency), the methods of assessment (work experience, NOCTI, credential review, committee evaluation),
+    and the duties of the state coordinator and of each institutional test center coordinator.'
+  currency_note: Read from the PDF that PDE's CTE Teacher Certification page links as 'Occupational Competency Assessment Policy
+    Manual (PDF)' (34 pages, dated August 2025), fetched through the Fetcher on 2026-12-04.
+- id: pa-perkins-local-application-guidelines
+  sha256: "c888da5889265e2bac4fe4a1a55f6fdcf41d488ed4f0d692f93646b9fc6c669b"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/career-and-technical-education/grants/perkins/perkins%20v%20local%20application%20funding.pdf
+  format: pdf
+  citation: Perkins Local Application Funding Guidelines, Title I, Strengthening Career and Technical Education for the 21st Century
+    Act of 2018 (effective July 1, 2026 – June 30, 2027)
+  title: Perkins Local Application Funding Guidelines
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - funding
+  - accountability
+  - governance
+  - program-approval
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'The conditions of a Perkins V local grant in Pennsylvania: definitions, requirements for uses of funds, distribution
+    of funds to secondary, area CTE center and postsecondary and adult programs, accreditation required for postsecondary allocations,
+    consortia, local negotiation of performance indicators, compliance monitoring and sanctions, the comprehensive local needs
+    assessment, the section 134 local application and its appeal procedures, and the general administrative provisions for grant
+    agreements, expenditures, equipment and audits.'
+  currency_note: Read from the PDF that PDE's Perkins page links as 'Perkins V Local Application Funding Guidelines (PDF)' (84
+    pages), fetched through the Fetcher on 2026-12-04; the cover prints 'Effective July 1, 2026 – June 30, 2027'. The table of
+    contents in the PDF prints 'Error! Bookmark not defined.' for three entries, as extracted.
+- id: pa-competitive-equipment-grants
+  sha256: "093497f2e0a0ba50c129b718ce4ac82f2a165a32802b8ec10669976c58f15b46"
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/career-and-technical-education/grants/competitive%20equipment%20grant%20guidelines.pdf
+  format: pdf
+  citation: 'Career and Technical Education Competitive Equipment Grants (122): 2025-2026 (February 2026)'
+  title: 'Competitive Equipment Grants (122): 2025-2026'
+  identity_text: Competitive Equipment Grants (122)
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The state''s competitive equipment grant for school districts with eight or more PDE-approved CTE programs and
+    for career and technical centers: eligibility, eligible and ineligible expenditures, the matching requirement, the scoring
+    rubric, the risk assessment and the budget provisions.'
+  currency_note: Read from the PDF that PDE's CTE Grants page links as 'Competitive Equipment Grant Guidelines (122) (PDF)' (15
+    pages, dated February 2026, for 2025-2026), fetched through the Fetcher on 2026-12-04. The page lists the 2025-2026 awardees;
+    no 2026-2027 competitive guideline was found.
+- id: pa-supplemental-equipment-grants
+  sha256: "55770a457b4b279607bfe535ef1494118cb15ed00a5b7d5904449b5dd3b0ab50"
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/grants/supplemental-equipment-grant-guidelines
+  format: html
+  citation: 'Pennsylvania Department of Education, Bureau of Career and Technical Education, Supplemental Equipment Grants (Non-Matching)
+    (757): 2026-2027'
+  title: 'Supplemental Equipment Grants (Non-Matching) (757): 2026-2027'
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The formula-based, non-matching state grant for instructional equipment and hand tool sets in PDE-approved CTE
+    programs: purpose, scope (about $20,000,000), objectives, application contents, eligible entities, classification of expenditures,
+    record keeping and equipment inventory and disposition.'
+  currency_note: Read from the page that PDE's CTE Grants page links, fetched through the Fetcher on 2026-12-04; the page prints
+    no date other than the school year in its title.
+- id: pa-industry-credential-request-process
+  sha256: "516d798734f319837473e6c4f6223841a5dcb470874182f99a74f93d20a8d717"
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/industry-recognized-credentials-for-career-and-technical-education-programs/process-for-requesting-new-industry-credentials
+  format: html
+  citation: Pennsylvania Department of Education, Bureau of Career and Technical Education, Process for Requesting New Industry
+    Credentials
+  title: Process for Requesting New Industry Credentials
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'How a school asks PDE to recognise a new industry credential for an approved CTE program: the application by November
+    30, the review by the director, program specialist and industry credential coordinator, its addition to the CATS system and
+    the PIMS manual, and the occupational advisory committee minutes the application must carry.'
+  currency_note: Read from the page that PDE's Industry-Recognized Credentials page links, fetched through the Fetcher on 2026-12-04.
+- id: pa-public-school-code-art-18
+  url: https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.
+  format: html
+  citation: Article XVIII of the Public School Code of 1949 (24 P. S. §§ 18-1801—18-1855)
+  title: Public School Code of 1949, Article XVIII (24 P. S. §§ 18-1801—18-1855), the article 22 Pa. Code section 339.56 cites
+    for technical institutes (heading not read at the official site)
+  doc_type: statute
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania General Assembly; published at palegis.us (Legislative Reference Bureau)
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  stub: true
+  stub_reason: The Public School Code's page on the General Assembly's site (the link is the address PDE's 'Policy, Acts, and
+    Laws' page prints, copied as printed, with its trailing full stop) was not read. The one request this run made to that host
+    (its home page, which the Commonwealth's pages link as 'Legislation') was denied by the session's permission layer before it
+    left the machine, and it was not retried or approached another way. The article is cited by 22 Pa. Code section 339.56(a) ('Article
+    XVIII of the School Code (24 P. S. §§ 18-1801—18-1855) authorizes school boards to establish and operate TIs') and by the Authority
+    note to Chapter 339. A stub until the owner allows the host and the statute's text and the article's own heading are read there.
+  why_relevant: 'The statute under which Chapter 339''s vocational education standards are issued: area vocational-technical schools,
+    technical institutes and the state subsidy.'
+- id: pa-career-objective-form
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/career-and-technical-education/program-approval/career%20objective%20form-fillable.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Bureau of Career and Technical Education, Career Objective Form
+  title: Career Objective Form
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template, which this corpus keeps as a stub (spec, Out: kept as stubs). The link is the address
+    the page that lists it prints (resolved against that page''s host); the file was not fetched.'
+  why_relevant: A fillable form linked from PDE's Program Approval page.
+- id: pa-establish-renew-cip-form
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/career-and-technical-education/administrative-resources/establish%20and%20renewal%20of%20classification%20of%20program%20code.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Bureau of Career and Technical Education, Establish or Renew a CIP Form
+  title: Establish or Renew a CIP Form
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template, which this corpus keeps as a stub (spec, Out: kept as stubs). The link is the address
+    the page that lists it prints (resolved against that page''s host); the file was not fetched.'
+  why_relevant: The form a school uses to establish or renew a Classification of Instructional Program code for a CTE program,
+    linked from PDE's Administrative Resources page.
+- id: pa-application-industry-credentials
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/career-and-technical-education/teacher-resources/industry-recognized/application%20for%20industry%20credentials.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Bureau of Career and Technical Education, Application for Industry Credentials
+  title: Application for Industry Credentials
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'A form or blank template, which this corpus keeps as a stub (spec, Out: kept as stubs). The link is the address
+    the page that lists it prints (resolved against that page''s host); the file was not fetched.'
+  why_relevant: The application a school submits under the Process for Requesting New Industry Credentials, linked from PDE's Industry-Recognized
+    Credentials page.
+- id: pa-perkins-statewide-articulation-agreement
+  url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/career-and-technical-education/programs-of-study/perkins%20statewide%20articulation%20agreement.pdf
+  format: pdf
+  citation: Pennsylvania Department of Education, Perkins Statewide Articulation Agreement
+  title: Perkins Statewide Articulation Agreement
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - credit-transfer
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'An agreement between secondary and postsecondary institutions, which this corpus keeps as a stub (spec, Out: kept
+    as stubs). The link is the address that PDE''s SOAR page prints (resolved against that page''s host); the file was not fetched.'
+  why_relevant: The statewide agreement under which secondary CTE programs of study (SOAR) articulate to postsecondary credit.
+- id: watch-pa-wioa-plan
+  url: https://wioaplans.dol.gov/node/452096
+  format: html
+  citation: DOL WIOA State Plan Portal, Pennsylvania PYs 2024-2027 (Combined Plan)
+  title: Pennsylvania PYs 2024-2027
+  doc_type: perkins_plan
+  jurisdiction: pennsylvania
+  issuing_body: U.S. Department of Labor; filed by the Commonwealth of Pennsylvania
+  tags:
+  - combined-plan
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The plan page of record: its contents list the Perkins block nodes, and a new plan year, a modification or a changed
+    Perkins section shows up here first.'
+- id: watch-pa-pde-cte
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education
+  format: html
+  citation: PDE, Career and Technical Education page
+  title: Career and Technical Education
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'PDE''s CTE home page: toolkits, resources and the eleven sub-pages (accreditation, assessments, CIP codes, grants,
+    industry-recognized credentials, ILC, nurse aide training, Perkins, program approval, programs of study, school staff resources),
+    every one reconciled in the seeded entries or in left_out.'
+- id: watch-pa-pde-perkins
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/perkins
+  format: html
+  citation: PDE, Perkins page
+  title: Perkins
+  doc_type: perkins_plan
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - governance
+  - funding
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'Lists the 4-Year State Plan PDF, the plan modification notice, the Perkins V supporting documents, the Perkins
+    V local application funding guidelines and the annual allocations: a new plan, guideline or allocation shows up here first.'
+- id: watch-pa-pde-program-approval
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/program-approval
+  format: html
+  citation: PDE, Program Approval page
+  title: Program Approval
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - program-approval
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'Lists the secondary program approval guidance, forms and the approved program search: a new or retired approval
+    procedure shows up here first.'
+- id: watch-pa-pde-accreditation
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/accreditation-system-for-public-postsecondary-vocational-education
+  format: html
+  citation: PDE, Accreditation System for Public Postsecondary Career and Technical Education page
+  title: Accreditation System for Public Postsecondary Career and Technical Education
+  doc_type: policy
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - program-approval
+  recheck: quarterly
+  watch_only: true
+  why_relevant: Links the Accreditation Guidelines and lists the accredited, current and resigned institutions with their dates.
+- id: watch-pa-pde-grants
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/grants
+  format: html
+  citation: PDE, Career and Technical Education Grants page
+  title: Grants
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - funding
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'Lists the competitive and supplemental equipment grant guidelines and the Perkins local application funding guidelines,
+    with the awardees: a new year''s guideline shows up here first.'
+- id: watch-pa-pde-assessments
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/assessment-information
+  format: html
+  citation: PDE, Assessments page
+  title: Assessments
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - accountability
+  recheck: quarterly
+  watch_only: true
+  why_relevant: States the requirement of student occupational competency testing, the customized NOCTI test usage policy and the
+    cut scores, and links the guide and the annual testing data.
+- id: watch-pa-pde-cte-teacher-certification
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/cte-teacher-certification
+  format: html
+  citation: PDE, CTE Teacher Certification page
+  title: CTE Teacher Certification
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - educators
+  recheck: quarterly
+  watch_only: true
+  why_relevant: Links Chapter 49, the Career and Technical Certification page and the Occupational Competency Assessment Policy
+    Manual.
+- id: watch-pa-pde-industry-credentials
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/industry-recognized-credentials-for-career-and-technical-education-programs
+  format: html
+  citation: PDE, Industry-Recognized Credentials page
+  title: Industry-Recognized Credentials
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - credentials
+  recheck: quarterly
+  watch_only: true
+  why_relevant: Describes the industry-recognized credentials resource guide, links the request process and application, and points
+    to the credential list in the PIMS manual.
+- id: watch-pa-pde-soar
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/programs-of-study-soar
+  format: html
+  citation: PDE, SOAR (Students Occupationally and Academically Ready) page
+  title: SOAR (Students Occupationally and Academically Ready)
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - programs-of-study
+  - credit-transfer
+  recheck: quarterly
+  watch_only: true
+  why_relevant: Describes the statewide secondary-to-postsecondary articulation of CTE programs of study and links the framework,
+    the agreement and student documentation.
+- id: watch-pa-pde-school-staff-resources
+  url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/school-staff-resources
+  format: html
+  citation: PDE, School Staff Resources page
+  title: School Staff Resources
+  doc_type: procedure
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education, Bureau of Career and Technical Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The index of the administrative, teacher and school counselor resource pages.
+- id: watch-pa-pde-policies-acts-laws
+  url: https://www.pa.gov/agencies/education/resources/policies-acts-and-laws
+  format: html
+  citation: PDE, Policy, Acts, and Laws page
+  title: Policy, Acts, and Laws
+  doc_type: statute
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'PDE''s index of the Education regulations (Title 22), the Public School Code and the Chapter 339 link: a new CTE
+    law or regulation link shows up here first.'
+- id: watch-pa-code-title-22
+  url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/022toc.html&d=reduce
+  format: html
+  citation: Pennsylvania Code, Title 22 (Education) contents
+  title: Title 22 contents
+  doc_type: rule
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Code, Title 22 (Education regulations), as published by the Pennsylvania Code and Bulletin
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The rule index: a new or repealed chapter of Title 22 shows up here first.'
+- id: watch-pa-code-ch-4
+  url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter4/chap4toc.html&d=reduce
+  format: html
+  citation: Pennsylvania Code, 22 Pa. Code Chapter 4 contents
+  title: Chapter 4. Academic Standards and Assessment (contents)
+  doc_type: rule
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Code, Title 22 (Education regulations), as published by the Pennsylvania Code and Bulletin
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The section list of Chapter 4, which holds the Career and Technical Education sections 4.31 to 4.35.
+- id: watch-pa-code-ch-49
+  url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter49/chap49toc.html&d=reduce
+  format: html
+  citation: Pennsylvania Code, 22 Pa. Code Chapter 49 contents
+  title: Chapter 49. Certification of Professional Personnel (contents)
+  doc_type: rule
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Code, Title 22 (Education regulations), as published by the Pennsylvania Code and Bulletin
+  tags:
+  - educators
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The subchapter list of Chapter 49, which holds Subchapter C, Career and Technical Education Certification.
+- id: watch-pa-code-ch-339
+  url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter339/chap339toc.html&d=reduce
+  format: html
+  citation: Pennsylvania Code, 22 Pa. Code Chapter 339 contents
+  title: Chapter 339. Vocational Education (contents)
+  doc_type: rule
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Code, Title 22 (Education regulations), as published by the Pennsylvania Code and Bulletin
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The section list of Chapter 339: a new section or a section that stops being reserved shows up here first.'
+- id: watch-pa-code-ch-338
+  url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter338/chap338toc.html&d=reduce
+  format: html
+  citation: Pennsylvania Code, 22 Pa. Code Chapter 338 contents
+  title: Chapter 338. Interim Standards for Technical College Programs (contents)
+  doc_type: rule
+  jurisdiction: pennsylvania
+  issuing_body: Pennsylvania Code, Title 22 (Education regulations), as published by the Pennsylvania Code and Bulletin
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The section list of Chapter 338.
+left_out:
+- text: 'PDE pages seeded in the first pass as procedures and now left out because the pages name no instrument that makes them
+    binding (playbook #23 item 6; the same test that left out the Guide to Student Occupational Competency Testing as assistance):
+    ''New Program Approvals'' (https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/program-approval/new-program-approvals;
+    the page calls itself a guide highlighting aspects of 22 Pa. Code Chapters 4 and 339 that is not an exhaustive list), ''Frequently
+    Asked Questions: Resource for Schools Requesting Approval for a CTE Program'' (.../program-approval/frequently-asked-questions;
+    the Department''s own explanation of the application the rule requires) and ''Instructions for Career and Technical Education
+    Information System (CATS) Adult Affidavit Program Registration'' (.../program-approval/instructions-for-adult-affidavit-program-registration;
+    screen-by-screen instructions for a data system, with 2006-2007 examples, citing no rule or policy). The binding text is held
+    in 22 Pa. Code Chapter 339 and sections 4.31 to 4.35. They were fetched 2026-12-04 and read; they stay on the watched Program
+    Approval page. The owner may add them.'
+- text: 'March 2020 Perkins V plan PDF (https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/career-and-technical-education/perkins/pennsylvania%20perkins%20v%204%20-year%20plan.pdf,
+    the ''Perkins V: 4-Year State Plan (PDF)'' that PDE''s Perkins page links; 116 pages, title page ''Pennsylvania 4-Year State
+    Plan March 2020'', fetched 2026-12-04). It is the earlier edition of the plan that the DOL portal''s Perkins blocks now carry
+    in revised form (the portal blocks print 2023-2024 figures and 2023 consultation dates that the PDF does not: the PDF prints
+    ''The 2017-18 fiscal effort per student was $974.27'' where block c prints ''The 2023-2024 fiscal effort per student was $974.27'').
+    A combined plan''s source of record is the portal (spec, Perkins plans 4) and the earlier edition is replaced, not held as
+    a second document (spec, Perkins plans 3). The PDF holds what the portal blocks do not: Appendices A to E (A, B, C and D hold
+    the secondary and postsecondary local application templates and the comprehensive local needs assessment the blocks cite
+    as ''See Appendix B/C/D''; E the written stakeholder comments and PDE''s responses). Whether to hold the PDF as a perkins_plan
+    document for its appendices is the owner''s decision.'
+- text: 'Other nodes of the combined plan ''Pennsylvania PYs 2024-2027'' on the DOL portal: the ''Other Appendices'' node (https://wioaplans.dol.gov/node/473476,
+    fetched 2026-12-04) prints a submitter-letter image and the Reentry Employment Opportunities coordination answer, nothing for
+    Perkins; every other node of the plan (WIOA Title I and the other partner programs, Wagner-Peyser, Title II adult education,
+    vocational rehabilitation, TANF, SNAP E&T, JVSG, SCSEP, CSBG) is outside this corpus (domain.yml out_of_scope: WIOA Title I,
+    Title II adult education) or is not CTE.'
+- text: 'PDE Perkins page (https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/perkins),
+    row by row: ''Perkins V: 4-Year State Plan (PDF)'' (see the March 2020 plan item above); ''Perkins V 4-Year State Plan modification''
+    (a notice on the page that three state determined levels of performance were modified after public comment, which cites pages
+    50, 60 and 61 of the draft plan; not a document); ''Perkins V Local Application Funding Guidelines (PDF)'' (seeded as pa-perkins-local-application-guidelines);
+    ''Guidance on Perkins 380/381 Project Revisions'', ''Perkins Quick Check List'' and ''Perkins IV Performance Indicators - Student
+    Population Definitions'' (listed under ''Perkins V 2019-2025 Supporting Documents''; grant-administration guidance and a superseded
+    Perkins IV definitions list, not fetched in this run; the owner may add them); ''Improving Performance of Perkins III Core
+    Indicators (PDF)'' (a Perkins III document, superseded by Perkins V, not fetched); ''Programs of Study'' (see the SOAR item
+    below); the 2026-2027 Secondary and Postsecondary and Adult allocation tables (tentative annual dollar amounts by fiscal agent,
+    an outcome of the formula and not an instrument; they stay on the watched page); the Nontraditional Programs text and its table
+    ''CIP Codes Aligned with Nontraditional Occupations'' (a list of CIP codes by gender on the page, with no instrument cited
+    that makes it binding; it stays on the watched page); the Stem Equity Initiative and National Alliance for Partnerships in
+    Equity links (outside organizations).'
+- text: 'PDE Program Approval page (.../career-and-technical-education/program-approval), row by row: ''Instructions for Adult
+    Affidavit Program Registration'', ''New Program Approvals'' and ''Frequently Asked Questions'' (left out, see the item above); ''Career Objective
+    Form'' (stub); ''Career and Technical Education Secondary POS Pathways'' (a list of the CIP codes by cluster ''eligible for
+    pathway delivery approval''; the page cites no instrument that makes the list binding, so it is not a designation list in this
+    corpus''s sense; the owner may add it); ''Sample Scope and Sequence'' (an illustrative table of course names and hours that
+    sending schools may adapt; it cites Chapter 339''s hourly requirement and sets none of its own); ''Approved Secondary Program
+    and Industry Credential Search'' (a log-in-free search application at catsv2.pa.gov, a database and not a document; not fetched);
+    ''Approved Program Technical Evaluation (APTE) Checklist (Word)'' (the page says it was retired for 2026-27 and is left up
+    until January 2027, so it is not in force, and it is a checklist); ''My PDE Applications'' (a log-in application) and the Resource
+    Center at Penn State Greater Allegheny (an outside organization).'
+- text: 'PDE Accreditation page: the table of ''Career and Technical Centers Accredited by the Pennsylvania State Board for Vocational
+    Education'' (eight current and five resigned institutions, with initial accreditation, expiry and resignation dates) is a roster
+    that the State Board maintains on the watched page; it is not a separate instrument. The institutions'' own web sites are outside
+    this corpus.'
+- text: 'PDE CIP Codes page (.../cip-codes): the page prints the contact numbers of three universities and a search form that returned
+    ''No results found'' in the fetched bytes (the list loads by script), so no CIP list could be read there; it is watched only
+    through the CTE home page. The CIP code PDFs and ''Establish or Renew a CIP Form'' are linked from other pages (the form is
+    a stub). The CIP codes themselves are federal (NCES) and are out.'
+- text: 'PDE Industry-Recognized Credentials page: the credential resource guide the page describes is not linked as a file; the
+    page points to ''PIMS Manual - Appendix Q'' in the Pennsylvania Information Management System manuals (a data-reporting manual;
+    the page behind that link was not fetched, so whether Appendix Q is a binding designation list is UNVERIFIED and the owner
+    may add it). The webinar link (YouTube) is not an official document. ''Process for Requesting New Industry Credentials'' is
+    seeded; ''Application for Industry Credentials'' is a stub.'
+- text: 'PDE Grants page (.../grants): ''Competitive Equipment Grant Guidelines (122)'', ''Supplemental Equipment Grant Guidelines''
+    and ''Perkins V Local Application Funding Guidelines'' are seeded; the 2025-2026 Competitive Equipment Grant awardees table
+    is a list of awards (an outcome, not an instrument); the MyPDESuite, eGrants and SAS PD Center links are log-in applications.'
+- text: 'PDE Assessments page (.../assessment-information): states that student occupational competency testing is required for
+    all concentrations in approved programs, with the customized NOCTI test usage policy and PA cut scores as text on the page
+    (the page is watched; the requirement is held in 22 Pa. Code 4.31(a) and the rule PDFs). Not seeded: ''A Guide to Student Occupational
+    Competency Testing in Pennsylvania'' (the page says it was developed to help schools meet the requirement, so it is assistance
+    and not an instrument; not fetched), the Pennsylvania Skills Certificate brochure, and the 2025 statewide, LEA and CIP occupational
+    testing data (.xlsx; data, and this corpus has no .xlsx reader).'
+- text: 'PDE CTE Teacher Certification page: Chapter 49 (Subchapter C seeded) and the Occupational Competency Assessment Policy
+    Manual (seeded) are the instruments; ''Career and Technical Certification'' (a PDE certification page under Educators, not
+    fetched), ''Act 48 Continuing Professional Education'' (general teacher continuing education), the three Professional Personnel
+    Development Centers (university pages), the NOCTI Skilled Worker Test (an outside organization) and the CIP Codes link are
+    not seeded. The other subchapters of 22 Pa. Code Chapter 49 (A General Provisions, B Certification of Graduates from Commonwealth
+    Institutions, D Out-of-State Applicants, E Commissions and Certificates for Intermediate Units, F Letters of Equivalency for
+    Pay Purposes) are general teacher certification, not CTE.'
+- text: 'PDE School Staff Resources and its pages (administrative, teacher and school counselor resources, fetched 2026-12-04):
+    Standards-Based CTE Curriculum Model, Strategies for Serving Special Populations Students in CTE, Leadership Connections: Effective
+    Relationships (a 2012 consultant guidebook), Creating Aligned Calendars, the Pennsylvania Career and Technical Centers Reports
+    2024 and 2025, Homeschooling and CTE FAQs, the state program of study task lists and career-and-industry web site list, the
+    advisory committee guidelines (establishing and operating occupational and local advisory committees, effective practices,
+    LAC and OAC comparison), Promoting a safe CTE school, the agricultural and business education resource files, and the K-12
+    Guidance Plan content summary: technical assistance and examples that describe how to meet Chapter 339 and Chapter 4, not instruments
+    that bind schools (22 Pa. Code 339.13, 339.14 and 4.33 are the binding text for the advisory committees); not fetched except
+    as pages. The links to outside organizations (ASCA, O*Net, PA CareerZone, NOCTI, NIMS, SkillsUSA, PA TSA, universities) are
+    not official state sources.'
+- text: 'PDE SOAR page and Programs of Study framework (.../programs-of-study-soar and its ''Programs of Study Framework'' page):
+    the CIP-code table of programs of study that qualify for statewide articulation and the SOAR flyers, presentation and student
+    documentation form describe the articulation program; the Perkins Statewide Articulation Agreement is a stub (an agreement).
+    The page cites no instrument that makes the framework table binding, so it is watched only. POSAC 2010-2024 ''reported'' is
+    a report.'
+- text: 'PDE Modernized Career Clusters Framework page (.../modernized-career-clusters-framework): describes a framework of 14
+    clusters and 72 sub-clusters and links each cluster to careertech.org (Advance CTE, a third-party host), so the framework text
+    is not on an official state host and the page cites no instrument that adopts it.'
+- text: 'PDE Nurse Aide Training Program page and Integrated Learning Conference page: the nurse aide page concerns PDE approval
+    of nurse aide training programs for completion before enrolment on the PA Nurse Aide Registry (inquiries go to the Department
+    of Health; the page links the Nurse Aide Resident Abuse Prevention Training Act 14), health-care training that the page does
+    not present as career and technical education under Perkins V section 3(5); the approved-programs list is an Excel file. The
+    ILC page announces that the annual conference is on hiatus and links a feedback form; it is not an instrument.'
+- text: 'PDE ''Policy, Acts, and Laws'' page: it links the Education regulations (Title 22, held), the Public School Code (stub),
+    the Chapter 339 contents (held), the Regulatory Agenda (Executive Order 1996-1 requires agencies to compile regulations under
+    development; general), Commingling of Functions (a PDF policy on administrative proceedings; general), National Standards for
+    Business Education cross-referenced with the academic standards (a crosswalk, not binding), Private Licensed Schools (Act 174
+    of 1986 and the State Board of Licensed Schools'' regulations for private career and trade schools: private licensed schools
+    are not Perkins CTE and the page was read, not the Act), Basic Education Circulars (PDE guidance on implementing law; the page
+    was not searched for CTE circulars: the owner may name any), Child Labor Law and Background Checks (general school law).'
+- text: 'Title 22 of the Pennsylvania Code, row by row (the contents page, fetched 2026-12-04, lists 101 chapters). Held: Chapter
+    339 Vocational Education (whole), Chapter 338 Interim Standards for Technical College Programs (whole), Chapter 49 Certification
+    of Professional Personnel (Subchapter C only), Chapter 4 Academic Standards and Assessment (sections 4.31 to 4.35 only). Chapter
+    4''s other sections are general education law (domain.yml: general K-12 provisions are in only as CTE-specific slices): of
+    them 4.3 (definitions: Area career and technical school, Career and technical education, Cooperative career and technical education
+    and others), 4.23 (High school education, which lists ''Career and technical education under §§ 4.3 and 4.31-4.35'') and 4.12
+    and 4.24 (academic standards and graduation requirements, which refer to section 4.31) mention CTE in passing; none was cut,
+    and the owner may ask for section slices. Every other chapter, none of whose titles uses a CTE term (the rows, number and title
+    as the contents page prints them, ''[Reserved]'' rows included): 1 Preliminary Provisions; 2 School District Organization;
+    3 [Reserved]; 5 [Reserved]; 6 [Reserved]; 7 [Reserved]; 8 Criminal History Background Checks; 9 Instructional Media Services;
+    10 Safe Schools; 11 Student Attendance; 12 Students and Student Services; 13 [Reserved]; 14 Special Education Services and
+    Programs; 15 Protected Handicapped Students; 16 Special Education for Gifted Students; 17 Intermediate Units; 18 Financial
+    Recovery; 19 Educator Effectiveness Rating Tool; 21 School Buildings; 23 Pupil Transportation; 31 General Provisions; 32 Equal
+    Education Opportunity; 33 College and University Security; 34 Branch Campuses for State-Supported Institutions; 35 Community
+    Colleges; 36 Foreign Corporation Standards; 37 [Reserved]; 39 [Reserved]; 40 Institutional Approval; 41 [Reserved]; 42 Program
+    Approval; 43 [Reserved]; 44 Program Standards and Eligibility Criteria for the Higher Education Equal Opportunity Act; 45 [Reserved];
+    46 [Reserved]; 47 [Reserved]; 48 [Reserved]; 50 [Reserved]; 51 General Provisions; 52 Accrediting Organizations—Statement of
+    Policy; 53 Nursery Schools and Kindergartens; 55 Elementary Schools (Grades 1 to 8); 57 Secondary Schools (Grades 9 to 12);
+    59 Special Education Schools; 61 Tutoring Centers; 63 Educational Testing and Remedial Centers; 71 [Reserved]; 73 General Provisions;
+    81 [Reserved]; 91 [Reserved]; 101 Private Driver Training Schools; 112 Auxiliary Services for Nonpublic School Students; 114
+    Textbooks for Nonpublic School Students; 115 Instructional Materials for Nonpublic School Students; 121 Student Financial Aid;
+    131 General Provisions; State Aid; 133 Certification of Library Personnel; 135 Library Traineeships; 137 Use of the State Library;
+    141 Plans for the Use of State Aid; 142 Grants for Public Library Facilities; 143 State Document Depositories; 153 [Reserved];
+    155 Personnel; 161 Use and Availability of Handbook and Memorandums; 171 Standards for Approved Private Schools; 181 Mentally
+    Retarded Exceptional Children; 201 Applicability of General Rules; 211 Preliminary Provisions; 213 Contributions and Benefits;
+    215 General Administration; 231 [Reserved]; 233 Bylaws—Statement of Policy; 235 Code of Professional Practice and Conduct for
+    Educators; 237 Definitions of Statutory Terms; 238 Pennsylvania Model Code of Ethics for Educators— Statement of Policy; 251
+    Rules and Procedures; 329 Computation of Subsidy; 335 Community College Courses; 341 [Reserved]; 342 [Reserved]; 349 School
+    Building Standards; 351 Teacher Tenure Hearings; 354 Preparation of Professional Educators; 361 [Reserved]; 401 Fees; 403 Compliance
+    With the No Child Left Behind Act of 2001; 405 PA Pre-K Counts; 505 Student Personnel; 507 Finance and Administration; 601
+    Administration of Program; 701 Nurse Aide Training Program Applicant Criminal History Record Information; 711 Charter School
+    and Cyber Charter School Services and Programs for Children with Disabilities; 721 Interstate Compact on Educational Opportunity
+    for Military Children; 731 Early Warning System—Statement of Policy; 741 [Reserved]; 741a State Authorization Reciprocity.'
+- text: 'Of those Title 22 chapters, looked at because their titles suggested a link: Chapter 335 Community College Courses (general
+    credit and noncredit community college course rules; adult and community education, not CTE by its terms), Chapter 329 Computation
+    of Subsidy (general school subsidy; Chapter 339 holds the CTE subsidy), Chapter 601 Administration of Program (its two sections
+    are about tuition accounts, refunds and settlement: student aid, corpus 5), Chapter 701 Nurse Aide Training Program Applicant
+    Criminal History Record Information (see the nurse aide item), Chapters 40 and 42 Institutional Approval and Program Approval
+    (by their titles, the approval of colleges and their academic programs: corpus 3; their contents pages were not read). Only
+    the contents pages of Chapters 335, 329 and 601 were read.'
+- text: 'Executive orders in force on CTE: none found. PDE''s CTE pages and the Perkins plan blocks cite none. No address for the
+    Governor''s executive order index is printed in a way this run followed (the Commonwealth''s pages print the relative link
+    ''/governor'' only), and no search of it was made, so an order on CTE or workforce education could exist and is UNVERIFIED
+    either way. The owner may name one.'
+- text: 'State and system board policy: the State Board for Career and Technical Education''s Accreditation Guidelines are the
+    one policy found and are seeded. No State Board of Education or State Board for Career and Technical Education page or resolution
+    on CTE was reached: the plan text links the State Board of Education''s ''Career Education and Work Standards (Appendix E-1)''
+    PDF (a general academic standard under Chapter 4, not CTE-specific, left out as general education law), and no State Board
+    site address was followed beyond it. The owner may name any further State Board CTE policy.'
+- text: 'Statutes: the Public School Code Article XVIII is a stub. Other statutes the fetched rules cite and that were not read:
+    Article XIX-F (24 P. S. §§ 19-1901-F to 19-1907-F, which Chapter 338 defines as ''the Program provisions''), sections 2603-B
+    and 2604-B of the School Code (24 P.S. §§ 26-2603-B and 26-2604-B, cited in the Authority notes of 22 Pa. Code 4.31 to 4.34),
+    and the act of May 29, 1931 (P. L. 210, No. 126) cited by Chapter 339. No address for any statute was printed except the Public
+    School Code''s, so none is stubbed here; the owner supplies the address of the Public School Code''s text and says which of
+    these to add.'
+- text: 'Pages of the Pennsylvania Code and Bulletin site that are not instruments: its home, search, Bulletin, FAQ, disclaimer
+    and style-manual links. The site''s section pages print ''No part of the information on this site may be reproduced for profit
+    or sold for profit'' and that the HTML version ''may differ slightly from the official printed version'': the corpus is a non-profit,
+    CC0 reference copy and the chapter PDFs are the Code''s own, so the notice is recorded here for the owner and is not a refusal
+    to automated clients.'
+- text: 'PDE CTE home page rows not covered above (fetched 2026-12-04): ''Independent Study Program Toolkit (PDF)'', ''International
+    Baccalaureate (IB) Program Toolkit (PDF)'' and ''Work-Based Learning Toolkit (PDF)'' (toolkits: PDE guidance on programs a
+    school may offer; not fetched; the Independent Study and IB toolkits are not about CTE by their titles, and the Work-Based
+    Learning toolkit is guidance that the owner may add); ''Student Organizations'' (the page lists the eight career and technical
+    student organizations and their 2027 state conference dates with links to the organizations'' own sites: events, not an instrument;
+    22 Pa. Code 339.30 is the binding text); ''PAsmart'' (a Department grants initiative page read on 2026-12-04: it describes
+    PAsmart Career and Technical Education Innovation and Planning grants and links a request for application (PDF) and recipients
+    lists for time-limited competitions; the request for application was not fetched, and the owner may add it); ''Career Ready
+    PA'' (a PDE initiative page, not fetched); ''Career One Stop'' and the Map of CTCs in PA (an outside site and a Google map).'

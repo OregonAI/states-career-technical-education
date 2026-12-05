@@ -1,0 +1,463 @@
+# Rhode Island seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04, or (for
+# the stubs) printed in such bytes; no drift run was made.
+# Rhode Island files Perkins in the WIOA combined plan 'Rhode Island PYs 2024-2027', so its plan is the four Perkins blocks (II.A to II.D)
+# on the DOL WIOA State Plan Portal, one document per block (nodes printed on the plan page, node 452106). RIDE is the eligible agency.
+# The General Laws are the Legislature's pages (webserver.rilegislature.gov). The address was reached from the statute link the plan
+# prints (webserver.rilin.state.ri.us, which redirects there); the Title index page, each chapter's INDEX.htm and each section page were
+# then requested from addresses those pages print (links relative to the Title index). The site serves one page per section: a chapter
+# taken whole is one document whose snapshot is the chapter's index page and each section page it links (the state's `snapshot` hook).
+# www.ride.ri.gov answered the Fetcher with a Cloudflare managed challenge (HTTP 403) and gwb.ri.gov with HTTP 403: what those hosts
+# publish is a stub, not requested again. No official address for Rhode Island's administrative rules or executive orders is printed in
+# any page fetched, so none was guessed (see left_out).
+# A slice (slice: section_start, section_end_before) on a General Laws section is the heading line and the lines from the first line that
+# begins section_start to the line before the first later line that begins section_end_before.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms ('vocational', 'career and technical education').
+sources:
+- id: ri-perkins-plan-a
+  sha256: "fc149f94dd06b17ba3f55ecbbb2f30a31622cc5c2cda1f900c5ddff17fa5ded9"
+  url: https://wioaplans.dol.gov/node/543881
+  format: html
+  citation: Rhode Island PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, a. Plan Development
+    and Consultation
+  title: a. Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (RIDE), the eligible agency, with the Career and
+    Technical Education Board of Trustees; filed in the WIOA Combined State Plan 'Rhode Island PYs 2024-2027' on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - accountability
+  - special-populations
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Rhode Island PYs 2024-2027'
+  recheck: quarterly
+  why_relevant: 'Block II.A: how RIDE and the CTE Board of Trustees consulted stakeholders in 2019 (seven stakeholder meetings
+    from June 27 to October 3, six surveys, a 30-day public comment period with two sessions), the CTE Board''s endorsement of
+    February 7, 2020, the Governor''s review, and a June 2, 2023 change to the plan. Rhode Island files Perkins in a WIOA combined
+    plan, one document per Plan Guide block as the portal publishes them (spec, Perkins plans 1). The same plan''s Title II (adult
+    education) sections go to corpus 2.'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Rhode Island PYs 2024-2027', section 'Perkins
+    Career and Technical Education Program') fetched through the Fetcher on 2026-12-04. The portal page does not show an approval
+    status. The page offers 'View corresponding narrative from PYs 2022-2023 (Mod)', the replaced edition, which is not seeded
+    (spec, Perkins plans 3). The portal prints the federal Plan Guide prompts and the state's answer apart, and the state pasted
+    the prompts into its answer in bold italics as well; the answer is the state's text and the prompts are left out (spec, Perkins
+    plans 2).
+- id: ri-perkins-plan-b
+  sha256: "da931f358a43ad71a252e8483eb2d98b5af0c5c71e73769d9efdaf0dd875b212"
+  url: https://wioaplans.dol.gov/node/544166
+  format: html
+  citation: Rhode Island PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, b. Program
+    Administration and Implementation
+  title: b. Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (RIDE), the eligible agency, with the Career and
+    Technical Education Board of Trustees; filed in the WIOA Combined State Plan 'Rhode Island PYs 2024-2027' on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Rhode Island PYs 2024-2027'
+  recheck: quarterly
+  why_relevant: 'Block II.B: the CTE Board of Trustees (RIGL ch. 16-53) and RIDE''s roles, state initiatives (PrepareRI, individual
+    learning plans, the Governor''s Workforce Board work-based learning guidance), industry-led CTE standards, CTE program approval
+    and renewal for secondary and postsecondary programs, statewide open enrollment, admissions reporting, teacher certification
+    and the other Plan Guide II.B items. The longest block of the plan.'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Rhode Island PYs 2024-2027', section 'Perkins
+    Career and Technical Education Program') fetched through the Fetcher on 2026-12-04. The portal page does not show an approval
+    status. The page offers 'View corresponding narrative from PYs 2022-2023 (Mod)', the replaced edition, which is not seeded
+    (spec, Perkins plans 3). The portal prints the federal Plan Guide prompts and the state's answer apart, and the state pasted
+    the prompts into its answer in bold italics as well; the answer is the state's text and the prompts are left out (spec, Perkins
+    plans 2).
+- id: ri-perkins-plan-c
+  sha256: "4f53b89a88a117f522bffbb34c5efdb3ba0682859975a3309f8e7b3701ffd695"
+  url: https://wioaplans.dol.gov/node/544451
+  format: html
+  citation: Rhode Island PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, c. Fiscal Responsibility
+  title: c. Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (RIDE), the eligible agency, with the Career and
+    Technical Education Board of Trustees; filed in the WIOA Combined State Plan 'Rhode Island PYs 2024-2027' on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - accountability
+  - program-approval
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Rhode Island PYs 2024-2027'
+  recheck: quarterly
+  why_relevant: 'Block II.C: eligibility criteria for secondary schools and postsecondary institutions to receive Perkins funds
+    (state-approved programs meeting RIDE''s CTE Regulations from 2012, the comprehensive local needs assessment), applications
+    and reporting, and the allocation of Perkins funds (state administration, state leadership, the reserve fund and the secondary
+    and postsecondary splits), with equity, career exploration and CTE teacher grants.'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Rhode Island PYs 2024-2027', section 'Perkins
+    Career and Technical Education Program') fetched through the Fetcher on 2026-12-04. The portal page does not show an approval
+    status. The page offers 'View corresponding narrative from PYs 2022-2023 (Mod)', the replaced edition, which is not seeded
+    (spec, Perkins plans 3). The portal prints the federal Plan Guide prompts and the state's answer apart, and the state pasted
+    the prompts into its answer in bold italics as well; the answer is the state's text and the prompts are left out (spec, Perkins
+    plans 2).
+- id: ri-perkins-plan-d
+  sha256: "96140a5e087ca1b9bff345207ebb04c445d04353d38237ef8fd200ac197f8312"
+  url: https://wioaplans.dol.gov/node/544736
+  format: html
+  citation: Rhode Island PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, d. Accountability
+    for Results
+  title: d. Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (RIDE), the eligible agency, with the Career and
+    Technical Education Board of Trustees; filed in the WIOA Combined State Plan 'Rhode Island PYs 2024-2027' on the U.S. Department
+    of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - special-populations
+  - credentials
+  - work-based-learning
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Rhode Island PYs 2024-2027'
+  recheck: quarterly
+  why_relevant: 'Block II.D: Rhode Island''s program quality indicator (work-based learning, option C), the definitions, baselines
+    and targets of its secondary and postsecondary core indicators, how the levels were set and put to public comment, and how
+    performance gaps are addressed. The State Determined Performance Levels form is held in the Perkins CTE Plan portal and is
+    not in the text.'
+  currency_note: Read from the DOL WIOA State Plan Portal node for the block (plan 'Rhode Island PYs 2024-2027', section 'Perkins
+    Career and Technical Education Program') fetched through the Fetcher on 2026-12-04. The portal page does not show an approval
+    status. The page offers 'View corresponding narrative from PYs 2022-2023 (Mod)', the replaced edition, which is not seeded
+    (spec, Perkins plans 3). The portal prints the federal Plan Guide prompts and the state's answer apart, and the state pasted
+    the prompts into its answer in bold italics as well; the answer is the state's text and the prompts are left out (spec, Perkins
+    plans 2). The block's last line, '[populated in the Perkins CTE Plan portal]', stands where the State Determined Performance
+    Levels form belongs.
+- id: ri-rigl-16-43
+  sha256: "e98fe66d26b5083d5444eb52100b252efea4d525f72f7c885681d61dc2866034"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-43/INDEX.htm
+  format: html
+  citation: R.I. Gen. Laws ch. 16-43
+  title: Chapter 16-43 Educational Programs Under the Vocational and Applied Technology Education Act
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (Rhode Island General Laws, as published on the Legislature's website)
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'The chapter taken whole (spec, Corpus rules 4; four sections, all vocational education): the Department of Elementary
+    and Secondary Education accepts and directs the federal funds apportioned under 20 U.S.C. § 2301 et seq. (the Perkins Act),
+    may enter agreements and prescribe regulations for the program, keeps accounts and records, and receives an annual appropriation.'
+- id: ri-rigl-16-45
+  sha256: "0c52e9313080c47f4ce88b3ad7eeac4b7ed3a07c71aff5b763387e07dfd24268"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-45/INDEX.htm
+  format: html
+  citation: R.I. Gen. Laws ch. 16-45
+  title: Chapter 16-45 Regional Vocational Schools
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (Rhode Island General Laws, as published on the Legislature's website)
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The chapter taken whole (spec, Corpus rules 4; sixteen sections, all about vocational and career and technical
+    schools): the state-operated regional career and technical schools and their boards of trustees, the declaration of policy
+    on vocational education, the system of state-operated career and technical schools, statewide open enrollment in CTE programs
+    approved by the CTE board of trustees (§ 16-45-6.1), the Metropolitan Career and Technical Center, tuition, and the legislative
+    study commission.'
+- id: ri-rigl-16-45-1
+  sha256: "53a1f1012eb1d6eda9460e3c2e5808d2d3b54c8c6f37a130aa4e74625f69426b"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-45.1/INDEX.htm
+  format: html
+  citation: R.I. Gen. Laws ch. 16-45.1
+  title: Chapter 16-45.1 Career and Technical Education
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (Rhode Island General Laws, as published on the Legislature's website)
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: 'The chapter taken whole (spec, Corpus rules 4; three sections): the General Assembly''s findings on CTE, the
+    board of education''s duty to maintain a system of career and technical education and to create the career and technical board
+    of trustees, and the department''s annual report to the legislature on CTE students and outcomes.'
+- id: ri-rigl-16-53
+  sha256: "e8d24765befcfba32ec9bdb6154678af098d9f25ba5e38e9e6d626523a04a40b"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-53/INDEX.htm
+  format: html
+  citation: R.I. Gen. Laws ch. 16-53
+  title: Chapter 16-53 Rhode Island Board of Trustees on Career and Technical Education
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (Rhode Island General Laws, as published on the Legislature's website)
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: 'The chapter taken whole (spec, Corpus rules 4; thirteen sections): the CTE board of trustees (fifteen members
+    appointed by the Governor), its duties (advice on the state plan for career and technical education, program evaluation criteria,
+    financial assistance policy, and management of state-owned career and technical schools) and the Rhode Island CTE trust.'
+- id: ri-rigl-16-7-2-6
+  sha256: "8b4f3e8f9bcb45a5ed371aa7908fe237f1994ee3ff152420640d0e6dc3424d43"
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/16-7.2/16-7.2-6.htm
+  format: html
+  citation: R.I. Gen. Laws § 16-7.2-6(b)
+  title: § 16-7.2-6. Categorical programs, state funded expenses (subsection (b), career and technical education costs)
+  identity_text: Categorical programs, state funded expenses
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (Rhode Island General Laws, as published on the Legislature's website)
+  slice:
+    section_start: (b) Career and technical education costs
+    section_end_before: (c) Programs to increase
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The state''s categorical aid for career and technical education: the department allocates CTE funds under criteria
+    it develops, to meet initial investment requirements and the higher costs of facilities, equipment and supplies of specialised
+    programs. A section slice (spec, Corpus rules 4): the section is general K-12 finance, so only subsection (b) is held, with
+    the section''s heading and its opening line (which says the subsections are items of direct state funding in addition to
+    foundation aid). Subsection (j), which says the categorical programs are funded under the transition plan of section 16-7.2-7,
+    is not held: a slice is one contiguous range.'
+- id: ri-cte-regulations-2012
+  url: https://www.ride.ri.gov/StudentsFamilies/EducationPrograms/CareerTechnicalEducation.aspx
+  format: html
+  citation: Board of Regents Regulations Governing Career and Technical Education (CTE) in Rhode Island, effective July 1, 2012
+  title: Regulations Governing Career and Technical Education (CTE) in Rhode Island
+  doc_type: rule
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Board of Regents for Elementary and Secondary Education (as the Perkins plan names the adopting body)
+  tags:
+  - governance
+  - program-approval
+  - funding
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: Named in block II.B of the plan ('approved and adopted, effective July 1, 2012, the Board of Regents Regulations
+    Governing Career and Technical Education (CTE) in Rhode Island ... These regulations can be found on RIDE's CTE website').
+    The Fetcher's request for RIDE's CTE landing page (the page the plan links as 'CTE landing page') on 2026-12-04 was answered
+    HTTP 403, a Cloudflare managed challenge, after the Fetcher's curl transport (ADR-0018) was used; the host was not requested
+    again and no other route was tried. No address for the regulations is printed in any page fetched in this run, and no page
+    fetched links the Secretary of State's rules site, so its address is not guessed. A stub until an official address is supplied
+    or RIDE's host answers the Fetcher. Whether the 2012 text is still the text in force is not shown by any fetched page (the
+    plan, which is the later document, still cites it).
+  why_relevant: The rule the plan makes the standard for state approval of secondary CTE programs and for Perkins eligibility
+    ('meet RIDE's CTE Regulations from 2012', blocks II.B and II.C).
+- id: ri-cte-program-standards-2015
+  url: https://www.ride.ri.gov/Portals/0/Uploads/Documents/Students-and-Families-Great-Schools/Educational-Programming/Career-and-Tech/Revised%20Standards%20and%20Evidence%202015F.pdf?ver=2015-06-30-152436-017
+  format: pdf
+  citation: 'RIDE CTE Program Standards (as the Perkins plan links it: ''Revised Standards and Evidence 2015F'')'
+  title: RIDE CTE Program Standards
+  doc_type: policy
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education (RIDE)
+  tags:
+  - program-approval
+  - credentials
+  - educators
+  - level-secondary
+  stub: true
+  stub_reason: 'The address and the link text ''RIDE CTE Program Standards'' are printed in block II.B of the plan (portal node
+    544166). This file was not requested: The Fetcher''s request for RIDE''s CTE landing page (a page of the same host) on 2026-12-04
+    was answered HTTP 403, a Cloudflare managed challenge, after the Fetcher''s curl transport (ADR-0018) was used; the host was
+    not requested again and no other route was tried. A stub until RIDE''s host answers the Fetcher or the file is supplied. Whether
+    the 2015 standards are still the edition in force is not shown by any fetched page.'
+  why_relevant: Program standards the plan says CTE programs must meet for approval (secondary).
+- id: ri-cte-career-field-standards
+  url: https://www.ride.ri.gov/Portals/0/Uploads/Documents/Students-and-Families-Great-Schools/Educational-Programming/Career-and-Tech/CTEBOT_Support_Standards%20List%20-%20Updated%2009.19.19.docx.pdf?ver=2019-09-19-130406-463
+  format: pdf
+  citation: 'CTE Board of Trustees Standards, ''CTE Career Field Standards'' (as the Perkins plan links it: ''CTEBOT Support Standards
+    List - Updated 09.19.19'')'
+  title: CTE Career Field Standards
+  doc_type: policy
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Career and Technical Education Board of Trustees; adopted by the Rhode Island Department of Elementary
+    and Secondary Education
+  tags:
+  - program-approval
+  - credentials
+  - educators
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'The address and the link texts ''CTE Career Field Standards'', ''CTE Standards'' and ''CTE Board Standards'' are
+    printed in blocks II.B and II.C of the plan (portal node 544166). This file was not requested: The Fetcher''s request for
+    RIDE''s CTE landing page (a page of the same host) on 2026-12-04 was answered HTTP 403, a Cloudflare managed challenge, after
+    the Fetcher''s curl transport (ADR-0018) was used; the host was not requested again and no other route was tried. A stub until
+    RIDE''s host answers the Fetcher or the file is supplied. The file name says it was updated 09.19.19; whether it is the edition
+    in force is not shown by any fetched page.'
+  why_relevant: The CTE Board standards by career field that every state-approved CTE program must meet ('Program standards are
+    developed in the Industry Advisories, approved by the CTE Board, and adopted by RIDE', block II.B).
+- id: ri-gwb-wbl-guidance
+  url: https://gwb.ri.gov/wp-content/uploads/2017/06/GWB-WBL-Guidance_COMBINED.pdf?189db0
+  format: pdf
+  citation: Governor's Workforce Board Work-based Learning Activities and Standards Guidelines (as the Perkins plan links it)
+  title: Governor's Workforce Board Work-based Learning Activities and Standards Guidelines
+  doc_type: policy
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Governor's Workforce Board
+  tags:
+  - work-based-learning
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'The address and link text are printed in block II.B of the plan (portal node 544166). The Fetcher''s request for
+    it on 2026-12-04 was refused: the Fetcher reported ''Refused ... HTTP 403'' (it did not class the answer as a challenge page);
+    the host was not requested again and no other route was tried. A stub until the host answers the Fetcher or the file is supplied.'
+  why_relevant: The plan says work-based learning in Rhode Island 'must meet the standards created by the Governor's Workforce
+    Board's (GWB) guidance', which RIDE adopted as the minimum requirement for work-based learning CTE programs (blocks II.B and
+    II.D).
+- id: ri-perkins-plan-portal
+  url: https://wioaplans.dol.gov/node/457241
+  format: html
+  citation: Rhode Island Perkins V State Plan, cover page, assurances and certifications, State Determined Performance Levels
+    form and budget, as filed in the Perkins CTE Plan portal
+  title: 'Rhode Island Perkins V State Plan: cover page, assurances and certifications, performance levels form and budget as
+    filed in the Perkins CTE Plan portal'
+  doc_type: perkins_plan
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island Department of Elementary and Secondary Education; filed with the U.S. Department of Education, Office
+    of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan are filed in ED''s Perkins portal, which is not the DOL portal. Block d of the
+    plan prints ''[populated in the Perkins CTE Plan portal]'' where the State Determined Performance Levels form belongs, and
+    block c refers to the budget ''in Section IV''. No address of ED''s portal is printed in any page fetched in this run, so
+    none was requested. The url is the address the plan page prints for its Perkins entry (''Combined Plan Partner Program(s)'',
+    node 457241); it was not requested, so what that node holds is not known, and it is used only because a stub''s url may
+    not repeat a seeded one. A stub until the portal exports are obtained (spec, Perkins plans 4; #11).'
+  why_relevant: Cover page, assurances and certifications, the performance levels form and the budget are required parts of the
+    plan submission (federal Plan Guide) that Rhode Island does not publish on the DOL portal.
+- id: watch-ri-perkins-plan-page
+  url: https://wioaplans.dol.gov/node/452106
+  format: html
+  citation: Rhode Island PYs 2024-2027 (WIOA Combined State Plan), WIOA State Plan Portal plan page
+  title: 'Rhode Island PYs 2024-2027: plan page on the WIOA State Plan Portal'
+  doc_type: perkins_plan
+  jurisdiction: rhode-island
+  issuing_body: U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - combined-plan
+  recheck: monthly
+  watch_only: true
+  why_relevant: The plan page that links the Perkins blocks (nodes 543881, 544166, 544451, 544736). A change here (a new modification,
+    a new edition, a new block) raises a review of the seed list.
+- id: watch-ri-title-16-index
+  url: https://webserver.rilegislature.gov/Statutes/TITLE16/INDEX.HTM
+  format: html
+  citation: R.I. Gen. Laws Title 16 Education, index of chapters
+  title: 'Rhode Island General Laws Title 16 Education: index of chapters'
+  doc_type: statute
+  jurisdiction: rhode-island
+  issuing_body: Rhode Island General Assembly (Rhode Island General Laws, as published on the Legislature's website)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The index that lists the Title 16 chapters seeded (16-43, 16-45, 16-45.1, 16-53) and the section 16-7.2-6 slice's
+    chapter. A new chapter, a repealed one or a changed title raises a review of the seed list.
+left_out:
+- text: 'General Laws Title 16, chapter 16-97 (The Rhode Island Board of Education Act), the chapter the CTE chapters point to
+    (''See Title 16 Chapter 97''): the chapter''s index page was read and section 16-97-1.2 (powers and duties of the board of
+    education) was read and uses none of the CTE terms. It is general education governance and is out (spec, Scope, general education
+    law). The other sections of 16-97 were not read.'
+- text: 'General Laws chapter 16-80 (Rhode Island School-To-Career Transition Act of 1996), listed on the Title 16 index: the chapter
+    index and all eight section pages (16-80-1 to 16-80-8) were read on 2026-12-04. It sets up the statewide school-to-career
+    system (findings, interagency and local partnerships, work-based learning, outreach, report, appropriation). Of the cte_terms
+    only section 16-80-5(a) uses one, once and in passing (''other technical education experiences''); the chapter never says
+    career and technical education or vocational. Held out as school-to-career and work-based learning law rather than CTE law
+    (spec, Scope). The owner decides: if the chapter is wanted, it is eight short sections and would be one whole-chapter document
+    like 16-43.'
+- text: 'General Laws chapter 16-96 (The College and Career Success for All Students Act): sections 16-96-2 and 16-96-3 were read;
+    the chapter concerns Advanced Placement courses, FAFSA and student aid applications and uses none of the CTE terms. Out.'
+- text: 'General Laws chapter 16-100 (Dual Enrollment Equal Opportunity Act), named by the plan (RIGL 16-100-3(a)): general dual
+    and concurrent enrollment is owned by corpus 4. The page the plan links for section 16-100-3 answered with a redirect to the
+    Statutes index, so no section text was read.'
+- text: 'General Laws chapter 16-112 (Apprenticeship Pathways to Earning a Bachelor''s Degree Act): listed on the Title 16 index;
+    apprenticeship law is in no corpus (spec, Out). Its sections were not read.'
+- text: 'General Laws section 16-7.2-6, subsections other than (b): general K-12 categorical aid (special education, pre-kindergarten,
+    transportation, regionalization bonus, school resource officers). Subsection (d), the Central Falls, Davies and Met Center
+    Stabilization Fund, funds Davies and the Met Center (the state-operated schools of chapter 16-45) and says they run a stand-alone
+    high school offering both academic and career and technical coursework; that phrase is not in cte_terms, so by the inclusion
+    test the subsection is out. It is a stabilization fund for district finance. The owner may decide whether ''career and technical
+    coursework'' should become a term (it would then admit that phrase in every state). Subsection (j) (how (a) to (g) are funded)
+    and the section''s History of Section note are not in the slice.'
+- text: 'General Laws, other chapters of Title 16 and every other Title (for example the workforce and labor titles): only the
+    Title 16 index page was read, and the chapters seeded were chosen from its titles and from the plan''s citations. Other provisions
+    that use a CTE term may exist; none was searched for outside the chapters named here.'
+- text: 'Rhode Island administrative rules (Code of Rhode Island Rules): no official address for the rules is printed in any page
+    fetched in this run, so none was requested (a host''s root is a guessed address). Named by the plan and not held: the Board
+    of Regents Regulations Governing Career and Technical Education (2012) is a stub; the Council on Elementary and Secondary
+    Education''s 2019 revisions to the teacher certification regulations (block II.B) and its Regulations Governing Secondary
+    Learning Environments (which the plan says require individual learning plans from grade six) have no address in the pages
+    fetched. The owner must supply the official addresses of the Rhode Island rules for CTE, CTE teacher certification and secondary
+    education if they are wanted.'
+- text: 'Executive orders in force on CTE: none was found. No page fetched names or links one, and no governor''s-office address
+    is printed in the pages fetched, so none was searched.'
+- text: 'RIDE''s CTE landing page (the plan links it as ''CTE landing page'', with anchors for ''CTE teacher certification requirements''
+    and ''Perkins state plan for 2020-2025''): refused by the Fetcher (HTTP 403, Cloudflare managed challenge). It is the index
+    of RIDE''s CTE regulations, standards, teacher certification requirements and plan, so its rows could not be reconciled one
+    by one, and it is not seeded as a watched page because the drift run could not fetch it. The three RIDE documents the plan
+    links are stubs.'
+- text: 'The annual list of substantially similar CTE programs that section 16-45-6.1(d)(3) requires the CTE board of trustees
+    and the department to publish (a designation list made binding by the statute): no address for it is printed in any page fetched,
+    and RIDE''s host refused the Fetcher. Not seeded; the owner must supply the address if it is wanted.'
+- text: 'CTE teacher certification requirements (a RIDE page anchor the plan links, and RIDE eCert): on RIDE''s host, which refused
+    the Fetcher; the instrument itself is not identified in any page fetched.'
+- text: 'The combined plan''s other sections (WIOA Title I-B, Wagner-Peyser, Vocational Rehabilitation, TANF, SNAP and the rest,
+    and the common elements): not Perkins, out (WIOA Title I and the other partner programs are in no corpus, spec Out; Title
+    II adult education goes to corpus 2). The plan''s ''Other Appendices'' node (473486) was read: it holds a link to the Governor''s
+    Workforce Board policies page and the Unemployment Insurance organizational chart, and no Perkins appendix.'
+- text: 'The Perkins plan''s Appendix A, the Governor''s letter of endorsement (block II.A says it ''can be found as Appendix
+    A''): no Appendix A is printed in any portal node fetched, so it was not found. Block II.A''s other attachments (the summary
+    of major changes, survey summaries) are also not on the portal nodes fetched.'
+- text: 'Replaced edition of the Perkins blocks: the portal offers ''View corresponding narrative from PYs 2022-2023 (Mod)'' on
+    each block; the 2024-2027 plan replaces it (spec, Perkins plans 3), so it is not seeded.'
+- text: 'Other documents the plan links: the Rhode Island report card site, RIDE eCert, a SurveyMonkey survey, a Google Drive
+    file, a Commerce Rhode Island PDF (''Rhode Island Innovates 2020'') and the Senate committee report CRPT-115srpt434: not CTE
+    instruments of a state-level body, a survey, or federal text, so out by type.'
