@@ -1,0 +1,1118 @@
+# Nebraska seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Nebraska files Perkins alone (its plan page offers one Perkins-only plan file), so the plan would be cut from the eligible agency's own file, not from the DOL
+# WIOA portal. The plan file is a stub: the address the plan page prints answers 301 then 404 (see its stub_reason).
+# www.education.ne.gov challenged the Python client on every request; each one was completed through the toolkit's curl transport (ADR-0018), the
+# same User-Agent and rate limit. No host refused (no 403, 429 or login wall). The Secretary of State's rules site (rules.nebraska.gov) is a script-loaded
+# shell, so the Title 92 chapter text is not reachable: Rule 47 is a stub and the other rule chapters are left_out.
+# Every address was printed in a page, script or PDF fetched in this run. The statute addresses use the pattern
+# https://nebraskalegislature.gov/laws/statutes.php?statute=<number>, which the State Board's Duties page (education.ne.gov/stateboard/duties/) and the
+# Legislature's own section pages print as links (for example statutes.php?statute=79-310); the chapter indexes are the Legislature's
+# browse-chapters.php?chapter=<n> addresses printed on those section pages and on the Revised Statutes page. The statute and rule sections were chosen by
+# reading the section titles of the chapter 79 and chapter 85 indexes (the Legislature's keyword search is a POST form and the Fetcher sends GET only), then
+# reading each candidate section; sections whose titles use no CTE term were not read and may hold CTE provisions (see left_out).
+# The CTE Administrators' Guide, the programs of study and the Action Grant guidelines are held whole (no slices). Whole PDFs and Word files are read by the shared readers.
+# Statute 79-319 (the State Board's additional powers) was read from the Duties page's printed link after review; the State Board's CTE designation is item (5). Two terms were added to cte_terms in _meta/domain.yml for this seed list: 'career academy' (Neb. Rev. Stat. 79-777) and 'occupational education'
+# (85-927, 85-962, 85-1539).
+sources:
+- id: ne-perkins-plan
+  url: https://www.education.ne.gov/wp-content/uploads/2024/09/Nebraska-Perkins-V-State-Plan_UPDATED_May-2024.pdf
+  format: pdf
+  citation: Nebraska Perkins V State Plan (file Nebraska-Perkins-V-State-Plan_UPDATED_May-2024.pdf)
+  title: Nebraska Perkins V State Plan
+  doc_type: perkins_plan
+  jurisdiction: nebraska
+  issuing_body: Nebraska State Board of Education, the eligible agency (Nebraska Department of Education, Office of Career, Technical,
+    and Adult Education); filed with the U.S. Department of Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The official page (https://www.education.ne.gov/nce/perkins-v-state-plan/, fetched 2026-12-04) links the plan at this
+    address. The Fetcher''s request for it was challenged on the Python client and went through the toolkit''s curl transport (ADR-0018);
+    the host answered 301 to https://www.education.ne.gov/?dest=wp-content%2Fuploads%2F2024%2F09%2FNebraska-Perkins-V-State-Plan_UPDATED_May-2024.pdf,
+    which answered 404. Other files under the same wp-content/uploads path on the same host were served through the same Fetcher in
+    this run (so the host did not refuse; the file is not served at its published address). No other page fetched in this run links
+    another copy, and the DOL WIOA portal was not requested (its address is not printed on any page fetched in this run). A 404 is not
+    a withdrawal: the page still offers the plan. The plan file is not held, its edition is UNVERIFIED, and the owner must supply a
+    working address or the file (ask NDE''s Perkins Grant Manager, named on the Perkins Grant page).'
+  why_relevant: Nebraska's Perkins V state plan, the document NDE's Perkins V State Plan page offers under 'Click here to download Nebraska's
+    Perkins V State Plan.' Nebraska files Perkins alone, so the eligible agency's own file is the source of record (spec, Perkins plans
+    4).
+- id: ne-rs-79-745
+  sha256: "c35da922dcb0f8e845cc208cef1ff43840a2b6460112e19a6b4285394d144f88"
+  url: https://nebraskalegislature.gov/laws/statutes.php?statute=79-745
+  format: html
+  citation: Nebraska Revised Statute 79-745
+  title: Vocational educational needs; legislative findings.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Revisor of Statutes)
+  tags:
+  - governance
+  - level-secondary
+  recheck: quarterly
+  why_relevant: Chapter 79 (schools). The Legislature finds that schools may best serve students' vocational educational needs by cooperative
+    agreements with other school districts to share resources and programs. It uses the term 'vocational'; the section is the only one
+    of chapter 79's section titles that names it.
+- id: ne-rs-79-777
+  sha256: "abca48b79ed4637268b94888bb7ea23dda56f84573ee6fccb7bcb7a690ad615e"
+  url: https://nebraskalegislature.gov/laws/statutes.php?statute=79-777
+  format: html
+  citation: Nebraska Revised Statute 79-777
+  title: Career academy; establishment and operation; duties; funding; department; define standards and criteria.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Revisor of Statutes)
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: Chapter 79 (schools). Lets a school district, with the State Department of Education's approval, establish and operate
+    a career academy; requires the department to define standards and criteria for establishing, evaluating and continuing approval
+    of career academies, and lets the State Board adopt rules to carry it out (Rule 47, a stub in this list). The CTE Administrators'
+    Guide cites it as the statute behind Rule 47. Uses 'career academy' (a term added to _meta/domain.yml).
+- id: ne-rs-79-319
+  sha256: "c0b327c6de11cda344158ea8acc97be9fd84c673057f2620784f4621373ce85f"
+  url: https://nebraskalegislature.gov/laws/statutes.php?statute=79-319
+  format: html
+  citation: Nebraska Revised Statute 79-319
+  title: State Board of Education; additional powers; enumerated.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Revisor of Statutes)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'Chapter 79 (schools). Among the State Board of Education''s additional powers it lists, in item (5), ''administer any state or federal career and technical education laws and funding as directed'': the section the State Board''s Duties page cites (79-310 to 79-321) for the duty ''Act as the State Board of Vocational Education'', since the former State Board of Vocational Education section (79-321) is repealed. The section is one paragraph of eight powers and is held whole (the other powers, such as special education facilities and veterans education, are not CTE).'
+- id: ne-rs-85-121
+  sha256: "ae45ad41deaff08ffcdc3df13390cf341e0f55805d766058173711d0671d99c5"
+  url: https://nebraskalegislature.gov/laws/statutes.php?statute=85-121
+  format: html
+  citation: Nebraska Revised Statute 85-121
+  title: Nebraska College of Technical Agriculture at Curtis; creation; location; purpose.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Revisor of Statutes)
+  tags:
+  - governance
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: Chapter 85 (postsecondary education). Establishes the Nebraska College of Technical Agriculture at Curtis under the
+    Board of Regents of the University of Nebraska, with a statewide mission of instruction relating to food and agriculture at less
+    than the baccalaureate degree, concentrating on the applied associate degree, organized to respond to changes needed in technical
+    education to serve the agricultural industry.
+- id: ne-rs-85-927
+  sha256: "7b980f83171bfadf2d33714a7131e4d6d95e03183f73623b51e2035117d1721a"
+  url: https://nebraskalegislature.gov/laws/statutes.php?statute=85-927
+  format: html
+  citation: Nebraska Revised Statute 85-927
+  title: Applied technology and occupational education, defined.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Revisor of Statutes)
+  tags:
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: Chapter 85 (postsecondary education). Defines 'applied technology and occupational education' as instructional programs
+    at the associate degree level or below, including associate of applied science degrees, diplomas and certificates, intended to prepare
+    individuals for immediate entry into a specific occupation or career, to upgrade skills or to acquire new skills. Uses 'occupational
+    education' (a term added to _meta/domain.yml). The companion definition of 'baccalaureate occupational' (85-929) is left out (applied-baccalaureate
+    programs belong to corpus 3).
+- id: ne-rs-85-962
+  sha256: "03e1a571ee55102ca8046f7ec858d2fa0770d89505c71afd2fbdaaf97af4635e"
+  url: https://nebraskalegislature.gov/laws/statutes.php?statute=85-962
+  format: html
+  citation: Nebraska Revised Statute 85-962
+  title: Community colleges; legislative intent; instructional and service priorities.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Revisor of Statutes)
+  tags:
+  - governance
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: Chapter 85 (postsecondary education). Sets the community colleges' instructional and service priorities and makes applied
+    technology and occupational education their first priority (transfer education, including applied technology and occupational programs
+    applicable to the first two years of a bachelor's degree, is the second). It is the statute that sets the community colleges' mission
+    as it bears on CTE.
+- id: ne-rs-85-1539
+  sha256: "84c13872a9c6400d2d8d88f4861a848650774b1924d1ea082ccd887a05c5c411"
+  url: https://nebraskalegislature.gov/laws/statutes.php?statute=85-1539
+  format: html
+  citation: Nebraska Revised Statute 85-1539
+  title: Nebraska Community College Student Performance and Occupational Education Grant Committee; created; duties; applications for
+    aid or grants.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Revisor of Statutes)
+  tags:
+  - funding
+  - governance
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: Chapter 85 (postsecondary education). Creates the committee (Coordinating Commission for Postsecondary Education, Department
+    of Economic Development, Department of Labor, State Department of Education and community college members) that develops guidelines
+    for and annually allocates aid or grants to the community colleges for applied technology and occupational faculty training, instructional
+    equipment, preemployment and employment training and dislocated worker programs, and for student performance and data programs.
+    The section is held whole; its student-performance and employment-training parts are not CTE-only. Whether to hold the whole
+    section is a scope call the owner has not made (the build and fix reports list it as a decision for the owner).
+- id: ne-rs-85-3111
+  sha256: "94a1ff933d20d410e2d3fdc8165ba8adaedae10cc3a011d275c12772cb006f51"
+  url: https://nebraskalegislature.gov/laws/statutes.php?statute=85-3111
+  format: html
+  citation: Nebraska Revised Statute 85-3111
+  title: Career-Readiness and Dual-Credit Education Grant Program; established; Coordinating Commission for Postsecondary Education;
+    State Department of Education; duties; commission; rules and regulations.
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Revisor of Statutes)
+  tags:
+  - educators
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: Chapter 85 (postsecondary education). Establishes the grant program, administered by the Coordinating Commission for
+    Postsecondary Education with the State Department of Education and the Department of Labor, that builds teacher education pathways
+    for instructing dual-credit and career and technical education courses and distributes grants to teachers enrolled in them. The
+    CTE-teacher pathway is the subject; the dual-credit half of the section belongs to corpus 4 and the section is held whole here (spec,
+    Boundaries).
+- id: ne-92-nac-47
+  url: https://rules.nebraska.gov/rules?agencyId=24&titleId=58
+  format: html
+  citation: Title 92, Nebraska Administrative Code, Chapter 47 (effective 07/19/2026)
+  title: Career Academies
+  doc_type: rule
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education (State Board of Education)
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  stub: true
+  stub_reason: NDE's rule index (https://www.education.ne.gov/legal/current-nde-rules-regulations/, fetched 2026-12-04) lists 'Title
+    92 ... 47 Career Academies 07/19/2026' and links every rule row to the Secretary of State's Rules and Regulations site address given
+    as this entry's url. The Fetcher's request for that address (200) returned an 803-byte JavaScript shell (an empty <div id="root">
+    and 'You need to enable JavaScript to run this app'), not the rule. The site's script (https://rules.nebraska.gov/static/js/main.5fa7e335.js,
+    fetched, linked from that shell) loads rule files through an API under /api whose chapter and file identifiers are printed nowhere
+    in the pages fetched in this run; the Fetcher does not run scripts and an identifier would have to be guessed, which this build
+    does not do. The rule text is not held. The owner must supply an address that serves the Chapter 47 file as text, a PDF or Word
+    file.
+  why_relevant: Rule 47, 'Regulations for Career Academy Programs Established by School Districts'. NDE's CTE page says these regulations
+    define a career academy program as 'a sequence of credit-bearing academic and career technical courses which reflect a Career Cluster
+    selected in response to local, regional or state employment needs and demand for expertise', and the CTE Administrators' Guide makes
+    the annual Career Academy Program Approval Report under section 003.02 part of the Annual Narrative. Rule 47 is the rule behind
+    Nebraska Revised Statute 79-777.
+- id: ne-cte-administrators-guide
+  sha256: "9ac81a2bb3b94d4a75973335ab5b996191626efb24976582ed09ad4995bf44fb"
+  url: https://www.education.ne.gov/wp-content/uploads/2025/10/FINAL_CTE-Administrators-Guide_2025-1.pdf
+  format: pdf
+  citation: Nebraska CTE Administrators' Guide, Version 1.0 (Fall 2025)
+  title: CTE Administrators’ Guide
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  - program-approval
+  - programs-of-study
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  - level-middle-grades
+  recheck: quarterly
+  no_text_pages:
+  - 1
+  why_relevant: 'The guide''s own introduction says CTE grant recipients (school districts, consortia and community colleges) ''are
+    expected to adhere to the policies and procedures outlined in this guide for audit compliance and program quality purposes''; NDE''s
+    Perkins Grant, State CTE Grant and CTE Grants pages call it ''the main and trusted source of information for CTE administrators''.
+    72 pages: reVISION (the comprehensive local needs assessment), the Perkins grant, the State CTE Grant, the reVISION Action Grant,
+    state model programs of study (each secondary recipient must adopt at least one to be eligible for funds), Rule 47 career academy
+    programs, allowable and non-allowable uses of funds, and the Perkins V accountability indicator definitions. Page 1 (the cover)
+    is a picture with no text layer, listed in no_text_pages; viewed 2026-12-04 it reads ''Career & Technical Education, Grant Administrators''
+    Guide, Updated Fall 2025'' with the Department''s seal and the CTE logo, and the Change Summary on the last page reads ''Version
+    1.0 - Fall 2025''.'
+- id: ne-revision-workbook
+  sha256: "24ff1ab6cb8e15adb4ec4e46ec6976902f560719ec8cda2a0e6f2d28e47c4a65"
+  url: https://www.education.ne.gov/wp-content/uploads/2025/12/FINAL_reVISION-Workbook-2025.docx
+  format: docx
+  citation: Nebraska reVISION Workbook (file FINAL_reVISION-Workbook-2025.docx)
+  title: reVISION Workbook (comprehensive local needs assessment)
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - special-populations
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  identity_text: Workbook OFFICE OF CAREER, TECHNICAL, AND ADULT EDUCATION Nebraska Department of Education
+  why_relevant: 'The workbook for reVISION, Nebraska''s comprehensive local needs assessment: NDE''s reVISION page says each district
+    or college that desires to operate as an approved CTE program and receive federal or state CTE grant funds is required to complete
+    reVISION and update it every two years. It sets the three steps, the required stakeholders and the six elements (career development,
+    workforce alignment, size, scope and quality, student performance, recruitment, retention and training of CTE educators, work-based
+    learning), each with a worksheet. The worksheets are part of the printed document and are held as printed, with their entry fields
+    empty.'
+- id: ne-revision-action-grant-guidelines
+  sha256: "f216dad4aa659605fb13ecbf78ab1c45fb27d69aeda3c64b7e2418c8f02d4058"
+  url: https://www.education.ne.gov/wp-content/uploads/2025/12/FINAL_Action_Grant-26-27-Guidelines.docx
+  format: docx
+  citation: reVISION Action Grant 2026-2027 Application Guidelines
+  title: Action Grant 2026-2027 Application Guidelines
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The guidelines for the reVISION Action Grant, the competitive Perkins reserve-fund grant for eligible secondary and
+    postsecondary recipients, with its eligibility rules (Perkins V section 112(c) target criteria) and criteria (each application must
+    address at least two of Nebraska's CTE strategic priorities). NDE's reVISION Action Grant page tells applicants to 'read the guidelines
+    document completely prior to completing the application'. The application template and final report template are stubs.
+- id: ne-guidance-career-education-teaching-permit
+  sha256: "7a814232d35275e8bc1e51c735406df990f23c06d1020d814a9ccc0c19759e2c"
+  url: https://www.education.ne.gov/wp-content/uploads/2017/09/Instructions-Career-Education-Teaching-Permit-Initial-and-Renewal.pdf
+  format: pdf
+  citation: 'NDE guidance document, Teacher Certification: Instructions Career Education Teaching Permit Initial and Renewal (12/15/2020)'
+  title: 'Instructions: Career Education Teaching Permit Initial and Renewal'
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Teacher Certification
+  tags:
+  - educators
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'NDE guidance document (NDE''s guidance index says such documents ''are advisory in nature but are binding on an agency
+    until amended by such agency''). Sets the permit for people hired to teach a career education course in grades 9-12 where no teaching
+    education program exists: validity (3 years, the endorsed career area, the school system named), who qualifies (one of sixteen career
+    education endorsements, by a postsecondary course of study, an apprenticeship, five years of practice or a competency test), and
+    the list of career education areas. ''Career education'' is in cte_terms.'
+- id: ne-pos-overview
+  sha256: "49310e65304c2fca7915dae8edf5299c595bb117995e918a5c291e5d11b531d3"
+  url: https://www.education.ne.gov/wp-content/uploads/2026/07/2026_CTE_POS-Overview_final.pdf
+  format: pdf
+  citation: 'Nebraska CTE State Model Programs of Study: Overview (file 2026_CTE_POS-Overview_final.pdf)'
+  title: Nebraska Career and Technical Education Programs of Study Overview
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The overview of Nebraska''s state model programs of study, which NDE''s CTE Administrators'' Guide says each secondary
+    local recipient ''must adopt and offer at least one'' of ''to be eligible for Perkins V and State CTE grant funds'': The matrix
+    of all Nebraska CTE state model programs of study and the overview of their components. The newest edition NDE posts (2026).'
+- id: ne-pos-afnr
+  sha256: "9c578c46c9cf366f021e9f67922752c4a6d18c4cc0e14d9ebfded6ec49cad42a"
+  url: https://www.education.ne.gov/wp-content/uploads/2026/07/2026_AFNR-POS-Standards_final.pdf
+  format: pdf
+  citation: 'Nebraska CTE State Model Programs of Study: Agriculture, Food, and Natural Resources (file 2026_AFNR-POS-Standards_final.pdf)'
+  title: Agriculture, Food, and Natural Resources Program of Study Standards
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The state model programs of study and course standards for the Agriculture, Food, and Natural Resources career field.
+    The CTE Administrators' Guide says each secondary local recipient 'must adopt and offer at least one state model program of study
+    to be eligible for Perkins V and State CTE grant funds', so the model programs bind grant recipients through that eligibility rule.
+    The document itself says 'While not required by state law, districts are encouraged to adopt these State Model Programs of Study
+    and their related course-based standards' (a district that takes no Perkins or State CTE grant funds is not bound). NDE also posts
+    an Excel version, which is not held (no .xlsx reader). Held at the newest edition NDE posts.
+- id: ne-pos-bmm
+  sha256: "b30d8143ce135c1c9aabd4f80885cfcabe5cbc9578f66be582626bc00e28b6a9"
+  url: https://www.education.ne.gov/wp-content/uploads/2024/07/BMM_2024.pdf
+  format: pdf
+  citation: 'Nebraska CTE State Model Programs of Study: Business, Marketing, and Management (file BMM_2024.pdf)'
+  title: Business, Marketing, and Management Program of Study Standards
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The state model programs of study and course standards for the Business, Marketing, and Management career field. The
+    CTE Administrators' Guide says each secondary local recipient 'must adopt and offer at least one state model program of study to
+    be eligible for Perkins V and State CTE grant funds', so the model programs bind grant recipients through that eligibility rule.
+    The document itself says 'While not required by state law, districts are encouraged to adopt these State Model Programs of Study
+    and their related course-based standards' (a district that takes no Perkins or State CTE grant funds is not bound). NDE also posts
+    an Excel version, which is not held (no .xlsx reader). Held at the newest edition NDE posts.
+- id: ne-pos-cis
+  sha256: "4b22a375611b51cd52364aedba68e8ce8a9beee86acfee8874816820ce50a4b6"
+  url: https://www.education.ne.gov/wp-content/uploads/2024/07/CIS_2024.pdf
+  format: pdf
+  citation: 'Nebraska CTE State Model Programs of Study: Communication and Information Systems (file CIS_2024.pdf)'
+  title: Communication and Information Systems Program of Study Standards
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The state model programs of study and course standards for the Communication and Information Systems career field. The
+    CTE Administrators' Guide says each secondary local recipient 'must adopt and offer at least one state model program of study to
+    be eligible for Perkins V and State CTE grant funds', so the model programs bind grant recipients through that eligibility rule.
+    The document itself says 'While not required by state law, districts are encouraged to adopt these State Model Programs of Study
+    and their related course-based standards' (a district that takes no Perkins or State CTE grant funds is not bound). NDE also posts
+    an Excel version, which is not held (no .xlsx reader). Held at the newest edition NDE posts.
+- id: ne-pos-health-sciences
+  sha256: "20dfbe8b5be97ee5b24476d50ecacb3a37300ddd1456399979fe21c975fcf535"
+  url: https://www.education.ne.gov/wp-content/uploads/2024/07/HealthSciences_2024.pdf
+  format: pdf
+  citation: 'Nebraska CTE State Model Programs of Study: Health Sciences (file HealthSciences_2024.pdf)'
+  title: Health Sciences Program of Study Standards
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The state model programs of study and course standards for the Health Sciences career field. The CTE Administrators'
+    Guide says each secondary local recipient 'must adopt and offer at least one state model program of study to be eligible for Perkins
+    V and State CTE grant funds', so the model programs bind grant recipients through that eligibility rule. The document itself says
+    'While not required by state law, districts are encouraged to adopt these State Model Programs of Study and their related course-based
+    standards' (a district that takes no Perkins or State CTE grant funds is not bound). NDE also posts an Excel version, which is not
+    held (no .xlsx reader). Held at the newest edition NDE posts.
+- id: ne-pos-hse
+  sha256: "2ab0b0aafe41ac39c904977b98707ccbdeaa18588c1263738c2f662d473774f6"
+  url: https://www.education.ne.gov/wp-content/uploads/2024/07/HSE_2024.pdf
+  format: pdf
+  citation: 'Nebraska CTE State Model Programs of Study: Human Sciences and Education (file HSE_2024.pdf)'
+  title: Human Sciences and Education Program of Study Standards
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The state model programs of study and course standards for the Human Sciences and Education career field. The CTE Administrators'
+    Guide says each secondary local recipient 'must adopt and offer at least one state model program of study to be eligible for Perkins
+    V and State CTE grant funds', so the model programs bind grant recipients through that eligibility rule. The document itself says
+    'While not required by state law, districts are encouraged to adopt these State Model Programs of Study and their related course-based
+    standards' (a district that takes no Perkins or State CTE grant funds is not bound). NDE also posts an Excel version, which is not
+    held (no .xlsx reader). Held at the newest edition NDE posts.
+- id: ne-pos-sts
+  sha256: "7058e05411b7c50c63e07679cd610bef469974a7b7c4a7407eaeb7338dcf9797"
+  url: https://www.education.ne.gov/wp-content/uploads/2024/12/STS_2024.pdf
+  format: pdf
+  citation: 'Nebraska CTE State Model Programs of Study: Skilled and Technical Sciences (file STS_2024.pdf)'
+  title: Skilled and Technical Sciences Program of Study Standards
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The state model programs of study and course standards for the Skilled and Technical Sciences career field. The CTE
+    Administrators' Guide says each secondary local recipient 'must adopt and offer at least one state model program of study to be
+    eligible for Perkins V and State CTE grant funds', so the model programs bind grant recipients through that eligibility rule. The
+    document itself says 'While not required by state law, districts are encouraged to adopt these State Model Programs of Study and
+    their related course-based standards' (a district that takes no Perkins or State CTE grant funds is not bound). NDE also posts an
+    Excel version, which is not held (no .xlsx reader). Held at the newest edition NDE posts.
+- id: ne-ms-afnr
+  sha256: "4d4a82e4dd0865edeba32eeed9a91b6af1b97e5f4c2745fd2cba7406bd9c771f"
+  url: https://www.education.ne.gov/wp-content/uploads/2023/08/011012-Middle-School-Intro-to-AFNR.pdf
+  format: pdf
+  citation: 'Nebraska middle school CTE course standards: Middle School Introduction to Ag, Food and Natural Resources (file 011012-Middle-School-Intro-to-AFNR.pdf)'
+  title: Middle School Introduction to Ag, Food and Natural Resources
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'NDE''s State Model Programs of Study page (education.ne.gov/nce/state-model-programs-of-study/, fetched 2026-12-04) lists this file under ''Middle School Career Field Standards and Resources'', Agriculture, Food, and Natural Resources. The CTE Administrators'' Guide says middle grades CTE (grades 5-8) expenditures under Perkins and the State CTE Grant may be allowable for a course that meets industry standards, and that NDE''s programs of study site holds the middle school CTE information. A course standard NDE posts; it binds no one by itself (the Guide sets no rule that a middle school adopt it). Course Code 011012; the page lists it as ''Middle School Introduction to AFNR (011012)''. 3 pages.'
+- id: ne-ms-business-technology
+  sha256: "3a6b685955957291efcd1f78a25cd71023cfb22da15faeadefd9734fb095a27b"
+  url: https://www.education.ne.gov/wp-content/uploads/2023/08/033422_Middle-School-Intro-to-Business-Technology.pdf
+  format: pdf
+  citation: 'Nebraska middle school CTE course standards: Introduction to Business Technology (Middle School) (file 033422_Middle-School-Intro-to-Business-Technology.pdf)'
+  title: Introduction to Business Technology (Middle School)
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'NDE''s State Model Programs of Study page (education.ne.gov/nce/state-model-programs-of-study/, fetched 2026-12-04) lists this file under ''Middle School Career Field Standards and Resources'', Communication and Information Systems. The CTE Administrators'' Guide says middle grades CTE (grades 5-8) expenditures under Perkins and the State CTE Grant may be allowable for a course that meets industry standards, and that NDE''s programs of study site holds the middle school CTE information. A course standard NDE posts; it binds no one by itself (the Guide sets no rule that a middle school adopt it). Course Code 33422 (''Introduction to Business Technology (033422)'' on the page). 1 page.'
+- id: ne-ms-computer-science
+  sha256: "3120ff1ddb8bd40596f7c3d25f806b3da19bf47254fa4ecb3eecf8016147c912"
+  url: https://www.education.ne.gov/wp-content/uploads/2023/08/270411_Middle-School-Computer-Science.pdf
+  format: pdf
+  citation: 'Nebraska middle school CTE course standards: Introduction to Computer Science (file 270411_Middle-School-Computer-Science.pdf)'
+  title: Introduction to Computer Science
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'NDE''s State Model Programs of Study page (education.ne.gov/nce/state-model-programs-of-study/, fetched 2026-12-04) lists this file under ''Middle School Career Field Standards and Resources'', Communication and Information Systems. The CTE Administrators'' Guide says middle grades CTE (grades 5-8) expenditures under Perkins and the State CTE Grant may be allowable for a course that meets industry standards, and that NDE''s programs of study site holds the middle school CTE information. A course standard NDE posts; it binds no one by itself (the Guide sets no rule that a middle school adopt it). ''Introduction to Computer Science (270411)'' on the page; the file prints Course Code 8675309. 1 page.'
+- id: ne-ms-web-design
+  sha256: "2c9ad362cb3a31dac88b089d125c0f4d77ab7affcf67e66abd70cf73ec158f5a"
+  url: https://www.education.ne.gov/wp-content/uploads/2023/08/270412_Middle-School-Web-Design.pdf
+  format: pdf
+  citation: 'Nebraska middle school CTE course standards: Introduction to Web Design (file 270412_Middle-School-Web-Design.pdf)'
+  title: Introduction to Web Design
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'NDE''s State Model Programs of Study page (education.ne.gov/nce/state-model-programs-of-study/, fetched 2026-12-04) lists this file under ''Middle School Career Field Standards and Resources'', Communication and Information Systems. The CTE Administrators'' Guide says middle grades CTE (grades 5-8) expenditures under Perkins and the State CTE Grant may be allowable for a course that meets industry standards, and that NDE''s programs of study site holds the middle school CTE information. A course standard NDE posts; it binds no one by itself (the Guide sets no rule that a middle school adopt it). ''Introduction to Web Design (270412)'' on the page; the file prints Course Code 8675309. 1 page.'
+- id: ne-ms-computer-science-web-design
+  sha256: "5733996fc1cf47ff9ae41a1b503c23d054f7becd2ea0f804d32b740b58196435"
+  url: https://www.education.ne.gov/wp-content/uploads/2023/08/270410_Computer-Science-and-Web-Design-Middle-School.pdf
+  format: pdf
+  citation: 'Nebraska middle school CTE course standards: Computer Science & Web Design (file 270410_Computer-Science-and-Web-Design-Middle-School.pdf)'
+  title: Computer Science & Web Design
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'NDE''s State Model Programs of Study page (education.ne.gov/nce/state-model-programs-of-study/, fetched 2026-12-04) lists this file under ''Middle School Career Field Standards and Resources'', Communication and Information Systems. The CTE Administrators'' Guide says middle grades CTE (grades 5-8) expenditures under Perkins and the State CTE Grant may be allowable for a course that meets industry standards, and that NDE''s programs of study site holds the middle school CTE information. A course standard NDE posts; it binds no one by itself (the Guide sets no rule that a middle school adopt it). ''Introduction to Web Design and Computer Science (270410)'' on the page; the file prints Course Code 8675309. 1 page.'
+- id: ne-ms-facs-6
+  sha256: "5c7abb488e81882fe18eb7cdfe1edfd5973a5312f0aaa6510f7ee77e8a345583"
+  url: https://www.education.ne.gov/wp-content/uploads/2017/07/MS-Standards.pdf
+  format: pdf
+  citation: 'Nebraska middle school CTE course standards: FACS 6 (file MS-Standards.pdf)'
+  title: FACS 6
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'NDE''s State Model Programs of Study page (education.ne.gov/nce/state-model-programs-of-study/, fetched 2026-12-04) lists this file under ''Middle School Career Field Standards and Resources'', Human Sciences and Education. The CTE Administrators'' Guide says middle grades CTE (grades 5-8) expenditures under Perkins and the State CTE Grant may be allowable for a course that meets industry standards, and that NDE''s programs of study site holds the middle school CTE information. A course standard NDE posts; it binds no one by itself (the Guide sets no rule that a middle school adopt it). The page''s ''Family and Consumer Sciences (FCS) 6 (090005)'' link points to this file (named MS-Standards.pdf, uploaded 2017). 3 pages.'
+- id: ne-ms-facs-7
+  sha256: "9676d2f21eb92cbbd8c471fb7ba5daef518b2060a3843459eb1e4d4e3e1ae216"
+  url: https://www.education.ne.gov/wp-content/uploads/2023/08/090005_FACS-7.pdf
+  format: pdf
+  citation: 'Nebraska middle school CTE course standards: FACS 7 (file 090005_FACS-7.pdf)'
+  title: FACS 7
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'NDE''s State Model Programs of Study page (education.ne.gov/nce/state-model-programs-of-study/, fetched 2026-12-04) lists this file under ''Middle School Career Field Standards and Resources'', Human Sciences and Education. The CTE Administrators'' Guide says middle grades CTE (grades 5-8) expenditures under Perkins and the State CTE Grant may be allowable for a course that meets industry standards, and that NDE''s programs of study site holds the middle school CTE information. A course standard NDE posts; it binds no one by itself (the Guide sets no rule that a middle school adopt it). The page''s ''Family and Consumer Sciences (FCS) 7'' link points to this file (its name carries the code 090005; the page''s labels give 090006 for FCS 7). 1 page.'
+- id: ne-ms-facs-8
+  sha256: "735fcde0e245318eb6134fd12f586b27088a24397fb24710e3256ca73fd17506"
+  url: https://www.education.ne.gov/wp-content/uploads/2023/08/090006_FACS-8.pdf
+  format: pdf
+  citation: 'Nebraska middle school CTE course standards: FACS 8 (file 090006_FACS-8.pdf)'
+  title: FACS 8
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: 'NDE''s State Model Programs of Study page (education.ne.gov/nce/state-model-programs-of-study/, fetched 2026-12-04) lists this file under ''Middle School Career Field Standards and Resources'', Human Sciences and Education. The CTE Administrators'' Guide says middle grades CTE (grades 5-8) expenditures under Perkins and the State CTE Grant may be allowable for a course that meets industry standards, and that NDE''s programs of study site holds the middle school CTE information. A course standard NDE posts; it binds no one by itself (the Guide sets no rule that a middle school adopt it). The page''s ''Family and Consumer Sciences (FCS) 8'' link points to this file (its name carries the code 090006; the page''s labels give 090007 for FCS 8). 1 page.'
+- id: ne-ms-business-entrepreneurship-standards
+  url: https://www.education.ne.gov/wp-content/uploads/2023/08/32350_ExploratoryBusinessEntrepren-1.xlsx
+  format: xlsx
+  citation: 'Nebraska middle school CTE course standards: Exploration of Business and Entrepreneurship (032350) (file 32350_ExploratoryBusinessEntrepren-1.xlsx)'
+  title: Exploration of Business and Entrepreneurship (032350)
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: NDE's State Model Programs of Study page (https://www.education.ne.gov/nce/state-model-programs-of-study/, fetched 2026-12-04)
+    links this Excel file as 'Exploration of Business and Entrepreneurship (032350)' under the middle school career field standards. This corpus has no .xlsx reader (src/ingest.py
+    reads PDF, Word and HTML only); the file was not fetched. The owner may supply a PDF or text version.
+  why_relevant: A middle school CTE course standard NDE posts for the Business Marketing and Management or Communication and Information
+    Systems career field; its siblings on the same page are held as ne-ms-* documents.
+- id: ne-ms-keyboarding-standards
+  url: https://www.education.ne.gov/wp-content/uploads/2023/08/33501_MS_Keyboarding.xlsx
+  format: xlsx
+  citation: 'Nebraska middle school CTE course standards: Keyboarding Applications (033501) (file 33501_MS_Keyboarding.xlsx)'
+  title: Keyboarding Applications (033501)
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - programs-of-study
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: NDE's State Model Programs of Study page (https://www.education.ne.gov/nce/state-model-programs-of-study/, fetched 2026-12-04)
+    links this Excel file as 'Keyboarding Applications (033501)' under the middle school career field standards. This corpus has no .xlsx reader (src/ingest.py
+    reads PDF, Word and HTML only); the file was not fetched. The owner may supply a PDF or text version.
+  why_relevant: A middle school CTE course standard NDE posts for the Business Marketing and Management or Communication and Information
+    Systems career field; its siblings on the same page are held as ne-ms-* documents.
+- id: ne-perkins-annual-grant-narrative
+  url: https://www.education.ne.gov/wp-content/uploads/2026/01/FINAL_2025-2026Perkins-Annual-Narrative.docx
+  format: docx
+  citation: Perkins Annual Grant Narrative 2025-2026
+  title: Perkins Annual Grant Narrative 2025-2026
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: NDE's Perkins Grant page (https://www.education.ne.gov/nce/perkins-administration/, fetched 2026-12-04) links this Word
+    file; fetched through the Fetcher it is the narrative form ('Applicant/Subrecipient:' and answer fields for Parts 1 to 5), to be
+    completed by each subrecipient. A blank form or template is kept as a stub, not a document (spec, Scope, Out).
+  why_relevant: The narrative form local Perkins subrecipients submit each year in GMS with the budget (required uses of funds, performance
+    improvement plans, application amendments and the Rule 47 career academy report).
+- id: ne-perkins-application-amendment-cover-page
+  url: https://www.education.ne.gov/wp-content/uploads/2026/01/FINAL_2024-2028_Application-Amendment-Cover-Page.docx
+  format: docx
+  citation: Perkins 2024-2028 Application Amendment Cover Page
+  title: Perkins Application Amendment Cover Page
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: NDE's Perkins Grant page (https://www.education.ne.gov/nce/perkins-administration/, fetched 2026-12-04) links this Word
+    file; fetched through the Fetcher it is a short cover form for a subrecipient to complete and upload with its annual narrative and
+    budget request. Its instructions point to the CTE Administrators' Guide, which is held. A blank form or template is kept as a stub,
+    not a document (spec, Scope, Out).
+  why_relevant: The cover page a local subrecipient uploads with a local application amendment.
+- id: ne-perkins-local-application-template-standalone
+  url: https://www.education.ne.gov/wp-content/uploads/2024/02/TEMPLATE_Local-Perkins-Application_2024-2028_StandAlone.docx
+  format: docx
+  citation: Local Perkins Application 2024-2028 template (standalone)
+  title: Stand Alone - Local Application
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: NDE's Perkins Grant page (https://www.education.ne.gov/nce/perkins-administration/, fetched 2026-12-04) links this Word
+    file under 'Application & Budget Templates' as 'Stand Alone - Local Application'. It is the blank template a recipient fills in;
+    it was not opened in this run, and its name and the page's label say it is a template. A blank form or template is kept as a stub,
+    not a document (spec, Scope, Out).
+  why_relevant: The 2024-2028 local Perkins application template for standalone recipients.
+- id: ne-perkins-local-application-template-consortia
+  url: https://www.education.ne.gov/wp-content/uploads/2024/02/TEMPLATE_Local-Perkins-Application_2024-2028_Consortia.docx
+  format: docx
+  citation: Local Perkins Application 2024-2028 template (consortia)
+  title: Consortia - Local Application Template
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: NDE's Perkins Grant page (https://www.education.ne.gov/nce/perkins-administration/, fetched 2026-12-04) links this Word
+    file under 'Application & Budget Templates' as 'Consortia - Local Application Template'. It is the blank template a recipient fills
+    in; it was not opened in this run, and its name and the page's label say it is a template. A blank form or template is kept as a
+    stub, not a document (spec, Scope, Out).
+  why_relevant: The 2024-2028 local Perkins application template for consortia recipients.
+- id: ne-perkins-local-application-template-community-college
+  url: https://www.education.ne.gov/wp-content/uploads/2024/02/TEMPLATE_Local-Perkins-Application_2024-2028_Community-Collge.docx
+  format: docx
+  citation: Local Perkins Application 2024-2028 template (community college)
+  title: Community College - Local Application Template
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: NDE's Perkins Grant page (https://www.education.ne.gov/nce/perkins-administration/, fetched 2026-12-04) links this Word
+    file under 'Application & Budget Templates' as 'Community College - Local Application Template'. It is the blank template a recipient
+    fills in; it was not opened in this run, and its name and the page's label say it is a template. A blank form or template is kept
+    as a stub, not a document (spec, Scope, Out).
+  why_relevant: The 2024-2028 local Perkins application template for community college recipients.
+- id: ne-perkins-budget-template
+  url: https://www.education.ne.gov/wp-content/uploads/2026/01/FINAL_Perkins_Budget_Template_2026_2027.xlsx
+  format: xlsx
+  citation: Perkins Annual Budget Template 2026-2027
+  title: Perkins Annual Budget Template 2026-2027
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: NDE's Perkins Grant page (https://www.education.ne.gov/nce/perkins-administration/, fetched 2026-12-04) links this Excel
+    file as 'Perkins Annual Budget Template 2026-2027'. A spreadsheet template, which this corpus has no reader for (src/ingest.py reads
+    PDF, Word and HTML only). A blank form or template is kept as a stub, not a document (spec, Scope, Out).
+  why_relevant: The annual budget template for the Perkins grant.
+- id: ne-state-cte-grant-budget-template
+  url: https://www.education.ne.gov/wp-content/uploads/2026/01/FINAL_State-CTE_Budget_Template_2026_2027.xlsx
+  format: xlsx
+  citation: State CTE Grant Budget Template 2026-2027
+  title: State CTE Grant Budget Template
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: NDE's State CTE Grant page (https://www.education.ne.gov/nce/state-cte-grant/, fetched 2026-12-04) links this Excel file
+    as 'State CTE Grant Budget Template' ('designed to help gather & prepare the necessary information to enable quick and easy entry
+    into the GMS Budget'). A spreadsheet template, which this corpus has no reader for. A blank form or template is kept as a stub,
+    not a document (spec, Scope, Out).
+  why_relevant: The budget template for the State CTE Grant.
+- id: ne-perkins-monitoring-manual-standalone
+  sha256: "fbec3b4e8e1d574e5c6f877ef320c8a5fafad26d1844a03fe0f55b627d223fb7"
+  url: https://www.education.ne.gov/wp-content/uploads/2026/10/Final_2026-27_Monitoring-Manual-StandAlone.docx
+  format: docx
+  citation: Perkins V Consolidated Monitoring & Technical Assistance Manual 2026-27, Stand Alone recipient
+  title: Perkins V Consolidated Monitoring & Technical Assistance Manual (Stand Alone recipient)
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  identity_text: Perkins V Consolidated Monitoring & Technical Assistance Manual Stand-Alone Recipient
+  why_relevant: 'NDE''s monitoring manual for stand alone Perkins recipients: the purposes of monitoring (risk-based, to determine compliance with the Perkins assurances in the local application), each assurance under review with the evidence NDE looks for, and the fiscal compliance, program performance and data reporting worksheets. NDE''s Perkins Grant Monitoring page links it. The worksheets are part of the printed document and are held as printed, with their entry fields empty, as the reVISION Workbook is. The Guide''s section 3.5 (Monitoring & Technical Assistance) states the process at the summary level.'
+- id: ne-perkins-monitoring-manual-consortium
+  sha256: "cc09f8b0865a6e813971f33116981d6911178ef6ec26ae96cbae7368f52e07e7"
+  url: https://www.education.ne.gov/wp-content/uploads/2026/10/Final_2026-27_Monitoring-Manual_Consortium.docx
+  format: docx
+  citation: Perkins V Consolidated Monitoring & Technical Assistance Manual 2026-27, Consortium recipient
+  title: Perkins V Consolidated Monitoring & Technical Assistance Manual (Consortium recipient)
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  identity_text: Perkins V Consolidated Monitoring & Technical Assistance Manual Consortium Recipient
+  why_relevant: 'NDE''s monitoring manual for consortium Perkins recipients: the purposes of monitoring (risk-based, to determine compliance with the Perkins assurances in the local application), each assurance under review with the evidence NDE looks for, and the fiscal compliance, program performance and data reporting worksheets. NDE''s Perkins Grant Monitoring page links it. The worksheets are part of the printed document and are held as printed, with their entry fields empty, as the reVISION Workbook is. The Guide''s section 3.5 (Monitoring & Technical Assistance) states the process at the summary level.'
+- id: ne-perkins-monitoring-manual-community-college
+  sha256: "f705e0c17e8dae2d4aeddaaabf4a871393e7f8e9e43ba4c915163a8d364181f2"
+  url: https://www.education.ne.gov/wp-content/uploads/2026/10/Final_2026_27_Monitoring-Manual_Community-College.docx
+  format: docx
+  citation: Perkins V Consolidated Monitoring & Technical Assistance Manual 2026-27, Community College recipient
+  title: Perkins V Consolidated Monitoring & Technical Assistance Manual (Community College recipient)
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  identity_text: Perkins V Consolidated Monitoring & Technical Assistance Manual Community College Recipient
+  why_relevant: 'NDE''s monitoring manual for community college Perkins recipients: the purposes of monitoring (risk-based, to determine compliance with the Perkins assurances in the local application), each assurance under review with the evidence NDE looks for, and the fiscal compliance, program performance and data reporting worksheets. NDE''s Perkins Grant Monitoring page links it. The worksheets are part of the printed document and are held as printed, with their entry fields empty, as the reVISION Workbook is. The Guide''s section 3.5 (Monitoring & Technical Assistance) states the process at the summary level.'
+- id: ne-refresh-worksheets
+  url: https://www.education.ne.gov/wp-content/uploads/2025/12/FINAL_reFRESH-2026-Worksheets.docx
+  format: docx
+  citation: reVISION reFRESH 2026 Worksheets
+  title: reFRESH 2026 Worksheets
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: 'NDE''s reVISION page (https://www.education.ne.gov/nce/revision/, fetched 2026-12-04) links this Word file as the ''fillable
+    Word version''. Fetched through the Fetcher and read: an introduction and worksheets with entry fields, to be completed by a recipient.
+    A blank form or template is kept as a stub, not a document (spec, Scope, Out).'
+  why_relevant: The worksheets for the biennial reVISION reFRESH update.
+- id: ne-revision-action-grant-application-template
+  url: https://www.education.ne.gov/wp-content/uploads/2025/12/FINAL_Action_Grant-26-27-App-Template.docx
+  format: docx
+  citation: reVISION Action Grant 26-27 Application Template
+  title: reVISION Action Grant 26-27 Application Template
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: NDE's reVISION Action Grant page (https://www.education.ne.gov/nce/action-grant/, fetched 2026-12-04) links this Word
+    file as 'reVISION Action Grant 26-27 Application Template'. A template an applicant fills in; not opened in this run, and the page's
+    label says it is a template. A blank form or template is kept as a stub, not a document (spec, Scope, Out).
+  why_relevant: The application template for the reVISION Action Grant.
+- id: ne-revision-action-grant-final-report-template
+  url: https://www.education.ne.gov/wp-content/uploads/2026/03/reVISION-Action-Final-Report-Template.docx
+  format: docx
+  citation: reVISION Action Final Report Template
+  title: reVISION Action Final Report Template
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  stub: true
+  stub_reason: NDE's reVISION Action Grant page (https://www.education.ne.gov/nce/action-grant/, fetched 2026-12-04) links this Word
+    file as 'reVISION Action Final Report Template'. A template a grantee fills in; not opened in this run, and the page's label says
+    it is a template. A blank form or template is kept as a stub, not a document (spec, Scope, Out).
+  why_relevant: The final report template for the reVISION Action Grant.
+- id: watch-ne-nde-perkins-state-plan-page
+  url: https://www.education.ne.gov/nce/perkins-v-state-plan/
+  format: html
+  citation: Nebraska Department of Education, Perkins V State Plan page
+  title: Perkins V State Plan
+  doc_type: perkins_plan
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The plan page of record: links the state plan file, the 2020 strategic priorities and the funding distribution infographic.
+    A working plan link, a new plan or a revision shows up here first.'
+- id: watch-ne-nde-perkins-grant
+  url: https://www.education.ne.gov/nce/perkins-administration/
+  format: html
+  citation: Nebraska Department of Education, Perkins V (Perkins Grant) page
+  title: Perkins V (Perkins Grant)
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education
+  tags:
+  - funding
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'NDE''s Perkins Grant page: the CTE Administrators'' Guide, allocations, application and budget templates, monitoring
+    manuals and the strategic priorities flyer.'
+- id: watch-ne-nde-state-cte-grant
+  url: https://www.education.ne.gov/nce/state-cte-grant/
+  format: html
+  citation: Nebraska Department of Education, State CTE Grant page
+  title: State CTE Grant
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education
+  tags:
+  - funding
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'NDE''s State CTE Grant page: the Guide, allocations and the budget template.'
+- id: watch-ne-nde-cte-grants
+  url: https://www.education.ne.gov/nce/cte-grants/
+  format: html
+  citation: Nebraska Department of Education, CTE Grants page
+  title: CTE Grants
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education
+  tags:
+  - funding
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The one-stop CTE grants page: the Guide, the annual CTE grants calendar and the grant administration meetings.'
+- id: watch-ne-nde-revision
+  url: https://www.education.ne.gov/nce/revision/
+  format: html
+  citation: Nebraska Department of Education, reVISION page
+  title: reVISION
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education
+  tags:
+  - accountability
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The reVISION page: the comprehensive local needs assessment requirement, the workbook and the reFRESH worksheets.'
+- id: watch-ne-nde-action-grant
+  url: https://www.education.ne.gov/nce/action-grant/
+  format: html
+  citation: Nebraska Department of Education, reVISION Action Grant page
+  title: reVISION Action Grant
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education
+  tags:
+  - funding
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The reVISION Action Grant page: the guidelines, application template, calendar and reimbursement instructions.'
+- id: watch-ne-nde-programs-of-study
+  url: https://www.education.ne.gov/nce/state-model-programs-of-study/
+  format: html
+  citation: Nebraska Department of Education, State Model Programs of Study page
+  title: State Model Programs of Study
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education
+  tags:
+  - programs-of-study
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The programs of study page: the overview matrix and the six career fields'' standards (and their Excel versions).'
+- id: watch-ne-nde-career-academies
+  url: https://www.education.ne.gov/nce/nebraska-career-academy-programs/
+  format: html
+  citation: Nebraska Department of Education, Nebraska Career Academy Programs page
+  title: Nebraska Career Academy Programs
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education
+  tags:
+  - program-approval
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The Rule 47 career academy page: the approved career academies list, the application and the pointer to Rule 47.'
+- id: watch-ne-nde-rules-index
+  url: https://www.education.ne.gov/legal/current-nde-rules-regulations/
+  format: html
+  citation: Nebraska Department of Education, Current NDE Rules and Regulations page
+  title: Current NDE Rules and Regulations
+  doc_type: rule
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: NDE's index of Title 92 and Title 93 chapters with effective dates; a new, repealed or amended chapter (47 Career Academies,
+    21, 24, 10) shows up here.
+- id: watch-ne-nde-board-policies
+  url: https://www.education.ne.gov/stateboard/state-board-of-education-bylaws-and-policies/
+  format: html
+  citation: Nebraska State Board of Education, through the Nebraska Department of Education, State Board of Education Bylaws and Policies
+    page
+  title: State Board of Education Bylaws and Policies
+  doc_type: policy
+  jurisdiction: nebraska
+  issuing_body: Nebraska State Board of Education, through the Nebraska Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The State Board''s bylaws, board operating policies and agency management policies (read in this run: none uses a CTE
+    term). A new CTE policy would be linked here.'
+- id: watch-ne-nde-guidance-index
+  url: https://www.education.ne.gov/guidance-document-index/
+  format: html
+  citation: Nebraska Department of Education, Guidance Documents page
+  title: Guidance Documents
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: NDE's guidance document index, by program. In this run its CTE-related program headings (Agriculture, Food, and Natural
+    Resources; Business, Marketing and Management; Education and Training; Entrepreneurship Education; Health Science; Human Sciences
+    and Education; Nebraska Career Education; Skilled and Technical Sciences; Work-Based Learning; Educators Rising) each said no documents
+    are listed. A document under one of them would show up here.
+- id: watch-ne-nde-guidance-teacher-certification
+  url: https://www.education.ne.gov/guidance/teacher-certification
+  format: html
+  citation: Nebraska Department of Education, Teacher Certification guidance documents page
+  title: Teacher Certification guidance documents
+  doc_type: procedure
+  jurisdiction: nebraska
+  issuing_body: Nebraska Department of Education
+  tags:
+  - educators
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The Teacher Certification guidance list, which holds the Career Education Teaching Permit instructions.
+- id: watch-ne-legislature-chapter-79
+  url: https://nebraskalegislature.gov/laws/browse-chapters.php?chapter=79
+  format: html
+  citation: Nebraska Legislature (Revisor of Statutes), Nebraska Revised Statutes, Chapter 79 (Schools) index page
+  title: Nebraska Revised Statutes, Chapter 79 (Schools) index
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Revisor of Statutes)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The section index of chapter 79, read in this run by section title for CTE terms (79-745 and 79-777 are seeded). A new
+    or repealed section shows up here.
+- id: watch-ne-legislature-chapter-85
+  url: https://nebraskalegislature.gov/laws/browse-chapters.php?chapter=85
+  format: html
+  citation: Nebraska Legislature (Revisor of Statutes), Nebraska Revised Statutes, Chapter 85 (Universities and State Colleges) index
+    page
+  title: Nebraska Revised Statutes, Chapter 85 (Universities and State Colleges) index
+  doc_type: statute
+  jurisdiction: nebraska
+  issuing_body: Nebraska Legislature (Revisor of Statutes)
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The section index of chapter 85 (postsecondary education, the community colleges and the Coordinating Commission), read
+    in this run by section title for CTE terms. A new or repealed section shows up here.
+left_out:
+- text: Strategic priorities files. The plan page's 'Strategic Priorities' link (education.ne.gov/wp-content/uploads/2020/03/StrategicPrioritiesPerkinsV_pages.pdf,
+    4 pages, created 2020-02-06, labelled '2020-2024 Nebraska CTE Strategic Priorities') was fetched; the Perkins Grant, reVISION and
+    reVISION Action Grant pages link a newer '2026_PerkinsV_StrategicPriorities_Flyer.pdf' (4 pages, created 2026-11-30). Both are NDE
+    flyers that state eight strategic priorities and the State Board's designation as the sole state agency for CTE at the secondary
+    and postsecondary levels. Neither is an instrument that binds anyone (no citation, no rule, no requirement beyond what the plan
+    and the Guide say), the 2020 file is superseded by the 2026 one, and the flyer's two-column layout is not read in order by the PDF
+    reader. Not seeded; the owner may add the 2026 flyer as a policy document.
+- text: 'Perkins funding distribution (education.ne.gov/wp-content/uploads/2020/05/Perkins-V-Funding-Distribution.pdf, fetched; the
+    Perkins Grant page also links Funding-Distribution.png). A one-page infographic of the federal Perkins allotment (FY 2018) that
+    names an ACTE staff member as its contact: a third party''s summary of federal law, not a Nebraska instrument.'
+- text: Allocation reports. The Perkins Grant page links '2026-2027 Secondary and Postsecondary Allocations' and the State CTE Grant
+    page links '2026-2027 State CTE Grant Allocations' (PDF reports); neither was fetched. Each is a one-year table of amounts per recipient,
+    not text in force (spec, Corpus rules 8). The owner may decide to hold the allocation tables.
+- text: 'Rule 47 approved career academies. The career academy page links ''2025-2026 Rule 47 Approved Career Academies'' (education.ne.gov/wp-content/uploads/2025/12/2025-Rule-47-Approved-Career-Acdamies-Final.pdf),
+    a roster of the programs NDE approved for one year; not fetched. It records approvals under Rule 47, not an instrument, and is not
+    a designation list that a rule makes binding. The Rule 47 application is an online form on a third-party survey host (ndoe.questionpro.com),
+    as is the reVISION Action Grant submission site: forms, not seeded.'
+- text: 'Perkins 2024-2028 Approved Applications page (education.ne.gov/nce/perkins-administration/approved-local-applications/) and
+    the applications it lists: instruments of individual school districts and colleges (spec, Scope, Out). Not fetched.'
+- text: 'Grants Management System how-to files linked from the Perkins Grant, State CTE Grant and reVISION Action Grant pages (GMS Reimbursement
+    Request Instructions, Navigating GMS flyer, GMS User Guide, Interim and Final Reimbursement Request Instructions): instructions
+    for NDE''s grant software and reimbursement forms for all NDE grants, not CTE instruments. Not fetched; the owner may add the reimbursement
+    instructions as procedures.'
+- text: 'Guidance and third-party resources linked from the CTE pages: the 2020 ''Strategies for Special Population Success Guide''
+    (a 72-page brief on NDE''s special populations page) and the Equity in Youth Apprenticeship Programs Toolkit (napequity.org, a third
+    party); advisory resources with no requirement, and youth apprenticeship is out of scope when it is registration law. The Computer
+    Science and Technology Content Standards (CST-Standards.pdf) the programs of study page links is an academic standards file, not read
+    and not fetched.'
+- text: 'Middle school CTE course standards, row by row against the programs of study page''s ''Middle School Career Field Standards and Resources'' list (education.ne.gov/nce/state-model-programs-of-study/, fetched). Held as ne-ms-* documents: Introduction to AFNR (011012), Introduction to Business Technology (033422), Introduction to Computer Science (270411), Introduction to Web Design (270412), Computer Science & Web Design (270410) and FACS 6, 7 and 8. Stubs (no .xlsx reader): Exploration of Business and Entrepreneurship (032350) and Keyboarding Applications (033501). Not seeded: the Middle School Career Development Course (320100), whose file is an Excel 97 .xls workbook that the seed list''s format list does not allow and no reader opens; the page''s ''Engage! Career Exploration and Readiness'' row, which links no file; and the two reports the page links under resources, NE-Futuring-Panels-Report_finalv3_6.7.21.pdf (2021) and TNTP-Nebraska-Work-Based-Learning-Landscape-Analysis_June-2021.pdf, which are research and consultant reports, not instruments that bind a recipient (neither was fetched; the owner may add them).'
+- text: 'Excel versions of the programs of study (BMM_POS2023_2024_Standards.xlsx, CIS_POS2023_2024_Standards.xlsx, HS_POS_2023_2024_Standards.xlsx,
+    HSE_POS_2023_2024.xlsx, STS_2023_2024_Standards.xlsx; the AFNR file is marked ''Coming soon!''): this corpus has no .xlsx reader,
+    and the 2022-uploaded files carry 2023-2024 names against the 2024 PDFs now held. Whether their content equals the PDFs was not
+    compared. Not fetched.'
+- text: 'CTE pages in the site menu not fetched in this run: CTE Staff, Nontraditional Clusters, CTE Model and Career Clusters, Nebraska
+    Career Readiness Standards (a State Board-adopted standards page; its status as CTE law is for the owner), Career Readiness Toolkit,
+    Career Readiness Videos, Habitudes for Career Ready Students, Nebraska Career Tours, Data and Research, P2C, Professional Development
+    Opportunities, Workplace Experiences for Nebraska and Launch WBL! (the work-based learning pages), the six career field pages, the
+    CTSO pages and the Commissioner''s Recognition awards. They describe programs and resources; the instruments they rely on (the Guide,
+    the programs of study, the Rule 47 text) are held or stubbed. The work-based learning pages may hold a procedure; the owner may
+    point to it.'
+- text: 'Title 92 rule index (education.ne.gov/legal/current-nde-rules-regulations/, fetched; every row links the Secretary of State''s
+    site, whose chapter text is not reachable, see the stub ne-92-nac-47). Row by row: Chapter 47 Career Academies is the stub. Chapters
+    10 (Accreditation of Schools), 20 (Teacher College Approval), 21 (Educator Certification) and 24 (Endorsements) are general education
+    rules that may contain CTE-specific provisions (CTE courses and credit in accreditation, career education endorsements, the career
+    education teaching permit''s chart); their text was not read, so no CTE provision is claimed, and the owner must supply an address
+    for each chapter so that CTE sections can be cut as slices. Chapters 41, 42, 43 and 44 (Private Postsecondary Career Schools and
+    Agents, Private Postsecondary Schools, their Tuition Recovery Cash Fund) license private schools and are not CTE as Perkins V section
+    3(5) defines it, and the bound party is a private school: out. Chapters 81 and 82 (High School Equivalency) are adult education
+    under WIOA Title II (corpus 2). Chapters 71 and 72 (Vocational Rehabilitation) are not CTE. Every other chapter (1, 2, 3, 4, 6,
+    8, 11, 13, 14, 15 and its Implementation Guide, 17, 18, 19, 27, 28, 51, 52, 55, 58, 59, 61, 62, 63, 64, 83, 84, 85, 86, 87, 89,
+    91, 92 and Title 93, NDE Personnel Rules) is general education, finance, special education, school health, transportation or agency
+    procedure by its title; their text was not read.'
+- text: 'Statutes, chapter 79 (index fetched and read by section title; 1,607 rows). Seeded: 79-319 (the State Board''s additional powers, item (5) names career and technical education laws and funding). Not seeded: 79-318 (State Board of Education; powers; duties; fetched 2026-12-04 and read: its eight-item list and subdivisions use no CTE term, so it holds no CTE provision), 79-310 to 79-317 and 79-320 (the other sections the State Board''s Duties page cites for ''Act as the State Board of Vocational Education''; their titles use no CTE term and they were not read), 79-321 (State Board of Vocational Education; assumption of powers and duties; page fetched, it reads ''Repealed. Laws 2017, LB512, § 41.''), 79-760.03 (a technical advisory committee on assessment, not CTE), 79-1126 (Division of Vocational Rehabilitation) and the many sections with ''employ'' in the title (employment contracts, retirement). Sections whose titles use no CTE term were not read: a CTE provision in the body of a section with another title (school finance, teacher certification and endorsements, graduation requirements) would not have been found, because the Legislature''s keyword search is a POST form and the Fetcher sends GET only.'
+- text: 'Statutes, chapter 85 (index fetched and read by section title; 1,016 rows). Not seeded: 85-121.03 (appropriation for the Curtis
+    college) and 85-121.04 (program review of the Curtis college under the Coordinating Commission act), both fetched and neither uses
+    a CTE term; 85-929 (baccalaureate occupational, defined: baccalaureate program authorization is corpus 3); 85-932 and 85-934 (definitions
+    of continuing education and recreational courses); 85-959, 85-960 to 85-965 (community college role and mission assignments: 85-959
+    and 85-961 were read and use no CTE term, 85-962 is seeded, the rest were not read and are public service, transfer and academic
+    instruction by title); 85-1543 (community college funding distribution, read, no CTE term); 85-2003 to 85-2010 (Community College
+    Gap Assistance Program, aid paid to students: student aid, corpus 5) and 85-3005 (community college scholarships: student aid, corpus
+    5); 85-1608 to 85-1651 (private postsecondary career schools: private school licensing, not CTE under Perkins V). Chapters other
+    than 79 and 85 were not indexed (no chapter index for them was fetched): the apprenticeship statutes of the labor chapter would
+    be out of scope in any case.'
+- text: 'State Board of Education policies (education.ne.gov/stateboard/state-board-of-education-bylaws-and-policies/, model-policies
+    and position-statements pages, fetched). The Bylaws (January 2024), Board Operating Policies (revised December 2025), Position Statements
+    (March 2024) and Model Policies (approved April 2025) PDFs were fetched and searched for ''career and technical'', ''career education'',
+    ''technical education'', ''vocational'' and ''CTE'': no hit in the Bylaws, Position Statements or Model Policies; the Board Operating
+    Policies'' only hits are Vocational Rehabilitation records and a historical note about a deleted vocational advisory council. The
+    Agency Management Policies file linked is ''Proposed Revisions October 2026'' (proposed, not in force) and its only hit is Vocational
+    Rehabilitation. None is seeded. The Board''s Duties page lists ''Act as the State Board of Vocational Education'' with statutory
+    references 79-310 to 79-321 (79-321 is repealed).'
+- text: 'Executive orders: no page fetched in this run lists or links the Governor''s executive orders, so none was searched or seeded.
+    The owner must supply the Governor''s executive order index address if one on CTE is wanted.'
+- text: 'Coordinating Commission for Postsecondary Education (CCPE): the CTE Administrators'' Guide says postsecondary CTE program approval
+    runs through CCPE''s existing program approval process, and statute 85-3111 and 85-1539 name the Commission. No CCPE page or policy
+    was fetched (no CCPE address is printed on a page fetched in this run), so no CCPE program-approval policy is seeded. Academic program
+    approval is corpus 3 in any case.'
+- text: 'WIOA: the DOL WIOA State Plan Portal was not requested (its address is not printed on any page fetched in this run). The research
+    lead says Nebraska''s 2024 WIOA plan is combined without Perkins, which this run did not confirm.'
+- text: 'Teacher Certification guidance documents (education.ne.gov/guidance/teacher-certification, fetched): 30 documents are listed.
+    Seeded: Instructions: Career Education Teaching Permit Initial and Renewal. The rest are general certification instructions and
+    forms (first certificate, renewal, reciprocity, fingerprinting, military, postsecondary and special education permits, and so on)
+    and are out as general teacher licensure. The permit instructions refer to the Teacher Certification Manual and to the form ''School
+    System Verification for Career Education Permit NDE 20-023'', neither fetched (no address for them is printed on a page fetched
+    in this run); a form would be a stub.'
+- text: 'Private Postsecondary Career Schools (PPCS) and Veterans Education, Adult Education and GED, Special Education and Vocational
+    Rehabilitation program pages in the site menu: adult education under WIOA Title II is corpus 2, private career school licensing
+    and VR are not CTE. Not fetched.'

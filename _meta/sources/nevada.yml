@@ -1,0 +1,998 @@
+# Nevada seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Nevada files Perkins alone (its own four-year State Plan), so its plan is cut from the Department's own PDF, not from the DOL WIOA portal.
+# The plan PDF and the Department's procedure files are on the Department's content host (webapp-strapi-paas-prod-nde-001.azurewebsites.net), whose
+# addresses the Department's own pages (doe.nv.gov) print as links.
+# Statutes and rules are the Nevada Legislature's chapter pages (NRS and NAC), one page per chapter, windows-1252. The plan PDF's own link annotations print
+# the NRS 388 and NAC 389 pages (https://www.leg.state.nv.us/NRS/NRS-388.html and /nac/NAC-389.html); the other chapter pages (NRS 232, 387, 389, 391, 392
+# and NAC 390) were requested from addresses the chapter pages' own markup prints (href="NRS-389.html#..." and "NAC-390.html"), which is the pattern used here.
+# A section range is one entry; a whole division is one only where every section is CTE (NRS 388.340-388.402, NAC 389.800-389.817).
+# Statute and rule slices (slice: section_start, section_end_before) are cut from the rendered page: the revision stamp and chapter heading it prints first are
+# kept, then the lines from the first that begins with section_start to the line before the first later one that begins with section_end_before ("(end of file)"
+# = to the last line). The page's table-of-contents rows are skipped.
+# Plan slices are strings printed in `pdftotext -layout` output of the plan PDF (the state's hook cuts at the first printed section_start after the table of
+# contents and stops before section_end_before). The Plan Guide's prompts, set in bold above each answer, are removed by the shared perkins_pdf reader (see nevada.py).
+# The OWINN page (owinn.nv.gov) address is printed on the Department's work-based learning page; the Department's IRC memorandum is linked from the same page.
+# Nothing was refused or blocked on any host. No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
+sources:
+- id: nv-perkins-plan-cover
+  sha256: "d7df779fe8e6f2c048f373280cab0ea23b45f007f9eb0d4169b26383a32c23bd"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/2024_nevada_perkins_v_four_year_state_plan_f94aed29bb.pdf
+  format: pdf
+  citation: Nevada Perkins V State Plan, July 1, 2024 - June 30, 2028, title pages, table of contents and introduction
+  title: Nevada’s State Plan
+  doc_type: perkins_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO), which the
+    plan calls 'the designee for the eligible agency' (the State Board is the sole state agency for CTE under NRS 388.360); plan approved by the Nevada State Board of Education
+    on March 27, 2024, and filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: Nevada’s State Plan
+    section_end_before: II. NARRATIVE DESCRIPTIONS
+  why_relevant: 'Nevada files Perkins V as its own four-year State Plan (the plan says Nevada''s WIOA State Plan was being updated at
+    the same time as a separate document; no WIOA portal address is printed on any page fetched in this run), so the source of record
+    is the Department''s own file, one PDF, cut at the Plan Guide''s own blocks (spec, Perkins plans 1, 4). The title pages (effective
+    July 1, 2024 through June 30, 2028; approved by the State Board on March 27, 2024; the Board''s and the Department''s leaders; vision
+    and mission), the table of contents and the introduction (what Perkins V changed, the Department''s values, the contact for the
+    plan). The plan''s section I (the Plan Guide''s cover-page form: eligible agency, certifying officer, plan type) is not printed
+    in the PDF, which has no such form; see the left_out item on it.'
+  currency_note: 'Read from the plan PDF that the Department''s Perkins V page links as ''Perkins V State Plan'', fetched through the
+    Fetcher on 2026-12-04 (69 pages, Last-Modified 2024-07-29; title page ''Effective: July 1, 2024, through June 30, 2028''; ''Approved
+    by the Nevada State Board of Education on March 27, 2024''). No later revision is posted on that page (UNVERIFIED anywhere else:
+    ED''s log-in portal is the only other place it could be shown).'
+- id: nv-perkins-plan-a
+  sha256: "d7df779fe8e6f2c048f373280cab0ea23b45f007f9eb0d4169b26383a32c23bd"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/2024_nevada_perkins_v_four_year_state_plan_f94aed29bb.pdf
+  format: pdf
+  citation: Nevada Perkins V State Plan, July 1, 2024 - June 30, 2028, II.A Plan Development and Consultation
+  title: A. Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO), which the
+    plan calls 'the designee for the eligible agency' (the State Board is the sole state agency for CTE under NRS 388.360); plan approved by the Nevada State Board of Education
+    on March 27, 2024, and filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: II. NARRATIVE DESCRIPTIONS
+    section_end_before: B. Program Administration and Implementation
+  why_relevant: 'Nevada files Perkins V as its own four-year State Plan (the plan says Nevada''s WIOA State Plan was being updated at
+    the same time as a separate document; no WIOA portal address is printed on any page fetched in this run), so the source of record
+    is the Department''s own file, one PDF, cut at the Plan Guide''s own blocks (spec, Perkins plans 1, 4). Block II.A with the section
+    II heading: the stakeholders and state agencies consulted (GOED, GOWINN, NSHE, the AEFLA state director), the 2023-24 meetings and
+    the public posting from January 10 to February 10, 2024, the Governor''s review, and the opportunities for public comment.'
+  currency_note: 'Read from the plan PDF that the Department''s Perkins V page links as ''Perkins V State Plan'', fetched through the
+    Fetcher on 2026-12-04 (69 pages, Last-Modified 2024-07-29; title page ''Effective: July 1, 2024, through June 30, 2028''; ''Approved
+    by the Nevada State Board of Education on March 27, 2024''). No later revision is posted on that page (UNVERIFIED anywhere else:
+    ED''s log-in portal is the only other place it could be shown).'
+- id: nv-perkins-plan-b
+  sha256: "d7df779fe8e6f2c048f373280cab0ea23b45f007f9eb0d4169b26383a32c23bd"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/2024_nevada_perkins_v_four_year_state_plan_f94aed29bb.pdf
+  format: pdf
+  citation: Nevada Perkins V State Plan, July 1, 2024 - June 30, 2028, II.B Program Administration and Implementation
+  title: B. Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO), which the
+    plan calls 'the designee for the eligible agency' (the State Board is the sole state agency for CTE under NRS 388.360); plan approved by the Nevada State Board of Education
+    on March 27, 2024, and filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - programs-of-study
+  - program-approval
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: B. Program Administration and Implementation
+    section_end_before: C. Fiscal Responsibility
+  why_relevant: 'Nevada files Perkins V as its own four-year State Plan (the plan says Nevada''s WIOA State Plan was being updated at
+    the same time as a separate document; no WIOA portal address is printed on any page fetched in this run), so the source of record
+    is the Department''s own file, one PDF, cut at the Plan Guide''s own blocks (spec, Perkins plans 1, 4). Block II.B, the longest:
+    the state''s vision and strategic goals, workforce-development alignment with GOWINN and the workforce boards, use of state leadership
+    funds, the programs of study and the Quality Program Standards, the process and criteria for approving local programs, dual and
+    concurrent enrollment, special-population strategies and the preparation of teachers and faculty. The federal Plan Guide''s prompts
+    are left out of the text.'
+  currency_note: 'Read from the plan PDF that the Department''s Perkins V page links as ''Perkins V State Plan'', fetched through the
+    Fetcher on 2026-12-04 (69 pages, Last-Modified 2024-07-29; title page ''Effective: July 1, 2024, through June 30, 2028''; ''Approved
+    by the Nevada State Board of Education on March 27, 2024''). No later revision is posted on that page (UNVERIFIED anywhere else:
+    ED''s log-in portal is the only other place it could be shown).'
+- id: nv-perkins-plan-c
+  sha256: "d7df779fe8e6f2c048f373280cab0ea23b45f007f9eb0d4169b26383a32c23bd"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/2024_nevada_perkins_v_four_year_state_plan_f94aed29bb.pdf
+  format: pdf
+  citation: Nevada Perkins V State Plan, July 1, 2024 - June 30, 2028, II.C Fiscal Responsibility
+  title: C. Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO), which the
+    plan calls 'the designee for the eligible agency' (the State Board is the sole state agency for CTE under NRS 388.360); plan approved by the Nevada State Board of Education
+    on March 27, 2024, and filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: C. Fiscal Responsibility
+    section_end_before: D. Accountability for Results
+  why_relevant: 'Nevada files Perkins V as its own four-year State Plan (the plan says Nevada''s WIOA State Plan was being updated at
+    the same time as a separate document; no WIOA portal address is printed on any page fetched in this run), so the source of record
+    is the Department''s own file, one PDF, cut at the Plan Guide''s own blocks (spec, Perkins plans 1, 4). Block II.C: the criteria
+    and process for approving eligible recipients, how Perkins V funds are distributed between secondary and postsecondary recipients
+    (the state leadership and reserve shares, the size, scope and quality definition), the allocation formulas, waivers, the reserve
+    fund process and the state''s fiscal effort baseline.'
+  currency_note: 'Read from the plan PDF that the Department''s Perkins V page links as ''Perkins V State Plan'', fetched through the
+    Fetcher on 2026-12-04 (69 pages, Last-Modified 2024-07-29; title page ''Effective: July 1, 2024, through June 30, 2028''; ''Approved
+    by the Nevada State Board of Education on March 27, 2024''). No later revision is posted on that page (UNVERIFIED anywhere else:
+    ED''s log-in portal is the only other place it could be shown).'
+- id: nv-perkins-plan-d
+  sha256: "d7df779fe8e6f2c048f373280cab0ea23b45f007f9eb0d4169b26383a32c23bd"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/2024_nevada_perkins_v_four_year_state_plan_f94aed29bb.pdf
+  format: pdf
+  citation: Nevada Perkins V State Plan, July 1, 2024 - June 30, 2028, II.D Accountability for Results (with Exhibit A, Public Comment)
+  title: D. Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO), which the
+    plan calls 'the designee for the eligible agency' (the State Board is the sole state agency for CTE under NRS 388.360); plan approved by the Nevada State Board of Education
+    on March 27, 2024, and filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - special-populations
+  - credentials
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: D. Accountability for Results
+    section_end_before: III. ASSURANCES, CERTIFICATIONS, AND OTHER FORMS
+  why_relevant: 'Nevada files Perkins V as its own four-year State Plan (the plan says Nevada''s WIOA State Plan was being updated at
+    the same time as a separate document; no WIOA portal address is printed on any page fetched in this run), so the source of record
+    is the Department''s own file, one PDF, cut at the Plan Guide''s own blocks (spec, Perkins plans 1, 4). Block II.D: the program
+    quality indicators the state chose, the state-determined performance levels with their baselines and growth targets for each secondary
+    and postsecondary core indicator, the procedure and public comment behind them, how the state will address performance gaps, and
+    Exhibit A (the summary of public comments and the state''s responses), which the plan prints after block D.'
+  currency_note: 'Read from the plan PDF that the Department''s Perkins V page links as ''Perkins V State Plan'', fetched through the
+    Fetcher on 2026-12-04 (69 pages, Last-Modified 2024-07-29; title page ''Effective: July 1, 2024, through June 30, 2028''; ''Approved
+    by the Nevada State Board of Education on March 27, 2024''). No later revision is posted on that page (UNVERIFIED anywhere else:
+    ED''s log-in portal is the only other place it could be shown).'
+- id: nv-perkins-plan-budget
+  sha256: "d7df779fe8e6f2c048f373280cab0ea23b45f007f9eb0d4169b26383a32c23bd"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/2024_nevada_perkins_v_four_year_state_plan_f94aed29bb.pdf
+  format: pdf
+  citation: Nevada Perkins V State Plan, July 1, 2024 - June 30, 2028, IV.B Budget Form
+  title: B. Budget Form
+  doc_type: perkins_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO), which the
+    plan calls 'the designee for the eligible agency' (the State Board is the sole state agency for CTE under NRS 388.360); plan approved by the Nevada State Board of Education
+    on March 27, 2024, and filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: B. Budget Form
+    section_end_before: V. STATE DETERMINED PERFORMANCE LEVELS
+  why_relevant: 'Nevada files Perkins V as its own four-year State Plan (the plan says Nevada''s WIOA State Plan was being updated at
+    the same time as a separate document; no WIOA portal address is printed on any page fetched in this run), so the source of record
+    is the Department''s own file, one PDF, cut at the Plan Guide''s own blocks (spec, Perkins plans 1, 4). Form IV.B, the state''s
+    FY24 budget: the Perkins V allocation of $12,351,751 split among state administration, state leadership, institutions, local formula
+    distribution, the reserve and the state match. A one-year figure set, held as the plan prints it. Section IV.A (the Guide''s instructions)
+    and sections III (the Guide''s assurances and certifications) are the federal Plan Guide''s own wording and are left out; see left_out.'
+  currency_note: 'Read from the plan PDF that the Department''s Perkins V page links as ''Perkins V State Plan'', fetched through the
+    Fetcher on 2026-12-04 (69 pages, Last-Modified 2024-07-29; title page ''Effective: July 1, 2024, through June 30, 2028''; ''Approved
+    by the Nevada State Board of Education on March 27, 2024''). No later revision is posted on that page (UNVERIFIED anywhere else:
+    ED''s log-in portal is the only other place it could be shown).'
+- id: nv-perkins-plan-sdpl
+  sha256: "d7df779fe8e6f2c048f373280cab0ea23b45f007f9eb0d4169b26383a32c23bd"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/2024_nevada_perkins_v_four_year_state_plan_f94aed29bb.pdf
+  format: pdf
+  citation: Nevada Perkins V State Plan, July 1, 2024 - June 30, 2028, V.B State Determined Performance Levels (SDPL) Form
+  title: B. State Determined Performance Levels (SDPL) Form
+  doc_type: perkins_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO), which the
+    plan calls 'the designee for the eligible agency' (the State Board is the sole state agency for CTE under NRS 388.360); plan approved by the Nevada State Board of Education
+    on March 27, 2024, and filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - accountability
+  - special-populations
+  - credentials
+  - work-based-learning
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  slice:
+    section_start: B. State Determined Performance Levels (SDPL) Form
+    section_end_before: (end of file)
+  why_relevant: 'Nevada files Perkins V as its own four-year State Plan (the plan says Nevada''s WIOA State Plan was being updated at
+    the same time as a separate document; no WIOA portal address is printed on any page fetched in this run), so the source of record
+    is the Department''s own file, one PDF, cut at the Plan Guide''s own blocks (spec, Perkins plans 1, 4). Form V.B: the baseline and
+    the state-determined levels of performance by program year for the secondary and postsecondary core indicators. Section V.A (the
+    Guide''s instructions) is left out.'
+  currency_note: 'Read from the plan PDF that the Department''s Perkins V page links as ''Perkins V State Plan'', fetched through the
+    Fetcher on 2026-12-04 (69 pages, Last-Modified 2024-07-29; title page ''Effective: July 1, 2024, through June 30, 2028''; ''Approved
+    by the Nevada State Board of Education on March 27, 2024''). No later revision is posted on that page (UNVERIFIED anywhere else:
+    ED''s log-in portal is the only other place it could be shown).'
+- id: nv-nrs-388-cte
+  sha256: "12824370353ee692a9f43ecebf31e396ce7f0c7741c2b289ebfe05c2bdc99419"
+  url: https://www.leg.state.nv.us/NRS/NRS-388.html
+  format: html
+  citation: NRS 388.340 - 388.402
+  title: 'NRS 388.340 - 388.402: Career and Technical Education'
+  identity_text: Superintendent of Public Instruction to employ personnel for positions approved by State Board to carry out career
+    and technical education
+  doc_type: statute
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes, as published on the Legislature's website)
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - educators
+  - level-secondary
+  - level-middle-grades
+  slice:
+    section_start: CAREER AND TECHNICAL EDUCATION
+    section_end_before: PUPILS WHO ARE ENGLISH LEARNERS
+  why_relevant: 'The state''s CTE division of the public instruction chapter, taken whole (every section is CTE law; spec, Corpus rules
+    4): the State Board is ''the sole state agency responsible for the administration of career and technical education'' (NRS 388.360)
+    with its powers over policies, regulations and teachers; the Superintendent''s CTE personnel and the person who oversees CTE programs
+    (388.340, 388.342); the gift fund (388.365); programs established by school districts and the advisory technical skills committees
+    (388.380, 388.385); grants to school districts, charter schools and pupil organizations and the criteria set by regulation (388.390
+    to 388.400); and the career pathways program and the Career Pathways Oversight Committee (388.401, 388.402).'
+- id: nv-nrs-388-223
+  sha256: "12824370353ee692a9f43ecebf31e396ce7f0c7741c2b289ebfe05c2bdc99419"
+  url: https://www.leg.state.nv.us/NRS/NRS-388.html
+  format: html
+  citation: NRS 388.223
+  title: 'NRS 388.223: Teacher Academy College Pathway Program'
+  identity_text: 'Teacher Academy College Pathway Program: Required in certain schools within large school districts'
+  doc_type: statute
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes, as published on the Legislature's website)
+  tags:
+  - educators
+  - programs-of-study
+  - work-based-learning
+  - credit-transfer
+  - level-secondary
+  slice:
+    section_start: 'NRS 388.223 '
+    section_end_before: 'NRS 388.224 '
+  why_relevant: 'A CTE pathway the Department lists on its CTE pages: the large-district teacher academy at each high school, which
+    a pupil completes with at least 2 academic years in a program of career and technical education established under NRS 388.380 (or
+    approved dual credit courses) and 15 hours of work-based learning, with up to 12 units of dual credit, and the State Board''s duty
+    to adopt regulations for its curriculum (subsection 7). Taken as one section slice of a general chapter (spec, Corpus rules 4).'
+- id: nv-nrs-389-167
+  sha256: "d715c3a2dbeadadd7b5eaf1f6285f58ba69a06d30f5f6619d57966d7fb2f1ec6"
+  url: https://www.leg.state.nv.us/NRS/NRS-389.html
+  format: html
+  citation: NRS 389.167 - 389.169
+  title: 'NRS 389.167 - 389.169: Credit toward graduation from high school for completion of work-based learning program'
+  identity_text: Credit toward graduation from high school for completion of work-based learning program
+  doc_type: statute
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes, as published on the Legislature's website)
+  tags:
+  - work-based-learning
+  - program-approval
+  - funding
+  - credit-transfer
+  - level-secondary
+  slice:
+    section_start: 'NRS 389.167 '
+    section_end_before: 'NRS 389.171 '
+  why_relevant: 'Work-based learning programs in school districts: credit toward graduation, the application a district makes
+    to offer a program (389.167 subsection 2 prints it as made ''to and with the approval of the Superintendent of Public Instruction''; NAC
+    389.825 has the State Board consider it) and what a program must include (389.167), liability insurance for a pupil (389.168) and grants from
+    the Department with the State Board''s list of fields, trades or occupations (389.169). NAC 389.825 and 389.826 and the Department''s
+    work-based learning guide implement them.'
+- id: nv-nrs-391-019
+  sha256: "d365d8f748fb9ee524545589d022e4e84adcba5e93b850a4d9c5bcfd5c8e283f"
+  url: https://www.leg.state.nv.us/NRS/NRS-391.html
+  format: html
+  citation: NRS 391.019
+  title: 'NRS 391.019: Regulations prescribing qualifications for licensure; endorsements'
+  identity_text: Regulations prescribing qualifications for licensure; fields of specialization in teaching; endorsements
+  doc_type: statute
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes, as published on the Legislature's website)
+  tags:
+  - educators
+  - level-secondary
+  slice:
+    section_start: 'NRS 391.019 '
+    section_end_before: 'NRS 391.021 '
+  why_relevant: 'The regulations the Commission must adopt on licensure, including the qualifications for a secondary license with an
+    endorsement in career and technical education (subparagraph (5) of paragraph (a) of subsection 1, which lets work experience or a license in the CTE area satisfy the
+    application) and for a provisional license with an endorsement as a registered apprentice (paragraph (p)). Taken as one section
+    of the general licensure chapter, the unit a slice can be (spec, Out: general teacher licensure except its CTE-specific provisions).'
+- id: nv-nrs-232-975
+  sha256: "a4df136b5c0e09d56d086352169e87bcbb0c496885be292e4d86544c04da27ff"
+  url: https://www.leg.state.nv.us/NRS/NRS-232.html
+  format: html
+  citation: NRS 232.975
+  title: 'NRS 232.975: Executive Director: Duties'
+  identity_text: 'Executive Director: Duties'
+  doc_type: statute
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes, as published on the Legislature's website)
+  tags:
+  - governance
+  - credentials
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  slice:
+    section_start: 'NRS 232.975 '
+    section_end_before: 'NRS 232.980 '
+  why_relevant: 'The duties of the Executive Director of the Governor''s Office of Workforce Innovation that govern CTE: to define career
+    pathways and identify the priority pathways for secondary and postsecondary education (paragraph (b)), to discontinue pathways that
+    fail minimum standards (paragraph (c)), and to identify industry-recognized credentials in consultation with the Governor''s Workforce
+    Development Board (paragraph (d)), the identification NAC 389.800 subsection 10 refers to. Taken as one section of a general chapter.'
+- id: nv-nrs-232-985
+  sha256: "a4df136b5c0e09d56d086352169e87bcbb0c496885be292e4d86544c04da27ff"
+  url: https://www.leg.state.nv.us/NRS/NRS-232.html
+  format: html
+  citation: NRS 232.985 - 232.990
+  title: 'NRS 232.985 - 232.990: Career Pathways Demonstration Program'
+  identity_text: 'Career Pathways Demonstration Program: Establishment; administration'
+  doc_type: statute
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes, as published on the Legislature's website)
+  tags:
+  - governance
+  - work-based-learning
+  - programs-of-study
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  slice:
+    section_start: 'NRS 232.985 '
+    section_end_before: (end of file)
+  why_relevant: The Career Pathways Demonstration Program of the Governor's Office of Workforce Innovation (232.985, effective through
+    June 30, 2028) and the program to provide work-based learning opportunities for certain pupils, which the Office establishes in
+    coordination with the Department of Education, with dual credit for participating pupils (232.990). The last two sections of the
+    chapter page.
+- id: nv-nrs-387-050
+  sha256: "29bd644a3dc17f5c045d98741c6aa9edd3ae50ab1cd0a42067b7d553c5879bc5"
+  url: https://www.leg.state.nv.us/NRS/NRS-387.html
+  format: html
+  citation: NRS 387.050
+  title: 'NRS 387.050: Appropriations for career and technical education: Acceptance and disbursement of money'
+  identity_text: 'Appropriations for career and technical education: Acceptance and disbursement of money'
+  doc_type: statute
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes, as published on the Legislature's website)
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  - level-postsecondary
+  slice:
+    section_start: 'NRS 387.050 '
+    section_end_before: 'NRS 387.067 '
+  why_relevant: 'Nevada''s acceptance of the Vocational Education Act of 1963 and of federal money for career and technical education,
+    the State Board''s power to adopt regulations or establish policies for disbursing it, the State Treasurer as custodian and the
+    payment of state appropriations on the State Board''s regulations or policies, in the public school finance chapter. One section
+    slice (spec, Out: general K-12 finance except its CTE-specific provisions).'
+- id: nv-nrs-387-563
+  sha256: "29bd644a3dc17f5c045d98741c6aa9edd3ae50ab1cd0a42067b7d553c5879bc5"
+  url: https://www.leg.state.nv.us/NRS/NRS-387.html
+  format: html
+  citation: NRS 387.563
+  title: 'NRS 387.563: Acquisition of facility or project for career and technical education'
+  identity_text: Acquisition of facility or project for career and technical education
+  doc_type: statute
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes, as published on the Legislature's website)
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  slice:
+    section_start: 'NRS 387.563 '
+    section_end_before: 'NRS 387.571 '
+  why_relevant: 'A school district''s acquisition of a facility or project for career and technical education: the requirements of the
+    compact, the advisory council and the agreements with the community and businesses it authorizes. One section slice of the finance
+    chapter.'
+- id: nv-nrs-392-455
+  sha256: "6b5e704e611fc41019048afc7da3746856690512868236da042ad983bfa2c58d"
+  url: https://www.leg.state.nv.us/NRS/NRS-392.html
+  format: html
+  citation: NRS 392.455
+  title: 'NRS 392.455: Devices for protection of eyes required in certain classes'
+  identity_text: Devices for protection of eyes required in certain classes
+  doc_type: statute
+  jurisdiction: nevada
+  issuing_body: Nevada Legislature (Nevada Revised Statutes, as published on the Legislature's website)
+  tags:
+  - program-approval
+  - level-secondary
+  slice:
+    section_start: 'NRS 392.455 '
+    section_end_before: PARENTAL INVOLVEMENT AND FAMILY ENGAGEMENT
+  why_relevant: 'A safety requirement tied to CTE programs: where a school district or charter school has established a program in career
+    and technical education, teachers and pupils in its classes must wear eye protection while using power tools, torches or other dangerous
+    equipment. The Department''s Quality Program Review names NRS and NAC safety requirements as its second phase. One section slice
+    of the pupils chapter.'
+- id: nv-nac-389-562
+  sha256: "21671b14aace7d7ff0bd7e927da5580e293b4689becd934c1865eedf98fbf40e"
+  url: https://www.leg.state.nv.us/nac/NAC-389.html
+  format: html
+  citation: NAC 389.562 - 389.566
+  title: 'NAC 389.562 - 389.566: Program of study in career and technical education that includes apprenticeship or paid work experience'
+  identity_text: 'Program of study in career and technical education that includes apprenticeship or paid work experience: Requirements;
+    participation'
+  doc_type: rule
+  jurisdiction: nevada
+  issuing_body: Nevada State Board of Education and Department of Education (Nevada Administrative Code, as codified and published on
+    the Legislature's website)
+  tags:
+  - work-based-learning
+  - programs-of-study
+  - educators
+  - level-secondary
+  slice:
+    section_start: 'NAC 389.562 '
+    section_end_before: 'NAC 389.568 '
+  why_relevant: 'Three rules for a CTE program of study that includes an apprenticeship or paid work experience: the requirements and
+    who may participate (562), the duties of the teacher of record (564) and of the employer (566). The apprenticeship rules of NRS
+    610 are out of scope; these are the school-side rules.'
+- id: nv-nac-389-672
+  sha256: "21671b14aace7d7ff0bd7e927da5580e293b4689becd934c1865eedf98fbf40e"
+  url: https://www.leg.state.nv.us/nac/NAC-389.html
+  format: html
+  citation: NAC 389.672 - 389.673
+  title: 'NAC 389.672 - 389.673: Academic credit for a course of study in career and technical education'
+  identity_text: 'Academic credit for a course of study in career and technical education: Limitations and prerequisites'
+  doc_type: rule
+  jurisdiction: nevada
+  issuing_body: Nevada State Board of Education and Department of Education (Nevada Administrative Code, as codified and published on
+    the Legislature's website)
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  slice:
+    section_start: 'NAC 389.672 '
+    section_end_before: 'NAC 389.674 '
+  why_relevant: 'When a CTE course of study may earn academic credit toward graduation (672): the credits a pupil may earn in English,
+    mathematics, science and health, the committee that verifies the course, the State Board of Education''s approval, the Superintendent''s
+    approval of a curriculum the Board approved for another district, the notice to the pupil and the minimum credits in each academic
+    area; and the review of each approved course at least once every 3 years (673). The Department''s academic credit manual implements
+    them.'
+- id: nv-nac-389-800
+  sha256: "21671b14aace7d7ff0bd7e927da5580e293b4689becd934c1865eedf98fbf40e"
+  url: https://www.leg.state.nv.us/nac/NAC-389.html
+  format: html
+  citation: NAC 389.800 - 389.817
+  title: 'NAC 389.800 - 389.817: Program of Career and Technical Education'
+  identity_text: General requirements for program
+  doc_type: rule
+  jurisdiction: nevada
+  issuing_body: Nevada State Board of Education and Department of Education (Nevada Administrative Code, as codified and published on
+    the Legislature's website)
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - credentials
+  - educators
+  - accountability
+  - funding
+  - level-secondary
+  - level-middle-grades
+  slice:
+    section_start: 'NAC 389.800 '
+    section_end_before: WORK-BASED LEARNING PROGRAMS
+  why_relevant: 'The State Board''s CTE rule division, taken whole: the general requirements for a program (state standards and industry
+    collaboration, employability skills, the end-of-program assessment or a credential, the teacher''s endorsement, the CTE student
+    organizations, the certificate), the programs of study a district may offer, as the rule lists them (803), the Department''s reporting
+    system (805), joint technical skills committees and councils (810) and the criteria for grants (817).'
+- id: nv-nac-389-825
+  sha256: "21671b14aace7d7ff0bd7e927da5580e293b4689becd934c1865eedf98fbf40e"
+  url: https://www.leg.state.nv.us/nac/NAC-389.html
+  format: html
+  citation: NAC 389.825 - 389.827
+  title: 'NAC 389.825 - 389.827: Work-based learning programs'
+  identity_text: Contents of application to offer program; contents of report; consideration of application by State Board
+  doc_type: rule
+  jurisdiction: nevada
+  issuing_body: Nevada State Board of Education and Department of Education (Nevada Administrative Code, as codified and published on
+    the Legislature's website)
+  tags:
+  - work-based-learning
+  - program-approval
+  - educators
+  - level-secondary
+  - level-middle-grades
+  slice:
+    section_start: 'NAC 389.825 '
+    section_end_before: COMPETENCY-BASED EDUCATION
+  why_relevant: 'The State Board''s rules for work-based learning programs under NRS 389.167: what a district''s application and report
+    must contain and how the Board considers them (825), the authorized subject matter by grade band, the pupil''s application, credit
+    and the work-site requirements (826) and the duties of the coordinator (827).'
+- id: nv-nac-390-560
+  sha256: "b902934b5dd8f75bc2b5c777905da8bf667e3333d3d8bd9c754d99d5aea77765"
+  url: https://www.leg.state.nv.us/nac/NAC-390.html
+  format: html
+  citation: NAC 390.560
+  title: 'NAC 390.560: Requirements for endorsement indicating successful completion of program of career and technical education'
+  identity_text: Requirements for endorsement indicating successful completion of program of career and technical education
+  doc_type: rule
+  jurisdiction: nevada
+  issuing_body: Nevada State Board of Education and Department of Education (Nevada Administrative Code, as codified and published on
+    the Legislature's website)
+  tags:
+  - credentials
+  - programs-of-study
+  - level-secondary
+  slice:
+    section_start: 'NAC 390.560 '
+    section_end_before: (end of file)
+  why_relevant: What a pupil must do to earn the endorsement on a high school diploma that shows completion of a CTE program of study
+    (the only section of the chapter on CTE; the chapter's diploma rules mention CTE courses only as one option among others and are
+    left out).
+- id: nv-cte-course-catalog-2026-27
+  sha256: "133bb259edee2fdf29c361c996f4739c28017c957611d3b33699c54bf4a68fca"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/fy27_nv_cte_catalog_directory_0569376cb7.pdf
+  format: pdf
+  citation: Nevada CTE Course Catalog 2026-27 (March 10, 2026)
+  title: Nevada Career and Technical Education Course Catalog 2026-2027
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO)
+  tags:
+  - program-approval
+  - programs-of-study
+  - credentials
+  - level-secondary
+  - level-middle-grades
+  why_relevant: 'The state''s designation list of CTE courses and programs of study, held at the newest edition (150 pages). It ''shall
+    be used as the sole resource for school districts and public charter schools to determine CTE courses and course sequences for all
+    middle and high schools'', a program must be in it to be funded by state grants (the Department''s grants page), and a new course
+    enters it through the Department''s application process. Per program: description, core sequence, concurrent and complementary courses,
+    state skill standards and course data. Earlier editions (2022-23 to 2025-26) and change notices are superseded and left out.'
+- id: nv-cte-academic-credit-manual
+  sha256: "e6ff61539bcaa16a5384fe8bc732efc0f375a71db708d7e4a976f5420e2a5f9d"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/CTE_for_Academic_Credit_Procedural_Manual_July2022_Form_ADA_d68a144092.pdf
+  format: pdf
+  citation: Academic Credit for CTE Coursework, procedural manual (July 2022)
+  title: Academic Credit for Career and Technical Education Coursework
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO)
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  why_relevant: 'The Department''s procedure for a district''s application to the State Board of Education to award academic credit
+    for CTE coursework under NAC 389.672 and 389.673: the credits that may be earned, the alignment committee, the alignment document
+    the manual provides and the documents to submit. Its subtitle says ''Procedural Recommendations''; it is held as the procedure the
+    rule''s application runs on (owner decision: see the report).'
+  identity_text: Academic Credit for Career and Technical Education Coursework
+- id: nv-cte-work-based-learning-guide
+  sha256: "955d39e52b86c3b2078503f949e7e9c8e6195d442251f871540d9cb2f3313c8d"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/User_Guide_to_WBL_7d68821f31.pdf
+  format: pdf
+  citation: 'Guide to Work-Based Learning: Policy and Practice for Secondary Education (2023)'
+  title: GUIDE TO WORK-BASED LEARNING
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO)
+  tags:
+  - work-based-learning
+  - program-approval
+  - educators
+  - level-secondary
+  why_relevant: 'The Department''s guide for districts that offer work-based learning, under the authority it cites (NRS 389.167, NAC
+    389.825 and NAC 389.562 - 389.566): definitions, the district application process, requirements for coordinators, the student training
+    plan and agreement, employer hosts and reporting. The Department''s WBL page says districts that offer work-based learning ''are
+    required to develop and maintain'' a program ''in accordance with'' the statutes and the Department''s guidance.'
+  identity_text: GUIDE TO WORK-BASED LEARNING
+- id: nv-perkins-data-handbook
+  sha256: "292804097df75452f4a7c72b76e103bf61d8603d3c2bbf5c9455c94e721acf30"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/programdoc_0776889c82.pdf
+  format: pdf
+  citation: Nevada Perkins V Data Operational Handbook (T.R. 2026)
+  title: Nevada, Perkins V Data Operational Handbook
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO)
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'The Department''s operating procedure for CTE data collection and accountability: the secondary and postsecondary timelines,
+    the definitions and the Perkins V performance indicators as Nevada measures them. Linked from the Department''s accountability page
+    as the ''Perkins V CTE Data Manual''.'
+  identity_text: Perkins V Data
+- id: nv-cte-state-uses-of-funds-fy26
+  sha256: "330c505df504b595762c519a7ff843506a141270b3d123da2e9b543e90b70bdf"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/fy26_state_use_of_funds_guidance_0ab280d10b.pdf
+  format: pdf
+  citation: FY26 Uses of Funds Guidance, State Career and Technical Education Funds
+  title: FY26 Uses of Funds Guidance
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO)
+  tags:
+  - funding
+  - level-secondary
+  - level-middle-grades
+  why_relevant: The Department's allowable-uses guidance for the State Allocation Grant and the State Competitive Grant, which 'supports
+    state regulations tied to the funding source'; the Department 'has the ultimate authority for expenditures'. Held at the newest
+    year.
+  identity_text: State Career and Technical Education Funds
+- id: nv-cte-perkins-uses-of-funds-fy26
+  sha256: "cc506e6d2f5c8892fc5bae8e9a2d76c52010269379ecada77f04e99961ea683c"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/fy26_carl_d_perkins_uses_of_funds_guidance_e51dc5bfa4.pdf
+  format: pdf
+  citation: FY26 Uses of Funds Guidance, Carl D. Perkins Career and Technical Education Funds
+  title: FY26 Uses of Funds Guidance
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO)
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'The Department''s allowable-uses guidance for federal Perkins V grants (local formula, corrections, reserve competitive,
+    non-traditional training and employment, special populations): a Comprehensive Local Needs Assessment must be approved first and
+    requests must align to its priorities. Held at the newest year.'
+  identity_text: Carl D. Perkins Career and Technical Education Funds
+- id: nv-cte-program-addition-notification
+  sha256: "268e2238605f4cbdcae5cb8445890b478c3a2c0d40b641405cfe5505923822ba"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/program_opening_procedures_08_2024_2e95712d7a.pdf
+  format: pdf
+  citation: State Notification of Local CTE Program Addition (Rev. 8/2024)
+  title: State Notification of Local Career and Technical Education (CTE) Program Addition
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO)
+  tags:
+  - program-approval
+  - accountability
+  - funding
+  - level-secondary
+  why_relevant: The notification a school district or charter school must make to the Department by February 1 to open a new program
+    of study listed in the CTE Course Catalog, without which its enrollment is not counted for accountability and funding the next year
+    ('must notify ... is required'); the form's questions are printed in the file.
+- id: nv-cte-program-closure-notification
+  sha256: "3c07d3e789f2786b357547bb471adf04378c2d0129beadd5c73a610ab55b8112"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/program_closure_notification_10_2024_63886b2268.pdf
+  format: pdf
+  citation: State Notification of Local CTE Program Closure and CTE Equipment Reallocation (Rev. 10/2024)
+  title: State Notification of Local Career and Technical Education (CTE) Program Closure and CTE Equipment Reallocation
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO)
+  tags:
+  - program-approval
+  - funding
+  - level-secondary
+  why_relevant: The notification a district or charter school must make when it intends to close a CTE program of study, with its plan
+    for current students, timeline and reallocation of CTE equipment bought with state or Perkins funds (CFR §200.313 and §200.314,
+    as the form cites them), which 'must be reallocated to other CTE programs'; the form's questions are printed in the file.
+- id: nv-cte-irc-guidance-memo-2025-09
+  sha256: "9ebbcf082435b0fd2af08d9ae7546b1790e2e50917d3ee0653313c77da8feef3"
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/september_2025_irc_guidance_memo_0c0e539e52.pdf
+  format: pdf
+  citation: Memorandum, Industry Recognized Credential Updates, Nevada Department of Education (CRALEO) to Secondary Career and Technical
+    Education Directors, September 11, 2025
+  title: Industry Recognized Credential Updates
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO)
+  tags:
+  - credentials
+  - program-approval
+  - level-secondary
+  why_relevant: 'The Department''s instruction to secondary CTE directors on the Industry Recognized Credential list: an IRC earned
+    in lieu of the End of Program assessment for the Certificate of Skill Attainment must be on the list the Governor''s Office of
+    Workforce Innovation identifies under NRS 232.975, as regulation R019-24 (filed September 16, 2024) provides. It is the Department''s
+    statement of how that binding list is used in CTE; the list itself is the OWINN page (see watch-nv-owinn-irc and the left_out item
+    on the list).'
+- id: nv-cte-articulated-credit-mou
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/CTE_Articulated_Credit_Policy2014_4544228c1f.pdf
+  format: pdf
+  citation: Memorandum of Understanding between the Board of Regents of the Nevada System of Higher Education and the Nevada Department
+    of Education (August 1, 2024)
+  title: CTE Articulated Credit Policy (a Memorandum of Understanding)
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO)
+  tags:
+  - credit-transfer
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'The Department''s CTE College Credit page links this as ''CTE Articulated Credit Policy'': it is the memorandum under
+    which NSHE colleges award articulated college credit for a completed state-approved CTE program.'
+  stub: true
+  stub_reason: A memorandum of understanding between two parties, the Board of Regents of NSHE (for CSN, GBC, TMCC and WNC) and the
+    Department, entered on August 1, 2024 (six pages; fetched through the Fetcher on 2026-12-04, text layer present). The spec keeps
+    interagency agreements and memorandums as stubs (spec, Out; Corpus rules 6). Its link text on the Department's page calls it a policy;
+    the file prints 'MEMORANDUM OF UNDERSTANDING'.
+- id: nv-cte-wbl-application
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/Work_based_Learning_Application_a5f1094aaa.pdf
+  format: pdf
+  citation: Work-based Learning (WBL) Application (form)
+  title: Work-based Learning (WBL) Application
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO)
+  tags:
+  - work-based-learning
+  - program-approval
+  - level-secondary
+  why_relevant: The form a district or charter school submits to propose a work-based learning program under NRS 389.167 and NAC 389.825
+    (NRS 389.167 subsection 2 prints the application as made to and approved by the Superintendent of Public Instruction; NAC 389.825(3)
+    has the State Board consider it).
+  stub: true
+  stub_reason: A form for a district to fill in (four pages, a fillable PDF with form fields, fetched through the Fetcher on 2026-12-04).
+    Forms and blank templates are kept as stubs (spec, Out; Corpus rules 6). What the application must contain is in NAC 389.825 (nv-nac-389-825)
+    and the guide (nv-cte-work-based-learning-guide).
+- id: nv-cte-wbl-host-vetting-rubric
+  url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/Nevada_Employer_Host_Vetting_Rubric_1_280b3730a0.pdf
+  format: pdf
+  citation: Nevada Employer Host Vetting Rubric (form)
+  title: Nevada Employer Host Vetting Rubric
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education, Office of Career Readiness, Adult Learning, and Education Options (CRALEO)
+  tags:
+  - work-based-learning
+  - level-secondary
+  why_relevant: The rubric a district uses to evaluate an employer worksite before placing pupils in work-based learning.
+  stub: true
+  stub_reason: A blank form (one page, a fillable PDF with form fields, fetched through the Fetcher on 2026-12-04). Forms and blank
+    templates are kept as stubs (spec, Out; Corpus rules 6). The guide reproduces it as an appendix (nv-cte-work-based-learning-guide).
+- id: watch-nv-nde-perkins-v
+  url: https://doe.nv.gov/offices/craleo/cte/perkins-v
+  format: html
+  citation: Perkins V (Nevada Department of Education)
+  title: Perkins V (Nevada Department of Education)
+  doc_type: perkins_plan
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - governance
+  - accountability
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The Department''s Perkins V page: the plan link (''Perkins V State Plan''), the Nevada Perkins V State Plan strategic goals
+    and the revisions to them, and the Comprehensive Local Needs Assessment and Local Application. A new plan or revision is a seed-list change.'
+- id: watch-nv-nde-cte
+  url: https://doe.nv.gov/offices/craleo/cte
+  format: html
+  citation: Career and Technical Education (Nevada Department of Education)
+  title: Career and Technical Education (Nevada Department of Education)
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - governance
+  - program-approval
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The Department''s CTE index page: the career cluster pages, the course catalog, program resources, assessments, college
+    credit, accountability, grants administration, career guidance, CTSOs, middle school, Perkins V, TACPP and work-based learning.'
+- id: watch-nv-nde-program-resources
+  url: https://doe.nv.gov/offices/craleo/cte/program-resources-documents-and-publications/
+  format: html
+  citation: Program Resources, Documents, and Publications
+  title: Program Resources, Documents, and Publications
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - program-approval
+  - programs-of-study
+  recheck: monthly
+  watch_only: true
+  why_relevant: The index of the CTE Quality Program Review, the programs of study and program standards, the program addition and closure
+    notifications, program reference codes, curriculum frameworks, equipment lists and the academic credit manual.
+- id: watch-nv-nde-accountability
+  url: https://doe.nv.gov/offices/craleo/cte/accountability/
+  format: html
+  citation: CTE Accountability
+  title: CTE Accountability
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - accountability
+  recheck: monthly
+  watch_only: true
+  why_relevant: The index of the Perkins V Data Manual, the CAR report summaries, the data summary and the performance indicator links.
+- id: watch-nv-nde-grants-administration
+  url: https://doe.nv.gov/offices/craleo/cte/grants-administration/
+  format: html
+  citation: Grants Administration
+  title: Grants Administration
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - funding
+  recheck: monthly
+  watch_only: true
+  why_relevant: The index of the Perkins and state CTE grants, their uses of funds guidance, allocation tables and grants calendars.
+- id: watch-nv-nde-college-credit
+  url: https://doe.nv.gov/offices/craleo/cte/college-credit/
+  format: html
+  citation: CTE College Credit
+  title: CTE College Credit
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The index of the CTE College Credit system between NSHE and the Department: the memorandum, the questions and answers
+    and the four colleges'' pages.'
+- id: watch-nv-nde-work-based-learning
+  url: https://doe.nv.gov/offices/craleo/cte/work-based-learning/
+  format: html
+  citation: Work-based Learning
+  title: Work-based Learning
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - work-based-learning
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The index of the district work-based learning requirements: the user guide, the application and the employer host vetting
+    rubric.'
+- id: watch-nv-nde-cte-course-catalog
+  url: https://doe.nv.gov/offices/craleo/cte/cte-course-catalog/
+  format: html
+  citation: Career and Technical Education (CTE) Course Catalog
+  title: Career and Technical Education (CTE) Course Catalog
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - program-approval
+  - programs-of-study
+  recheck: monthly
+  watch_only: true
+  why_relevant: The index of the CTE Course Catalog editions and change notices; a new edition replaces the one held.
+- id: watch-nv-nde-state-board
+  url: https://doe.nv.gov/boards-commissions-councils/state-board-of-education
+  format: html
+  citation: Nevada State Board of Education
+  title: Nevada State Board of Education
+  doc_type: policy
+  jurisdiction: nevada
+  issuing_body: Nevada Department of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The State Board''s page: its statutory basis (NRS 385.021), vision and goals, strategic improvement plans and meeting
+    materials. It lists no CTE policy; a CTE policy added there is a seed-list change.'
+- id: watch-nv-owinn-irc
+  url: https://owinn.nv.gov/workforce-development-matters/nv-industry-recognized-credentials/
+  format: html
+  citation: Nevada's Industry Recognized Credentials (Governor's Office of Workforce Innovation)
+  title: Industry Recognized Credentials - OWINN
+  doc_type: procedure
+  jurisdiction: nevada
+  issuing_body: Governor's Office of Workforce Innovation (OWINN)
+  tags:
+  - credentials
+  - program-approval
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The page where OWINN publishes the Industry Recognized Credential list that NRS 232.975 has OWINN identify and that
+    NRS 388.392, NRS 388.395, NAC 389.800 and the Department''s IRC memorandum rely on: the definition, the minimum requirements, the
+    process for adding a credential and the update schedule (June 30 and December 30). Watched, not mirrored: the list itself is a
+    data application (see the left_out item), and a policy analyst reads the Department''s memorandum (nv-cte-irc-guidance-memo-2025-09)
+    for how CTE uses it.'
+left_out:
+- text: 'Perkins plan file, parts of the plan PDF not seeded: section III (assurances, certifications and the list of other forms with
+    their federal addresses), IV.A and V.A (the Plan Guide''s instructions for the budget and performance-level forms). They are the
+    federal Plan Guide''s own wording, not the state''s (spec, Perkins plans 2). The IV.B budget form is a one-year (FY24) figure set
+    and is seeded as nv-perkins-plan-budget as printed.'
+- text: 'Perkins plan, section I (the Plan Guide''s cover-page form: eligible agency, certifying official, plan type): the PDF the Department
+    posts has no such form (its title pages are held in nv-perkins-plan-cover). ED''s log-in portal is the only other place it could
+    be shown; no address for it is printed on any page fetched in this run, so it is neither seeded nor stubbed.'
+- text: 'WIOA: Nevada''s WIOA State Plan is a separate document (the Perkins plan says it was being revised at the same time). No page
+    fetched in this run prints an address for the DOL WIOA State Plan Portal, so whether it lists Perkins as a partner program is UNVERIFIED
+    and no address was requested.'
+- text: 'NRS 389.0186 (credit for computer science courses): CTE is one option among several in a general graduation-credit section;
+    incidental (spec, Corpus rules 4).'
+- text: 'NRS 232.934 and other sections of NRS 232 on the Governor''s Workforce Development Board and the Office of Workforce Innovation
+    (other than 232.975, 232.985 and 232.990): workforce policy, not CTE (inclusion test); the tail of NRS 232 after 232.990 is not
+    on the page.'
+- text: 'NRS 385 (State Board, Department): the sections that mention CTE are general powers (385.230, 385.920 and the like) where CTE
+    is one subject among many; incidental. The State Board page names NRS 385.021 only as its statutory basis.'
+- text: 'NRS 390.805 (effective July 1, 2027): not in force today and incidental; a seed-list change when it takes effect if it is about
+    CTE.'
+- text: 'NRS 389.320, 388.165, 388.205, 388.4073, 388.437, 388.455, 388.537, 388.5945, 388.5975, 388.635 and 388.296 (and the other
+    sections of the fetched chapters that print a CTE term): each prints career and technical education as one item in a general list
+    (academic plans, State Seals, pupils with disabilities, at-risk pupils, centers for displaced homemakers, data reports); incidental
+    (spec, Corpus rules 4). Found by scanning the fetched chapters for CTE terms.'
+- text: 'NRS 396 (the Nevada System of Higher Education): scholarships and programs-of-study mentions are incidental; postsecondary
+    financial aid goes to corpus 5 (postsecondary plan). NRS 241 (open meeting law) is out.'
+- text: 'NAC 390.430 to 390.445 (general diplomas), NAC 389.516 (permissible elective courses), NAC 389.644 to 389.650 and NAC 389.750:
+    CTE appears only as one option among others, or the rule has no CTE term; incidental.'
+- text: 'NAC 391 (teacher endorsements) and the rest of the NAC and NRS: no address for them is printed on any page fetched in this
+    run, so none was requested. The CTE endorsement is covered by NRS 391.019 and NAC 390.560 as seeded. A policy analyst who wants
+    NAC 391''s CTE endorsement requirements would need the owner to supply the address.'
+- text: 'Program standards: the 58 CTE program-standard PDFs, 52 supplemental resources, curriculum frameworks, equipment lists and
+    the Employability Skills standards on the Department''s cluster pages and program-resources page. NAC 389.800(1)(a) makes state
+    standards binding on programs, so whether each standards file is an instrument made binding is the owner''s decision (open question);
+    none was fetched. The cluster pages are not watched individually: the program-resources page indexes them.'
+- text: 'Department pages and files that are information, not instruments: middle school standards and the CCR Toolkit, program reference
+    codes, the FY26 allocation tables (one-year figures), the postsecondary nontraditional occupations list (''general guideline''),
+    special-population strategies, QPR notes and the CAR report summaries (spec: summaries out).'
+- text: 'Earlier editions of the CTE Course Catalog (2022-23 to 2025-26) and the catalog''s change notices: superseded editions are
+    not held.'
+- text: 'Governor executive orders and State Board policy on CTE: none found. The State Board page lists no CTE policy and no page fetched
+    in this run prints an address for the Governor''s executive orders. NRS 232.985''s Career Pathways Demonstration Program is held;
+    the Career Pathways Oversight Committee''s page (doe.nv.gov boards, commissions and councils) returned the Department''s home page,
+    a soft page with no committee content, so it is neither watched nor stubbed.'
+- text: 'CTE Articulated Credit Policy and the earlier articulation agreements: see the stub nv-cte-articulated-credit-mou.'
+- text: 'The Industry Recognized Credential list itself: the OWINN page (watched as watch-nv-owinn-irc) links it as "View the IRC List",
+    an interactive application on a different host (detr-ra-bureau.shinyapps.io, address printed on that page), not a document with a
+    stable text; it was not requested. NRS 232.975 has OWINN identify the list and NAC 389.800 and the CTE rules rely on it, so a policy
+    analyst needs it: the owner decides whether a dated export of the list is acceptable as a mirror. The same page links an "IRC Q&A"
+    PDF and U.S. Department of Labor credential resources (TEN 25-19, TEGL 8-19): OWINN''s and the federal government''s guidance, not
+    requested.'
+- text: 'Department memorandum 25-13, Career-Ready Endorsement for the Class of 2026 (October 17, 2025, linked from the work-based learning
+    page as the "October 2025 CCR Diploma IRC Guidance Memo"): fetched and read. It is diploma guidance under NRS 390.650 and NAC 390.550
+    (what may meet the Career-Ready Endorsement for one graduating class) and names career and technical education only to say its
+    requirements are unchanged; outside the inclusion test.'
+- text: 'CTE College Credit - Questions and Answers (one page, linked from the college credit page): fetched and read. A question-and-answer
+    sheet describing the articulated credit system and the eligibility criteria; no instrument is named as making it binding, so it is
+    left out as information (spec, Instrument types). The binding terms are in the articulation memorandum (stub nv-cte-articulated-credit-mou).'
+- text: 'Grants Administration page files other than the two FY26 uses-of-funds guidance files held: the FY26 allocation memo, the FY25
+    budget preparation guidelines and charts of accounts supplement, the FY25 standard object and function codes, the chart of accounts
+    (Excel), the FY26 master grants timeline and the FY26 and FY25 grants calendars. Not fetched: judged from the page''s own link text
+    to be one-year schedules, figure sets and general Department accounting codes, not CTE instruments. The owner may overrule.'
+- text: 'Nevada System of Higher Education policy on CTE: NAC 390.560 (snapshot nv-nac-390-560) prints the address of the "Board of Regents
+    Handbook" (http://system.nevada.edu/nshe/index.cfm/administration/board-of-regents/handbook/), and the articulation memorandum cites a
+    "statewide Career and Technical Education Articulated Credit Policy Statement". The Handbook was not requested: it is the whole system
+    code, and which of its chapters bear on CTE (credit by articulation, community college programs) is a postsecondary question for the
+    postsecondary corpus. The file the Department links as "CTE Articulated Credit Policy" is the memorandum, held as a stub. Whether a
+    separate policy statement is posted anywhere was not found on any page fetched in this run; the owner decides whether to supply the
+    Handbook address for a targeted pull.'

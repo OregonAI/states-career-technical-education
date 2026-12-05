@@ -1,0 +1,559 @@
+# Montana seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Montana files Perkins alone (cover item F of the plan: WIOA combined plan 'No'), so its plan is cut from the Office of the Commissioner of
+# Higher Education's own PDF (mus.edu/Perkins/state-plan.html links it), not from the DOL WIOA portal. The file includes the cover page, the
+# narrative blocks A to D, the assurances and certifications, the budget form and a page listing the appendices; it prints none of the federal
+# Plan Guide's prompt wording, so no prompt line is removed.
+# Plan slices (slice: section_start, section_end_before) are strings printed in `pdftotext -layout` output of the file at `url`, after trailing
+# spaces are removed and runs of blank lines are collapsed to one blank line; a multi-line marker is consecutive printed lines. The state's
+# to_text hook cuts at the first occurrence of section_start and stops before the first section_end_before after it; `(end of file)` runs the
+# last block to the end of the file. The table of contents prints every block title in mixed case, so the uppercase headings (and the
+# two-line markers) identify the blocks themselves.
+# Blocked: nothing was refused. Not found: the Montana Code Annotated, the Administrative Rules of Montana and the Governor's executive
+# orders. No page fetched in this run prints an official address for any of them. The Office of Public Instruction (the secondary-side
+# agency) is linked at two addresses (the resources page and the plan PDF); both answered 404. The Montana Career Pathways address the
+# plan PDF prints on mus.edu answered 403 (refused, not requested again). The left_out entries below say what the owner must supply.
+# No addresses were guessed.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms ('career and technical education', 'vocational',
+# 'occupational program', 'career certificate', 'technical program', 'program of study').
+sources:
+- id: mt-perkins-plan-cover
+  sha256: "d237980728ffb44b79485a2f2a998a05fa0e8b54710f1ebd940ec922d063df04"
+  url: https://www.mus.edu/Perkins/documents/state-plan-docs/2024-2027%20Montana%20Perkins%20State%20Plan%20Final.pdf
+  format: pdf
+  citation: Montana Perkins V State Plan, FY 2024-27 (Montana Multi-Year State Plan 2024-2027; signed May 9, 2024), federal form title
+    lines, title page, table of contents and I. Cover Page
+  title: I. COVER PAGE
+  identity_text: U. S. Department of Education
+  doc_type: perkins_plan
+  jurisdiction: montana
+  issuing_body: Montana Board of Regents of Higher Education, the eligible agency (cover item B); the Office of the Commissioner of
+    Higher Education (OCHE), delegated under section 131(b) (cover item C); filed with the U.S. Department of Education, Office of Career,
+    Technical, and Adult Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: "U. S. Department of Education\n"
+    section_end_before: "NARRATIVE DESCRIPTIONS\n\nIntroduction\nThe Montana Board of Regents"
+  why_relevant: 'Montana files Perkins alone (cover item F: WIOA combined plan, ''No''), so the source of record is OCHE''s own file,
+    one PDF, cut at the plan''s own blocks (spec, Perkins plans 1 and 4). This block names the eligible agency, the delegated state
+    agency and the State Director, records that the plan is a new FY 2024-27 plan and not a WIOA combined plan, and carries the federal
+    form''s title lines, the title page and the plan''s table of contents.'
+- id: mt-perkins-plan-a-plan-development
+  sha256: "d237980728ffb44b79485a2f2a998a05fa0e8b54710f1ebd940ec922d063df04"
+  url: https://www.mus.edu/Perkins/documents/state-plan-docs/2024-2027%20Montana%20Perkins%20State%20Plan%20Final.pdf
+  format: pdf
+  citation: 'Montana Perkins V State Plan, FY 2024-27 (Montana Multi-Year State Plan 2024-2027; signed May 9, 2024), Narrative Descriptions:
+    Introduction and A. Plan Development and Consultation'
+  title: Introduction and A. Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: montana
+  issuing_body: Montana Board of Regents of Higher Education, the eligible agency (cover item B); the Office of the Commissioner of
+    Higher Education (OCHE), delegated under section 131(b) (cover item C); filed with the U.S. Department of Education, Office of Career,
+    Technical, and Adult Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: "NARRATIVE DESCRIPTIONS\n\nIntroduction\nThe Montana Board of Regents"
+    section_end_before: "B. PROGRAM ADMINISTRATION AND IMPLEMENTATION\n"
+  why_relevant: 'Montana files Perkins alone (cover item F: WIOA combined plan, ''No''), so the source of record is OCHE''s own file,
+    one PDF, cut at the plan''s own blocks (spec, Perkins plans 1 and 4). The plan''s introduction (the Board of Regents, OCHE and the
+    Office of Public Instruction as the Partner Agencies) and block A: stakeholder consultation, the State Plan Advisory Committee required
+    by MCA 20-7-330, input from relevant agencies and public comment.'
+  identity_text: NARRATIVE DESCRIPTIONS
+- id: mt-perkins-plan-b-program-administration
+  sha256: "d237980728ffb44b79485a2f2a998a05fa0e8b54710f1ebd940ec922d063df04"
+  url: https://www.mus.edu/Perkins/documents/state-plan-docs/2024-2027%20Montana%20Perkins%20State%20Plan%20Final.pdf
+  format: pdf
+  citation: Montana Perkins V State Plan, FY 2024-27 (Montana Multi-Year State Plan 2024-2027; signed May 9, 2024), B. Program Administration
+    and Implementation
+  title: B. PROGRAM ADMINISTRATION AND IMPLEMENTATION
+  doc_type: perkins_plan
+  jurisdiction: montana
+  issuing_body: Montana Board of Regents of Higher Education, the eligible agency (cover item B); the Office of the Commissioner of
+    Higher Education (OCHE), delegated under section 131(b) (cover item C); filed with the U.S. Department of Education, Office of Career,
+    Technical, and Adult Education
+  tags:
+  - governance
+  - programs-of-study
+  - work-based-learning
+  - credit-transfer
+  - special-populations
+  - educators
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: "B. PROGRAM ADMINISTRATION AND IMPLEMENTATION\n"
+    section_end_before: "C. FISCAL RESPONSIBILITY\n"
+  why_relevant: 'Montana files Perkins alone (cover item F: WIOA combined plan, ''No''), so the source of record is OCHE''s own file,
+    one PDF, cut at the plan''s own blocks (spec, Perkins plans 1 and 4). Block B: the state''s vision for education and workforce development,
+    state leadership funds, programs of study and career pathways, dual enrollment, the local application and needs assessment templates,
+    the definition of size, scope and quality, special populations and preparing teachers and faculty.'
+- id: mt-perkins-plan-c-fiscal-responsibility
+  sha256: "d237980728ffb44b79485a2f2a998a05fa0e8b54710f1ebd940ec922d063df04"
+  url: https://www.mus.edu/Perkins/documents/state-plan-docs/2024-2027%20Montana%20Perkins%20State%20Plan%20Final.pdf
+  format: pdf
+  citation: Montana Perkins V State Plan, FY 2024-27 (Montana Multi-Year State Plan 2024-2027; signed May 9, 2024), C. Fiscal Responsibility
+  title: C. FISCAL RESPONSIBILITY
+  doc_type: perkins_plan
+  jurisdiction: montana
+  issuing_body: Montana Board of Regents of Higher Education, the eligible agency (cover item B); the Office of the Commissioner of
+    Higher Education (OCHE), delegated under section 131(b) (cover item C); filed with the U.S. Department of Education, Office of Career,
+    Technical, and Adult Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: "C. FISCAL RESPONSIBILITY\n"
+    section_end_before: "D. ACCOUNTABILITY FOR RESULTS\n"
+  why_relevant: 'Montana files Perkins alone (cover item F: WIOA combined plan, ''No''), so the source of record is OCHE''s own file,
+    one PDF, cut at the plan''s own blocks (spec, Perkins plans 1 and 4). Block C: how eligible recipients are approved, the allotment
+    of funds for secondary and postsecondary CTE, the adjustments to allocations and the reserve funds.'
+- id: mt-perkins-plan-d-accountability
+  sha256: "d237980728ffb44b79485a2f2a998a05fa0e8b54710f1ebd940ec922d063df04"
+  url: https://www.mus.edu/Perkins/documents/state-plan-docs/2024-2027%20Montana%20Perkins%20State%20Plan%20Final.pdf
+  format: pdf
+  citation: Montana Perkins V State Plan, FY 2024-27 (Montana Multi-Year State Plan 2024-2027; signed May 9, 2024), D. Accountability
+    for Results
+  title: D. ACCOUNTABILITY FOR RESULTS
+  doc_type: perkins_plan
+  jurisdiction: montana
+  issuing_body: Montana Board of Regents of Higher Education, the eligible agency (cover item B); the Office of the Commissioner of
+    Higher Education (OCHE), delegated under section 131(b) (cover item C); filed with the U.S. Department of Education, Office of Career,
+    Technical, and Adult Education
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: "D. ACCOUNTABILITY FOR RESULTS\n"
+    section_end_before: "ASSURANCES, CERTIFICATIONS, AND OTHER FORMS\n"
+  why_relevant: 'Montana files Perkins alone (cover item F: WIOA combined plan, ''No''), so the source of record is OCHE''s own file,
+    one PDF, cut at the plan''s own blocks (spec, Perkins plans 1 and 4). Block D: the secondary and postsecondary indicators of CTE
+    program quality, the state determined performance levels, their public comment and the plan''s treatment of disparities and gaps
+    in performance.'
+- id: mt-perkins-plan-assurances
+  sha256: "d237980728ffb44b79485a2f2a998a05fa0e8b54710f1ebd940ec922d063df04"
+  url: https://www.mus.edu/Perkins/documents/state-plan-docs/2024-2027%20Montana%20Perkins%20State%20Plan%20Final.pdf
+  format: pdf
+  citation: Montana Perkins V State Plan, FY 2024-27 (Montana Multi-Year State Plan 2024-2027; signed May 9, 2024), Assurances, Certifications,
+    and Other Forms
+  title: Assurances, Certifications, and Other Forms
+  doc_type: perkins_plan
+  jurisdiction: montana
+  issuing_body: Montana Board of Regents of Higher Education, the eligible agency (cover item B); the Office of the Commissioner of
+    Higher Education (OCHE), delegated under section 131(b) (cover item C); filed with the U.S. Department of Education, Office of Career,
+    Technical, and Adult Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: "ASSURANCES, CERTIFICATIONS, AND OTHER FORMS\n\nA."
+    section_end_before: "BUDGET\nA:"
+  why_relevant: 'Montana files Perkins alone (cover item F: WIOA combined plan, ''No''), so the source of record is OCHE''s own file,
+    one PDF, cut at the plan''s own blocks (spec, Perkins plans 1 and 4). The statutory assurances, the EDGAR certifications and the
+    list of other forms that the eligible agency checked as part of the plan. The file prints them in the federal form''s wording with
+    the state''s boxes checked; they are held because they are what the state bound itself to by filing the plan (owner decision requested,
+    see the report).'
+  identity_text: ASSURANCES, CERTIFICATIONS, AND OTHER FORMS
+- id: mt-perkins-plan-budget
+  sha256: "d237980728ffb44b79485a2f2a998a05fa0e8b54710f1ebd940ec922d063df04"
+  url: https://www.mus.edu/Perkins/documents/state-plan-docs/2024-2027%20Montana%20Perkins%20State%20Plan%20Final.pdf
+  format: pdf
+  citation: 'Montana Perkins V State Plan, FY 2024-27 (Montana Multi-Year State Plan 2024-2027; signed May 9, 2024), Budget (A: Budget
+    Form, FY 2024)'
+  title: Budget
+  doc_type: perkins_plan
+  jurisdiction: montana
+  issuing_body: Montana Board of Regents of Higher Education, the eligible agency (cover item B); the Office of the Commissioner of
+    Higher Education (OCHE), delegated under section 131(b) (cover item C); filed with the U.S. Department of Education, Office of Career,
+    Technical, and Adult Education
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: "BUDGET\nA:"
+    section_end_before: "APPENDICES\n\nAppendix A"
+  why_relevant: 'Montana files Perkins alone (cover item F: WIOA combined plan, ''No''), so the source of record is OCHE''s own file,
+    one PDF, cut at the plan''s own blocks (spec, Perkins plans 1 and 4). The plan''s budget form for FY 2024: the Perkins V allocation
+    and its split between state administration, state leadership, the reserve and the local formula distribution to secondary and postsecondary
+    recipients.'
+- id: mt-perkins-plan-appendices
+  sha256: "d237980728ffb44b79485a2f2a998a05fa0e8b54710f1ebd940ec922d063df04"
+  url: https://www.mus.edu/Perkins/documents/state-plan-docs/2024-2027%20Montana%20Perkins%20State%20Plan%20Final.pdf
+  format: pdf
+  citation: Montana Perkins V State Plan, FY 2024-27 (Montana Multi-Year State Plan 2024-2027; signed May 9, 2024), Appendices (list
+    of attachments)
+  title: Appendices
+  doc_type: perkins_plan
+  jurisdiction: montana
+  issuing_body: Montana Board of Regents of Higher Education, the eligible agency (cover item B); the Office of the Commissioner of
+    Higher Education (OCHE), delegated under section 131(b) (cover item C); filed with the U.S. Department of Education, Office of Career,
+    Technical, and Adult Education
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  slice:
+    section_start: "APPENDICES\n\nAppendix A"
+    section_end_before: (end of file)
+  why_relevant: 'Montana files Perkins alone (cover item F: WIOA combined plan, ''No''), so the source of record is OCHE''s own file,
+    one PDF, cut at the plan''s own blocks (spec, Perkins plans 1 and 4). The plan''s last page, which lists Appendices A to F by title
+    with ''See Attached PDF'' for each; the attachments themselves are not linked from any page fetched for this seed list (see left_out).'
+- id: mt-bor-policy-272
+  sha256: "ca6c40d8e80f0acbd5ddaaf5920d3e6bf8b48a13a8a9f0eac563a1a661016898"
+  url: https://www.mus.edu/borpol/bor200/272.pdf
+  format: pdf
+  citation: Board of Regents Policy 272
+  title: Carl D. Perkins Act Program
+  identity_text: Policy 272 – Carl D. Perkins Act Program
+  doc_type: policy
+  jurisdiction: montana
+  issuing_body: Montana Board of Regents of Higher Education
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The Regents' policy making the board of regents the eligible agency for Perkins under MCA 20-7-328, requiring it to
+    collaborate with the Superintendent of Public Instruction, delegating the CTE system to the Commissioner of Higher Education and
+    requiring the Regents to approve the state plan.
+- id: mt-bor-policy-209-1
+  sha256: "dc2ce7d7502a7b15733369780de3f824445400a44337ed1163f4ba157bbfa420"
+  url: https://www.mus.edu/borpol/bor200/209-1.pdf
+  format: pdf
+  citation: Board of Regents Policy 209.1
+  title: Community Colleges; Division of Governance; Responsibilities
+  identity_text: Policy 209.1 – Community Colleges; Division of Governance; Responsibilities
+  doc_type: policy
+  jurisdiction: montana
+  issuing_body: Montana Board of Regents of Higher Education
+  tags:
+  - governance
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The Regents' policy dividing community college governance between the Regents and the district boards of trustees;
+    it gives the Regents approval of 'the regular occupational programs which appear in the community college catalogs' and the
+    trustees approval of 'ad hoc occupational programs', so it is the program-approval rule for occupational programs. Held whole,
+    as Policy 310.2 is.
+- id: mt-bor-policy-301-12
+  sha256: "a4c6f339e2528793bb9955f2af1a7791fbf1fb0b3724eeed0045330b53e6edc1"
+  url: https://www.mus.edu/borpol/bor300/301-12.pdf
+  format: pdf
+  citation: Board of Regents Policy 301.12
+  title: Undergraduate Degree Requirements; Associate Degrees and Certificates
+  identity_text: Policy 301.12 – Undergraduate Degree Requirements; Associate Degrees and Certificates
+  doc_type: policy
+  jurisdiction: montana
+  issuing_body: Montana Board of Regents of Higher Education
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The Regents' policy that defines the career certificate, the certificate of technical studies (which must lead to industry-recognized
+    credentials or skills blocks), the certificate of applied science and the associate of applied science, and says which of them the
+    Regents approve under policy 303.1.
+- id: mt-bor-policy-310-2
+  sha256: "7aa6816624ad7f41fe34da649fcf3ddda1d57941cfe34bb6bcb3a6864da4c676"
+  url: https://www.mus.edu/borpol/bor300/310-2.pdf
+  format: pdf
+  citation: Board of Regents Policy 310.2
+  title: Degree Programs; General Community Colleges
+  identity_text: Policy 310.2 – Degree Programs; General Community Colleges
+  doc_type: policy
+  jurisdiction: montana
+  issuing_body: Montana Board of Regents of Higher Education
+  tags:
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Regents'' policy on what community colleges may offer: the associate in applied science and certificates ''in those
+    academic, occupational and vocational areas approved by the board of trustees''.'
+- id: mt-oche-perkins-local-application-guide-2026-27
+  sha256: "b5df6680b7e45c24f1b10d2ca34ad82ca040f9242bf7d6473020b4c5dd541ee5"
+  url: https://www.mus.edu/Perkins/documents/LocalApps/26-27/Perkins%20Local%20Application%20Guide%2026-27.pdf
+  format: pdf
+  citation: OCHE, Perkins Local Application Guide 2026-2027
+  title: Perkins Local Application Guide 2026-2027
+  doc_type: procedure
+  jurisdiction: montana
+  issuing_body: Office of the Commissioner of Higher Education, Montana University System
+  tags:
+  - funding
+  - accountability
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'OCHE''s guide to the postsecondary local application: applicable law, eligibility, consortia, required and permissive
+    uses, accountability and data, the application, reports, monitoring and the timeline. The state plan makes the local application
+    the way eligible recipients get Perkins funds (plan block C.1).'
+- id: mt-oche-perkins-allowable-uses-2026
+  sha256: "9059c3b859c81457c2dbb7f8bf70c04b421262cb36dbe4a32719481c56346c15"
+  url: https://www.mus.edu/Perkins/documents/resources/Montana%20Perkins%20Allowable%20Uses%20of%20Funds%20Guidance%202026.pdf
+  format: pdf
+  citation: OCHE, Montana Allowable Use of Perkins V Funds (2026 guidance)
+  title: General Guidance for Perkins V Local Uses of Funds
+  doc_type: procedure
+  jurisdiction: montana
+  issuing_body: Office of the Commissioner of Higher Education, Montana University System
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: OCHE's guidance on which local expenditures Perkins V funds may pay for, with the expectations every expenditure must
+    meet (approved program or program of study, allocable, no supplanting, reasonable and necessary).
+- id: mt-oche-regional-clna-guide
+  sha256: "db6ce5c8f9b25d2ef98cb0b1ac02d3d55d7a2f04bc826b12aeacb1feb7d206ac"
+  url: https://www.mus.edu/Perkins/documents/needs-assessment/Montana%20Regional%20CLNA%20Guide.pdf
+  format: pdf
+  citation: OCHE and OPI, Montana's Regional Comprehensive Local Needs Assessment Guide (Fall 2025)
+  title: Montana's Regional Comprehensive Local Needs Assessment Guide
+  doc_type: procedure
+  jurisdiction: montana
+  issuing_body: Office of the Commissioner of Higher Education, Montana University System
+  tags:
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The guide through which every secondary, postsecondary and consortium applicant conducts the comprehensive local needs
+    assessment that Perkins V requires and that the state plan (block B.2.c.xi) names as the statewide guidance.
+- id: mt-oche-perkins-monitoring-procedure
+  sha256: "ef6816bcc5b3133fe692ca2081a7c9123286aef7a8aec2048ed3fe68278ab2e0"
+  url: https://www.mus.edu/Perkins/documents/Monitoring/Monitoring%20Process%20for%20the%20State%20of%20Montana.docx
+  format: docx
+  citation: 'OCHE, Carl D. Perkins Local Application Grant: Monitoring Visit/Performance Review Procedure'
+  title: Monitoring Visit/Performance Review Procedure
+  identity_text: Monitoring Visit/Performance Review Procedure
+  doc_type: procedure
+  jurisdiction: montana
+  issuing_body: Office of the Commissioner of Higher Education, Montana University System
+  tags:
+  - accountability
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'OCHE''s Word file on monitoring Perkins subrecipients: how institutions are chosen, notified and visited and how findings
+    are reported. It is a Perkins IV era text: it cites the Act of 2006, reviews the Perkins IV required uses (R1 to R9), monitors at least
+    20 percent of grantees a year and sends a Letter of Findings within 15 working days, while the seeded 2026-2027 Local Application Guide
+    (section VI) sets out Perkins V monitoring in three tiers, a Tier 1 quarterly review of every sub-awardee and a summary within 30
+    days. Its Appendix A is a blank Monitoring Review Sheet (the separately linked Review Sheet is left out as a form). The applications page links it as
+    ''Monitoring Process for the State of Montana'' with no date or note, and whether it is in force beside the Guide is an owner decision.'
+- id: watch-mt-perkins-state-plan
+  url: https://www.mus.edu/Perkins/state-plan.html
+  format: html
+  citation: OCHE, Perkins State Plan Committee page
+  title: Montana Perkins State Plan Committee
+  doc_type: perkins_plan
+  jurisdiction: montana
+  issuing_body: Office of the Commissioner of Higher Education, Montana University System
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The plan page of record: links the 2024-2027 plan and its executive summary, the 2020-2023 plan and its summary, the
+    committee and its public meetings. A new plan or revision shows up here first.'
+- id: watch-mt-perkins-resources
+  url: https://www.mus.edu/Perkins/resources.html
+  format: html
+  citation: OCHE, Perkins Resources & State Reports page
+  title: Perkins Resources & State Reports
+  doc_type: procedure
+  jurisdiction: montana
+  issuing_body: Office of the Commissioner of Higher Education, Montana University System
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'OCHE''s library of Perkins resources: the allowable-uses guidance, regional CLNA summaries, the plan files, consolidated
+    annual reports, legislative reports and archives (every link reconciled in left_out or seeded).'
+- id: watch-mt-perkins-applications
+  url: https://www.mus.edu/Perkins/grant_apps.html
+  format: html
+  citation: OCHE, Perkins Applications, Templates & Forms page
+  title: Applications, Templates & Reporting Forms
+  doc_type: procedure
+  jurisdiction: montana
+  issuing_body: Office of the Commissioner of Higher Education, Montana University System
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: OCHE's page of local application guides, request-for-proposals documents, time and effort forms, CLNA worksheets, data
+    templates and monitoring documents (every link reconciled in left_out or seeded).
+- id: watch-mt-bor-policy-manual
+  url: https://www.mus.edu/borpol/index.html
+  format: html
+  citation: Board of Regents Policy and Procedures Manual (index of sections)
+  title: Board of Regents Policy & Procedures Manual
+  doc_type: policy
+  jurisdiction: montana
+  issuing_body: Montana Board of Regents of Higher Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: 'The index of the Regents'' policy manual''s sections: a new section or a CTE policy added to a section not read for
+    this list would show up here.'
+- id: watch-mt-bor-policy-200
+  url: https://www.mus.edu/borpol/bor200/index.html
+  format: html
+  citation: Board of Regents Policy and Procedures Manual, Section 200
+  title: Section 200 - Governance and Organization
+  doc_type: policy
+  jurisdiction: montana
+  issuing_body: Montana Board of Regents of Higher Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The section that holds Policy 272, Perkins Act Program, and the community-college governance policies (every row reconciled
+    in seeded or left_out).
+- id: watch-mt-bor-policy-300
+  url: https://www.mus.edu/borpol/bor300/index.html
+  format: html
+  citation: Board of Regents Policy and Procedures Manual, Section 300
+  title: 'Section: 300 - Academic Affairs'
+  doc_type: policy
+  jurisdiction: montana
+  issuing_body: Montana Board of Regents of Higher Education
+  tags:
+  - governance
+  recheck: quarterly
+  watch_only: true
+  why_relevant: The section that holds Policies 301.12 and 310.2 (associate degrees, certificates and community-college degree programs)
+    and program approval (every row reconciled in seeded or left_out).
+left_out:
+- text: 'The Perkins State Plan page (state-plan.html) was fetched on 2026-12-04 and every link reconciled. Seeded: the 2024-2027 plan.
+    Left out: the 2024 Montana Perkins V State Plan Executive Summary (a short state-written summary of the plan: the plan is the instrument
+    and summaries are not mirrored); the 2020-2023 Montana Perkins V State Plan and its executive summary (replaced by the 2024-2027
+    plan, in force only); the page ''2024 Perkins State Plan Process'' (/Perkins/2024-Perkins-State-Plan.html, fetched: the plan''s
+    development timeline and the notice of the February 2024 public hearings, a process record and not an instrument) and its two public
+    hearing agendas; the committee meeting agendas listed as past public meetings (a Word file of the Winter 2026 Board of Regents meeting
+    and a State Workforce Innovation Board agenda for April 27, 2026, linked from the page; meeting notices, not read); the committee''s
+    membership list (printed on the page).'
+- text: 'The plan''s own Appendices A to F (the PDF''s page 52 lists them as ''See Attached PDF'': A postsecondary local application
+    template, B secondary local application template, C comprehensive local needs assessment template, D needs assessment secondary
+    worksheets, E Governor''s letter of support, F example of a Montana career pathway as a program of study; the plan''s table of contents
+    lists A to D under the same titles). No page fetched in this run links a file as an attachment of the 2024 plan. The Perkins resources
+    page lists Appendix A to E links (the postsecondary local application template as PDF, the secondary local application template as an
+    Excel file, the needs assessment template and guidance as PDF, a health professions career pathway as a Word file, and the public
+    comments as PDF) under ''Montana Perkins V State Plan'', after the 2024-2027 plan, with link texts that match the 2024 plan''s Appendix
+    A to D titles; their file names carry 2020 dates and the 2020-21 grant year, which suggests they are the replaced 2020-2023 plan''s
+    attachments, but the page does not say so. This is uncertain and is the owner''s call: if they are the 2024 plan''s appendices,
+    Appendix C (the needs assessment template, a PDF) is a candidate to seed, Appendices A and B are blank templates (forms) and B is an
+    Excel file (this corpus has no .xlsx reader). None was fetched or seeded.'
+- text: 'The Perkins resources page (resources.html), rows not seeded: the Frequently Asked Questions and CTE Professional Development
+    pages (answers and event listings, not instruments); the Perkins Archives page (older grant-year documents) and the five Perkins
+    IV era PDFs it lists (the 2006 Perkins IV State Plan, the 2008-12 proposed revisions, the 2008 plan summary, plan development and
+    revision, public hearings: replaced); the five 2026 Regional CLNA Summaries (Word files, summaries of regional information sessions);
+    the Consolidated Annual Reports, narratives and Excel data for 2017 to 2024 (self-reported CAR narrative reports, out by spec; the
+    Excel data files also have no reader); the CTE Legislative Reports for 2020 to 2026 (reports to the Legislature, not instruments);
+    the CTE Fast Facts Guide (informational brochure); the Non-Traditional Careers by Gender page (a list of occupations); and the links
+    to federal and national organisations'' sites (Perkins Collaborative Resource Network, OCTAE, NAPE, ACTE, Nebraska''s special populations
+    page).'
+- text: 'Office of Public Instruction and the Montana Career Pathways site. The Perkins resources page (resources.html) links the OPI
+    career and technical education page (opi.mt.gov, /Educators/Teaching-Learning/Career-Technical-Education-CTE) and the plan PDF
+    (its text on Montana Career Pathways) prints two more addresses: www.mus.edu/mcp and the OPI page /Educators/Teaching-Learning/Career-Technical-Education-CTE/About-Montana-Career-Pathways.
+    Each was requested once through the Fetcher on 2026-12-04, after the plan was read, and sequentially: the OPI CTE page answered 404, the OPI
+    About-Montana-Career-Pathways page answered 404 (the Fetcher upgraded both to https), and www.mus.edu/mcp answered 403 (refused; the
+    Fetcher raised Refused), so it was not requested again by any other route. A 404 is not a withdrawal: the OPI pages may have moved.
+    No other OPI address is printed in any page fetched, and none was guessed, so the secondary-side agency''s CTE policies, procedures and any
+    Board of Public Education rules were not reached. The Montana Career Pathways website is an informational site for students, parents,
+    teachers and faculty (the plan''s words), so it is not held as a stub; the owner may add it as one with the 403 as the reason. The owner
+    should supply OPI''s current CTE page.'
+- text: 'The Perkins applications page (grant_apps.html), rows not seeded: the 2026-2027 Perkins Reserve Grant request for proposals
+    and the 2026-2027 Perkins Nontraditional Occupations grant request for proposals (competitive solicitations for one grant cycle,
+    re-issued each year, both fetched, first page read; the Local Application Guide is seeded because it is the standing process for
+    formula funds, and the owner may add these two as funding procedures); the four time and effort forms (stipend confirmation, hourly
+    report, participation plan confirmation, semi-annual certification: forms); the CLNA regional worksheets (a fillable form), the
+    sample CLNA questions for stakeholders (Word), ''CLNA Federal Statutory Language Section 134'' (a copy of federal law, which is
+    in federal-reference) and the tribal college and disabilities data submission templates (.xls); the equipment inventory (Excel)
+    and equipment disposition (Word) forms; the Monitoring Action Plan (a legacy .doc file, no reader) and the Monitoring Review Sheet
+    (a form); the quarterly fiscal report forms, which the page says are on a tab of approved applications and are not linked. Seeded
+    from this page: the 2026-2027 Local Application Guide, the Allowable Use guidance, the Regional CLNA Guide and the Monitoring Process.'
+- text: The Perkins general information page (/Perkins/index.html, fetched 2026-12-04) prints the grant-cycle dates and deadlines for
+    2025-2026 and 2026 and the OCHE Perkins staff's contacts; it is an index and dates page, not an instrument, and holds no document
+    links beyond the plan, the forms page and the resources page, which are reconciled above. The special populations page (/Perkins/special-pop.html),
+    the CTE professional development page and the non-traditional careers page were fetched and are informational lists and links (resources
+    for educators and strategy articles), not instruments.
+- text: 'Board of Regents Policy and Procedures Manual, Section 300 (Academic Affairs), reconciled row by row from the section page
+    fetched 2026-12-04. Seeded: 301.12 and 310.2. Read in full and left out because they print no CTE term or are owned by a sibling
+    corpus: 303.1 Academic Program Proposals (academic program approval, corpus 3; it prints no CTE term), 303.2 Academic Program Proposals;
+    Community Colleges (applies 303.1 to community colleges and lets local boards approve adult and community service offerings; no
+    CTE term), 303.3 Program Review and 303.4 Academic Program Moratorium and Termination (general academic program review; no CTE term).
+    Not read, out by their titles: 301 Admission Requirements and its sub-policies (301.3 to 301.11, 301.14, 301.17, 301.18: admissions,
+    enrollment limits, transfer, degree requirements, placement and developmental education; transfer of credits 301.5 and common course
+    numbering are corpus 4, Bachelor of Applied Science in 301.11 is corpus 3), 301.19 Prior Learning Assessment (credit for prior learning,
+    corpus 4; not CTE-specific), 301.1, 301.2, 301.7, 301.15, 301.16 and 303.10 (REPEALED), 302 Academic Freedom, 303.5 to 303.9 (American
+    Indian study, out-of-state courses, distance education, inventory of programs, collaborative programs), 304 to 309 (continuing education,
+    registration, calendar, summer session, faculty exchange, short courses), 320.2, 320.3, 322.1 to 325 (accreditation, honorary degrees,
+    ISBN numbers, student identification numbers, international travel); 320.1 is renamed Policy 221.'
+- text: 'Board of Regents Policy and Procedures Manual, Section 200 (Governance and Organization), reconciled from the section page
+    fetched 2026-12-04. Seeded: 272 Perkins Act and 209.1 Community Colleges; Division of Governance Responsibilities (held whole, because
+    it gives the Regents and the trustees approval of occupational programs). Read and left out: 219.1 Institutional Mission Parameters (its two-year college mission names ''workforce
+    development including certificates and applied science degrees'' once), 220.1 Community College Education Centers (names ''vocational
+    technical centers'' in a notice list), 204.3 Commissioner of Higher Education; Duties and 219 Mission Statements (no CTE term).
+    Not read, out by their titles: 201.7 to 203.6 (by-laws, meetings, minutes, appeals), 204.2 and 204.4.1 and 204.4.2, 205.1 to 205.4,
+    209.2 and 209.3, 210, 211, 218 to 218.11, 220, 221 and 221.1 (state authorization of postsecondary institutions and reciprocity,
+    corpus 3).'
+- text: 'Board of Regents Policy and Procedures Manual, other sections. Section 400 (fetched 2026-12-04): 404.1 Indirect Cost Allowance;
+    Carl Perkins Projects is listed as REPEALED in the section index, so there is no instrument in force (a repealed policy is not mirrored);
+    404, 405 and the other rows are research administration, not CTE. Sections 500, 1900 and 2000 were fetched and their index rows
+    searched for the CTE term list: no row names career, technical, vocational, workforce, Perkins, apprenticeship, community college,
+    dual or occupational programs. Sections 100, 600 (listed without a link), 700, 800, 900, 1000, 1200 and 1300 were not fetched (introduction,
+    planning, personnel, compensation, financial affairs, physical plant, athletics and information technology: out by their titles,
+    not read). Dual enrollment (corpus 4) and prior learning (corpus 4) are in sibling corpora and their pages were not fetched.'
+- text: 'Montana Code Annotated: MCA 20-7-328 (the Board of Regents as the eligible agency for Perkins), 20-7-329 and 20-7-330 (the
+    State Plan Advisory Committee, whose composition the plan says ''is in compliance with Montana statute'') are named in Board of
+    Regents Policy 272 (''in accordance with Sections 20-7-328, 329 and 330, MCA'') and in the plan, and MCA 20-15-103, 20-15-105, 20-15-108
+    and 20-15-305 (community colleges: degrees offered, no baccalaureates, the adult and community service mill levy) are named in Policies
+    310.2 and 303.2. These are the state''s CTE statutes (secondary and postsecondary) and ARE in scope, but no page fetched in this
+    run prints an official address for the Code (the Regents'' policies, the plan, the Perkins pages and the site index print none;
+    the only other state host the pages link, opi.mt.gov, answered 404). An address built from a pattern is allowed only where a fetched
+    page prints that pattern, and none does, so no statute is seeded or stubbed (a stub needs a link). The owner must supply the official
+    address of the Montana Code Annotated (Title 20 chapter 7 part 3 on career and technical education, chapter 15 on community colleges,
+    and whichever Title 20 sections the secondary side cites).'
+- text: 'Administrative Rules of Montana (ARM) and executive orders: no rule and no executive order is named in any page fetched, and
+    no official address for either is printed in them. Any rules of the Board of Public Education or OPI on CTE and any Governor''s
+    order on workforce or CTE (none is named in the fetched pages) could not be searched without guessing addresses. The owner must
+    supply the official ARM address and the Governor''s executive order list if they are to be searched. Ticket #49 also notes a
+    snippet that 2025 HB 823 gives the workforce board a role in the next plan: no page fetched mentions it, so it is neither confirmed
+    nor seeded, and it needs the Legislature''s address from the owner.'

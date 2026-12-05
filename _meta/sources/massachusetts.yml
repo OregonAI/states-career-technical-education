@@ -1,0 +1,978 @@
+# Massachusetts seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Massachusetts files Perkins alone (the plan's cover page answers "No" to a WIOA combined plan), so its plan is DESE's own Word file, held whole as one
+# document: the shared Word reader (corpus_toolkit.docx_to_text) ignores a slice, and that file prints the Plan Guide's prompts inline, so they are in the text.
+# DESE's CTE pages share one template; the regulation, DESE's pages and the General Laws pages are read by src/states/massachusetts.py. A General Laws chapter is
+# one document made of the chapter's index page and every section page it lists (the snapshot bundles them). 603 CMR 4.00 and M.G.L. c. 74 are stubs (see their stub_reason); their readers stay in the module.
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
+sources:
+- id: ma-perkins-plan
+  sha256: "5f961f891464fad7bbb775bc653842ca75be36c1299e4e77c933c285c6d2e7ea"
+  url: https://www.doe.mass.edu/ccte/policies/perkins-v/state-plan-fy2024-2027.docx
+  format: docx
+  citation: Massachusetts Perkins V State Plan, New State Plan (FY 2024-27)
+  title: 'Strengthening Career and Technical Education for the 21st Century Act (Perkins V) State Plan: Massachusetts, New State
+    Plan (FY 2024-27)'
+  doc_type: perkins_plan
+  issuing_body: Massachusetts Board of Elementary and Secondary Education, the eligible agency; the Department of Elementary and
+    Secondary Education is the delegated state agency; filed with the U.S. Department of Education, Office of Career, Technical,
+    and Adult Education
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - credit-transfer
+  - accountability
+  - educators
+  - special-populations
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  why_relevant: 'Massachusetts files Perkins V alone (the plan''s cover page, item F, checks ''No'' for a WIOA combined state plan),
+    so the source of record is DESE''s own file, one Word document, held whole as one document (spec, Perkins plans 1 and 4). It
+    is the New State Plan (FY 2024-27) that DESE''s Perkins page says was submitted in May 2024 and approved by the U.S. Department
+    of Education as of July 2024: cover page (eligible agency, delegated agency, date the plan was sent to the Governor for signature 02/29/2024), II.A to
+    II.D narrative descriptions, III assurances and certifications, IV budget, V state-determined performance levels, the table
+    of public comments and the stakeholder engagement calendar. The Word file prints the federal Plan Guide''s prompts inline above
+    each answer and the shared Word reader cannot cut them (see the build report), so they are in the text.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-mgl-c74
+  url: http://www.malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter74
+  format: html
+  citation: M.G.L. c. 74
+  title: 'Chapter 74: VOCATIONAL EDUCATION'
+  doc_type: statute
+  issuing_body: Massachusetts General Court
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - work-based-learning
+  - educators
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  stub: true
+  stub_reason: 'The address DESE''s ''Federal & State Policies'' page prints for this chapter (http://www.malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter74) answered 200 after a redirect to the Legislature''s home page, not the chapter, as the c. 74A address does. The first build requested the https address malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter74 and the chapter''s 79 section pages from it, but no page fetched before that request printed that address, and the wave rule is that an address is never requested unless a fetched page printed it. A later fetch of the Title XII page (linked from the c. 69 s. 1F page) answered with the Part I page and no list of chapters. The text and snapshot were therefore withdrawn from this branch; the chapter reader and its tests stay in src/states/massachusetts.py so the owner can lift the stub by ratifying that fetch or by naming an official page that prints the address.'
+  why_relevant: 'The vocational education chapter, whole (every section is CTE law: the Commissioner''s powers over vocational-technical
+    education, establishment and management of vocational-technical schools and regional districts, advisory committees, admission
+    of non-resident pupils, cooperative education, teacher training standards, federal funds and state aid). 603 CMR 4.00 implements
+    it and cites it as the authority for program approval. Its repealed sections are kept as the headings the Legislature''s index
+    prints.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-mgl-c69-s1f
+  sha256: "d3b08b3c861b7d153b68a302ca5f06842f3b9a049ecef03c6c642bd62fd4ed08"
+  url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter69/Section1f
+  format: html
+  citation: M.G.L. c. 69, § 1F
+  title: 'Section 1F: Vocational-technical education and school-to-work transition programs; standards; grants'
+  doc_type: statute
+  issuing_body: Massachusetts General Court
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  why_relevant: The section that has the Board set standards for vocational-technical education and school-to-work transition programs,
+    assess progress in integrating academic and vocational education, and (subject to appropriation) fund demonstration grants,
+    job compacts and technology preparation grants. DESE's State Laws page lists it as 'G.L. c. 69, s. 1F (vocational-technical
+    education)'; it is the one section of chapter 69 that is CTE-specific, so it is cut here as a section.
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-mgl-c74a
+  url: http://www.malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter74a
+  format: html
+  citation: M.G.L. c. 74A
+  title: 'Chapter 74A: Independent Agricultural and Technical Schools'
+  doc_type: statute
+  issuing_body: Massachusetts General Court
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  stub: true
+  stub_reason: 'The address DESE''s ''Federal & State Policies'' page prints for this chapter (http://www.malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter74a)
+    was fetched once through the Fetcher on 2026-12-04: it answered 200 after a redirect to the Legislature''s home page (final
+    address https://malegislature.gov, title ''The 194th General Court of the Commonwealth of Massachusetts''), not the chapter.
+    No page fetched in this run prints another address for the chapter (the chapter 74 page and the Title XII page list neither
+    it nor its sections), and a guessed address is not requested. The chapter''s title is the text DESE''s link prints. A stub
+    until an address for it is printed on an official page.'
+  why_relevant: DESE's policies page lists 'Chapter 74A Independent Agricultural and Technical Schools' beside chapter 74 and 603
+    CMR 4.00 as CTE law; independent agricultural and technical schools are CTE providers, so the chapter is in scope when its
+    address resolves.
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-603-cmr-4
+  url: https://www.doe.mass.edu/lawsregs/603cmr4.html?section=all
+  format: html
+  citation: 603 CMR 4.00
+  title: '603 CMR 4.00: Career Technical Education'
+  doc_type: rule
+  issuing_body: Massachusetts Board of Elementary and Secondary Education
+  tags:
+  - governance
+  - program-approval
+  - accountability
+  - work-based-learning
+  - educators
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  stub: true
+  stub_reason: 'src/html_reader.py writes ''n. '' for every <ol> and ignores its type attribute, so 603 CMR 4.00''s 26 lettered and roman lists (138 items: ''a.'', ''b.'', ''i.'', ''ii.'' on the page) would be numbered 1., 2. in the mirrored text, which does not match the page. A shared reader that gets the bytes wrong makes the source a stub; the reader is not copied or edited here. Fetched 2026-12-04 and read; the page is 603 CMR 4.00, last amended May 20, 2025. The state module keeps the regulation''s hooks and a strict xfail test (test_a_lettered_ordered_list_keeps_the_letters_the_page_prints) that passes when html_reader keeps the printed marker; lift the stub then.'
+  why_relevant: 'The Board''s whole regulation on career technical education (every section is CTE): purpose and definitions (4.01-4.02),
+    program approval criteria and operational requirements including organization, advisory committees, programs of study, admissions
+    and the weighted lottery (4.03), approval procedures and policies including closure plans (4.04), program outcomes (4.05),
+    unpaid off-campus construction and maintenance projects (4.06), career technical teacher, administrator and cooperative education
+    coordinator licences, standards, renewal and endorsements (4.07-4.15) and pilot programs (4.16). Last amended by the Board
+    on May 20, 2025 (the page''s own line). The licensure sections are CTE-specific, so the regulation is held whole rather than
+    sliced.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-admissions-policy
+  sha256: "844ed14fa1f4686148e07c2b9b766fe4e8974f27f1839d854f52872fe4738b28"
+  url: https://www.doe.mass.edu/ccte/policies/admissions/default.html
+  format: html
+  citation: DESE, Career and Technical Education (CTE) Admissions (web page)
+  title: Career and Technical Education (CTE) Admissions
+  doc_type: policy
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - governance
+  - special-populations
+  - accountability
+  - level-secondary
+  - level-middle-grades
+  why_relevant: DESE's statement of what every CTE school's and program's admission policy must contain (application and admission
+    process, an equity plan, a description of the exploratory program under 603 CMR 4.03(4)(e), an appeal process), the annual
+    action items (policy submission by November 1, superintendent attestation, publication, data), the Chapter 74 nonresident tuition
+    resources and the Methods of Administration (civil rights) review of CTE admissions. It restates and operationalises 603 CMR
+    4.03(6).
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-middle-school-pathway-policy
+  sha256: "9fe48a89f9667363a23b378486dcf5fa9802a64e33c8d1086b32973370887f4c"
+  url: https://www.doe.mass.edu/ccte/policies/admissions/middle-school-pathway.html
+  format: html
+  citation: DESE, Middle School Pathway Awareness (web page)
+  title: Middle School Pathway Awareness
+  doc_type: policy
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - career-advising
+  - special-populations
+  - governance
+  - level-middle-grades
+  - level-secondary
+  why_relevant: DESE's page for the Middle School Pathway Exploration Policy that every sending district must maintain from the
+    2025-2026 school year (annual policy submission, superintendent attestation, availability on the district website), the learning
+    module and the districts required to submit. The requirement comes from the 2025 amendments to 603 CMR 4.03(6)(i).
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-career-connections
+  sha256: "c16253321083d17e66fef7508d6c2d2c65cdd92f0dc8e4c9b808b22b9e599922"
+  url: https://www.doe.mass.edu/ccte/pathways/n74/default.html
+  format: html
+  citation: DESE, Career Connections Programs (web page)
+  title: Career Connections Programs
+  doc_type: policy
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - program-approval
+  - programs-of-study
+  - credentials
+  - work-based-learning
+  - educators
+  - level-secondary
+  why_relevant: 'The outcomes and design components that a Career Connections (N74) program, a locally approved non-Chapter 74
+    program submitted through the Perkins grant process, must meet to be funded with Perkins funds: career field aligned to the
+    Chapter 74 frameworks, three consecutive courses, an industry credential and a safety credential, work-based learning, advisory
+    groups, and no Chapter 74 teacher licensure requirement.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-partnership-programs
+  sha256: "6e81e8ae0c88dc0573241a553bc227ec1f010e698c7874c1832953c521410295"
+  url: https://www.doe.mass.edu/ccte/pathways/cte/afterdark/default.html
+  format: html
+  citation: DESE, CTE Partnership Programs (also known as "After Dark") (web page)
+  title: CTE Partnership Programs (also known as "After Dark")
+  doc_type: policy
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - program-approval
+  - governance
+  - level-secondary
+  why_relevant: The designation DESE gives a CTE Partnership (After Dark) program, in which a high school partners with a school
+    that has an established CTE program and facilities (900+ hours of CTE instruction, an MOU between districts, the CTE school's
+    Program Advisory Committee, qualified instructional personnel, equitable admissions criteria), and the list of designated partnership
+    programs as of SY2025-26.
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-overview
+  sha256: "6118cafbc3613902ab61f5717310aba5346c67eefb7f01bd92d0e44795f04c31"
+  url: https://www.doe.mass.edu/ccte/pathways/cte/overview
+  format: html
+  citation: DESE, Overview of State Designated Career Technical Education Programs (web page)
+  title: Overview of State Designated Career Technical Education Programs
+  doc_type: policy
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - governance
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - level-secondary
+  why_relevant: 'DESE''s description of a state-designated (Chapter 74) CTE program: at least 900 hours of immersive learning time,
+    cooperative education, industry-recognised credentials, the CTE frameworks, school models and the targets programs carry under
+    Perkins and the Massachusetts regulations.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-program-quality
+  sha256: "49715bb97ba04cf620ea61159d81bb35d8bf8585766f79d52941cf23c27785fd"
+  url: https://www.doe.mass.edu/ccte/pathways/cte/programquality
+  format: html
+  citation: DESE, Career Technical Education Program Quality & Continuous Improvement Processes (web page)
+  title: Career Technical Education Program Quality & Continuous Improvement Processes
+  doc_type: policy
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - accountability
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  why_relevant: The framework alignment initiative (all state designated CTE programs must align with the updated CTE frameworks
+    by June 2027), the CCTE Quality Support System, Perkins performance improvement plans, program change reviews and the Methods
+    of Administration review of student eligibility, recruitment and admission.
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-postsecondary
+  sha256: "af2bb733966941d457c95b77931ef79f4b0bf646257e1110fdadd8aaeb907230"
+  url: https://www.doe.mass.edu/ccte/pathways/postsecondary/default.html
+  format: html
+  citation: DESE, Postsecondary Career Technical Education (web page)
+  title: Postsecondary Career Technical Education
+  doc_type: policy
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - funding
+  - accountability
+  - governance
+  - credit-transfer
+  - level-postsecondary
+  why_relevant: 'How DESE administers Perkins to the fifteen community colleges, two independent colleges and secondary schools
+    that offer postsecondary CTE programs: the postsecondary working group''s proposed resources (size, scope and quality; comprehensive
+    local needs assessment; Perkins core indicators), statewide articulation agreements and secondary-postsecondary linkages, and
+    the required Perkins V postsecondary data collection, Pell report and Chapter 74 postsecondary and postgraduate report with
+    their due dates.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-perkins-enrollment
+  sha256: "337f033164082c89ba369da145e46f36bf15eff3c7303e152eff53b9fa3df022"
+  url: https://www.doe.mass.edu/ccte/policies/perkins-v/enrollment.docx
+  format: docx
+  citation: DESE, Perkins Enrollment (Word file)
+  title: Perkins Enrollment
+  doc_type: policy
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - special-populations
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  why_relevant: 'Linked from DESE''s Perkins page as ''population groups & special populations'': how Massachusetts collects, reports
+    and analyses Perkins enrollment and outcome data for the special populations of section 3(48) of Perkins V (with Massachusetts''
+    own definition of economically disadvantaged and the Department''s civil rights monitoring of districts and two-year colleges).'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-perkins-core-indicator-definitions
+  sha256: "b703910d31e9e4e6e71c2cd6be0b97c40cf54e99840f893fda6d17825349849a"
+  url: https://www.doe.mass.edu/ccte/policies/perkins-v/secondary-definitions.docx
+  format: docx
+  citation: DESE, Perkins Core Indicator Measurement Definitions and Approaches Chart (Word file)
+  title: Core Perkins Core Indicator Measurement Definitions and Approaches Chart
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - accountability
+  - level-secondary
+  why_relevant: 'Linked from DESE''s Perkins page as ''Calculating Secondary Core Indicators'': the measurement definition and
+    approach DESE uses for each secondary Perkins core indicator (1S1 four-year graduation rate, 2S1-2S3 academic proficiency,
+    3S1 post-program placement, 4S1 nontraditional program concentration, 5S3 work-based learning) when it builds each district''s
+    Core Indicator Data Report.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-new-program-process
+  sha256: "0cdca735022a8dc2aa26881e6ea6b4699b1ce6129b779cdd63cfc5f3cc708a2c"
+  url: https://www.doe.mass.edu/ccte/pathways/cte/programs
+  format: html
+  citation: DESE, New Career Technical Education Programs (C74) Application and Process (web page)
+  title: New Career Technical Education Programs (C74) Application and Process
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - program-approval
+  - programs-of-study
+  - level-secondary
+  why_relevant: The designation process for a new Chapter 74 CTE program (Intent to Apply, Part A, Part B, the onsite Safety, Health,
+    and Accessibility Review) and its 2026-27 application timeline, in which all programs must be fully approved before June 30,
+    2027 to operate in SY2027-2028. 603 CMR 4.03 and 4.04 set the approval criteria and procedures.
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-new-program-application
+  sha256: "483e6dbb4677fe6866db18ddb2cfa605afe42b7f16ac16bd6e29cfb94d372cdd"
+  url: https://www.doe.mass.edu/ccte/pathways/cte/programs/application-guidance.docx
+  format: docx
+  citation: DESE, FY27 CTE New Program Application Resource (Word file)
+  title: FY27 CTE New Program Application Resource
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - special-populations
+  - level-secondary
+  why_relevant: The application guide for every stage of Chapter 74 program designation (Intent to Apply, Part A planning and design,
+    Part B implementation and sustainability, the Safety, Health, and Accessibility Review and the meeting with the Program Advisory
+    Committee), with its appendices (hours worksheet, advisory committee membership, approvals, co-op statement, student and labor
+    market demand). DESE's programs page tells applicants to refer to it for all stages; it is the FY27 edition.
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-intent-to-apply-guide
+  sha256: "ee882d737cf13a961e042f7da65fc6c522577c24cefc6ac427cdc7f01030120c"
+  url: https://www.doe.mass.edu/ccte/pathways/cte/programs/fy27-cte-intent.docx
+  format: docx
+  citation: DESE, FY27 Guidance on Accessing Career Technical Education Intent to Apply in GEM$ (Word file)
+  title: Accessing the FY27 Intent to Apply for a Career Technical Education (CTE) New Program in GEM$
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - program-approval
+  - level-secondary
+  why_relevant: 'The instructions for the first step of Chapter 74 designation, the Intent to Apply, in DESE''s grants system:
+    access, the due date (June 30, 2026 for programs designated in FY27, to enroll students for fall 2027) and one Intent per pathway
+    proposed.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-closing-pathway
+  sha256: "3ba4123109a5556bd50d91d63eacc90ffa923646d18f4d65f5452f39dca95065"
+  url: https://www.doe.mass.edu/ccte/pathways/cte/closing.html
+  format: html
+  citation: DESE, Closing a Designated Pathway (web page)
+  title: Closing a Designated Pathway
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - program-approval
+  - level-secondary
+  why_relevant: 'The process for closing a state-approved CTE program, a CTE Partnership (After Dark) program or an Innovation
+    Career Pathway: Intent to Close, closure plan, the letter that removes the program from the district''s profile and the reporting
+    of already-enrolled students. It cites 603 CMR 4.04''s closure plan requirement.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-closure-plan-faq
+  sha256: "4ce98be55d9b8b1416441d02791a742a12f8385474d6b1a6ca1d13598a66dfa2"
+  url: https://www.doe.mass.edu/ccte/pathways/cte/closure-plans-faq.docx
+  format: docx
+  citation: 'DESE, Intent to Close and Closure Plan for State Designated Program: Frequently Asked Questions (Word file)'
+  title: 'Intent to Close and Closure Plan for State Designated Program: Frequently Asked Questions'
+  identity_text: Intent to Close and Closure Plan for State Designated Program
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - program-approval
+  - level-secondary
+  why_relevant: DESE's answers on who to notify, what an Intent to Close commits a district to, what to consider and how long the
+    closure process takes, for state-approved CTE programs, CTE Partnership programs and Innovation Career Pathways.
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-icp-criteria
+  sha256: "2c54426ea18228dce9b3fc44bca75d324e6fd8554bf86a2f3afc0b9e85b505ef"
+  url: https://www.doe.mass.edu/ccte/pathways/innovation-pathways/criteria.docx
+  format: docx
+  citation: Executive Office of Education and DESE, Innovation Pathways Designation Criteria (revised April 2020)
+  title: 'Innovation Pathways: Designation Criteria'
+  identity_text: Designation Criteria
+  doc_type: procedure
+  issuing_body: Massachusetts Executive Office of Education and Department of Elementary and Secondary Education
+  tags:
+  - program-approval
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - career-advising
+  - level-secondary
+  why_relevant: The criteria an applicant must meet to be designated an Innovation Career Pathway (the high quality college and
+    career pathways initiative's guiding principles, equitable access, guided academic pathways, career development education and
+    work-based learning, employer partnership), linked from DESE's Innovation Career Pathways page.
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-icp-intent-to-apply-guide
+  sha256: "2da581e178e411616fd3d75dbaeacd29a77b1c782635ba226b0ae5259c728614"
+  url: https://www.doe.mass.edu/ccte/pathways/innovation-pathways/intent-to-apply-job-aid.docx
+  format: docx
+  citation: DESE, Accessing the FY27 Intent to Apply for Innovation Career Pathways in GEM$ (Word file)
+  title: Accessing the FY27 Intent to Apply for Innovation Career Pathways in GEM$
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - program-approval
+  - level-secondary
+  why_relevant: The job aid for the Intent to Apply step of Innovation Career Pathway designation in DESE's grants system, linked
+    from the Innovation Career Pathways page's FY27 timeline.
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-admissions-guidance
+  sha256: "beae25e77e15b94c9a67ce23ba9b42c7532fd6b1b01eebb188aacbe4e86b3224"
+  url: https://www.doe.mass.edu/ccte/policies/admissions/cte-policy-guidance.docx
+  format: docx
+  citation: Commissioner of Elementary and Secondary Education, Career Technical Education Recruitment, Admission, and Retention
+    Policies and Practices Guidance (August 2025)
+  title: Career Technical Education Recruitment, Admission, and Retention Policies and Practices Guidance
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - governance
+  - special-populations
+  - level-secondary
+  - level-middle-grades
+  why_relevant: 'The Commissioner''s August 2025 guidance on developing the recruitment, admission and retention policy that 603
+    CMR 4.03(6) requires of every state-designated CTE school and program: non-discrimination, recruitment, general and residency
+    admission, student awareness, the admission lottery, local agreements, retention, policy approval and submission, record keeping
+    and the waitlist.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-nonresident-guidelines
+  sha256: "4360965ed5f416ff759d3b8b7a53f237c025c6ce663d574b0d1de74fb101b3b3"
+  url: https://www.doe.mass.edu/ccte/policies/admissions/nonres-guidelines.docx
+  format: docx
+  citation: DESE, Guidelines for the Vocational Technical Education Program Nonresident Student Tuition Process Pursuant to M.G.L.
+    c. 74 (Word file)
+  title: Guidelines for the Vocational Technical Education Program Nonresident Student Tuition Process Pursuant to M.G.L. c. 74
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - funding
+  - governance
+  - special-populations
+  - level-secondary
+  why_relevant: 'The Department''s guidelines for implementing M.G.L. c. 74, § 7 and 603 CMR 4.00 on a student who attends a state-approved
+    vocational technical education program outside the district of residence: the admission process, the tuition application to
+    the sending superintendent, preferred-school policies, deadlines and the tuition and transportation payment steps.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-middle-school-access-guidance
+  sha256: "a85e053128bf9ec8504b66e78c70727062d31b2ebeee8d5ff7b18bb1d77f7eb4"
+  url: https://www.doe.mass.edu/ccte/policies/admissions/ms-pathway-policy-guidance.docx
+  format: docx
+  citation: Commissioner of Elementary and Secondary Education, Guidance for Middle Schools on Student Access to Career Technical
+    Education (August 2025)
+  title: Guidance for Middle Schools on Student Access to Career Technical Education
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - career-advising
+  - special-populations
+  - governance
+  - level-middle-grades
+  why_relevant: The Commissioner's August 2025 guidance, issued after the Board's May 2025 amendments, to help sending middle schools
+    raise student awareness of CTE pathways and write the Middle School Pathway Exploration Policy.
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-ps-report-instructions
+  sha256: "3cd00b0495c7012baa13f6825df0687013dae3ee93e810c37dd3b134986e96a6"
+  url: https://www.doe.mass.edu/ccte/pathways/postsecondary/instructions.html
+  format: html
+  citation: DESE, Instructions for Chapter 74 Postsecondary and Postgraduate Report (web page)
+  title: Instructions for Chapter 74 Postsecondary and Postgraduate Report
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - accountability
+  - funding
+  - educators
+  - level-postsecondary
+  - level-adult
+  why_relevant: Which districts must submit the Chapter 74 Postsecondary and Postgraduate Report (districts with postsecondary-level
+    Chapter 74 programs or with graduates enrolled in secondary-level ones), how it is submitted and certified, and the October
+    30 deadline; state aid for these students is calculated from it. The page was last updated November 28, 2022.
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-model-admissions-policy
+  url: https://www.doe.mass.edu/ccte/policies/admissions/cte-model-policy-template.docx
+  format: docx
+  citation: DESE, Recruitment, Admission, and Retention Model Policy Template
+  title: 'Recruitment, Admission, and Retention: Model Policy Template'
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - governance
+  - special-populations
+  - level-secondary
+  stub: true
+  stub_reason: 'A form or blank template for a district, school or applicant to fill in or adopt (spec, Out: forms and blank templates
+    are kept as stubs). Fetched through the Fetcher on 2026-12-04 (a Word file). Linked from DESE''s CTE admissions page.'
+  why_relevant: 'Recruitment, Admission, and Retention: Model Policy Template: linked from the official DESE page named in the
+    reason; held as a stub so the instrument is known and its place is recorded.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-admissions-attestation
+  url: https://www.doe.mass.edu/ccte/policies/admissions/cte-attestation-form.docx
+  format: docx
+  citation: DESE, CTE Recruitment, Admission, and Retention Policies and Practices Superintendent Attestation Form
+  title: State-Designated Career Technical Education Recruitment, Admission, and Retention Policy Superintendent Attestation Form
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  stub: true
+  stub_reason: 'A form or blank template for a district, school or applicant to fill in or adopt (spec, Out: forms and blank templates
+    are kept as stubs). Fetched through the Fetcher on 2026-12-04 (a Word file). Linked from DESE''s CTE admissions page.'
+  why_relevant: 'State-Designated Career Technical Education Recruitment, Admission, and Retention Policy Superintendent Attestation
+    Form: linked from the official DESE page named in the reason; held as a stub so the instrument is known and its place is recorded.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-submission-deadline-waiver
+  url: https://www.doe.mass.edu/ccte/policies/admissions/submission-deadline-waiver.docx
+  format: docx
+  citation: DESE, Submission Request for Extension (CTE admissions policy and Middle School Pathway Exploration Policy)
+  title: CTE Recruitment, Admissions, and Retention Policy and Middle School Pathway Exploration Policy Submission Request for
+    Extension
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - governance
+  - level-secondary
+  - level-middle-grades
+  stub: true
+  stub_reason: 'A form or blank template for a district, school or applicant to fill in or adopt (spec, Out: forms and blank templates
+    are kept as stubs). Fetched through the Fetcher on 2026-12-04 (a Word file). Linked from DESE''s CTE admissions page and DESE''s
+    Middle School Pathway Awareness page.'
+  why_relevant: 'CTE Recruitment, Admissions, and Retention Policy and Middle School Pathway Exploration Policy Submission Request
+    for Extension: linked from the official DESE page named in the reason; held as a stub so the instrument is known and its place
+    is recorded.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-nonresident-application
+  url: https://www.doe.mass.edu/ccte/policies/admissions/nonres-app.docx
+  format: docx
+  citation: DESE, Career Technical Education Chapter 74 Program Nonresident Student Tuition Application
+  title: Career Technical Education Chapter 74 Program Nonresident Student Tuition Application
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  stub: true
+  stub_reason: 'A form or blank template for a district, school or applicant to fill in or adopt (spec, Out: forms and blank templates
+    are kept as stubs). Fetched through the Fetcher on 2026-12-04 (a Word file). Linked from DESE''s CTE admissions page.'
+  why_relevant: 'Career Technical Education Chapter 74 Program Nonresident Student Tuition Application: linked from the official
+    DESE page named in the reason; held as a stub so the instrument is known and its place is recorded.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-nonresident-review-request
+  url: https://www.doe.mass.edu/ccte/policies/admissions/nonresident-request-for-review.docx
+  format: docx
+  citation: DESE, Nonresident-Student Tuition Request for Review Form
+  title: Nonresident-Student Tuition Request for Review Form
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  stub: true
+  stub_reason: 'A form or blank template for a district, school or applicant to fill in or adopt (spec, Out: forms and blank templates
+    are kept as stubs). Fetched through the Fetcher on 2026-12-04 (a Word file). Linked from DESE''s CTE admissions page.'
+  why_relevant: 'Nonresident-Student Tuition Request for Review Form: linked from the official DESE page named in the reason; held
+    as a stub so the instrument is known and its place is recorded.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-middle-school-model-policy
+  url: https://www.doe.mass.edu/ccte/policies/admissions/ms-pathway-model-policy-template.docx
+  format: docx
+  citation: DESE, Middle School Pathway Exploration Model Policy Template
+  title: 'Middle School Pathway Exploration Policy: Model Policy Template'
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - career-advising
+  - level-middle-grades
+  stub: true
+  stub_reason: 'A form or blank template for a district, school or applicant to fill in or adopt (spec, Out: forms and blank templates
+    are kept as stubs). Fetched through the Fetcher on 2026-12-04 (a Word file). Linked from DESE''s Middle School Pathway Awareness
+    page.'
+  why_relevant: 'Middle School Pathway Exploration Policy: Model Policy Template: linked from the official DESE page named in the
+    reason; held as a stub so the instrument is known and its place is recorded.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-middle-school-attestation
+  url: https://www.doe.mass.edu/ccte/policies/admissions/ms-pathway-attestation-form.docx
+  format: docx
+  citation: DESE, Middle School Pathway Exploration Superintendent Attestation Form
+  title: Middle School Pathway Exploration Policy Superintendent Attestation Form
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - career-advising
+  - accountability
+  - level-middle-grades
+  stub: true
+  stub_reason: 'A form or blank template for a district, school or applicant to fill in or adopt (spec, Out: forms and blank templates
+    are kept as stubs). Fetched through the Fetcher on 2026-12-04 (a Word file). Linked from DESE''s Middle School Pathway Awareness
+    page.'
+  why_relevant: 'Middle School Pathway Exploration Policy Superintendent Attestation Form: linked from the official DESE page named
+    in the reason; held as a stub so the instrument is known and its place is recorded.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-closure-plan-model
+  url: https://www.doe.mass.edu/ccte/pathways/cte/closure-plan-model.docx
+  format: docx
+  citation: DESE, Closure Plan Model (Word file, an example plan for Business Technology)
+  title: Closure Plan Model
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - program-approval
+  - level-secondary
+  stub: true
+  stub_reason: 'A form or blank template for a district, school or applicant to fill in or adopt (spec, Out: forms and blank templates
+    are kept as stubs). Fetched through the Fetcher on 2026-12-04 (a Word file). Linked from DESE''s Closing a Designated Pathway
+    page.'
+  why_relevant: 'Closure Plan Model: linked from the official DESE page named in the reason; held as a stub so the instrument is
+    known and its place is recorded.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-icp-designees
+  url: https://www.doe.mass.edu/ccte/pathways/innovation-pathways/designees.xlsx
+  format: xlsx
+  citation: DESE, Innovation Career Pathways designees list (Excel workbook)
+  title: Schools and districts that have received the Innovation Career Pathways designation
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - program-approval
+  - level-secondary
+  stub: true
+  stub_reason: 'An Excel workbook: this corpus''s ingester reads no spreadsheet (src/ingest.py refuses xlsx; the toolkit lists
+    it as unsupported). Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It is the list of designated
+    Innovation Career Pathways (district, high school, city, MassHire board, sector, designation year). Linked from DESE''s Innovation
+    Career Pathways page.'
+  why_relevant: 'Schools and districts that have received the Innovation Career Pathways designation: linked from the official
+    DESE page named in the reason; held as a stub so the instrument is known and its place is recorded.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-cte-nonresident-tuition-rates-fy2027
+  url: https://www.doe.mass.edu/ccte/policies/admissions/fy2027-trates.xlsx
+  format: xlsx
+  citation: DESE, Career Technical Education Chapter 74 Nonresident Tuition Rates for School Year 2026-2027 (Excel workbook)
+  title: Career Technical Education Chapter 74 Nonresident Tuition Rates for School Year 2026-2027
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - funding
+  - level-secondary
+  stub: true
+  stub_reason: 'An Excel workbook: this corpus''s ingester reads no spreadsheet (src/ingest.py refuses xlsx; the toolkit lists
+    it as unsupported). Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It holds the school year 2026-2027
+    average tuition cost by district behind a district selector. Linked from DESE''s CTE admissions page.'
+  why_relevant: 'Career Technical Education Chapter 74 Nonresident Tuition Rates for School Year 2026-2027: linked from the official
+    DESE page named in the reason; held as a stub so the instrument is known and its place is recorded.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-middle-school-districts
+  url: https://www.doe.mass.edu/ccte/policies/admissions/ms-pathway-districts.xlsx
+  format: xlsx
+  citation: DESE, Districts for Middle School Pathway Exploration Policies (Excel workbook)
+  title: Districts for Middle School Pathway Exploration Policies
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - career-advising
+  - level-middle-grades
+  stub: true
+  stub_reason: 'An Excel workbook: this corpus''s ingester reads no spreadsheet (src/ingest.py refuses xlsx; the toolkit lists
+    it as unsupported). Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It lists the districts that must
+    have a Middle School Pathway Exploration Policy. Linked from DESE''s Middle School Pathway Awareness page.'
+  why_relevant: 'Districts for Middle School Pathway Exploration Policies: linked from the official DESE page named in the reason;
+    held as a stub so the instrument is known and its place is recorded.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-perkins-self-assessment-tool
+  url: https://www.doe.mass.edu/ccte/policies/perkins-v/self-assessment-tool.docx
+  format: docx
+  citation: DESE, Comprehensive Local Needs Assessment self-assessment tool (secondary, Word file)
+  title: Comprehensive local needs assessment
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - accountability
+  - level-secondary
+  stub: true
+  stub_reason: 'A self-assessment tool for a school to fill in across seven components, which DESE does not collect (its text:
+    ''DESE does not collect this tool''): a blank form (spec, Out: forms and blank templates are kept as stubs). Fetched through
+    the Fetcher on 2026-12-04. Linked from DESE''s Perkins page as ''Comprehensive Local Needs Assessment CLNA self-assessment
+    tool''.'
+  why_relevant: 'Comprehensive local needs assessment: linked from the official DESE page named in the reason; held as a stub so
+    the instrument is known and its place is recorded.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: ma-perkins-postsecondary-clna
+  url: https://www.doe.mass.edu/ccte/pathways/postsecondary/clna.docx
+  format: docx
+  citation: DESE, Postsecondary Comprehensive Local Needs Assessment (CLNA) Guide and Worksheets (Word file, last updated February
+    14, 2025)
+  title: 'Postsecondary Comprehensive Local Needs Assessment (CLNA): Guide and Worksheets'
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - accountability
+  - level-postsecondary
+  stub: true
+  stub_reason: 'A guide with blank worksheets for a postsecondary Perkins recipient to fill in. DESE''s Perkins page describes
+    it as one of the ''proposed resources'' that ''are pending approval'', piloted in the 2025-2026 and 2026-2027 grant cycles:
+    so it is also not settled policy (spec, In force only). Fetched through the Fetcher on 2026-12-04. Linked from DESE''s Perkins
+    page.'
+  why_relevant: 'Postsecondary Comprehensive Local Needs Assessment (CLNA): Guide and Worksheets: linked from the official DESE
+    page named in the reason; held as a stub so the instrument is known and its place is recorded.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: watch-ma-dese-perkins-page
+  url: https://www.doe.mass.edu/ccte/policies/perkins-v/
+  format: html
+  citation: 'DESE, Perkins Funding (Perkins V: Federal Funding page)'
+  title: Perkins Funding
+  doc_type: perkins_plan
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: 'The plan page of record: links the current state plan (New State Plan FY 2024-27) and the previous one, the size,
+    scope and quality definition, the CLNA tools, the core indicator resources and the postsecondary working group''s proposals.
+    A new plan, a revision or an approval letter shows up here first.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: watch-ma-dese-policies-index
+  url: https://www.doe.mass.edu/ccte/policies/default.html
+  format: html
+  citation: DESE, Federal & State Policies index page
+  title: Career/Vocational Technical Education Laws, Regulations & Guidelines
+  doc_type: policy
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: 'DESE''s index of CTE policy: Perkins, admissions, chapter 74, chapter 74A and 603 CMR 4.00, with federal regulations.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: watch-ma-dese-state-regulations
+  url: https://www.doe.mass.edu/lawsregs/stateregs.html
+  format: html
+  citation: DESE, State Regulations index (603 CMR)
+  title: State Regulations
+  doc_type: rule
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: 'The rule index: every 603 CMR chapter DESE lists, reconciled row by row in left_out and the seed entries.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: watch-ma-dese-state-laws
+  url: https://www.doe.mass.edu/lawsregs/statelaws.html
+  format: html
+  citation: DESE, State Laws index
+  title: State Laws
+  doc_type: statute
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: 'The statute index: the General Laws chapters and sections DESE lists as relevant to the Board and the Department
+    (last updated October 20, 2009 by its own line).'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: watch-ma-dese-cte-programs
+  url: https://www.doe.mass.edu/ccte/pathways/cte/default.html
+  format: html
+  citation: DESE, State Designated Career Technical Education page
+  title: State Designated Career Technical Education
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - program-approval
+  watch_only: true
+  why_relevant: 'The index of the program approval process: new program application, program change forms, intent to close, admissions
+    resources, reporting and the regulations.'
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: watch-ma-dese-innovation-pathways
+  url: https://www.doe.mass.edu/ccte/pathways/innovation-pathways/default.html
+  format: html
+  citation: DESE, Innovation Career Pathways page
+  title: Innovation Career Pathways
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - program-approval
+  watch_only: true
+  why_relevant: The designation process and timeline, criteria and designees list for Innovation Career Pathways.
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: watch-ma-dese-cte-frameworks
+  url: https://www.doe.mass.edu/ccte/frameworks/frameworks.html
+  format: html
+  citation: DESE, Career Technical Education Frameworks library page
+  title: About the Frameworks
+  doc_type: procedure
+  issuing_body: Massachusetts Department of Elementary and Secondary Education, Office of College, Career and Technical Education
+  tags:
+  - programs-of-study
+  watch_only: true
+  why_relevant: The index of the Commissioner-approved CTE instructional frameworks (the list of program areas), which a state-designated
+    program must be based on (603 CMR 4.02, 4.03).
+  jurisdiction: massachusetts
+  recheck: monthly
+- id: watch-ma-bese-cte-advisory-council
+  url: https://www.doe.mass.edu/bese/councils/vte.html
+  format: html
+  citation: BESE, Career and Technical Education (CTE) Advisory Council page
+  title: Career and Technical Education (CTE) Advisory Council
+  doc_type: policy
+  issuing_body: Massachusetts Board of Elementary and Secondary Education
+  tags:
+  - governance
+  watch_only: true
+  why_relevant: 'The Board''s CTE Advisory Council page: its charge (advising the Board and the Commissioner on CTE), meeting schedule
+    and agenda topics, where Perkins State Plan implementation reports are made.'
+  jurisdiction: massachusetts
+  recheck: monthly
+left_out:
+- text: 'Perkins plan, the previous plan: DESE''s Perkins page links ''Perkins V State Plan 2020-2024'' (https://www.doe.mass.edu/ccte/policies/perkins-v/state-plan.docx)
+    under Additional Resources. It is replaced by the New State Plan (FY 2024-27), which is seeded (spec, In force only: each plan
+    replaces the last, git history is the record). Not fetched.'
+- text: 'Perkins plan, parts not published: the plan''s last section lists ''Appendix Items (uploaded to State Plan Portal)'':
+    Appendix 1 Secondary Application, Appendix 2 Secondary Comprehensive Local Needs Assessment Tool, Appendix 3 Postsecondary
+    Application and Appendix 4 Postsecondary Comprehensive Local Needs Assessment Tool. DESE''s file does not contain them and
+    prints no address for them; they are held only in ED''s log-in portal (spec, Perkins plans 4). No stub is written because no
+    address is known to give it. The secondary CLNA self-assessment tool and the postsecondary CLNA guide that DESE''s Perkins
+    page links are seeded as stubs and may be the same instruments (UNVERIFIED: the plan''s appendix files were not seen).'
+- text: 'Perkins plan, ED''s approval letter and the Governor''s signature letter: DESE''s Perkins page says the approval letter
+    and approved plan ''will be posted'' on ED''s Perkins Collaborative Resource Network. The page''s link (https://cte.ed.gov/)
+    was fetched once through the Fetcher on 2026-12-04 and redirected to octae.ed.gov; the page it served lists general OCTAE memos,
+    the FY 2026 state allocations and the Plan Guide, and prints no Massachusetts plan, approval letter or state-plan listing.
+    Not found. Whether Massachusetts filed FY 2026 plan revisions (OCTAE posts a memo on submitting them) is not stated on DESE''s
+    page: UNVERIFIED.'
+- text: 'Perkins page, the size, scope and quality definitions: the secondary definition is the Word file ''Definitions for Size,
+    Scope & Quality'' (https://www.doe.mass.edu/ccte/policies/perkins-v/size-scope-quality.docx, ''Approved for Massachusetts State
+    Plan for SY24-25 through SY27-28''); the same definition is printed in the plan''s II.B item h (compared line by line: the
+    same size, scope and quality wording, the file numbering the list items the plan bullets), so it is not copied a second time
+    (spec, Perkins plans 6, no duplicates). The postsecondary definition is the page https://www.doe.mass.edu/ccte/pathways/postsecondary/size-scope-quality.html,
+    headed ''DRAFT'' (last updated August 11, 2025) and described on the Perkins page as ''pending approval'', piloted in the 2025-2026
+    grant cycle: not in force as policy, not seeded; the owner may want it once approved.'
+- text: 'Perkins page, ''Secondary Indicators at a Glance'' (a PowerPoint, secondary-indicators.pptx on the same site path as the
+    Perkins page): a slide summarising how the secondary core indicators are calculated; the toolkit reads no PowerPoint, and the
+    definitions it summarises are seeded as ma-perkins-core-indicator-definitions. Fetched once; not seeded.'
+- text: 'Perkins page, other rows: the rows ''How Is Perkins Allocated'', ''What Can I Fund'' and ''How Do I Apply'' are the page''s
+    own text (the page is watched, not mirrored: it is DESE''s explanation of the plan, last updated October 1, 2026); the Security
+    Portal, the SIMS page, the Directory Administrators page, two Power BI dashboards and a video are tools, not instruments; the
+    federal Perkins V Act (cte.ed.gov/legislation/perkins-v) is in federal-reference; the contacts are names and addresses, not
+    an instrument.'
+- text: 'Admissions page, rows not seeded: ''Career Technical Education Recruitment, Admission, and Retention Policies'' (submitted-admissions-policies.html,
+    the list of districts'' own policies: instruments of individual districts, out by scope); the September 4, 2025 webinar slides
+    (a PowerPoint, middle-school-cte-webinar.pptx, and a video); the Chapter 74 nonresident tuition rate workbooks for school years
+    2025-2026, 2024-2025 and 2023-2024 (fy2026-trates.xlsx, fy2025-trates.xlsx, fy2024-trates.xlsx: past years, replaced by the
+    2026-2027 workbook, which is a stub); the ''Specialized Agricultural and Natural Resources Programs Nonresident Student Enrollment
+    Advisory'' and ''Information on Nonresident Transportation'' (not fetched: advisories linked from the nonresident row, unread);
+    the GEM$ policy upload guide (recruitment-policy.docx, step-by-step screens of the grants system); the federal OCR guidelines
+    (34 CFR part 100 appendix B on govinfo.gov and ed.gov: federal requirements).'
+- text: 'Middle School Pathway page, rows not seeded: the district-submitted middle school policies (middle-school-policies.docx:
+    instruments of individual districts), the learning module for students in English and Spanish (not fetched: a student activity,
+    not an instrument), the GEM$ policy and attestation guide (exploration-policy-attestation.docx, screens of the grants system)
+    and the webinar slides.'
+- text: 'Program approval pages, rows not seeded: the FY27 ''Program Change Form'' for changes to facilities and learning spaces
+    (an anchor on the program quality page, a form), the Biotechnology Scope & Sequence template (a template DESE offers as a model,
+    ''if districts have a local version ... they do not need to use this model''), the CCTE liaisons page and its liaison list
+    workbook (contacts), the Massachusetts CTSOs page (not fetched: student organizations, not an instrument) and the ''After Dark''
+    page''s designated-program list (kept inside ma-cte-partnership-programs).'
+- text: 'Innovation Career Pathways page, rows not seeded: ''Presentation on Innovation Career Pathway Designation Process and
+    Criteria'' (a PowerPoint, process-criteria.pptx); the three PDFs ''Components of a High-Quality Career Immersion Experience'',
+    ''Building and Sustaining Strong Employer Partnerships'' and ''You''re an Innovation Career Pathways Designee! Now What?''
+    (resources, not requirements: not made binding by any instrument seen; not fetched). The page itself is watched; the designation
+    criteria are seeded and the designees list is a stub.'
+- text: 'Career Connections page: the ''Advisory Committee Guide'' (/ccte/pathways/n74/advisory.html: described on the page as
+    ''a quality resource'', not a requirement; not fetched), the Career Connections Survey (a form to report new programs) and
+    the page''s reference to SIMS reporting (data reporting guidance outside this corpus''s seed). The page is seeded.'
+- text: 'Postsecondary page, rows not seeded: the ''Template for Data Collection'', ''Report File Specification'' and ''Template
+    for Data Collection'' workbooks for the Perkins V postsecondary data collection and the Chapter 74 postsecondary and postgraduate
+    report (blank templates and a file specification in Excel, not fetched); the two Power BI dashboards; ''Statewide articulation
+    agreements'' (a page DESE says is a landscape analysis in progress; general articulation and dual credit belong to corpus 4)
+    and the secondary-postsecondary linkages FAQ (not fetched).'
+- text: 'CTE frameworks: the library page lists 44 program areas in 13 career clusters (Advanced Manufacturing: Advanced Manufacturing,
+    Biotechnology, Drafting, Electronics Engineering Technology, Engineering Technology, Metal Fabrication and Joining Technologies,
+    Robotics & Automation Engineering Technology, Telecommunications & Fiber Optics, Stationary Engineering; Agriculture: Agricultural
+    Mechanics, Animal Science, Horticulture, Veterinary Science; Arts, Entertainment, & Design: Fashion Technology, Graphic Design
+    and Visual Communication, Multimedia and Broadcast Production; Construction: Cabinetmaking, Carpentry, Construction Craft Laborer,
+    Electricity, Facilities Maintenance Management, HVAC-R, Mason and Tile Setting, Painting and Design Technologies, Plumbing,
+    Sheet Metalworking; Digital Technology: Information Support Services & Networking, Programming and Web Development; Education:
+    Early Education and Care; Energy & Natural Resources: Environmental Science & Technology; Healthcare & Human Services: Cosmetology,
+    Dental Assisting, Health Assisting, Medical Assisting; Hospitality, Events, & Tourism: Culinary Arts, Hospitality Management;
+    Management & Entrepreneurship: Business Technology; Marketing & Sales: Marketing; Public Service & Safety: Public Safety; Supply
+    Chain & Transportation: Automotive Collision, Automotive Technician, Aviation Maintenance, Diesel Technology, Marine Service
+    Technology, Power Equipment Technology). The CTE overview page says 42 program areas in 11 clusters and the library 44 in 13:
+    DESE''s pages disagree. Each is a Commissioner-approved instructional framework (curriculum content standards, 603 CMR 4.02)
+    that a state-designated program must be based on (4.03); none was fetched. They are CTE instruments by the inclusion test,
+    so this is the owner''s call on scope and volume: seed all 44, or hold the library page as the watched index only (done here).
+    The ''About the Frameworks'' page itself is watched.'
+- text: 'Policies index page, rows not seeded: the Family Educational Rights and Privacy Act regulations (ed.gov), the ''Code of
+    Federal Regulations Applicable to Career/Vocational Student Organizations'' (fedreg-code.html on DESE''s site, federal regulations),
+    the OCR guidelines (34 CFR part 100 appendix B), the Carl D. Perkins Career & Technical Education Improvement Act of 2006 (a
+    superseded federal act, linked on a frwebgate.access.gpo.gov address, not fetched) and the ''Advisory on Criminal Offender
+    Record Information (CORI)'' (a general legal advisory for all school staff, not CTE). Federal requirements are in federal-reference.'
+- text: 'State Laws index page, rows: the page lists, besides the two seeded CTE rows (chapter 74 and c. 69, s. 1F) and the chapter
+    74A stub, the Massachusetts General Laws search page and the education chapters 69-78A; the enabling laws c. 15, s. 1, 1E,
+    1F, 1G, c. 69, s. 1A, 1B, 1D, 1E, 1G, 1H, 1I, 1J, 1K; c. 71, s. 38G and 89; and chapters 71A and 71B. None of those row titles
+    uses a CTE term (they cover the Board and Department, standards, school year, adult basic education, assessment, underperforming
+    schools, licensure, charter schools, English learners and special education); they are general education law, out by scope,
+    and were not fetched. One may hold a CTE-specific provision: 603 CMR 4.02 says the Certificate of Occupational Proficiency
+    is ''issued pursuant to M.G.L. c. 69, section 1D (iii)''. That would be a section slice of c. 69, s. 1D; not fetched and not
+    seeded: the owner decides whether to want it.'
+- text: 'State Regulations index page, rows: seeded 603 CMR 4.00. Fetched and read in full, general with incidental CTE text, not
+    seeded: 603 CMR 7.00 (Educator Licensure and Preparation Program Approval; the CTE licences are in 603 CMR 4.07 to 4.15; 7.15,
+    General Provisions, holds Sheltered English Immersion transition provisions that name ''career vocational technical'' teachers,
+    and a list of employees that names trade and vocational instructors: CTE-specific sentences inside a general regulation, which
+    could be cut as slices, owner''s call), 603 CMR 26.00 (Access to Equal Educational Opportunity; its admission rules name regional
+    vocational technical schools among all public schools: general), 603 CMR 44.00 (Educator License Renewal: general; CTE educator
+    renewal is 603 CMR 4.12; only the page of section titles was fetched). Not fetched, titles name no CTE term, general education
+    law out by scope: 603 CMR 1.00 Charter Schools, 2.00 Accountability and Assistance, 5.00 Dispute Resolution Under Parental
+    Notification Law, 8.00 Kindergartens, 10.00 School Finance and Accountability, 14.00 Education of English Learners, 17.00 Racial
+    Imbalance and Magnet School Programs, 18.00 Program and Safety Standards for Approved Public or Private Day and Residential
+    Special Education School Programs, 23.00 Student Records, 27.00 Student Learning Time, 28.00 Special Education, 30.00 MCAS
+    and Competency Determination, 31.00 Massachusetts Certificate of Mastery, 33.00 Anti-Hazing Reporting, 35.00 Evaluation of
+    Educators, 41.00 Regional School Districts, 46.00 Prevention of Physical Restraint, 47.00 Licensure of Adult Basic Education
+    Teachers (adult education under WIOA Title II is corpus 2), 48.00 Innovation Schools, 49.00 Notification of Bullying and Retaliation,
+    50.00 Educational Collaboratives, 51.00 Criminal History Checks, 52.00 Virtual Schools, 53.00 Student Discipline, 54.00 Recovery
+    High Schools, 55.00 Student Opportunity Act Plans, 56.00 Addressing Regulatory Timelines Due To COVID-19, 57.00 Standards for
+    Interpretation and Translation Services in Schools.'
+- text: 'Executive orders: none seeded. No page fetched in this run links a Massachusetts executive order on CTE, and no address
+    for the Governor''s order index was printed on any page fetched, so none was looked for (no guessed address was requested).
+    Whether an order in force touches CTE is UNVERIFIED.'
+- text: 'State board CTE policy: the Board''s CTE Advisory Council page is watched (its agenda topics and meeting dates are not
+    an instrument; its member names are public record and not copied). The Board''s votes and the May 20, 2025 amendments to 603
+    CMR 4.00 are in the regulation''s text; no separate Board policy statement on CTE was found on any page fetched. The Board''s
+    own document pages were not fetched (no address printed on a page fetched).'
+- text: 'Other DESE pages fetched and read for rows: the Career Technical Education (C74) page links ''Access Career Technical
+    Education Reporting & Data Resources'' (/ccte/data-reports/, SIMS data collection: reporting guidance not read) and ''Student
+    & Family Information'' (outreach for families, not an instrument). Rows of the DESE site menu (administration and finance,
+    instructional support, and so on) are navigation, not instruments.'

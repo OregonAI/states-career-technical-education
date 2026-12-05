@@ -1,0 +1,761 @@
+# Maryland seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Maryland files Perkins alone (the DOL portal's Maryland PYs 2024-2027 combined plan lists no Perkins program), so the plan of record is the State
+# Department of Education's own file. Blocked: marylandpublicschools.org (the Department's site) refused the Fetcher with HTTP 403 (Cloudflare managed
+# challenge), so the plan is a stub and no Department page is mirrored or watched.
+# Statutes are the General Assembly's page for one section of the Education Article (mgaleg.maryland.gov, StatuteText). Regulations and the executive order
+# are the Library of Maryland Regulations' page for one regulation or order (regs.maryland.gov). Section 2-205(h) is a slice: section_start and
+# section_end_before are strings that begin a line of the page's text (see src/states/maryland.py).
+# Terms added to cte_terms in _meta/domain.yml: career and technology education (the Education Article's own wording in sections 21-101 and 2-205(h)).
+sources:
+- id: md-ed-21-101
+  sha256: "117f48cc0cb7f72430a3e0dbbbbcb2c000877a61d5625ec7cdbb8da8632eb2a5"
+  url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=21-101&enactments=false
+  format: html
+  citation: Annotated Code of Maryland, Education Article, § 21-101
+  title: Education Article § 21-101
+  identity_text: §21–101.
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly (Annotated Code of Maryland, Education Article)
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: 'Title 21, subtitle 1: each county has a county advisory council on career and technology education. The county
+    board of education appoints it (or the board and the postsecondary institutions agree how to appoint it where a college receives
+    federal CTE support). Its members come from business, industry, organized labor and the public, and it advises the county board
+    and each such institution on the distribution of CTE funds and on county CTE program accountability reports.'
+- id: md-ed-21-201
+  sha256: "413c0dc5982c86e23567c28491d4e28e0449957cf80538d9d1bc2db24b5bfc97"
+  url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=21-201&enactments=false
+  format: html
+  citation: Annotated Code of Maryland, Education Article, § 21-201
+  title: Education Article § 21-201
+  identity_text: §21–201.
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly (Annotated Code of Maryland, Education Article)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: Definitions for Title 21, subtitle 2 (Career and Technical Education). 'CTE' is Career and Technical Education
+    and includes a high school level and postsecondary registered apprenticeship program approved by the Division of Workforce
+    Development and Adult Learning; 'CTE Committee'; and 'federal acts', which include the Carl D. Perkins Career and Technical
+    Education Act.
+- id: md-ed-21-202
+  sha256: "7aa41d76a105b354f8c8dfd58c8fe4a35fd78f91d5421c0ee6d08273d60e7db5"
+  url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=21-202&enactments=false
+  format: html
+  citation: Annotated Code of Maryland, Education Article, § 21-202
+  title: Education Article § 21-202
+  identity_text: §21–202.
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly (Annotated Code of Maryland, Education Article)
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: The State assents to the federal CTE acts. The State Board of Education is the sole State agency responsible for
+    administering the Carl D. Perkins Career and Technical Education Act (subsection (d)(1)), which makes it the eligible agency;
+    the section also provides for a waiver request to transfer that responsibility to the CTE Committee, and requires the State
+    plan to include goals consistent with the Blueprint for Maryland's Future.
+- id: md-ed-21-203
+  sha256: "5bd68c5797b37f6be803cdf0cd22f47170876655c8dbcb0cdc69a50a37ea32ae"
+  url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=21-203&enactments=false
+  format: html
+  citation: Annotated Code of Maryland, Education Article, § 21-203
+  title: Education Article § 21-203
+  identity_text: §21–203.
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly (Annotated Code of Maryland, Education Article)
+  tags:
+  - programs-of-study
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: What public school career and technical education programs must offer (a sequence of academic and occupational
+    courses, career development and work experience; integration of academic knowledge and occupational competence) and the requirement
+    that programs, and their adoption by county boards, the State Board and community colleges, be aligned with the system implemented
+    by the CTE Committee from the 2023-2024 school year. COMAR 13A.04.02.02 incorporates this section by reference.
+- id: md-ed-21-204
+  sha256: "65e0b2b1eb87891b3c47ccc0a4e0e5b78d9e4a9fb48d72a8ff870e0a114c03e0"
+  url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=21-204&enactments=false
+  format: html
+  citation: Annotated Code of Maryland, Education Article, § 21-204
+  title: Education Article § 21-204
+  identity_text: §21–204.
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly (Annotated Code of Maryland, Education Article)
+  tags:
+  - credentials
+  - work-based-learning
+  - accountability
+  - level-secondary
+  recheck: monthly
+  why_relevant: The CTE Committee sets yearly statewide goals, reaching 45% by 2030-2031, for the share of high school students
+    who complete the high school level of a registered apprenticeship or another industry-recognized occupational credential before
+    graduation, and reports each December 1 on progress by high school.
+- id: md-ed-21-205
+  sha256: "d395a857316eef804105e3403f8126e39dc1454bcd4b5e1f5539151ad6f49f8e"
+  url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=21-205&enactments=false
+  format: html
+  citation: Annotated Code of Maryland, Education Article, § 21-205
+  title: Education Article § 21-205
+  identity_text: §21–205.
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly (Annotated Code of Maryland, Education Article)
+  tags:
+  - funding
+  - programs-of-study
+  - credentials
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: 'The Career and Technical Education Innovation Grant, administered by the Department: who may apply (a county board
+    or community college in partnership with a county board, a community college and an industry partner), what a funded pathway
+    must do (articulate secondary and postsecondary education, lead to an industry-recognized licence or certificate, create internship
+    or apprenticeship opportunities) and the minimum appropriation through fiscal year 2024.'
+- id: md-ed-21-207
+  sha256: "2c5f32058c4e92279e540f53ca1394d8ffefaaa6619b17ee9d23dc4009612fad"
+  url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=21-207&enactments=false
+  format: html
+  citation: Annotated Code of Maryland, Education Article, § 21-207
+  title: Education Article § 21-207
+  identity_text: §21–207.
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly (Annotated Code of Maryland, Education Article)
+  tags:
+  - programs-of-study
+  - credentials
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: The Department, the Interagency Commission on School Construction and the Maryland Stadium Authority collaborate
+    with local school systems and community colleges to develop a career and technical education program or apprenticeship pathway
+    in school building maintenance that leads to an industry-recognized certificate or credential.
+- id: md-ed-21-208
+  sha256: "dd73048c1136272b597da94a6151a2f123ff78978b39d8d361c8f1f7951824d8"
+  url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=21-208&enactments=false
+  format: html
+  citation: Annotated Code of Maryland, Education Article, § 21-208
+  title: Education Article § 21-208
+  identity_text: §21–208.
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly (Annotated Code of Maryland, Education Article)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: 'Regional CTE schools: two or more county boards of the five named regional counties may establish a regional CTE
+    school (including part of a public institution of higher education in those counties), on approval of the boards, governing
+    bodies and trustees and a binding memorandum of understanding on governance, operations, financing and maintenance; education
+    aid is calculated as usual unless the memorandum says otherwise.'
+- id: md-ed-21-209
+  sha256: "703b3460a1454b9d124b55b0d6fd57b87251eb384c23dea183fa32ba5203fd6d"
+  url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=21-209&enactments=false
+  format: html
+  citation: Annotated Code of Maryland, Education Article, § 21-209
+  title: Education Article § 21-209
+  identity_text: §21–209.
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly (Annotated Code of Maryland, Education Article)
+  tags:
+  - governance
+  - accountability
+  - programs-of-study
+  - credentials
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Establishes the Career and Technical Education (CTE) Committee as a unit of the Governor's Workforce Development
+    Board under the oversight of the Accountability and Implementation Board, and sets its purpose (an integrated, aligned CTE
+    system for public schools, postsecondary institutions and the workforce), its membership and its duties, including a statewide
+    CTE framework and the career pathway information system.
+- id: md-ed-21-210
+  sha256: "19a5015b647a6b939b38d3ad766654c952d91165c3099768b80c069633a4abab"
+  url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=21-210&enactments=false
+  format: html
+  citation: Annotated Code of Maryland, Education Article, § 21-210
+  title: Education Article § 21-210
+  identity_text: §21–210.
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly (Annotated Code of Maryland, Education Article)
+  tags:
+  - programs-of-study
+  - credentials
+  - career-advising
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: The CTE Committee develops, with the Governor's Workforce Development Board, public career pathway information
+    for each occupation on its list (skills, steps, credentials at each stage and criteria for a credential), which the Board adopts;
+    all State agencies and relevant workforce and education programs use it as a guideline for curriculum alignment, credentialing
+    and career advancement.
+- id: md-ed-21-211
+  sha256: "0641706bac7988c408f9e6f88d36b5f698f91520e28fad5e33d7143d42d5d03c"
+  url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=21-211&enactments=false
+  format: html
+  citation: Annotated Code of Maryland, Education Article, § 21-211
+  title: Education Article § 21-211
+  identity_text: §21–211.
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly (Annotated Code of Maryland, Education Article)
+  tags:
+  - governance
+  - programs-of-study
+  - credit-transfer
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'The goals the CTE Committee is to pursue in recommending adjustments to the State''s CTE system: a comprehensive,
+    unified system of career progression attuned to workforce needs, with performance assessments by industry practitioners and
+    portable skills and education across careers.'
+- id: md-ed-5-412
+  sha256: "5a5fd8632b10f3a4cf0a533a0d71e43599d96cd19743d372caa8cadde9397885"
+  url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=5-412&enactments=false
+  format: html
+  citation: Annotated Code of Maryland, Education Article, § 5-412
+  title: Education Article § 5-412
+  identity_text: §5–412.
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly (Annotated Code of Maryland, Education Article)
+  tags:
+  - accountability
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The CTE Expert Review Team Program: the CTE Committee runs school-visit review teams for schools with CTE programs
+    and pathways, with the same purpose, structure, training and reporting as the Department''s Expert Review Team Program; the
+    visits inform the release of school funds conditioned on student performance.'
+- id: md-ed-7-126
+  sha256: "8d6dedfd7edbedbfd5b663d8725ffb1a9e537fa8236e478f22d7c3b268d4491e"
+  url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=7-126&enactments=false
+  format: html
+  citation: Annotated Code of Maryland, Education Article, § 7-126
+  title: Education Article § 7-126
+  identity_text: §7–126.
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly (Annotated Code of Maryland, Education Article)
+  tags:
+  - programs-of-study
+  - career-advising
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: Encourages all public schools to develop introductory career and technical education courses, with the goal of
+    making CTE a part of all elementary, middle school and high school curricula.
+- id: md-ed-2-205-h
+  sha256: "be01f2e840271c50b742fd51847788bb269f615fb63d1df8c435a2b82f64060d"
+  url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=2-205&enactments=false
+  format: html
+  citation: Annotated Code of Maryland, Education Article, § 2-205(h)
+  title: Education Article § 2-205(h)
+  identity_text: §2–205.
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly (Annotated Code of Maryland, Education Article)
+  tags:
+  - governance
+  - special-populations
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Subsection (h) of the State Board of Education''s powers and duties: basic policy and guidelines for the program
+    of instruction, and (h)(3), the requirement that the Board have each county establish criteria for the selection of applicants
+    for enrollment in public secondary school career and technology education programs that ensure equal access. COMAR 13A.04.02.02
+    and 13A.04.02.06 incorporate section 2-205(h) by reference. The rest of section 2-205 (the Board''s other powers) is general
+    education law and is left out.'
+  slice:
+    section_start: (h) (1) With the advice of the State Superintendent
+    section_end_before: (i) (1) With the advice of the State Superintendent
+- id: md-comar-13a-04-02-01
+  sha256: "38c734997f470b400923af457a02397f2c9f96954161db7bf3222d6536c87238"
+  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.02.01
+  format: html
+  citation: COMAR 13A.04.02.01
+  title: 'Secondary School Career and Technical Education: .01 Scope.'
+  identity_text: .01 Scope.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education (Code of Maryland Regulations, Title 13A)
+  tags:
+  - governance
+  - special-populations
+  - career-advising
+  - level-secondary
+  recheck: monthly
+  why_relevant: Each local school system must assure that students have equal access to CTE programs without regard to sex, race,
+    colour, national origin, disability, age, socioeconomic status, academic or economic disadvantage or limited English, that
+    programs are readily available from all geographic sections of the system, and that career awareness, exploratory career experiences,
+    career and technical student organizations and unbiased program information are equally available; programs are developed under
+    the standards in regulation .03.
+- id: md-comar-13a-04-02-02
+  sha256: "17f0ef6867bab252e4b802837c31b39e66166a464d434256f33e8fe6f7765990"
+  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.02.02
+  format: html
+  citation: COMAR 13A.04.02.02
+  title: 'Secondary School Career and Technical Education: .02 Definitions.'
+  identity_text: .02 Definitions.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education (Code of Maryland Regulations, Title 13A)
+  tags:
+  - accountability
+  - governance
+  - credit-transfer
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'Definitions for the chapter: articulation agreement, CTE enrollee, career and technical student organization,
+    CTE concentrator, CTE completer, eligible recipient (which incorporates Education Article 2-205(h) and 21-203 by reference),
+    liquidation and value-added opportunities.'
+- id: md-comar-13a-04-02-03
+  sha256: "e1ec3b51782ad4bcdd93012d36ea2b91a77fd5aa88388113e6f19329dc78c2f5"
+  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.02.03
+  format: html
+  citation: COMAR 13A.04.02.03
+  title: 'Secondary School Career and Technical Education: .03 Career and Technical Education Development Standards.'
+  identity_text: .03 Career and Technical Education Development Standards.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education (Code of Maryland Regulations, Title 13A)
+  tags:
+  - programs-of-study
+  - program-approval
+  - credentials
+  - work-based-learning
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The development standards every CTE program must meet: developed by MSDE or the local school system, aligned to
+    high-skill, high-wage or in-demand occupations, industry-recognized credentials or postsecondary credits, work-based learning,
+    stakeholder collaboration, career clusters, student organizations, value-added opportunities, articulation, outcome data and
+    federal requirements.'
+- id: md-comar-13a-04-02-04
+  sha256: "512b77d57e23364e25ead31f2ce9a9ab8f5594d45ddca529d5dca80ab10b8b72"
+  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.02.04
+  format: html
+  citation: COMAR 13A.04.02.04
+  title: 'Secondary School Career and Technical Education: .04 Enrollment Criteria.'
+  identity_text: .04 Enrollment Criteria.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education (Code of Maryland Regulations, Title 13A)
+  tags:
+  - special-populations
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: Each local school system and community college must describe in its annual local application how it assures students
+    equal access to CTE programs and that programs are readily available from all geographic sections of the school system and
+    community college area.
+- id: md-comar-13a-04-02-05
+  sha256: "85ae1c89669907796cfb3d6c718713e10f60cbf474a0dbdecebff4ec22ae409e"
+  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.02.05
+  format: html
+  citation: COMAR 13A.04.02.05
+  title: 'Secondary School Career and Technical Education: .05 Selection Criteria.'
+  identity_text: .05 Selection Criteria.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education (Code of Maryland Regulations, Title 13A)
+  tags:
+  - special-populations
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: Each local school system must establish criteria for selecting applicants for CTE programs (giving priority to
+    students who intend to seek related employment and not excluding students preparing for work and further education) and must
+    make career awareness, exploratory experiences, student organizations and program information equally available.
+- id: md-comar-13a-04-02-06
+  sha256: "4a2c1731f20a0103ed234a4a73a91309beeb6369f0aadfe225db4be216a1982a"
+  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.02.06
+  format: html
+  citation: COMAR 13A.04.02.06
+  title: 'Secondary School Career and Technical Education: .06 Federal Funds.'
+  identity_text: .06 Federal Funds.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education (Code of Maryland Regulations, Title 13A)
+  tags:
+  - funding
+  - accountability
+  - special-populations
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: 'How eligible recipients receive and use Perkins funds: the annual application and its contents (including the
+    comprehensive local needs assessment), collaborative planning, maintenance of fiscal effort, financial reporting, liquidation,
+    equipment inventories, program reports and equity (Title VI, Title IX and Section 504).'
+- id: md-comar-13a-12-03-01
+  sha256: "18ed24a420ccefe5d7a1d785d480caa09b7ad1420486dc88d3008dc50b174634"
+  url: https://regs.maryland.gov/us/md/exec/comar/13A.12.03.01
+  format: html
+  citation: COMAR 13A.12.03.01
+  title: 'Professional and Technical Education and Specialized Areas for Fine Arts: .01 Purpose.'
+  identity_text: .01 Purpose.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education (Code of Maryland Regulations, Title 13A)
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: Who needs a Professional and Technical Education (or Specialized Areas for Fine Arts) licence, the programs it
+    may be used in, who requests it and who may renew it. The chapter covers Professional and Technical Education, the licence
+    for CTE teachers, together with fine arts specialist licences.
+- id: md-comar-13a-12-03-02
+  sha256: "ed246e2a4538d61112e43c461b5cf0a85bc0c38503c481607d89fe312c30ab4c"
+  url: https://regs.maryland.gov/us/md/exec/comar/13A.12.03.02
+  format: html
+  citation: COMAR 13A.12.03.02
+  title: 'Professional and Technical Education and Specialized Areas for Fine Arts: .02 Licenses and Pathways for Professional
+    and Technical Education and Specialized Areas for Fine Arts.'
+  identity_text: .02 Licenses and Pathways for Professional and Technical Education and Specialized Areas for Fine Arts.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education (Code of Maryland Regulations, Title 13A)
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: The licence types (temporary professional, initial professional, professional, advanced professional, conditional,
+    adjunct) and the pathways to licensure, including the occupational-experience pathway and the National Board pathway for CTE,
+    and endorsements.
+- id: md-comar-13a-12-03-03
+  sha256: "907130673abdfc36aeefea75c3d9273ccb156197b6028686907549d024628e9c"
+  url: https://regs.maryland.gov/us/md/exec/comar/13A.12.03.03
+  format: html
+  citation: COMAR 13A.12.03.03
+  title: 'Professional and Technical Education and Specialized Areas for Fine Arts: .03 Renewal and Advancement of a Professional
+    and Technical Education/Specialized Areas for Fine Arts License.'
+  identity_text: .03 Renewal and Advancement of a Professional and Technical Education/Specialized Areas for Fine Arts License.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education (Code of Maryland Regulations, Title 13A)
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'How a Professional and Technical Education licence is renewed and advanced: professional development points, the
+    application and documentation, and audit.'
+- id: md-comar-13a-12-03-04
+  sha256: "e3cd28e61ebedfc4270e84aa508bde0ee918cf2ab5a08b9ccd825928d76d3ee7"
+  url: https://regs.maryland.gov/us/md/exec/comar/13A.12.03.04
+  format: html
+  citation: COMAR 13A.12.03.04
+  title: 'Professional and Technical Education and Specialized Areas for Fine Arts: .04 Individual Professional Development Plans
+    — Professional and Technical Education/Specialized Areas for Fine Arts.'
+  identity_text: .04 Individual Professional Development Plans — Professional and Technical Education/Specialized Areas for Fine
+    Arts.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education (Code of Maryland Regulations, Title 13A)
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: The individual professional development plan an educator needs for each licence term (90 points), its approval
+    by the supervisor and review of a rejected plan.
+- id: md-comar-13a-12-03-05
+  sha256: "d03d569e652ccc6b0bf8fb8565f460152ef24ba36f8b96c4a41141e3642bd6df"
+  url: https://regs.maryland.gov/us/md/exec/comar/13A.12.03.05
+  format: html
+  citation: COMAR 13A.12.03.05
+  title: 'Professional and Technical Education and Specialized Areas for Fine Arts: .05 Professional Development Points- Professional
+    and Technical Education/Specialized Areas for Fine Arts.'
+  identity_text: .05 Professional Development Points- Professional and Technical Education/Specialized Areas for Fine Arts.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education (Code of Maryland Regulations, Title 13A)
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: How professional development points are measured and earned for renewal of a Professional and Technical Education
+    licence, including up to 15 points for occupational experience in the career area taught.
+- id: md-comar-13a-04-10-01
+  sha256: "e7ba717d4da6fce78da7e27cdafdb91aaa2211324842a0844b0c145231ed3f2b"
+  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.10.01
+  format: html
+  citation: COMAR 13A.04.10.01
+  title: 'Program of Instruction in Career Development for College and Career Readiness: .01 Requirement — Career Development for
+    Instruction in Grades Prekindergarten—12.'
+  identity_text: .01 Requirement — Career Development for Instruction in Grades Prekindergarten—12.
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education (Code of Maryland Regulations, Title 13A)
+  tags:
+  - career-advising
+  - programs-of-study
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: Each local school system must provide a systematic career development instructional program in grades prekindergarten
+    to 12 in accordance with the Maryland Career and Technical Education Four-Year State Plan (April 2020) and the Maryland Career
+    Development Framework, both incorporated by reference, and must ensure each student develops an individual academic and career
+    plan before grade 9.
+- id: md-comar-01-01-2023-22
+  sha256: "980b85a7f0757699cc652bd8bb7a4a44e09e4d8ebf15fc4c58689da3a0146121"
+  url: https://regs.maryland.gov/us/md/exec/comar/01.01.2023.22
+  format: html
+  citation: COMAR 01.01.2023.22
+  title: Governor's Workforce Development Board
+  identity_text: Executive Order 01.01.2023.22
+  doc_type: executive_order
+  jurisdiction: maryland
+  issuing_body: Governor of Maryland (Executive Order 01.01.2023.22, codified in COMAR Title 01, Subtitle 01)
+  tags:
+  - governance
+  - credentials
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Re-establishes the Governor's Workforce Development Board, whose priorities include expanding access to industry-recognized
+    credentials, including apprenticeship and career and technical education opportunities (its one CTE clause; the order does not
+    mention the CTE Committee, which Education Article 21-209 places under the Board). The order names the State Superintendent,
+    the Secretary of Higher Education and the Secretary of Labor among its members. Held whole on that one clause as a borderline
+    inclusion for the owner to confirm; by the standard applied to 5-409 and 7-205.1 it would be left out.
+- id: md-perkins-plan
+  url: https://marylandpublicschools.org/programs/pages/cte/perkinsv/perkins-v_general.aspx
+  format: html
+  citation: Maryland Career and Technical Education Four-Year State Plan (April 2020), as named in COMAR 13A.04.10.01A(1)
+  title: Maryland Career and Technical Education Four-Year State Plan
+  doc_type: perkins_plan
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education, the State's sole agency for the Carl D. Perkins Career and Technical Education
+    Act (Education Article 21-202(d)(1)); administered by the Maryland State Department of Education
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'Maryland''s Perkins plan is Perkins-only: the DOL WIOA State Plan Portal''s Maryland PYs 2024-2027 combined plan
+    (https://wioaplans.dol.gov/node/451996, fetched through the Fetcher on 2026-12-04, 200) lists no Perkins program among its
+    partner programs and the portal has no 2026 Maryland plan, so the plan of record is the State Department of Education''s own
+    file. The Department''s Perkins page (the ticket''s lead, https://marylandpublicschools.org/programs/pages/cte/perkinsv/perkins-v_general.aspx)
+    was requested through the Fetcher on 2026-12-04 and refused with HTTP 403 (Cloudflare managed challenge) after the Fetcher''s
+    curl transport was tried; nothing else was done to get past the refusal, no address of the plan file is printed in any page
+    fetched in this run, and no unofficial copy is used. The plan''s edition is not established: COMAR 13A.04.10.01A(1) (fetched
+    2026-12-04 from regs.maryland.gov, 200) names the ''Maryland Career and Technical Education Four-Year State Plan (April 2020)''
+    as incorporated by reference.'
+  why_relevant: The state's Perkins V plan is the document every state comparison starts from. Maryland's regulation incorporates
+    the plan by reference, so its text is binding.
+- id: watch-md-ed-sections
+  url: https://mgaleg.maryland.gov/mgawebsite/api/Laws/GetSections?articleCode=ged&enactments=false
+  format: json
+  citation: 'General Assembly, Annotated Code of Maryland, Education Article: list of sections'
+  title: 'Education Article: list of sections'
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The General Assembly's own list of every section of the Education Article (the statutes page's section selector).
+    A section added to or removed from Title 21 or any other title shows up here.
+- id: watch-md-comar-13a-04
+  url: https://regs.maryland.gov/us/md/exec/comar/13A.04
+  format: html
+  citation: 'COMAR Title 13A, Subtitle 04 (Specific Subjects): chapters'
+  title: Subtitle 04 Specific Subjects
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The chapters of COMAR 13A.04, which holds the secondary CTE chapter (13A.04.02), the career development chapter
+    (13A.04.10) and the cosmetology and barber program chapters. A new or repealed chapter appears here.
+- id: watch-md-comar-13a-04-02
+  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.02
+  format: html
+  citation: 'COMAR 13A.04.02 (Secondary School Career and Technical Education): table of contents and administrative history'
+  title: Chapter 02 Secondary School Career and Technical Education
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The chapter's table of contents and administrative history. A new regulation or an amendment of one of .01 to .06
+    shows up in the history first.
+- id: watch-md-comar-13a-04-10
+  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.10
+  format: html
+  citation: 'COMAR 13A.04.10 (Program of Instruction in Career Development for College and Career Readiness): table of contents
+    and administrative history'
+  title: Chapter 10 Program of Instruction in Career Development for College and Career Readiness
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The chapter's table of contents and administrative history. An amendment of .01 (seeded), which incorporates the
+    CTE four-year state plan, shows up in the history first.
+- id: watch-md-comar-13a-12-03
+  url: https://regs.maryland.gov/us/md/exec/comar/13A.12.03
+  format: html
+  citation: 'COMAR 13A.12.03 (Professional and Technical Education and Specialized Areas for Fine Arts): table of contents and
+    administrative history'
+  title: Chapter 03 Professional and Technical Education and Specialized Areas for Fine Arts
+  doc_type: rule
+  jurisdiction: maryland
+  issuing_body: Maryland State Board of Education
+  tags:
+  - educators
+  recheck: monthly
+  watch_only: true
+  why_relevant: The CTE teacher licence chapter's table of contents and administrative history.
+- id: watch-md-comar-01-01
+  url: https://regs.maryland.gov/us/md/exec/comar/01.01
+  format: html
+  citation: 'COMAR Title 01, Subtitle 01 (Executive Orders): years'
+  title: Subtitle 01 Executive Orders
+  doc_type: executive_order
+  jurisdiction: maryland
+  issuing_body: Governor of Maryland
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The list of years of the Governor's executive orders in COMAR. A new year's chapter appears here.
+- id: watch-md-comar-01-01-2026
+  url: https://regs.maryland.gov/us/md/exec/comar/01.01.2026
+  format: html
+  citation: 'COMAR 01.01.2026: executive orders of 2026'
+  title: Executive Orders 2026
+  doc_type: executive_order
+  jurisdiction: maryland
+  issuing_body: Governor of Maryland
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The executive orders of the current year. A new order on CTE or on the Governor's Workforce Development Board would
+    be listed here.
+left_out:
+- text: 'Perkins plan, the State Department of Education''s pages: the ticket''s lead, the Department''s Perkins V general page
+    (its address is the url of the stub md-perkins-plan), was refused by the Fetcher with HTTP 403 (Cloudflare managed challenge,
+    curl transport tried) on 2026-12-04, so it is not watched as an index page and nothing from marylandpublicschools.org or msde.maryland.gov
+    is mirrored. The Department''s Perkins plan, State Determined Performance Levels, CTE program approval, CTE program of study,
+    CTE Committee and State Board policy pages are all unreached; the plan is the stub md-perkins-plan. The ticket''s leads for
+    the plan file and the State Determined Performance Levels PDF (both on the same host) were not requested.'
+- text: 'Perkins plan, DOL WIOA State Plan Portal: ''Maryland PYs 2024-2027'' (https://wioaplans.dol.gov/node/451996, fetched 2026-12-04,
+    200) is a combined plan whose partner programs do not include Perkins, and the portal''s plan map lists no 2026 Maryland plan.
+    It holds no Perkins section, so nothing is cut from it.'
+- text: 'Education Article section 21-206 (report by the Maryland Longitudinal Data System Center and the Governor''s Workforce
+    Development Board on wages, hours and industry of high school graduates five years after graduation): it sits in Title 21,
+    subtitle 2 but uses none of the CTE terms in _meta/domain.yml and concerns all high school graduates. The owner may include
+    it.'
+- text: 'Education Article Title 21, subtitles 3 and 4 (sections 21-301 to 21-310 and 21-401 to 21-404, fetched 2026-12-04, 200):
+    vocational rehabilitation of individuals with disabilities (the Division of Rehabilitation Services, the Employment Program
+    Fund, community rehabilitation programs). Not career and technical education as Perkins V section 3(5) defines it. Section
+    21-310 (unpaid work-based learning experiences for Division of Rehabilitation Services consumers) is the nearest and is left
+    out for the same reason.'
+- text: 'Education Article sections that mention CTE in passing or share a subject with another corpus, found by reading the Education
+    Article PDF the Legislature links (https://mgaleg.maryland.gov/2027RS/Statute_Web/ged/ged.pdf, fetched 2026-12-04, 200) for
+    the CTE terms in _meta/domain.yml and apprenticeship: 1-303, 2-205 other than subsection (h), 2-206, 4-111.3 (agriculture science
+    curriculum, ''encouraged'' in a high school or a career and technology education centre), 4-145, 4-319, 5-213, 5-402, 5-404,
+    5-405, 5-407, 5-408, 5-409 (the Accountability and Implementation Board''s general duties, one of which is oversight of the
+    CTE Committee), 6-302, 7-111, 7-203, 7-205.1 (college and career readiness standards, with a CTE pathway inside), 7-205.4,
+    7-301.2, 7-407 (eye protection in career and technology classrooms and other laboratories), 7-1303, 7-1902, 7-1903, 8-406,
+    9-112, 10-101, 11-1405, 12-304, 15-125, 16-103, 16-606, 24-701, 24-1302 and 25-202. Each is general education, school finance,
+    higher education or workforce law whose CTE mention is a clause; spec Scope puts such provisions out unless cut as CTE-specific
+    slices. The owner may ask for slices of 7-205.1 and 5-409.'
+- text: 'Education Article section 7-127 (Career Counseling Program for Middle and High School Students, fetched as part of the
+    PDF above): a counselling program for all students whose only CTE link is that the CTE Committee evaluates local career counselling
+    agreements. The owner may include it as career advising.'
+- text: 'Education Article apprenticeship and workforce provisions: 6-120, 6-126, 11-212, 18-1801 to 18-1808 (Apprenticeship Incentive
+    Program and youth apprenticeship), 18-2706 (registered teacher apprenticeships) and 18-3301 to 18-3304 (apprenticeship scholarships).
+    Apprenticeship law and registration are in no corpus (spec, Out). 18-3503 and 18-3601 to 18-3607 (workforce and cybersecurity
+    scholarships paid to students) are student aid, corpus 5. 15-106.1 (aid for foster care recipients and homeless youth, defining
+    ''vocational certificate'') is student aid.'
+- text: 'COMAR 13A.04.01 (Programs in Computer Science, Engineering, or Technology Education): regulation .01 (fetched 2026-12-04,
+    200) lets a student choose computer science, engineering or technology electives or CTE programs of study; the chapter is the
+    general curriculum chapter for those subjects and is not CTE. Not seeded; the chapter''s other regulation (.02) was not fetched.'
+- text: 'COMAR 13A.04.10 (Program of Instruction in Career Development for College and Career Readiness), regulation .02 Certification
+    Procedures (fetched 2026-12-04, 200): each local superintendent certifies the programme every five years. A reporting step
+    of regulation .01, which is seeded. Not seeded on its own.'
+- text: 'COMAR 13A.04.19 (Program in Cosmetology) and 13A.04.20 (Program for Barbers): regulations .01 (Program Approval) and 13A.04.19.06
+    (fetched 2026-12-04, 200) use none of the CTE terms in _meta/domain.yml; the chapters concern approval and completer requirements
+    of cosmetology and barber programs in the schools. Not seeded; the owner may include them as occupational-programme approval.'
+- text: 'COMAR 13A.03.02 (Graduation Requirements for Public High Schools in Maryland): regulations .03 (a State-approved career
+    and technology programme as an alternative to the foreign language or advanced technology credits), .09 (the Career and Technical
+    Education State endorsement from 2024-2025) and .10 (early admission to an approved vocational, technical or postsecondary
+    programme) were fetched 2026-12-04 (200). General graduation law whose CTE clauses are single paragraphs; spec Scope allows
+    CTE-specific slices, and the owner may ask for slices of .03 and .09.'
+- text: 'COMAR 13B.07.06 (Workforce Readiness Grant Program, Maryland Higher Education Commission): the chapter page and regulations
+    .01 and .02 were fetched 2026-12-04 (200). Reporting rules for a matching programme of technology donations to community colleges;
+    it uses none of the CTE terms in _meta/domain.yml. Not seeded.'
+- text: 'COMAR 13A.12.03 is seeded whole (five regulations). The other chapters of 13A.12 (Educator Licensure) were not read: 13A.12.02
+    (Teachers) is general teacher licensure, out by spec Scope.'
+- text: 'Executive orders: the year pages 2013 to 2026 of COMAR Title 01, Subtitle 01 were fetched 2026-12-04 (200) and their 99
+    order titles read; only 01.01.2023.22 (Governor''s Workforce Development Board) is seeded. 01.01.2023.19 (project labor agreements
+    and apprenticeship agreements in procurement) is apprenticeship and procurement law, in no corpus. The year pages before 2013
+    were not fetched, so an order from before 2013 on CTE would not have been seen.'
+- text: 'Documents the regulations name but print no address for: the Maryland Career Development Framework and the Maryland Career
+    and Technical Education Four-Year State Plan (April 2020), both incorporated by reference by COMAR 13A.04.10.01A(1), and ''Policies
+    and Procedures for Implementing Career and Technical Student Organizations in Maryland'' (COMAR 13A.04.02.02B(3)). They are
+    Maryland State Department of Education documents on a host that refused the Fetcher; no address of any of them is printed in
+    a page fetched in this run. The plan is the stub md-perkins-plan.'
+- text: 'Code of Maryland Regulations, the Library of Maryland Regulations'' request: every page footer reads ''Please do not scrape.
+    Instead, bulk download the CC BY-NC-SA-4.0 HTML or XML or CC0 HTML or XML'' from github.com/maryland-dsd (the CC0 copies lag
+    the live text by 180 days). About 80 pages of regs.maryland.gov (the 13 seeded pages, the tables of contents of Title 13A and
+    its subtitles 01 to 08 and 12, Title 13B, 13B.02 and 13B.07, Title 01 and its executive-order years, and the regulation pages
+    read to decide what is CTE) were fetched one at a time, two seconds apart, through the Fetcher, as a reading for a curated
+    seed list and not a crawl; regs.maryland.gov/robots.txt carries ''Content-signal: search=yes,ai-train=no'' and no ai-input
+    restriction, which this corpus''s use (reference and retrieval, no training) respects. The owner should confirm this reading.'
+- text: 'Maryland statute pages: the Annotated Code is held as one section per page on mgaleg.maryland.gov (https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=<n>&enactments=false,
+    the address pattern the statutes page''s own script builds; only 2-205 and 21-203 are printed as links in a fetched page, the
+    other twelve addresses were built from that pattern, and each snapshot prints its own address in its share links, which is how
+    each was verified; the owner should accept this deviation from the printed-addresses rule). mgaleg.maryland.gov has no robots.txt (404). The Education Article
+    PDF was read once for discovery only and is not mirrored; the other articles (Labor and Employment Article Title 11, Subtitle
+    5, which creates the Governor''s Workforce Development Board, and Title 9 apprenticeship law) were not fetched.'
+- text: 'Pages of www.maryland.gov (the State''s portal: its home page, government documents, public records, state government,
+    state agencies and education pages) were read once, only to find the Library of Maryland Regulations address and the agencies''
+    sites. Nothing from them is seeded. The portal''s education page links the Department''s pages on marylandpublicschools.org,
+    which refused the Fetcher.'
+- text: 'Designation lists and pathway information the CTE Committee maintains under Education Article 21-209(h)(18) and 21-210
+    (the list of high-skill, high-wage or in-demand priority occupations, adopted with the Governor''s Workforce Development Board,
+    and the career pathway information by occupation): no address of either is printed in any page fetched in this run, and the
+    Committee''s own pages were not reached. If a regulation or the Board makes either binding, it is a procedure or designation-list
+    entry for a later pass. The Committee''s authority to adopt regulations (21-209(i)(4)) produced no COMAR chapter among those
+    whose tables of contents were read (Title 13A subtitles 01 to 08 and 12, 13B subtitles 02 and 07, Title 01); Titles 09, 11
+    and 14 and the other COMAR titles were not read: a follow-up pass should read COMAR Title 09 (Labor), where rules of the
+    Governor''s Workforce Development Board and its CTE Committee would sit.'

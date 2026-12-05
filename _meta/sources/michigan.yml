@@ -1,0 +1,700 @@
+# Michigan seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below, except the Perkins plan stub's, was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# BLOCKED on 2026-12-04: www.michigan.gov (HTTP 403 on the Perkins V page that issue #46 names and on the site's home page; nothing else was tried). That host carries the
+# Michigan Department of Education, the Department of Labor and Economic Opportunity and the State Board of Education, so Michigan's Perkins plan, State Board policy and every
+# CTE procedure are not in the corpus as documents: the plan is the stub mi-perkins-plan (its url is issue #46's lead, not a fetched byte) and the rest is a left_out item.
+# What was reachable is the Legislature's site (www.legislature.mi.gov), which permits automated collection at one request per second (its Automated Data Collection Policy page,
+# read in this run; the Fetcher's per-host interval is longer). Statutes are the Legislature's compiled text: one section page (Laws/MCL?objectName=mcl-<chapter>-<section>) per entry,
+# and the Career and Technical Preparation Act as one whole-act page (Home/RenderDoc). A section is one entry; no whole chapter is CTE law, so no chapter is taken whole. The section
+# pages were found through the chapter, act and division pages the site prints, and the MCL chapter files it links (documents/mcl/Chapter N.xml) were scanned for the CTE terms of
+# _meta/domain.yml; see left_out for what that scan found and why it was not seeded. Executive orders are the Legislature's archive pages (Home/GetObject?objectName=<year>-EO-<n>);
+# the archive's own key word search found the candidates. The Michigan Administrative Code is a POST search form the Fetcher cannot send, so no rule is seeded (left_out).
+# Requests that were not from the ticket's leads or from bytes fetched in this run (a wave-2 rule): https://www.michigan.gov/ (the home page, asked after the Perkins page answered 403; also 403, so nothing else was tried there) and
+# https://www.legislature.mi.gov/ (the Legislature's home page, the entry point to all discovery on that host: a guess, not a lead and not printed by an earlier byte). Every other address was printed by a page fetched in this run.
+# No plan slices are cut: the only plan entry is a stub. No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
+# Open for the owner: Executive Order No. 2000-7 is still compiled, unrepealed, at MCL 408.213, but no page fetched shows whether the Michigan Council on Technical Excellence still
+# operates; it is seeded because the compiled law carries it, and the owner may remove it.
+sources:
+- id: mi-perkins-plan
+  url: https://www.michigan.gov/mde/services/octe/educators/funding-monitoring/perkins-v
+  format: html
+  citation: Michigan Perkins V State Plan (edition not confirmed)
+  title: Michigan Perkins V State Plan
+  doc_type: perkins_plan
+  jurisdiction: michigan
+  issuing_body: Michigan State Board of Education, the eligible agency under Executive Order No. 2007-4 (read in this run); the
+    plan's page is on the Michigan Department of Education's host, www.michigan.gov
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'The host www.michigan.gov refused the Fetcher on 2026-12-04: this page and the site''s home page (https://www.michigan.gov/)
+    each answered HTTP 403 (the Fetcher raised Refused). Nothing else was tried (no retry, other client, other User-Agent, proxy
+    or cache). The plan''s title, edition, file and url are therefore NOT confirmed from bytes: this entry''s url is the page that
+    issue #46''s lead names, and the entry is a placeholder for the owner to confirm or replace (the lead is itself UNVERIFIED
+    on the edition: a FY2020-23 plan approved 2020-05-28, a 2021 portal export and an SDPL revision in 2021; no later plan found).
+    Michigan''s Perkins plan is said to be Perkins-only (the 2024 WIOA plan lists no Perkins partner program), so the source of
+    record would be the eligible agency''s own file (spec, Perkins plans 4); no WIOA portal page was fetched. Executive Order No.
+    2007-4 (a stub) designates the State Board of Education as the eligible agency, and MCL 380.681(10) (seeded) makes the state
+    board the sole state agency for CTE.'
+  why_relevant: The current Perkins V state plan is the central instrument of a state's CTE governance. Michigan's is held only
+    as a stub until www.michigan.gov can be fetched honestly or the owner supplies the file.
+- id: mi-mcl-380-3
+  sha256: "5c446ab211af0ef3e958da9f5f192f7f2dab8e8f37de1807d0d60cd4ef7cc57b"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-3
+  format: html
+  citation: MCL 380.3
+  title: 'Revised School Code, section 380.3: Definitions; A to C.'
+  identity_text: Definitions; A to C.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: 'Defines "area career and technical education program" (the service area the department designates; the four groups
+    of individuals the program prepares for employment: pupils in readiness activities, high school students, people who have left
+    high school, and workers who need retraining). The definitions the area-program sections 380.681 to 380.690 use.'
+- id: mi-mcl-380-7
+  sha256: "18674923e513cd17279f847aa2582580f06c15cf700f86d727c8bace0f3b58b0"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-7
+  format: html
+  citation: MCL 380.7
+  title: 'Revised School Code, section 380.7: Definitions; V.'
+  identity_text: Definitions; V.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Defines "vocational education" and "career and technical education" for the whole Code, including work-based instruction,
+    guidance and counseling, and the allowable expenses of CTE delivery (staff, property, buildings, equipment). Section 380.7(4)
+    is the definition other state instruments cite.
+- id: mi-mcl-380-681
+  sha256: "363d03b96bb4a75d39443d6959e09893f97485e8aaa52f7c0489d1a8fa290577"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-681
+  format: html
+  citation: MCL 380.681
+  title: 'Revised School Code, section 380.681: Career and technical education program; approval by vote of electors; election;
+    submission of question; form of ballot; limitation on number of mills to be levied; use of tax proceeds; repayment of misspent
+    funds; number of elections; publication of audit results; responsibility of state board.'
+  identity_text: Career and technical education program; approval by vote of electors; election; submission of question; form of
+    ballot; limitation on number of mills to be levied; use of tax proceeds; repayment of misspent funds; number of elections;
+    publication of audit results; responsibility of state board.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Lets an intermediate school district establish an area career and technical education program by vote of its electors,
+    caps the millage, restricts the use of the tax proceeds (audit, repayment of misspent funds) and, in subsection (10), makes
+    the state board the sole agency responsible for supervising and administering CTE in the state with authority to accept federal
+    funding.
+- id: mi-mcl-380-682
+  sha256: "7c1eea09e3b173590fec00a59cc0e6a04ef8a414d67b5901d1c5ee687f5635fa"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-682
+  format: html
+  citation: MCL 380.682
+  title: 'Revised School Code, section 380.682: Area vocational-technical education; submitting question of increasing millage
+    limit; election; form of ballot.'
+  identity_text: Area vocational-technical education; submitting question of increasing millage limit; election; form of ballot.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: The ballot and election for raising the millage limit on the annual property tax for area career and technical
+    education programs.
+- id: mi-mcl-380-683
+  sha256: "e1b6ebbcada67191b53bb6a2c58260f8274220b692e10670bc74f8ef34c5638a"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-683
+  format: html
+  citation: MCL 380.683
+  title: 'Revised School Code, section 380.683: Area vocational-technical education budget; form; delivery; allocation of tax rates;
+    limitation; certification of taxes to be levied; spread of tax on roll; payment of taxes collected; accounts and records.'
+  identity_text: Area vocational-technical education budget; form; delivery; allocation of tax rates; limitation; certification
+    of taxes to be levied; spread of tax on roll; payment of taxes collected; accounts and records.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: The intermediate school board's annual area vocational-technical education budget, the allocation of tax rates,
+    certification and spread of the tax, and payment of the taxes collected.
+- id: mi-mcl-380-684
+  sha256: "dd8de372d711112d1600a52ac2d50c9307a02009e74ce45e6217320998a2df5c"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-684
+  format: html
+  citation: MCL 380.684
+  title: 'Revised School Code, section 380.684: Operation of career and technical education program; submission for review; expenditure
+    of funds; state approval to use state or federal funds; compliance with certain conditions; basis for monitoring programs;
+    expediting program approval; collaboration with community college; participation by public school academy and nonpublic school
+    pupils; costs of special election; payment; "CEPI" defined.'
+  identity_text: Operation of career and technical education program; submission for review; expenditure of funds; state approval
+    to use state or federal funds; compliance with certain conditions; basis for monitoring programs; expediting program approval;
+    collaboration with community college; participation by public school academy and nonpublic school pupils; costs of special
+    election; payment; "CEPI" defined.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: How an intermediate school board operates area CTE programs (itself or by contract with districts and community
+    colleges), what the CTE funds may be spent on, the requirement to obtain state approval to use state or federal CTE funds,
+    the conditions and monitoring basis for programs, expedited program approval, and participation of public school academy and
+    nonpublic school pupils.
+- id: mi-mcl-380-685
+  sha256: "790cd5f4ed1143ea0482509b7eb29a2a16c13ab8fac83af6fc64c6bd014b24de"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-685
+  format: html
+  citation: MCL 380.685
+  title: 'Revised School Code, section 380.685: Payments from area vocational-technical education funds; computation; reimbursement;
+    payment of percent of difference.'
+  identity_text: Payments from area vocational-technical education funds; computation; reimbursement; payment of percent of difference.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Payments from area vocational-technical education funds to the constituent districts and community colleges that
+    operate area centers, computed net of the state-federal vocational education reimbursement.
+- id: mi-mcl-380-686
+  sha256: "3666955805f037b5435417c5ee378d7ea334c45307b5feeb7e6f32c0c49d0abb"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-686
+  format: html
+  citation: MCL 380.686
+  title: 'Revised School Code, section 380.686: Grants for career and technical education centers, buildings, sites, and equipment;
+    contracts to accept nonpublic school pupils and nonresident pupils; change or disposal of facility purpose.'
+  identity_text: Grants for career and technical education centers, buildings, sites, and equipment; contracts to accept nonpublic
+    school pupils and nonresident pupils; change or disposal of facility purpose.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Grants by an intermediate school board for area career and technical education centers, buildings, sites and equipment,
+    the 15-year contracts to accept nonresident and nonpublic pupils, and consent to change or dispose of a facility.
+- id: mi-mcl-380-687
+  sha256: "f4bea2a7d1e6c400e9fd4f228729cd9300679795609df2cc13578c5a05d9c8dc"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-687
+  format: html
+  citation: MCL 380.687
+  title: 'Revised School Code, section 380.687: Borrowing money and issuing bonds; purposes; limitation; submission to school electors;
+    form of ballot; use of proceeds from bonds issued or refunded.'
+  identity_text: Borrowing money and issuing bonds; purposes; limitation; submission to school electors; form of ballot; use of
+    proceeds from bonds issued or refunded.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Borrowing and bond issuance by an intermediate school district for area vocational-technical buildings, sites and
+    equipment, with the 1.5 percent limit and the ballot form.
+- id: mi-mcl-380-688
+  sha256: "00958720bd812757e48b08ad9be025a5ecb63ba546a9b8baf17cb50996164155"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-688
+  format: html
+  citation: MCL 380.688
+  title: 'Revised School Code, section 380.688: Vocational-technical education center; contract to accept nonresident pupils.'
+  identity_text: Vocational-technical education center; contract to accept nonresident pupils.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: A constituent district or community college maintaining an area facility designated by the state board becomes
+    an area vocational-technical education center by contracting to accept nonresident pupils.
+- id: mi-mcl-380-690
+  sha256: "7fdd73f5223a62166053460e39d4d3064b81b1fbd985076707675c17b47733e1"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-690
+  format: html
+  citation: MCL 380.690
+  title: 'Revised School Code, section 380.690: Nonparticipation or participation by certain school districts in area vocational-technical
+    education program; resolution; election; funding; expenditures; buildings, sites, and equipment.'
+  identity_text: Nonparticipation or participation by certain school districts in area vocational-technical education program;
+    resolution; election; funding; expenditures; buildings, sites, and equipment.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Which school districts may elect not to come under, or later to join, an area vocational-technical education program,
+    and the combination of districts that may establish one with the state board's designation.
+- id: mi-mcl-380-1233b
+  sha256: "1280dc35893b73d23c30a19ad9d88cc30b58ebd565e08e8924ee18df91d92aac"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1233b
+  format: html
+  citation: MCL 380.1233b
+  title: 'Revised School Code, section 380.1233b: Teaching of certain courses by noncertificated, nonendorsed teacher; requirements;
+    effect of ability to engage certificated, endorsed teacher; waiving student teaching.'
+  identity_text: Teaching of certain courses by noncertificated, nonendorsed teacher; requirements; effect of ability to engage
+    certificated, endorsed teacher; waiving student teaching.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - educators
+  - level-secondary
+  recheck: monthly
+  why_relevant: Lets a district engage a noncertificated, nonendorsed teacher to teach an industrial technology education or career
+    and technical education program (and listed subjects in grades 9 to 12) on stated degree, examination and occupational-experience
+    requirements, and waives student teaching. The CTE staffing route.
+- id: mi-mcl-380-1278c
+  sha256: "b4930cb9833717b175556b34f8caa5e183ab0724a551431e896c4052452463f6"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-380-1278c
+  format: html
+  citation: MCL 380.1278c
+  title: 'Revised School Code, section 380.1278c: Information on career and technical education programs; availability; posting
+    on website; providing information to pupils; in-demand occupations; credit for completion of program; "state licensed proprietary
+    school" defined.'
+  identity_text: Information on career and technical education programs; availability; posting on website; providing information
+    to pupils; in-demand occupations; credit for completion of program; "state licensed proprietary school" defined.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - career-advising
+  - programs-of-study
+  - credit-transfer
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: Requires the department to supply and post information on CTE programs and best practices, to give pupils information
+    on how CTE can fulfil the Michigan merit standard, and addresses credit for completing a CTE program.
+- id: mi-mcl-388-805
+  sha256: "084c6605eda9240df428c57abb4d6923039ccaafbe552407ff64238444879f97"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-805
+  format: html
+  citation: MCL 388.805
+  title: 'Federal Grants to Schools (Act 16 of 1942, 1st Ex. Sess.), section 388.805: Grants for vocational education and rehabilitation.'
+  identity_text: Grants for vocational education and rehabilitation.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - funding
+  - governance
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Federal funds for vocational education and vocational rehabilitation are received and administered by the state
+    board of control for vocational education. Executive Order No. 2007-4 (a stub) transfers the remaining authority under this
+    section for secondary students to the Department of Education.
+- id: mi-mcl-388-1627o
+  sha256: "a1fb26bb1facff7287024e486b9b84eafb5703d217600e762a7f8d59ec3452f3"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1627o
+  format: html
+  citation: MCL 388.1627o
+  title: 'State School Aid Act of 1979, section 388.1627o: Statewide digital credentialing program for students and educators.'
+  identity_text: Statewide digital credentialing program for students and educators.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - funding
+  - credentials
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: 'Allocates $3,000,000 for 2026-2027 only to an intermediate district to run a statewide digital credentialing initiative
+    for students in CTE programs and educators: verifiable digital credentials for CTE program completion, work-based learning,
+    youth apprenticeship and soft skills.'
+- id: mi-mcl-388-1661a
+  sha256: "5dd2fca8a781a202730b14c20dd49368f754b7333cba5efc69c72e50c8f9a8f0"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1661a
+  format: html
+  citation: MCL 388.1661a
+  title: 'State School Aid Act of 1979, section 388.1661a: Career and technical education programs; added cost; inclusion of participation
+    of students in grade 9; administration and reimbursement; eligible participants under section 107.'
+  identity_text: Career and technical education programs; added cost; inclusion of participation of students in grade 9; administration
+    and reimbursement; eligible participants under section 107.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - funding
+  - program-approval
+  - level-secondary
+  recheck: monthly
+  why_relevant: The state's added-cost reimbursement of secondary CTE programs and area vocational-technical education centers
+    (up to 75 percent of added cost, priorities including articulation agreements with postsecondary institutions, grade 9 participation)
+    and of CTE administration, under rules approved by the superintendent.
+- id: mi-mcl-388-1661b
+  sha256: "e9f583c08cff4fc8c1312f86231f0cd94c7152cbd47b52c85787cb499c99b4cb"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1661b
+  format: html
+  citation: MCL 388.1661b
+  title: 'State School Aid Act of 1979, section 388.1661b: CTE early middle college and career and technical education dual enrollment
+    programs; report by local education agency; career and educational advisory council; regional strategic plan; distribution
+    of funds; definitions.'
+  identity_text: CTE early middle college and career and technical education dual enrollment programs; report by local education
+    agency; career and educational advisory council; regional strategic plan; distribution of funds; definitions.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - funding
+  - credit-transfer
+  - programs-of-study
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: Funds state-approved CTE early middle college and CTE dual enrollment programs through intermediate districts as
+    fiscal agents, with the career and educational advisory council, regional strategic plans and ranked career clusters.
+- id: mi-mcl-388-1661w
+  sha256: "3c7ee071f3281e94c057eaa85d57f244e931179d6aeeff70587eac73c28f6ff5"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1661w
+  format: html
+  citation: MCL 388.1661w
+  title: 'State School Aid Act of 1979, section 388.1661w: CTE digital career exploration programs; virtual reality simulation
+    programs.'
+  identity_text: CTE digital career exploration programs; virtual reality simulation programs.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - funding
+  - career-advising
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: Competitive grants for 2026-2027 only for digital career exploration and virtual reality simulation programs that
+    enhance and expand existing career and technical education programs.
+- id: mi-mcl-388-1662
+  sha256: "7a387aa742c92d3047caf6c9866161e8e62f45dd431ceba2863983633a9351be"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1662
+  format: html
+  citation: MCL 388.1662
+  title: 'State School Aid Act of 1979, section 388.1662: Definitions; vocational-technical education program; reimbursement for
+    millages; limitation; payments.'
+  identity_text: Definitions; vocational-technical education program; reimbursement for millages; limitation; payments.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: Reimburses intermediate districts levying millage for area vocational-technical education under MCL 380.681 to
+    380.690, with the definitions of membership, millage levied and taxable value.
+- id: mi-mcl-388-1667d
+  sha256: "439a2f17d8d2a37359d0bc524902e0e0f4916e27c95d73b3579b65edb100be02"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-388-1667d
+  format: html
+  citation: MCL 388.1667d
+  title: 'State School Aid Act of 1979, section 388.1667d: Hospitality and tourism CTE programs.'
+  identity_text: Hospitality and tourism CTE programs.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - funding
+  - level-secondary
+  recheck: monthly
+  why_relevant: Allocates up to $900,000 for 2026-2027 only to districts and intermediate districts partnering with nonprofit organizations
+    for hospitality and tourism CTE programs.
+- id: mi-mcl-389-105
+  sha256: "8995489c7d38ee923ecf338e6b0c1fac1deb5f705227f45a933aad9be439f9e4"
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-389-105
+  format: html
+  citation: MCL 389.105
+  title: 'Community college act of 1966, section 389.105: Definitions.'
+  identity_text: Definitions.
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - governance
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Defines "area vocational-technical education program" for community colleges, the territory a community college
+    district serves, and (subsection (a)) the territory outside a district that the state designates to become part of such a program.
+    Executive Order No. 2007-4 (a stub) assigns that designation to the Department of Education.
+- id: mi-mcl-act-258-of-2000
+  sha256: "c90a88cd0987622ca1433a8d7ea6790fc57be06e972440d0c9b09e92a3638fa1"
+  url: https://www.legislature.mi.gov/Home/RenderDoc?objectName=mcl-Act-258-of-2000
+  format: html
+  citation: Act 258 of 2000 (MCL 388.1901 to 388.1913)
+  title: Career and Technical Preparation Act
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - credit-transfer
+  - career-advising
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  why_relevant: 'The whole act: career and technical preparation enrollment options for high school pupils at postsecondary institutions
+    (eligibility and readiness assessments, enrollment and payment, academic credit, information and counseling services, and the
+    annual report). Executive Order No. 2007-4 (a stub) assigns the authority under it to the Department of Education.'
+- id: mi-eo-2007-04
+  url: https://www.legislature.mi.gov/Home/GetObject?objectName=2007-EO-04
+  format: html
+  citation: Executive Order No. 2007-4
+  title: Administrative Oversight of Career and Technical Education Programs
+  doc_type: executive_order
+  jurisdiction: michigan
+  issuing_body: Governor of Michigan (Jennifer M. Granholm, as printed); Michigan Legislature's Executive Orders archive
+  tags:
+  - governance
+  - funding
+  - program-approval
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  stub: true
+  stub_reason: 'The page was fetched (HTTP 200, 2026-12-04) but the shared HTML reader (src/html_reader.py) cannot read it: the
+    whole order sits in one layout table cell, and the reader renders a table row as one line, so the 13,776-character order
+    comes out as 4 lines with the paragraphs run together and the archive''s release-date row cannot be dropped. Reading it
+    needs a layout-table option in the shared reader, which a state module may not add or copy (workflow rule, recorded in the
+    wave report as a shared defect). The evidence is tests/fixtures/michigan/eo-2007-04.html, cut from the fetched bytes. The
+    order is the Perkins eligible agency designation (the State Board of Education) and the move of secondary CTE to the
+    Department of Education, effective July 1, 2007. The Legislature also compiles it as E.R.O. No. 2007-1 at MCL 388.998 (not
+    seeded; see left_out).'
+  why_relevant: Designates the State Board of Education as Michigan's eligible agency under the Perkins Act and the sole state
+    agency for CTE administration, delegates postsecondary CTE responsibilities to the Department of Labor and Economic Growth,
+    and transfers administration of secondary CTE to the Department of Education, effective July 1, 2007. Held only as a stub
+    until the shared reader can read a layout table.
+- id: mi-eo-2000-07
+  sha256: "c572ed7f5788d2248a8a88d4e8d4f045bd32bf22ef0c5c14f0cf73028886b1a4"
+  url: https://www.legislature.mi.gov/Home/GetObject?objectName=2000-EO-07
+  format: html
+  citation: Executive Order No. 2000-7
+  title: Michigan Council on Technical Excellence; Council for Career Preparation Standards; Department of Career Development
+  identity_text: MICHIGAN COUNCIL ON TECHNICAL EXCELLENCE
+  doc_type: executive_order
+  jurisdiction: michigan
+  issuing_body: Governor of Michigan (John Engler, as printed); Michigan Legislature's Executive Orders archive
+  tags:
+  - governance
+  - credentials
+  - program-approval
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  why_relevant: Establishes the Michigan Council on Technical Excellence (nine members) to identify skill standards, certify secondary
+    and postsecondary technical education programs under a Michigan Technical Excellence Program and recommend a Great Lakes Technical
+    Certificate, and abolishes the Council for Career Preparation Standards. The Legislature still compiles it, unrepealed, at
+    MCL 408.213; whether the Council still operates is not shown by the page (see the seed header).
+- id: watch-mi-mcl-act-258-of-2000
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Act-258-of-2000
+  format: html
+  citation: Career and Technical Preparation Act (Act 258 of 2000), section index
+  title: Career and Technical Preparation Act (Act 258 of 2000), section index
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The Legislature''s index of the whole act that is seeded: a new, renumbered or repealed section shows here.'
+- id: watch-mi-mcl-451-1976-part-7
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-451-1976-1-7
+  format: html
+  citation: Revised School Code, Article 1, Part 7 (Intermediate School Districts), section index
+  title: Revised School Code, Article 1, Part 7 (Intermediate School Districts), section index
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'The index of the part that holds the area career and technical education sections 380.681 to 380.692 (seeded:
+    681 to 688 and 690; 692 is left out as expired). A new, repealed or retitled section shows here.'
+- id: watch-mi-mcl-94-1979-article-1
+  url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-94-1979-I
+  format: html
+  citation: State School Aid Act of 1979, Article I (State Aid to Public Schools, Early Childhood, and Adult Education), section
+    index
+  title: State School Aid Act of 1979, Article I (State Aid to Public Schools, Early Childhood, and Adult Education), section index
+  doc_type: statute
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The index of the article that holds the CTE sections of the school aid act (61a, 61b, 62, 61w, 67d, 27o seeded;
+    one-year earmarks such as 61j and 61v are left out). The act is amended every year, so a new CTE earmark shows here (the page
+    is about 185 KB; its section rows are what is watched).
+- id: watch-mi-executive-orders
+  url: https://www.legislature.mi.gov/Laws/ExecutiveOrders
+  format: html
+  citation: Executive Orders (Michigan Legislature archive, current year)
+  title: Executive Orders (Michigan Legislature archive, current year)
+  doc_type: executive_order
+  jurisdiction: michigan
+  issuing_body: Michigan Legislature (Michigan Compiled Laws, as published on the Legislature's website)
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The Legislature's archive of executive orders. The page lists one year at a time (the year printed in the page
+    is the current one), so it shows a new order of the current year; the earlier years are reached by the page's year selector
+    and by its key word search, which found the orders seeded here.
+- id: watch-mi-admin-code
+  url: https://ars.apps.lara.state.mi.us/AdminCode/AdminCode
+  format: html
+  citation: Michigan Administrative Code (ARS, Office of Administrative Hearings and Rules), search page
+  title: Michigan Administrative Code (ARS, Office of Administrative Hearings and Rules), search page
+  doc_type: rule
+  jurisdiction: michigan
+  issuing_body: Michigan Office of Administrative Hearings and Rules, Department of Licensing and Regulatory Affairs
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: The official index of the Michigan Administrative Code. The page is a search form (department, bureau and rule
+    number) answered by POST, which the Fetcher cannot send, so no rule is seeded from it (see left_out); a change to the form's
+    department list shows here.
+left_out:
+- text: 'The Michigan Department of Education''s Perkins V page (the url of the stub mi-perkins-plan) and everything else on www.michigan.gov
+    were refused (HTTP 403 on the page and on the site''s home page, 2026-12-04). So no Perkins plan file, no State Board of Education
+    policy, no Office of Career and Technical Education program-approval or program-standards procedure, no CTE guide or handbook,
+    and no Department of Labor and Economic Opportunity postsecondary CTE page could be read, and none is listed: each title would
+    have come from no byte. The Perkins page is not a watch entry for the same reason. The owner may supply the plan file or any
+    of these instruments.'
+- text: 'The Michigan Administrative Code (rules) text could not be reached. The official search page (ARS, watched below) answers
+    a department / bureau / rule-number form by POST, and the Fetcher sends only GET. The site''s home page, which that page links
+    (href="/") and which was read on 2026-12-04, is not a browse route either: it lists pending and recent rulemaking transactions
+    (205 lines). One of them is rule set 2025-44 ED, Education - Superintendent of Public Instruction, "Career and Technical Education
+    Reimbursed Programs", R 395.231 - R 395.376, filed 11/17/2025 and effective 11/24/2025, so those rules are in force as amended
+    (MCL 388.995, read in this run, also names R 395.231 to R 395.376). Its transaction page (/Transaction/RFRTransaction?TransactionID=1617,
+    printed on the home page) links the Request for Rulemaking and the Final Rule Language as PDF and HTML. The Final Rule Language
+    was fetched (a 40,503-byte PDF, 268 lines of text) and is the amending order only: it says "R 395.231, R 395.232, R 395.236,
+    R 395.241, R 395.243, R 395.244, R 395.281, and R 395.371 of the Michigan Administrative Code are amended", so it holds eight
+    rules as amended, not the rule set, and the other rules of the set are in no byte reached. It was not seeded: it is a fragment
+    of the rules, and it needs a rule-PDF reader the shared modules do not provide (src/perkins_pdf.py is for Perkins plans). The
+    owner may decide whether to seed the amending order, and which other CTE rule sets exist (the Education department''s other
+    bureau, the State Tenure Commission, is teacher tenure) is UNVERIFIED.'
+- text: 'Executive Order No. 1997-15 (Council for Career Preparation Standards): rescinded by paragraph 9 of Executive Order No.
+    2000-7 (seeded), which abolishes the Council.'
+- text: 'Executive Order No. 2000-12 (Perkins Act: eligible agency the State Administrative Board): its transfer to the State Administrative
+    Board was itself transferred to the State Board of Education by Executive Order No. 2007-4 section II.A (a stub), so it is
+    superseded.'
+- text: 'Executive Orders returned by the archive''s key word search (Perkins, vocational, technical education, career and technical:
+    58 distinct orders) and not seeded, by the titles the results list prints: 1993-1, 1993-3, 1993-6, 1993-20, 1994-17, 1994-20,
+    1994-26, 1996-12, 1999-11, 1999-12, 2000-6, 2000-9, 2001-11, 2002-3, 2002-5, 2002-22, 2003-3, 2003-23, 2004-31, 2004-36, 2005-3,
+    2005-6, 2005-7, 2005-11, 2006-12, 2007-18, 2007-43, 2007-48, 2007-49, 2007-53, 2008-21, 2009-18, 2009-22, 2009-34, 2009-41,
+    2009-46, 2009-52, 2010-18, 2015-12, 2015-14, 2016-11, 2016-20, 2018-5, 2020-107, 2020-119, 2020-135, 2020-146, 2020-155, 2020-170,
+    2020-189 and 2021-6 are commissions and councils, workforce boards, expenditure reductions, emergency and COVID orders and
+    other reorganizations that use a search term in passing (the older Perkins hits 1993-3, 1994-26, 1999-12, 2002-5 and 2004-36
+    are workforce and department orders whose Perkins functions Executive Order No. 2000-12 and then No. 2007-4 reassigned); they
+    were not opened and are out by subject unless the owner asks. Opened and read, and not seeded: 2003-14 (Department of Labor
+    and Economic Growth reorganization, a general reorganization that lists Perkins administration, the area vocational-technical
+    service area designations and R 395.231 to R 395.376 among the transferred functions; the Perkins and secondary CTE assignments
+    are superseded by No. 2007-4); 2018-13 (Michigan Future Talent Council; a scanned image with no text layer, read as page images:
+    it amends Executive Order 2015-11, the state workforce investment board, which is WIOA Title I and out by subject; the archive
+    lists No. 2020-107 as the rescission of No. 2015-11); 2020-2 (Department of Transportation and Department of Labor and Economic
+    Opportunity reorganization for the mobility sector, a scanned image read as page images: not CTE).'
+- text: 'MCL 388.998 is the Legislature''s compiled copy of Executive Order No. 2007-4 (E.R.O. No. 2007-1) and MCL 408.213 its
+    compiled copy of Executive Order No. 2000-7; both orders are entries from the executive orders archive (No. 2000-7 a document, No. 2007-4
+    a stub the shared reader cannot read), so the compiled copies are not held twice; MCL 388.998 is the way to hold No. 2007-4''s text if the owner
+    prefers it to waiting for the reader. MCL 388.995 (E.R.O. No. 1999-7, transfer of CTE services to the Department of Career Development) is superseded
+    by E.O. 2007-4 and MCL 388.994 (E.R.O. No. 1996-7) is a general reorganization of the State Board of Education''s powers that
+    mentions CTE items in a long list: both are historical reorganization orders, not seeded.'
+- text: 'Revised School Code sections not seeded: 380.692 (charter building authority for area vocational-technical facilities,
+    states it is inapplicable after December 31, 1988, so expired by its own terms); 380.1233 (noncertificated teachers and school
+    counselors generally; CTE substitute teaching and vocational certification appear in two subsections of a general teacher-credential
+    section, and the CTE route is seeded as 380.1233b); 380.1278a and 380.1278b (graduation requirements and personal curriculum,
+    general education law that lets CTE credits count); 380.5 and 380.6 (the Revised School Code''s definitions of terms L to R and S to T, where "vocational" and "occupational" appear in the definitions of other terms, not as a CTE definition: the CTE definitions are 380.3 and 380.7, seeded); and sections that use a CTE term in passing: 380.10, 380.385, 380.605,
+    380.622, 380.622a, 380.624, 380.629, 380.703, 380.1140 (access to skilled trades and apprenticeship representatives), 380.1166a,
+    380.1277, 380.1279g, 380.1280a, 380.1280f, 380.1293, 380.1411, 380.1538.'
+- text: 'State School Aid Act sections not seeded: 388.1606 (the general definitions section, 58,000 characters, where CTE terms
+    are incidental); 388.1621b (support for pupils in postsecondary enrollment, general dual enrollment that also names the Career
+    and Technical Preparation Act: corpus 4); 388.1656 (special education millage reimbursement, matched on an incidental word);
+    388.1661j (a 2024-2025-only earmark for one district''s CTE consortium) and 388.1661v (a 2025-2026-only CTE access grant program),
+    whose fiscal years have ended; 388.1707 (adult education: corpus 2); 388.1627p, 388.1667, 388.1951 and 388.1953 (apprenticeship
+    and internship programs: in no corpus); 388.1699h and 388.1699s (FIRST Robotics and MiSTEM); 388.1830 (community college performance
+    funding); 388.1848, 388.1848a and 388.1856 (student aid: corpus 5); 388.1639a, 388.1611f, 388.1620d, 388.1627l (incidental); 388.1628 (weighted foundation allowance payments for districts with defined student populations: subsections (1)(g) and (h) list the section 61a and 61b CTE amounts among many others, so it is a funding formula that names CTE in passing and the CTE sections themselves, 61a and 61b, are seeded).'
+- text: 'Other Chapter 388 sections not seeded: 388.1084 and 388.1085 (a vocational education demonstration program run in not
+    more than 3 districts in 1971-72 with a report due December 31, 1972, spent); the Career Education Act, Act 97 of 1974, is
+    listed as repealed in the chapter table. 388.1024 (crediting teaching experience of qualified parent cooperative preschool teachers: matched on the word "vocational" in a list of teaching experience, not CTE).'
+- text: 'Community College Act of 1966 sections not seeded: 389.121 (trustees'' general powers, where operating an area vocational-technical
+    education program is one power among many), 389.161 and 389.301 (a definition and the maritime academy, ''vocational'' used
+    in passing). University and student aid chapter 390 sections that use a term (390.154, 390.394, 390.803, 390.994, 390.1152,
+    390.1221, 390.1243, 390.1263, 390.1602, 390.1622 to 390.1627, 390.1663, 390.1703, 390.1705) are boards of control and student
+    aid (corpus 5; Michigan Reconnect 390.1705 is workforce aid) and are not seeded.'
+- text: 'Chapter 395 (Vocational Training): the vocational education acts (Act 149 of 1919, Act 28 of 1964, Act 44 of 1964, Act
+    59 of 1966, Act 198 of 1962) are marked Repealed in the chapter table; the live acts are vocational rehabilitation (Act 232
+    of 1964, 395.81 to 395.90), the Proprietary Schools Act (Act 148 of 1943), the Michigan Veterans'' Vocational School at Pine
+    Lake and others, none of which is CTE under the inclusion test, and are not seeded.'
+- text: 'Chapter 408 (Labor) sections that use a term and are WIOA Title I or workforce board law (in no corpus): 408.48, 408.101,
+    408.121, 408.133 (a local workforce board''s education advisory group names career and technical educators among its members),
+    408.902, 408.909, 408.962. Chapter 421 (Employment Security): 421.27, 421.28, 421.151, 421.226 (training services for the unemployed).
+    Chapter 339 (Occupational Code): 339.5903, 339.5935 and 339.5937 (boiler operator and stationary engineer registration: occupational
+    licensing, not CTE licensure). Chapter 400: 400.649, 400.667, 400.671, 400.803 (foster care, adoption assistance and home help,
+    incidental).'
+- text: 'Reconciliation limits: the Chapter Index and chapter, act and division pages of the Legislature''s site were read to find
+    the CTE acts, and the machine-readable text of MCL chapters 339, 380, 388, 389, 390, 395, 400, 408, 409 and 421 was scanned
+    for the CTE terms in _meta/domain.yml (chapter 409, Youth Employment, has no hit). The other MCL chapters were not scanned:
+    the site''s own key word search for MCL sections answered HTTP 400 and was not tried again. The executive orders archive was
+    reached only through its key word search (four terms), not row by row for every year.'
