@@ -227,12 +227,9 @@ def check_identity(src, text, what_is):
     return False
 
 
-_RESTORED = {"ma-603-cmr-4": ("cfaf30a", "a94a317624a7c8ea9fa6410f00a1e9ea0c61624eb10299b5cf8466a5a661d5f3", "2026-12-04")}
-
-
 def extra_notes(src, fmt, text, eff, version):
     """Where a snapshot restored from git history came from."""
-    return restored_note(*_RESTORED[src["id"]]) if src["id"] in _RESTORED else ""
+    return restored_note(src["id"])
 
 
 def notes(src, fmt, text):

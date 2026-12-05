@@ -650,7 +650,7 @@ sources:
     wraps is split from its CIP code (for example ''Computer and Information Systems'' / ''111003'' / ''Security/Information Assurance''),
     so the text is not the table. A known shared-reader gap (two-column PDFs), held as a stub, not patched. The file was fetched
     on 2026-12-04 and is not held; the 2019 date is not printed in it (its file properties give CreationDate 2019-10-08 and ModDate
-    2023-04-05). Restored from git history on 2026-12-05, commit 7f6dcb1, sha256 78c14342fb6c13347766e68bf4266bf4c30cef4c9cbae7780f161a6afd9a59d9, originally fetched 2026-12-04: the snapshot _meta/snapshots/sc-scde-perkins-v-nontraditional-programs.pdf (and its .txt) is back, byte for byte, not fetched again; its toolkit content hash equals the seed baseline recorded at that commit.'
+    2023-04-05). Restored from git history on 2026-12-05, commit 7f6dcb1, sha256 78c14342fb6c13347766e68bf4266bf4c30cef4c9cbae7780f161a6afd9a59d9, originally fetched 2026-12-04: the snapshot _meta/snapshots/sc-scde-perkins-v-nontraditional-programs.pdf (and its .txt) is back, byte for byte, not fetched again; its toolkit content hash equals the seed baseline recorded at that commit. The snapshot was fetched on 2026-12-04 and git keeps no file dates, so whoever lifts this stub must first set the snapshot''s modification time to that day (touch -d ''2026-12-04 12:00'' _meta/snapshots/sc-scde-perkins-v-nontraditional-programs.pdf), because the ingester takes `retrieved` for a new document from that time and would otherwise stamp the day of the lift.'
 - id: sc-scde-cte-local-plan-assurances
   url: https://ed.sc.gov/sites/scdoe/assets/File/programs-services/162/documents/Assurances91412.pdf
   format: pdf

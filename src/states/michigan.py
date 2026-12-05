@@ -6,7 +6,8 @@ from __future__ import annotations
 import re
 
 from src import html_reader
-from src.ingest_common import restored_note
+from src.ingest_common import _MONTHS, restored_note
+from src.states import UNHANDLED
 
 _WRAPPERS = {"sectionWrapper", "statuteWrapper"}
 
@@ -85,6 +86,7 @@ def _check_statute(src, text, what_is):
 
 _ORDER_CITE = re.compile(r"Executive Order No\. (\d{4})-(\d+)")
 _ORDER_HEAD = re.compile(r"EXECUTIVE ORDER No\.?\s*(\d{4})\s*-\s*(\d+)", flags=re.I)
+_ORDER_EFFECTIVE = re.compile(rf"provisions of this Executive Order (?:are|shall be) effective ({_MONTHS})\s+(\d{{1,2}}),\s+(\d{{4}})")
 
 
 def _check_order(src, text, what_is):
@@ -106,12 +108,21 @@ def check_identity(src, text, what_is):
     return False
 
 
-_RESTORED = {"mi-eo-2007-04": ("1b68200", "71a5dfc9f484a4798e8222148ea98a2b1c92d14c9dc2e45c6b375f364216d11f", "2026-12-04")}
+def effective_date(text, doc_type):
+    """An order prints when it takes effect in its closing paragraph ("the provisions of this Executive Order are
+    effective July 1, 2007"); one that takes effect "upon filing" prints no date. A statute never gets one (the
+    shared reader)."""
+    if doc_type != "executive_order":
+        return UNHANDLED
+    m = _ORDER_EFFECTIVE.search(" ".join(text.split()))
+    if not m:
+        return None
+    return f"{int(m.group(3)):04d}-{_MONTHS.split('|').index(m.group(1)) + 1:02d}-{int(m.group(2)):02d}"
 
 
 def extra_notes(src, fmt, text, eff, version):
     """Where a snapshot restored from git history came from."""
-    return restored_note(*_RESTORED[src["id"]]) if src["id"] in _RESTORED else ""
+    return restored_note(src["id"])
 
 
 def notes(src, fmt, text):
