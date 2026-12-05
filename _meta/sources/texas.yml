@@ -1,0 +1,1243 @@
+# Texas seed list: every instrument this state's part of the corpus holds or knows about.
+# Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
+# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04, or is an address
+# those bytes print; no drift run was made.
+# Texas files Perkins in a WIOA combined plan (Texas PYs 2026-2027 (Mod), a 2 Year Modification), so its plan blocks are read from the DOL WIOA
+# portal nodes the plan page prints (dol_portal, shared). Of the four blocks, a is a document; b, c and d are stubs because the shared portal
+# reader leaves federal Plan Guide wording in them (see each stub_reason). TEA's own 2024-2028 plan PDF is left out (see left_out).
+# Texas's statute host (statutes.capitol.texas.gov) and the Secretary of State's rules viewer (texas-sos.appianportalsgov.com) are JavaScript
+# applications that served no text, and the older rules host (texreg.sos.state.tx.us) did not resolve, so statutes and the Coordinating Board's
+# rules are stubs. The one address built from a pattern is https://statutes.capitol.texas.gov/Docs/ED/htm/ED.<chapter>.htm, which a THECB page
+# fetched in this run prints for Chapter 61 (ED.61.htm); it was requested once, for Chapter 29, and served the application shell.
+# To find where that host serves statute text, the build also requested its application shell's JavaScript bundles (main-6BSFENBJ.js and 16 chunk-*.js, each address printed by
+# the shell or a bundle fetched before it); no data endpoint was requested after them. A few addresses were requested twice (the 2024 plan PDF, statutes.legis ?link=ED, one program-of-study PDF).
+# TEA's rules are its own PDFs per subchapter (Chapter 127) and for Chapter 74, Subchapter AA (one file, cut at the printed section headings):
+# `slice` is {section_start, section_end_before}, whole printed lines of `pdftotext -layout` output of the file at `url`; the state's to_text
+# hook cuts from the first line that is section_start to the line before the first later line that is section_end_before.
+# The Coordinating Board's PDFs are served from reportcenter.highered.texas.gov at the addresses highered.texas.gov pages print; two of them
+# answer a page-style address with the PDF itself (the CTE Guidelines, the Workforce Pell Guidelines).
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms ("career and technical education", "program of
+# study", "programs of study", "work-based learning", "CTE").
+sources:
+- id: tx-perkins-plan-a
+  sha256: "817d48bd371efd6c6d9316feeb835eaea483287bffdd2ea8ad0ec2419de17afe"
+  url: https://wioaplans.dol.gov/node/688296
+  format: html
+  citation: Texas PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, a. Plan Development
+    and Consultation
+  title: a. Plan Development and Consultation
+  doc_type: perkins_plan
+  jurisdiction: texas
+  issuing_body: Texas Education Agency (TEA), the eligible agency, with the Texas Higher Education Coordinating Board (THECB);
+    filed in the WIOA Combined State Plan 'Texas PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - accountability
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Texas PYs 2026-2027 (Mod)'
+  recheck: quarterly
+  why_relevant: 'Block II.A: how TEA and THECB developed the plan with the Tri-Agency Workforce Initiative (TEA, THECB, Texas Workforce
+    Commission), the 2023 listening tour and 2024 engagement tour, the program of study advisory committee, and the public comment
+    periods on the plan narrative (March 2024) and the state determined performance levels. Texas files Perkins in a WIOA combined
+    plan (a 2 Year Modification), one document per Plan Guide block as the portal publishes them (spec, Perkins plans 1).'
+- id: tx-perkins-plan-b
+  url: https://wioaplans.dol.gov/node/688581
+  format: html
+  citation: Texas PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, b. Program Administration
+    and Implementation
+  title: b. Program Administration and Implementation
+  doc_type: perkins_plan
+  jurisdiction: texas
+  issuing_body: Texas Education Agency (TEA), the eligible agency, with the Texas Higher Education Coordinating Board (THECB);
+    filed in the WIOA Combined State Plan 'Texas PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - governance
+  - programs-of-study
+  - work-based-learning
+  - credentials
+  - special-populations
+  - educators
+  - career-advising
+  - credit-transfer
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Texas PYs 2026-2027 (Mod)'
+  recheck: quarterly
+  why_relevant: 'Block II.B: how Texas implements Perkins V: state leadership, programs of study, the comprehensive local needs
+    assessment, local applications, industry-based certifications, work-based learning, special populations and CTE educator recruitment
+    and preparation. Texas files Perkins in a WIOA combined plan (a 2 Year Modification), one document per Plan Guide block as
+    the portal publishes them (spec, Perkins plans 1).'
+  stub: true
+  stub_reason: 'The portal node was fetched through the Fetcher on 2026-12-04 and the reader leaves federal Plan Guide wording
+    in the block: Texas pasted the Guide''s ''Text Box'' statutory excerpts into its answer, and the portal''s list markup scrambles
+    their numbering. Text Box 1 (Statutory Requirements for State plan Consultation) at the ''Text Box 1:'' line, Text Box 2 (Required
+    Uses of State Leadership Funds) at the ''Text Box 2:'' line, and Text Box 4 (Statutory Requirements of Local Applications)
+    and its continuation run into the narrative; the OverlapPrompt rule of src/dol_portal.py (shared, not edited) drops only part
+    of them, leaving fragments such as ''USC 3151(e)(2)), and other partners, will provide'', ''(c) informed the selection of the
+    specific CTE programs and activities selected to be funded;'' and ''7. a description of how the eligible recipient will provide
+    students participating in CTE programs with the opportunity to gain postsecondary credit''. The Guide''s wording may not stay
+    in a document (spec, Perkins plans 2), and no state-level cut of those boxes is reliable. The snapshot is kept in _meta/snapshots/.
+    A stub until the shared reader can drop the Guide''s text boxes.'
+- id: tx-perkins-plan-c
+  url: https://wioaplans.dol.gov/node/688866
+  format: html
+  citation: Texas PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, c. Fiscal Responsibility
+  title: c. Fiscal Responsibility
+  doc_type: perkins_plan
+  jurisdiction: texas
+  issuing_body: Texas Education Agency (TEA), the eligible agency, with the Texas Higher Education Coordinating Board (THECB);
+    filed in the WIOA Combined State Plan 'Texas PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - funding
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Texas PYs 2026-2027 (Mod)'
+  recheck: quarterly
+  why_relevant: 'Block II.C: how Texas approves eligible recipients and allocates Perkins Basic Grant funds between secondary and
+    postsecondary programs (a split set by the State Board of Education), the $15,000 consortium rule, reserve grants (including
+    the Texas Regional Pathways Network), its definitions of high-skill, high-wage and in-demand, and the state-level maintenance
+    of effort. Texas files Perkins in a WIOA combined plan (a 2 Year Modification), one document per Plan Guide block as the portal
+    publishes them (spec, Perkins plans 1).'
+  stub: true
+  stub_reason: 'The portal node was fetched through the Fetcher on 2026-12-04 and the reader leaves federal Plan Guide wording
+    in the block: Texas retyped two of the Guide''s prompts into its answer, the sub-item ''1. each eligible recipient will enhance
+    academic achievement;'' (under the Guide''s ''Describe the criteria and process for how the eligible agency will approve eligible
+    recipients for funds under this Act, including how'') and the prompt ''6. If the eligible agency will award reserve funds to
+    eligible recipients under Section 112(c) of Perkins V, describe the process and criteria for awarding those funds.'' The OverlapPrompt
+    rule of src/dol_portal.py (shared, not edited) does not drop them (the first is under the rule''s length floor; the second
+    is not in the portal''s prompt for this node). The Guide''s wording may not stay in a document (spec, Perkins plans 2). The
+    snapshot is kept in _meta/snapshots/. A stub until the shared reader can drop retyped prompts.'
+- id: tx-perkins-plan-d
+  url: https://wioaplans.dol.gov/node/689151
+  format: html
+  citation: Texas PYs 2026-2027 (Mod) (WIOA Combined State Plan), Perkins Career and Technical Education Program, d. Accountability
+    for Results
+  title: d. Accountability for Results
+  doc_type: perkins_plan
+  jurisdiction: texas
+  issuing_body: Texas Education Agency (TEA), the eligible agency, with the Texas Higher Education Coordinating Board (THECB);
+    filed in the WIOA Combined State Plan 'Texas PYs 2026-2027 (Mod)' on the U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - accountability
+  - combined-plan
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  identity_text: 'Plan: Texas PYs 2026-2027 (Mod)'
+  recheck: quarterly
+  why_relevant: 'Block II.D: the core indicators Texas reports (including its 5S1 and 5S4 program-quality indicators), how state
+    determined performance levels were set, and how TEA monitors recipients and addresses gaps in performance. Texas files Perkins
+    in a WIOA combined plan (a 2 Year Modification), one document per Plan Guide block as the portal publishes them (spec, Perkins
+    plans 1).'
+  stub: true
+  stub_reason: 'The portal node was fetched through the Fetcher on 2026-12-04 and the reader leaves federal Plan Guide wording
+    in the block: Texas pasted the Guide''s ''Text Box 7: Statutory Requirements for Consultation on State Determined Performance
+    Levels (SDPLs)'' (PUBLIC COMMENT.-, IN GENERAL.-, WRITTEN COMMENTS.- ... Section 113(b)(3)(B) of Perkins V) at the end of its
+    narrative, and the OverlapPrompt rule of src/dol_portal.py (shared, not edited) drops all of it except the heading line ''2.
+    PUBLIC COMMENT.-'', which stays in the block''s text. The Guide''s wording may not stay in a document (spec, Perkins plans
+    2). The snapshot is kept in _meta/snapshots/. A stub until the shared reader can drop the Guide''s text boxes.'
+- id: tx-perkins-plan-portal
+  url: https://perkins.ed.gov/
+  format: html
+  citation: Texas Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the Perkins
+    Web Portal
+  title: 'Texas Perkins V State Plan: cover page, assurances and certifications, and budget as filed in the Perkins Web Portal'
+  doc_type: perkins_plan
+  jurisdiction: texas
+  issuing_body: Texas Education Agency; filed with the U.S. Department of Education, Office of Career, Technical, and Adult Education
+  tags:
+  - governance
+  - funding
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  - level-adult
+  - level-middle-grades
+  recheck: quarterly
+  stub: true
+  stub_reason: 'These parts of a Perkins V plan are filed in ED''s Perkins Web Portal and are not on the DOL WIOA portal. The portal''s
+    address was not requested: no page fetched on 2026-12-04 prints it (a bare host name is not requested). The 2024-2028 plan
+    PDF that TEA posts holds a cover page, assurances and a budget form of its own (see left_out). A stub until the portal exports
+    are obtained (spec, Perkins plans 4; #11).'
+  why_relevant: Cover page, assurances and certifications and the budget are required parts of the plan submission (federal Plan
+    Guide) that Texas does not publish on the DOL portal.
+- id: tx-tac-127-a
+  sha256: "16b5d8b48ff3def8ddb4365c8d966cdc6f576497420e66aa60d570d57120b508"
+  url: https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch127a.pdf
+  format: pdf
+  citation: 19 TAC Chapter 127, Subchapter A
+  title: Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter
+    A. Middle School
+  identity_text: Subchapter A. Middle School
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: State Board of Education (SBOE), published by the Texas Education Agency
+  tags:
+  - career-advising
+  - level-middle-grades
+  recheck: monthly
+  why_relevant: 'The state''s required curriculum standards (TEKS) for the CTE courses of the Middle School subchapter: §127.2 (1 section),
+    adopted by the State Board of Education. Chapter 127 is CTE throughout (the whole chapter is CTE law:
+    spec, Corpus rules 4), so it is held whole, one file per subchapter as TEA publishes it.'
+- id: tx-tac-127-b
+  sha256: "d00407cbf9a030f0a0e0e48f346c063d443fc15fb0c9e49c1ebf33130d99b850"
+  url: https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch127b.pdf
+  format: pdf
+  citation: 19 TAC Chapter 127, Subchapter B
+  title: Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter
+    B. High School
+  identity_text: Subchapter B. High School
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: State Board of Education (SBOE), published by the Texas Education Agency
+  tags:
+  - programs-of-study
+  - work-based-learning
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The state''s required curriculum standards (TEKS) for the CTE courses of the High School subchapter: §127.13 to
+    §127.22 (9 sections), adopted by the State Board of Education. Chapter 127 is CTE throughout (the whole chapter is CTE law:
+    spec, Corpus rules 4), so it is held whole, one file per subchapter as TEA publishes it.'
+- id: tx-tac-127-c
+  sha256: "bd55b4b77288105d085f44631d17788e1579bc8666c23c43ba3960561c63af38"
+  url: https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch127c.pdf
+  format: pdf
+  citation: 19 TAC Chapter 127, Subchapter C
+  title: Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter
+    C. Agriculture, Food, and Natural Resources
+  identity_text: Subchapter C. Agriculture, Food, and Natural Resources
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: State Board of Education (SBOE), published by the Texas Education Agency
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The state''s required curriculum standards (TEKS) for the CTE courses of the Agriculture, Food, and Natural Resources
+    subchapter: §127.30 to §127.87 (34 sections), adopted by the State Board of Education. Chapter 127 is CTE throughout (the whole
+    chapter is CTE law: spec, Corpus rules 4), so it is held whole, one file per subchapter as TEA publishes it.'
+- id: tx-tac-127-d
+  sha256: "a82d575fd069880eedf3722f7ed62918372e4d6442bc053f518da1d4c405c670"
+  url: https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch127d.pdf
+  format: pdf
+  citation: 19 TAC Chapter 127, Subchapter D
+  title: Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter
+    D. Architecture and Construction
+  identity_text: Subchapter D. Architecture and Construction
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: State Board of Education (SBOE), published by the Texas Education Agency
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The state''s required curriculum standards (TEKS) for the CTE courses of the Architecture and Construction subchapter:
+    §127.94 to §127.154 (31 sections), adopted by the State Board of Education. Chapter 127 is CTE throughout (the whole chapter
+    is CTE law: spec, Corpus rules 4), so it is held whole, one file per subchapter as TEA publishes it.'
+- id: tx-tac-127-e
+  sha256: "b183c7caeab9fba0fbc08de309c6cb34f689d90be11165f4de6a960fa20c5266"
+  url: https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch127e.pdf
+  format: pdf
+  citation: 19 TAC Chapter 127, Subchapter E
+  title: Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter
+    E. Arts, Audio Visual Technology, and Communications
+  identity_text: Subchapter E. Arts, Audio Visual Technology, and Communications
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: State Board of Education (SBOE), published by the Texas Education Agency
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The state''s required curriculum standards (TEKS) for the CTE courses of the Arts, Audio Visual Technology, and
+    Communications subchapter: §127.160 to §127.235 (46 sections), adopted by the State Board of Education. Chapter 127 is CTE
+    throughout (the whole chapter is CTE law: spec, Corpus rules 4), so it is held whole, one file per subchapter as TEA publishes
+    it.'
+- id: tx-tac-127-f
+  sha256: "00c32e20465176360751b02de8570ab48303a22acef83e81c4e3ad6b2acafcd8"
+  url: https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch127f.pdf
+  format: pdf
+  citation: 19 TAC Chapter 127, Subchapter F
+  title: Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter
+    F. Business, Marketing, and Finance
+  identity_text: Subchapter F. Business, Marketing, and Finance
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: State Board of Education (SBOE), published by the Texas Education Agency
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The state''s required curriculum standards (TEKS) for the CTE courses of the Business, Marketing, and Finance
+    subchapter: §127.241 to §127.300 (36 sections), adopted by the State Board of Education. Chapter 127 is CTE throughout (the
+    whole chapter is CTE law: spec, Corpus rules 4), so it is held whole, one file per subchapter as TEA publishes it.'
+- id: tx-tac-127-g
+  sha256: "cee53726c5799c1453fc25be1c4e85f02a4f10a266eb33e95a0290ce910d0d5a"
+  url: https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch127g.pdf
+  format: pdf
+  citation: 19 TAC Chapter 127, Subchapter G
+  title: Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter
+    G. Education and Training
+  identity_text: Subchapter G. Education and Training
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: State Board of Education (SBOE), published by the Texas Education Agency
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The state''s required curriculum standards (TEKS) for the CTE courses of the Education and Training subchapter:
+    §127.309 to §127.346 (11 sections), adopted by the State Board of Education. Chapter 127 is CTE throughout (the whole chapter
+    is CTE law: spec, Corpus rules 4), so it is held whole, one file per subchapter as TEA publishes it.'
+- id: tx-tac-127-h
+  sha256: "0be18ea34e6ed6e7355c110768cd826e6cd7f8c159163862358ecac4d0f8fafb"
+  url: https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch127h.pdf
+  format: pdf
+  citation: 19 TAC Chapter 127, Subchapter H
+  title: Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter
+    H. Energy
+  identity_text: Subchapter H. Energy
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: State Board of Education (SBOE), published by the Texas Education Agency
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The state''s required curriculum standards (TEKS) for the CTE courses of the Energy subchapter: §127.351 to §127.357
+    (7 sections), adopted by the State Board of Education. Chapter 127 is CTE throughout (the whole chapter is CTE law: spec, Corpus
+    rules 4), so it is held whole, one file per subchapter as TEA publishes it.'
+- id: tx-tac-127-i
+  sha256: "6dcae3f6de342f94daa4f20881f2c578f160feb03c1a8470b54f0d1d6a71190f"
+  url: https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch127i.pdf
+  format: pdf
+  citation: 19 TAC Chapter 127, Subchapter I
+  title: Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter
+    I. Engineering
+  identity_text: Subchapter I. Engineering
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: State Board of Education (SBOE), published by the Texas Education Agency
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The state''s required curriculum standards (TEKS) for the CTE courses of the Engineering subchapter: §127.391
+    to §127.453 (31 sections), adopted by the State Board of Education. Chapter 127 is CTE throughout (the whole chapter is CTE
+    law: spec, Corpus rules 4), so it is held whole, one file per subchapter as TEA publishes it.'
+- id: tx-tac-127-j
+  sha256: "338d7480cabaf5b2ab1ad8c27874e8119fc50b9e4233693b39bcd1a748dc83ec"
+  url: https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch127j.pdf
+  format: pdf
+  citation: 19 TAC Chapter 127, Subchapter J
+  title: Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter
+    J. Health Science
+  identity_text: Subchapter J. Health Science
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: State Board of Education (SBOE), published by the Texas Education Agency
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The state''s required curriculum standards (TEKS) for the CTE courses of the Health Science subchapter: §127.461
+    to §127.555 (29 sections), adopted by the State Board of Education. Chapter 127 is CTE throughout (the whole chapter is CTE
+    law: spec, Corpus rules 4), so it is held whole, one file per subchapter as TEA publishes it.'
+- id: tx-tac-127-k
+  sha256: "0724b1f015b5c9df35e1aef850cb421b4914989bfd51958881baa4f954a90380"
+  url: https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch127k.pdf
+  format: pdf
+  citation: 19 TAC Chapter 127, Subchapter K
+  title: Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter
+    K. Hospitality and Tourism
+  identity_text: Subchapter K. Hospitality and Tourism
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: State Board of Education (SBOE), published by the Texas Education Agency
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The state''s required curriculum standards (TEKS) for the CTE courses of the Hospitality and Tourism subchapter:
+    §127.561 to §127.604 (15 sections), adopted by the State Board of Education. Chapter 127 is CTE throughout (the whole chapter
+    is CTE law: spec, Corpus rules 4), so it is held whole, one file per subchapter as TEA publishes it.'
+- id: tx-tac-127-l
+  sha256: "0fb8d980cf4c106df42b848e8497f96ce3017f1ac08bd1c6b45a08a4e422ba54"
+  url: https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch127l.pdf
+  format: pdf
+  citation: 19 TAC Chapter 127, Subchapter L
+  title: Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter
+    L. Human Services
+  identity_text: Subchapter L. Human Services
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: State Board of Education (SBOE), published by the Texas Education Agency
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The state''s required curriculum standards (TEKS) for the CTE courses of the Human Services subchapter: §127.611
+    to §127.666 (14 sections), adopted by the State Board of Education. Chapter 127 is CTE throughout (the whole chapter is CTE
+    law: spec, Corpus rules 4), so it is held whole, one file per subchapter as TEA publishes it.'
+- id: tx-tac-127-m
+  sha256: "1482c1339a0b860bbb13b0c397ca5d740eea21b3ace5daf15b8f5e1ff407a0b1"
+  url: https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch127m.pdf
+  format: pdf
+  citation: 19 TAC Chapter 127, Subchapter M
+  title: Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter
+    M. Information Technology
+  identity_text: Subchapter M. Information Technology
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: State Board of Education (SBOE), published by the Texas Education Agency
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The state''s required curriculum standards (TEKS) for the CTE courses of the Information Technology subchapter:
+    §127.671 to §127.738 (38 sections), adopted by the State Board of Education. Chapter 127 is CTE throughout (the whole chapter
+    is CTE law: spec, Corpus rules 4), so it is held whole, one file per subchapter as TEA publishes it.'
+- id: tx-tac-127-n
+  sha256: "a5dd64f93a1b5ce362bc7e83d3595bae09f6b137596c78644cade33456b96e81"
+  url: https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch127n.pdf
+  format: pdf
+  citation: 19 TAC Chapter 127, Subchapter N
+  title: Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter
+    N. Law and Public Service
+  identity_text: Subchapter N. Law and Public Service
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: State Board of Education (SBOE), published by the Texas Education Agency
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The state''s required curriculum standards (TEKS) for the CTE courses of the Law and Public Service subchapter:
+    §127.746 to §127.803 (27 sections), adopted by the State Board of Education. Chapter 127 is CTE throughout (the whole chapter
+    is CTE law: spec, Corpus rules 4), so it is held whole, one file per subchapter as TEA publishes it.'
+- id: tx-tac-127-o
+  sha256: "865ce1a73f5771fcf189bc452593a1b726b566610fcc66c332d57876b4f28095"
+  url: https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch127o.pdf
+  format: pdf
+  citation: 19 TAC Chapter 127, Subchapter O
+  title: Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter
+    O. Manufacturing
+  identity_text: Subchapter O. Manufacturing
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: State Board of Education (SBOE), published by the Texas Education Agency
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The state''s required curriculum standards (TEKS) for the CTE courses of the Manufacturing subchapter: §127.810
+    to §127.866 (20 sections), adopted by the State Board of Education. Chapter 127 is CTE throughout (the whole chapter is CTE
+    law: spec, Corpus rules 4), so it is held whole, one file per subchapter as TEA publishes it.'
+- id: tx-tac-127-p
+  sha256: "e5eaaaca2b9b8502128d2c3eb4a52dd0f14c1505b638e2bcd3316de0ffe5bf3b"
+  url: https://tea.texas.gov/laws-and-rules/sboe-rules-tac/sboe-tac-currently-effect/ch127p.pdf
+  format: pdf
+  citation: 19 TAC Chapter 127, Subchapter P
+  title: Chapter 127. Texas Essential Knowledge and Skills for Career Development and Career and Technical Education, Subchapter
+    P. Transportation, Distribution, and Logistics
+  identity_text: Subchapter P. Transportation, Distribution, and Logistics
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: State Board of Education (SBOE), published by the Texas Education Agency
+  tags:
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  why_relevant: 'The state''s required curriculum standards (TEKS) for the CTE courses of the Transportation, Distribution, and
+    Logistics subchapter: §127.871 to §127.924 (25 sections), adopted by the State Board of Education. Chapter 127 is CTE throughout
+    (the whole chapter is CTE law: spec, Corpus rules 4), so it is held whole, one file per subchapter as TEA publishes it.'
+- id: tx-tac-74-1003
+  sha256: "b4a8cd3295d8e2a55ccd2af060e7805f7cb2b0853bf1f5fa32e2db28e9e23d8b"
+  url: https://tea.texas.gov/laws-and-rules/commissioner-rules-tac/coe-tac-currently-effect/ch074aa.pdf
+  format: pdf
+  citation: 19 TAC §74.1003
+  title: §74.1003. Industry-Based Certifications for Public School Accountability
+  identity_text: Industry-Based Certifications for Public School Accountability
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Commissioner of Education, published by the Texas Education Agency
+  tags:
+  - credentials
+  - accountability
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: §74.1003. Industry-Based Certifications for Public School Accountability.
+    section_end_before: §74.1005. College and Career Funding and Reimbursements.
+  why_relevant: 'The rule that sets the requirements and the process by which the commissioner approves industry-based certifications
+    for credit in the public school accountability system (cited in Perkins plan block II.B). One section of Chapter 74, Subchapter
+    AA, which TEA publishes as one file with three sections that are not CTE law (spec, Corpus rules 4: single rules).'
+- id: tx-tac-74-1005
+  sha256: "b4a8cd3295d8e2a55ccd2af060e7805f7cb2b0853bf1f5fa32e2db28e9e23d8b"
+  url: https://tea.texas.gov/laws-and-rules/commissioner-rules-tac/coe-tac-currently-effect/ch074aa.pdf
+  format: pdf
+  citation: 19 TAC §74.1005
+  title: §74.1005. College and Career Funding and Reimbursements
+  identity_text: College and Career Funding and Reimbursements
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Commissioner of Education, published by the Texas Education Agency
+  tags:
+  - funding
+  - credentials
+  - programs-of-study
+  - level-secondary
+  - level-middle-grades
+  recheck: monthly
+  slice:
+    section_start: §74.1005. College and Career Funding and Reimbursements.
+    section_end_before: §74.1007. College, Career, or Military Readiness Outcomes Bonus.
+  why_relevant: Funding for approved CTE courses designated with an 'H' for students in Grades 7-12, for advanced CTE courses at
+    Level 3 or Level 4 of a statewide program of study (so the levels of the programs of study are binding for funding), and reimbursement
+    for industry-based certification examinations. One section of Chapter 74, Subchapter AA.
+- id: tx-thecb-cte-guidelines
+  sha256: "3b34c94be00d598dc70193c2be8cdb2ca341dc8dbf293ae06bbef230a031d77e"
+  url: https://reportcenter.highered.texas.gov/agency-publication/guidelines-manuals/career-and-technical-education-guidelines/
+  format: pdf
+  citation: Career and Technical Education Guidelines (April 2025), effective April 1, 2025
+  title: Career and Technical Education Guidelines
+  identity_text: Career and Technical Education Guidelines
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Workforce Education Division
+  tags:
+  - program-approval
+  - work-based-learning
+  - credentials
+  - programs-of-study
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  why_relevant: THECB's guidelines for approval of applied associate degrees, certificates and local need courses at community
+    and technical colleges, CTE course maintenance in the Workforce Education Course Manual, and guidance resources (advisory committees,
+    contact hours, work-based learning). They state that they include the Coordinating Board's rules in TAC Title 19, Part 1, and
+    that 'must' means 'shall' in the rule, which makes the process binding on institutions. They replace the Guidelines for Instructional
+    Programs in Workforce Education (GIPWE). PDF page 40 (printed page 36) is a picture of a blank advisory committee minutes
+    template under the caption Figure 1 (Example of Advisory Committee Meeting Minutes); only the caption is text, so the template
+    is not in the full text.
+  currency_note: 'PDF page 40 (printed page 36) is one picture, a blank template of advisory committee meeting minutes (chairperson,
+    members, agenda and minutes tables), under the caption ''Figure 1: Example of Advisory Committee Meeting Minutes''. The caption
+    is the only text the page has, so it is in the text and the template is not (page image viewed 2026-12-04; one embedded image,
+    485 by 599 pixels).'
+- id: tx-thecb-wfp-guidelines
+  sha256: "e2d8868227eeee7a1a61f9e8631afc0121c6588fdbd4de4f2c57d2ce8417f3c8"
+  url: https://reportcenter.highered.texas.gov/agency-publication/guidelines-manuals/workforce-pell-grant-program-wpg-guidelines/
+  format: pdf
+  citation: THECB Workforce Pell Grant Program (WFP) Guidelines
+  title: Workforce Pell Grant Program Guidelines
+  identity_text: Workforce Pell Grant Program Guidelines
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Workforce Education Division
+  tags:
+  - program-approval
+  - accountability
+  - credentials
+  - credit-transfer
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  why_relevant: 'How THECB certifies a short-term workforce program for Workforce Pell eligibility: eligibility requirements, the
+    certification and federal approval process, appeals, the high-skill, high-wage or in-demand occupation methodology, stackable
+    and portable credentials, credit upon completion, and the completion and job-placement metrics. Workforce Pell program approval
+    belongs to this corpus (spec, Boundaries).'
+- id: tx-thecb-pos-construction-management
+  sha256: "92ecbbeb4cd1128953a7ac218fcce58c88ff4315094a5b2aaf58726725ead55c"
+  url: https://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/construction-management-program-of-study/
+  format: pdf
+  citation: THECB Construction Management Program of Study
+  title: Construction Management Program of Study
+  identity_text: Construction Management Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Construction Management: the identified semester credit
+    hours that transfer and apply when students move between institutions, and the courses that make them up. THECB lists it as
+    approved before the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-architectural-drafting
+  sha256: "25a76549ac5d09d89ba90f87b5f9270cff3a9f69d2e086bd558aa6fbe2703e86"
+  url: https://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/architectural-drafting-program-of-study/
+  format: pdf
+  citation: THECB Architectural Drafting Program of Study
+  title: Architectural Drafting Program of Study
+  identity_text: Architectural Drafting Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Architectural Drafting: the identified semester credit
+    hours that transfer and apply when students move between institutions, and the courses that make them up. THECB lists it as
+    approved before the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-general-drafting
+  sha256: "68f9408b4b5febc81c9e48b0aef3efdbee503adc4f7af37851264fdd915ddb2a"
+  url: http://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/general-drafting-program-of-study/
+  format: pdf
+  citation: THECB General Drafting Program of Study
+  title: General Drafting Program of Study
+  identity_text: General Drafting Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for General Drafting: the identified semester credit hours
+    that transfer and apply when students move between institutions, and the courses that make them up. THECB lists it as approved
+    before the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-electrical-lineworker
+  sha256: "e647575253d633b5d49b57b26fb4966606d5219491a33dffe4ea40b53cadf5bb"
+  url: http://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/electrical-lineworker-program-of-study/
+  format: pdf
+  citation: THECB Electrical Lineworker Program of Study
+  title: Electrical Lineworker Program of Study
+  identity_text: Electrical Lineworker Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Electrical Lineworker: the identified semester credit
+    hours that transfer and apply when students move between institutions, and the courses that make them up. THECB lists it as
+    approved before the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-industrial-electrician
+  sha256: "c2aa6084faa8d95d391fcb8e9022fb9ae317928e27d175f87b9d3f0581b480e5"
+  url: http://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/industrial-electrician-program-of-study/
+  format: pdf
+  citation: THECB Industrial Electrician Program of Study
+  title: Industrial Electrician Program of Study
+  identity_text: Industrial Electrician Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Industrial Electrician: the identified semester credit
+    hours that transfer and apply when students move between institutions, and the courses that make them up. THECB lists it as
+    approved before the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-residential-commercial-electrician
+  sha256: "0c43f1b6eaffde20f9976fe12c47b0dcbb21722c68435792d0a01b1379fbdb73"
+  url: http://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/residential-commercial-electrician-program-of-study/
+  format: pdf
+  citation: THECB Residential/Commercial Electrician Program of Study
+  title: Residential/Commercial Electrician Program of Study
+  identity_text: Residential/Commercial Electrician Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Residential/Commercial Electrician: the identified semester
+    credit hours that transfer and apply when students move between institutions, and the courses that make them up. THECB lists
+    it as approved before the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-heating-ventilation-and-air-conditioning
+  sha256: "5d00c69d9e411038303da864b8df3dc1c2b83bbe91f7181b2c0095af9d07573a"
+  url: http://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/heating-ventilation-and-air-conditioning-program-of-study/
+  format: pdf
+  citation: THECB Heating, Ventilation, and Air Conditioning Program of Study
+  title: Heating, Ventilation, and Air Conditioning Program of Study
+  identity_text: Heating, Ventilation, and Air Conditioning Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Heating, Ventilation, and Air Conditioning: the identified
+    semester credit hours that transfer and apply when students move between institutions, and the courses that make them up. THECB
+    lists it as approved before the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-pipefitting
+  sha256: "aa8008a811cf29d5449949dbbc78658a92e8b6d775f2e114b1a59a210275bd11"
+  url: http://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/pipefitting-program-of-study/
+  format: pdf
+  citation: THECB Pipefitting Program of Study
+  title: Pipefitting Program of Study
+  identity_text: Pipefitting Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Pipefitting: the identified semester credit hours that
+    transfer and apply when students move between institutions, and the courses that make them up. THECB lists it as approved before
+    the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-plumbing
+  sha256: "d934070dbfadf3342d06e0c31068a2f771558b4da999120ad8430fbe9466ff0a"
+  url: http://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/plumbing-program-of-study/
+  format: pdf
+  citation: THECB Plumbing Program of Study
+  title: Plumbing Program of Study
+  identity_text: Plumbing Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Plumbing: the identified semester credit hours that
+    transfer and apply when students move between institutions, and the courses that make them up. THECB lists it as approved before
+    the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-dental-hygiene
+  sha256: "a88c7709fc78f7a9c074d433d407f4d76eaec910056564cee785e3260a7df75a"
+  url: https://reportcenter.highered.texas.gov/agency-publication/miscellaneous/dental-hygiene-program-of-study/
+  format: pdf
+  citation: THECB Dental Hygiene Program of Study
+  title: Dental Hygiene Program of Study
+  identity_text: Dental Hygiene Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Dental Hygiene: the identified semester credit hours
+    that transfer and apply when students move between institutions, and the courses that make them up. THECB lists it as approved
+    before the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-emergency-medical-services-paramedic
+  sha256: "7de98ddb2ffcb60ff6a1b729ffd775c6eb45b8f44c2d6fed7a72191f3c7e3738"
+  url: http://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/emergency-medical-services-paramedic-program-of-study/
+  format: pdf
+  citation: THECB Emergency Medical Services/Paramedic Program of Study
+  title: Emergency Medical Services/Paramedic Program of Study
+  identity_text: Emergency Medical Services/Paramedic Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Emergency Medical Services/Paramedic: the identified
+    semester credit hours that transfer and apply when students move between institutions, and the courses that make them up. THECB
+    lists it as approved before the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-occupational-therapy-assistant
+  sha256: "658fe08454f03b954cfcbcb63e2fd8ded80366ae89da209e147ed975a2a2d206"
+  url: http://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/occupational-therapy-assistant-program-of-study/
+  format: pdf
+  citation: THECB Occupational Therapy Assistant Program of Study
+  title: Occupational Therapy Assistant Program of Study
+  identity_text: Occupational Therapy Assistant Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Occupational Therapy Assistant: the identified semester
+    credit hours that transfer and apply when students move between institutions, and the courses that make them up. THECB lists
+    it as approved before the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-physical-therapist-assistant
+  sha256: "68685e6f40e8915d68835bf5cf3edbcdfbc1a062d52b92f3694546227f373978"
+  url: http://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/physical-therapist-assistant-program-of-study/
+  format: pdf
+  citation: THECB Physical Therapist Assistant Program of Study
+  title: Physical Therapist Assistant Program of Study
+  identity_text: Physical Therapist Assistant Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Physical Therapist Assistant: the identified semester
+    credit hours that transfer and apply when students move between institutions, and the courses that make them up. THECB lists
+    it as approved before the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-radiologic-technology
+  sha256: "bd48e15fbda8d45efac5eee59240b50b379797cb6e1e07cc2e39eccc9d07d870"
+  url: http://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/radiologic-technology-program-of-study/
+  format: pdf
+  citation: THECB Radiologic Technology Program of Study
+  title: Radiologic Technology Program of Study
+  identity_text: Radiologic Technology Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Radiologic Technology: the identified semester credit
+    hours that transfer and apply when students move between institutions, and the courses that make them up. THECB lists it as
+    approved before the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-respiratory-care
+  sha256: "c4f6bc31f1952f0b33b9472e53dfe5e62e33e988e40c575fc7c754d35ac04485"
+  url: http://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/respiratory-care-program-of-study/
+  format: pdf
+  citation: THECB Respiratory Care Program of Study
+  title: Respiratory Care Program of Study
+  identity_text: Respiratory Care Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Respiratory Care: the identified semester credit hours
+    that transfer and apply when students move between institutions, and the courses that make them up. THECB lists it as approved
+    before the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-cloud-computing
+  sha256: "32e345009cdf5154773d3e78b23d2b99e455fa478c0a73fb6511f5e7851cdd3e"
+  url: http://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/cloud-computing-program-of-study/
+  format: pdf
+  citation: THECB Cloud Computing Program of Study
+  title: Cloud Computing Program of Study
+  identity_text: Cloud Computing Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Cloud Computing: the identified semester credit hours
+    that transfer and apply when students move between institutions, and the courses that make them up. THECB lists it as approved
+    before the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-cloud-computing-data-analysis
+  sha256: "42ba5f1c8e6387e5b029504d09b15e3b959f784109170199099bfbd4350e876b"
+  url: http://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/cloud-computing-data-analysis-program-of-study/
+  format: pdf
+  citation: THECB Cloud Computing Data Analysis Program of Study
+  title: Cloud Computing Data Analysis Program of Study
+  identity_text: Cloud Computing Data Analysis Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Cloud Computing Data Analysis: the identified semester
+    credit hours that transfer and apply when students move between institutions, and the courses that make them up. THECB lists
+    it as approved before the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-cloud-computing-data-science
+  sha256: "962dbe6268aa50d9b3a96d066a78e94d66c231124c32e21c1fd3193ed0275f74"
+  url: http://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/cloud-computing-data-science-program-of-study/
+  format: pdf
+  citation: THECB Cloud Computing Data Science Program of Study
+  title: Cloud Computing Data Science Program of Study
+  identity_text: Cloud Computing Data Science Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Cloud Computing Data Science: the identified semester
+    credit hours that transfer and apply when students move between institutions, and the courses that make them up. THECB lists
+    it as approved before the 2025 revisions and active until revised.'
+- id: tx-thecb-pos-cloud-support-cybersecurity
+  sha256: "adcbd99d182672f4fc158fe8df779c9fab8876ca2da413ded8d6d8dbddbecfad"
+  url: http://reportcenter.highered.texas.gov/agency-publication/policies-and-procedures/cloud-support-cybersecurity-program-of-study/
+  format: pdf
+  citation: THECB Cloud Support and Cybersecurity Program of Study
+  title: Cloud Support and Cybersecurity Program of Study
+  identity_text: Cloud Support and Cybersecurity Program of Study
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Program of Study Advisory Committee
+  tags:
+  - programs-of-study
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Coordinating Board''s Program of Study curriculum for Cloud Support and Cybersecurity: the identified semester
+    credit hours that transfer and apply when students move between institutions, and the courses that make them up. THECB lists
+    it as approved before the 2025 revisions and active until revised.'
+- id: tx-tec-29-f
+  url: https://statutes.capitol.texas.gov/Docs/ED/htm/ED.29.htm
+  format: html
+  citation: Texas Education Code, Chapter 29, Subchapter F
+  title: Texas Education Code, Chapter 29, Subchapter F
+  doc_type: statute
+  jurisdiction: texas
+  issuing_body: Texas Legislature (Texas Education Code, published by the Texas Legislative Council)
+  tags:
+  - governance
+  - funding
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  stub: true
+  stub_reason: Fetched through the Fetcher on 2026-12-04 at the address pattern https://statutes.capitol.texas.gov/Docs/ED/htm/ED.<chapter>.htm,
+    which a THECB page fetched in this run prints (https://statutes.capitol.texas.gov/Docs/ED/htm/ED.61.htm#61.0331). The server
+    answered 200 with the site's JavaScript application shell (250,874 bytes, byte for byte the same file as the site's home page
+    for the Education Code) and no statute text. The Legislative Council's text is not reachable without running the script. A
+    stub; the owner may supply a static text address.
+  why_relevant: The Education Code subchapter that Perkins plan Appendix H cites with Chapter 28, Subchapter A and Chapter 42,
+    Subchapter C as the state law of the secondary CTE program (TEC section 29.190 is also cited by 19 TAC 74.1005).
+- id: tx-thecb-tac-2-l
+  url: https://texas-sos.appianportalsgov.com/rules-and-meetings?$locale=en_US&interface=VIEW_TAC_SUMMARY&queryAsDate=04%2F01%2F2025&recordId=220065
+  format: html
+  citation: 19 TAC Chapter 2, Subchapter L, Rules 2.260-2.268
+  title: Approval Process For An Applied Associate Degree
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board (Texas Administrative Code, Title 19, Part 1, published by the Texas
+    Secretary of State)
+  tags:
+  - program-approval
+  - level-postsecondary
+  recheck: monthly
+  stub: true
+  stub_reason: 'The Secretary of State''s rules viewer is a JavaScript application. The viewer address for the sibling rule (recordId=220077,
+    the CTE certificate approval process, linked from the same THECB page) was fetched through the Fetcher on 2026-12-04 and returned
+    a 2,567-byte shell with no rule text. This address was not requested (local denial: a tool permission prompt denied the request,
+    not the host). The older rules host the THECB and plan pages link (texreg.sos.state.tx.us) did not resolve (DNS failure, see
+    left_out).'
+  why_relevant: The Coordinating Board's rule on approval of an applied associate degree, which the CTE Guidelines (chapter 2)
+    restate and which makes the approval process binding.
+- id: tx-thecb-tac-2-m
+  url: https://texas-sos.appianportalsgov.com/rules-and-meetings?$locale=en_US&interface=VIEW_TAC_SUMMARY&queryAsDate=04%2F01%2F2025&recordId=220077
+  format: html
+  citation: 19 TAC Chapter 2, Subchapter M, Rules 2.290-2.297
+  title: Approval Process For A Career And Technical Education Certificate
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board (Texas Administrative Code, Title 19, Part 1, published by the Texas
+    Secretary of State)
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  - level-adult
+  recheck: monthly
+  stub: true
+  stub_reason: 'Fetched through the Fetcher on 2026-12-04 at the address the THECB page prints: the Secretary of State''s rules
+    viewer answered 200 with a 2,567-byte JavaScript shell and no rule text. The older rules host the pages link (texreg.sos.state.tx.us)
+    did not resolve (DNS failure, see left_out).'
+  why_relevant: The Coordinating Board's rule on approval of a career and technical education certificate, which the CTE Guidelines
+    (chapter 3) restate and which makes the approval process binding.
+- id: tx-thecb-wfp-eligible-occupations
+  url: https://reportcenter.highered.texas.gov/agency-publication/miscellaneous/wpg-eligible-occupations-and-programs/
+  format: xlsx
+  citation: THECB Workforce Pell Grant Eligible Occupations and Programs (SOC and CIP codes)
+  title: Workforce Pell Grant Eligible Occupations and Programs
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board, Workforce Education Division
+  tags:
+  - program-approval
+  - credentials
+  - level-postsecondary
+  - level-adult
+  recheck: quarterly
+  stub: true
+  stub_reason: 'Fetched through the Fetcher on 2026-12-04: the address answers with an Excel workbook (xlsx, 33,537 bytes, one
+    sheet of SOC Code, SOC Name, CIP Code and CIP Name columns). This corpus has no .xlsx reader (a spreadsheet is a stub until
+    the toolkit has one). The designation list is the list the Workforce Pell Guidelines (seeded) name as Appendix B, and that appendix is mirrored in full in tx-thecb-wfp-guidelines (363 SOC rows, the workbook''s 364 rows less its header), so the same list is already held as text.'
+  why_relevant: The designation list of occupations and programs eligible for Workforce Pell consideration, which the Guidelines'
+    certification process requires a program to match.
+- id: watch-tx-dol-plan-page
+  url: https://wioaplans.dol.gov/node/585411
+  format: html
+  citation: Texas PYs 2026-2027 (Mod), WIOA State Plan Portal plan page
+  title: 'Texas PYs 2026-2027 (Mod): plan page on the WIOA State Plan Portal'
+  doc_type: perkins_plan
+  jurisdiction: texas
+  issuing_body: U.S. Department of Labor WIOA State Plan Portal
+  tags:
+  - combined-plan
+  recheck: monthly
+  watch_only: true
+  why_relevant: The plan page that lists the Perkins blocks (nodes 688296, 688581, 688866, 689151). A change here (a new Mod, a
+    new edition, a new block) raises a review of the seed list.
+- id: watch-tx-tea-perkins-v
+  url: https://tea.texas.gov/academics/college-career-and-military-prep/career-and-technical-education/perkins-v
+  format: html
+  citation: TEA, Perkins V page
+  title: Perkins V | Texas Education Agency
+  doc_type: perkins_plan
+  jurisdiction: texas
+  issuing_body: Texas Education Agency
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'TEA''s Perkins V page: the posted state plan PDF (2024-2028, updated Oct 2024), the CLNA guidebook, the non-traditional
+    list and prior plans. A new plan file or guidebook raises a review of the seed list.'
+- id: watch-tx-tea-cte-programs-of-study
+  url: https://tea.texas.gov/academics/college-career-and-military-prep/career-and-technical-education/cte-programs-of-study
+  format: html
+  citation: TEA, CTE Programs of Study page
+  title: CTE Programs of Study | Texas Education Agency
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Education Agency
+  tags:
+  - programs-of-study
+  recheck: monthly
+  watch_only: true
+  why_relevant: 'TEA''s page of the CTE course catalog and the statewide and regional programs of study (65 PDFs, left out: see
+    left_out). A change raises a review of the seed list.'
+- id: watch-tx-tea-tac-title19-part2
+  url: https://tea.texas.gov/about-tea/laws-and-rules/texas-administrative-code/texas-administrative-code-title-19-part-2
+  format: html
+  citation: TEA, Texas Administrative Code, Title 19, Part 2 (currently in effect)
+  title: Texas Administrative Code, Title 19, Part 2 | Texas Education Agency
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Education Agency
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: TEA's index of the chapters of the State Board of Education and Commissioner of Education rules in effect. A new
+    chapter or a new CTE chapter raises a review of the seed list.
+- id: watch-tx-tea-tac-127
+  url: https://tea.texas.gov/laws-and-rules/texas-administrative-code/19-tac-chapter-127
+  format: html
+  citation: TEA, 19 TAC Chapter 127 page
+  title: 19 TAC Chapter 127 | Texas Education Agency
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Education Agency
+  tags:
+  - programs-of-study
+  recheck: monthly
+  watch_only: true
+  why_relevant: The index of Chapter 127's subchapters and sections (374 section rows, each held in a subchapter file seeded here).
+    A new section or subchapter raises a review of the seed list.
+- id: watch-tx-tea-tac-74
+  url: https://tea.texas.gov/laws-and-rules/texas-administrative-code/19-tac-chapter-74
+  format: html
+  citation: TEA, 19 TAC Chapter 74 page
+  title: 19 TAC Chapter 74 | Texas Education Agency
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Education Agency
+  tags:
+  - credentials
+  recheck: monthly
+  watch_only: true
+  why_relevant: The index of Chapter 74 (Curriculum Requirements), whose sections 74.1003 and 74.1005 are seeded. A new CTE section
+    raises a review of the seed list.
+- id: watch-tx-thecb-programs-of-study
+  url: https://www.highered.texas.gov/our-work/supporting-our-institutions/institutional-resources/workforce-transfer-resources/programs-of-study/
+  format: html
+  citation: THECB, Programs of Study page
+  title: Programs of Study - Texas Higher Education Coordinating Board
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board
+  tags:
+  - programs-of-study
+  recheck: monthly
+  watch_only: true
+  why_relevant: The list of the Coordinating Board's programs of study (the 19 listed as approved before 2025 are seeded; the page
+    says the 2025 revisions and 14 career clusters for 2026 are being published). A new program of study raises a review of the
+    seed list.
+- id: watch-tx-thecb-workforce-education
+  url: https://www.highered.texas.gov/workforce-education-overview/
+  format: html
+  citation: THECB, Workforce Education Overview page
+  title: Workforce Education Overview - Texas Higher Education Coordinating Board
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board
+  tags:
+  - program-approval
+  recheck: monthly
+  watch_only: true
+  why_relevant: THECB's workforce education page (Perkins grants, TRUE, apprenticeship crosswalks, Workforce Pell). A new guideline
+    raises a review of the seed list.
+- id: watch-tx-thecb-new-program-requests
+  url: https://www.highered.texas.gov/workforce-education-overview/new-associate-degree-and-certificate-program-requests/
+  format: html
+  citation: THECB, New Associate Degree & Certificate Program Requests page
+  title: New Associate Degree & Certificate Program Requests - Texas Higher Education Coordinating Board
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board
+  tags:
+  - program-approval
+  recheck: monthly
+  watch_only: true
+  why_relevant: The page that points to the rules and the CTE Guidelines for approval of applied associate degrees and CTE certificates.
+    A new guideline or rule raises a review of the seed list.
+- id: watch-tx-thecb-rules-statutes
+  url: https://www.highered.texas.gov/about/government-relations-legal/rules-statutes/
+  format: html
+  citation: THECB, Rules & Statutes page
+  title: Rules & Statutes - Texas Higher Education Coordinating Board
+  doc_type: rule
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board
+  tags:
+  - governance
+  recheck: monthly
+  watch_only: true
+  why_relevant: THECB's page of its rules (TAC Title 19, Part 1) and statutes, with the summaries of proposed rules. A change raises
+    a review of the seed list.
+- id: watch-tx-thecb-workforce-pell
+  url: https://www.highered.texas.gov/grants/workforce-pell-grant-wfp-program/
+  format: html
+  citation: THECB, Workforce Pell Grant (WFP) Program page
+  title: Workforce Pell Grant (WFP) Program - Texas Higher Education Coordinating Board
+  doc_type: procedure
+  jurisdiction: texas
+  issuing_body: Texas Higher Education Coordinating Board
+  tags:
+  - program-approval
+  recheck: monthly
+  watch_only: true
+  why_relevant: The page of the Workforce Pell certification process, with its Guidelines and eligible occupations list. A new
+    edition raises a review of the seed list.
+left_out:
+- text: 'Texas Perkins V State Plan 2024-2028 (PDF, 231 pages, posted by TEA at tea.texas.gov/student-readiness-and-high-school/college-career-and-military-prep/career-and-technical-education/perkins-state-plan-2024.pdf
+    and labelled ''Perkins V State Plan 2024-2028 (Updated Oct 2024)'' on TEA''s Perkins V page; PDF metadata: created July 3,
+    2024): fetched and read, not seeded. The plan seeded here is the later filing of the same plan, the WIOA combined plan ''Texas
+    PYs 2026-2027 (Mod)'', whose block a says it is submitted under Option 2 as state plan revisions and ''serves as an extension
+    of the Texas 2024-2028 Perkins State Plan''; a later edition replaces the earlier one (spec, Perkins plans 3 and 6). The PDF
+    alone holds what the portal blocks do not: the cover page (section I), the statutory assurances and EDGAR certifications (III),
+    a budget form (IV), the state determined performance levels tables (V) and Appendices A to I (A stakeholder engagement activities;
+    B industry-based certification criteria and review process; C CTE training descriptions; D P-TECH blueprint; E Texas Regional
+    Pathway Network; F the secondary comprehensive local needs assessment; G the CTE TEKS review process; H the secondary Perkins
+    local application, a form; I the postsecondary Perkins local application). Whether to seed the PDF''s Appendices A to G as
+    documents (forms such as H and I would stay stubs by type) is the owner''s decision. The file''s permission flags forbid copying
+    text (copy:no, AES encryption with an empty user password); poppler''s pdftotext read it without complaint, and nothing here
+    was extracted to the repository.'
+- text: 'Blocks b (Program Administration and Implementation), c (Fiscal Responsibility) and d (Accountability for Results) of the
+    portal plan are stubs, not left out: see their entries. The stub reasons name the Plan Guide lines the shared portal reader
+    leaves in each (block b: the ''Text Box 1'', ''Text Box 2'' and ''Text Box 4 (continued)'' statutory excerpts and fragments
+    of them; block c: two retyped prompts; block d: the ''Text Box 7'' heading line ''2. PUBLIC COMMENT.-'' and the box it heads,
+    dropped by the reader except for that line). Block d also prints a table of Texas''s monitoring requirements that quotes Perkins
+    V section 134(b)(5)(A) and (B) in the Guide''s own words and the indicator descriptions tables with Texas''s numerators and
+    denominators; those are statute and Texas''s own filled tables and would not alone have stopped the block.'
+- text: 'The Workforce Education Course Manual (WECM), the list of workforce (CTE) courses of Texas public community, technical and
+    state colleges that the THECB CTE Guidelines (seeded, tx-thecb-cte-guidelines) make the basis of a CTE program (''A CTE program
+    consists of a coherent sequence of Workforce Education Course Manual'' courses) and whose Advisory Committee procedure the Guidelines
+    set. Pages fetched in this run print its addresses (https://www.highered.texas.gov/about/wecm/ and https://www.txhighereddata.org/data-reporting/cbm-reporting-manuals/wecm/
+    in the THECB programs-of-study, new-program, workforce-education overview and rules-and-statutes pages; https://www.txhighereddata.org/institution-overviews/course-and-program-inventories/wecm/
+    in one page). It was not requested in this run: it is a course database and manual of changing course records, not read, and
+    the owner decides whether it is a corpus document, a stub or a watched page.'
+- text: 'The list of industry-based certifications used in the public school accountability system, which 19 TAC 74.1003(c) (seeded,
+    tx-tac-74-1003) says ''shall be reviewed and updated every five years beginning in 2028''. It is a designation list made binding
+    by that rule. No page fetched in this run prints an address for the list, so it is not seeded and no address was guessed; the
+    owner must supply it (the 2024-2028 plan PDF, left out above, names its criteria and review process in Appendix B).'
+- text: 'TEA Perkins V page rows (the page is watched): the 2026-27 Comprehensive Local Needs Assessment Guidebook (guidance on
+    completing the CLNA; no instrument read makes it binding), the Non-Traditional List (a list used for the 4S1 indicator; no
+    instrument read makes it binding), the WDA Labor Market Information workbook (data), the Perkins V Executive Summary (a summary),
+    the Non-Discrimination Statement (a notice), the CTE indicator autocoding codes (printed on the page: Code 4 to 7 definitions),
+    the 2018-2019 and 2019-2020 Indicator Data Statewide Reports (data), the federal Act and the Perkins IV text (federal-reference),
+    the 2008 to 2020 state plans and the Perkins IV transition plan (replaced editions: spec, In force only) and the 2008 to 2021
+    Consolidated Annual Report narratives (self-reported CAR narratives are out by type).'
+- text: 'TEA CTE Programs of Study page rows (the page is watched): the CTE Course Catalog (PDF, 259 pages, ''Revised July 2026'',
+    with TSDS PEIMS codes; fetched and read; not seeded because no instrument read makes the catalog itself binding and it carries
+    a copyright and terms-of-use notice that limits reproduction to Texas public school districts, charter schools, education service
+    centers and Texas residents for personal use, with written approval required of other private entities and of any entity outside
+    Texas), the CTE course change log (a change document), the Program of Study FAQ, the Program of Study Tip Sheet, the Programs
+    of Study Change Crosswalk (an .xlsx workbook, no reader) and a TXVSN flyer. The page links 65 PDFs of statewide and regional
+    programs of study (one fetched, Carpentry, revised November 2025, three pages): 19 TAC 74.1005 (seeded) makes the Level 3 and
+    Level 4 courses of a statewide program of study matter for funding, but the PDFs print each program''s courses, certifications
+    and occupations in side-by-side columns, which the shared PDF reader (pdftotext -layout) interleaves line by line, so they
+    are held back until a reader keeps the columns apart (see the report''s shared_defects).'
+- text: '19 TAC Chapter 74 other rows (the chapter page is watched): 74.1001 (College Readiness Vertical Team) and 74.1007 (College,
+    Career, or Military Readiness Outcomes Bonus), the two other sections of Subchapter AA, and Subchapters A, B, C, F and G (required
+    curriculum, graduation requirements and other provisions) are general education law, out except their CTE-specific provisions;
+    no section of them was found whose subject is CTE under the term list. Other TEA rule chapters read by title only on TEA''s
+    chapter pages: Chapter 78 (Counseling, Advising, and Student Support: 78.1001, 78.1003, 78.2001), Chapter 89 (Adaptations for
+    Special Populations), Chapter 97 (Planning and Accountability) and Chapter 102 (Educational Programs; 102.1091 College and
+    Career Readiness School Models is general) print no CTE term in a section title, so no entry is made; their full text was not
+    read. Chapter 127''s toc PDF is a table of contents. TEA''s chapter pages carry the notice ''the rules published here are for
+    information only and do not represent legal documentation''; the rule files are TEA''s own PDFs of the rule text and the Secretary
+    of State''s Texas Administrative Code is the official publication, which this run could not read (see the stubs and the report).'
+- text: '19 TAC Chapter 127 was reconciled row by row against TEA''s chapter page: 16 subchapter PDFs (A to P) and 374 section
+    rows; every section heading each PDF prints is a row of the index and every row is a heading, so no row is left out. Each subchapter
+    is one document (spec, Corpus rules 4: the whole chapter is CTE).'
+- text: 'Texas Administrative Code rules of the Coordinating Board (Title 19, Part 1) that the CTE Guidelines and THECB pages cite:
+    Chapter 2, Subchapter N (Local Need Course approval, Rules 2.320-2.330) and Subchapter K (2.230-2.241), the Program of Study
+    Advisory Committee (Chapter 1, Rules 1.270-1.277), institutional responsibilities for programs of study (the THECB Programs
+    of Study page prints ''Texas Administrative Code 4P 2.50-2.54''), Chapter 4 rules cited in the Guidelines (4.6, 4.23, Subchapter
+    J rules 4.191-4.192) and Chapter 13, Subchapter T (high-demand fields). Not seeded: the only addresses the pages print for
+    them are the Secretary of State''s rules viewer (texas-sos.appianportalsgov.com), a JavaScript application that served no rule
+    text for the one address requested (see the stub of 19 TAC Chapter 2, Subchapter M), and the older rules host texreg.sos.state.tx.us,
+    which the Perkins plan block b prints for 19 TAC 74.1003 and the THECB new-program page prints for Chapter 2, Subchapter D:
+    the plan''s address was requested once on 2026-12-04 and did not resolve (unreachable, DNS failure); the host is named in blocked_hosts.
+    Those pages print no address for most of the rules named. The owner can supply static text addresses for them. The viewer address
+    for 19 TAC Chapter 2, Subchapter L and the viewer''s list for Part 1 were not requested (local denial).'
+- text: 'Texas Education Code (statutes): the site statutes.capitol.texas.gov is a JavaScript application (its home page and the
+    Docs/ED/htm/ED.29.htm address both served the same 250,874-byte shell, see the stub for Chapter 29, Subchapter F), so no statute
+    text was read. Named in pages fetched and not seeded: Chapter 28, Subchapter A (curriculum; general education law) and Chapter
+    42, Subchapter C and section 42.154 (Foundation School Program; cited by Perkins plan Appendix H), section 39.053 (the accountability
+    system; named in plan block b), section 29.190 (cited by 19 TAC 74.1005; a Chapter 29, Subchapter F section, covered by the
+    stub), section 48.106 (cited by 74.1005), Chapter 61 (the Coordinating Board; ''Texas Education Code 61.8235l'' is how the
+    THECB page prints the programs-of-study authority, with a stray letter, so its section is not named here), section 130A.101(c)(1)
+    (high-demand-field funding for public junior colleges: general finance), Chapter 133 (apprenticeship related instruction: in
+    no corpus), Chapter 135 (proprietary schools), Texas Government Code section 2110.0012 (advisory committee) and Texas Labor
+    Code (the industry-based certification advisory council, named in the plan PDF). The owner can supply static text addresses
+    for the Education Code sections to seed.'
+- text: 'THECB pages read: High-Demand Fields (TAC Chapter 13, Subchapter T; funding for credentials across all fields, general
+    finance, with the High-Demand Occupations Workbook), the Workforce Education Overview rows (Perkins grants overview, Perkins
+    basic and state leadership requests for applications and the Perkins V Comprehensive Local Needs Assessment pages: grant solicitations
+    and forms, not read; TRUE grants; Apprenticeship Crosswalks: apprenticeship, in no corpus; Workforce Transfer Resources: general
+    transfer, corpus 4), the Workforce Pell page rows other than the Guidelines and the eligible occupations list (the Qualtrics
+    application form, the Data Collection workbook, video guides, the webinar slides, the federal statute H.R. 1 and the federal
+    rules in the Federal Register: federal-reference, and a listserv form), the page''s own rules heading, and the THECB Rule Summaries
+    (plain-language summaries of proposed rules).'
+- text: 'Executive orders and State Board of Education or Coordinating Board policy on CTE: none was found. No page fetched in
+    this run prints an address for a Governor''s executive order on career and technical education or for an SBOE or THECB CTE
+    policy document other than those seeded; TEA''s SBOE rules page and the SBOE''s own pages were read only as rule indexes. The
+    Governor''s Office and the State Board for Educator Certification (Title 19, Part 7, CTE certificates: TEA''s SBEC rules page
+    was not requested) were not read.'
+- text: 'Strategic and plan documents of other agencies named in the Perkins plan (the Tri-Agency Workforce Initiative goals and
+    strategies and the Work-Based Learning Strategic Framework, both PDFs on the Texas Workforce Commission''s site), the Texas
+    Education Agency grant system (burleson.tea.state.tx.us/GrantOpportunities, printed in the plan: grant application forms) and
+    the plan''s links to colleges, ED and other federal offices: strategic plans of another agency and forms, out by type or scope,
+    and not requested.'
+
