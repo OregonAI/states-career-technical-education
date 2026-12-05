@@ -86,7 +86,7 @@ carries every level it applies to. A Perkins plan carries all of them.
   - student aid, including CTE scholarships paid to students (corpus 5);
   - adult education under WIOA Title II, including its integrated education and training (corpus 2).
 - **In no corpus:**
-  - apprenticeship law and registration (the college-side rules on related instruction and credit stay in);
+  - general labour-side apprenticeship law and registration (the college-side rules on related instruction and credit stay in). Apprenticeship scope rule (owner ruling 2026-12-05, recorded in `_meta/domain.yml`): a section is held when it governs apprenticeship as part of a secondary or postsecondary CTE program and passes the inclusion test; apprenticeship law with no such tie is left out;
   - WIOA Title I and eligible training provider lists;
   - customized training for employers.
 - **General education law:** general K-12 finance, graduation requirements and teacher licensure, except their

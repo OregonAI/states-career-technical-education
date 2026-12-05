@@ -70,3 +70,9 @@ def test_the_out_list_names_every_exclusion_of_the_spec():
 
 def test_domain_yml_lists_no_states_because_they_are_the_files_in_sources():
     assert "states" not in DOMAIN
+
+
+def test_the_apprenticeship_scope_rule_is_written_once_as_an_owner_ruling():
+    rule = " ".join(" ".join(DOMAIN["out_of_scope"]).split())
+    assert "owner ruling 2026-12-05" in rule
+    assert "secondary or postsecondary" in rule and "labour-side" in rule
