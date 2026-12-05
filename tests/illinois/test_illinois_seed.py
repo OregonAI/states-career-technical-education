@@ -6,7 +6,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent.parent
 SEED = yaml.safe_load((ROOT / "_meta" / "sources" / "illinois.yml").read_text(encoding="utf-8"))
 SOURCES = SEED["sources"]
-SLICED = [s for s in SOURCES if s.get("slice")]
+SLICED = [s for s in SOURCES if s.get("slice") and s["format"] == "pdf"]      # the plan blocks; the School Code sections are HTML slices
 PLAN = "https://www.isbe.net/Documents/Perkins-Plan-FY2025-2028.pdf"
 APPENDICES = "https://www.isbe.net/Documents/Il-Perkins-V-Appendicies.pdf"
 
@@ -92,3 +92,28 @@ def test_no_stub_header_or_left_out_item_says_the_general_assemblys_host_refuses
         assert "refused the Fetcher on every request" not in text
         assert "which this repo does not have" not in text
         assert "TLS chain incomplete" not in text
+
+
+def test_the_school_code_sections_are_cut_from_article_pages_on_www_ilga_gov_and_open_on_their_own_heading():
+    ilcs = [s for s in SOURCES if s["id"].startswith("il-ilcs-")]
+    assert [s["citation"] for s in ilcs] == ["105 ILCS 5/2-3.210", "105 ILCS 5/10-19.05", "105 ILCS 5/27-610"]
+    for s in ilcs:
+        assert not s.get("stub") and s["format"] == "html" and s["doc_type"] == "statute"
+        assert s["url"].startswith("https://www.ilga.gov/legislation/ILCS/details?") and "ActID=1005" in s["url"]
+        assert s["slice"]["section_start"] == f"({s['citation']})"
+        assert s["slice"]["section_end_before"].startswith("(105 ILCS 5/") and s["slice"]["section_end_before"] != s["slice"]["section_start"]
+
+
+def test_the_two_administrative_code_sections_are_held_from_the_pages_the_part_page_prints():
+    rules = [s for s in SOURCES if s["doc_type"] == "rule" and not s.get("stub")]
+    assert [s["citation"] for s in rules] == ["23 Ill. Adm. Code 1.737", "23 Ill. Adm. Code 1.738"]
+    for s in rules:
+        assert not s.get("stub") and s["format"] == "html" and not s.get("slice")
+        assert s["url"].startswith("https://www.ilga.gov/commission/jcar/admincode/023/023000010G0")
+
+
+def test_the_unseeded_school_code_and_rule_sections_are_named_with_their_reason():
+    text = " ".join(" ".join(i["text"].split()) for i in SEED["left_out"])
+    for name in ["2-3.175", "27-605", "27.500", "Postsecondary and Workforce Readiness Act", "Dual Credit Quality Act"]:
+        assert name in text, name
+    assert "renumbered" in text.lower() and "27-22.05" in text and "2-3.206" in text and "2-3.210" in text

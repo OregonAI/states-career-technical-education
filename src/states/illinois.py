@@ -171,6 +171,91 @@ def act_page_to_text(raw: bytes) -> str:
     return "\n".join(lines) + "\n"
 
 
+# ---- one section of the Illinois Compiled Statutes, cut from an Article page on www.ilga.gov -------------------------
+
+_ILCS_HEADING = re.compile(r"^\(\d+ ILCS \d+/")      # `(105 ILCS 5/2-3.210)`, the first line of every section's table
+
+
+def _cell_lines(td) -> list[str]:
+    w = html_reader.Writer()
+    w.walk(td)
+    w.flush()
+    return w.lines
+
+
+def ilcs_page_to_text(raw: bytes, slice_: dict) -> str:
+    """An Article page of the Compiled Statutes (`/legislation/ILCS/details?...`) is one table per section: its heading
+    `(105 ILCS 5/2-3.210)` (with a `(was ...)` or `(from Ch. ...)` note after it), `Sec. 2-3.210. Catchline.`, one line
+    per paragraph (a line break inside a cell ends a line), and a `(Source: ...)` line. A wrapped subparagraph is a row for
+    its first line and a second row, in a table whose first cell is blank, for the rest: they are one line, joined with a
+    space. The site's menus and footer are not the law. The cut is the lines from the one that begins `section_start` to
+    the line before the first later line that begins `section_end_before` (the next section's heading, or the heading row
+    of the next group, `(105 ILCS 5/prec. Sec. 27-705 heading)`)."""
+    tree = html_reader.parse(raw)
+    lines: list[str] = []
+    for row in _leaf_rows(tree):
+        cells = [_cell_lines(td) for td in row.children if isinstance(td, html_reader.Node) and td.tag in ("td", "th")]
+        filled = [c for c in cells if c]
+        if not filled:
+            continue
+        if len(cells) >= 2 and not cells[0] and len(filled) == 1 and lines:
+            lines[-1] = f"{lines[-1]} {' '.join(filled[0])}"
+        elif len(filled) == 1:
+            lines.extend(filled[0])
+        else:
+            lines.append(" | ".join(" ".join(c) for c in filled))
+    if not any(_ILCS_HEADING.match(l) for l in lines):
+        raise ValueError("no section (a `(105 ILCS 5/...)` heading line) in the page: this is not an Illinois Compiled "
+                         "Statutes article page, or its layout changed")
+    start, end = slice_["section_start"], slice_["section_end_before"]
+    first = [i for i, l in enumerate(lines) if l.startswith(start)]
+    if len(first) != 1:
+        raise ValueError(f"{start!r} begins {len(first)} lines of the page (expected one): the layout changed or the "
+                         f"slice is wrong")
+    stop = next((i for i in range(first[0] + 1, len(lines)) if lines[i].startswith(end)), None)
+    if stop is None:
+        raise ValueError(f"{end!r} does not begin a line after {start!r}: the cut would be a guess")
+    return "\n".join(lines[first[0]:stop]) + "\n"
+
+
+def _ilcs_notes(src):
+    sl = src["slice"]
+    return (f"Text of {src['citation']} as the Illinois General Assembly's Illinois Compiled Statutes page on www.ilga.gov prints it "
+            f"(an Article page of the School Code, which holds every section of the Article), read with the shared HTML reader: one "
+            f"line per paragraph, with a wrapped subparagraph's second line joined to its first. The page holds many sections; this "
+            f"document is the lines from the one that begins '{sl['section_start']}' to the line before the first later line that "
+            f"begins '{sl['section_end_before']}', so it carries the section's `(Source: ...)` line. The site's menus and footer are "
+            f"left out. The page prints no edition label of its own.")
+
+
+# ---- one section of the Illinois Administrative Code, a page of its own on www.ilga.gov ----------------------------
+
+def admin_code_page_to_text(raw: bytes) -> str:
+    """A section of the Administrative Code is one Word-generated page: a logo, a `heading` block (title, subtitle,
+    chapter, subchapter, part and section, one per line), then the section as paragraphs of its own. The text is the heading
+    block's lines and then the paragraphs, one per line; the logo and the empty paragraphs are not text."""
+    tree = html_reader.parse(raw)
+    heading = html_reader.find(tree, lambda n: n.tag == "div" and "heading" in n.classes)
+    body = html_reader.find(tree, lambda n: n.tag == "div" and any(
+        isinstance(c, html_reader.Node) and c.tag == "p" and "MsoNormal" in c.classes for c in n.children))
+    if heading is None or body is None:
+        raise ValueError("no Administrative Code section (a `heading` block and the section's paragraphs) in the page: this is "
+                         "not a section page of the Illinois Administrative Code, or its layout changed")
+    return "\n".join(_cell_lines(heading) + _cell_lines(body)) + "\n"
+
+
+def _is_admin_code_page(raw: bytes) -> bool:
+    return b'class="heading"' in raw and b"MsoNormal" in raw
+
+
+def _admin_notes(src):
+    return (f"Text of {src['citation']} as the Illinois Administrative Code's page for the section on www.ilga.gov prints it "
+            f"(one section to a page, in Word HTML), read with the shared HTML reader: the page's heading block (title, subtitle, "
+            f"chapter, subchapter, part and section, one per line), then the section's paragraphs, one per line. The page's logo "
+            f"image is not transcribed. The page prints no edition label; its closing '(Source: ...)' line gives the "
+            f"Illinois Register citation and effective date of the last amendment.")
+
+
 def _act_notes(src, text):
     last = text.rstrip("\n").splitlines()[-1]
     field = last if last.startswith("Effective Date:") else "Effective Date:"
@@ -183,8 +268,10 @@ def _act_notes(src, text):
 
 
 def to_text(raw, fmt, doc_type, slice_, host):
-    if fmt == "html" and doc_type == "statute" and not slice_ and host == "www.ilga.gov":
-        return act_page_to_text(raw)
+    if fmt == "html" and doc_type == "statute" and host == "www.ilga.gov":
+        return ilcs_page_to_text(raw, slice_) if slice_ else act_page_to_text(raw)
+    if fmt == "html" and doc_type == "rule" and not slice_ and host == "www.ilga.gov":
+        return admin_code_page_to_text(raw) if _is_admin_code_page(raw) else act_page_to_text(raw)
     if fmt == "pdf" and slice_ and doc_type in ("perkins_plan", "procedure"):
         pages = _pages(raw)
         if _kind(pages) == "plan":
@@ -194,6 +281,10 @@ def to_text(raw, fmt, doc_type, slice_, host):
 
 
 def notes(src, fmt, text):
+    if fmt == "html" and src["doc_type"] == "rule" and not src.get("slice"):
+        return _admin_notes(src)
+    if fmt == "html" and src["doc_type"] == "statute" and src.get("slice"):
+        return _ilcs_notes(src)
     if fmt == "html" and src["doc_type"] == "statute" and text.startswith("Public Act "):
         return _act_notes(src, text)
     return None
@@ -202,6 +293,21 @@ def notes(src, fmt, text):
 def check_identity(src, text, what_is):
     """A slice is the cited block when the cut opens on the seed entry's `identity_text` (the heading the file prints
     there). A whole file is checked by the shared reader (title or identity_text printed anywhere in it)."""
+    if src["doc_type"] == "rule" and not src.get("slice"):
+        m = re.fullmatch(r"23 Ill\. Adm\. Code (\d+\.\d+)", src["citation"])
+        lines = text.splitlines()
+        if (not m or not any(" ".join(l.split()).casefold().startswith(f"section {m.group(1)} ") for l in lines)
+                or " ".join(src["title"].split()).casefold() not in " ".join(text.split()).casefold()):
+            raise ValueError(f"{src['id']}: {what_is} is not the cited instrument: it does not print "
+                             f"Section {m.group(1) if m else src['citation']!r} titled {src['title']!r}")
+        return True
+    if src.get("slice") and src["doc_type"] == "statute":
+        lines = text.splitlines()
+        if (len(lines) < 2 or not lines[0].startswith(f"({src['citation']})")
+                or " ".join(src["title"].split()).casefold() not in " ".join(lines[1].split()).casefold()):
+            raise ValueError(f"{src['id']}: {what_is} is not the cited instrument: the cut opens "
+                             f"{' '.join(text.split())[:70]!r}, not ({src['citation']}) titled {src['title']!r}")
+        return True
     if src.get("slice"):
         want = " ".join((src.get("identity_text") or src["title"]).split()).casefold()
         if not " ".join(text.split()).casefold().startswith(want):
@@ -233,6 +339,8 @@ def source_version(text, doc_type, fmt):
 
 def extra_notes(src, fmt, text, eff, version):
     sl = src.get("slice")
+    if sl and fmt != "pdf":          # a statute section cut from an HTML page: its notes (`_ilcs_notes`) say all there is
+        return ""
     if not sl:
         if "/SY25-" in src["url"] and (m := _MATRIX_YEAR.search(text)) and m.group(1) != "2024-2025":
             return (f" ISBE serves this file at its SY 2025 address, but the file prints the {m.group(1)} program year "
