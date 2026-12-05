@@ -1571,21 +1571,23 @@ left_out:
 - text: 'The State Board of Education''s Five-year Comprehensive Plan for Education 2023-28, which the framework page and the
     plan''s introduction link: not fetched; by its title a general education strategic plan, not a CTE instrument. The plan says
     its own text aligns with it.'
-- text: 'Statutes. The Legislature''s host did not complete a TLS handshake with the Fetcher on 2026-12-03 (''TLS chain incomplete''),
-    so no General Statutes text was read and every statute is a lead, not a reconciled row. Six sections that CSDE''s compilation
-    prints are stubs (Conn. Gen. Stat. 10-20a, 10-21a, 10-21g, 10-64, 10-65, 10-65b). Statutes in that compilation not stubbed,
-    with the reason from a text search of the compilation for the terms in cte_terms (a lead to confirm from the Legislature''s
-    text once it can be read): 10-20b to 10-20f (the career certificate and its grants, the same program as 10-20a), 10-21b, 10-21m,
-    10-21q and 10-21r (business partnership, pathways best practice, health care job shadowing and technology early college pathways,
-    none printing a listed term), 10-21j, 10-21k, 10-21n and 10-21p and 31-22m (apprenticeship and pre-apprenticeship, in no corpus),
-    10-94e (a supervised community-based ''career education program'', a term not in the list), 10-193 to 10-198 and 10-235a (certificates
-    of age, penalties and internship providers'' immunity), 19a-420 to 19a-422 (camp licensing), 30-90a (employment of minors,
-    in Title 30), 31-3k (the duties of regional workforce development boards, not CTE), 31-12 to 31-14, 31-18, 31-23 to 31-25,
-    31-58 and 31-58a (child labor and minimum wage; 31-23, 31-24 and 31-58a print ''technical education'' or ''vocational'' in
-    exemptions for students, which would be section slices of a labor-law chapter if the owner wants them). The statute that establishes
-    the Connecticut Technical Education and Career System and the rest of the state''s CTE chapters are not named in any byte
-    the Fetcher returned, so they are not listed and not stubbed: the owner decides whether to approve a TLS chain supplement
-    for the Legislature''s host so they can be reconciled.'
+- text: 'Statutes, status on 2026-12-05 (first written 2026-12-03, when the Legislature''s host did not complete a TLS handshake with the Fetcher
+    (''TLS chain incomplete'') and every statute was a lead; PR #90 then added the host''s chain supplement and the sections below were read). Forty sections of
+    chapter 164 are held (see the item on the 57 sections below). Statutes that CSDE''s compilation prints and that are not held, with the reason from a text
+    search of the compilation for the terms in cte_terms: 10-20f (retention of appropriated funds; not among the 57 sections that print a listed term, and not
+    seeded), 10-21b, 10-21m, 10-21q and 10-21r (business partnership, pathways best practice, health care job shadowing and technology early college
+    pathways, none printing a listed term; 10-21q is also in the 57 and left out there), 10-21k and 10-21p and 31-22m (pipeline and pre-apprenticeship
+    programs, left out as apprenticeship law, which _meta/domain.yml puts out of scope), 10-94e (a supervised community-based ''career education program'',
+    a term not in the list), 10-193 to 10-198 and 10-235a (certificates of age, penalties and internship providers'' immunity), 19a-420 to 19a-422 (camp licensing),
+    30-90a (employment of minors, in Title 30), 31-3k (the duties of regional workforce development boards, not CTE), 31-12 to 31-14, 31-18, 31-23 to 31-25,
+    31-58 and 31-58a (child labor and minimum wage; 31-23, 31-24 and 31-58a print ''technical education'' or ''vocational'' in exemptions for students, which
+    would be section slices of a labor-law chapter if the owner wants them). The first build did not list the sections that set up the Technical Education and
+    Career System; they are in chapter 164 (10-95 to 10-99i) and are now held or accounted for below. OPEN QUESTION FOR THE OWNER: the apprenticeship scope
+    test is applied two ways. Two held sections are apprenticeship-related: 10-21j (the Connecticut Apprenticeship and Education Committee, which prints
+    ''career technical education programs'') and 10-21n (a school board''s aviation or aerospace apprenticeship training program for its students, which
+    prints ''programs of study''); both are held because their own text prints a listed term. Registration and apprenticeship law (10-21k, 10-21p, 31-22m here;
+    105 ILCS 5/2-3.175 in the Illinois seed) is left out. If apprenticeship is out of scope even when a school runs it, 10-21j and 10-21n would be removed
+    (they have not been); if school-run youth apprenticeship is in, 2-3.175 and the Connecticut leads would be added. The owner rules once and both seed files follow.'
 - text: Regulations. The Regulations of Connecticut State Agencies are published at eregulations.ct.gov, which answered HTTP 403
     to the Fetcher on 2026-12-03 (one request, not retried). No rule text was read. CSDE's compilation prints a statute (10-65b)
     that refers to 'regulations adopted pursuant to section 10-66' for agricultural science and technology education centers;
