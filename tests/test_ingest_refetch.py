@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pytest
 from corpus_toolkit import config as config_mod
-from corpus_toolkit.repo import content_hash, parse_frontmatter
+from corpus_toolkit.repo import content_hash, hash_snapshot, parse_frontmatter
 from corpus_toolkit.sources.snapshots import record_snapshot
 
 from seedutil import make_corpus, make_fetcher
@@ -20,8 +20,13 @@ TODAY = time.strftime("%Y-%m-%d")
 OLD_DAY = "2026-01-01"
 
 REFETCHLAND = textwrap.dedent('''
+    import re
+
     def to_text(raw, fmt, doc_type, slice_, host):
-        return raw.decode().strip() + "\\n" if fmt == "html" else None
+        if fmt != "html":
+            return None
+        s = re.sub(r'<p data-k="2">.*?</p>', "", raw.decode())     # this state's reader drops marked paragraphs
+        return re.sub(r"<[^>]+>", "\\n", s).replace("\\n\\n", "\\n").strip() + "\\n"
 
     def notes(src, fmt, text):
         return "Refetchland html is read as is."
@@ -99,7 +104,8 @@ def test_a_hook_that_returns_a_plain_tuple_is_judged_from_the_manifest_baseline(
     cfg, doc = first_ingest(tmp_path)
     hook = {"value": None}
 
-    def snapshot(src, fetcher, dest, refetch):      # writes nothing: the committed snapshot is still the old bytes
+    def snapshot(src, fetcher, dest, refetch):      # as the real hooks do: write the raw file, return a plain tuple
+        dest.write_bytes(hook["value"].encode())
         return hook["value"].encode(), True
     real = states.hook
     monkeypatch.setattr(states, "hook", lambda j, name: snapshot if name == "snapshot" else real(j, name))
@@ -134,3 +140,88 @@ def test_the_manifest_sha256_is_the_hash_record_snapshot_compares_for_the_same_b
     fmt_, text = ing.derive(src, raw)
     snap = record_snapshot(cfg, src["id"], raw, fmt_, text, baseline=False, previous_content_hash=src["sha256"])
     assert (snap.fresh, snap.content_hash) == (False, src["sha256"])
+
+
+# ---- a republished PDF whose detector hash moves while this corpus's text does not (corpus-toolkit#246) ----------
+
+def ligature_pdf(ligature: bool) -> bytes:
+    """A one-page PDF. With `ligature` the word forms "fi" are drawn as one glyph that its ToUnicode map says is U+FB01:
+    pdftotext -layout (the detector's hash) then prints the ligature, while pdf_to_text (this corpus's text) maps it back."""
+    words = ("Refetchland Program Approval Handbook. The first certified financial definition is specific to the file. "
+             + " ".join(f"Item {i}: the office files a first notice." for i in range(12)))
+    lines = textwrap.wrap(words, 60)
+    if ligature:
+        lines = [l.replace("fi", "\\001") for l in lines]
+    stream = "BT /F1 9 Tf 40 760 Td 14 TL " + " ".join(f"({l}) '" for l in lines) + " ET"
+    cmap = ("/CIDInit /ProcSet findresource begin 12 dict begin begincmap /CMapName /R def "
+            "1 begincodespacerange <00> <FF> endcodespacerange 1 beginbfchar <01> <FB01> endbfchar "
+            "1 beginbfrange <20> <7E> <0020> endbfrange endcmap CMapName currentdict /CMap defineresource pop end end")
+    objs = ["<< /Type /Catalog /Pages 2 0 R >>", "<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+            "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>",
+            f"<< /Length {len(stream)} >>\nstream\n{stream}\nendstream",
+            "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /ToUnicode 6 0 R /Encoding << /Type /Encoding "
+            "/BaseEncoding /WinAnsiEncoding /Differences [1 /fi] >> >>",
+            f"<< /Length {len(cmap)} >>\nstream\n{cmap}\nendstream"]
+    out = b"%PDF-1.4\n"
+    offs = []
+    for i, o in enumerate(objs, 1):
+        offs.append(len(out))
+        out += f"{i} 0 obj\n{o}\nendobj\n".encode()
+    x = len(out)
+    out += f"xref\n0 {len(objs) + 1}\n0000000000 65535 f \n".encode() + b"".join(f"{o:010d} 00000 n \n".encode() for o in offs)
+    return out + f"trailer\n<< /Size {len(objs) + 1} /Root 1 0 R >>\nstartxref\n{x}\n%%EOF\n".encode()
+
+
+PDF_SRC = dict(SRC, id="rf-report", url="https://example.gov/report.pdf", format="pdf", title="Refetchland Program Approval Handbook")
+
+
+def consistent(cfg, sid, doc):
+    """Raw, .txt, document and manifest all describe one text: check() is clean, the body mirrors the .txt, the hash is the .txt's."""
+    fm, body = parse_frontmatter(doc)
+    full = body.split("## Full text\n\n", 1)[1].split("\n\n## Curator notes")[0]
+    txt = (cfg.snapshot_dir / f"{sid}.txt").read_text()
+    return (ing.check([entry(cfg, sid)], cfg) == [] and txt.rstrip() == full.rstrip()
+            and fm["source_sha256"] == hash_snapshot(sid, fm["source_format"], cfg.snapshot_dir))
+
+
+def test_a_republished_pdf_that_differs_only_in_ligature_glyphs_ingests_and_leaves_the_source_consistent(tmp_path):
+    p1, p2 = ligature_pdf(False), ligature_pdf(True)
+    assert content_hash(p1, "pdf") != content_hash(p2, "pdf")           # the detector hash moves ...
+    assert ing.derive(PDF_SRC, p1)[1] == ing.derive(PDF_SRC, p2)[1]     # ... the text this corpus writes does not
+    cfg = make_corpus(tmp_path, [dict(PDF_SRC, sha256="")])
+    with make_fetcher(cfg, {PDF_SRC["url"]: (200, p1)}) as f:
+        doc = ing.ingest(entry(cfg, "rf-report"), f, False, cfg)
+    backdate(doc)
+    assert entry(cfg, "rf-report")["sha256"] == content_hash(p1, "pdf")
+    with make_fetcher(cfg, {PDF_SRC["url"]: (200, p2)}) as f:
+        done, failed = ing.run([entry(cfg, "rf-report")], f, True, cfg)
+    assert failed == [] and done == [doc]
+    assert (cfg.snapshot_dir / "rf-report.pdf").read_bytes() == p2
+    assert consistent(cfg, "rf-report", doc)
+    # `retrieved` advances: the bytes the detector watches did change, and the committed raw file is now the new bytes
+    assert parse_frontmatter(doc)[0]["retrieved"] == TODAY
+
+
+MARKUP_A = '<html><body><h1>Refetchland Program Approval Handbook</h1><p data-k="1">Home</p><p>' + ' '.join(f'Sentence {i} says a program is approved by the board after review.' for i in range(8)) + '</p></body></html>'
+MARKUP_B = MARKUP_A.replace('data-k="1"', 'data-k="2"')
+
+
+def test_a_hook_that_writes_the_raw_file_itself_never_leaves_the_body_ahead_of_the_committed_text(tmp_path, monkeypatch):
+    """The real hooks (massachusetts, rhode-island, arkansas, connecticut) write `dest` and return a plain tuple. A change the
+    detector hash ignores but the state's reader sees (here: the reader drops a marked paragraph) must still replace the .txt."""
+    assert content_hash(MARKUP_A.encode(), "html") == content_hash(MARKUP_B.encode(), "html")
+    assert ing.derive(SRC, MARKUP_A.encode())[1] != ing.derive(SRC, MARKUP_B.encode())[1]
+    cfg = make_corpus(tmp_path, [dict(SRC, sha256="")])
+    doc = ingest_once(cfg, MARKUP_A, False)
+    backdate(doc)
+    hook = {"value": MARKUP_B}
+
+    def snapshot(src, fetcher, dest, refetch):      # as the real hooks do: write the raw file, return a plain tuple
+        dest.write_bytes(hook["value"].encode())
+        return hook["value"].encode(), True
+    real = states.hook
+    monkeypatch.setattr(states, "hook", lambda j, name: snapshot if name == "snapshot" else real(j, name))
+    with make_fetcher(cfg, {}) as f:
+        ing.ingest(entry(cfg, "rf-handbook"), f, True, cfg)
+    assert consistent(cfg, "rf-handbook", doc)
+    assert parse_frontmatter(doc)[0]["retrieved"] == OLD_DAY       # the detector hash did not move: nothing the baseline watches changed
