@@ -1,3 +1,3 @@
 type: Fixed
 
-Toolkit v1.40.0 adopted: Excel workbooks are read by the toolkit's shared reader (this repo's copy is gone; all 19 workbook texts re-derive byte for byte), and a re-fetch that brings changed bytes now advances `retrieved` and replaces the stale text, where before it left both behind. No document changed.
+Toolkit v1.40.1 adopted: Excel workbooks are read by the toolkit's shared reader (this repo's copy is gone; all 19 workbook texts re-derive byte for byte, and their conversion notes now name the toolkit's reader instead of the deleted file). A re-fetch whose content hash changed now advances `retrieved` and replaces the stale text, where before it left both behind; a re-fetch that changes only markup keeps `retrieved`. A state hook that writes the raw file itself no longer leaves the document body ahead of the committed text. Only the conversion notes of the 19 workbook documents changed; no document text, hash or date did.
