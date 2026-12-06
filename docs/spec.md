@@ -178,7 +178,7 @@ says so. It returns text and the agent reasons; there are no coded per-state ans
 
 ## Architecture
 
-- **This repo.** A corpus-toolkit corpus created from corpus-template and pinned to toolkit v1.40.0. It holds the
+- **This repo.** A corpus-toolkit corpus created from corpus-template and pinned to toolkit v1.40.1. It holds the
   domain pack and the documents, and no search code.
 - **Domain pack:**
   - `_meta/domain.yml`: scope, inclusion test, term list, tags;
