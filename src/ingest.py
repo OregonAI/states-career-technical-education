@@ -204,6 +204,12 @@ def ingest(src: dict, fetcher: Fetcher, refetch: bool, config=CONFIG) -> Path:
     # returns a plain tuple; a source with no raw file yet has none on disk). `record_snapshot` then judges `fresh`
     # from that hash, so `retrieved` advances and a stale .txt is replaced when a re-fetch brings changed bytes.
     previous = getattr(got, "previous_content_hash", None) or src.get("sha256") or None
+    if fresh and not hasattr(got, "previous_content_hash"):
+        # A state hook that returns a plain tuple has already written the new raw file and, unlike Fetcher.snapshot,
+        # did not drop the old .txt. A change the drift hash ignores (markup, layout) reads as not fresh below, and the
+        # old .txt, its source_sha256 and `retrieved` would stay while the body is written from this run's text.
+        # Dropping it makes record_snapshot write the text this run derived, so body, .txt and hash always agree.
+        (config.snapshot_dir / f"{sid}.txt").unlink(missing_ok=True)
     snap = record_snapshot(config, sid, raw, fmt, text, previous_content_hash=previous)
     path = doc_path(src, config)
     return write_document(config, path, frontmatter_for(src, fmt, text, snap, path, config),
