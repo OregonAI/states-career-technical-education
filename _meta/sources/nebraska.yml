@@ -709,7 +709,7 @@ sources:
   recheck: quarterly
   stub: true
   stub_reason: NDE's Perkins Grant page (https://www.education.ne.gov/nce/perkins-administration/, fetched 2026-12-04) links this Excel
-    file as 'Perkins Annual Budget Template 2026-2027'. A spreadsheet template, which the corpus can read (src/xlsx_reader.py). A blank form or template is kept as a stub, not a document (spec, Scope, Out).
+    file as 'Perkins Annual Budget Template 2026-2027'. A spreadsheet template, which the corpus can read (with the shared toolkit reader). A blank form or template is kept as a stub, not a document (spec, Scope, Out).
   why_relevant: The annual budget template for the Perkins grant.
 - id: ne-state-cte-grant-budget-template
   url: https://www.education.ne.gov/wp-content/uploads/2026/01/FINAL_State-CTE_Budget_Template_2026_2027.xlsx

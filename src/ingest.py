@@ -14,8 +14,8 @@ the toolkit's honest User-Agent and per-host rate limit, `record_snapshot` write
 snapshot, both hashes and the drift baseline, `write_document` validates before it writes.
 This file is the shared flow: which entries (the seed list), the document and its notes, `--check`.
 How bytes become text, and what a state's pages print, is each state's module in `src/states/`
-(discovered by name, see its `__init__`); PDFs are shared (`ingest_common`), Word files are the toolkit's
-(`corpus_toolkit.docx_to_text`).
+(discovered by name, see its `__init__`); PDFs are shared (`ingest_common`), Word files and Excel workbooks are the toolkit's
+(`corpus_toolkit.docx_to_text`, `corpus_toolkit.xlsx_to_text`).
 
 A refusal, a scan with no text layer, or a page that is not the cited instrument is reported
 and the entry is skipped: the seed entry is then marked a stub by hand, with the reason.
@@ -84,7 +84,7 @@ def _conversion_notes(src: dict, fmt: str, text: str) -> str:
                 "style is read as a line. Running headers and footers and pictures are not read. Headings "
                 "carry no markup.")
     if fmt == "xlsx":
-        return ("Text read from the Excel workbook (.xlsx) with openpyxl (src/xlsx_reader.py): "
+        return ("Text read from the Excel workbook (.xlsx) with openpyxl (the toolkit's corpus_toolkit.xlsx_to_text): "
                 "every visible sheet in workbook order, each under a line naming the sheet as the workbook names it (spaces around the name dropped). "
                 "Each row that has text is one line, its cells joined by ' | ' (a row with no text is left out; "
                   "an empty cell between two filled ones is kept so columns stay aligned); a merged cell is written "
