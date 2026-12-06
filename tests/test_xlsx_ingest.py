@@ -1,11 +1,16 @@
 """Seam: `src.states.to_text` and the ingest flow for an .xlsx source, over the toolkit's shared reader
 (`corpus_toolkit.xlsx_to_text`, whose own behaviour the toolkit tests). Real-bytes tests read the committed snapshots in _meta/snapshots/."""
 import io
+import shutil
+from pathlib import Path
 
 import openpyxl
 import pytest
-
 from corpus_toolkit import xlsx_to_text as xlsx_reader
+from corpus_toolkit.repo import parse_frontmatter
+
+from seedutil import make_corpus, make_fetcher
+from src import ingest as ing
 from src.states import to_text
 
 
@@ -44,14 +49,6 @@ def test_to_text_reads_an_xlsx_source_whole_and_refuses_a_slice_it_cannot_cut():
 
 # ---- the ingest flow for a workbook ------------------------------------------------------------------
 
-import shutil
-from pathlib import Path
-
-from corpus_toolkit.repo import parse_frontmatter
-
-from seedutil import make_corpus, make_fetcher
-from src import ingest as ing
-
 URL = "https://example.gov/files/credentials.xlsx"
 SRC = {"id": "tx-credential-list", "format": "xlsx", "doc_type": "procedure", "jurisdiction": "texas", "url": URL,
        "citation": "Agency, Credential list", "title": "Credential list", "issuing_body": "Agency",
@@ -82,6 +79,7 @@ def test_a_workbook_is_ingested_into_a_document_whose_notes_say_how_it_was_read(
     fm, body = parse_frontmatter(out)
     assert fm["source_format"] == "xlsx"
     assert "A1 | Welder" in body
+    assert "src/xlsx_reader" not in fm["conversion_notes"] and "corpus_toolkit.xlsx_to_text" in fm["conversion_notes"]
     for want in ("Excel workbook", "visible sheet", "hidden", "' | '", "cached", "ISO", "merged"):
         assert want in fm["conversion_notes"]
     assert ing.check([SRC], cfg) == []

@@ -664,7 +664,7 @@ sources:
   - program-approval
   - level-secondary
   stub: true
-  stub_reason: 'An Excel workbook: this corpus reads Excel workbooks (src/xlsx_reader.py), so the reader is not what stops it. It was held back in the Excel pass for the owner to decide whether it is an instrument. Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It is the list of designated
+  stub_reason: 'An Excel workbook: this corpus reads Excel workbooks (with the shared toolkit reader), so the reader is not what stops it. It was held back in the Excel pass for the owner to decide whether it is an instrument. Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It is the list of designated
     Innovation Career Pathways (district, high school, city, MassHire board, sector, designation year). Linked from DESE''s Innovation
     Career Pathways page.'
   why_relevant: 'Schools and districts that have received the Innovation Career Pathways designation: linked from the official
@@ -682,7 +682,7 @@ sources:
   - funding
   - level-secondary
   stub: true
-  stub_reason: 'An Excel workbook: this corpus reads Excel workbooks (src/xlsx_reader.py), so the reader is not what stops it. It was held back in the Excel pass for the owner to decide whether it is an instrument. Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It holds the school year 2026-2027
+  stub_reason: 'An Excel workbook: this corpus reads Excel workbooks (with the shared toolkit reader), so the reader is not what stops it. It was held back in the Excel pass for the owner to decide whether it is an instrument. Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It holds the school year 2026-2027
     average tuition cost by district behind a district selector. Linked from DESE''s CTE admissions page.'
   why_relevant: 'Career Technical Education Chapter 74 Nonresident Tuition Rates for School Year 2026-2027: linked from the official
     DESE page named in the reason; held as a stub so the instrument is known and its place is recorded.'
@@ -699,7 +699,7 @@ sources:
   - career-advising
   - level-middle-grades
   stub: true
-  stub_reason: 'An Excel workbook: this corpus reads Excel workbooks (src/xlsx_reader.py), so the reader is not what stops it. It was held back in the Excel pass for the owner to decide whether it is an instrument. Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It lists the districts that must
+  stub_reason: 'An Excel workbook: this corpus reads Excel workbooks (with the shared toolkit reader), so the reader is not what stops it. It was held back in the Excel pass for the owner to decide whether it is an instrument. Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It lists the districts that must
     have a Middle School Pathway Exploration Policy. Linked from DESE''s Middle School Pathway Awareness page.'
   why_relevant: 'Districts for Middle School Pathway Exploration Policies: linked from the official DESE page named in the reason;
     held as a stub so the instrument is known and its place is recorded.'

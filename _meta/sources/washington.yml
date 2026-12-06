@@ -1533,7 +1533,7 @@ left_out:
 - text: 'OSPI CTE pages, files not seeded: the CIP Code Chart (appendix-s_cip-codes_2025-26_final-november-2025_2.xlsx), the
     CTE V-Codes chart (2025-26-v-code-chart_final-february-2026.xlsx) and the SBCTC workforce CIP list for graduation pathways
     (xlsx), and the industry recognized credentials list (CEDARS Appendix AK, appendix-ak_irc-codes-2025-26-final.xlsx, linked
-    from the Workforce Board''s Perkins page): reporting and certification code lists in Excel files, which the corpus can now read (src/xlsx_reader.py) but were not fetched, and for which no rule or statute fetched here makes the list binding (searched WAC 181-77 and 392-410 and
+    from the Workforce Board''s Perkins page): reporting and certification code lists in Excel files, which the corpus can now read (with the shared toolkit reader) but were not fetched, and for which no rule or statute fetched here makes the list binding (searched WAC 181-77 and 392-410 and
     the RCW chapters above for "CIP code", "V-code" and "industry recognized"); the page text of the CIP codes is a watch
     entry. The OSPI copy of the skill center rules (skillcenterrulesots-2757.pdf, 9 pages, the OTS-2757.1 drafting copy of
     the original NEW SECTIONs of chapter 392-600: its PDF was created in 2009 and its text looks ahead to the 2010-11 school
