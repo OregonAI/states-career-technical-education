@@ -18,9 +18,12 @@ def test_the_toolkit_pin_names_the_installed_release_with_the_xlsx_extra():
     m = re.fullmatch(r"corpus-toolkit\[([a-z,]+)\] @ git\+https://github\.com/OregonAI/corpus-toolkit@v(\S+)", pins[0])
     assert m, pins[0]
     assert {"mcp", "semantic", "xlsx"} <= set(m.group(1).split(","))
-    assert m.group(2) == version("corpus-toolkit") == "1.40.0"
+    assert m.group(2) == version("corpus-toolkit") == "1.40.1"
 
 
 def test_openpyxl_comes_from_the_toolkits_xlsx_extra_not_a_pin_of_this_repo():
     assert not [l for l in _lines() if l.lower().startswith("openpyxl")]
-    assert "et_xmlfile==2.0.0" in _lines()      # kept: CI installs the et_xmlfile that was tested
+
+
+def test_this_repo_does_not_lock_its_dependency_tree_so_et_xmlfile_comes_in_unpinned_with_openpyxl():
+    assert not [l for l in _lines() if l.lower().startswith("et_xmlfile")]
