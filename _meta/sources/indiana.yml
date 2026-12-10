@@ -1527,6 +1527,24 @@ sources:
   watch_only: true
   why_relevant: 'The Workforce Pell page: the policy, flowchart and application, and the list of approved programs (one at
     2026-11-19).'
+- id: in-che-ivy-tech-apprenticeship-1999
+  sha256: "ce48504eef62c6eee2d3c2c577cf663690ab4173eb2aeaa030e506a0a172740c"
+  url: https://www.in.gov/dA/1972a8f417/9908015i.pdf?language_id=1
+  format: pdf
+  citation: Commission for Higher Education, Decision Item A-1, August 13, 1999 (Ivy Tech State College Industrial Apprenticeship Technology Programs, Key Academic Understandings, August 3, 1999)
+  title: 'Ivy Tech State College Industrial Apprenticeship Technology Programs: Key Academic Understandings'
+  identity_text: Industrial Apprenticeship Technology
+  doc_type: policy
+  jurisdiction: indiana
+  issuing_body: Indiana Commission for Higher Education
+  tags:
+  - program-approval
+  - work-based-learning
+  - credit-transfer
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: 'The Commission''s 1999 decision on how Ivy Tech builds credit-bearing programs on apprenticeships: each Industrial Apprenticeship Technology program is "approved as a Technical Certificate (T.C.) and as an Associate in Applied Science (A.A.S.)", follows a model curriculum for twelve trade specialties (a general education core, a specialty core, on-the-job training of 2 or 12 credits), must be approved by the U.S. Bureau of Apprenticeship and Training, and gets the Commission''s action within 60 days if it conforms. Held by the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml): it governs apprenticeship as part of a postsecondary program, and its college-side credit rules are the kind the spec keeps in. Linked from the Commission Policies page (held as a watch entry).'
+  currency_note: Fetched on 2026-12-09 through the link the Commission Policies page prints. The decision item prints its date (Friday, August 13, 1999) and the document's date (August 3, 1999); the page lists it among the Commission's policies and no later decision replacing it was seen.
 - id: watch-in-che-commission-policies
   url: https://www.in.gov/che/policy-and-legislation/commission-policies
   format: html
@@ -1795,11 +1813,7 @@ left_out:
     Understandings'' (August 13, 1999), on the Commission Policies page: it sets how Ivy Tech builds credit-bearing Technical
     Certificate and Associate in Applied Science programs on apprenticeships approved by the U.S. Bureau of Apprenticeship and
     Training (a model curriculum, a specialty core, ''4.4. On-the-Job Training (2 credits)'' and ''3.4. On-the-Job Training
-    (12 credits)'', and the Commission''s pledge to act on a conforming program proposal within 60 days). It prints none of the
-    CTE terms, so it fails the term test as written, but the spec''s Out list keeps ''the college-side rules on related instruction
-    and credit'' of apprenticeship law in, and this item is such a rule. NOT DECIDED HERE: it is an owner decision whether to
-    seed it as a policy (program-approval, work-based-learning, level-postsecondary) with a new CTE term such as ''apprenticeship
-    programs''. The Commission''s dual credit, associate degree, regional campus, distance education and authorizing new campuses
+    (12 credits)'', and the Commission''s pledge to act on a conforming program proposal within 60 days). Held on 2026-12-09 as in-che-ivy-tech-apprenticeship-1999 under the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml; the term test no longer decides apprenticeship items): its sentence "Industrial Apprenticeship Technology programs will be approved as a Technical Certificate (T.C.) and as an Associate in Applied Science (A.A.S.)" makes the apprenticeship part of a postsecondary program. The address is the one the Commission Policies page printed (two requests to www.in.gov, both 200: the page, then the PDF). The Commission''s dual credit, associate degree, regional campus, distance education and authorizing new campuses
     policies on the same page belong to corpus 3 and 4. The Career Coaching Framework and Career Discovery Meetings pages are
     career exploration for all students, not under CTE authority.'
 - text: 'Items that exist or are named but were not found as a document: the CTE Advisory Council''s charter or minutes (named
