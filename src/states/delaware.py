@@ -3,57 +3,26 @@ chapter pages, and the identity checks and notes for every Delaware source. PDFs
 (`ingest_common`), Word files the toolkit's. Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
-import html as html_mod
 import re
-from html.parser import HTMLParser
 
 from src import dol_portal
+from src import html_reader as hr
 from src.ingest_common import _squash
 
 
-def _decode(raw: bytes) -> str:
-    m = re.search(rb"charset=([\w-]+)", raw[:4096])
-    return raw.decode(m.group(1).decode() if m else "utf-8", errors="replace")
-
-
 def _clean_line(s: str) -> str:
-    return " ".join(html_mod.unescape(s).replace("\xa0", " ").replace("​", "").split())
+    """A line as the page prints it: whitespace collapsed, and the zero-width spaces the site sets in its text left out."""
+    return " ".join(s.replace("\u200b", "").split())
 
 
 # ---- the Delaware Code: delcode.delaware.gov chapter and subchapter pages ----------------------------------------
 
-class _Code(HTMLParser):
-    """The `CodeBody` region: one line per section heading (`div.SectionHead`), per paragraph (`p`) and per history
-    note (the text and links the page prints after a section's last paragraph). Inline tags (`a`, `span`) add no break."""
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.lines: list[str] = [""]
-
-    def _break(self):
-        if self.lines[-1].strip():
-            self.lines.append("")
-
-    def handle_starttag(self, tag, attrs):
-        if tag in ("p", "br") or (tag == "div" and "SectionHead" in (dict(attrs).get("class") or "")):
-            self._break()
-
-    def handle_endtag(self, tag):
-        if tag in ("p", "div"):
-            self._break()
-
-    def handle_data(self, data):
-        self.lines[-1] += data
-
-    def text_lines(self) -> list[str]:
-        return [l for l in (_clean_line(x) for x in self.lines) if l]
-
-
 def code_html_to_text(raw: bytes) -> str:
     """A chapter (or subchapter) page of the Delaware Code Online: the chapter heading (`h3`, and the subchapter
-    heading `h4` after it when the page has one), then the `CodeBody` region up to the page footer. The site's
-    menus, search box, scripts and footer are not text of the law."""
-    page = _decode(raw)
+    heading `h4` after it when the page has one), then the `CodeBody` region up to the page footer, read by the shared HTML
+    reader (`html_reader`): one line per section heading (`div.SectionHead`), per paragraph and per history note.
+    The site's menus, search box, scripts and footer are not text of the law."""
+    page = hr.decode(raw)
     head = page.find('id="TitleHead"')
     body = page.find('id="CodeBody"')
     end = page.find("<footer", body)
@@ -61,10 +30,9 @@ def code_html_to_text(raw: bytes) -> str:
         raise ValueError("no Delaware Code section text (TitleHead, CodeBody and a Section) in the page: "
                          "the layout changed or this is not a chapter page")
     m = re.search(r"<h3>(.*?)</h3>\s*<h4>(.*?)</h4>", page[head:body], flags=re.S)
-    heading = [_clean_line(re.sub(r"<[^>]+>", "", h)) for h in m.groups()] if m else []
-    parser = _Code()
-    parser.feed(page[page.index(">", body) + 1:end])
-    return "\n".join([h for h in heading if h] + parser.text_lines()) + "\n"
+    heading = [_clean_line(hr.parse_text(h).text()) for h in m.groups()] if m else []
+    lines = hr.render(hr.parse_text(page[page.index(">", body) + 1:end]), trim=_clean_line)
+    return "\n".join([h for h in heading if h] + lines) + "\n"
 
 
 END_OF_PAGE = "<end of the page>"      # `section_end_before` of a slice whose last line is the page's last
