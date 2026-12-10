@@ -6,6 +6,7 @@ from __future__ import annotations
 import html as html_mod
 import re
 
+from src import html_reader as hr
 from src.ingest_common import pdf_to_text
 
 # ---- Indiana Code: one title per file, headings and paragraphs in source order ------------------
@@ -25,7 +26,7 @@ def _blocks(raw: bytes) -> list[tuple[str, str, str]]:
     """(kind, id, line) of every heading and paragraph of a title file, in order. The contents lists the file
     prints under each article and chapter are neither (they repeat the headings), and are not read. A kind is
     section, chapter, article, title or `p`; a heading's line is `IC <number> <title>`."""
-    page = raw.decode("utf-8", errors="replace")
+    page = hr.decode(raw)
     page = page[page.lower().find("<body"):]
     out = []
     for m in _BLOCK.finditer(page):

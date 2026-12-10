@@ -17,7 +17,10 @@ READERS = [
     ("delaware", "code_html_to_text", ()),
     ("idaho", "idc_html_to_text", ()),
     ("idaho", "manual_html_to_text", ()),
+    ("oregon", "ors_html_to_text", ()),
+    ("oregon", "oar_html_to_text", ()),
     ("wisconsin", "dpi_html_to_text", ()),
+    ("indiana", "statute_html_to_text", ({"section_start": "1", "section_end_before": "2"},)),
 ]
 
 
