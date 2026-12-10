@@ -8,13 +8,9 @@ import json
 import re
 
 from src import dol_portal
+from src import html_reader as hr
 from src.ingest_common import _EFFECTIVE_LABEL, _MONTHS, _squash, pdf_to_text
 from src.states import UNHANDLED
-
-
-def _decode(raw: bytes) -> str:
-    m = re.search(rb"charset=([\w-]+)", raw[:4096])
-    return raw.decode(m.group(1).decode() if m else "utf-8", errors="replace")
 
 
 def _clean_line(s: str) -> str:
@@ -35,7 +31,7 @@ def idc_html_to_text(raw: bytes) -> str:
     """A section page of legislature.idaho.gov: the statute is the `pgbrk` region (Title and Chapter headings,
     the section, its History line), one <div> per source paragraph. The site's navigation, the legislator
     finder, scripts and footer around it are not text of the law."""
-    page = _decode(raw)
+    page = hr.decode(raw)
     start = page.find('class="pgbrk"')
     end = page.find("</body>", start)
     if start < 0 or end < 0:
@@ -53,49 +49,6 @@ def idc_html_to_text(raw: bytes) -> str:
 
 
 # ---- the Assignment Credential Manual: knitted HTML whose tables are data widgets --------------------------------------------
-
-class _Manual(dol_portal.BlockLines):
-    """The manual's page as lines: headings and paragraphs as `dol_portal.BlockLines` reads them, and in place of each
-    `datatables` widget <div> the table its JSON holds (a header row of the column names, then one row per record,
-    cells joined by ' | ' as the toolkit's Word reader joins a table row). Scripts and styles are not text."""
-
-    def __init__(self, widgets: dict[str, list[str]]):
-        super().__init__()
-        self.widgets = widgets
-        self.skip = 0
-        self.used: set[str] = set()
-
-    def handle_starttag(self, tag, attrs):
-        if tag in ("script", "style"):
-            self.skip += 1
-            return
-        a = dict(attrs)
-        if tag == "div" and (a.get("id") or "").startswith("htmlwidget-") and "datatables" in (a.get("class") or ""):
-            if a["id"] not in self.widgets:
-                raise ValueError(f"no data for the table widget {a['id']} (its JSON <script> is missing)")
-            self._break()
-            self.lines.extend(self.widgets[a["id"]])
-            self.lines.append("")
-            self.used.add(a["id"])
-            return
-        if tag in ("h1", "h2", "h3", "h4", "h5", "h6"):
-            self._break()
-            return
-        super().handle_starttag(tag, attrs)
-
-    def handle_endtag(self, tag):
-        if tag in ("script", "style"):
-            self.skip = max(0, self.skip - 1)
-            return
-        if tag in ("h1", "h2", "h3", "h4", "h5", "h6"):
-            self._break()
-            return
-        super().handle_endtag(tag)
-
-    def handle_data(self, data):
-        if not self.skip:
-            super().handle_data(data)
-
 
 def _cell_text(value) -> str:
     """A widget cell: a string, an empty (null) cell, or a small HTML table (the endorsements of an assignment,
@@ -119,10 +72,18 @@ def _widget_rows(blob: str) -> list[str]:
     return [" | ".join(columns)] + [" | ".join(_cell_text(v) for v in row) for row in zip(*data)]
 
 
+def _paragraph(text: str):
+    p = hr.Node("p", {})
+    p.children = [text]
+    return p
+
+
 def manual_html_to_text(raw: bytes) -> str:
-    """The Assignment Credential Manual (a knitted R Markdown page): its body with every table widget replaced by
-    the table its JSON holds. The scripts that draw the widgets, the logo image and the page's styles are not text."""
-    page = _decode(raw)
+    """The Assignment Credential Manual (a knitted R Markdown page), read by the shared HTML reader (`html_reader`): its body
+    with every `datatables` widget replaced by the table its JSON holds (a header row of the column names, then one row per
+    record, cells joined by ' | ' as the toolkit's Word reader joins a table row). The scripts that draw the widgets, the logo
+    image and the page's styles are not text."""
+    page = hr.decode(raw)
     start = page.find("<body")
     if start < 0:
         raise ValueError("no <body> in the page")
@@ -132,12 +93,19 @@ def manual_html_to_text(raw: bytes) -> str:
                          "datatables widget, and any other page would be read whole, navigation and all")
     widgets = {m.group(1): _widget_rows(m.group(2)) for m in re.finditer(
         r'<script type="application/json" data-for="(htmlwidget-[0-9a-f]+)">(.*?)</script>', page, flags=re.S)}
-    parser = _Manual(widgets)
-    parser.feed(page[start:])
-    unused = set(widgets) - parser.used
+    tree = hr.parse_text(page[start:])
+    used: set[str] = set()
+    for div in hr.find_all(tree, lambda n: n.tag == "div" and (n.attrs.get("id") or "").startswith("htmlwidget-")
+                           and "datatables" in (n.attrs.get("class") or "")):
+        if div.attrs["id"] not in widgets:
+            raise ValueError(f"no data for the table widget {div.attrs['id']} (its JSON <script> is missing)")
+        div.children = [_paragraph(row) for row in widgets[div.attrs["id"]]]     # the table its JSON holds, one line per row
+        used.add(div.attrs["id"])
+    unused = set(widgets) - used
     if unused:
         raise ValueError(f"table data with no widget in the page: {', '.join(sorted(unused))}")
-    return "\n".join(parser.text_lines()) + "\n"
+    lines = hr.render(tree, skip=lambda n: n.tag == "img", marker=hr.dot_bullets, trim=_clean_line)
+    return "\n".join(lines) + "\n"
 
 
 _PORTAL_CITE = re.compile(r"(.+?), Perkins V State Plan, block ([a-d])\. (.+)")

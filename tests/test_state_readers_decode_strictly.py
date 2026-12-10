@@ -15,6 +15,8 @@ READERS = [
     ("colorado", "dcts_html_to_text", ()),
     ("florida", "fs_html_to_text", ()),
     ("delaware", "code_html_to_text", ()),
+    ("idaho", "idc_html_to_text", ()),
+    ("idaho", "manual_html_to_text", ()),
     ("wisconsin", "dpi_html_to_text", ()),
 ]
 
