@@ -585,6 +585,26 @@ sources:
     contracts) is not. Board Policy #300 (apprentice-related technical instruction) is seeded.'
   currency_note: 'Read from the chapter PDF fetched through the Fetcher on 2026-11-19 (header "Updated 2023-24 Wis. Stats. Published and certified under s.
     35.18. November 4, 2026."); the section prints no NOTE of a later change.'
+- id: wi-stat-106-07
+  sha256: "acaa8067558c7ccd94d473c77185672c5537a1c07c627181d467322fc4ea53c7"
+  url: https://docs.legis.wisconsin.gov/statutes/statutes/106.pdf
+  format: pdf
+  citation: Wis. Stat. 106.07
+  title: 106.07 Participation by high school seniors in apprenticeship programs.
+  doc_type: statute
+  jurisdiction: wisconsin
+  issuing_body: Wisconsin Legislature; published and certified under s. 35.18, Wis. Stats.
+  tags:
+  - work-based-learning
+  - credit-transfer
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: '106.07'
+    section_end_before: 'SUBCHAPTER II'
+  why_relevant: 'Lets a high school senior (16 or over, enrolled in grade 12 in public school) enter an apprentice contract if the school district certifies that the senior is expected to graduate that school year and that the on-the-job training schedule leaves time to finish the graduation requirements, and "Agrees to award high school credit to the high school senior for the hours of related instruction" and for the on-the-job training of the first year; the senior must show a diploma within a year, and the technical college system board and the Department of Public Instruction help the Department of Workforce Development carry it out. Held by the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml): the section governs apprenticeship as part of a secondary program. Cut from the held chapter PDF; no new request.'
+  currency_note: 'Read from the chapter PDF fetched through the Fetcher on 2026-11-19 (header "Updated 2023-24 Wis. Stats. Published and certified under s.
+    35.18. November 4, 2026."); the section prints no NOTE of a later change.'
 - id: wi-stat-106-12
   sha256: "acaa8067558c7ccd94d473c77185672c5537a1c07c627181d467322fc4ea53c7"
   url: https://docs.legis.wisconsin.gov/statutes/statutes/106.pdf
@@ -3094,8 +3114,13 @@ left_out:
     technical education programs"), and are not cut as slices; the owner may add them; 106.11, 106.26, 106.36 and 106.56 (print "technical
     education" or "vocational" in passing in other programs); 106.271 worker training and employment program, 106.272 teacher development
     program grants, 106.276 commercial driver training grant program and 106.277 grants for teacher training and recruitment (print none of
-    the listed terms); and the rest of subch. I, 106.001 and following (registered apprenticeship law: apprentice contracts, ratios, plumber
-    apprenticeships, completion awards and high school seniors in apprenticeship programs, in no corpus, domain.yml). Of s. 106.01 only (6) is
+    the listed terms); and the rest of subch. I, 106.001 and following, read again on 2026-12-09 from the held chapter PDF under the apprenticeship scope rule (owner decision 2026-12-09,
+    _meta/domain.yml). 106.07 (participation by high school seniors in apprenticeship programs) is held: "Agrees to award high school credit to the high school senior for the hours of
+    related instruction". The rest is labour-side apprenticeship law and stays out, each by its own sentence: 106.001 (definitions: an "apprenticeship program" is "a program approved by the
+    department providing for the employment and training of apprentices"), 106.01 other than (6) (apprentice contracts between the department, a sponsor and an apprentice),
+    106.015 ("the department may not prescribe, enforce, or authorize ... a ratio of apprentices to journeyworkers"), 106.025 ("The department may prescribe the conditions under which a
+    person may serve a plumbing apprenticeship"; the technical college attendance it names is a condition the department sets for the plumbing licence) and 106.05 (the apprenticeship completion award
+    program: the department "shall administer" an award that "partially reimburse[s] tuition costs" of apprentices and sponsors, tuition aid). Of s. 106.01 only (6) is
     seeded: its paragraphs (d) and (e) bind the provider of related instruction and public school officers and teachers, the college-side rule
     on related instruction that domain.yml keeps in, while (a) to (c) bind employers and sponsors. With ch. 106, Wis. Admin. Code ch. DWD 295
     (apprenticeship), read at the Legislature''s site on 2026-11-19: apprenticeship registration, and it does not mention youth

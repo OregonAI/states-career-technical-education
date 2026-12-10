@@ -1,0 +1,2 @@
+type: Added
+Wisconsin: 1 statute, Wis. Stat. 106.07 (participation by high school seniors in apprenticeship programs: the school district agrees to award high school credit for related instruction and on-the-job training), by the owner's decision of 2026-12-09 to apply the apprenticeship scope rule. Cut from the chapter 106 PDF already held as a snapshot, so no request was made. The rest of subchapter I (106.001, 106.01 other than (6), 106.015, 106.025, 106.05) was read again and stays out as labour-side apprenticeship law.
