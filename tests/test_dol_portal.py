@@ -234,3 +234,10 @@ def test_a_block_that_prints_guide_wording_in_its_body_stays_a_stub_and_its_reas
     for line in lines:
         assert any(p.startswith(line) for p in printed), line          # the reader prints it, so the block is not clean
         assert line in reason, line                                    # and the stub names it
+
+
+def test_a_text_that_prints_an_escaped_entity_is_mirrored_as_printed_not_unescaped_twice():
+    """The page source `&amp;lt;` is the text `&lt;`; reading it once more would write `<`."""
+    raw = (b'<html><head><title>Plan: X - 0a1b2c3d-0a1b-0a1b-0a1b-0a1b2c3d4e5f | WIOA State Plan Portal</title></head>'
+           b'<body><h3>a. Block</h3><div class="plan-answer__value"><p>Use &amp;lt;b&amp;gt; for bold</p></div></div></body></html>')
+    assert dol_portal.portal_blocks_to_text(raw).splitlines()[-1] == "Use &lt;b&gt; for bold"

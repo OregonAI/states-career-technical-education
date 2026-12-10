@@ -13,8 +13,14 @@ from src.ingest_common import _EFFECTIVE_LABEL, _MONTHS, _squash, pdf_to_text
 from src.states import UNHANDLED
 
 
+def _text_line(s: str) -> str:
+    """A line of the parsed tree: its entities are already decoded, so they are not decoded a second time."""
+    return " ".join(s.replace("\xa0", " ").split())
+
+
 def _clean_line(s: str) -> str:
-    return " ".join(html_mod.unescape(s).replace("\xa0", " ").split())
+    """A string cut from the page source by a regular expression: decode its entities once."""
+    return _text_line(html_mod.unescape(s))
 
 
 def _norm(s: str) -> str:
@@ -104,7 +110,7 @@ def manual_html_to_text(raw: bytes) -> str:
     unused = set(widgets) - used
     if unused:
         raise ValueError(f"table data with no widget in the page: {', '.join(sorted(unused))}")
-    lines = hr.render(tree, skip=lambda n: n.tag == "img", marker=hr.dot_bullets, trim=_clean_line)
+    lines = hr.render(tree, skip=lambda n: n.tag == "img", marker=hr.dot_bullets, trim=_text_line)
     return "\n".join(lines) + "\n"
 
 

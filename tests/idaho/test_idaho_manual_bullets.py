@@ -18,3 +18,8 @@ def test_a_bullet_stays_on_the_line_of_its_items_text_and_a_widget_is_its_table(
         "Code | Name",
         "1 | Math",
     ]
+
+
+def test_a_text_that_prints_an_escaped_entity_is_mirrored_as_printed_not_unescaped_twice():
+    page = PAGE.replace(b"Find the assignments", b"Use &amp;lt;b&amp;gt; for bold")
+    assert "• Use &lt;b&gt; for bold" in idaho.manual_html_to_text(page).splitlines()

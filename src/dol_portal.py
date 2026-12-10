@@ -260,8 +260,14 @@ class OverlapPrompt:
 
 # ---- the page title and the answer as a stream of lines ---------------------------------------------------
 
+def _text_line(s: str) -> str:
+    """A line of the parsed tree: its entities are already decoded, so they are not decoded a second time."""
+    return " ".join(s.replace("\xa0", " ").replace("​", "").split())
+
+
 def _clean_line(s: str) -> str:
-    return " ".join(html_mod.unescape(s).replace("\xa0", " ").replace("​", "").split())
+    """A string cut from the page source by a regular expression (the title, the heading): decode its entities once."""
+    return _text_line(html_mod.unescape(s))
 
 
 _PORTAL_TITLE_TAIL = re.compile(r" - [0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12} \| WIOA State Plan Portal$")
@@ -284,6 +290,6 @@ def portal_blocks_to_text(raw: bytes) -> str:
     if at < 0 or not heading:
         raise ValueError("no answer (plan-answer__value) or block heading in the plan-portal page")
     end = page.find("</div>", at)
-    lines = hr.render(hr.parse_text(page[page.index(">", at) + 1:end]), marker=hr.dot_bullets, trim=_clean_line)
+    lines = hr.render(hr.parse_text(page[page.index(">", at) + 1:end]), marker=hr.dot_bullets, trim=_text_line)
     head = [title] + ([_clean_line(mod.group(1))] if mod else []) + [_clean_line(re.sub(r"<[^>]+>", "", heading.group(1)))]
     return "\n".join(head + lines) + "\n"
