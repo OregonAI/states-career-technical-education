@@ -395,7 +395,37 @@ sources:
   slice:
     section_start: 28A.300.900
     section_end_before: Legislative questions or comments
-  why_relevant: 'Has the Office of Superintendent of Public Instruction, with the state board for community and technical colleges and the Washington state apprenticeship and training council, "examine opportunities for promoting recognized preapprenticeship and registered youth apprenticeship opportunities for high school students" and report recommendations on aligning college-level vocational courses with high school curriculum, career and technical education course equivalencies and graduation requirements. Held by the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml): the section governs preapprenticeship and youth apprenticeship as part of the secondary program. Cut from the held RCW 28A.300 chapter page; no new request.'
+  why_relevant: 'Has the Office of Superintendent of Public Instruction, with the state board for community and technical colleges and the Washington state apprenticeship and training council, "examine opportunities for promoting recognized preapprenticeship and registered youth apprenticeship opportunities for high school students" and report recommendations on aligning college-level vocational courses with high school curriculum, career and technical education course equivalencies and graduation requirements. Held by the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml): the section governs preapprenticeship and youth apprenticeship as part of the secondary program. Cut from the held RCW 28A.300 chapter page; no new request. Facts the review asked to have on the record: the section prints no expiry, repeal or effective-date line, and its only operative duty is a one-time report to the governor and the education committees due by November 1, 2018 (subsection (2)); the section is held as printed in the chapter page of 2026-11-19, which lists it as current law, and that listing is the only sign that it is in force. The owner may weigh the spent report date against the in-force-only rule; the in/out call is unchanged.'
+- id: wa-rcw-28a-630-145
+  sha256: "37a10c629c2656e3536b14dc1fcd3458100c17997bf6bbcdd44894c1918fc306"
+  url: http://app.leg.wa.gov/RCW/default.aspx?cite=28A.630.145
+  format: html
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - work-based-learning
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  citation: RCW 28A.630.145
+  title: 'RCW 28A.630.145: Regional apprenticeship preparation pilot program. (Expires June 30, 2027.)'
+  why_relevant: 'The regional apprenticeship preparation pilot program: the office of the superintendent of public instruction and the educational service districts "shall establish" five sites, each "An education-based apprenticeship preparation program recognized by the Washington state apprenticeship and training council" that gives students "dual credit opportunities to meet high school graduation requirements" and "preferred or direct entry into an aligned state registered apprenticeship program". Held by the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml): it governs preapprenticeship as part of the secondary program. Expires June 30, 2027. Fetched 2026-12-09 from the section page that the held RCW 28A.300 page prints (one request, 200).'
+- id: wa-rcw-28a-630-155
+  sha256: "697f192a3302c45caf59e03be9cb608bc9d92bafd4873c5571f401c71373f7c2"
+  url: http://app.leg.wa.gov/RCW/default.aspx?cite=28A.630.155
+  format: html
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - work-based-learning
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  citation: RCW 28A.630.155
+  title: 'RCW 28A.630.155: Regional apprenticeship preparation pilot program—Evaluation and report. (Expires June 30, 2027.)'
+  why_relevant: 'The evaluation of the pilot program in RCW 28A.630.145: the superintendent of public instruction, with the state board for community and technical colleges and the Washington state apprenticeship and training council, "must evaluate the pilot program" and best practices for "Awareness about preapprenticeship and postsecondary career opportunities", and report to the governor by June 30, 2027. Held with 28A.630.145 under the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml) because it is the duty that sets the pilot''s reporting; the same call as RCW 28A.300.900. Expires June 30, 2027. Fetched 2026-12-09 from the section page that the held RCW 28A.300 page prints (one request, 200).'
 - id: wa-rcw-28a-410-050
   sha256: "205ac71b87bea6f3fc19674316c281b476079f25eab09c47abb746550745c784"
   url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.410&full=true
@@ -414,6 +444,24 @@ sources:
     section_end_before: 28A.410.060
   why_relevant: The Professional Educator Standards Board adopts degree equivalency standards for vocational instructors;
     the rules under it are WAC chapter 181-77.
+- id: wa-rcw-28b-50-020
+  sha256: "bd29bced293b0c49f7c3533df32169a971abd896641a618ec9dd8fc9b81b4f3c"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true
+  format: html
+  citation: RCW 28B.50.020
+  title: 'RCW 28B.50.020: Purpose.'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - governance
+  - work-based-learning
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: 28B.50.020
+    section_end_before: 28B.50.030
+  why_relevant: 'The purposes of the community and technical college system, of which subsection (4) is "Provide or coordinate related and supplemental instruction for apprentices at community and technical colleges", the college-side related-instruction function (the same subject as the held VA 23.1-2907.2 and RCW 28B.50.880 to 28B.50.895). Held by the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml). The first build left it out because a purpose clause sets no rule; the reviewer and the supervisor ruled that a second test on top of the owner''s sentence, and held subsection (4). This repo has no subsection slice for Washington (Florida''s slice form is that state''s own module), so the whole section is held, and the other six purposes come with it. That was the reviewer''s and the supervisor''s call under the owner''s sentence, and the owner may reverse it. Cut from the held RCW 28B.50 chapter page; no new request.'
 - id: wa-rcw-28b-50-252
   sha256: "bd29bced293b0c49f7c3533df32169a971abd896641a618ec9dd8fc9b81b4f3c"
   url: https://app.leg.wa.gov/RCW/default.aspx?cite=28B.50&full=true
@@ -1398,18 +1446,13 @@ left_out:
     programs and skill centers), 28A.188 (STEM, including the Lighthouse programs 28A.188.090), 28A.190 (residential and institutional
     education, 28A.190.090 lists CTE among opportunities), 28A.155.220, 28A.193.050, 28A.205.010, 28A.220.020, 28A.225 (attendance),
     28A.235.180 (farm to school), 28A.420 (the interstate teacher mobility compact, whose licensure sections 28A.420.010 and
-    .020 treat CTE licenses; general teacher licensure), 28A.630.145 and .155 (regional apprenticeship preparation pilot program; under the apprenticeship scope rule, owner decision 2026-12-09, they are
-    not decided, because their text was not read: the chapter 28A.630 page is not held, its address is not recorded in this seed list and no held page prints it, so none was requested), 28A.705 and 28A.707 (military children, homeless children: CTE named as a service the child must be able
+    .020 treat CTE licenses; general teacher licensure), 28A.705 and 28A.707 (military children, homeless children: CTE named as a service the child must be able
     to reach): the subject of each is not CTE.'
 - text: 'RCW Title 28B, chapters whose text prints none of the terms: 28B.07, 28B.14H, 28B.45, 28B.52, 28B.70, 28B.93, 28B.94,
     28B.95, 28B.96, 28B.99, 28B.103, 28B.105, 28B.108, 28B.109, 28B.115, 28B.116, 28B.117, 28B.120, 28B.121, 28B.123, 28B.124,
     28B.126, 28B.130, 28B.133, 28B.135, 28B.140, 28B.142, 28B.155, 28B.156, 28B.160, 28B.170, 28B.900. Out by the inclusion
     test.'
-- text: 'RCW chapter 28B.50 sections not seeded that print CTE terms (and 28B.50.282 and .902, which print none): 28B.50.020
-    (the purposes of the community and technical college system, whose subsection (4) names related and supplemental instruction
-    for apprentices among its general purposes; read again on 2026-12-09 from the held chapter page under the apprenticeship scope rule, owner decision 2026-12-09, and left out:
-    it is one of seven purposes of the whole college system, and its sentence, "Provide or coordinate related and supplemental instruction for apprentices at community and technical colleges", states a purpose
-    and sets no rule for an apprenticeship program, while the college-side rules on that instruction are held as RCW 28B.50.880 to 28B.50.895), 28B.50.030 (definitions, including "adult education" naming vocational education),
+- text: 'RCW chapter 28B.50 sections not seeded that print CTE terms (and 28B.50.282 and .902, which print none): 28B.50.030 (definitions, including "adult education" naming vocational education),
     28B.50.090 (college board powers: the general grant of authority, from which SBCTC takes its approval authority, corpus
     3), 28B.50.271 to .273 (opportunity grant program: tuition and support grants for students, corpus 5), 28B.50.278 and
     .281 (opportunity center, curriculum funding from federal stimulus funds), 28B.50.305 to .307 (Seattle Vocational Institute,

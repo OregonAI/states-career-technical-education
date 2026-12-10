@@ -23,9 +23,35 @@ def test_28a_300_900_preapprenticeship_and_youth_apprenticeship_for_high_school_
     assert "28A.300.910" not in text
 
 
-def test_28b_50_020_stays_out_with_its_sentence_and_28a_630_is_named_as_not_read():
-    flat = LEFT_OUT
-    assert "owner decision 2026-12-09" in flat
-    assert "28B.50.020" in flat and "Provide or coordinate related and supplemental instruction for apprentices at community and technical colleges" in flat
-    assert "28A.630.145" in flat and "not read" in flat
-    assert "28A.300.900 (registered preapprenticeship and youth apprenticeship recommendations: apprenticeship, in no corpus" not in flat
+def test_28a_630_145_and_155_are_held_from_the_section_pages_the_held_chapter_page_prints():
+    held = (ROOT / "_meta" / "snapshots" / "wa-rcw-28a-300-900.html").read_text(encoding="utf-8")
+    for n in ("145", "155"):
+        s = SOURCES[f"wa-rcw-28a-630-{n}"]
+        assert f"href='http://app.leg.wa.gov/RCW/default.aspx?cite=28A.630.{n}'" in held      # the address is printed on a held page
+        assert s["url"] == f"http://app.leg.wa.gov/RCW/default.aspx?cite=28A.630.{n}"
+        assert not s.get("stub") and s["doc_type"] == "statute" and "slice" not in s
+        assert "apprenticeship scope rule" in s["why_relevant"] and "2026-12-09" in s["why_relevant"]
+        text = (ROOT / "_meta" / "snapshots" / f"wa-rcw-28a-630-{n}.txt").read_text(encoding="utf-8")
+        assert text.startswith(f"28A.630.{n} Regional apprenticeship preparation pilot program")
+    t145 = (ROOT / "_meta" / "snapshots" / "wa-rcw-28a-630-145.txt").read_text(encoding="utf-8")
+    assert "(c) Provide students with preferred or direct entry into an aligned state registered apprenticeship program; and" in t145
+
+
+def test_28a_630_is_no_longer_recorded_as_unread():
+    assert "their text was not read" not in LEFT_OUT
+    assert "no held page prints it" not in LEFT_OUT and "its address is not recorded" not in LEFT_OUT
+
+
+def test_28b_50_020_is_held_whole_because_the_repo_has_no_subsection_slice_for_washington_and_the_owner_may_reverse_it():
+    s = SOURCES["wa-rcw-28b-50-020"]
+    other = SOURCES["wa-rcw-28b-50-531"]
+    assert s["url"] == other["url"] and s["sha256"] == other["sha256"]
+    assert s["slice"] == {"section_start": "28B.50.020", "section_end_before": "28B.50.030"}
+    why = " ".join(s["why_relevant"].split())
+    assert "Provide or coordinate related and supplemental instruction for apprentices at community and technical colleges" in why
+    assert "whole section" in why and "subsection (4)" in why
+    assert "reviewer" in why and "supervisor" in why and "owner may reverse" in why
+    text = (ROOT / "_meta" / "snapshots" / "wa-rcw-28b-50-020.txt").read_text(encoding="utf-8")
+    assert text.startswith("28B.50.020 Purpose.") and "(4) Provide or coordinate related and supplemental instruction for apprentices" in text
+    assert "28B.50.030" not in text.split("\n")[0] and "28B.50.030 " not in text
+    assert "28B.50.020 (the purposes of the community and technical college system" not in LEFT_OUT
