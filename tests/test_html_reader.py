@@ -122,6 +122,14 @@ def test_a_table_with_a_header_cell_is_data_and_stays_one_line_per_row():
     assert html_reader.render(html_reader.parse(raw)) == ["Year | Rate", "2024 | 5 %"]
 
 
+def test_a_table_row_whose_last_cell_is_empty_ends_at_the_last_pipe_with_no_trailing_space():
+    """The cells are joined by ' | ', so an empty last cell used to leave `x | ` with a space at the line's end."""
+    raw = b"<table><tr><td>x</td><td></td></tr><tr><td>a</td><td></td><td>c</td></tr><tr><td></td><td>b</td></tr></table>"
+    lines = html_reader.render(html_reader.parse(raw))
+    assert lines == ["x |", "a |  | c", " | b"]
+    assert all(line == line.rstrip() for line in lines)
+
+
 def test_a_table_the_page_marks_as_presentation_is_layout_whatever_its_border():
     raw = b'<table role="presentation" border="1"><tr><td><p>one</p><p>two</p></td></tr></table>'
     assert html_reader.render(html_reader.parse(raw)) == ["one", "two"]

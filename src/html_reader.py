@@ -1,7 +1,7 @@
 """The HTML tree reader every state's page readers share: HTML to a forgiving tree (`parse`), a tree to lines
 (`render`), and the finders (`find`, `find_all`). One line per block (paragraph, heading, list item, table row); a
 list item opens with `- ` in a bullet list and `n. ` in a numbered one; a table row is one line, its cells joined by
-` | `. Moved here from the copies in alabama.py, arkansas.py, florida.py, georgia.py and minnesota.py (issue #87): a
+` | ` (an empty last cell leaves the last pipe and no space after it). Moved here from the copies in alabama.py, arkansas.py, florida.py, georgia.py and minnesota.py (issue #87): a
 state module never imports another state, so the reader lives beside `ingest_common`. What differs between states is
 passed in: `skip` (nodes the state does not read), `trim` (a rewrite of each line), `marker` (a rewrite of a
 list item's marker, for a page whose stylesheet prints it differently; an empty string writes no marker), `link` (text written after a link) and `glue` (Minnesota's Revisor
@@ -389,7 +389,7 @@ class Writer:
                 w.flush()
                 cells.append(" ".join(w.lines))
         if any(cells):
-            self.lines.append(" | ".join(cells))
+            self.lines.append(" | ".join(cells).rstrip())      # an empty last cell leaves no space after the last pipe
 
 
 def render(node, skip=lambda n: False, trim=lambda line: line, glue: Glue | None = None,

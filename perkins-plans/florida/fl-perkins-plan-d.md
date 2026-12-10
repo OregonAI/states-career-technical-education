@@ -132,19 +132,19 @@ Budget
 Florida’s Budget for Fiscal Year (FY): 2025-26
 (Pending release of 2026-27 Allocation for Florida)
 LineNumber | Budget Item | Amount ofFunds | Percent ofFunds
-1 | Total Perkins V Allocation | $83,150,534 | 
+1 | Total Perkins V Allocation | $83,150,534 |
 2 | State Administration | $1,200,000 | 1.44%
 3 | State Leadership | $6,652,042 | 8.00%
 4 | Individuals in State Institutions | $1,000,000 | 1.20%
-4a | - Correctional Institutions | $1,000,000 | 
-4b | - Juvenile Justice Facilities | $0 | 
-4c | - Institutions that Serve Individuals with Disabilities | $0 | 
-5 | Non-traditional Training and Employment | 66,690 | 
+4a | - Correctional Institutions | $1,000,000 |
+4b | - Juvenile Justice Facilities | $0 |
+4c | - Institutions that Serve Individuals with Disabilities | $0 |
+5 | Non-traditional Training and Employment | 66,690 |
 6 | Special Populations Recruitment | $59,260 | 0.001% or 50K
 7 | Local Formula Distribution | $75,298,492 | 90.56%
 8 | Reserve | $9,798,492 | 13.0%
-9 | - Secondary Recipients |  | 
-10 | - Postsecondary Recipients |  | 
+9 | - Secondary Recipients |  |
+10 | - Postsecondary Recipients |  |
 11 | Allocation to Eligible Recipients | $65,500,000 | 86.99%
 12 | - Secondary Recipients | $35,042,500 | 53.50%
 13 | - Postsecondary Recipients | $30,457,500 | 46.50%

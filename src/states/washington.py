@@ -16,18 +16,19 @@ from src.states import UNHANDLED
 
 # ---- every page is read by the shared HTML reader ------------------------------------------------
 
-# An empty cell at either end of a row leaves a pipe with whitespace on both sides after the reader joins the cells with
-# ' | '; a pipe the page prints at the start or end of a paragraph has none, and stays.
-_ROW_EDGES = re.compile(r"^(?:\s+\|)+\s*|\s*(?:\|\s+)+$")
+# An empty cell at the start of a row (a spacer column) leaves a pipe with whitespace on both sides after the reader joins
+# the cells with ' | '; a pipe the page prints at the start of a paragraph has none, and stays. An empty cell at the end of
+# a row needs no rule here: the shared reader's row ends at its last pipe.
+_ROW_START = re.compile(r"^(?:\s+\|)+\s*")
 
 
 def _lines(fragment: str, markers: bool = True) -> list[str]:
     """HTML to lines, read by the shared reader (`html_reader`): one line per block element or <br>, a list item opening
     with the marker the page prints for it (`- `, `1. `, `a. `; none when `markers` is false), a table row one line with
-    its cells joined by ' | '. Empty cells at either end of a row are layout (a spacer column) and are dropped. Links
+    its cells joined by ' | '. Empty cells at the start of a row are layout (a spacer column) and are dropped. Links
     keep their text and lose their address."""
     lines = hr.render(hr.parse_text(fragment), marker=(lambda lst, text: text) if markers else (lambda lst, text: ""))
-    return [_ROW_EDGES.sub("", l) if "|" in l else l for l in lines]
+    return [_ROW_START.sub("", l) if "|" in l else l for l in lines]
 
 
 def _inline(fragment: str) -> str:
