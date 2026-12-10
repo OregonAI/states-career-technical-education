@@ -4,8 +4,8 @@ dates for them. PDFs (whole) are the shared reader's (`ingest_common`). Hooks ar
 from __future__ import annotations
 
 import re
-from html.parser import HTMLParser
 
+from src import html_reader as hr
 from src import perkins_pdf
 from src.ingest_common import MIN_PDF_WORDS, _squash
 from src.states import UNHANDLED
@@ -13,166 +13,68 @@ from src.states import UNHANDLED
 
 # ---- CCCS policy and procedure pages -------------------------------------------------------
 
-_BLOCK = {"p", "div", "h1", "h2", "h3", "h4", "li", "ul", "ol", "header", "hr", "button"}
+def _between(root, is_start, is_end) -> bool:
+    """Cut `root` in place to what the page prints from the first node `is_start` (kept whole) up to the first node
+    `is_end` (left out, with everything after it): what comes before the start and after the end is not text of the page.
+    True when a start node was found."""
+    state = {"started": False, "done": False}
 
-
-class _PolicyReader(HTMLParser):
-    """The text of a policy page from its <h1> (inside the header block) to the block that holds the share links: one
-    line per paragraph or <br>, a list item as a bullet line indented by its nesting depth. The print button and
-    the share block are not text of the instrument."""
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.lines: list[str] = []
-        self.cur: list[str] = []
-        self.started = False
-        self.done = False
-        self.indent = ""              # nesting indent of the list item being read
-        self.skip = 0                 # depth inside a <button>
-        self.depth = 0                # list nesting
-        self.share_depth = 0
-        self.div_stack: list[bool] = []
-
-    def _flush(self):
-        line = " ".join("".join(self.cur).replace("\xa0", " ").split())
-        indent, self.indent = self.indent, ""
-        self.cur = []
-        if line:
-            self.lines.append(indent + line)
-
-    def handle_starttag(self, tag, attrs):
-        if self.done:
-            return
-        cls = dict(attrs).get("class") or ""
-        if tag == "div":
-            is_share = "wp-block-cccs-social-share" in cls
-            self.div_stack.append(is_share)
-            if is_share:
-                self._flush()
-                self.done = True
-                return
-        if tag == "h1":
-            self.started = True
-        if not self.started:
-            return
-        if tag == "button":
-            self.skip += 1
-        if tag == "br":
-            self._flush()
-        elif tag in _BLOCK:
-            self._flush()
-        if tag == "ul":
-            self.depth += 1
-        if tag == "li":
-            self.indent = "  " * (self.depth - 1)
-            self.cur.append("• ")
-
-    def handle_endtag(self, tag):
-        if self.done or not self.started:
-            return
-        if tag == "button":
-            self.skip -= 1
-        if tag == "ul":
-            self.depth -= 1
-        if tag in _BLOCK:
-            self._flush()
-
-    def handle_data(self, data):
-        if self.started and not self.done and not self.skip:
-            self.cur.append(data)
+    def walk(node):
+        kept = []
+        for c in node.children:
+            if state["done"]:
+                break
+            if isinstance(c, str):
+                if state["started"]:
+                    kept.append(c)
+            elif is_end(c):
+                state["done"] = True
+            elif is_start(c) and not state["started"]:
+                state["started"] = True
+                kept.append(c)
+            else:
+                was = state["started"]
+                walk(c)
+                if was or state["started"]:
+                    kept.append(c)
+        node.children = kept
+    walk(root)
+    return state["started"]
 
 
 def policy_html_to_text(raw: bytes) -> str:
-    page = raw.decode("utf-8")
-    m = re.search(r"<main\b.*?</main>", page, flags=re.S)
-    if not m:
+    """The text of a CCCS policy page, read by the shared HTML reader (`html_reader`), from its <h1> (inside <main>) to the
+    block that holds the share links: one line per block, a list item as a bullet line (`\u2022 `, indented by its nesting depth).
+    The print button and the share block are not text of the instrument."""
+    main = hr.find(hr.parse(raw), lambda n: n.tag == "main")
+    if main is None:
         raise ValueError("no <main> element: not a CCCS policy page (a challenge page or a different layout)")
-    reader = _PolicyReader()
-    reader.feed(m.group(0))
-    reader._flush()
-    if not reader.lines:
+    started = _between(main, lambda n: n.tag == "h1",
+                       lambda n: n.tag == "div" and "wp-block-cccs-social-share" in n.classes)
+    lines = hr.render(main, skip=lambda n: n.tag == "button", marker=hr.dot_bullets) if started else []
+    if not lines:
         raise ValueError("the <main> element has no <h1> title and text")
-    return "\n".join(reader.lines) + "\n"
+    return "\n".join(lines) + "\n"
 
 
 # ---- the CTE site's designated-school list --------------------------------------------------
 
-class _DctsReader(HTMLParser):
-    """The page's <h1>, then the post-content block: paragraphs, headings and list items one line each (a link's target
-    follows its text in brackets), and the table one line per row with the cells joined by ' | '. Menus, the breadcrumb
-    and the footer are outside the block and are not read."""
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.lines: list[str] = []
-        self.cur: list[str] = []
-        self.cells: list[str] = []
-        self.in_h1 = self.in_content = self.in_cell = False
-        self.href = None
-        self.tables = 0
-        self.div_depth = 0
-
-    def _flush(self):
-        line = " ".join("".join(self.cur).replace("\xa0", " ").split())
-        self.cur = []
-        if line:
-            self.lines.append(line)
-
-    def handle_starttag(self, tag, attrs):
-        a = dict(attrs)
-        if tag == "h1" and a.get("id") == "awb-ptb-heading":
-            self.in_h1 = True
-        if tag == "div" and a.get("class") == "post-content":
-            self.in_content, self.div_depth = True, 0
-        if not self.in_content:
-            return
-        if tag == "div":
-            self.div_depth += 1
-        if tag == "table":
-            self.tables += 1
-        if tag in ("td", "th"):
-            self._flush()
-            self.in_cell, self.cur = True, []
-        elif tag in ("p", "li", "h2", "h3", "tr", "br"):
-            self._flush()
-        if tag == "a":
-            self.href = a.get("href")
-
-    def handle_endtag(self, tag):
-        if tag == "h1" and self.in_h1:
-            self.in_h1 = False
-            self._flush()
-        if not self.in_content:
-            return
-        if tag in ("td", "th"):
-            self.cells.append(" ".join("".join(self.cur).replace("\xa0", " ").split()))
-            self.cur, self.in_cell = [], False
-        elif tag == "tr":
-            if self.cells:
-                self.lines.append(" | ".join(self.cells))
-            self.cells = []
-        elif tag in ("p", "li", "h2", "h3"):
-            self._flush()
-        if tag == "a" and self.href and not self.in_cell:
-            self.cur.append(f" [{self.href}]")
-            self.href = None
-        if tag == "div":
-            self.div_depth -= 1
-            if self.div_depth < 0:
-                self.in_content = False
-
-    def handle_data(self, data):
-        if self.in_h1 or self.in_content:
-            self.cur.append(data)
+def _link_target(a) -> str | None:
+    return f" [{a.attrs['href']}]" if a.attrs.get("href") else None
 
 
 def dcts_html_to_text(raw: bytes) -> str:
-    reader = _DctsReader()
-    reader.feed(raw.decode("utf-8"))
-    reader._flush()
-    if not reader.tables:
+    """The page's <h1>, then the post-content block, read by the shared HTML reader: paragraphs, headings and list items one
+    line each (a link's target follows its text in brackets), and the table one line per row with the cells joined by ' | '.
+    Menus, the breadcrumb and the footer are outside the block and are not read."""
+    tree = hr.parse(raw)
+    heading = hr.find(tree, lambda n: n.tag == "h1" and n.attrs.get("id") == "awb-ptb-heading")
+    body = hr.find(tree, lambda n: n.tag == "div" and n.attrs.get("class") == "post-content")
+    if body is None or hr.find(body, lambda n: n.tag == "table") is None:
         raise ValueError("no table of designated schools on the page")
-    return "\n".join(reader.lines) + "\n"
+    lines = ([heading.text()] if heading is not None and heading.text() else []) + hr.render(
+        body, marker=lambda lst, text: "", link=_link_target)
+    return "\n".join(lines) + "\n"
 
 
 # ---- the Perkins V state plan: one PDF cut at printed lines ---------------------------------
@@ -306,10 +208,13 @@ def notes(src, fmt, text):
     if fmt != "html":
         return None
     if "cccs.edu" in src["url"]:
-        return ("Text taken from the page's <main> element, from its title (the <h1>) to the block that holds the share "
-                "links (the site's menus, breadcrumb, print button, footer and share links are not read), one line per "
-                "paragraph or line break; a list item is a line that starts with a bullet character, indented two spaces "
-                "for each level of nesting.")
+        out = ("Text taken from the page's <main> element, from its title (the <h1>) to the block that holds the share "
+               "links (the site's menus, breadcrumb, print button, footer and share links are not read), one line per "
+               "paragraph or line break; a list item is a line that starts with a bullet character, indented two spaces "
+               "for each level of nesting.")
+        if any(re.match(r" +[^ \u2022]", line) for line in text.splitlines()):
+            out += " A line that a <br> continues inside a list item is written at that item's indent, without a bullet."
+        return out
     if "cteincolorado.org" in src["url"]:
         return ("The page's title, then the text of its main content block down to the end of the table, one line per "
                 "paragraph, heading or list item (a link's target follows its text in brackets; the application form the "

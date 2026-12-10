@@ -86,7 +86,7 @@ carries every level it applies to. A Perkins plan carries all of them.
   - student aid, including CTE scholarships paid to students (corpus 5);
   - adult education under WIOA Title II, including its integrated education and training (corpus 2).
 - **In no corpus:**
-  - general labour-side apprenticeship law and registration (the college-side rules on related instruction and credit stay in). Apprenticeship scope rule (owner ruling 2026-12-05, recorded in `_meta/domain.yml`): A section is held when it governs apprenticeship as part of a secondary or postsecondary CTE program; general labour-side apprenticeship law is left out. The builder's reading, pending the owner: a section the rule would hold must also pass the term test (the inclusion test above);
+  - general labour-side apprenticeship law and registration (the college-side rules on related instruction and credit stay in). Apprenticeship scope rule (owner ruling 2026-12-05, recorded in `_meta/domain.yml`): A section is held when it governs apprenticeship as part of a secondary or postsecondary CTE program; general labour-side apprenticeship law is left out. The builder's reading recorded on 2026-12-05 (a section the rule would hold must also pass the term test, the inclusion test above) is superseded by the owner's decision of 2026-12-09, "Sure, apply the apprenticeship rule": the rule is the owner's sentence alone, and the term test does not decide apprenticeship items. The inclusion test is unchanged for every other instrument;
   - WIOA Title I and eligible training provider lists;
   - customized training for employers.
 - **General education law:** general K-12 finance, graduation requirements and teacher licensure, except their
@@ -115,6 +115,15 @@ refer to it. The rules are kept in the shared register, OregonAI/.github#11. For
 1. **Document unit.** One document per Plan Guide block (II.A to II.D) where the source marks the blocks. Otherwise
    one document per published file; Oregon's plan has one file for each appendix.
 2. **Guide prompts.** The federal Plan Guide's prompt wording is left out of each state's text.
+   - **Heading lines.** Where a state prints a heading that joins its own label to a clause of the Guide's prompt
+     (New York's `B3a ii. will not be discriminated against ... special population;`), the line is the state's
+     heading and is kept exactly as published; the block is a document, and its conversion notes say so. Owner decision
+     of 2026-12-09 ("Keep the plan", in answer to keep, strip, or leave as stubs; the supervisor's reading of a short
+     answer, to be confirmed). One switch undoes it: `HEADING_LINES_KEPT` in `src/perkins_pdf.py`. A Guide prompt
+     the state typed into the body of its answer is not a heading line, and a block that prints one stays a stub.
+     The test the code applies to a line is three things together: it is set in the plan's heading type, a label of the plan's
+     own (a part and number such as `B3a`, `C2b`, `D3 b`) opens it, and what follows the label is a clause of at least four
+     words that closes with a semicolon, a dash or a section citation (`perkins_pdf.heading_guide_lines`).
 3. **Versions.** Each year's plan replaces the last under the same ids, and git history is the record. There are no
    separate base-plan and revision documents. Every file is re-fetched each year, because a "no substantive changes"
    year still changed Washington's text.
@@ -178,7 +187,7 @@ says so. It returns text and the agent reasons; there are no coded per-state ans
 
 ## Architecture
 
-- **This repo.** A corpus-toolkit corpus created from corpus-template and pinned to toolkit v1.38.0. It holds the
+- **This repo.** A corpus-toolkit corpus created from corpus-template and pinned to toolkit v1.40.1. It holds the
   domain pack and the documents, and no search code.
 - **Domain pack:**
   - `_meta/domain.yml`: scope, inclusion test, term list, tags;

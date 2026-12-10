@@ -88,7 +88,7 @@ def kbor_html_to_text(raw: bytes) -> str:
     tree = hr.parse(raw)
     h1 = hr.find(tree, lambda n: n.tag == "h1")
     body = hr.find(tree, lambda n: n.tag == "div" and "com-content-article__body" in n.classes)
-    lines = [l.rstrip() for l in hr.render(body, skip=lambda n: bool(n.classes & _SKIP_CLASSES), link=_link_target)] if body else []
+    lines = [l for l in hr.render(body, skip=lambda n: bool(n.classes & _SKIP_CLASSES), link=_link_target)] if body else []
     if not h1 or not lines:
         raise ValueError("Board of Regents page has no article body: the page layout changed or it is not an article page")
     return "\n".join([h1.text()] + lines) + "\n"

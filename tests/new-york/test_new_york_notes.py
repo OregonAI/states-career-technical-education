@@ -36,9 +36,10 @@ def test_a_plan_block_says_what_kind_of_prompt_lines_are_left_out_and_does_not_c
     assert "ending in a" not in n and "citation" not in n          # the lines that go do not all end in a citation, and some that do stay
 
 
-def test_a_block_whose_prompts_may_be_set_in_the_headings_type_says_those_lines_stay_and_are_prompts():
+def test_a_block_whose_headings_carry_guide_wording_says_those_lines_are_kept_as_published_by_the_owners_decision():
     n = notes({"id": "x", "doc_type": "perkins_plan", "slice": C}, "pdf", "C. FISCAL RESPONSIBILITY\n")
-    assert "heading type" in n and "not removed" in n and "Plan Guide" in n
+    assert "heading type" in n and "Plan Guide" in n and "kept exactly as printed" in n and "owner decision of 2026-12-09" in n
+    assert "not removed" not in n and "stays in the text" not in n
 
 
 def test_the_forms_block_says_no_line_is_left_out_of_it_and_that_pages_81_to_85_are_screenshots():

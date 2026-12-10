@@ -9,7 +9,10 @@ hold no state file yet (the scaffold has zero documents); a missing directory fa
 holds only that state's entries and a non-empty `left_out` record (a list of `text:` items: what
 was found on an official page and not seeded, and why). An instrument's url may not be both seeded
 and left out, and left-out prose may not begin a line with `id:` or `sha256:` (corpus-toolkit
-edits those lines by regex when it records a baseline).
+edits those lines by regex when it records a baseline). The url of a seeded entry that carries a
+`slice` (one section of a page or file that holds many) is exempt: a left-out section of the same page
+may print it whole. On such a page the check cannot tell one section from another, so a section both
+seeded and left out is caught at review, not here.
 
 Rules: a key written twice anywhere in the file (e.g. two `sources:` blocks) fails; every entry has the required fields, non-empty; `doc_type` and
 `tags` take only values from domain.yml, and a document (not a watched index page) carries at least one
@@ -150,7 +153,13 @@ def check(manifest: dict, domain: dict) -> list[str]:
     return errors
 
 
-_URL = re.compile(r"https?://[^\s)'\",;>]+")
+# Seeded addresses are not parsed out of prose: the seed files print them with spaces in the path
+# (Arkansas, South Carolina) or the query string (Illinois), with parentheses (Louisiana, Tennessee, Ohio)
+# and, once, a final full stop (Pennsylvania), so no pattern can tell where an address in prose ends.
+# Instead each seeded url is looked for as written. It counts as printed whole when what follows it is the
+# end of the text, whitespace, one of ) ' " , ; >, or a `.` or `:` then one of those. Anything else
+# (`/`, `?`, `#`, `&`, `%`, a letter or any further path character) makes it a longer, different address.
+_END = r"""(?=$|[\s)'",;>]|[.:](?:$|[\s)'",;>]))"""
 _TOOLKIT_KEY = re.compile(r"^[ \t]*(?:-[ \t]+)?(id|sha256):")
 
 
@@ -169,10 +178,8 @@ def check_left_out(name: str, left_out, seeded_urls: set) -> list[str]:
                 errors.append(f"{name}: left_out item #{i} has a line starting {line.strip()[:30]!r}: "
                               f"the toolkit's baseline editor reads lines beginning id: or sha256: as an "
                               f"entry's keys; reword it")
-        for url in _URL.findall(text):
-            url = url.rstrip(".:")
-            if url in seeded_urls:
-                errors.append(f"{name}: {url} is seeded and also left out (left_out item #{i})")
+        for url in sorted(u for u in seeded_urls if isinstance(u, str) and re.search(re.escape(u) + _END, text)):
+            errors.append(f"{name}: {url} is seeded and also left out (left_out item #{i})")
     return errors
 
 
@@ -217,7 +224,9 @@ def check_seed_dir(seed_dir, domain: dict) -> tuple[dict, list[str]]:
     errors += check({"sources": sources}, domain)
     for f, entries, left_out in left:
         # an index page to watch may be cited in the left-out prose ("watched below"): it is not an instrument
+        # and a page cut into slices may be printed whole by a sibling section that was left out (#110)
         urls = {e.get("url") for e in entries if isinstance(e, dict) and not e.get("watch_only")}
+        urls -= {e.get("url") for e in entries if isinstance(e, dict) and e.get("slice")}
         errors += check_left_out(f.name, left_out, urls)
     return {"sources": sources}, errors
 

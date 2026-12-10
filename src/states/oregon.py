@@ -8,13 +8,9 @@ import datetime
 import html as html_mod
 import re
 
+from src import html_reader as hr
 from src.ingest_common import _squash
 from src.states import UNHANDLED
-
-
-def _decode(raw: bytes) -> str:
-    m = re.search(rb"charset=([\w-]+)", raw[:4096])
-    return raw.decode(m.group(1).decode() if m else "utf-8", errors="replace")
 
 
 def _clean_line(s: str) -> str:
@@ -27,7 +23,7 @@ def ors_html_to_text(raw: bytes) -> str:
     """The Legislative Counsel's ORS chapter page (Word-exported HTML): one source paragraph per <p>, wrapped
     across several HTML lines and indented with &nbsp; runs. Each paragraph becomes one line; empty
     paragraphs (spacing) are dropped. Nothing else is removed."""
-    body = _decode(raw)
+    body = hr.decode(raw)
     body = body[body.lower().find("<body"):]
     lines = []
     for p in re.findall(r"<p[^>]*>(.*?)</p>", body, flags=re.S | re.I):
@@ -79,7 +75,7 @@ def oar_html_to_text(raw: bytes) -> str:
     to viewSingleRule.action). Only the `#content` region is text of the rules: the site navigation, footer and
     scripts around it are not, nor is the line under a single rule that offers a bookmark link. One line per block
     element or <br>; a blank line before each rule of a division."""
-    page = _decode(raw)
+    page = hr.decode(raw)
     start = page.find('id="content"')
     end = page.find("sos-footer-wrapper")
     if start < 0 or end < start:

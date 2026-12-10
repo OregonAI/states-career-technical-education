@@ -85,10 +85,10 @@ CTE Enrollment
 CTE Participant and Concentrator Enrollment (Entering Cohort Tracking/Timing)
 Category | Grant Year | Cohort Tracked | FY2017–FY2019 | Transition/Reporting Years
 FY2017 | FY2018 | FY2019 | FY2020 (report 12/31/2020 CAR) | Year 1 FY2021 (report 12/31/2021 CAR) | Year 2 FY2022 (report 12/31/2022 CAR) | Year 3 FY2023 (report 12/31/2023 CAR) | Year 4 FY2024 (report 12/31/2024 CAR)
-CTE Participant and Concentrator Enrollment | Transition | 2018–2020 |  | Enter | Track | Complete/Report |  |  |  | 
-Year 1 | 2019–2021 |  |  | Enter | Track | Complete/Report |  |  | 
-Year 2 | 2020–2022 |  |  |  | Enter | Track | Complete/Report |  | 
-Year 3 | 2021–2023 |  |  |  |  | Enter | Track | Complete/Report | 
+CTE Participant and Concentrator Enrollment | Transition | 2018–2020 |  | Enter | Track | Complete/Report |  |  |  |
+Year 1 | 2019–2021 |  |  | Enter | Track | Complete/Report |  |  |
+Year 2 | 2020–2022 |  |  |  | Enter | Track | Complete/Report |  |
+Year 3 | 2021–2023 |  |  |  |  | Enter | Track | Complete/Report |
 Year 4 | 2022–2024 |  |  |  |  |  | Enter | Track | Complete/Report
 Enrollment and 2P1/3P1 use the same entering cohorts; 1P1 reporting lags by one cohort.
 Accountability Performance Indicators
@@ -96,19 +96,19 @@ Accountability Performance Indicators
 1P1 Reporting Schedule (lags one cohort)
 Indicator | Grant Year | Cohort Tracked | FY2017–FY2019 | Transition/Reporting Years
 FY2017 | FY2018 | FY2019 | FY2020 (report 12/31/2020 CAR) | Year 1 FY2021 (report 12/31/2021 CAR) | Year 2 FY2022 (report 12/31/2022 CAR) | Year 3 FY2023 (report 12/31/2023 CAR) | Year 4 FY2024 (report 12/31/2024 CAR)
-1P1 | Transition | 2017–2019 | Enter | Track | Complete | Report |  |  |  | 
-Year 1 | 2018–2020 |  | Enter | Track | Complete | Report |  |  | 
-Year 2 | 2019–2021 |  |  | Enter | Track | Complete | Report |  | 
-Year 3 | 2020–2022 |  |  |  | Enter | Track | Complete | Report | 
+1P1 | Transition | 2017–2019 | Enter | Track | Complete | Report |  |  |  |
+Year 1 | 2018–2020 |  | Enter | Track | Complete | Report |  |  |
+Year 2 | 2019–2021 |  |  | Enter | Track | Complete | Report |  |
+Year 3 | 2020–2022 |  |  |  | Enter | Track | Complete | Report |
 Year 4 | 2021–2023 |  |  |  |  | Enter | Track | Complete | Report
 2P1 (Earned Recognized Postsecondary Credential) and 3P1 (Nontraditional Program Enrollment)
 2P1 / 3P1 Reporting Schedule (same cohorts as enrollment)
 Indicator(s) | Grant Year | Cohort Tracked | FY2017–FY2019 | Transition/Reporting Years
 FY2017 | FY2018 | FY2019 | FY2020 (report 12/31/2020 CAR) | Year 1 FY2021 (report 12/31/2021 CAR) | Year 2 FY2022 (report 12/31/2022 CAR) | Year 3 FY2023 (report 12/31/2023 CAR) | Year 4 FY2024 (report 12/31/2024 CAR)
-2P1 and 3P1 | Transition | 2018–2020 |  | Enter | Track | Complete/Report |  |  |  | 
-Year 1 | 2019–2021 |  |  | Enter | Track | Complete/Report |  |  | 
-Year 2 | 2020–2022 |  |  |  | Enter | Track | Complete/Report |  | 
-Year 3 | 2021–2023 |  |  |  |  | Enter | Track | Complete/Report | 
+2P1 and 3P1 | Transition | 2018–2020 |  | Enter | Track | Complete/Report |  |  |  |
+Year 1 | 2019–2021 |  |  | Enter | Track | Complete/Report |  |  |
+Year 2 | 2020–2022 |  |  |  | Enter | Track | Complete/Report |  |
+Year 3 | 2021–2023 |  |  |  |  | Enter | Track | Complete/Report |
 Year 4 | 2022–2024 |  |  |  |  |  | Enter | Track | Complete/Report
 Disaggregate Data Reporting
 Disaggregated data for participant and concentrator enrollment are reported by gender, race/ethnicity category and special population groups crossed with career clusters. For the accountability indicators, disaggregate data are reported by gender, race/ethnicity category, special population group and career clusters. Additional disaggregate data are only available through the system’s secure reporting site that requires system login credentials (Postsecondary Data Site).

@@ -82,11 +82,12 @@ def test_the_apprenticeship_scope_rule_is_written_once_as_an_owner_ruling():
     assert "owner ruling 2026-12-05" in rule
 
 
-def test_the_owner_s_rule_is_written_word_for_word_before_any_builder_reading():
+def test_the_owner_s_rule_stands_alone_and_the_builders_term_test_is_superseded_by_the_2026_12_09_decision():
     rule = " ".join(" ".join(DOMAIN["out_of_scope"]).split())
     spec = " ".join((ROOT / "docs" / "spec.md").read_text(encoding="utf-8").split())
     for text in (rule, spec):
         assert OWNER_RULE in text
         after = text.split(OWNER_RULE, 1)[1]
-        assert "term test" in after and "builder's reading" in after and "pending the owner" in after
-        assert "term test" not in text.split(OWNER_RULE, 1)[0].split("Apprenticeship scope rule")[-1]
+        assert "pending the owner" not in text
+        assert "2026-12-09" in after and "Sure, apply the apprenticeship rule" in after
+        assert "superseded" in after and "term test" in after and "does not decide" in after

@@ -709,7 +709,7 @@ sources:
   recheck: quarterly
   stub: true
   stub_reason: NDE's Perkins Grant page (https://www.education.ne.gov/nce/perkins-administration/, fetched 2026-12-04) links this Excel
-    file as 'Perkins Annual Budget Template 2026-2027'. A spreadsheet template, which the corpus can read (src/xlsx_reader.py). A blank form or template is kept as a stub, not a document (spec, Scope, Out).
+    file as 'Perkins Annual Budget Template 2026-2027'. A spreadsheet template, which the corpus can read (with the shared toolkit reader). A blank form or template is kept as a stub, not a document (spec, Scope, Out).
   why_relevant: The annual budget template for the Perkins grant.
 - id: ne-state-cte-grant-budget-template
   url: https://www.education.ne.gov/wp-content/uploads/2026/01/FINAL_State-CTE_Budget_Template_2026_2027.xlsx
@@ -1052,7 +1052,8 @@ left_out:
     instructions as procedures.'
 - text: 'Guidance and third-party resources linked from the CTE pages: the 2020 ''Strategies for Special Population Success Guide''
     (a 72-page brief on NDE''s special populations page) and the Equity in Youth Apprenticeship Programs Toolkit (napequity.org, a third
-    party); advisory resources with no requirement, and youth apprenticeship is out of scope when it is registration law. The Computer
+    party); advisory resources with no requirement. Applied on 2026-12-09 under the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml): the Equity in Youth Apprenticeship Programs Toolkit is a third party''s resource (napequity.org),
+    not a state instrument, so the rule has nothing to decide, and no request was made. No Nebraska statute, rule or Department policy on youth apprenticeship is named in any held page. The Computer
     Science and Technology Content Standards (CST-Standards.pdf) the programs of study page links is an academic standards file, not read
     and not fetched.'
 - text: 'Middle school CTE course standards, row by row against the programs of study page''s ''Middle School Career Field Standards and Resources'' list (education.ne.gov/nce/state-model-programs-of-study/, fetched). Held as ne-ms-* documents: Introduction to AFNR (011012), Introduction to Business Technology (033422), Introduction to Computer Science (270411), Introduction to Web Design (270412), Computer Science & Web Design (270410) and FACS 6, 7 and 8. Also held as ne-ms-* documents since the Excel reader: Exploration of Business and Entrepreneurship (032350) and Keyboarding Applications (033501). Not seeded: the Middle School Career Development Course (320100), whose file is an Excel 97 .xls workbook that the seed list''s format list does not allow and no reader opens; the page''s ''Engage! Career Exploration and Readiness'' row, which links no file; and the two reports the page links under resources, NE-Futuring-Panels-Report_finalv3_6.7.21.pdf (2021) and TNTP-Nebraska-Work-Based-Learning-Landscape-Analysis_June-2021.pdf, which are research and consultant reports, not instruments that bind a recipient (neither was fetched; the owner may add them).'

@@ -1,0 +1,2 @@
+type: Added
+New Jersey: 1 procedure, the CTE Program of Study US Department of Labor Registered Apprenticeship Verification Instructions (what a district must send for NJDOE to count a registered apprenticeship toward a secondary CTE program of study), by the owner's decision of 2026-12-09 to apply the apprenticeship scope rule. One request to www.nj.gov (200), at the address the held CTE Program of Study page prints.

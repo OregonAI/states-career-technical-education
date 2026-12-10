@@ -85,28 +85,28 @@ Perkins V performance indicator projected targets revised in 2026 are identified
 Performance Indicator Metrics | Actual | Actual | Average | Target
 Secondary Level: | 2024 | 2025 |  | 2026
 1S1: Four-Year Graduation Rate | 96.80% | 96.70% | 96.75% | 97.23%
-Numerator: 12th grade CTE concentrator graduates. Denominator: 12th grade CTE concentrator graduates plus 9th-12th dropout cohort. |  |  |  | 
+Numerator: 12th grade CTE concentrator graduates. Denominator: 12th grade CTE concentrator graduates plus 9th-12th dropout cohort. |  |  |  |
 2S1: Academic Proficiency in Reading/Language Arts | 51.80% | 53.30% | 52.55% | 52.81%
-Numerator: 10th grade CTE concentrators proficient in LA assessment or ACT Denominator: 10th grade CTE concentrators who took LA assessment or ACT |  |  |  | 
+Numerator: 10th grade CTE concentrators proficient in LA assessment or ACT Denominator: 10th grade CTE concentrators who took LA assessment or ACT |  |  |  |
 2S2: Academic Proficiency in Mathematics | 33.700% | 41.60% | 37.65% | 37.84%
-Numerator: 10th grade CTE concentrators proficient in Math assessment or ACT Denominator: 10th grade CTE concentrators who took Math assessment or ACT |  |  |  | 
+Numerator: 10th grade CTE concentrators proficient in Math assessment or ACT Denominator: 10th grade CTE concentrators who took Math assessment or ACT |  |  |  |
 2S3: Academic Proficiency in Science | 40.80% | 50.50% | 45.65% | 45.88%
-Numerator: 10th grade CTE concentrators proficient in Science assessment or ACT Denominator: 10th grade CTE concentrators who took Science assessment or ACT |  |  |  | 
+Numerator: 10th grade CTE concentrators proficient in Science assessment or ACT Denominator: 10th grade CTE concentrators who took Science assessment or ACT |  |  |  |
 3S1: Secondary Placement | 73.55% | 70.24% | 71.90% | 72.26%
-Numerator: 12th grade CTE concentrator graduates placed in any of the categories in survey. Denominator: 12th grade CTE concentrator graduates. |  |  |  | 
+Numerator: 12th grade CTE concentrator graduates placed in any of the categories in survey. Denominator: 12th grade CTE concentrator graduates. |  |  |  |
 4S1: Non-traditional Program Enrollment | 33.65% | 39.98% | 36.82% | 36.50%
-Numerator: 9th-12th Non-traditional CTE concentrators in Non-traditional Pathways. Denominator: 9th-12th CTE concentrators in Non-traditional Pathways. |  |  |  | 
+Numerator: 9th-12th Non-traditional CTE concentrators in Non-traditional Pathways. Denominator: 9th-12th CTE concentrators in Non-traditional Pathways. |  |  |  |
 5S3: Program Quality – Participated in Work-Based Learning | 13.31% | 11.73% | 12.52% | 12.55%
-Numerator: 12th grade CTE concentrator graduates in any of the Work-Based Learning courses, (Internship, Apprenticeship other courses identified by USBE). Denominator: 12th CTE concentrator graduates. |  |  |  | 
+Numerator: 12th grade CTE concentrator graduates in any of the Work-Based Learning courses, (Internship, Apprenticeship other courses identified by USBE). Denominator: 12th CTE concentrator graduates. |  |  |  |
 5S4: Program Quality – Attained Secondary Pathway Completion | 24.44% | 35.78% | 30.11% | 30.26%
-Numerator: 12th grade CTE completers. Denominator: 12th grade CTE concentrators. |  |  |  | 
+Numerator: 12th grade CTE completers. Denominator: 12th grade CTE concentrators. |  |  |  |
 5S5: Program Quality – Workplace and College Readiness | 79.77% | 76.27% | 78.02% | 78.22%
-Numerator: 9th-12th grade CTE concentrators who earned credit, at “C” grade or better, in (CE OR IB OR AP) OR who passed skillcert/third-party exam in reporting year Denominator: 9th-12th grade CTE concentrators who enrolled in (CE OR IB OR AP) OR who took skillcert/third-party exam in reporting year |  |  | . | 
+Numerator: 9th-12th grade CTE concentrators who earned credit, at “C” grade or better, in (CE OR IB OR AP) OR who passed skillcert/third-party exam in reporting year Denominator: 9th-12th grade CTE concentrators who enrolled in (CE OR IB OR AP) OR who took skillcert/third-party exam in reporting year |  |  | . |
 Postsecondary Level: | 2024 | 2025 | Average | 2026
 1P1: Postsecondary Retention and Placement | 66.53% | 63.75% | 65.14% | 65.47%
-Numerator: Postsecondary CTE concentrators who retained or placed. Denominator: Postsecondary CTE concentrators. |  |  |  | 
+Numerator: Postsecondary CTE concentrators who retained or placed. Denominator: Postsecondary CTE concentrators. |  |  |  |
 2P1: Credential, Certificate or Diploma | 68.31% | 71.35% | 69.83% | 70.18%
-Numerator: Postsecondary CTE concentrators who received Credential, Certificate or Diploma. Denominator: Postsecondary CTE concentrators. |  |  |  | 
+Numerator: Postsecondary CTE concentrators who received Credential, Certificate or Diploma. Denominator: Postsecondary CTE concentrators. |  |  |  |
 3P1: Non-traditional Program Enrollment | 16.37% | 17.28% | 16.83% | 16.91%
 Numerator: Postsecondary Non-traditional Program CTE concentrators in NT CIPs. (F student in F non-trad CIP or M student in M non-trad CIP.) Denominator: Postsecondary CTE concentrators in Non-traditional Program CIPs. (Student, M or F, in non-trad CIP.) |  |  |  |
 

@@ -2237,7 +2237,7 @@ sources:
   - governance
   - level-postsecondary
   stub: true
-  stub_reason: An Excel workbook (.xlsx). The corpus reads Excel workbooks (src/xlsx_reader.py), so the reader is not what stops it. The file was not fetched, and whether the fee list is an instrument is the owner's call, so it stays a stub until that is decided.
+  stub_reason: An Excel workbook (.xlsx). The corpus reads Excel workbooks (with the shared toolkit reader), so the reader is not what stops it. The file was not fetched, and whether the fee list is an instrument is the owner's call, so it stays a stub until that is decided.
   why_relevant: The list of separate per-program fees the Technical Education Authority approved for Academic Year 2027 for the
     Excel in CTE initiative (the Excel in CTE page links it as 'Academic Year 2027 Excel in CTE Fees').
 - id: ks-perkins-local-grant-2025-26-appendix-1

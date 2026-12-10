@@ -3,80 +3,51 @@ as the DOL WIOA State Plan Portal prints them. Florida's administrative rules (f
 (.doc) files, so they are stubs and need no reader here. Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
-import html as html_mod
 import re
-from html.parser import HTMLParser
 
 from src import dol_portal
+from src import html_reader as hr
 from src.html_reader import SKIP, Node, find_all
 from src.ingest_common import _squash
 
 
 # ---- the Legislature's section pages ----------------------------------------------------------
 
-def _squash_line(s: str) -> str:
-    return " ".join(html_mod.unescape(s).replace("\xa0", " ").replace(" ", " ").split())
+def _sections(node) -> list:
+    """The page's `<div class="Section">` nodes, outermost only, in page order (a chapter page holds many)."""
+    out = []
+    for c in node.children:
+        if isinstance(c, Node):
+            if c.tag == "div" and c.attrs.get("class") == "Section":
+                out.append(c)
+            else:
+                out.extend(_sections(c))
+    return out
 
 
-class _SectionParser(HTMLParser):
-    """Walks the page's `<div class="Section">`: a line for the heading, one for each numbered paragraph's own text
-    (a nested paragraph starts a new line) and one for the history note."""
+_SECTION_NUMBER = re.compile(r"\d+\.\d+")
 
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.lines: list[str] = []
-        self.cur: list[str] = []
-        self.stack: list[tuple[str, bool]] = []     # (tag, is_block) for every open tag inside the section
-        self.in_section = False
 
-    def flush(self):
-        line = _squash_line("".join(self.cur))
-        if line:
-            self.lines.append(line)
-        self.cur = []
-
-    def handle_starttag(self, tag, attrs):
-        cls = dict(attrs).get("class") or ""
-        if tag == "div" and cls == "Section":
-            self.in_section = True
-        if not self.in_section:
-            return
-        block = tag in ("div", "p")
-        if block:
-            self.flush()
-        self.stack.append((tag, block))
-
-    def handle_endtag(self, tag):
-        if not self.in_section:
-            return
-        while self.stack:
-            t, block = self.stack.pop()
-            if block:
-                self.flush()
-            if t == tag:
-                break
-        if not self.stack:
-            self.in_section = False
-
-    def handle_data(self, data):
-        if self.in_section:
-            self.cur.append(data)
+def _begins(line: str, marker: str) -> bool:
+    """A line opens on `marker`. A marker that is a bare section number (`1011.803`) must end where the number ends, so
+    a neighbouring section whose number only begins with it (`1011.8035`) is not that section."""
+    if _SECTION_NUMBER.fullmatch(marker):
+        return line == marker or (line.startswith(marker) and line[len(marker)].isspace())
+    return line.startswith(marker)
 
 
 def fs_html_to_text(raw: bytes, slice_: dict | None = None) -> str:
-    """The section as lines. A slice is the lines from the first line that begins with `section_start` to the line
+    """The section as lines, read by the shared HTML reader (`html_reader`): a line for the heading, one for each numbered
+    paragraph's own text (a nested paragraph starts a new line) and one for the history note. A slice is the lines from the first line that begins with `section_start` to the line
     before the first later line that begins with `section_end_before` (a subsection range of a long section)."""
-    parser = _SectionParser()
-    parser.feed(raw.decode("utf-8"))
-    parser.flush()
-    lines = parser.lines
+    lines = [line for section in _sections(hr.parse(raw)) for line in hr.render(section)]
     if not lines:
         raise ValueError("Florida statute page has no section: the page layout changed or it is not a section page")
     if slice_:
-        start = next((i for i, l in enumerate(lines) if l.startswith(slice_["section_start"])), None)
+        start = next((i for i, l in enumerate(lines) if _begins(l, slice_["section_start"])), None)
         if start is None:
             raise ValueError(f"section_start {slice_['section_start']!r} is not printed in the page")
-        stop = next((i for i in range(start + 1, len(lines)) if lines[i].startswith(slice_["section_end_before"])), None)
+        stop = next((i for i in range(start + 1, len(lines)) if _begins(lines[i], slice_["section_end_before"])), None)
         if stop is None:
             raise ValueError(f"section_end_before {slice_['section_end_before']!r} is not printed after the section start")
         lines = lines[start:stop]
@@ -166,8 +137,15 @@ def _check_statute(src, text, what_is):
         raise ValueError(f"{src['id']}: citation {src['citation']!r} is not a section of the Florida Statutes")
     number, path = m.group(1), re.findall(r"\(\w+\)", m.group(2))
     first = text.splitlines()[0] if text.strip() else ""
-    if src.get("url") and not re.search(rf"/Sections/0*{re.escape(number)}\.html$", src["url"]):     # chapter 446 is filed as 0446
+    chapter = number.split(".")[0]
+    whole_cut = bool(src.get("slice")) and src["slice"]["section_start"] == number     # the whole section, cut from its chapter's page
+    if src.get("url") and not re.search(rf"/Sections/0*{re.escape(number)}\.html$", src["url"]) and not (
+            whole_cut and re.search(rf"/0*{re.escape(chapter)}/0*{re.escape(chapter)}\.html$", src["url"])):     # chapter 446 is filed as 0446
         raise ValueError(f"{src['id']}: the url is not s. {number}: {src['url']}")
+    if whole_cut:
+        if not re.match(rf"{re.escape(number)}\s", first):
+            raise ValueError(f"{src['id']}: {what_is} does not open on s. {number}: it opens {first[:60]!r}")
+        return False
     if src.get("slice"):
         # a cut is a part of a section whose number the whole page printed: the hook checks the cut's own first line
         want = path[-1] if path else None
@@ -211,9 +189,16 @@ def to_text(raw, fmt, doc_type, slice_, host):
     return None
 
 
+def _is_whole_cut(src) -> bool:
+    """The document is a whole section cut from its chapter's page (the slice opens on the section's own number)."""
+    sl = src.get("slice")
+    return bool(sl) and _SECTION_NUMBER.fullmatch(sl["section_start"]) is not None
+
+
 def notes(src, fmt, text):
     if src["doc_type"] == "statute":
-        return ("Text taken from the section's page on the Legislature's Online Sunshine site (the 'The 2026 Florida Statutes' "
+        page = "" if _is_whole_cut(src) else "the section's page on "      # a whole-section cut says which page in its own sentence
+        return (f"Text taken from {page}the Legislature's Online Sunshine site (the 'The 2026 Florida Statutes' "
                 "edition the page names above the text): the heading (number and catchline, with the dash the page prints), "
                 "one line per numbered or lettered paragraph or unnumbered continuation paragraph, each nested level on "
                 "its own line, and the history note. Links are read as their text. The site's menus, year selector, "
@@ -231,6 +216,9 @@ def notes(src, fmt, text):
 
 def extra_notes(src, fmt, text, eff, version):
     sl = src.get("slice")
+    if src["doc_type"] == "statute" and _is_whole_cut(src):
+        return (f" This document is the whole of s. {sl['section_start']}, cut from the chapter's page on the site: the lines from the first line that begins '{sl['section_start']}' to the line before the first line that begins "
+                f"'{sl['section_end_before']}'. The chapter's other sections are not mirrored here.")
     if src["doc_type"] == "statute" and sl:
         return (f" This document is part of the section: the lines from the first line that begins '{sl['section_start']}' "
                 f"to the line before the first line that begins '{sl['section_end_before']}'. The rest of the section is "

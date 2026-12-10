@@ -22,3 +22,10 @@ def note(doc_type, fixture, host):
 ])
 def test_each_html_source_has_a_note_that_says_how_it_was_read(doc_type, fixture, host, phrase):
     assert phrase in note(doc_type, fixture, host)
+
+
+def test_the_note_says_a_line_a_br_continues_inside_a_list_item_is_written_at_the_items_indent_only_where_there_is_one():
+    with_one = note("procedure", "sp-9-30c-main.html", "cccs.edu")
+    without = note("policy", "bp-9-73-main.html", "cccs.edu")
+    assert "continues inside a list item is written at that item's indent" in with_one
+    assert "continues inside" not in without

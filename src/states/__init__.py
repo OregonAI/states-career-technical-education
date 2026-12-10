@@ -39,7 +39,7 @@ from src.ingest_common import (_EFFECTIVE_LABEL, _LONG_DATE, _MONTHS, _US_DATE,
                                _printed_version, _squash, pdf_to_text)
 from corpus_toolkit.docx_to_text import docx_to_text
 from src.perkins_pdf import cut_lines
-from src.xlsx_reader import xlsx_to_text
+from corpus_toolkit.xlsx_to_text import xlsx_to_text
 
 UNHANDLED = object()      # an `effective_date` hook's answer for "not mine: read the label"
 

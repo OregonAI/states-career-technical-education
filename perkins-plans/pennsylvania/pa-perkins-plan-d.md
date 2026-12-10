@@ -92,9 +92,9 @@ The Technical Assistance Program (TAP) will include activities that support clos
 1. Form
 Pennsylvania
 Column 1 | Column 2 | Column 3 | Column 4
-Indicators | Baseline Level | Performance Levels | 
+Indicators | Baseline Level | Performance Levels |
  |  | FY 2023-24 | FY 2024-25
-Secondary Indicators |  |  | 
+Secondary Indicators |  |  |
 1S1: Four-Year Graduation Rate | 92.19 | 93.63 | 95.42
 2S1: Academic Proficiency in Reading Language Arts | 50.8 | 59.76 | 61.59
 2S2: Academic Proficiency in Mathematics | 41.8 | 52.4 | 54.56
@@ -106,9 +106,9 @@ Secondary Indicators |  |  |
 5S3: Program Quality – Participated in Work- Based Learning | N/A | N/A | N/A
 5S4: Program Quality – Other[1] Technical Skill Attainment | 84.27 | 87.15 | 85.83
 Column 1 | Column 2 | Column 3 | Column 4
-Indicators | Baseline Level | Performance Levels | 
+Indicators | Baseline Level | Performance Levels |
  |  | FY 2023-24 | FY 2024-25
-Postsecondary Indicators |  |  | 
+Postsecondary Indicators |  |  |
 1P1: Post-Program Placement | 93.11 | 94.35 | 94.61
 2P1: Earned Recognized Postsecondary Credential | 90.2 | 92.00 | 92.36
 3P1: Non-traditional Program Concentration | 21.66 | 22.26 | 22.38

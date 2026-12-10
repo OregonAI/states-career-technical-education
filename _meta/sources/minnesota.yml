@@ -1691,7 +1691,7 @@ sources:
   - level-postsecondary
   stub: true
   stub_reason: 'A blank form or template: out by type (spec, Out: kept as stubs). Linked from the Perkins Local Application
-    page under ''Required Local Application Documents and Templates''. A spreadsheet; the corpus reads Excel workbooks (src/xlsx_reader.py), so the stub is by type only.'
+    page under ''Required Local Application Documents and Templates''. A spreadsheet; the corpus reads Excel workbooks (with the shared toolkit reader), so the stub is by type only.'
   why_relevant: A document each consortium must submit with its Perkins local application; listed on the page.
   jurisdiction: minnesota
   recheck: monthly
@@ -1710,7 +1710,7 @@ sources:
   - level-postsecondary
   stub: true
   stub_reason: 'A blank form or template: out by type (spec, Out: kept as stubs). Linked from the Perkins Local Application
-    page under ''Required Local Application Documents and Templates''. The page links it with no link text. A spreadsheet; the corpus reads Excel workbooks (src/xlsx_reader.py), so the stub is by type only.'
+    page under ''Required Local Application Documents and Templates''. The page links it with no link text. A spreadsheet; the corpus reads Excel workbooks (with the shared toolkit reader), so the stub is by type only.'
   why_relevant: A document each consortium must submit with its Perkins local application; listed on the page.
   jurisdiction: minnesota
   recheck: monthly
@@ -2138,7 +2138,11 @@ left_out:
     144 hours of related instruction each training cycle and says that ''every apprenticeship instructor must meet the Department
     of Education''s requirements for a career and technical education instructor or be a subject matter expert'', so no college-side
     instrument was found to seed. 178.02 and 178.036 stay out as apprenticeship law (see the item on workforce and apprenticeship
-    provisions).'
+    provisions). Applied on 2026-12-09 under the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml): the section was not re-read this run, because no address for chapter 178 or
+    section 178.036 is recorded in this seed list or printed on a held page (the first build read the Revisor chapter page, whose address it did not record), so no request was made. The decision rests on the sentences this
+    item quotes from that reading: 178.036 sets the labour-side standard of 144 hours of related instruction each training cycle, and its one CTE sentence, "every apprenticeship instructor must meet the Department of
+    Education''s requirements for a career and technical education instructor or be a subject matter expert", sets a qualification for an apprenticeship instructor and does not put the apprenticeship in a CTE program.
+    The owner may have it re-read.'
 - text: 'Three rows of the ''Required Application Documents (FY27)'' list on the Perkins Local Application page (watch-mn-cte-local-application)
     link nothing: ''S-RPOS - Funding POS (FY28) spreadsheet (.xls) Coming Soon.'' (a spreadsheet form not yet published),
     ''Consortium Consolidated Equipment Inventory'' and ''Position Descriptions for each position partially or fully funded

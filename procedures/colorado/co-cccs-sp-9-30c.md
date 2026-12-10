@@ -19,7 +19,8 @@ content_mode: verbatim
 conversion_notes: Text taken from the page's <main> element, from its title (the <h1>) to the block that
   holds the share links (the site's menus, breadcrumb, print button, footer and share links are not read),
   one line per paragraph or line break; a list item is a line that starts with a bullet character, indented
-  two spaces for each level of nesting.
+  two spaces for each level of nesting. A line that a <br> continues inside a list item is written at that
+  item's indent, without a bullet.
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -69,7 +70,7 @@ For new certificate program approval and subsequent renewal, each program must b
 • To be of sufficient size and scope, a certificate program must, at a minimum, consist of:
   • Option #1 – Two CTE courses*; or
   • Option #2 – One, five credit hour CTE course*
-*As determined by the Colorado Common Course Number System (CCCNS) course approval process.
+  *As determined by the Colorado Common Course Number System (CCCNS) course approval process.
 Pursuant to Higher Learning Commission requirements, any certificate of substantial length (e.g., 45 or more credits) must have an appropriate general education component. Area Technical Colleges are exempt from this requirement.
 Non-CTE Certificate Program Approval:
 An initial certificate in a non-CTE program area should follow the procedure for non-CTE AAS degrees through approval by the Vice Chancellor for Academic and Student Affairs.
@@ -82,4 +83,4 @@ CCCS reserves the right to change any provision or requirement of this procedure
 
 ## Curator notes
 
-Text taken from the page's <main> element, from its title (the <h1>) to the block that holds the share links (the site's menus, breadcrumb, print button, footer and share links are not read), one line per paragraph or line break; a list item is a line that starts with a bullet character, indented two spaces for each level of nesting.
+Text taken from the page's <main> element, from its title (the <h1>) to the block that holds the share links (the site's menus, breadcrumb, print button, footer and share links are not read), one line per paragraph or line break; a list item is a line that starts with a bullet character, indented two spaces for each level of nesting. A line that a <br> continues inside a list item is written at that item's indent, without a bullet.

@@ -12,7 +12,7 @@
 # the CTE Resource Center's site prints); nothing else was requested from that host, and the plan's links to the Department's local-application and needs-assessment
 # documents are stubs. No other host refused. The Department's Board of Education guidelines and policies, the Board of Community Colleges' policy manual and the
 # Governor's executive orders could not be located at an address a fetched page prints: see left_out.
-# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms (a term would be needed for 22.1-299.8 and 23.1-2907.2, which are left out).
+# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms (a term would be needed for 22.1-299.8, which is left out; 23.1-2907.2 is held under the apprenticeship scope rule since 2026-12-09).
 sources:
 - id: va-perkins-plan-a
   sha256: "72e6ee8ca6da6ba71a2e47667acbbffc93d484cbf5a0f104339ff0428cc7b5b1"
@@ -99,7 +99,18 @@ sources:
   why_relevant: 'Block II.C: how VDOE and the VCCS approve local applications, the 85/15 secondary and postsecondary distribution of the Perkins State allocation
     and the allocation formulas, the dollar allocations, the state''s fiscal effort and the statement that Virginia will not request a waiver.'
   stub: true
-  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2). The node was fetched through the Fetcher on 2026-12-04 (HTTP 200); the snapshot is kept at _meta/snapshots/va-perkins-plan-c.html and is read with src/dol_portal.py OverlapPrompt. After the 2026-12 reader fix (#97) the Guide item codes II.C.4. and II.C.6.a. are dropped with their prompts and one Guide prompt is left in the text: ''II.C.8. If the eligible agency will award reserve funds to eligible recipients under section 112 (c) of Perkins V, describe the process and criteria for awarding those funds.'' The portal''s own prompts do not print that item (the code II.C.8 is the Guide''s, the portal''s block c prompt ends at its item 8, the fiscal effort), so the reader has nothing to match it with. A stub until the owner decides where the Guide''s reserve-funds prompt is taken from, or waives the rule for this block.'
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2). The node was
+    fetched through the Fetcher on 2026-12-04 (HTTP 200); the snapshot is kept at _meta/snapshots/va-perkins-plan-c.html and is read with
+    src/dol_portal.py OverlapPrompt. After the 2026-12 reader fix (#97) the Guide item codes II.C.4. and II.C.6.a. are dropped with their prompts and one
+    Guide prompt is left in the text: ''II.C.8. If the eligible agency will award reserve funds to eligible recipients under section 112 (c) of Perkins V,
+    describe the process and criteria for awarding those funds.'' The portal''s own prompts do not print that item (the code II.C.8 is the Guide''s, the
+    portal''s block c prompt ends at its item 8, the fiscal effort), so the reader has nothing to match it with. A stub until the owner decides where the
+    Guide''s reserve-funds prompt is taken from, or waives the rule for this block. Classified on 2026-12-09 for the owner''s decision of the same day
+    ("Keep the plan": a block held back only because heading lines join the state''s own label to Plan Guide wording is held with those lines kept as
+    published). H = a heading line the state printed that mixes its own label with Guide wording; P = a Guide prompt or instruction in the body, retyped
+    or pasted, that is not the state''s text. Read from the kept snapshot with src/dol_portal.py as it stands. This block stays a stub: it has a P line. P
+    (1 line, in plain type, behind the Guide''s own item code II.C.8.): ''II.C.8. If the eligible agency will award reserve funds to eligible recipients
+    under section 112 (c) of Perkins V ...''. No line of this block is an H line.'
 - id: va-perkins-plan-d
   url: https://wioaplans.dol.gov/node/544776
   format: html
@@ -125,7 +136,20 @@ sources:
     attainment 5S4), the proposed state determined performance levels for 2024-2025 for each secondary and postsecondary core indicator, the public comment process
     and the response to the four comments received.'
   stub: true
-  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2), and by the rule that the state''s own words are kept. The node was fetched through the Fetcher on 2026-12-04 (HTTP 200); the snapshot is kept at _meta/snapshots/va-perkins-plan-d.html. The reader (src/dol_portal.py OverlapPrompt, after the 2026-12 fix #97) still drops two lines that are Virginia''s own because they repeat the Guide''s wording: the indicator definition under ''Core Indicator of Performance 5S3: Program Quality - Participated in Work-based Learning'' (''The percentage of CTE concentrators graduating from high school having participated in work-based learning.'', while the same kind of line under 5S1 is kept), and the first bullet of the postsecondary stakeholder survey list (''- meet the requirements of the law;''). A rule that keeps them (an unlabelled prompt line between the state''s own paragraphs, or a list not wholly prompt) also puts prompt wording back into the existing documents of other states, so it was not adopted. The document would not be Virginia''s complete answer. A stub until the owner decides which way those lines go.'
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2), and by the rule
+    that the state''s own words are kept. The node was fetched through the Fetcher on 2026-12-04 (HTTP 200); the snapshot is kept at
+    _meta/snapshots/va-perkins-plan-d.html. The reader (src/dol_portal.py OverlapPrompt, after the 2026-12 fix #97) still drops two lines that are
+    Virginia''s own because they repeat the Guide''s wording: the indicator definition under ''Core Indicator of Performance 5S3: Program Quality -
+    Participated in Work-based Learning'' (''The percentage of CTE concentrators graduating from high school having participated in work-based
+    learning.'', while the same kind of line under 5S1 is kept), and the first bullet of the postsecondary stakeholder survey list (''- meet the
+    requirements of the law;''). A rule that keeps them (an unlabelled prompt line between the state''s own paragraphs, or a list not wholly prompt) also
+    puts prompt wording back into the existing documents of other states, so it was not adopted. The document would not be Virginia''s complete answer. A
+    stub until the owner decides which way those lines go. Classified on 2026-12-09 for the owner''s decision of the same day ("Keep the plan": a block
+    held back only because heading lines join the state''s own label to Plan Guide wording is held with those lines kept as published). H = a heading line
+    the state printed that mixes its own label with Guide wording; P = a Guide prompt or instruction in the body, retyped or pasted, that is not the
+    state''s text. Read from the kept snapshot with src/dol_portal.py as it stands. Neither H nor P: the two lines named above are Virginia''s own text,
+    which the reader drops because they repeat Guide wording. No Guide wording is left in the text, so the heading-lines decision does not apply; the
+    document would not be Virginia''s complete answer, and the block stays a stub.'
 - id: va-perkins-plan-cover-assurances-budget
   url: https://www2.ed.gov/about/offices/list/ovae/index.html
   format: html
@@ -668,6 +692,23 @@ sources:
   slice:
     section_start: In addition to the duties of governing boards of public institutions of higher education
     section_end_before: 2. Report on actions that comprehensive community colleges have taken
+- id: va-code-23-1-2907-2
+  sha256: "518e6749805643a0d2bbfe21cd21534f8b0bbc2e5c6c083165be5b9f8fbae548"
+  url: http://law.lis.virginia.gov/vacode/title23.1/chapter29/section23.1-2907.2/
+  format: html
+  citation: Code of Virginia § 23.1-2907.2
+  title: § 23.1-2907.2. Registered apprenticeships; uniform instruction
+  doc_type: statute
+  jurisdiction: virginia
+  issuing_body: General Assembly of Virginia; text as published on the Virginia Law portal (Division of Legislative Automated Systems)
+  tags:
+  - work-based-learning
+  - programs-of-study
+  - level-postsecondary
+  identity_text: § 23.1-2907.2
+  recheck: monthly
+  why_relevant: 'Has the Virginia Community College System, with the Department of Workforce Development and Advancement, "develop and deliver uniform, related instruction for registered apprenticeships in high-demand occupations" where coursework is not otherwise available, statewide and face-to-face, online or blended. Held by the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml): it is the college-side rule on related instruction that the spec keeps in. Read at the address the chapter 29 page printed; the text carries the 2026 amendment (2019, c. 580; 2026, c. 662).'
+  currency_note: Fetched on 2026-12-09 through the address the chapter 29 page (fetched the same day) prints for the section.
 - id: va-8vac20-120
   sha256: "be268c4da1645cd2886b81df3809723ef9917278d2ca5cbf4d6de3f5a654f3e4"
   url: http://law.lis.virginia.gov/admincodefull/title8/agency20/chapter120
@@ -1037,9 +1078,9 @@ left_out:
     Their texts were not read. The other chapters of Title 22.1 were not fetched; the Title index (https://law.lis.virginia.gov/vacode/title22.1/) was.'
 - text: 'Code of Virginia Title 23.1 chapter 29 (https://law.lis.virginia.gov/vacode/title23.1/chapter29/), 21 sections: § 23.1-2904 is a document (a slice, duty 1: the
     other nine duties of the State Board name no CTE term). § 23.1-2907.2 (Registered apprenticeships; uniform instruction: the System develops uniform related instruction
-    for registered apprenticeships in high-demand occupations) was held in the first build and is out: it uses none of the CTE terms in _meta/domain.yml (''apprenticeship''
-    alone is not a term; the nearest, ''apprenticeship related training'', is not in its text), so it fails the inclusion test as written. The owner may add a term (for
-    example ''related instruction for registered apprenticeships'', which would admit only this phrase) and the section. § 23.1-2901 (the State Board and the Virginia
+    for registered apprenticeships in high-demand occupations) was held in the first build, left out on the term test, and is held again since 2026-12-09 as va-code-23-1-2907-2 under the apprenticeship scope rule
+    (owner decision 2026-12-09, _meta/domain.yml; the term test no longer decides apprenticeship items): its sentence "The System ... shall develop and deliver uniform, related instruction for registered
+    apprenticeships in high-demand occupations" is the college-side rule on related instruction. The chapter 29 page (https://law.lis.virginia.gov/vacode/title23.1/chapter29/) and the section page were each fetched once on 2026-12-09, both 200. § 23.1-2901 (the State Board and the Virginia
     Community College System established) prints no CTE term. § 23.1-2906 (comprehensive community colleges; duties; workforce) is about noncredit offerings to business
     and industry and training designed with employers, customized training for employers (in no corpus). § 23.1-2906.1 (dual enrollment; high school equivalency; workforce
     training) is dual enrollment into a Career Pathways program preparing students for a high school equivalency examination: dual enrollment and adult education (corpora

@@ -1,4 +1,4 @@
-"""Seam: src.states.to_text over the real workbooks New-Jersey publishes (the shared Excel reader, src/xlsx_reader.py), and the
+"""Seam: src.states.to_text over the real workbooks New-Jersey publishes (the toolkit's shared Excel reader), and the
 documents built from them. Fixtures are the committed snapshots, bytes fetched 2026-12-05 through the corpus Fetcher; the
 expected sheets and rows are copied from the published files."""
 from pathlib import Path

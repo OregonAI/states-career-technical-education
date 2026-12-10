@@ -3069,8 +3069,7 @@ left_out:
 - text: 'Executive orders: all 47 orders linked from the Governor''s index pages (five pages: orders 703 to 746 except 737,
     the amendments to 606, 702 and 709, and order 583, whose PDF link reads ''EO 583 Amendment 4 - Enterprise CON'', a certificate-of-need
     order, not CTE) were fetched; 46 PDFs were served, 17 with a text layer and 29 image-only. None of the 17 uses a CTE term
-    in a provision governing CTE. Order 732 (K-12 teacher registered apprenticeship pilot, text layer read) is apprenticeship,
-    in no corpus; 730 (Commission on Teaching and Learning), 731 (foundational education initiatives), 745 (Commission on
+    in a provision governing CTE. Order 732 (K-12 teacher registered apprenticeship pilot, text layer read) was read again on 2026-12-09 under the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml) and stays out: "The primary purpose of the pilot program shall be to provide an additional pathway ... for qualifying paraprofessionals and teacher''s aides to obtain a Class A or Class B teaching certificate", an educator-entry route, not an apprenticeship that is part of a CTE program (four requests to governor.alabama.gov, all 200: the Governor''s order index pages 1 and 2, the order''s page https://governor.alabama.gov/newsroom/2023/01/executive-order-732/, and its PDF https://governor.alabama.gov/assets/2023/01/EO-732-K-12-Teacher-Registered-Apprenticeship-Pilot-Program-1.18.23.pdf); 730 (Commission on Teaching and Learning), 731 (foundational education initiatives), 745 (Commission on
     Screen-Based Instruction) and 738 (generative AI) are general. Order 717 (Alabama Office of Apprenticeship) is image-only
     (its PDF has no text layer: pdftotext gives no words and the file lists no fonts), so its text was not read: it is left
     out on its title alone, apprenticeship being in no corpus (spec, Out), and it is a stub candidate once OCR is wired in.

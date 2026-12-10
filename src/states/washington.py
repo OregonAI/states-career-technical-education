@@ -16,18 +16,20 @@ from src.states import UNHANDLED
 
 # ---- every page is read by the shared HTML reader ------------------------------------------------
 
-# An empty cell at either end of a row leaves a pipe with whitespace on both sides after the reader joins the cells with
-# ' | '; a pipe the page prints at the start or end of a paragraph has none, and stays.
-_ROW_EDGES = re.compile(r"^(?:\s+\|)+\s*|\s*(?:\|\s+)+$")
+# An empty cell at the start of a row (a spacer column) leaves a pipe with whitespace on both sides after the reader joins
+# the cells with ' | '; a pipe the page prints at the start of a paragraph has none, and stays. A row that ends in an empty
+# cell needs no rule here: the shared reader's row ends at its last pipe, so any such row now keeps that pipe (`a |`), as in
+# every other state, where the old rule here wrote `a`. No Washington document has such a row.
+_ROW_START = re.compile(r"^(?:\s+\|)+\s*")
 
 
 def _lines(fragment: str, markers: bool = True) -> list[str]:
     """HTML to lines, read by the shared reader (`html_reader`): one line per block element or <br>, a list item opening
     with the marker the page prints for it (`- `, `1. `, `a. `; none when `markers` is false), a table row one line with
-    its cells joined by ' | '. Empty cells at either end of a row are layout (a spacer column) and are dropped. Links
+    its cells joined by ' | '. Empty cells at the start of a row are layout (a spacer column) and are dropped. Links
     keep their text and lose their address."""
     lines = hr.render(hr.parse_text(fragment), marker=(lambda lst, text: text) if markers else (lambda lst, text: ""))
-    return [_ROW_EDGES.sub("", l) if "|" in l else l for l in lines]
+    return [_ROW_START.sub("", l) if "|" in l else l for l in lines]
 
 
 def _inline(fragment: str) -> str:
@@ -70,11 +72,31 @@ def _section_lines(sec: dict, with_group: bool) -> list[str]:
     return (sec["group"] if with_group else []) + [f"{sec['number']} {sec['caption']}".rstrip()] + sec["body"]
 
 
+_SECTION_PAGE = "id='contentWrapper' class='section-page'>"
+_SECTION_PAGE_END = "ContentPlaceHolder1_pnlExpanded"
+
+
+def _section_page(page: str) -> dict:
+    """The one section of a section page (`default.aspx?cite=28A.630.145`): the number in the `h1` (`RCW  28A.630.145`),
+    the caption in the `h2` (with its `(Expires ...)` span), the body in the `contentWrapper` region."""
+    start = page.find(_SECTION_PAGE)
+    end = page.find(_SECTION_PAGE_END, start)
+    h1 = re.search(r"<h1[^>]*>(.*?)</h1>", page, flags=re.S | re.I)
+    h2 = re.search(r"<h2[^>]*>(.*?)</h2>", page[h1.end():start], flags=re.S | re.I) if h1 and start >= 0 else None
+    number = re.search(rf"RCW\s+({_NUM})\s*$", _inline(h1.group(1))) if h1 else None
+    if end < 0 or not h2 or not number:
+        raise ValueError("section page has no number, caption and text regions: the page layout changed")
+    return {"number": number.group(1), "caption": _inline(h2.group(1)), "group": [],
+            "body": _lines(page[start + len(_SECTION_PAGE):end])}
+
+
 def legislature_html_to_text(raw: bytes, slice_: dict | None = None) -> str:
     """A whole chapter (`Chapter N RCW — CAPTION`, then `Last update: ...` where the page prints it, then every
     section), or the sections of a slice: from the heading of `section_start` to the section before `section_end_before`
     (a printed section number, or the text the page prints after the chapter for the last section)."""
     page = hr.decode(raw)
+    if not slice_ and _SECTION_PAGE in page and _REGION_START not in page:
+        return "\n".join(_section_lines(_section_page(page), False)) + "\n"
     secs = _sections(page)
     if slice_:
         start, end = slice_["section_start"], slice_["section_end_before"]
@@ -269,6 +291,8 @@ def _check_leg_slice(src, text, what_is, cite):
     first, last = cite.group(2), cite.group(3) or cite.group(2)
     heads = _headings(lines)
     sl = src.get("slice") or {}
+    if not sl and not cite.group(3):          # a section's own page: no slice, the text is that one section
+        sl = {"section_start": first}
     if (not lines or sl.get("section_start") != first or not heads or heads[0][:2] != (0, first)
             or heads[-1][1] != last):
         raise ValueError(f"{src['id']}: {what_is} is not {src['citation']}: the slice opens on "
@@ -421,6 +445,12 @@ def notes(src, fmt, text):
         elif sl:
             cut = (f"The source serves the whole chapter as one page; this document is the provision {src['citation']}, from the "
                    f"heading of section {sl['section_start']} to the line before the heading of section {sl['section_end_before']}. ")
+        elif _SECTION_CITE.fullmatch(src["citation"]) and not src["citation"].count(" to "):
+            return (f"The source is the section's own page on the Legislature's site; this document is the provision "
+                    f"{src['citation']}, the whole page's section: its number and caption, its text, its history note in "
+                    "brackets and any notes the page prints under it. HTML paragraphs unwrapped to one line per source "
+                    "paragraph; markup, spacing, the page's navigation (including the links to the neighbouring sections), "
+                    "scripts and footer removed.")
         else:
             cut = (f"The source serves the whole chapter as one page, so this document is the whole chapter, "
                    f"{src['citation']}. ")

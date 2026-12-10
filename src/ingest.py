@@ -14,8 +14,8 @@ the toolkit's honest User-Agent and per-host rate limit, `record_snapshot` write
 snapshot, both hashes and the drift baseline, `write_document` validates before it writes.
 This file is the shared flow: which entries (the seed list), the document and its notes, `--check`.
 How bytes become text, and what a state's pages print, is each state's module in `src/states/`
-(discovered by name, see its `__init__`); PDFs are shared (`ingest_common`), Word files are the toolkit's
-(`corpus_toolkit.docx_to_text`).
+(discovered by name, see its `__init__`); PDFs are shared (`ingest_common`), Word files and Excel workbooks are the toolkit's
+(`corpus_toolkit.docx_to_text`, `corpus_toolkit.xlsx_to_text`).
 
 A refusal, a scan with no text layer, or a page that is not the cited instrument is reported
 and the entry is skipped: the seed entry is then marked a stub by hand, with the reason.
@@ -65,7 +65,7 @@ def conversion_notes(src: dict, fmt: str, text: str) -> str:
 
 def _hidden_skipped(text: str) -> str:
     """The notes sentence on hidden rows and columns, with the count the reader wrote at the end of the text."""
-    from src.xlsx_reader import HIDDEN_SKIPPED_PREFIX
+    from corpus_toolkit.xlsx_to_text import HIDDEN_SKIPPED_PREFIX
     for line in reversed(text.splitlines()):
         if line.startswith(HIDDEN_SKIPPED_PREFIX):
             rows, cols = (int(x.split()[0]) for x in line[len(HIDDEN_SKIPPED_PREFIX):].split(", "))
@@ -84,7 +84,7 @@ def _conversion_notes(src: dict, fmt: str, text: str) -> str:
                 "style is read as a line. Running headers and footers and pictures are not read. Headings "
                 "carry no markup.")
     if fmt == "xlsx":
-        return ("Text read from the Excel workbook (.xlsx) with openpyxl (src/xlsx_reader.py): "
+        return ("Text read from the Excel workbook (.xlsx) with openpyxl (the toolkit's corpus_toolkit.xlsx_to_text): "
                 "every visible sheet in workbook order, each under a line naming the sheet as the workbook names it (spaces around the name dropped). "
                 "Each row that has text is one line, its cells joined by ' | ' (a row with no text is left out; "
                   "an empty cell between two filled ones is kept so columns stay aligned); a merged cell is written "
@@ -191,14 +191,26 @@ def ingest(src: dict, fetcher: Fetcher, refetch: bool, config=CONFIG) -> Path:
     snap_path = config.snapshot_dir / f"{sid}.{declared}"
     custom = states.hook(src["jurisdiction"], "snapshot")      # fetching that is not one GET of the url
     got = custom(src, fetcher, snap_path, refetch) if custom else None
-    raw, fresh = got if got is not None else fetcher.snapshot(src["url"], snap_path, refetch=refetch)
+    if got is None:
+        got = fetcher.snapshot(src["url"], snap_path, refetch=refetch)
+    raw, fresh = got
     try:
         fmt, text = derive(src, raw)
     except ValueError:
         if fresh:                                    # leave no snapshot for a source we refuse
             snap_path.unlink(missing_ok=True)
         raise
-    snap = record_snapshot(config, sid, raw, fmt, text)
+    # What was held before this fetch: the Fetcher's hash of the old file, else the manifest's `sha256` (a state hook
+    # returns a plain tuple; a source with no raw file yet has none on disk). `record_snapshot` then judges `fresh`
+    # from that hash, so `retrieved` advances and a stale .txt is replaced when a re-fetch brings changed bytes.
+    previous = getattr(got, "previous_content_hash", None) or src.get("sha256") or None
+    if fresh and not hasattr(got, "previous_content_hash"):
+        # A state hook that returns a plain tuple has already written the new raw file and, unlike Fetcher.snapshot,
+        # did not drop the old .txt. A change the drift hash ignores (markup, layout) reads as not fresh below, and the
+        # old .txt, its source_sha256 and `retrieved` would stay while the body is written from this run's text.
+        # Dropping it makes record_snapshot write the text this run derived, so body, .txt and hash always agree.
+        (config.snapshot_dir / f"{sid}.txt").unlink(missing_ok=True)
+    snap = record_snapshot(config, sid, raw, fmt, text, previous_content_hash=previous)
     path = doc_path(src, config)
     return write_document(config, path, frontmatter_for(src, fmt, text, snap, path, config),
                           body_for(src, text, conversion_notes(src, fmt, text), config))

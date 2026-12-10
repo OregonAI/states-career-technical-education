@@ -585,6 +585,27 @@ sources:
     why_relevant: Creates grants to school districts, charter schools and Florida College System institutions for the costs of
       creating or expanding career and technical education programs that lead to industry certifications on the CAPE Industry Certification
       Funding List.
+  - id: fl-fs-1011-802
+    sha256: "e7c1954bb35015b60b6f54deebf95c617ea37ae0dbfa1aead29b3a79cc62f712"
+    url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/1011.html
+    format: html
+    citation: s. 1011.802, Florida Statutes (2026)
+    title: 1011.802 Florida Pathways to Career Opportunities Grant Program
+    identity_text: Florida Pathways to Career Opportunities Grant Program
+    doc_type: statute
+    jurisdiction: florida
+    issuing_body: Florida Legislature (Florida Statutes)
+    tags:
+      - work-based-learning
+      - funding
+      - level-secondary
+      - level-postsecondary
+    slice:
+      section_start: '1011.802'
+      section_end_before: '1011.803'
+    recheck: monthly
+    why_relevant: 'Creates grants to "high schools, career centers, charter technical career centers, Florida College System institutions, and other entities authorized to sponsor an apprenticeship or preapprenticeship program" to establish, expand and operate those programs, lets the grant pay for related technical instruction and instructional equipment, supplies and personnel, and has the State Board of Education adopt rules. Held by the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml): it funds apprenticeship as part of secondary and postsecondary programs. Cut from chapter 1011''s page, at the address the held page for s. 1011.801 prints.'
+    currency_note: Fetched on 2026-12-09 through the chapter 1011 page that the held section page for s. 1011.801 links; the section page for s. 1011.802 was not requested, because no held page prints its address.
   - id: fl-fs-1011-62-1c
     sha256: "8328c5cd2adf62951e8935730c0fe85cbaff5c5b30a2c0ffd31643f78f659dcb"
     url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1011/Sections/1011.62.html
@@ -1266,7 +1287,7 @@ sources:
       - level-adult
     recheck: monthly
     stub: true
-    stub_reason: 'Rule 6A-6.0576 (fetched 2026-12-04 from flrules.org, 200) prints this address in paragraph (19) as the place the list is incorporated by reference, and the reference page (fetched 2026-12-04, 200) links the adopted file as a spreadsheet (''2026-27 CAPE Industry Certification Funding List CLEAN 6A-6.0576.xlsx'', fetched 2026-12-04 through the Fetcher, 200, Microsoft Excel 2007+ workbook). The corpus reads Excel workbooks (src/xlsx_reader.py), so the reader is not what stops this list. The recorded address is the rule''s reference page, an HTML page, and the ingester makes one GET of it; lifting the list needs a fetch step that reads the .xlsx link from that page''s bytes, so it is held as a stub. A designation list made binding by the rule. The fldoe.org page the rule prints only for Forms FCAPE-03 and FCAPE-04 is not the list''s address and was not used.'
+    stub_reason: 'Rule 6A-6.0576 (fetched 2026-12-04 from flrules.org, 200) prints this address in paragraph (19) as the place the list is incorporated by reference, and the reference page (fetched 2026-12-04, 200) links the adopted file as a spreadsheet (''2026-27 CAPE Industry Certification Funding List CLEAN 6A-6.0576.xlsx'', fetched 2026-12-04 through the Fetcher, 200, Microsoft Excel 2007+ workbook). The corpus reads Excel workbooks (with the shared toolkit reader), so the reader is not what stops this list. The recorded address is the rule''s reference page, an HTML page, and the ingester makes one GET of it; lifting the list needs a fetch step that reads the .xlsx link from that page''s bytes, so it is held as a stub. A designation list made binding by the rule. The fldoe.org page the rule prints only for Forms FCAPE-03 and FCAPE-04 is not the list''s address and was not used.'
     why_relevant: 'The list of industry certifications that decides performance funding for school districts and Florida College System institutions (s. 1008.44) and defines career-themed courses (s. 1003.493); the rule adopts it effective October 2026.'
   - id: fl-secondary-cte-program-certification-linkage-list
     url: http://flrules.org/Gateway/reference.asp?No=Ref-20020
@@ -1283,7 +1304,7 @@ sources:
       - level-secondary
     recheck: monthly
     stub: true
-    stub_reason: 'Rule 6A-6.0576 (fetched 2026-12-04 from flrules.org, 200) prints this address in paragraph (19) as the place the list is incorporated by reference, and the reference page (fetched 2026-12-04, 200) links the adopted file as a spreadsheet (''2026-27 Secondary CTE Program to Industry Certification Linkage List CLEAN 6A-6.0576.xlsx'', fetched 2026-12-04 through the Fetcher, 200, Microsoft Excel 2007+ workbook). The corpus reads Excel workbooks (src/xlsx_reader.py), so the reader is not what stops this list. The recorded address is the rule''s reference page, an HTML page, and the ingester makes one GET of it; lifting the list needs a fetch step that reads the .xlsx link from that page''s bytes, so it is held as a stub. A designation list made binding by the rule. The fldoe.org page the rule prints only for Forms FCAPE-03 and FCAPE-04 is not the list''s address and was not used.'
+    stub_reason: 'Rule 6A-6.0576 (fetched 2026-12-04 from flrules.org, 200) prints this address in paragraph (19) as the place the list is incorporated by reference, and the reference page (fetched 2026-12-04, 200) links the adopted file as a spreadsheet (''2026-27 Secondary CTE Program to Industry Certification Linkage List CLEAN 6A-6.0576.xlsx'', fetched 2026-12-04 through the Fetcher, 200, Microsoft Excel 2007+ workbook). The corpus reads Excel workbooks (with the shared toolkit reader), so the reader is not what stops this list. The recorded address is the rule''s reference page, an HTML page, and the ingester makes one GET of it; lifting the list needs a fetch step that reads the .xlsx link from that page''s bytes, so it is held as a stub. A designation list made binding by the rule. The fldoe.org page the rule prints only for Forms FCAPE-03 and FCAPE-04 is not the list''s address and was not used.'
     why_relevant: 'Links each secondary career and technical education program to the industry certifications that count for it; rule 6A-6.0576(11) uses it to decide which students are CAPE Pathways completers (value 0.3 in the FEFP calculation).'
   - id: fl-secondary-cte-programs-courses-dual-enrollment-substitutions-list
     url: http://flrules.org/Gateway/reference.asp?No=Ref-20019
@@ -1301,7 +1322,7 @@ sources:
       - level-postsecondary
     recheck: monthly
     stub: true
-    stub_reason: 'Rule 6A-6.0576 (fetched 2026-12-04 from flrules.org, 200) prints this address in paragraph (19) as the place the list is incorporated by reference, and the reference page (fetched 2026-12-04, 200) links the adopted file as a spreadsheet (''2026-27 Secondary CTE Programs and Courses with Dual Enrollment Course Substitutions CLEAN 6A-6.0576.xlsx'', fetched 2026-12-04 through the Fetcher, 200, Microsoft Excel 2007+ workbook). The corpus reads Excel workbooks (src/xlsx_reader.py), so the reader is not what stops this list. The recorded address is the rule''s reference page, an HTML page, and the ingester makes one GET of it; lifting the list needs a fetch step that reads the .xlsx link from that page''s bytes, so it is held as a stub. A designation list made binding by the rule. The fldoe.org page the rule prints only for Forms FCAPE-03 and FCAPE-04 is not the list''s address and was not used.'
+    stub_reason: 'Rule 6A-6.0576 (fetched 2026-12-04 from flrules.org, 200) prints this address in paragraph (19) as the place the list is incorporated by reference, and the reference page (fetched 2026-12-04, 200) links the adopted file as a spreadsheet (''2026-27 Secondary CTE Programs and Courses with Dual Enrollment Course Substitutions CLEAN 6A-6.0576.xlsx'', fetched 2026-12-04 through the Fetcher, 200, Microsoft Excel 2007+ workbook). The corpus reads Excel workbooks (with the shared toolkit reader), so the reader is not what stops this list. The recorded address is the rule''s reference page, an HTML page, and the ingester makes one GET of it; lifting the list needs a fetch step that reads the .xlsx link from that page''s bytes, so it is held as a stub. A designation list made binding by the rule. The fldoe.org page the rule prints only for Forms FCAPE-03 and FCAPE-04 is not the list''s address and was not used.'
     why_relevant: 'Lists each secondary career and technical education program with its course sequence and the dual enrollment courses that may be substituted; rule 6A-6.0576 defines a CTE Concentrator and a CAPE Pathways completer by it.'
   - id: fl-career-dual-enrollment-course-list
     url: https://www.fldoe.org/academics/career-adult-edu/cape-secondary/resources.stml
@@ -1646,10 +1667,13 @@ left_out:
       mechanisms) and 1007.271 (Dual enrollment programs, which contains the career dual enrollment provisions), and rules 6A-14.064
       and 6A-10.0244 (statewide award of uniform postsecondary credit for specified training and experience). The CTE-only rules
       6A-6.0575, 6A-6.0577 and 6A-10.0401 are seeded.'
-  - text: 'Statutes and rules, apprenticeship (in no corpus, docs/spec.md, Out): s. 1011.802 (Florida Pathways to Career Opportunities
-      Grant Program, grants for apprenticeship and preapprenticeship programs) and its rule 6A-20.046, s. 1012.555 and rule 6A-5.067
-      (Teacher Apprenticeship Program), chapter 446 apart from s. 446.0915, and chapters 6A-23 and 6A-24 (Apprenticeship Programs;
-      State Apprenticeship Council).'
+  - text: 'Statutes and rules, apprenticeship, read on 2026-12-09 under the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml). s. 1011.802 (Florida Pathways to Career
+      Opportunities Grant Program, grants for apprenticeship and preapprenticeship programs run by high schools, career centers and Florida College System institutions) is held as fl-fs-1011-802.
+      s. 1012.555 (Teacher Apprenticeship Program) is left out: its first sentence, "The Teacher Apprenticeship Program is established to create an alternative pathway for individuals to enter the
+      teaching profession", makes it an educator-entry route, and its apprentice teachers are paid school district employees, not students of a CTE program. Both were read from the chapter pages
+      of chapters 1011 and 1012 (one request each, 200, at the addresses the held section pages for s. 1011.801 and s. 1012.43 print). Rules 6A-20.046 (the rule for s. 1011.802) and 6A-5.067 (the rule for s. 1012.555)
+      were not read: Florida publishes rule text only as legacy Word files, and no address for either is recorded in this seed list or printed on a held page, so none was requested and neither is decided.
+      Chapter 446 apart from s. 446.0915, and chapters 6A-23 and 6A-24 (Apprenticeship Programs; State Apprenticeship Council) were not among the items the rule was applied to and stay out as labour-side apprenticeship law.'
   - text: 'Statutes, workforce board law: s. 445.004 (CareerSource Florida, Inc., and the Master Credentials List that ss. 1003.492
       and 1008.44 cite) belongs to the WIOA Title I state board statute, which is in no corpus. Its credential list is not seeded;
       ss. 1008.44 and 1003.492 refer to it.'

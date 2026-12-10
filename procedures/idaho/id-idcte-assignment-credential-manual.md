@@ -846,11 +846,9 @@ Other | 900050 | Grades 9-12 Trades and Industry | This code is to be used at th
 Other | 900060 | Grades 9-12 Health Professions and Public Safety | This code is to be used at the high school level ONLY if another Health Professions & Public Safety ISEE assignment code does not best reflect what the teacher is teaching. Use of this code should be the exception. | This assignment code does not receive program added-cost funding. | 2000 CTE OS - Orientation to Health Professions (6-12); 2011 CTE OS - Dental Assisting (6-12); 2030 CTE OS - Dietitian (6-12); 2033 CTE OS - Nursing Assistant (6-12); 2055 CTE OS - Rehabilitation Services (6-12); 2085 CTE OS - Emergency Medical Technician (6-12); 2087 CTE OS - Paramedic (6-12); 2094 CTE OS - Medical Assisting (6-12); 2095 CTE OS - Pharmacy Technician (6-12); 2098 CTE OS - Sports Medicine/Athletic Trng (6-12); 6280 CTE OS - Firefighting (6-12); 6282 CTE OS - Law Enforcement (6-12)
 Endorsement Lookup
 Use the Idaho Department of Education’s Certification Lookup Application to view your endorsements and identify which assignments you are qualified to teach based on those endorsements.
-•
-View your endorsements on your educator credential (certificate):
+• View your endorsements on your educator credential (certificate):
 Certification Lookup - Endorsements
-•
-Find the assignments you are eligible to teach with each endorsement:
+• Find the assignments you are eligible to teach with each endorsement:
 Certification Lookup - Assignments
 
 ## Curator notes

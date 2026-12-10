@@ -1,0 +1,2 @@
+type: Added
+Indiana: 1 policy, the Commission for Higher Education's decision item of August 13, 1999 on Ivy Tech's Industrial Apprenticeship Technology programs (Key Academic Understandings: Technical Certificate and Associate in Applied Science programs built on approved apprenticeships, a model curriculum, a 60-day action pledge), by the owner's decision of 2026-12-09 to apply the apprenticeship scope rule. Two requests to www.in.gov (the Commission Policies page, then the PDF it links), both 200.

@@ -1256,8 +1256,12 @@ left_out:
   - text: 'Missouri State Board of Education CTE policy: DESE''s career education pages link no board policy on CTE, and the State
       Board Bylaws are not CTE; no state or system board CTE policy was found in the pages read (the Board''s own agendas, minutes
       and policy pages were not requested).'
-  - text: 'Registered Youth Apprenticeships (Missouri Career Pathways page): apprenticeship registration is in no corpus (docs/spec.md,
-      Scope, Out).'
+  - text: 'Registered Youth Apprenticeships (Missouri Career Pathways page): the three pages were read on 2026-12-09 under the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml) and
+      the item is left out as description, not an instrument. The Career Pathways page prints it as one of the initiatives of the Career Pathways team ("Expanded personalized work-based learning opportunities that provide students
+      with real-world experience, industry-recognized credentials, and pathways to long-term career success"), and the RYA page describes the program and ends "Students, employers, and educators interested in launching or expanding an RYA program
+      can learn more by contacting DESE''s Career Pathways Division": no requirement, standard or eligibility rule binds anyone. Requests, all to dese.mo.gov and all 200: three requests, the career education page
+      https://dese.mo.gov/college-career-readiness/career-education, the Missouri Career Pathways page it links (https://dese.mo.gov/college-career-readiness/missouri-career-pathways) and the RYA page that one links
+      (https://dese.mo.gov/registered-youth-apprenticeships-rya). The pages the RYA page leads to (for employers, parents and students, school administrators, testimonials and the RYA flyer) were not requested. No snapshot is kept.'
   - text: 'The official pages'' links to federal materials (the Perkins IV statute and ED questions and answers, ed.gov Perkins
       V page) and to student organization sites: federal requirements are in the federal-reference corpus and the student organizations
       are not state instruments.'

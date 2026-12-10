@@ -63,6 +63,7 @@ sources:
     section_start: The University of the State of New York
     section_end_before: B. PROGRAM ADMINISTRATION AND IMPLEMENTATION
 - id: ny-perkins-plan-b
+  sha256: "010f87b626e1b94b18296f41df89c514353f4dcc1f0951e2710b340247d5d13f"
   url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/final-revised-perkins-v-new-york-states-four-year-plan.pdf
   format: pdf
   citation: 'New York State Perkins V Plan: 2020-21 to 2023-2024, Part B'
@@ -85,17 +86,6 @@ sources:
   - level-postsecondary
   - level-adult
   - level-middle-grades
-  stub: true
-  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2), as the
-    wave 7 and 8 stubs were. After src/states/new-york.py removes every Guide prompt line it can tell apart by place and type on the PDF page, this block
-    still carries Guide prompt wording that the plan sets in its heading type (19-point italic) on the same printed line as the plan''s own label, so removing
-    whole lines would also remove the state''s label, and the shared reader (src/perkins_pdf.py) removes whole lines only. The lines: B3a i (PDF page 52,
-    1 line, ''B3a i. will be provided with equal access to activities assisted under this Act;''), B3a ii (PDF page 55, 2 lines, from ''B3a ii. will not be
-    discriminated against on the basis of status as a member of a special'') and B3a v (PDF page 56, 2 lines, from ''B3a v. will be provided instruction and
-    work-based learning opportunities in integrated'', ending ''(Section 122(d)(9) of Perkins V)''). The owner has not ruled whether such lines stay as headings,
-    go with their labels, or are cut inside the line. The PDF was fetched through the Fetcher on 2026-12-05 (HTTP 200, 2,390,193 bytes, sha256 082b98b8b4feae7b7fbbfb941686135b04caec73a6148c9c7a753ef9ab9f04dc);
-    its snapshot is kept at _meta/snapshots/ny-perkins-plan-b.pdf (the same file as the other four blocks'' snapshots), and the module''s cut of this block
-    is tested, so the block can become a document once the owner rules.'
   why_relevant: 'New York files Perkins alone (WIOA 2024 is combined without Perkins, per the ticket), so the plan of record is the Education
     Department''s own posted PDF (spec, Perkins plans 1, 4). The 90-page file marks the Plan Guide''s blocks, so it is cut at its own block headings
     (spec, Perkins plans 1); this document is Part B of the plan: the state''s workforce development activities, its vision and strategy, the
@@ -115,6 +105,7 @@ sources:
     section_start: B. PROGRAM ADMINISTRATION AND IMPLEMENTATION
     section_end_before: C. FISCAL RESPONSIBILITY
 - id: ny-perkins-plan-c
+  sha256: "010f87b626e1b94b18296f41df89c514353f4dcc1f0951e2710b340247d5d13f"
   url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/final-revised-perkins-v-new-york-states-four-year-plan.pdf
   format: pdf
   citation: 'New York State Perkins V Plan: 2020-21 to 2023-2024, Part C'
@@ -137,16 +128,6 @@ sources:
   - level-postsecondary
   - level-adult
   - level-middle-grades
-  stub: true
-  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2), as the
-    wave 7 and 8 stubs were. After src/states/new-york.py removes every Guide prompt line it can tell apart by place and type on the PDF page, this block
-    still carries Guide prompt wording that the plan sets in its heading type (19-point italic) on the same printed line as the plan''s own label, so removing
-    whole lines would also remove the state''s label, and the shared reader (src/perkins_pdf.py) removes whole lines only. The lines: C2a (PDF page 60, 4
-    lines, from ''C2a.Secondary: among career and technical education at the secondary level, or career and'') and C2b (PDF page 60, 4 lines, from ''C2b and
-    among any consortia that may be formed among secondary schools and eligible'', ending ''(Section 122(d)(8) of Perkins V)''). The owner has not ruled whether
-    such lines stay as headings, go with their labels, or are cut inside the line. The PDF was fetched through the Fetcher on 2026-12-05 (HTTP 200, 2,390,193
-    bytes, sha256 082b98b8b4feae7b7fbbfb941686135b04caec73a6148c9c7a753ef9ab9f04dc); its snapshot is kept at _meta/snapshots/ny-perkins-plan-c.pdf (the same
-    file as the other four blocks'' snapshots), and the module''s cut of this block is tested, so the block can become a document once the owner rules.'
   why_relevant: 'New York files Perkins alone (WIOA 2024 is combined without Perkins, per the ticket), so the plan of record is the Education
     Department''s own posted PDF (spec, Perkins plans 1, 4). The 90-page file marks the Plan Guide''s blocks, so it is cut at its own block headings
     (spec, Perkins plans 1); this document is Part C of the plan: how recipients are approved for funds, how section 111 funds are distributed
@@ -193,14 +174,12 @@ sources:
     whole lines would also remove the state''s label, and the shared reader (src/perkins_pdf.py) removes whole lines only. The lines: D3b (PDF page 68, 2
     lines, from ''D3 b an explanation for the State determined levels of performance that meet each of the'', ending ''(Section 113(b)(3)(A)(i)(III) of Perkins
     V)''), and the footnote line ''27 statutory requirements for consultation on State determined performance levels under section 113(b)(3)(B) of Perkins
-    V) are:'', which is the tail of the removed D3a prompt sentence and now opens the footnote to Text Box 7. The owner has not ruled whether such lines stay
-    as headings, go with their labels, or are cut inside the line. Open question for the owner, not guessed: on PDF page 73 the module removes the italic
+    V) are:'', which is the tail of the removed D3a prompt sentence and now opens the footnote to Text Box 7. The owner has ruled on the heading lines (owner decision of 2026-12-09, "Keep the plan"): they are kept as published, so D3b is not what holds this block back. Classified on 2026-12-09, heading lines (H) and body lines (P): D3b is H (set in the heading type behind the plan''s own label, kept as published); the footnote line is P (the Guide''s prompt wording outside the heading type, in 14-point footnote type, no label, not the state''s text, and a whole-line cut cannot take it out without the footnote the state printed), and it holds the block back (PDF page 67). Open question for the owner, not guessed: on PDF page 73 the module removes the italic
     D5 prompt, whose last printed line is ''V) (minimum required set-asides, technical assistance)'' after the citation ''(Section 122(d)(11) of Perkins''.
     The phrase ''(minimum required set-asides, technical assistance)'' follows the citation on the same line and may be NYSED''s own annotation and not Guide
     wording; a whole-line removal cannot keep it, and no copy of the Plan Guide is fetched in this repo to settle it. The PDF was fetched through the Fetcher
     on 2026-12-05 (HTTP 200, 2,390,193 bytes, sha256 082b98b8b4feae7b7fbbfb941686135b04caec73a6148c9c7a753ef9ab9f04dc); its snapshot is kept at _meta/snapshots/ny-perkins-plan-d.pdf
-    (the same file as the other four blocks'' snapshots), and the module''s cut of this block is tested, so the block can become a document once the owner
-    rules.'
+    (the same file as the other four blocks'' snapshots), and the module''s cut of this block is tested. The module refuses this block while the footnote line is in its text (src/states/new-york.py check_identity), so it becomes a document only when the footnote line and the page 73 phrase are settled.'
   why_relevant: 'New York files Perkins alone (WIOA 2024 is combined without Perkins, per the ticket), so the plan of record is the Education
     Department''s own posted PDF (spec, Perkins plans 1, 4). The 90-page file marks the Plan Guide''s blocks, so it is cut at its own block headings
     (spec, Perkins plans 1); this document is Part D of the plan: the program quality indicator, the state determined performance levels and the

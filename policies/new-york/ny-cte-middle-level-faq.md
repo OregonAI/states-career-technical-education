@@ -100,7 +100,7 @@ Individuals who have significant work experience, education, and/or credentials 
 Middle Level CTE Data
 How should middle school CTE course data be reported?
 Depending on the grade level and CTE content area of the course and teacher, courses should be reported as follows. Please note that as of the 2020-21 school year, the BEDS course code reporting system has been replaced, and schools will be reporting using SCED codes to report course-level data.
-CTE MIDDLE LEVEL COURSES | 
+CTE MIDDLE LEVEL COURSES |
 Code | Description
 68004 | CTE Middle Level Introduction to Agriculture 5-6
 62002 | CTE Middle Level Introduction to Business 5-6

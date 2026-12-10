@@ -125,6 +125,13 @@ import yaml
 CITED = re.compile(r"\(Section\s+\d+\s*\([a-z]\)[^)]*(?:\([^)]*\))*[^)]*of Perkins V\)\.?\s*$")
 
 
+# the one printed line in each of these heading runs that closes on a section citation (the lines the owner's decision of 2026-12-09 keeps)
+HELD_HEADING_LINES = {
+    "ny-perkins-plan-b": {"settings that support competitive, integrated employment. (Section 122(d)(9) of Perkins V)"},
+    "ny-perkins-plan-c": {"skills needed to succeed in the workplace. (Section 122(d)(8) of Perkins V)"},
+}
+
+
 def held_plan_documents():
     seed = yaml.safe_load((ROOT / "_meta" / "sources" / "new-york.yml").read_text(encoding="utf-8"))["sources"]
     held = [s["id"] for s in seed if s["doc_type"] == "perkins_plan" and not s.get("stub") and not s.get("watch_only")]
@@ -146,6 +153,7 @@ def test_no_line_ending_in_a_perkins_section_citation_survives_in_a_held_plan_do
     for sid, text in held.items():
         body = text.split("## Full text", 1)[1].split("## Curator notes", 1)[0]
         allowed = statutory_assurances(body) if sid.endswith("-forms") else set()
+        allowed |= HELD_HEADING_LINES.get(sid, set())             # owner decision 2026-12-09: kept as the state published them
         left = [line.strip() for line in body.splitlines() if CITED.search(line) and line not in allowed]
         assert not left, (sid, left)
 
@@ -156,3 +164,112 @@ def test_the_citation_test_sees_what_it_is_meant_to_see():
     assert CITED.search("statutory requirements in (Section 113(b)(3)(A)(i)(III) of Perkins V)")
     assert CITED.search("juvenile justice facilities. (Section 122 (d)(13)(D) of Perkins V)")
     assert not CITED.search("The state meets Section 113(b)(3)(A)(i)(III) of Perkins V inasmuch as they")
+
+
+# ---- heading lines that carry the Plan Guide's wording (owner decision 2026-12-09, "Keep the plan") --------------------------
+# H: the plan prints a clause of the Guide's prompt in its heading type, behind its own label. The decision: the block is held as a
+# document with those lines kept as published. P: Guide wording outside the heading type (14 pt footnote type), which is not the state's text: the block stays a stub.
+import importlib
+
+from src import ingest, perkins_pdf
+
+NY = importlib.import_module("src.states.new-york")
+SEED = {s["id"]: s for s in yaml.safe_load((ROOT / "_meta" / "sources" / "new-york.yml").read_text(encoding="utf-8"))["sources"]}
+H_LINES = {
+    "b": ["B2c. i-vii Describe how the eligible agency will\u2014",
+          "B3a i. will be provided with equal access to activities assisted under this Act;",
+          "B3a ii. will not be discriminated against on the basis of status as a member of a special\npopulation;",
+          "B3a v. will be provided instruction and work-based learning opportunities in integrated\n"
+          "settings that support competitive, integrated employment. (Section 122(d)(9) of Perkins V)"],
+    "c": ["C2a.Secondary: among career and technical education at the secondary level, or career and\ntechnical education at the "
+          "postsecondary and adult level, or both, including how such\ndistribution will most effectively provide students with the "
+          "skills needed to succeed in the\nworkplace;",
+          "C2b and among any consortia that may be formed among secondary schools and eligible\ninstitutions, and how funds will be "
+          "distributed among the members of the consortia, including\nthe rationale for such distribution and how it will most "
+          "effectively provide students with the\nskills needed to succeed in the workplace. (Section 122(d)(8) of Perkins V)"],
+}
+P_LINE_D = "27 statutory requirements for consultation on State determined performance levels under section 113(b)(3)(B) of Perkins V) are:"
+
+
+def run_text(block_text):
+    """The text with each printed line stripped of its indent and trailing space, as a reader sees a heading run."""
+    return "\n".join(line.strip() for line in block_text.splitlines())
+
+
+def test_the_plan_prints_seven_heading_lines_that_carry_guide_wording_and_the_module_names_the_ones_it_keeps():
+    runs = NY.plan_heading_runs(PLAN)
+    assert [(page, run[0][:11]) for page, run in runs] == [
+        (39, "B2c. i-vii "), (52, "B3a i. will"), (55, "B3a ii. wil"), (56, "B3a v. will"), (60, "C2a.Seconda"), (60, "C2b and amo"),
+        (68, "D3 b an exp")]
+    assert {start: [page for page, _ in lines] for start, lines in NY._KEPT_HEADING_LINES.items()} == {
+        B["section_start"]: [39, 52, 55, 56], C["section_start"]: [60, 60], D["section_start"]: [68]}
+
+
+def test_blocks_b_and_c_keep_every_heading_line_exactly_as_the_plan_prints_it():
+    for k, block in (("b", B), ("c", C)):
+        text = run_text(read(block))
+        for line in H_LINES[k]:
+            assert line in text, line
+
+
+def test_a_heading_line_cut_would_have_taken_the_states_label_with_it_so_the_lines_are_kept_not_removed():
+    assert "B3a ii. will not be discriminated" in read(B) and "C2b and among any consortia" in read(C)
+
+
+def src_of(k):
+    return {**SEED[f"ny-perkins-plan-{k}"], "stub": False}
+
+
+def test_a_block_with_heading_lines_that_carry_guide_wording_is_derived_when_the_decision_stands():
+    for k in "bc":
+        fmt, text = ingest.derive(src_of(k), PLAN)
+        assert fmt == "pdf" and text == read(B if k == "b" else C)
+
+
+def test_the_conversion_notes_say_the_heading_lines_carry_guide_wording_as_published_and_name_them():
+    for k, labels in (("b", ("B2c. i-vii", "B3a i.", "B3a ii.", "B3a v.", "PDF pages 39, 52, 55 and 56")),
+                      ("c", ("C2a.", "C2b", "PDF page 60"))):
+        src = src_of(k)
+        fmt, text = ingest.derive(src, PLAN)
+        notes = " ".join(ingest.conversion_notes(src, fmt, text).split())
+        assert "carry the federal Plan Guide's wording as the state published them" in notes, k
+        assert "owner decision of 2026-12-09" in notes, k
+        for label in labels:
+            assert label in notes, (k, label)
+        assert "stays in the text" not in notes, k
+
+
+def test_block_a_and_the_forms_have_no_such_line_and_say_nothing_about_them():
+    for sid in ("ny-perkins-plan-a", "ny-perkins-plan-forms"):
+        src = SEED[sid]
+        fmt, text = ingest.derive(src, PLAN)
+        assert "heading lines" not in ingest.conversion_notes(src, fmt, text)
+
+
+def test_block_d_stays_a_stub_because_a_prompt_tail_in_body_type_is_left_in_its_footnote():
+    """P: PDF page 67 prints the tail of the removed D3 a prompt as the opening of a footnote. It is the Guide's wording and not the
+    state's, no label opens it, and no whole-line cut can take it out without cutting the footnote the state printed."""
+    assert P_LINE_D in read(D)
+    with pytest.raises(ValueError, match="27 statutory requirements") as e:
+        ingest.derive(src_of("d"), PLAN)
+    assert "stub" in str(e.value)
+
+
+def test_the_heading_lines_of_block_d_alone_would_not_have_kept_it_out():
+    assert [page for page, _ in NY.plan_heading_runs(PLAN) if page >= 66] == [68]
+    assert NY._KEPT_HEADING_LINES[D["section_start"]]
+
+
+def test_turning_the_decision_off_sends_blocks_b_and_c_back_to_stubs_and_leaves_a_and_the_forms(monkeypatch):
+    monkeypatch.setattr(perkins_pdf, "HEADING_LINES_KEPT", False)
+    for k in "bc":
+        with pytest.raises(ValueError, match="heading lines"):
+            ingest.derive(src_of(k), PLAN)
+    for sid in ("ny-perkins-plan-a", "ny-perkins-plan-forms"):
+        ingest.derive(SEED[sid], PLAN)
+
+
+def test_a_plan_whose_heading_lines_are_not_the_ones_the_module_names_is_refused(monkeypatch):
+    monkeypatch.setattr(NY, "_KEPT_HEADING_LINES", {**NY._KEPT_HEADING_LINES, B["section_start"]: []})
+    with pytest.raises(ValueError, match="heading lines"):
+        read(B)

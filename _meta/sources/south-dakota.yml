@@ -102,7 +102,18 @@ sources:
   - level-middle-grades
   recheck: quarterly
   stub: true
-  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2). The node was fetched through the Fetcher on 2026-12-04 (HTTP 200); the snapshot is kept at _meta/snapshots/sd-perkins-plan-c.html and is read with src/dol_portal.py OverlapPrompt. After the 2026-12 reader fix (#97) one Guide prompt is left in the text, the line ''4. If the eligible agency will award reserve funds to eligible recipients under section 112(c) of Perkins V, describe the process and criteria for awarding those funds.'' (South Dakota retyped it as an ordered list item). None of the four blocks'' prompts that the portal prints carries that item, so the reader has no wording to match it with and a rule cannot tell it from the state''s own words. A stub until the owner decides where the Guide''s reserve-funds prompt is taken from, or waives the rule for this block.'
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2). The node was
+    fetched through the Fetcher on 2026-12-04 (HTTP 200); the snapshot is kept at _meta/snapshots/sd-perkins-plan-c.html and is read with
+    src/dol_portal.py OverlapPrompt. After the 2026-12 reader fix (#97) one Guide prompt is left in the text, the line ''4. If the eligible agency will
+    award reserve funds to eligible recipients under section 112(c) of Perkins V, describe the process and criteria for awarding those funds.'' (South
+    Dakota retyped it as an ordered list item). None of the four blocks'' prompts that the portal prints carries that item, so the reader has no wording
+    to match it with and a rule cannot tell it from the state''s own words. A stub until the owner decides where the Guide''s reserve-funds prompt is
+    taken from, or waives the rule for this block. Classified on 2026-12-09 for the owner''s decision of the same day ("Keep the plan": a block held back
+    only because heading lines join the state''s own label to Plan Guide wording is held with those lines kept as published). H = a heading line the state
+    printed that mixes its own label with Guide wording; P = a Guide prompt or instruction in the body, retyped or pasted, that is not the state''s text.
+    Read from the kept snapshot with src/dol_portal.py as it stands. This block stays a stub: it has a P line. P (1 line, an ordered-list item numbered 4,
+    the Guide''s own item number, in plain type): ''4. If the eligible agency will award reserve funds to eligible recipients under section 112(c) of
+    Perkins V ...''. No line of this block is an H line.'
   why_relevant: 'Block II.C: how SD DOE approves eligible recipients, splits Perkins funds between secondary and postsecondary (the section 131 and 132 formulas, no waiver), allocates reserve funds, and the fiscal effort baseline ($636,852, a continuing level).' 
 - id: sd-perkins-plan-indicators
   sha256: "be6781573342e6818da416acc9c48b5794524d89c93ae9e7a51b6e0829522f9b"

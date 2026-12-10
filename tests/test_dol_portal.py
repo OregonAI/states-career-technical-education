@@ -202,3 +202,42 @@ def test_a_page_that_declares_iso_8859_1_is_read_as_windows_1252_as_browsers_do(
     end = raw.index(b">", at) + 1
     raw = raw[:end] + b"<p>The state\x92s own sentence.</p>" + raw[end:]
     assert "The state\u2019s own sentence." in dol_portal.portal_blocks_to_text(raw).splitlines()
+
+
+# ---- the stubbed plan blocks that hold P lines (owner decision 2026-12-09, "Keep the plan") ---------------------------------
+# A block held back only for heading lines that join the state's own label to the Guide's wording (H) is held with them kept as
+# published. These blocks print Guide wording in the body, behind the Guide's own item letters or numbers or as a pasted text box
+# (P), so they stay stubs. Each line is one the shared reader still prints from the kept snapshot and the seed reason names.
+import yaml
+
+_P_LINES = {
+    "oh-perkins-plan-d": ("ohio", ["a. the percentage of career-technical education concentrators (see Text Box 6",
+                                   "b. an explanation for the State determined levels of performance that meet each of the statutory requirements in Text Box 8."]),
+    "pa-perkins-plan-b": ("pennsylvania", ["G. Include a copy of the comprehensive local needs assessment template and/or guidelines"]),
+    "pa-perkins-plan-c": ("pennsylvania", ["(1) Identify and include at least one (1) of the following indicators", "7. Provide a written response to the comments"]),
+    "sd-perkins-plan-c": ("south-dakota", ["4. If the eligible agency will award reserve funds to eligible recipients under section 112(c) of Perkins V"]),
+    "tx-perkins-plan-b": ("texas", ["Text Box 1: Statutory Requirements for State plan Consultation", "1. IN GENERAL.", "Text Box 2: Required Uses of State Leadership Funds"]),
+    "tx-perkins-plan-c": ("texas", ["1. each eligible recipient will enhance academic achievement;", "6. If the eligible agency will award reserve funds"]),
+    "va-perkins-plan-c": ("virginia", ["II.C.8. If the eligible agency will award reserve funds to eligible recipients under section 112 (c) of Perkins V"]),
+}
+
+
+@pytest.mark.parametrize("sid", sorted(_P_LINES))
+def test_a_block_that_prints_guide_wording_in_its_body_stays_a_stub_and_its_reason_names_the_lines(sid):
+    state, lines = _P_LINES[sid]
+    root = Path(__file__).resolve().parent.parent
+    entry = next(s for s in yaml.safe_load((root / "_meta" / "sources" / f"{state}.yml").read_text(encoding="utf-8"))["sources"] if s["id"] == sid)
+    assert entry["stub"] is True and not (root / "perkins-plans" / state / f"{sid}.md").exists()
+    reason = " ".join(entry["stub_reason"].split())
+    assert "Classified on 2026-12-09" in reason and "owner's decision" in reason and "stays a stub" in reason
+    printed = [line.strip() for line in dol_portal.portal_to_text(page(sid), dol_portal.OverlapPrompt()).splitlines()]
+    for line in lines:
+        assert any(p.startswith(line) for p in printed), line          # the reader prints it, so the block is not clean
+        assert line in reason, line                                    # and the stub names it
+
+
+def test_a_text_that_prints_an_escaped_entity_is_mirrored_as_printed_not_unescaped_twice():
+    """The page source `&amp;lt;` is the text `&lt;`; reading it once more would write `<`."""
+    raw = (b'<html><head><title>Plan: X - 0a1b2c3d-0a1b-0a1b-0a1b-0a1b2c3d4e5f | WIOA State Plan Portal</title></head>'
+           b'<body><h3>a. Block</h3><div class="plan-answer__value"><p>Use &amp;lt;b&amp;gt; for bold</p></div></div></body></html>')
+    assert dol_portal.portal_blocks_to_text(raw).splitlines()[-1] == "Use &lt;b&gt; for bold"

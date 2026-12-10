@@ -294,6 +294,26 @@ sources:
   slice:
     section_start: (h) (1) With the advice of the State Superintendent
     section_end_before: (i) (1) With the advice of the State Superintendent
+- id: md-ed-18-1801-to-18-1809
+  sha256: "f6092206bd22020b9f8e803428bd6069f41c4112e1ceccdf8260d765ccffa4ad"
+  url: https://mgaleg.maryland.gov/2027RS/Statute_Web/ged/ged.pdf
+  format: pdf
+  citation: Annotated Code of Maryland, Education Article, §§ 18-1801 to 18-1809
+  title: Education Article §§ 18-1801 to 18-1809
+  identity_text: §18–1801.
+  doc_type: statute
+  jurisdiction: maryland
+  issuing_body: Maryland General Assembly (Annotated Code of Maryland, Education Article)
+  tags:
+  - work-based-learning
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: monthly
+  slice:
+    section_start: §18–1801.
+    section_end_before: §18–1901.
+  why_relevant: 'Title 18, Subtitle 18 (Apprenticeship Incentive Program and Youth Apprenticeship Program): grants, made by the Maryland Department of Labor with the State Superintendent of Schools and the Secretary of Higher Education, for a "youth apprenticeship program approved by the State Superintendent of Schools that involves students attending the public schools of the State" (18-1803(b)(2)), to "Foster the expansion of structured, school-to-work transition programs that link secondary school applied learning experiences with" skilled jobs and "Postsecondary technical and occupational work experiences" (18-1803(c)(1)) and to support "competency based instructional programs that encompass secondary and postsecondary institutions" (18-1803(c)(4)). Held by the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml): it governs youth apprenticeship as part of a secondary and postsecondary program. The grant program is run by the Department of Labor and its grants also go to employers, unions and sponsors of registered apprenticeship (18-1803(a), (b)(1)), which is labour-side; the supervisor ruled the subtitle in as one run on the strength of 18-1803(b)(2) and (c), and the owner may reverse it. Cut from the Education Article PDF the Legislature publishes (the address recorded in this seed list since 2026-12-04; one request on 2026-12-09, 200), kept as this entry''s snapshot.'
 - id: md-comar-13a-04-02-01
   sha256: "38c734997f470b400923af457a02397f2c9f96954161db7bf3222d6536c87238"
   url: https://regs.maryland.gov/us/md/exec/comar/13A.04.02.01
@@ -701,9 +721,7 @@ left_out:
 - text: 'Education Article section 7-127 (Career Counseling Program for Middle and High School Students, fetched as part of the
     PDF above): a counselling program for all students whose only CTE link is that the CTE Committee evaluates local career counselling
     agreements. The owner may include it as career advising.'
-- text: 'Education Article apprenticeship and workforce provisions: 6-120, 6-126, 11-212, 18-1801 to 18-1808 (Apprenticeship Incentive
-    Program and youth apprenticeship), 18-2706 (registered teacher apprenticeships) and 18-3301 to 18-3304 (apprenticeship scholarships).
-    Apprenticeship law and registration are in no corpus (spec, Out). 18-3503 and 18-3601 to 18-3607 (workforce and cybersecurity
+- text: 'Education Article apprenticeship and workforce provisions, read in full on 2026-12-09 under the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml) in the Education Article PDF the Legislature links (the address was already recorded in this seed list; one request, 200; the PDF is kept as the snapshot of md-ed-18-1801-to-18-1809, so every sentence quoted here can be checked in it). The first record of these sections said their text was not read and offered to read them by building one page address each from the address pattern; that offer is withdrawn, because one request to the PDF read them all. The seed named 12 sections (6-120, 6-126, 11-212, 18-1801 to 18-1808, 18-2706), not 13; 18-1809 closes the same subtitle and was read too. IN: 18-1801 to 18-1809 (Apprenticeship Incentive Program and Youth Apprenticeship Program), held as md-ed-18-1801-to-18-1809; the deciding sentence is 18-1803(b)(2), "A youth apprenticeship program approved by the State Superintendent of Schools that involves students attending the public schools of the State", with (c)(1), "link secondary school applied learning experiences with ... Postsecondary technical and occupational work experiences"; the grants also reach employers and unions (18-1803(a)), which is labour-side, so this is the supervisor''s call and the owner may reverse it. OUT: 6-120 (teacher preparation practicum: "Each participant in an undergraduate and a graduate teacher preparation program shall complete a teacher training practicum as a requirement for graduation"; a registered apprenticeship appears once, as prior learning for an early childhood teaching certificate, educator entry); 6-126 (initial teacher certificate: "Beginning on July 1, 2025, to qualify for an initial certificate an individual shall"; subsection (3)(ii) lets a Department-sponsored registered apprenticeship for teaching stand in for an assessment, educator entry); 11-212 (Workforce Pell Grant: "The purpose of this section is to implement the Workforce Pell Grant Program in the State", student aid, corpus 5); 18-2706 (the Teacher Development and Retention Fund: "There is a Teacher Development and Retention Fund"; the text prints no apprenticeship, so the earlier label "registered teacher apprenticeships" was the seed''s guess from a title, and the fund is educator entry); 18-3301 to 18-3304 (Workforce Development Sequence Scholarship: an award of up to $2,000 for "tuition, mandatory fees, other associated costs of attendance, or costs to participate in a registered apprenticeship program", student aid, corpus 5). Apprenticeship law and registration outside CTE programs is in no corpus (spec, Out). 18-3503 and 18-3601 to 18-3607 (workforce and cybersecurity
     scholarships paid to students) are student aid, corpus 5. 15-106.1 (aid for foster care recipients and homeless youth, defining
     ''vocational certificate'') is student aid.'
 - text: 'COMAR 13A.04.01 (Programs in Computer Science, Engineering, or Technology Education): regulation .01 (fetched 2026-12-04,
@@ -745,7 +763,7 @@ left_out:
     the address pattern the statutes page''s own script builds; only 2-205 and 21-203 are printed as links in a fetched page, the
     other twelve addresses were built from that pattern, and each snapshot prints its own address in its share links, which is how
     each was verified; the owner should accept this deviation from the printed-addresses rule). mgaleg.maryland.gov has no robots.txt (404). The Education Article
-    PDF was read once for discovery only and is not mirrored; the other articles (Labor and Employment Article Title 11, Subtitle
+    PDF was read once on 2026-12-04 for discovery; on 2026-12-09 it was fetched again (one request, 200) and is kept as the snapshot of md-ed-18-1801-to-18-1809, from which that one run of sections is cut (the rest of the article is not mirrored); the other articles (Labor and Employment Article Title 11, Subtitle
     5, which creates the Governor''s Workforce Development Board, and Title 9 apprenticeship law) were not fetched.'
 - text: 'Pages of www.maryland.gov (the State''s portal: its home page, government documents, public records, state government,
     state agencies and education pages) were read once, only to find the Library of Maryland Regulations address and the agencies''

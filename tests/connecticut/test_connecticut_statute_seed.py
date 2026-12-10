@@ -11,7 +11,7 @@ STATUTES = [s for s in SEED["sources"] if s["doc_type"] == "statute"]
 CHAPTER = "https://www.cga.ct.gov/current/pub/chap_164.htm"
 SUPPLEMENT = "https://www.cga.ct.gov/2026/sup/chap_164.htm"
 # Held from the chapter page (revised to January 1, 2025), in the page's order.
-SECTIONS = ["10-18e", "10-20a", "10-20b", "10-20c", "10-20d", "10-20e", "10-21a", "10-21g", "10-21n", "10-64", "10-65",
+SECTIONS = ["10-18e", "10-20a", "10-20b", "10-20c", "10-20d", "10-20e", "10-21a", "10-21g", "10-21k", "10-21n", "10-21p", "10-64", "10-65",
             "10-65b", "10-95", "10-95a", "10-95e", "10-95h", "10-95i", "10-95j", "10-95k", "10-95l", "10-95n", "10-95o",
             "10-95p", "10-95q", "10-95s", "10-95t", "10-95u", "10-96c", "10-97", "10-97a", "10-97b", "10-98a", "10-99",
             "10-99f", "10-99g", "10-99h", "10-99i"]
@@ -20,13 +20,17 @@ SECTIONS = ["10-18e", "10-20a", "10-20b", "10-20c", "10-20d", "10-20e", "10-21a"
 FROM_SUPPLEMENT = ["10-21j", "10-95r", "10-95v", "10-95w", "10-98b"]
 
 
+# Held by the apprenticeship scope rule alone (_meta/domain.yml, owner decision 2026-12-09); neither prints a term of cte_terms.
+HELD_BY_THE_RULE_ALONE = {"10-21k", "10-21p"}
+
+
 def _number(s):
     return s["citation"].rsplit(" ", 1)[1]
 
 
 def test_the_sections_are_held_not_stubbed_and_each_is_cut_from_the_page_that_has_its_current_text():
     assert sorted(_number(s) for s in STATUTES) == sorted(SECTIONS + FROM_SUPPLEMENT)
-    assert len(STATUTES) == 42
+    assert len(STATUTES) == 44
     for s in STATUTES:
         assert not s.get("stub") and "stub_reason" not in s and s["format"] == "html", s["id"]
         assert s["id"] == "ct-statute-" + _number(s)
@@ -85,6 +89,8 @@ def test_every_held_section_prints_a_cte_term_in_its_own_text_not_only_in_its_hi
     """The inclusion test (_meta/domain.yml): a provision counts as CTE when it uses a term of cte_terms."""
     terms = yaml.safe_load((ROOT / "_meta" / "domain.yml").read_text(encoding="utf-8"))["cte_terms"]
     for s in STATUTES:
+        if _number(s) in HELD_BY_THE_RULE_ALONE:   # owner decision 2026-12-09: the apprenticeship rule alone decides, not the term test
+            continue
         if s["id"] == "ct-statute-10-65":      # seeded 2026-12-04 (#99): its body names "agricultural science and technology
             continue                           # education centers" and prints "vocational" only in its History note; the owner's call
         text = (ROOT / "_meta" / "snapshots" / f"{s['id']}.txt").read_text(encoding="utf-8")
@@ -129,5 +135,19 @@ def test_the_apprenticeship_scope_open_question_is_closed_by_the_rule_and_cites_
     assert "apprenticeship scope rule" in LEFT_OUT and "_meta/domain.yml" in LEFT_OUT
     assert {"10-21j", "10-21n"} <= {_number(s) for s in STATUTES}
     flat = " ".join(LEFT_OUT.split())
-    assert "left out on the term test" in flat and "the rule alone may hold 10-21p; owner to confirm" in flat
+    assert "left out on the term test" not in flat and "owner to confirm" not in flat
     assert "Left out under it" not in flat
+
+
+def test_10_21k_and_10_21p_are_held_by_the_rule_alone_each_cut_from_the_held_chapter_page_with_the_deciding_sentence():
+    held = {_number(s): s for s in STATUTES}
+    for n, end, sentence in [
+            ("10-21k", "Sec. 10-21l.", "on-site and apprenticeship training, and (iii) course credit"),
+            ("10-21p", "Sec. 10-21q.", "incorporates a preapprenticeship program in the curriculum for grades nine to twelve")]:
+        s = held[n]
+        assert s["url"] == CHAPTER and s["slice"] == {"section_start": f"Sec. {n}.", "section_end_before": end}
+        assert "work-based-learning" in s["tags"] and "level-secondary" in s["tags"]
+        assert "apprenticeship scope rule" in s["why_relevant"] and "2026-12-09" in s["why_relevant"]
+        assert sentence in (ROOT / "_meta" / "snapshots" / f"{s['id']}.txt").read_text(encoding="utf-8")
+        assert " ".join(s["why_relevant"].split()).count(sentence) == 1, n
+    assert "10-21k" in LEFT_OUT and "10-21p" in LEFT_OUT and "owner decision 2026-12-09" in LEFT_OUT

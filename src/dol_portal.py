@@ -8,8 +8,8 @@ Two readers, because the portal's answer markup was read two ways before it was 
   Georgia, Minnesota). The portal prints the federal Plan Guide's prompt apart from the answer (`div.plan-description`),
   and some states pasted it into their answer as well; `prompt` is the state's rule for leaving such text out
   (docs/spec.md, Perkins plans 2), or None to keep every word of the answer (Arkansas).
-* `portal_blocks_to_text` reads the answer as a stream of lines, with the page title for its first line
-  (Delaware, Idaho)."""
+* `portal_blocks_to_text` reads the answer with the same tree reader, with the page title for its first line; a bulleted item
+  opens with a dot (`html_reader.dot_bullets`), as Delaware's and Idaho's blocks have always printed it (Delaware, Idaho)."""
 from __future__ import annotations
 
 import difflib
@@ -17,7 +17,6 @@ import html as html_mod
 import itertools
 import re
 from dataclasses import dataclass
-from html.parser import HTMLParser
 
 from src import html_reader as hr
 from src.ingest_common import _squash
@@ -261,58 +260,14 @@ class OverlapPrompt:
 
 # ---- the page title and the answer as a stream of lines ---------------------------------------------------
 
+def _text_line(s: str) -> str:
+    """A line of the parsed tree: its entities are already decoded, so they are not decoded a second time."""
+    return " ".join(s.replace("\xa0", " ").replace("​", "").split())
+
+
 def _clean_line(s: str) -> str:
-    return " ".join(html_mod.unescape(s).replace("\xa0", " ").replace("​", "").split())
-
-
-class BlockLines(HTMLParser):
-    """The portal's answer markup as lines: one line per paragraph or list item; an `ol` item is numbered (from its
-    list's `start`, which the portal writes as `<ol start="n">` for each item) and a `ul` item bulleted, as the browser
-    shows them; a table row is one line, its cells joined by a bar."""
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.lines: list[str] = [""]
-        self.lists: list[list] = []
-        self.marker = ""
-        self.cells = 0
-
-    def _break(self):
-        if self.lines[-1] != "":
-            self.lines.append("")
-
-    def handle_starttag(self, tag, attrs):
-        if tag in ("ul", "ol"):
-            self._break()
-            # an `ol start="n"` numbers its first item n (the portal writes each item as its own list)
-            self.lists.append([tag, hr.list_start(dict(attrs).get("start")) - 1 if tag == "ol" else 0])
-        elif tag == "li":
-            self._break()
-            kind = self.lists[-1] if self.lists else ["ul", 0]
-            kind[1] += 1
-            self.marker = f"{kind[1]}. " if kind[0] == "ol" else "• "
-            self.lines[-1] = self.marker
-        elif tag in ("td", "th"):
-            if self.cells:
-                self.lines[-1] += " | "      # a table row is one line, its cells joined by a bar
-            self.cells += 1
-        elif tag in ("p", "div", "br", "tr", "table"):
-            self.cells = 0
-            self._break()
-
-    def handle_endtag(self, tag):
-        if tag in ("ul", "ol") and self.lists:
-            self.lists.pop()
-        if tag == "li" and self.lines[-1].replace("\xa0", " ").strip() == self.marker.strip():
-            self.lines[-1] = ""          # an empty list item: its marker is ours, not the source's
-        if tag in ("p", "li", "div", "tr", "ul", "ol", "table"):
-            self._break()
-
-    def handle_data(self, data):
-        self.lines[-1] += data
-
-    def text_lines(self) -> list[str]:
-        return [l for l in (_clean_line(x) for x in self.lines) if l]
+    """A string cut from the page source by a regular expression (the title, the heading): decode its entities once."""
+    return _text_line(html_mod.unescape(s))
 
 
 _PORTAL_TITLE_TAIL = re.compile(r" - [0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12} \| WIOA State Plan Portal$")
@@ -335,7 +290,6 @@ def portal_blocks_to_text(raw: bytes) -> str:
     if at < 0 or not heading:
         raise ValueError("no answer (plan-answer__value) or block heading in the plan-portal page")
     end = page.find("</div>", at)
-    parser = BlockLines()
-    parser.feed(page[page.index(">", at) + 1:end])
+    lines = hr.render(hr.parse_text(page[page.index(">", at) + 1:end]), marker=hr.dot_bullets, trim=_text_line)
     head = [title] + ([_clean_line(mod.group(1))] if mod else []) + [_clean_line(re.sub(r"<[^>]+>", "", heading.group(1)))]
-    return "\n".join(head + parser.text_lines()) + "\n"
+    return "\n".join(head + lines) + "\n"

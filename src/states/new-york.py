@@ -75,6 +75,44 @@ _PLAN_BLOCKS = {                                    # the markers the plan's blo
 }
 
 
+# Heading lines that carry the Guide's wording (H): the plan sets a clause of a Guide prompt in its heading type behind its own label,
+# and a line cut cannot take the words out without the label. Owner decision 2026-12-09 ("Keep the plan"): a block held back only for
+# such lines is held as a document with them kept as published (`perkins_pdf.HEADING_LINES_KEPT` is the one switch). The rule that
+# finds them is `perkins_pdf.heading_guide_lines`; this table is what was read by eye from the plan, per block, as (PDF page, first
+# printed line), and a plan whose lines differ from it is refused: the PDF changed, and what is kept would be a guess.
+_KEPT_HEADING_LINES = {
+    "B. PROGRAM ADMINISTRATION AND IMPLEMENTATION": [
+        (39, "B2c. i-vii Describe how the eligible agency will\u2014"),
+        (52, "B3a i. will be provided with equal access to activities assisted under this Act;"),
+        (55, "B3a ii. will not be discriminated against on the basis of status as a member of a special"),
+        (56, "B3a v. will be provided instruction and work-based learning opportunities in integrated")],
+    "C. FISCAL RESPONSIBILITY": [
+        (60, "C2a.Secondary: among career and technical education at the secondary level, or career and"),
+        (60, "C2b and among any consortia that may be formed among secondary schools and eligible")],
+    "PART D: ACCOUNTABILITY FOR RESULTS": [
+        (68, "D3 b an explanation for the State determined levels of performance that meet each of the")],
+}
+# Guide wording outside the heading type (P; a footnote, 14 pt), which is not the state's text and which no whole-line cut can take out of the page without the
+# footnote the state printed with it: a block that prints one is not held (it stays a stub). PDF page 67: the tail of the removed
+# D3 a prompt opens the footnote to Text Box 7.
+_PROMPT_LEFTOVERS = {
+    "PART D: ACCOUNTABILITY FOR RESULTS": [
+        "27 statutory requirements for consultation on State determined performance levels under section 113(b)(3)(B) of Perkins V) are:"],
+}
+
+
+_HEADING_POINTS = 18       # the type the plan sets its own headings in: 18 points and up (its prompts and answers are 17)
+
+
+def plan_heading_runs(raw: bytes) -> list[tuple[int, list[str]]]:
+    """Every heading line of the plan that carries the Guide's wording (`perkins_pdf.heading_guide_lines`), as (PDF page, its printed
+    lines), in page order."""
+    xml = perkins_pdf.pdftohtml_xml(raw)
+    heading = perkins_pdf.heading_type(xml, _HEADING_POINTS)
+    return [(page, run) for page, els in perkins_pdf.by_page(perkins_pdf.elements(xml)).items()
+            for run in perkins_pdf.heading_guide_lines(els, heading)]
+
+
 def _prompt_keys(raw: bytes) -> list[tuple[int, list[str]]]:
     by_page = perkins_pdf.by_page(perkins_pdf.elements(perkins_pdf.pdftohtml_xml(raw)))
     out = []
@@ -105,6 +143,12 @@ def plan_pdf_to_text(raw: bytes, slice_: dict) -> str:
     pages = perkins_pdf.remove_prompt_lines(pages, _prompt_keys(raw))
     lines = [line.rstrip() for line in "\n".join(pages).split("\n")]
     a, b = perkins_pdf.cut_lines(lines, slice_, END_OF_FILE)
+    held = {perkins_pdf.key(line) for line in lines[a:b] if line.strip()}
+    found = [(page, run[0]) for page, run in plan_heading_runs(raw) if perkins_pdf.key(run[0]) in held]
+    named = [(page, line) for page, line in _KEPT_HEADING_LINES.get(slice_["section_start"], [])]
+    if [(p, perkins_pdf.key(l)) for p, l in found] != [(p, perkins_pdf.key(l)) for p, l in named]:
+        raise ValueError(f"the plan's heading lines that carry the Guide's wording in {slice_['section_start']!r} are "
+                         f"{[(p, l[:30]) for p, l in found]}, not the {len(named)} this reader names: the PDF changed")
     return re.sub(r"\n{3,}", "\n\n", "\n".join(lines[a:b])).strip("\n") + "\n"
 
 
@@ -130,6 +174,15 @@ def check_identity(src, text, what_is):
     if not opening.startswith(_squash(src["identity_text"])):
         raise ValueError(f"{src['id']}: {what_is} is not the cited instrument: the cut opens {opening[:80]!r}, not "
                          f"{src['identity_text']!r}")
+    if src["doc_type"] == "perkins_plan":
+        start = src["slice"]["section_start"]
+        for line in _PROMPT_LEFTOVERS.get(start, []):
+            if any(perkins_pdf.key(l) == perkins_pdf.key(line) for l in text.splitlines()):
+                raise ValueError(f"{src['id']}: the block prints Guide prompt wording outside the heading type (a footnote) that is not the state's text "
+                                 f"({line[:60]!r}, PDF page 67): it stays a stub")
+        if _KEPT_HEADING_LINES.get(start) and not perkins_pdf.HEADING_LINES_KEPT:
+            raise ValueError(f"{src['id']}: the block holds heading lines that carry the Plan Guide's wording and the owner's "
+                             f"decision of 2026-12-09 to keep them is off: it stays a stub")
     return True
 
 
@@ -206,9 +259,14 @@ def _plan_notes(sl: dict) -> str:
         out += (" One line the plan sets in bold, the Guide's instruction under A3 ('You must include a summary of the above "
                 "recommendations and the eligible agency's response to such recommendations in the State plan', PDF page 9), is "
                 "left out with them.")
-    else:
-        out += (" A Guide prompt that the plan sets in its heading type, on the same printed line as the plan's own label, is not "
-                "removed (a line cut cannot separate the two): it stays in the text.")
+    elif kept := _KEPT_HEADING_LINES.get(sl["section_start"]):
+        pages = [p for p, _ in kept]
+        where = ("PDF page " + str(pages[0]) if len(set(pages)) == 1
+                 else "PDF pages " + ", ".join(str(p) for p in sorted(set(pages))[:-1]) + " and " + str(sorted(set(pages))[-1]))
+        out += (" The plan sets a clause of the Guide's prompt in its heading type, on the same printed line as its own label, and a "
+                "line cut cannot separate the two. These heading lines carry the federal Plan Guide's wording as the state published "
+                "them, and are kept exactly as printed (owner decision of 2026-12-09, \"Keep the plan\"): "
+                + "; ".join(f"'{line}'" for _, line in kept) + f" ({where}; a line that wraps is kept whole).")
     return out
 
 

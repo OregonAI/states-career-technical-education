@@ -122,6 +122,14 @@ def test_a_table_with_a_header_cell_is_data_and_stays_one_line_per_row():
     assert html_reader.render(html_reader.parse(raw)) == ["Year | Rate", "2024 | 5 %"]
 
 
+def test_a_table_row_whose_last_cell_is_empty_ends_at_the_last_pipe_with_no_trailing_space():
+    """The cells are joined by ' | ', so an empty last cell used to leave `x | ` with a space at the line's end."""
+    raw = b"<table><tr><td>x</td><td></td></tr><tr><td>a</td><td></td><td>c</td></tr><tr><td></td><td>b</td></tr></table>"
+    lines = html_reader.render(html_reader.parse(raw))
+    assert lines == ["x |", "a |  | c", " | b"]
+    assert all(line == line.rstrip() for line in lines)
+
+
 def test_a_table_the_page_marks_as_presentation_is_layout_whatever_its_border():
     raw = b'<table role="presentation" border="1"><tr><td><p>one</p><p>two</p></td></tr></table>'
     assert html_reader.render(html_reader.parse(raw)) == ["one", "two"]
@@ -259,3 +267,9 @@ def test_a_marker_rewrite_that_returns_an_empty_string_writes_no_marker():
     """The `marker` contract: return the text to write, or "" to write none (the item is its text alone)."""
     page = "<ol><li>one</li><li>two</li></ol><ul><li>three</li></ul>"
     assert html_reader.render(html_reader.parse_text(page), marker=lambda lst, text: "") == ["one", "two", "three"]
+
+
+def test_dot_bullets_writes_a_bulleted_item_with_a_dot_and_leaves_a_numbered_one_alone():
+    """Colorado's, Idaho's and Delaware's documents print `• ` where the reader's own marker is `- ` (issue #108)."""
+    page = "<ul><li>one<ol><li>two</li></ol></li></ul>"
+    assert html_reader.render(html_reader.parse_text(page), marker=html_reader.dot_bullets) == ["• one", "  1. two"]
