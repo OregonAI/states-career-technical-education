@@ -23,3 +23,9 @@ def test_the_1999_ivy_tech_apprenticeship_decision_is_held_as_a_commission_polic
 def test_the_left_out_item_no_longer_says_not_decided_and_records_the_policies_page_request():
     assert "it is an owner decision whether to seed it as a policy" not in LEFT_OUT
     assert "owner decision 2026-12-09" in LEFT_OUT and "in-che-ivy-tech-apprenticeship-1999" in LEFT_OUT
+
+
+def test_the_1999_decision_records_that_its_listing_is_the_only_sign_it_is_in_force_and_that_it_names_1999_bodies():
+    note = " ".join(SOURCES["in-che-ivy-tech-apprenticeship-1999"]["currency_note"].split())
+    assert "only sign that it is in force is that listing" in note
+    assert "Ivy Tech State College" in note and "Bureau of Apprenticeship and Training" in note and "1999 names" in note
