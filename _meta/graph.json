@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1783,
+ "n_nodes": 1797,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -305,10 +305,22 @@
    "path": "statutes/connecticut/ct-statute-10-21j.md"
   },
   {
+   "id": "ct-statute-10-21k",
+   "title": "Pipeline for Connecticut's Future program",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-21k.md"
+  },
+  {
    "id": "ct-statute-10-21n",
    "title": "Aviation or aerospace apprenticeship training program",
    "doc_type": "statute",
    "path": "statutes/connecticut/ct-statute-10-21n.md"
+  },
+  {
+   "id": "ct-statute-10-21p",
+   "title": "Preapprenticeship grant program",
+   "doc_type": "statute",
+   "path": "statutes/connecticut/ct-statute-10-21p.md"
   },
   {
    "id": "ct-statute-10-64",
@@ -789,6 +801,12 @@
    "title": "1011.801 Workforce Development Capitalization Incentive Grant Program",
    "doc_type": "statute",
    "path": "statutes/florida/fl-fs-1011-801.md"
+  },
+  {
+   "id": "fl-fs-1011-802",
+   "title": "1011.802 Florida Pathways to Career Opportunities Grant Program",
+   "doc_type": "statute",
+   "path": "statutes/florida/fl-fs-1011-802.md"
   },
   {
    "id": "fl-fs-1011-81-2",
@@ -1923,6 +1941,12 @@
    "title": "Chapter 313: Career and Technical Education (20-A M.R.S. sections 8301 to 8468)",
    "doc_type": "statute",
    "path": "statutes/maine/me-ms-20a-ch313.md"
+  },
+  {
+   "id": "md-ed-18-1801-to-18-1809",
+   "title": "Education Article §§ 18-1801 to 18-1809",
+   "doc_type": "statute",
+   "path": "statutes/maryland/md-ed-18-1801-to-18-1809.md"
   },
   {
    "id": "md-ed-2-205-h",
@@ -3215,6 +3239,12 @@
    "path": "statutes/virginia/va-code-23-1-2904.md"
   },
   {
+   "id": "va-code-23-1-2907-2",
+   "title": "§ 23.1-2907.2. Registered apprenticeships; uniform instruction",
+   "doc_type": "statute",
+   "path": "statutes/virginia/va-code-23-1-2907-2.md"
+  },
+  {
    "id": "wa-rcw-28a-150-265",
    "title": "RCW 28A.150.265: Career and technical education funding allocations.",
    "doc_type": "statute",
@@ -3269,16 +3299,40 @@
    "path": "statutes/washington/wa-rcw-28a-300-380.md"
   },
   {
+   "id": "wa-rcw-28a-300-900",
+   "title": "RCW 28A.300.900: Registered preapprenticeship and youth apprenticeship recommendations.",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28a-300-900.md"
+  },
+  {
    "id": "wa-rcw-28a-410-050",
    "title": "RCW 28A.410.050: Baccalaureate and master's degree equivalency requirements for vocational instructors—Rules.",
    "doc_type": "statute",
    "path": "statutes/washington/wa-rcw-28a-410-050.md"
   },
   {
+   "id": "wa-rcw-28a-630-145",
+   "title": "RCW 28A.630.145: Regional apprenticeship preparation pilot program. (Expires June 30, 2027.)",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28a-630-145.md"
+  },
+  {
+   "id": "wa-rcw-28a-630-155",
+   "title": "RCW 28A.630.155: Regional apprenticeship preparation pilot program—Evaluation and report. (Expires June 30, 2027.)",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28a-630-155.md"
+  },
+  {
    "id": "wa-rcw-28a-700",
    "title": "Chapter 28A.700 RCW — Secondary Career and Technical Education",
    "doc_type": "statute",
    "path": "statutes/washington/wa-rcw-28a-700.md"
+  },
+  {
+   "id": "wa-rcw-28b-50-020",
+   "title": "RCW 28B.50.020: Purpose.",
+   "doc_type": "statute",
+   "path": "statutes/washington/wa-rcw-28b-50-020.md"
   },
   {
    "id": "wa-rcw-28b-50-252",
@@ -3321,6 +3375,12 @@
    "title": "106.01 Apprentice contracts. (6) RELATED INSTRUCTION.",
    "doc_type": "statute",
    "path": "statutes/wisconsin/wi-stat-106-01-6.md"
+  },
+  {
+   "id": "wi-stat-106-07",
+   "title": "106.07 Participation by high school seniors in apprenticeship programs.",
+   "doc_type": "statute",
+   "path": "statutes/wisconsin/wi-stat-106-07.md"
   },
   {
    "id": "wi-stat-106-12",
@@ -5555,6 +5615,12 @@
    "path": "policies/idaho/id-sboe-policy-vii-d.md"
   },
   {
+   "id": "in-che-ivy-tech-apprenticeship-1999",
+   "title": "Ivy Tech State College Industrial Apprenticeship Technology Programs: Key Academic Understandings",
+   "doc_type": "policy",
+   "path": "policies/indiana/in-che-ivy-tech-apprenticeship-1999.md"
+  },
+  {
    "id": "in-workforce-pell-policy",
    "title": "Workforce Pell: Indiana Policy and Technical Appendices",
    "doc_type": "policy",
@@ -7125,6 +7191,18 @@
    "title": "New York State Perkins V Plan: Plan Development and Consultation (Part A)",
    "doc_type": "perkins_plan",
    "path": "perkins-plans/new-york/ny-perkins-plan-a.md"
+  },
+  {
+   "id": "ny-perkins-plan-b",
+   "title": "New York State Perkins V Plan: Program Administration and Implementation (Part B)",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/new-york/ny-perkins-plan-b.md"
+  },
+  {
+   "id": "ny-perkins-plan-c",
+   "title": "New York State Perkins V Plan: Fiscal Responsibility (Part C)",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/new-york/ny-perkins-plan-c.md"
   },
   {
    "id": "ny-perkins-plan-forms",
@@ -9441,6 +9519,12 @@
    "title": "Career and Technical Education Endorsement Crosswalk",
    "doc_type": "procedure",
    "path": "procedures/new-jersey/nj-cte-endorsement-crosswalk.md"
+  },
+  {
+   "id": "nj-cte-pos-usdol-ra-verification",
+   "title": "Career and Technical Education (CTE) Program of Study (POS) US Department of Labor (USDOL) Registered Apprenticeship Verification Instructions",
+   "doc_type": "procedure",
+   "path": "procedures/new-jersey/nj-cte-pos-usdol-ra-verification.md"
   },
   {
    "id": "nj-cte-program-of-study-page",
