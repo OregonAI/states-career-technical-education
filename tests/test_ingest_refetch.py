@@ -16,7 +16,13 @@ from src import ingest as ing
 from src import states
 
 ROOT = Path(__file__).resolve().parent.parent
-TODAY = time.strftime("%Y-%m-%d")
+
+
+def today():
+    """The date now, read where a test uses it: a value fixed at import fails a gate run that crosses midnight."""
+    return time.strftime("%Y-%m-%d")
+
+
 OLD_DAY = "2026-01-01"
 
 REFETCHLAND = textwrap.dedent('''
@@ -61,7 +67,7 @@ def ingest_once(cfg, body, refetch, src=None):
 
 
 def backdate(doc):
-    doc.write_text(doc.read_text().replace(f"retrieved: '{TODAY}'", f"retrieved: '{OLD_DAY}'"))
+    doc.write_text(doc.read_text().replace(f"retrieved: '{today()}'", f"retrieved: '{OLD_DAY}'"))
     assert parse_frontmatter(doc)[0]["retrieved"] == OLD_DAY
 
 
@@ -76,7 +82,7 @@ def test_a_first_fetch_writes_the_document_dated_today_with_its_text(tmp_path):
     cfg = make_corpus(tmp_path, [dict(SRC, sha256="")])
     doc = ingest_once(cfg, V1, False)
     fm, body = parse_frontmatter(doc)
-    assert fm["retrieved"] == TODAY
+    assert fm["retrieved"] == today()
     assert "approved by the board" in body
     assert (cfg.snapshot_dir / "rf-handbook.txt").read_text() == V1
 
@@ -85,7 +91,7 @@ def test_a_refetch_that_brings_changed_bytes_advances_retrieved_and_replaces_the
     cfg, doc = first_ingest(tmp_path)
     ingest_once(cfg, V2, True)
     fm, body = parse_frontmatter(doc)
-    assert fm["retrieved"] == TODAY
+    assert fm["retrieved"] == today()
     assert "approved by the council" in body and "approved by the board" not in body
     assert (cfg.snapshot_dir / "rf-handbook.txt").read_text() == V2
     assert ing.check([entry(cfg, "rf-handbook")], cfg) == []
@@ -109,7 +115,7 @@ def test_a_hook_that_returns_a_plain_tuple_is_judged_from_the_manifest_baseline(
         return hook["value"].encode(), True
     real = states.hook
     monkeypatch.setattr(states, "hook", lambda j, name: snapshot if name == "snapshot" else real(j, name))
-    for body, want_date, want in ((V1, OLD_DAY, "board"), (V2, TODAY, "council")):
+    for body, want_date, want in ((V1, OLD_DAY, "board"), (V2, today(), "council")):
         hook["value"] = body
         with make_fetcher(cfg, {}) as f:
             ing.ingest(entry(cfg, "rf-handbook"), f, True, cfg)
@@ -199,7 +205,7 @@ def test_a_republished_pdf_that_differs_only_in_ligature_glyphs_ingests_and_leav
     assert (cfg.snapshot_dir / "rf-report.pdf").read_bytes() == p2
     assert consistent(cfg, "rf-report", doc)
     # `retrieved` advances: the bytes the detector watches did change, and the committed raw file is now the new bytes
-    assert parse_frontmatter(doc)[0]["retrieved"] == TODAY
+    assert parse_frontmatter(doc)[0]["retrieved"] == today()
 
 
 MARKUP_A = '<html><body><h1>Refetchland Program Approval Handbook</h1><p data-k="1">Home</p><p>' + ' '.join(f'Sentence {i} says a program is approved by the board after review.' for i in range(8)) + '</p></body></html>'
