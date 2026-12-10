@@ -378,6 +378,24 @@ sources:
     section_start: 28A.300.380
     section_end_before: 28A.300.390
   why_relevant: OSPI support services for career and technical student organizations.
+- id: wa-rcw-28a-300-900
+  sha256: "c91a8b51bfd3c0e9e0b61a33b68bfa488c84607f73558046b3676fd4bf6ac8c8"
+  url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.300&full=true
+  format: html
+  citation: RCW 28A.300.900
+  title: 'RCW 28A.300.900: Registered preapprenticeship and youth apprenticeship recommendations.'
+  doc_type: statute
+  jurisdiction: washington
+  issuing_body: Washington State Legislature; published by the Statute Law Committee (Office of the Code Reviser)
+  tags:
+  - work-based-learning
+  - programs-of-study
+  - level-secondary
+  recheck: monthly
+  slice:
+    section_start: 28A.300.900
+    section_end_before: Legislative questions or comments
+  why_relevant: 'Has the Office of Superintendent of Public Instruction, with the state board for community and technical colleges and the Washington state apprenticeship and training council, "examine opportunities for promoting recognized preapprenticeship and registered youth apprenticeship opportunities for high school students" and report recommendations on aligning college-level vocational courses with high school curriculum, career and technical education course equivalencies and graduation requirements. Held by the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml): the section governs preapprenticeship and youth apprenticeship as part of the secondary program. Cut from the held RCW 28A.300 chapter page; no new request.'
 - id: wa-rcw-28a-410-050
   sha256: "205ac71b87bea6f3fc19674316c281b476079f25eab09c47abb746550745c784"
   url: https://app.leg.wa.gov/RCW/default.aspx?cite=28A.410&full=true
@@ -1368,9 +1386,8 @@ left_out:
     and guidance not specific to CTE (corpus 4).'
 - text: 'RCW 28A.300 sections that mention CTE and were not seeded: 28A.300.118 (college credit program information), 28A.300.196
     (work-integrated learning advisory committee, "Expires June 30, 2027": work-based learning generally, CTE one policy area),
-    28A.300.468 (financial education standards), 28A.300.550 (innovation schools), 28A.300.560 (data on dual credit) and 28A.300.900
-    (registered preapprenticeship and youth apprenticeship recommendations: apprenticeship, in no corpus, though it names
-    CTE course equivalencies). RCW 28A.305.130, 28A.305.215 and 28A.305.905 (State Board of Education powers, learning standards,
+    28A.300.468 (financial education standards), 28A.300.550 (innovation schools), 28A.300.560 (data on dual credit) (28A.300.900, registered
+    preapprenticeship and youth apprenticeship recommendations for high school students, is held since 2026-12-09 under the apprenticeship scope rule, owner decision 2026-12-09, _meta/domain.yml). RCW 28A.305.130, 28A.305.215 and 28A.305.905 (State Board of Education powers, learning standards,
     transfer of duties): the Board''s general powers, which name CTE and the Perkins act among many subjects. RCW 28A.320.173,
     .185 and .190, 28A.335.220, 28A.340.010, 28A.400.007 and 28A.640.020: one passing mention each in a general provision.'
 - text: 'RCW chapters 28A.330 (Provisions applicable to school districts) and 28B.137 (Religious reasonable accommodation),
@@ -1381,8 +1398,8 @@ left_out:
     programs and skill centers), 28A.188 (STEM, including the Lighthouse programs 28A.188.090), 28A.190 (residential and institutional
     education, 28A.190.090 lists CTE among opportunities), 28A.155.220, 28A.193.050, 28A.205.010, 28A.220.020, 28A.225 (attendance),
     28A.235.180 (farm to school), 28A.420 (the interstate teacher mobility compact, whose licensure sections 28A.420.010 and
-    .020 treat CTE licenses; general teacher licensure), 28A.630.145 and .155 (regional apprenticeship preparation pilot program,
-    apprenticeship), 28A.705 and 28A.707 (military children, homeless children: CTE named as a service the child must be able
+    .020 treat CTE licenses; general teacher licensure), 28A.630.145 and .155 (regional apprenticeship preparation pilot program; under the apprenticeship scope rule, owner decision 2026-12-09, they are
+    not decided, because their text was not read: the chapter 28A.630 page is not held, its address is not recorded in this seed list and no held page prints it, so none was requested), 28A.705 and 28A.707 (military children, homeless children: CTE named as a service the child must be able
     to reach): the subject of each is not CTE.'
 - text: 'RCW Title 28B, chapters whose text prints none of the terms: 28B.07, 28B.14H, 28B.45, 28B.52, 28B.70, 28B.93, 28B.94,
     28B.95, 28B.96, 28B.99, 28B.103, 28B.105, 28B.108, 28B.109, 28B.115, 28B.116, 28B.117, 28B.120, 28B.121, 28B.123, 28B.124,
@@ -1390,7 +1407,9 @@ left_out:
     test.'
 - text: 'RCW chapter 28B.50 sections not seeded that print CTE terms (and 28B.50.282 and .902, which print none): 28B.50.020
     (the purposes of the community and technical college system, whose subsection (4) names related and supplemental instruction
-    for apprentices among its general purposes), 28B.50.030 (definitions, including "adult education" naming vocational education),
+    for apprentices among its general purposes; read again on 2026-12-09 from the held chapter page under the apprenticeship scope rule, owner decision 2026-12-09, and left out:
+    it is one of seven purposes of the whole college system, and its sentence, "Provide or coordinate related and supplemental instruction for apprentices at community and technical colleges", states a purpose
+    and sets no rule for an apprenticeship program, while the college-side rules on that instruction are held as RCW 28B.50.880 to 28B.50.895), 28B.50.030 (definitions, including "adult education" naming vocational education),
     28B.50.090 (college board powers: the general grant of authority, from which SBCTC takes its approval authority, corpus
     3), 28B.50.271 to .273 (opportunity grant program: tuition and support grants for students, corpus 5), 28B.50.278 and
     .281 (opportunity center, curriculum funding from federal stimulus funds), 28B.50.305 to .307 (Seattle Vocational Institute,
