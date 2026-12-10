@@ -145,3 +145,33 @@ def test_a_lettered_paragraph_cut_is_that_paragraph_and_stops_before_the_next_le
     src_ = src("s. 1012.39(1)(c), Florida Statutes (2026)", identity_text="nondegreed teachers of career programs", slice=sl,
                url="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1012/Sections/1012.39.html")
     states.check_identity(src_, "\n".join(lines), "html")
+
+
+# A chapter page (leg.state.fl.us/statutes/index.cfm?...URL=1000-1099/1012/1012.html) holds every section of the chapter as its own
+# `Section` block. Two section pages laid end to end stand in for one: the reader walks every block.
+CHAPTER_PAGE = CAREER_TEACHERS + INDUSTRY
+CH_1012 = "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1012/1012.html"
+WHOLE_SECTION = {"section_start": "1012.43", "section_end_before": "1003.492"}
+
+
+def test_a_whole_section_cut_from_its_chapter_page_is_the_cited_section_and_stops_before_the_next_one():
+    text = statute(CHAPTER_PAGE, WHOLE_SECTION)
+    assert text.splitlines()[0].startswith("1012.43 Career teachers") and "1003.492" not in text
+    states.check_identity(src("s. 1012.43, Florida Statutes (2026)", url=CH_1012, slice=WHOLE_SECTION), text, "html")
+
+
+def test_a_cut_from_the_chapter_page_of_another_chapter_or_for_another_section_is_refused():
+    text = statute(CHAPTER_PAGE, WHOLE_SECTION)
+    other_chapter = CH_1012.replace("1012", "1011")
+    with pytest.raises(ValueError, match="url is not s. 1012.43"):
+        states.check_identity(src("s. 1012.43, Florida Statutes (2026)", url=other_chapter, slice=WHOLE_SECTION), text, "html")
+    with pytest.raises(ValueError, match="url is not s. 1012.44"):       # the cut's slice does not start at the cited section
+        states.check_identity(src("s. 1012.44, Florida Statutes (2026)", url=CH_1012, slice=WHOLE_SECTION), text, "html")
+    with pytest.raises(ValueError, match="does not open on s. 1012.44"):  # the slice names the cited section but the text is another's
+        states.check_identity(src("s. 1012.44, Florida Statutes (2026)", url=CH_1012,
+                                  slice={"section_start": "1012.44", "section_end_before": "1003.492"}), text, "html")
+
+
+def test_the_note_for_a_whole_section_cut_from_a_chapter_page_names_the_page_and_does_not_call_the_rest_general_law():
+    note = states.hook("florida", "extra_notes")(src("s. 1012.43, Florida Statutes (2026)", url=CH_1012, slice=WHOLE_SECTION), "html", "", None, "")
+    assert "chapter's page" in note and "general education law" not in note

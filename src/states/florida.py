@@ -166,8 +166,15 @@ def _check_statute(src, text, what_is):
         raise ValueError(f"{src['id']}: citation {src['citation']!r} is not a section of the Florida Statutes")
     number, path = m.group(1), re.findall(r"\(\w+\)", m.group(2))
     first = text.splitlines()[0] if text.strip() else ""
-    if src.get("url") and not re.search(rf"/Sections/0*{re.escape(number)}\.html$", src["url"]):     # chapter 446 is filed as 0446
+    chapter = number.split(".")[0]
+    whole_cut = bool(src.get("slice")) and src["slice"]["section_start"] == number     # the whole section, cut from its chapter's page
+    if src.get("url") and not re.search(rf"/Sections/0*{re.escape(number)}\.html$", src["url"]) and not (
+            whole_cut and re.search(rf"/0*{re.escape(chapter)}/0*{re.escape(chapter)}\.html$", src["url"])):     # chapter 446 is filed as 0446
         raise ValueError(f"{src['id']}: the url is not s. {number}: {src['url']}")
+    if whole_cut:
+        if not re.match(rf"{re.escape(number)}\s", first):
+            raise ValueError(f"{src['id']}: {what_is} does not open on s. {number}: it opens {first[:60]!r}")
+        return False
     if src.get("slice"):
         # a cut is a part of a section whose number the whole page printed: the hook checks the cut's own first line
         want = path[-1] if path else None
@@ -231,6 +238,10 @@ def notes(src, fmt, text):
 
 def extra_notes(src, fmt, text, eff, version):
     sl = src.get("slice")
+    if src["doc_type"] == "statute" and sl and re.fullmatch(r"\d+\.\d+", sl["section_start"]):
+        return (f" This document is the whole of s. {sl['section_start']}, cut from the chapter's page on the Legislature's Online Sunshine "
+                f"site: the lines from the first line that begins '{sl['section_start']}' to the line before the first line that begins "
+                f"'{sl['section_end_before']}'. The chapter's other sections are not mirrored here.")
     if src["doc_type"] == "statute" and sl:
         return (f" This document is part of the section: the lines from the first line that begins '{sl['section_start']}' "
                 f"to the line before the first line that begins '{sl['section_end_before']}'. The rest of the section is "
