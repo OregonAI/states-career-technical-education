@@ -9,7 +9,9 @@ hold no state file yet (the scaffold has zero documents); a missing directory fa
 holds only that state's entries and a non-empty `left_out` record (a list of `text:` items: what
 was found on an official page and not seeded, and why). An instrument's url may not be both seeded
 and left out, and left-out prose may not begin a line with `id:` or `sha256:` (corpus-toolkit
-edits those lines by regex when it records a baseline).
+edits those lines by regex when it records a baseline). The url of a seeded entry that carries a
+`slice` (one section of a page or file that holds many) is exempt: a left-out section of the same page
+may print it whole.
 
 Rules: a key written twice anywhere in the file (e.g. two `sources:` blocks) fails; every entry has the required fields, non-empty; `doc_type` and
 `tags` take only values from domain.yml, and a document (not a watched index page) carries at least one
@@ -150,7 +152,12 @@ def check(manifest: dict, domain: dict) -> list[str]:
     return errors
 
 
-_URL = re.compile(r"https?://[^\s)'\",;>]+")
+# An address ends at whitespace or one of ) ' " , ; >. The one exception is a query string, which the
+# seed files print as the site wrote it, spaces included (Illinois: `ActName=School Code.&ActID=1005`):
+# after a `?`, a single space continues the address when the next run of characters holds `=` or `&`
+# (so prose words after the address end it). An address with no `?` always ends at a space.
+_A = r"[^\s)'\",;>]"
+_URL = re.compile(rf"https?://[^\s)'\",;>?]+(?:\?{_A}*(?: (?={_A}*[=&]){_A}+)*)?")
 _TOOLKIT_KEY = re.compile(r"^[ \t]*(?:-[ \t]+)?(id|sha256):")
 
 
@@ -217,7 +224,9 @@ def check_seed_dir(seed_dir, domain: dict) -> tuple[dict, list[str]]:
     errors += check({"sources": sources}, domain)
     for f, entries, left_out in left:
         # an index page to watch may be cited in the left-out prose ("watched below"): it is not an instrument
+        # and a page cut into slices may be printed whole by a sibling section that was left out (#110)
         urls = {e.get("url") for e in entries if isinstance(e, dict) and not e.get("watch_only")}
+        urls -= {e.get("url") for e in entries if isinstance(e, dict) and e.get("slice")}
         errors += check_left_out(f.name, left_out, urls)
     return {"sources": sources}, errors
 

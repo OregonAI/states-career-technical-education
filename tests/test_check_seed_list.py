@@ -225,6 +225,64 @@ def test_an_instrument_cannot_be_both_seeded_and_left_out(tmp_path):
     assert any("https://example.gov/x" in m and "left out" in m for m in seed_errs(tmp_path)[1])
 
 
+# ---- #110: a page that holds many sections is seeded once per section (a slice); a sibling left out may print it ----
+# Fixtures are the real entries: Connecticut chapter 164 (10-76q), Illinois School Code Article 27 (27-605),
+# Maryland's Education Article PDF (the first build reworded its left_out item to get past the check).
+
+CT_URL = "https://www.cga.ct.gov/current/pub/chap_164.htm"
+IL_URL = ("https://www.ilga.gov/legislation/ILCS/details?MajorTopic=EDUCATION&Chapter=SCHOOLS&ActName=School Code."
+          "&ActID=1005&ChapterID=17&ChapAct=105+ILCS+5%2F&SeqStart=177500000&SeqEnd=193700000")
+MD_URL = "https://mgaleg.maryland.gov/2027RS/Statute_Web/ged/ged.pdf"
+SLICE = {"section_start": "Sec. 10-20a.", "section_end_before": "Sec. 10-21."}
+
+
+def left_errs(tmp_path, entries, text):
+    write_state(tmp_path, "oregon", entries, left_out=[{"text": text}])
+    return [m for m in seed_errs(tmp_path)[1] if "left out" in m]
+
+
+@pytest.mark.parametrize("url, text", [
+    (CT_URL, "10-76q (special education; printed on chapter 164's page " + CT_URL + ", which is the page the seeded sections are cut from),"),
+    (IL_URL, "Named and not seeded: 105 ILCS 5/27-605 (printed at the School Code Article 27 page\n    " + IL_URL
+     + ";\n    kept out by owner ruling 2026-12-05: general graduation requirements)"),
+    (MD_URL, "found by reading the Education Article PDF the Legislature links (" + MD_URL + ", fetched 2026-12-04, 200) for the CTE terms"),
+])
+def test_a_left_out_item_may_print_the_whole_address_of_a_seeded_page_that_carries_a_slice(tmp_path, url, text):
+    assert left_errs(tmp_path, [entry(url=url, slice=SLICE)], text) == []
+
+
+def test_a_left_out_item_still_may_not_print_the_address_of_a_seeded_entry_without_a_slice(tmp_path):
+    for url in (CT_URL, MD_URL, IL_URL):
+        text = "Seen at " + url + ", kept out."
+        got = left_errs(tmp_path, [entry(url=url)], text)
+        assert len(got) == 1 and "seeded and also left out" in got[0], url
+
+
+def test_the_exemption_is_for_the_sliced_entrys_own_address_only(tmp_path):
+    entries = [entry(url=CT_URL, slice=SLICE), entry(id="or-other", url="https://example.gov/other")]
+    got = left_errs(tmp_path, entries, "Both " + CT_URL + " and https://example.gov/other were read.")
+    assert len(got) == 1 and "https://example.gov/other is seeded" in got[0]
+
+
+def test_an_address_with_spaces_in_its_query_string_is_read_whole_so_a_seeded_one_is_refused(tmp_path):
+    # the Illinois address prints "School Code." with a space; the old pattern stopped there and the check saw
+    # a different, unseeded address
+    got = left_errs(tmp_path, [entry(url=IL_URL)], "printed at " + IL_URL + "; kept out")
+    assert len(got) == 1 and IL_URL in got[0]
+
+
+@pytest.mark.parametrize("text, found", [
+    ("https://example.gov/x?a=1&b=School Code. and left out", "https://example.gov/x?a=1&b=School"),  # a prose word ends it
+    ("https://example.gov/x?a=1&b=2 and left out", "https://example.gov/x?a=1&b=2"),
+    ("https://example.gov/x (a page) with a=b in prose", "https://example.gov/x"),   # a plain address ends at a space
+    ("https://example.gov/x a=b", "https://example.gov/x"),                            # no query string: no continuation
+    ("https://example.gov/x?a=1; kept out, see b=2", "https://example.gov/x?a=1"),    # ";" ends it
+    ("<https://example.gov/x?a=1 b=2>; next", "https://example.gov/x?a=1 b=2"),        # ">" ends it
+])
+def test_an_address_stops_at_a_space_unless_it_continues_a_query_string(text, found):
+    assert [u.rstrip(".:") for u in c._URL.findall(text)] == [found]
+
+
 def test_a_watched_index_page_may_be_cited_in_the_left_out_prose(tmp_path):
     write_state(tmp_path, "oregon", [entry(watch_only=True)],
                 left_out=[{"text": "No rules: see the index page https://example.gov/x, watched."}])
