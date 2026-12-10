@@ -32,44 +32,38 @@ def test_the_plan_is_five_entries_cut_from_one_pdf_and_each_carries_the_four_lev
     assert starts[1:] == ends[:-1] and ends[-1] == "(end of file)"           # the blocks run on from one another, no gap
 
 
-def test_blocks_b_c_and_d_are_stubs_because_the_plan_sets_guide_prompts_in_its_heading_type_and_a_and_the_forms_are_documents():
-    assert [s["id"] for s in DOCS if s["doc_type"] == "perkins_plan"] == ["ny-perkins-plan-a", "ny-perkins-plan-forms"]
-    assert [s["id"] for s in STUBS if s["doc_type"] == "perkins_plan"] == [f"ny-perkins-plan-{k}" for k in "bcd"]
+def test_blocks_a_b_c_and_the_forms_are_documents_and_block_d_is_a_stub_because_of_a_guide_prompt_in_body_type():
+    """Owner decision 2026-12-09 ("Keep the plan"): B and C are held with the plan's heading lines that carry the Guide's wording kept
+    as published. D stays a stub: PDF page 67 prints the tail of a removed Guide prompt in body type, which is not the state's text."""
+    assert [s["id"] for s in DOCS if s["doc_type"] == "perkins_plan"] == [f"ny-perkins-plan-{k}" for k in ("a", "b", "c", "forms")]
+    assert [s["id"] for s in STUBS if s["doc_type"] == "perkins_plan"] == ["ny-perkins-plan-d"]
     pdf = hashlib.sha256((SNAP / "ny-perkins-plan-a.pdf").read_bytes()).hexdigest()
-    pages = {"b": ("52", "55", "56"), "c": ("60",), "d": ("68",)}
     for k in "bcd":
         s = BY_ID[f"ny-perkins-plan-{k}"]
-        why = s["stub_reason"]
-        assert "Plan Guide" in why and "heading type" in why and "wave 7 and 8" in why, k
-        assert all(f"PDF page {n}" in why or f"pages {n}" in why or f"page {n}" in why for n in pages[k]), k
-        assert f"sha256 {pdf}" in why, k
         assert (SNAP / f"ny-perkins-plan-{k}.pdf").read_bytes() == (SNAP / "ny-perkins-plan-a.pdf").read_bytes(), k
-        assert not (ROOT / "perkins-plans" / "new-york" / f"ny-perkins-plan-{k}.md").exists(), k
         assert s["issuing_body"].strip() and s["slice"]["section_start"] == s["identity_text"], k
+    d = BY_ID["ny-perkins-plan-d"]["stub_reason"]
+    assert f"sha256 {pdf}" in d and "owner decision of 2026-12-09" in d
+    assert "27 statutory requirements for consultation on State determined performance levels" in d and "PDF page 67" in d
+    assert "D3 b" in d and "kept as published" in d and "(minimum required set-asides, technical assistance)" in d
+    assert not (ROOT / "perkins-plans" / "new-york" / "ny-perkins-plan-d.md").exists()
+    for k in "bc":
+        assert not BY_ID[f"ny-perkins-plan-{k}"].get("stub_reason"), k
+        assert (ROOT / "perkins-plans" / "new-york" / f"ny-perkins-plan-{k}.md").is_file(), k
 
 
-# the first printed line of each Guide prompt the plan sets in its heading type (PDF page, 19-point italic), by block
-HEADING_TYPE_LINES = {
-    "b": ["B3a i. will be provided with equal access to activities assisted under this Act;",
-          "B3a ii. will not be discriminated against on the basis of status as a member of a special",
-          "B3a v. will be provided instruction and work-based learning opportunities in integrated"],
-    "c": ["C2a.Secondary: among career and technical education at the secondary level, or career and",
-          "C2b and among any consortia that may be formed among secondary schools and eligible"],
-    "d": ["D3 b an explanation for the State determined levels of performance that meet each of the"],
-}
-
-
-def test_each_stub_reason_names_the_heading_type_lines_it_holds_back_and_they_are_still_in_the_cut_text():
+def test_the_d_stub_reason_names_its_heading_line_that_would_be_kept_and_the_body_line_that_is_not_the_states_and_both_are_in_the_cut():
     from src import states
     pdf = (SNAP / "ny-perkins-plan-a.pdf").read_bytes()
-    for k, lines in HEADING_TYPE_LINES.items():
-        entry = BY_ID[f"ny-perkins-plan-{k}"]
-        why = " ".join(entry["stub_reason"].split())
-        text = states.to_text(pdf, "pdf", "perkins_plan", jurisdiction="new-york", slice_=entry["slice"], host="www.nysed.gov")
-        held = {line.strip() for line in text.splitlines()}
-        for line in lines:
-            assert line in held, (k, line)           # the module leaves it in, so the block cannot be a document
-            assert line in why, (k, line)            # and the stub reason names it
+    entry = BY_ID["ny-perkins-plan-d"]
+    why = " ".join(entry["stub_reason"].split())
+    text = states.to_text(pdf, "pdf", "perkins_plan", jurisdiction="new-york", slice_=entry["slice"], host="www.nysed.gov")
+    held = {line.strip() for line in text.splitlines()}
+    for line in ("D3 b an explanation for the State determined levels of performance that meet each of the",       # H: kept as published
+                 "27 statutory requirements for consultation on State determined performance levels under section 113(b)(3)(B) "
+                 "of Perkins V) are:"):                                                                           # P: why it stays a stub
+        assert line in held, line
+        assert line in why, line
 
 
 def test_the_d_stub_records_the_set_asides_phrase_as_an_open_question_and_the_footnote_tail():

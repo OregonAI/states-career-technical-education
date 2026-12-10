@@ -125,6 +125,13 @@ import yaml
 CITED = re.compile(r"\(Section\s+\d+\s*\([a-z]\)[^)]*(?:\([^)]*\))*[^)]*of Perkins V\)\.?\s*$")
 
 
+# the one printed line in each of these heading runs that closes on a section citation (the lines the owner's decision of 2026-12-09 keeps)
+HELD_HEADING_LINES = {
+    "ny-perkins-plan-b": {"settings that support competitive, integrated employment. (Section 122(d)(9) of Perkins V)"},
+    "ny-perkins-plan-c": {"skills needed to succeed in the workplace. (Section 122(d)(8) of Perkins V)"},
+}
+
+
 def held_plan_documents():
     seed = yaml.safe_load((ROOT / "_meta" / "sources" / "new-york.yml").read_text(encoding="utf-8"))["sources"]
     held = [s["id"] for s in seed if s["doc_type"] == "perkins_plan" and not s.get("stub") and not s.get("watch_only")]
@@ -146,6 +153,7 @@ def test_no_line_ending_in_a_perkins_section_citation_survives_in_a_held_plan_do
     for sid, text in held.items():
         body = text.split("## Full text", 1)[1].split("## Curator notes", 1)[0]
         allowed = statutory_assurances(body) if sid.endswith("-forms") else set()
+        allowed |= HELD_HEADING_LINES.get(sid, set())             # owner decision 2026-12-09: kept as the state published them
         left = [line.strip() for line in body.splitlines() if CITED.search(line) and line not in allowed]
         assert not left, (sid, left)
 
