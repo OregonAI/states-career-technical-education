@@ -385,3 +385,17 @@ def test_the_repos_own_ids_all_carry_their_code():
         code = c.STATE_CODES[f.stem]
         for e in yaml.safe_load(f.read_text())["sources"]:
             assert e["id"].startswith((f"{code}-", f"watch-{code}-")), (f.name, e["id"])
+
+
+def _real_left_out(state):
+    doc = c.load_yaml_text((ROOT / "_meta" / "sources" / f"{state}.yml").read_text())
+    return doc, " ".join(i["text"] for i in doc["left_out"])
+
+
+@pytest.mark.parametrize("state, entry_id", [
+    ("connecticut", "ct-statute-10-20a"), ("illinois", "il-ilcs-105-5-27-610"), ("maryland", "md-ed-18-1801-to-18-1809")])
+def test_the_real_sections_left_out_of_a_sliced_page_print_its_address_whole(state, entry_id):
+    doc, text = _real_left_out(state)
+    e = next(x for x in doc["sources"] if x["id"] == entry_id)
+    assert e.get("slice"), state
+    assert e["url"] in [u.rstrip(".:") for u in c._URL.findall(text)], state
