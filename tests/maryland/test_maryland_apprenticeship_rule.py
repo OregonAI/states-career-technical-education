@@ -16,7 +16,7 @@ def item(*needles):
 def test_the_youth_apprenticeship_subtitle_is_held_from_the_article_pdf_the_seed_list_already_recorded():
     s = SOURCES["md-ed-18-1801-to-18-1809"]
     assert s["url"] == "https://mgaleg.maryland.gov/2027RS/Statute_Web/ged/ged.pdf" and s["format"] == "pdf"
-    assert item("Statute_Web/ged/ged.pdf, fetched 2026-12-04, 200")          # the address was recorded before this pass
+    assert item("first fetched 2026-12-04, 200", "md-ed-18-1801-to-18-1809")          # the address was recorded before this pass
     assert s["slice"] == {"section_start": "§18–1801.", "section_end_before": "§18–1901."}
     assert "owner may reverse" in s["why_relevant"] and "18-1803(b)(2)" in s["why_relevant"]
     text = (ROOT / "_meta" / "snapshots" / "md-ed-18-1801-to-18-1809.txt").read_text(encoding="utf-8")
