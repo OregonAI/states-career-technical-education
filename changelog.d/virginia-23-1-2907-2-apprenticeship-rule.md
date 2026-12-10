@@ -1,0 +1,2 @@
+type: Added
+Virginia: 1 statute, Code of Virginia § 23.1-2907.2 (registered apprenticeships; uniform related instruction delivered by the Virginia Community College System), by the owner's decision of 2026-12-09 to apply the apprenticeship scope rule (it was held in the first build and left out on the term test). Two requests to law.lis.virginia.gov (the chapter 29 page, then the section page it links), both 200.
