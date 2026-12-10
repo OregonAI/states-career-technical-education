@@ -395,7 +395,7 @@ class Writer:
                 w.flush()
                 cells.append(" ".join(w.lines))
         if any(cells):
-            self.lines.append(" | ".join(cells).rstrip())      # an empty last cell leaves no space after the last pipe
+            self.lines.append(" | ".join(cells).removesuffix(" "))      # an empty last cell: no space after the last pipe
 
 
 def render(node, skip=lambda n: False, trim=lambda line: line, glue: Glue | None = None,
