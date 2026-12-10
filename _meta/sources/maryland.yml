@@ -703,7 +703,12 @@ left_out:
     agreements. The owner may include it as career advising.'
 - text: 'Education Article apprenticeship and workforce provisions: 6-120, 6-126, 11-212, 18-1801 to 18-1808 (Apprenticeship Incentive
     Program and youth apprenticeship), 18-2706 (registered teacher apprenticeships) and 18-3301 to 18-3304 (apprenticeship scholarships).
-    Apprenticeship law and registration are in no corpus (spec, Out). 18-3503 and 18-3601 to 18-3607 (workforce and cybersecurity
+    Applied on 2026-12-09 under the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml): 6-120, 6-126, 11-212, 18-1801 to 18-1808 and 18-2706 are not decided, because their text was not read and was
+    not requested. The Education Article is served one section per page, and no page held or fetched prints the address of any of these sections: the only fetch made (one request, 200) was the General Assembly''s list of sections
+    (https://mgaleg.maryland.gov/mgawebsite/api/Laws/GetSections?articleCode=ged&enactments=false, the address of the watch entry watch-md-ed-sections), which prints section numbers and no addresses. An address built from the
+    pattern of the 14 seeded sections would be a built address, which the build brief did not allow; if the owner accepts that pattern for these 13 sections, the addresses would be
+    https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=<n>&enactments=false for n = 6-120, 6-126, 11-212, 18-1801 to 18-1808 and 18-2706 (13 requests). 18-2706 (registered teacher apprenticeships) is likely an
+    educator-entry route like the other states'' teacher apprenticeships (left out in Alabama, Delaware, Florida, Georgia and Utah), but that is a guess from its title. Apprenticeship law and registration outside CTE programs is in no corpus (spec, Out). 18-3503 and 18-3601 to 18-3607 (workforce and cybersecurity
     scholarships paid to students) are student aid, corpus 5. 15-106.1 (aid for foster care recipients and homeless youth, defining
     ''vocational certificate'') is student aid.'
 - text: 'COMAR 13A.04.01 (Programs in Computer Science, Engineering, or Technology Education): regulation .01 (fetched 2026-12-04,
