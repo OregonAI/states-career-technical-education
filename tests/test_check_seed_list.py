@@ -226,14 +226,18 @@ def test_an_instrument_cannot_be_both_seeded_and_left_out(tmp_path):
 
 
 # ---- #110: a page that holds many sections is seeded once per section (a slice); a sibling left out may print it ----
-# Fixtures are the real entries: Connecticut chapter 164 (10-76q), Illinois School Code Article 27 (27-605),
-# Maryland's Education Article PDF (the first build reworded its left_out item to get past the check).
+# Fixtures are the real entries and the real left_out items, read from the seed files (the first build
+# reworded Maryland's item to get past the check). Only SLICE and the tiny prose strings are written here.
 
-CT_URL = "https://www.cga.ct.gov/current/pub/chap_164.htm"
-IL_URL = ("https://www.ilga.gov/legislation/ILCS/details?MajorTopic=EDUCATION&Chapter=SCHOOLS&ActName=School Code."
-          "&ActID=1005&ChapterID=17&ChapAct=105+ILCS+5%2F&SeqStart=177500000&SeqEnd=193700000")
-MD_URL = "https://mgaleg.maryland.gov/2027RS/Statute_Web/ged/ged.pdf"
+SEEDS = ROOT / "_meta" / "sources"
 SLICE = {"section_start": "Sec. 10-20a.", "section_end_before": "Sec. 10-21."}
+
+
+def real(state, entry_id):
+    """(the seeded url of a real entry, the real left_out items of its state file that print it)."""
+    doc = c.load_yaml_text((SEEDS / f"{state}.yml").read_text())
+    url = next(e["url"] for e in doc["sources"] if e["id"] == entry_id)
+    return url, [i for i in doc["left_out"] if url in i["text"]]
 
 
 def left_errs(tmp_path, entries, text):
@@ -241,46 +245,74 @@ def left_errs(tmp_path, entries, text):
     return [m for m in seed_errs(tmp_path)[1] if "left out" in m]
 
 
-@pytest.mark.parametrize("url, text", [
-    (CT_URL, "10-76q (special education; printed on chapter 164's page " + CT_URL + ", which is the page the seeded sections are cut from),"),
-    (IL_URL, "Named and not seeded: 105 ILCS 5/27-605 (printed at the School Code Article 27 page\n    " + IL_URL
-     + ";\n    kept out by owner ruling 2026-12-05: general graduation requirements)"),
-    (MD_URL, "found by reading the Education Article PDF the Legislature links (" + MD_URL + ", fetched 2026-12-04, 200) for the CTE terms"),
-])
-def test_a_left_out_item_may_print_the_whole_address_of_a_seeded_page_that_carries_a_slice(tmp_path, url, text):
+def refused(url, text):
+    return c.check_left_out("x.yml", [{"text": text}], {url})
+
+
+@pytest.mark.parametrize("state, entry_id", [
+    ("connecticut", "ct-statute-10-20a"), ("illinois", "il-ilcs-105-5-27-610"), ("maryland", "md-ed-18-1801-to-18-1809")])
+def test_a_left_out_item_may_print_the_whole_address_of_a_seeded_page_that_carries_a_slice(tmp_path, state, entry_id):
+    url, items = real(state, entry_id)
+    assert items, (state, "no real left_out item prints this address")
+    assert all(refused(url, i["text"]) for i in items), "an item must print the address whole, or the exemption is not what lets it through"
+    write_state(tmp_path, "oregon", [entry(url=url, slice=SLICE)], left_out=items)
+    assert [m for m in seed_errs(tmp_path)[1] if "left out" in m] == []
+
+
+def test_a_sliced_south_carolina_chapter_pdf_whose_address_has_a_space_is_exempt_too(tmp_path):
+    # SHORTENED: no real South Carolina item prints the address, so the prose is written here; the url is the real one
+    url, _ = real("south-carolina", "sc-reg-43-63")
+    assert " " in url
+    text = "43-999 (not CTE) is in the same file, " + url + ", kept out."
+    assert len(refused(url, text)) == 1
     assert left_errs(tmp_path, [entry(url=url, slice=SLICE)], text) == []
 
 
-def test_a_left_out_item_still_may_not_print_the_address_of_a_seeded_entry_without_a_slice(tmp_path):
-    for url in (CT_URL, MD_URL, IL_URL):
-        text = "Seen at " + url + ", kept out."
-        got = left_errs(tmp_path, [entry(url=url)], text)
-        assert len(got) == 1 and "seeded and also left out" in got[0], url
+@pytest.mark.parametrize("state, entry_id", [("connecticut", "ct-statute-10-20a"), ("illinois", "il-ilcs-105-5-27-610"),
+                                             ("maryland", "md-ed-18-1801-to-18-1809")])
+def test_the_same_real_item_is_refused_when_the_seeded_entry_carries_no_slice(tmp_path, state, entry_id):
+    url, items = real(state, entry_id)
+    got = left_errs(tmp_path, [entry(url=url)], items[0]["text"])
+    assert len(got) == 1 and "seeded and also left out" in got[0] and url in got[0]
 
 
 def test_the_exemption_is_for_the_sliced_entrys_own_address_only(tmp_path):
-    entries = [entry(url=CT_URL, slice=SLICE), entry(id="or-other", url="https://example.gov/other")]
-    got = left_errs(tmp_path, entries, "Both " + CT_URL + " and https://example.gov/other were read.")
+    ct, _ = real("connecticut", "ct-statute-10-20a")
+    entries = [entry(url=ct, slice=SLICE), entry(id="or-other", url="https://example.gov/other")]
+    got = left_errs(tmp_path, entries, "Both " + ct + " and https://example.gov/other were read.")
     assert len(got) == 1 and "https://example.gov/other is seeded" in got[0]
 
 
-def test_an_address_with_spaces_in_its_query_string_is_read_whole_so_a_seeded_one_is_refused(tmp_path):
-    # the Illinois address prints "School Code." with a space; the old pattern stopped there and the check saw
-    # a different, unseeded address
-    got = left_errs(tmp_path, [entry(url=IL_URL)], "printed at " + IL_URL + "; kept out")
-    assert len(got) == 1 and IL_URL in got[0]
-
-
-@pytest.mark.parametrize("text, found", [
-    ("https://example.gov/x?a=1&b=School Code. and left out", "https://example.gov/x?a=1&b=School"),  # a prose word ends it
-    ("https://example.gov/x?a=1&b=2 and left out", "https://example.gov/x?a=1&b=2"),
-    ("https://example.gov/x (a page) with a=b in prose", "https://example.gov/x"),   # a plain address ends at a space
-    ("https://example.gov/x a=b", "https://example.gov/x"),                            # no query string: no continuation
-    ("https://example.gov/x?a=1; kept out, see b=2", "https://example.gov/x?a=1"),    # ";" ends it
-    ("<https://example.gov/x?a=1 b=2>; next", "https://example.gov/x?a=1 b=2"),        # ">" ends it
+@pytest.mark.parametrize("state, entry_id", [
+    ("arkansas", "ar-adhe-workforce-pell-plan"),      # spaces in the path
+    ("illinois", "il-ilcs-105-5-27-610"),             # spaces in the query string
+    ("louisiana", "la-lctcs-policy-1-024"),           # parentheses and %20
+    ("tennessee", "tn-clna-guide"),                   # parentheses
+    ("ohio", "oh-sboe-ctwd-licenses"),                # ends with `(CTWD)-licenses`
+    ("pennsylvania", "pa-public-school-code-art-18"),  # the address itself ends with a full stop
 ])
-def test_an_address_stops_at_a_space_unless_it_continues_a_query_string(text, found):
-    assert [u.rstrip(".:") for u in c._URL.findall(text)] == [found]
+@pytest.mark.parametrize("text", [
+    "kept out: {u}", "printed at {u}, kept out", "printed at {u}. Kept out", "({u}) is the page", "see {u}: kept out",
+    "see <{u}>; kept out", '"{u}"', "at {u}\n  second line"])
+def test_a_seeded_address_is_found_whole_wherever_it_sits_in_the_prose(state, entry_id, text):
+    url, _ = real(state, entry_id)
+    got = refused(url, text.format(u=url))
+    assert len(got) == 1 and url in got[0], url
+
+
+@pytest.mark.parametrize("tail", ["/more", "?a=1", "#part", "x", "-2", "%20x", ".pdf", "&b=2"])
+def test_a_longer_address_that_begins_with_a_seeded_one_is_a_different_address_and_is_not_refused(tail):
+    # boundary rule: the seeded address must end the text, meet whitespace or one of ) ' " , ; >, or be followed
+    # by . or : and then one of those; `/`, `?`, `#`, `&`, `%` and any further path character mean a longer address
+    url = "https://example.gov/x"
+    assert refused(url, "printed at " + url + tail + ", kept out") == []
+    assert len(refused(url, "printed at " + url + ", kept out")) == 1
+
+
+def test_an_address_in_prose_that_only_resembles_a_seeded_one_is_not_refused():
+    url = "https://example.gov/x"
+    assert refused(url, "see https://example.gov/xy and https://other.gov/https://example.gov/x2") == []
+    assert refused(url, "see https://example.gov/x.html: kept out") == []
 
 
 def test_a_watched_index_page_may_be_cited_in_the_left_out_prose(tmp_path):
@@ -385,17 +417,3 @@ def test_the_repos_own_ids_all_carry_their_code():
         code = c.STATE_CODES[f.stem]
         for e in yaml.safe_load(f.read_text())["sources"]:
             assert e["id"].startswith((f"{code}-", f"watch-{code}-")), (f.name, e["id"])
-
-
-def _real_left_out(state):
-    doc = c.load_yaml_text((ROOT / "_meta" / "sources" / f"{state}.yml").read_text())
-    return doc, " ".join(i["text"] for i in doc["left_out"])
-
-
-@pytest.mark.parametrize("state, entry_id", [
-    ("connecticut", "ct-statute-10-20a"), ("illinois", "il-ilcs-105-5-27-610"), ("maryland", "md-ed-18-1801-to-18-1809")])
-def test_the_real_sections_left_out_of_a_sliced_page_print_its_address_whole(state, entry_id):
-    doc, text = _real_left_out(state)
-    e = next(x for x in doc["sources"] if x["id"] == entry_id)
-    assert e.get("slice"), state
-    assert e["url"] in [u.rstrip(".:") for u in c._URL.findall(text)], state
