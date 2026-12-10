@@ -419,7 +419,12 @@ left_out:
     and concurrent enrollment is owned by corpus 4. The page the plan links for section 16-100-3 answered with a redirect to the
     Statutes index, so no section text was read.'
 - text: 'General Laws chapter 16-112 (Apprenticeship Pathways to Earning a Bachelor''s Degree Act): listed on the Title 16 index;
-    apprenticeship law is in no corpus (spec, Out). Its sections were not read.'
+    read on 2026-12-09 under the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml) and left out. The chapter (16-112-1 to 16-112-4) has each state public higher education
+    institution adopt "policies establishing nontraditional pathways to earning a bachelor''s degree at the state''s public higher education institutions through the inclusion of credits earned through apprenticeships" (16-112-3 (a)),
+    and the board of education review them and report a plan by August 1, 2025 (16-112-4). It governs the academic credit a registered apprenticeship earns toward a bachelor''s degree, not an apprenticeship that is part
+    of a CTE program, and the credit rules of an institution''s degree programs are credit for prior learning, which the spec gives to corpus 4. The owner may hold it if college-side apprenticeship credit toward any degree
+    is meant to stay in (the spec''s earlier wording kept college-side rules on credit in). Requests, all to webserver.rilegislature.gov and all 200: the Title 16 index page, the chapter index page
+    (https://webserver.rilegislature.gov/Statutes/TITLE16/16-112/INDEX.htm) and the 4 section pages it links (16-112-1.htm to 16-112-4.htm); no snapshot is kept, as none is a document.'
 - text: 'General Laws section 16-7.2-6, subsections other than (b): general K-12 categorical aid (special education, pre-kindergarten,
     transportation, regionalization bonus, school resource officers). Subsection (d), the Central Falls, Davies and Met Center
     Stabilization Fund, funds Davies and the Met Center (the state-operated schools of chapter 16-45) and says they run a stand-alone
