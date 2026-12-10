@@ -159,12 +159,12 @@ sources:
     meet each of the statutory requirements in Text Box 8.'' in the text. Classified on 2026-12-09 for the owner''s decision of the same day ("Keep the
     plan": a block held back only because heading lines join the state''s own label to Plan Guide wording is held with those lines kept as published). H =
     a heading line the state printed that mixes its own label with Guide wording; P = a Guide prompt or instruction in the body, retyped or pasted, that
-    is not the state''s text. Read from the kept snapshot with src/dol_portal.py as it stands. This block stays a stub: it has P lines. P (4 lines): the
-    quality-indicator options and the performance-level item, which Ohio typed in bold with the Guide''s own item letters (the Guide prints a, b and c
-    too, so the label is not Ohio''s own): ''a. the percentage of career-technical education concentrators (see Text Box 6 ...''; ''b. the percentage of
+    is not the state''s text. Read from the kept snapshot with src/dol_portal.py as it stands. This block stays a stub: it has P lines. P (3 lines): the
+    quality-indicator option list, the Guide''s a, b and c options retyped as list items and not a heading over Ohio''s answer: ''a. the percentage of career-technical education concentrators (see Text Box 6 ...''; ''b. the percentage of
     career-technical education concentrators graduating high school ...''; ''c. the percentage of career-technical education concentrators graduating from
-    high school having participated ...''; ''b. an explanation for the State determined levels of performance that meet each of the statutory requirements
-    in Text Box 8. ...''. Also noted: Ohio''s bold heading ''D.1.Identify and include at least one (1) of the following indicators of career-technical
+    high school having participated ...''. The line ''b. an explanation for the State determined levels of performance that meet each of the statutory
+    requirements in Text Box 8. ...'' is H-shaped, like New York''s ''D3 b an explanation ...'': a bold item line heading Ohio''s answer; it is not what
+    holds the block back. Also noted: Ohio''s bold heading ''D.1.Identify and include at least one (1) of the following indicators of career-technical
     education program quality'' joins Ohio''s own label to Guide wording (an H line), and the reader drops it today, so holding this block would not keep
     its headings as published; the committed documents of other blocks must re-derive byte for byte, so the reader was not changed here.'
   why_relevant: 'Block II.D: Ohio''s program quality indicator (concentrators who participated in work-based learning, 250 hours)

@@ -120,8 +120,10 @@ refer to it. The rules are kept in the shared register, OregonAI/.github#11. For
      heading and is kept exactly as published; the block is a document, and its conversion notes say so. Owner decision
      of 2026-12-09 ("Keep the plan", in answer to keep, strip, or leave as stubs; the supervisor's reading of a short
      answer, to be confirmed). One switch undoes it: `HEADING_LINES_KEPT` in `src/perkins_pdf.py`. A Guide prompt
-     the state typed into the body of its answer, in body type or behind the Guide's own item label, is not a heading
-     line, and a block that prints one stays a stub.
+     the state typed into the body of its answer is not a heading line, and a block that prints one stays a stub.
+     The test the code applies to a line is three things together: it is set in the plan's heading type, a label of the plan's
+     own (a part and number such as `B3a`, `C2b`, `D3 b`) opens it, and what follows the label is a clause of at least four
+     words that closes with a semicolon, a dash or a section citation (`perkins_pdf.heading_guide_lines`).
 3. **Versions.** Each year's plan replaces the last under the same ids, and git history is the record. There are no
    separate base-plan and revision documents. Every file is re-fetched each year, because a "no substantive changes"
    year still changed Washington's text.

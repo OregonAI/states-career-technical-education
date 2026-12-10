@@ -168,7 +168,7 @@ def test_the_citation_test_sees_what_it_is_meant_to_see():
 
 # ---- heading lines that carry the Plan Guide's wording (owner decision 2026-12-09, "Keep the plan") --------------------------
 # H: the plan prints a clause of the Guide's prompt in its heading type, behind its own label. The decision: the block is held as a
-# document with those lines kept as published. P: Guide wording in body type, which is not the state's text: the block stays a stub.
+# document with those lines kept as published. P: Guide wording outside the heading type (14 pt footnote type), which is not the state's text: the block stays a stub.
 import importlib
 
 from src import ingest, perkins_pdf

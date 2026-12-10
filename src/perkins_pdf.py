@@ -158,13 +158,20 @@ def font_sizes(xml: str) -> dict[str, int]:
     return {m.group(1): int(m.group(2)) for m in re.finditer(r'<fontspec id="(\d+)"[^>]*? size="(\d+)"', xml)}
 
 
+def heading_type(xml: str, points: int):
+    """The test for the type a plan sets its own headings in: a non-empty element whose font is `points` or larger."""
+    sizes = font_sizes(xml)
+    return lambda e: sizes.get(e.font, 0) >= points and bool(e.text.strip())
+
+
 # ---- heading lines that carry the Plan Guide's wording --------------------------------------------------------------
 # Some plans set a clause of the Guide's prompt in the type they set their own headings in, behind the plan's own label
 # (New York: `B3a ii. will not be discriminated against ... special population;`). The reader removes whole prompt lines, so
 # it cannot take the Guide's words out of such a line without taking the plan's label with them.
 # OWNER DECISION 2026-12-09 ("Keep the plan", the supervisor's reading of a short answer to "keep, strip, or leave as stubs"):
 # a block that is held back only for such heading lines is held as a document, the heading lines kept exactly as the state
-# published them. This is the one switch: False refuses a block that holds any such line (it becomes a stub again).
+# published them. This is the one switch: False refuses a block that holds any such line (it becomes a stub again). The switch is
+# read by the state module (today only `src/states/new-york.py` `check_identity`); `heading_guide_lines` itself never reads it.
 HEADING_LINES_KEPT = True
 
 # the plan's own label ahead of the clause: a part and number (`B3`, `C2b`, `D3 b`), then an optional roman item or range

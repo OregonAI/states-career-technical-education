@@ -92,7 +92,7 @@ _KEPT_HEADING_LINES = {
     "PART D: ACCOUNTABILITY FOR RESULTS": [
         (68, "D3 b an explanation for the State determined levels of performance that meet each of the")],
 }
-# Guide wording in body type (P), which is not the state's text and which no whole-line cut can take out of the page without the
+# Guide wording outside the heading type (P; a footnote, 14 pt), which is not the state's text and which no whole-line cut can take out of the page without the
 # footnote the state printed with it: a block that prints one is not held (it stays a stub). PDF page 67: the tail of the removed
 # D3 a prompt opens the footnote to Text Box 7.
 _PROMPT_LEFTOVERS = {
@@ -101,17 +101,14 @@ _PROMPT_LEFTOVERS = {
 }
 
 
-def _heading_type(xml: str):
-    """The type the plan sets its own headings in: 18 points and up (its prompts and answers are 17)."""
-    sizes = perkins_pdf.font_sizes(xml)
-    return lambda e: sizes.get(e.font, 0) >= 18 and bool(e.text.strip())
+_HEADING_POINTS = 18       # the type the plan sets its own headings in: 18 points and up (its prompts and answers are 17)
 
 
 def plan_heading_runs(raw: bytes) -> list[tuple[int, list[str]]]:
     """Every heading line of the plan that carries the Guide's wording (`perkins_pdf.heading_guide_lines`), as (PDF page, its printed
     lines), in page order."""
     xml = perkins_pdf.pdftohtml_xml(raw)
-    heading = _heading_type(xml)
+    heading = perkins_pdf.heading_type(xml, _HEADING_POINTS)
     return [(page, run) for page, els in perkins_pdf.by_page(perkins_pdf.elements(xml)).items()
             for run in perkins_pdf.heading_guide_lines(els, heading)]
 
@@ -181,7 +178,7 @@ def check_identity(src, text, what_is):
         start = src["slice"]["section_start"]
         for line in _PROMPT_LEFTOVERS.get(start, []):
             if any(perkins_pdf.key(l) == perkins_pdf.key(line) for l in text.splitlines()):
-                raise ValueError(f"{src['id']}: the block prints Guide prompt wording in body type that is not the state's text "
+                raise ValueError(f"{src['id']}: the block prints Guide prompt wording outside the heading type (a footnote) that is not the state's text "
                                  f"({line[:60]!r}, PDF page 67): it stays a stub")
         if _KEPT_HEADING_LINES.get(start) and not perkins_pdf.HEADING_LINES_KEPT:
             raise ValueError(f"{src['id']}: the block holds heading lines that carry the Plan Guide's wording and the owner's "

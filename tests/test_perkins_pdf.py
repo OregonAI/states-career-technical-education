@@ -160,8 +160,7 @@ NY_PAGES_XML = (FIX / "new-york" / "plan-pages-39-52-55-56-60-67-68.xml").read_t
 
 
 def ny_heading_type(xml):
-    sizes = perkins_pdf.font_sizes(xml)
-    return lambda e: sizes[e.font] >= 18 and bool(e.text.strip())
+    return perkins_pdf.heading_type(xml, 18)
 
 
 def ny_runs(xml=NY_PAGES_XML):
@@ -218,7 +217,7 @@ def test_the_fixture_pages_hold_exactly_these_seven_runs_and_no_title_is_one_of_
 
 
 def test_a_prompt_line_in_body_type_is_not_a_heading_line_even_when_it_closes_like_a_clause():
-    """P: the footnote line printed on PDF page 67 is the tail of a Guide prompt the plan retypes in body type. No label opens it and it
+    """P: the footnote line printed on PDF page 67 is the tail of a Guide prompt the plan retypes in 14 pt footnote type. No label opens it and it
     is not set in the heading type, so the rule leaves it alone (the module refuses the block that holds it)."""
     assert not any("27 statutory requirements" in line for _, run in ny_runs() for line in run)
     body = perkins_pdf.by_page(perkins_pdf.elements(NY_PAGES_XML))[67]
@@ -232,3 +231,29 @@ def test_a_line_with_the_label_and_a_clause_in_body_type_is_not_taken_for_a_head
     small = first._replace(font=next(i for i, s in perkins_pdf.font_sizes(NY_PAGES_XML).items() if s == 17))
     assert perkins_pdf.heading_guide_lines([small], heading) == []
     assert perkins_pdf.heading_guide_lines([first], heading) == [["B3a i. will be provided with equal access to activities assisted under this Act;"]]
+
+
+def test_a_heading_type_line_without_the_plans_label_is_not_a_heading_line_even_when_it_closes_like_a_clause():
+    els = perkins_pdf.by_page(perkins_pdf.elements(NY_PAGES_XML))
+    heading = ny_heading_type(NY_PAGES_XML)
+    first = next(e for e in els[52] if e.text.startswith("B3a i. will be provided"))
+    bare = first._replace(text=first.text.replace("B3a i. ", "", 1), inner=first.inner.replace("B3a i. ", "", 1))
+    assert bare.text.startswith("will be provided") and heading(bare)
+    assert perkins_pdf.heading_guide_lines([bare], heading) == []
+    # the Guide's own item letter opens this one (real, 18 pt regular on PDF page 68): not the plan's label
+    item = next(e for e in els[68] if e.text.startswith("c. a description of how"))
+    assert heading(item) and perkins_pdf.heading_guide_lines([item], heading) == []
+    # a label that is only a letter is not the plan's part-and-number label
+    lettered = first._replace(text=first.text.replace("B3a i.", "b.", 1), inner=first.inner.replace("B3a i.", "b.", 1))
+    assert perkins_pdf.heading_guide_lines([lettered], heading) == []
+
+
+def test_a_labelled_heading_line_of_fewer_than_four_words_is_a_title_even_when_it_closes_with_a_semicolon():
+    els = perkins_pdf.by_page(perkins_pdf.elements(NY_PAGES_XML))[60]
+    heading = ny_heading_type(NY_PAGES_XML)
+    title = next(e for e in els if e.text.startswith("C2 Fund distribution"))
+    for text in ("C2 Fund distribution;", "C2 one two three;"):
+        short = title._replace(text=text, inner=text)
+        assert perkins_pdf.heading_guide_lines([short], heading) == [], text
+    four = title._replace(text="C2 one two three four;", inner="C2 one two three four;")
+    assert perkins_pdf.heading_guide_lines([four], heading) == [["C2 one two three four;"]]

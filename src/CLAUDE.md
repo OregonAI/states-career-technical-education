@@ -12,7 +12,7 @@
   `ingest_common.py` (whole PDFs, dates, identity text); `html_reader.py` (the HTML tree: `decode` and `parse` for bytes, `parse_text` for a page or cut that is already text, `find`, `render` with its `skip`, `trim`, `glue`, `marker` ("" writes no marker) and `link` options; bytes the charset cannot decode raise `UndecodableBytes`, never U+FFFD);
   `dol_portal.py` (a Perkins block on the DOL WIOA State Plan Portal: `portal_to_text` with the state's prompt rule,
   `portal_blocks_to_text`); `perkins_pdf.py` (a Perkins plan cut from one PDF: layout pages, `pdftohtml` elements,
-  `remove_prompt_lines`, `cut_between`, `cut_lines`; the state keeps its rule for which line is a Guide prompt).
+  `remove_prompt_lines`, `cut_between`, `cut_lines`, `font_sizes`, `heading_type`, `flagged_lines_at`; `heading_guide_lines` is the rule for heading lines that carry Plan Guide wording behind the plan's own label, kept as published under the owner decision of 2026-12-09, and `HEADING_LINES_KEPT` is its one switch, read by the state module; the state keeps its rule for which line is a Guide prompt).
   A fix to one of these reaches every state that uses it, so re-derive them all (compare every document with its
   committed `.txt`) and list each document whose text changes.
 - **Fetch honestly, with states-government-it's toolkit rules:** the toolkit's User-Agent and per-host rate

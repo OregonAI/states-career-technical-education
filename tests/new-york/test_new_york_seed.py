@@ -34,7 +34,7 @@ def test_the_plan_is_five_entries_cut_from_one_pdf_and_each_carries_the_four_lev
 
 def test_blocks_a_b_c_and_the_forms_are_documents_and_block_d_is_a_stub_because_of_a_guide_prompt_in_body_type():
     """Owner decision 2026-12-09 ("Keep the plan"): B and C are held with the plan's heading lines that carry the Guide's wording kept
-    as published. D stays a stub: PDF page 67 prints the tail of a removed Guide prompt in body type, which is not the state's text."""
+    as published. D stays a stub: PDF page 67 prints the tail of a removed Guide prompt in 14 pt footnote type, which is not the state's text."""
     assert [s["id"] for s in DOCS if s["doc_type"] == "perkins_plan"] == [f"ny-perkins-plan-{k}" for k in ("a", "b", "c", "forms")]
     assert [s["id"] for s in STUBS if s["doc_type"] == "perkins_plan"] == ["ny-perkins-plan-d"]
     pdf = hashlib.sha256((SNAP / "ny-perkins-plan-a.pdf").read_bytes()).hexdigest()

@@ -86,13 +86,13 @@ sources:
     of the same day ("Keep the plan": a block held back only because heading lines join the state''s own label to Plan Guide wording is held with those
     lines kept as published). H = a heading line the state printed that mixes its own label with Guide wording; P = a Guide prompt or instruction in the
     body, retyped or pasted, that is not the state''s text. Read from the kept snapshot with src/dol_portal.py as it stands. This block stays a stub: it
-    has P lines, about 40 in all. P: the statutory text boxes Texas retyped into its answer, which are the Guide''s text and not Texas''s: ''Text Box 1:
+    holds about 40 lines of retyped statutory text boxes. None of the lines is H. The retyped statutory text boxes are neither H nor P, and the block awaits the owner''s rule on retyped statutory text boxes (unchanged from before this classification): ''Text Box 1:
     Statutory Requirements for State plan Consultation ...''; ''1. IN GENERAL. ...''; ''3. CONSULTATION WITH THE GOVERNOR. ...''; ''2. prior to submission
     of the plan to the Secretary. ...''; ''Text Box 2: Required Uses of State Leadership Funds ...''; ''1. conduct State leadership activities to improve
     CTE ...''; ''1. information on the CTE course offerings and activities that the eligible recipient will ...''; ''Text Box 4: Statutory Requirements of
     Local Applications (continued) ...''; ''3. COMPREHENSIVE LOCAL NEEDS ASSESSMENT. ...'' (and the items between them). A line to look at, not decided:
-    ''5. Describe how the eligible agency will —'', a retyped Guide stem with a list number, is the only line of this block that could be an H line; the P
-    lines hold the block back either way.'
+    ''5. Describe how the eligible agency will —'', a retyped Guide stem with a list number, is the only line of this block that could be an H line; the
+    text boxes hold the block back either way.'
 - id: tx-perkins-plan-c
   url: https://wioaplans.dol.gov/node/688866
   format: html
