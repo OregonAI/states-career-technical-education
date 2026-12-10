@@ -63,6 +63,17 @@ class _SectionParser(HTMLParser):
             self.cur.append(data)
 
 
+_SECTION_NUMBER = re.compile(r"\d+\.\d+")
+
+
+def _begins(line: str, marker: str) -> bool:
+    """A line opens on `marker`. A marker that is a bare section number (`1011.803`) must end where the number ends, so
+    a neighbouring section whose number only begins with it (`1011.8035`) is not that section."""
+    if _SECTION_NUMBER.fullmatch(marker):
+        return line == marker or (line.startswith(marker) and line[len(marker)].isspace())
+    return line.startswith(marker)
+
+
 def fs_html_to_text(raw: bytes, slice_: dict | None = None) -> str:
     """The section as lines. A slice is the lines from the first line that begins with `section_start` to the line
     before the first later line that begins with `section_end_before` (a subsection range of a long section)."""
@@ -73,10 +84,10 @@ def fs_html_to_text(raw: bytes, slice_: dict | None = None) -> str:
     if not lines:
         raise ValueError("Florida statute page has no section: the page layout changed or it is not a section page")
     if slice_:
-        start = next((i for i, l in enumerate(lines) if l.startswith(slice_["section_start"])), None)
+        start = next((i for i, l in enumerate(lines) if _begins(l, slice_["section_start"])), None)
         if start is None:
             raise ValueError(f"section_start {slice_['section_start']!r} is not printed in the page")
-        stop = next((i for i in range(start + 1, len(lines)) if lines[i].startswith(slice_["section_end_before"])), None)
+        stop = next((i for i in range(start + 1, len(lines)) if _begins(lines[i], slice_["section_end_before"])), None)
         if stop is None:
             raise ValueError(f"section_end_before {slice_['section_end_before']!r} is not printed after the section start")
         lines = lines[start:stop]
@@ -218,9 +229,16 @@ def to_text(raw, fmt, doc_type, slice_, host):
     return None
 
 
+def _is_whole_cut(src) -> bool:
+    """The document is a whole section cut from its chapter's page (the slice opens on the section's own number)."""
+    sl = src.get("slice")
+    return bool(sl) and _SECTION_NUMBER.fullmatch(sl["section_start"]) is not None
+
+
 def notes(src, fmt, text):
     if src["doc_type"] == "statute":
-        return ("Text taken from the section's page on the Legislature's Online Sunshine site (the 'The 2026 Florida Statutes' "
+        page = "" if _is_whole_cut(src) else "the section's page on "      # a whole-section cut says which page in its own sentence
+        return (f"Text taken from {page}the Legislature's Online Sunshine site (the 'The 2026 Florida Statutes' "
                 "edition the page names above the text): the heading (number and catchline, with the dash the page prints), "
                 "one line per numbered or lettered paragraph or unnumbered continuation paragraph, each nested level on "
                 "its own line, and the history note. Links are read as their text. The site's menus, year selector, "
@@ -238,9 +256,8 @@ def notes(src, fmt, text):
 
 def extra_notes(src, fmt, text, eff, version):
     sl = src.get("slice")
-    if src["doc_type"] == "statute" and sl and re.fullmatch(r"\d+\.\d+", sl["section_start"]):
-        return (f" This document is the whole of s. {sl['section_start']}, cut from the chapter's page on the Legislature's Online Sunshine "
-                f"site: the lines from the first line that begins '{sl['section_start']}' to the line before the first line that begins "
+    if src["doc_type"] == "statute" and _is_whole_cut(src):
+        return (f" This document is the whole of s. {sl['section_start']}, cut from the chapter's page on the site: the lines from the first line that begins '{sl['section_start']}' to the line before the first line that begins "
                 f"'{sl['section_end_before']}'. The chapter's other sections are not mirrored here.")
     if src["doc_type"] == "statute" and sl:
         return (f" This document is part of the section: the lines from the first line that begins '{sl['section_start']}' "
