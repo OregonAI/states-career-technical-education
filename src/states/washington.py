@@ -17,8 +17,9 @@ from src.states import UNHANDLED
 # ---- every page is read by the shared HTML reader ------------------------------------------------
 
 # An empty cell at the start of a row (a spacer column) leaves a pipe with whitespace on both sides after the reader joins
-# the cells with ' | '; a pipe the page prints at the start of a paragraph has none, and stays. An empty cell at the end of
-# a row needs no rule here: the shared reader's row ends at its last pipe.
+# the cells with ' | '; a pipe the page prints at the start of a paragraph has none, and stays. A row that ends in an empty
+# cell needs no rule here: the shared reader's row ends at its last pipe, so any such row now keeps that pipe (`a |`), as in
+# every other state, where the old rule here wrote `a`. No Washington document has such a row.
 _ROW_START = re.compile(r"^(?:\s+\|)+\s*")
 
 

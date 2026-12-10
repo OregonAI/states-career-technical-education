@@ -43,10 +43,12 @@ _BLOCKS = {"p", "div", "h1", "h2", "h3", "h4", "h5", "h6", "ul", "ol", "li", "dl
 _SKIPPED = {"script", "style", "noscript", "svg"}      # <img> is a void tag with no text: nothing to skip
 
 
-# Left private on purpose (issue #108, owner ruling): the shared reader (`html_reader`) would print the dot bullet `\u2022 ` on the
-# lines of wi-dpi-cte-equivalency that this reader loses (an <li> that opens with a heading drops its marker here) and would
-# write wi-dpi-wbl-criteria's one picture as `[Image: ...]`. Whether Wisconsin's bullet is `\u2022 ` or `- `, and whether a
-# lost marker is restored, is the owner's decision; until it is made this reader keeps both documents as they are.
+# Left private on purpose (issue #108, owner ruling): the shared reader (`html_reader`), given the dot bullet `\u2022 `, would
+# change 8 lines of wi-dpi-cte-equivalency: it restores the marker on 3 `<li><h2>` items that this reader writes without
+# one, and it indents 5 lines that a `<br>` continues inside a list item (this reader writes them at column 0). Whether
+# Wisconsin's bullet is `\u2022 ` or `- `, and whether a lost marker is restored or a continuation indented, is the owner's
+# decision; until it is made this reader keeps the document as it is. (wi-dpi-wbl-criteria's one picture is no reason:
+# `skip=img`, as California does, reads that page identically.)
 class _Body(HTMLParser):
     """The text of a Drupal page's title and body: one line per block element, list items as `• ` (or `1. ` in an
     ordered list; a nested list is indented two spaces a level), links as their text, pictures not read."""
