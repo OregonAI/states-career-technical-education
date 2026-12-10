@@ -6,6 +6,8 @@ from __future__ import annotations
 import re
 
 from src.html_reader import Node, find, parse, render
+from src.ingest_common import pdf_to_text
+from src.perkins_pdf import cut_lines
 
 _DASHES = str.maketrans({"–": "-", "—": "-"})
 
@@ -57,6 +59,34 @@ def _check_statute(src, text, what_is):
     return False                          # the shared check then needs `identity_text` in the text
 
 
+# ---- the General Assembly's Education Article PDF: a run of sections cut from the whole article -------------------
+
+def statute_pdf_to_text(raw: bytes, slice_: dict) -> str:
+    """A run of sections of the Education Article PDF: the shared reader's text (`pdf_to_text`, `pdftotext -layout`),
+    cut with the shared `cut_lines` from the whole line `section_start` prints (`§18–1801.`) to the whole line
+    `section_end_before` prints after it. A marker is a whole line, so a section number that only begins with the
+    same digits is not the marker, and one the article does not print is a refusal, not a guess."""
+    lines = pdf_to_text(raw).split("\n")
+    a, b = cut_lines(lines, slice_)
+    return "\n".join(lines[a:b]).strip("\n") + "\n"
+
+
+_CITED_RUN = re.compile(r"Annotated Code of Maryland, Education Article, §§ (\d+[A-Z]?-\d+(?:\.\d+)?) to (\d+[A-Z]?-\d+(?:\.\d+)?)")
+_PDF_HEADING = re.compile(r"^§(\d+[A-Z]?[–-]\d+(?:\.\d+)?)\.\s*$")
+
+
+def _check_statute_pdf(src, text, what_is):
+    m = _CITED_RUN.fullmatch(src["citation"])
+    if not m:
+        raise ValueError(f"{src['id']}: citation {src['citation']!r} is not 'Annotated Code of Maryland, Education Article, "
+                         f"§§ <first> to <last>'")
+    heads = [h.group(1).translate(_DASHES) for l in text.splitlines() if (h := _PDF_HEADING.match(l.rstrip()))]
+    if not heads or (heads[0], heads[-1]) != (m.group(1), m.group(2)):
+        raise ValueError(f"{src['id']}: {what_is} is not the cited run {src['citation']}: its first and last section "
+                         f"headings are {heads[:1] + heads[-1:]!r}")
+    return False                          # the shared check then needs `identity_text` in the text
+
+
 # ---- the Library of Maryland Regulations: a regulation or an executive order per page --------------------
 
 def _is_toc(n: Node) -> bool:
@@ -105,6 +135,8 @@ def _check_comar(src, text, what_is):
 # ---- hooks (see src/states/__init__.py) ----------------------------------------------------------------
 
 def to_text(raw, fmt, doc_type, slice_, host):
+    if fmt == "pdf" and doc_type == "statute" and slice_:
+        return statute_pdf_to_text(raw, slice_)
     if fmt == "html" and doc_type == "statute":
         return statute_html_to_text(raw, slice_)
     if fmt == "html" and doc_type in ("rule", "executive_order"):
@@ -113,6 +145,8 @@ def to_text(raw, fmt, doc_type, slice_, host):
 
 
 def check_identity(src, text, what_is):
+    if src["doc_type"] == "statute" and what_is == "PDF":
+        return _check_statute_pdf(src, text, what_is)
     if src["doc_type"] == "statute":
         return _check_statute(src, text, what_is)
     if src["doc_type"] in ("rule", "executive_order"):
@@ -140,6 +174,11 @@ def notes(src, fmt, text):
 
 
 def extra_notes(src, fmt, text, eff, version):
+    if fmt == "pdf" and src["doc_type"] == "statute" and src.get("slice"):
+        sl = src["slice"]
+        return (f" The source is the General Assembly's Education Article PDF, the whole article in one file; this document is "
+                f"the sections from the line '{sl['section_start']}' to the line before the line '{sl['section_end_before']}', as "
+                "extracted. The page numbers the PDF prints between its pages (such as '- 1717 -') fall inside the run and stay.")
     if src["doc_type"] == "statute" and src.get("slice"):
         sl = src["slice"]
         return (f" This document is a slice of the section: its first two lines, then the page's lines from the first one that "
