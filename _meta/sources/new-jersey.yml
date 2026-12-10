@@ -553,6 +553,23 @@ sources:
     page gives the dates day by day.
   currency_note: Fetched on 2026-12-04 through the link NJDOE's CTE Program of Study page prints. The memo prints its date (January
     22, 2025) in its header, not as an effective date.
+- id: nj-cte-pos-usdol-ra-verification
+  sha256: "f100f310da9c9a7c818fb731b9041cf434a87c96109d79089d57624f3c2fadf9"
+  url: https://www.nj.gov/education/cte/secondary/docs/USDOL_RA_verification_CTE_POS.pdf
+  format: pdf
+  citation: NJDOE Office of Career Readiness, CTE Program of Study (POS) US Department of Labor (USDOL) Registered Apprenticeship Verification Instructions
+  title: Career and Technical Education (CTE) Program of Study (POS) US Department of Labor (USDOL) Registered Apprenticeship Verification Instructions
+  doc_type: procedure
+  jurisdiction: new-jersey
+  issuing_body: New Jersey Department of Education, Office of Career Readiness
+  tags:
+  - program-approval
+  - work-based-learning
+  - programs-of-study
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'Says what a district must send, in one document uploaded in Section 3 of the CTE-DMS, "For the Office of Career Readiness to verify the use of a USDOL Registered Apprenticeship for meeting the requirements of a CTE POS per Perkins V": a letter from the chief school administrator on how the registered apprenticeship aligns to the program of study and leads to a recognized postsecondary credential, and the apprenticeship occupation, RAPIDS code, sponsor and sponsor ID. Held by the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml): it governs a registered apprenticeship as part of a secondary CTE program of study. Linked from the held CTE Program of Study page.'
+  currency_note: Fetched on 2026-12-09 through the link NJDOE's CTE Program of Study page prints (the held snapshot of that page). The file prints "Revised (7.2023)"; no effective date.
 - id: nj-cte-program-of-study-page
   sha256: "1db17047e107e60a15bfbb282ca7d50589fd94cbcc1a64540b40aae93a9ffcca"
   url: https://www.nj.gov/education/cte/secondary/index.shtml
@@ -957,8 +974,9 @@ left_out:
     and ''offers a general process'' with templates; guidance, with no instrument making it binding (N.J.A.C. 6A:19-3.1 requires
     advisory committees; the handbook is the Office''s suggested process). ''Articulation Agreement Template'' (a legacy .doc):
     a template, and an agreement template for dual and articulated credit, corpus 4. ''CTE Program of Study United States Department
-    of Labor (USDOL) Registered Apprenticeship Verification Instructions'' (PDF): registered apprenticeship, in no corpus (spec,
-    Out). ''List of CTE Endorsements'' (a page on the certification site) and the Career Cluster Resources and NCES CIP links:
+    of Labor (USDOL) Registered Apprenticeship Verification Instructions'' (PDF): held on 2026-12-09 as nj-cte-pos-usdol-ra-verification under the apprenticeship scope rule
+    (owner decision 2026-12-09, _meta/domain.yml): its sentence "For the Office of Career Readiness to verify the use of a USDOL Registered Apprenticeship for meeting the requirements
+    of a CTE POS per Perkins V legislation, the information below is required" makes the registered apprenticeship part of a secondary CTE program of study (one request to www.nj.gov, 200). ''List of CTE Endorsements'' (a page on the certification site) and the Career Cluster Resources and NCES CIP links:
     reference lists and third-party sites. ''CTE Licensure Crosswalk Chart'' (GrandfatherChart.xls, a legacy Excel file last saved
     March 2021): the same subject as the seeded HTML Endorsement Crosswalk, in a format with no reader and outside the seed list''s
     format set.'
