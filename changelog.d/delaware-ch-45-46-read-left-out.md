@@ -1,0 +1,2 @@
+type: Changed
+Delaware: Title 14 chapters 45 (Grow Your Own Educator Program) and 46 (Delaware Educator Apprenticeship Program) were read on 2026-12-09 under the apprenticeship scope rule and stay out: both are teacher-recruitment pipelines, not an apprenticeship that is part of a CTE program. Three requests to delcode.delaware.gov (the Title 14 index and the two chapters), all 200; no snapshot is kept.
