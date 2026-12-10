@@ -72,11 +72,12 @@ def fontspecs(xml: str) -> dict[str, dict]:
             for m in re.finditer(r'<fontspec id="(\d+)"([^>]*)/?>', xml)}
 
 
-def flagged_lines(page_elements: list[Element], flagged, tolerance: int = 4, only_flagged: bool = False) -> list[str]:
+def flagged_lines_at(page_elements: list[Element], flagged, tolerance: int = 4, only_flagged: bool = False) -> list[tuple[int, str]]:
     """The visual lines of one page that have an element for which `flagged(element)` is true, in the order their first
-    flagged element appears: the line's text is every element of the page within `tolerance` points of that element's top,
-    left to right (only the flagged ones when `only_flagged`: an element of the state's own text printed on the same line
-    is not part of the prompt). A line is read once, however many flagged elements it has."""
+    flagged element appears, each as `(top of that element, text)`: the line's text is every element of the page within
+    `tolerance` points of that element's top, left to right (only the flagged ones when `only_flagged`: an element of the
+    state's own text printed on the same line is not part of the prompt). A line is read once, however many flagged
+    elements it has."""
     out, seen = [], []
     for e in page_elements:
         if not flagged(e) or any(abs(e.top - t) <= tolerance for t in seen):
@@ -84,8 +85,13 @@ def flagged_lines(page_elements: list[Element], flagged, tolerance: int = 4, onl
         seen.append(e.top)
         parts = [x for x in sorted(page_elements, key=lambda x: x.left)
                  if abs(x.top - e.top) <= tolerance and (flagged(x) or not only_flagged)]
-        out.append(" ".join(" ".join(x.text for x in parts).split()))
+        out.append((e.top, " ".join(" ".join(x.text for x in parts).split())))
     return out
+
+
+def flagged_lines(page_elements: list[Element], flagged, tolerance: int = 4, only_flagged: bool = False) -> list[str]:
+    """`flagged_lines_at` without the tops: the text of each visual line with a flagged element."""
+    return [text for _, text in flagged_lines_at(page_elements, flagged, tolerance, only_flagged)]
 
 
 def remove_prompt_lines(pages: list[str], prompts, ordered: bool = False) -> list[str]:
@@ -145,6 +151,60 @@ def cut_lines(lines: list[str], slice_: dict, end_of_file: str | None = None, wh
         raise ValueError(f"section_end_before {slice_['section_end_before']!r} is not printed after the section start "
                          f"{slice_['section_start']!r}")
     return used[a], used[b]
+
+
+def font_sizes(xml: str) -> dict[str, int]:
+    """{font id: size in points} for every font the XML declares."""
+    return {m.group(1): int(m.group(2)) for m in re.finditer(r'<fontspec id="(\d+)"[^>]*? size="(\d+)"', xml)}
+
+
+# ---- heading lines that carry the Plan Guide's wording --------------------------------------------------------------
+# Some plans set a clause of the Guide's prompt in the type they set their own headings in, behind the plan's own label
+# (New York: `B3a ii. will not be discriminated against ... special population;`). The reader removes whole prompt lines, so
+# it cannot take the Guide's words out of such a line without taking the plan's label with them.
+# OWNER DECISION 2026-12-09 ("Keep the plan", the supervisor's reading of a short answer to "keep, strip, or leave as stubs"):
+# a block that is held back only for such heading lines is held as a document, the heading lines kept exactly as the state
+# published them. This is the one switch: False refuses a block that holds any such line (it becomes a stub again).
+HEADING_LINES_KEPT = True
+
+# the plan's own label ahead of the clause: a part and number (`B3`, `C2b`, `D3 b`), then an optional roman item or range
+# (`i.`, `ii.`, `i-vii`); a full stop may follow with or without a space
+_STATE_LABEL = re.compile(r"^[A-D]\d{1,2}(?: ?[a-z](?![a-z]))?\.?[ \t]*(?:(?:[ivx]+)(?:-[ivx]+)?\.?(?=\s))?[ \t]*")
+# the Guide's clauses close with a semicolon, a dash or the citation of the section of Perkins V; a title closes with none of them
+_CLAUSE_END = re.compile(r"(?:[;\u2014]|\(Section [^)]*(?:\([^)]*\))*[^)]*of Perkins V\))\s*$")
+_MIN_CLAUSE_WORDS = 4
+_RUN_PITCH = 30        # a heading's next printed line is this many points below the one before, at most
+
+
+def heading_guide_lines(page_elements: list[Element], heading, tolerance: int = 4) -> list[list[str]]:
+    """The plan's heading lines of one page that carry the Plan Guide's wording (H, see HEADING_LINES_KEPT), each as the run of
+    printed lines it wraps over. `heading(element)` is the state's test for the type its own headings are set in. A run opens
+    with the state's own label, and the words after the label are a clause: at least four words, closing with a semicolon, a
+    dash or a section citation. A title that opens with a label (`B3a iii-iv Special population programming`) closes with none
+    of those, and a prompt in body type is not set in the heading type: neither is one. The state's rule for which body lines are
+    prompts stays its own."""
+    lines = sorted(flagged_lines_at(page_elements, heading, tolerance, only_flagged=True))
+    runs: list[list[tuple[int, str]]] = []
+    for top, text in lines:
+        if runs and top - runs[-1][-1][0] <= _RUN_PITCH:
+            runs[-1].append((top, text))
+        else:
+            runs.append([(top, text)])
+    found = []
+    for run in runs:
+        first = run[0][1]
+        if not (m := _STATE_LABEL.match(first)):
+            continue
+        # a label-less line after the first belongs to the run only while the clause is still open
+        used = []
+        for _, text in run:
+            used.append(text)
+            if _CLAUSE_END.search(text):
+                break
+        clause = " ".join(used)[m.end():]
+        if len(clause.split()) >= _MIN_CLAUSE_WORDS and _CLAUSE_END.search(clause):
+            found.append(used)
+    return found
 
 
 def by_page(els: list[Element]) -> dict[int, list[Element]]:

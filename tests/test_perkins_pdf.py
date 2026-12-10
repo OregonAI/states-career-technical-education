@@ -151,3 +151,84 @@ def test_only_the_flagged_pieces_of_a_line_are_the_prompt_when_the_states_own_te
     assert not flag(plain)
     assert perkins_pdf.flagged_lines(els + [plain], flag)[0] == f"{line} the state's own words"
     assert perkins_pdf.flagged_lines(els + [plain], flag, only_flagged=True)[0] == line
+
+
+# ---- heading lines that carry the Plan Guide's wording (owner decision 2026-12-09, "Keep the plan") -------------------------
+# Fixture: the real `pdftohtml -xml` of pages 39, 52, 55, 56, 60, 67 and 68 of New York's plan (the PDF kept as
+# `_meta/snapshots/ny-perkins-plan-a.pdf`), with the fontspecs the earlier pages declare copied in unchanged.
+NY_PAGES_XML = (FIX / "new-york" / "plan-pages-39-52-55-56-60-67-68.xml").read_text(encoding="utf-8")
+
+
+def ny_heading_type(xml):
+    sizes = perkins_pdf.font_sizes(xml)
+    return lambda e: sizes[e.font] >= 18 and bool(e.text.strip())
+
+
+def ny_runs(xml=NY_PAGES_XML):
+    heading = ny_heading_type(xml)
+    return [(page, run) for page, els in perkins_pdf.by_page(perkins_pdf.elements(xml)).items()
+            for run in perkins_pdf.heading_guide_lines(els, heading)]
+
+
+def test_a_fonts_size_is_read_from_the_xml_beside_its_family_and_colour():
+    assert perkins_pdf.font_sizes(NY_PAGES_XML)["58"] == 17
+    assert set(perkins_pdf.font_sizes(NY_PAGES_XML).values()) >= {17, 18, 21}
+
+
+def test_flagged_lines_at_gives_each_line_its_top_and_flagged_lines_is_the_same_lines_without_it():
+    els = perkins_pdf.elements(PAGE_36_XML)
+    flag = blue_italic(perkins_pdf.fontspecs(PAGE_36_XML))
+    at = perkins_pdf.flagged_lines_at(els, flag)
+    assert [text for _, text in at] == perkins_pdf.flagged_lines(els, flag)
+    assert all(isinstance(top, int) for top, _ in at)
+
+
+def test_a_heading_that_joins_the_states_label_to_a_clause_of_the_guide_is_one_run_of_lines():
+    """H: the plan's own label (`B3a ii.`), then the Guide's clause, set in the type the plan sets its own headings in, closing the
+    way the Guide's sentences do (a semicolon, a dash or a section citation). A clause wrapped over lines is one run."""
+    found = {(page, run[0]): run for page, run in ny_runs()}
+    assert found[(52, "B3a i. will be provided with equal access to activities assisted under this Act;")] == [
+        "B3a i. will be provided with equal access to activities assisted under this Act;"]
+    assert found[(55, "B3a ii. will not be discriminated against on the basis of status as a member of a special")] == [
+        "B3a ii. will not be discriminated against on the basis of status as a member of a special", "population;"]
+    assert found[(60, "C2b and among any consortia that may be formed among secondary schools and eligible")][-1] == (
+        "skills needed to succeed in the workplace. (Section 122(d)(8) of Perkins V)")
+    assert found[(68, "D3 b an explanation for the State determined levels of performance that meet each of the")][-1] == (
+        "statutory requirements in (Section 113(b)(3)(A)(i)(III) of Perkins V)")
+
+
+def test_the_label_may_be_set_with_no_space_after_it_and_the_clause_may_be_a_stem_in_a_larger_bold_type():
+    firsts = [run[0] for _, run in ny_runs()]
+    assert "C2a.Secondary: among career and technical education at the secondary level, or career and" in firsts
+    assert "B2c. i-vii Describe how the eligible agency will—" in firsts
+
+
+def test_the_fixture_pages_hold_exactly_these_seven_runs_and_no_title_is_one_of_them():
+    runs = ny_runs()
+    assert [(page, run[0][:11]) for page, run in runs] == [
+        (39, "B2c. i-vii "), (52, "B3a i. will"), (55, "B3a ii. wil"), (56, "B3a v. will"),
+        (60, "C2a.Seconda"), (60, "C2b and amo"), (68, "D3 b an exp")]
+    heading = ny_heading_type(NY_PAGES_XML)
+    titles = [line for els in perkins_pdf.by_page(perkins_pdf.elements(NY_PAGES_XML)).values()
+              for line in perkins_pdf.flagged_lines(els, heading, only_flagged=True)]
+    for title in ("B3a iii-iv Special population programming", "C2 Fund distribution", "D3c Description of SDPL alignment and baseline",
+                  "D3 a Public comment process."):
+        assert title in titles, title                                      # they are in the heading type and open with a label
+        assert not any(title == line for _, run in runs for line in run), title
+
+
+def test_a_prompt_line_in_body_type_is_not_a_heading_line_even_when_it_closes_like_a_clause():
+    """P: the footnote line printed on PDF page 67 is the tail of a Guide prompt the plan retypes in body type. No label opens it and it
+    is not set in the heading type, so the rule leaves it alone (the module refuses the block that holds it)."""
+    assert not any("27 statutory requirements" in line for _, run in ny_runs() for line in run)
+    body = perkins_pdf.by_page(perkins_pdf.elements(NY_PAGES_XML))[67]
+    assert any("statutory requirements for consultation on State determined performance levels" in e.text for e in body)
+
+
+def test_a_line_with_the_label_and_a_clause_in_body_type_is_not_taken_for_a_heading():
+    els = perkins_pdf.by_page(perkins_pdf.elements(NY_PAGES_XML))[52]
+    heading = ny_heading_type(NY_PAGES_XML)
+    first = next(e for e in els if e.text.startswith("B3a i. will be provided"))
+    small = first._replace(font=next(i for i, s in perkins_pdf.font_sizes(NY_PAGES_XML).items() if s == 17))
+    assert perkins_pdf.heading_guide_lines([small], heading) == []
+    assert perkins_pdf.heading_guide_lines([first], heading) == [["B3a i. will be provided with equal access to activities assisted under this Act;"]]
