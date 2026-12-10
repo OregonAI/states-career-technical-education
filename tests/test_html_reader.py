@@ -267,3 +267,9 @@ def test_a_marker_rewrite_that_returns_an_empty_string_writes_no_marker():
     """The `marker` contract: return the text to write, or "" to write none (the item is its text alone)."""
     page = "<ol><li>one</li><li>two</li></ol><ul><li>three</li></ul>"
     assert html_reader.render(html_reader.parse_text(page), marker=lambda lst, text: "") == ["one", "two", "three"]
+
+
+def test_dot_bullets_writes_a_bulleted_item_with_a_dot_and_leaves_a_numbered_one_alone():
+    """Colorado's, Idaho's and Delaware's documents print `• ` where the reader's own marker is `- ` (issue #108)."""
+    page = "<ul><li>one<ol><li>two</li></ol></li></ul>"
+    assert html_reader.render(html_reader.parse_text(page), marker=html_reader.dot_bullets) == ["• one", "  1. two"]

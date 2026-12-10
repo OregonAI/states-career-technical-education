@@ -11,6 +11,8 @@ BAD = b'<html><head><meta charset="windows-1252"></head><body><main><h1>Title</h
 
 READERS = [
     ("california", "ctc_leaflet_to_text", ()),
+    ("colorado", "policy_html_to_text", ()),
+    ("colorado", "dcts_html_to_text", ()),
 ]
 
 

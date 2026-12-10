@@ -69,7 +69,7 @@ For new certificate program approval and subsequent renewal, each program must b
 • To be of sufficient size and scope, a certificate program must, at a minimum, consist of:
   • Option #1 – Two CTE courses*; or
   • Option #2 – One, five credit hour CTE course*
-*As determined by the Colorado Common Course Number System (CCCNS) course approval process.
+  *As determined by the Colorado Common Course Number System (CCCNS) course approval process.
 Pursuant to Higher Learning Commission requirements, any certificate of substantial length (e.g., 45 or more credits) must have an appropriate general education component. Area Technical Colleges are exempt from this requirement.
 Non-CTE Certificate Program Approval:
 An initial certificate in a non-CTE program area should follow the procedure for non-CTE AAS degrees through approval by the Vice Chancellor for Academic and Student Affairs.

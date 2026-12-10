@@ -209,6 +209,12 @@ def ordinal(number: int, style: str) -> str:
     return out.upper() if style.startswith("upper") else out
 
 
+def dot_bullets(lst, text) -> str:
+    """A `marker` for a state whose documents print a bulleted item with a dot (`\u2022 `) rather than the reader's `- `; a
+    numbered or lettered item keeps its own marker."""
+    return "\u2022 " if text == "- " else text
+
+
 _MIN_LAYOUT_PARAGRAPHS = 3
 
 
