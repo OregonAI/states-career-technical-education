@@ -8,6 +8,7 @@ import re
 import subprocess
 from html.parser import HTMLParser
 
+from src import html_reader as hr
 from src import perkins_pdf
 from src.ingest_common import _LIGATURES, _squash
 from src.states import UNHANDLED
@@ -42,6 +43,10 @@ _BLOCKS = {"p", "div", "h1", "h2", "h3", "h4", "h5", "h6", "ul", "ol", "li", "dl
 _SKIPPED = {"script", "style", "noscript", "svg"}      # <img> is a void tag with no text: nothing to skip
 
 
+# Left private on purpose (issue #108, owner ruling): the shared reader (`html_reader`) would print the dot bullet `\u2022 ` on the
+# lines of wi-dpi-cte-equivalency that this reader loses (an <li> that opens with a heading drops its marker here) and would
+# write wi-dpi-wbl-criteria's one picture as `[Image: ...]`. Whether Wisconsin's bullet is `\u2022 ` or `- `, and whether a
+# lost marker is restored, is the owner's decision; until it is made this reader keeps both documents as they are.
 class _Body(HTMLParser):
     """The text of a Drupal page's title and body: one line per block element, list items as `• ` (or `1. ` in an
     ordered list; a nested list is indented two spaces a level), links as their text, pictures not read."""
@@ -91,7 +96,7 @@ class _Body(HTMLParser):
 def dpi_html_to_text(raw: bytes) -> str:
     """A DPI page: from its one <h1> (the page title) to the end of <main>. The site navigation, breadcrumb, footer
     and scripts are outside that. A page without both is refused."""
-    page = raw.decode("utf-8", "replace")
+    page = hr.decode(raw)
     start, end = page.find("<h1"), page.find("</main>")
     if start < 0 or end < start:
         raise ValueError("DPI page has no <h1> title inside its <main>: the page layout changed or the page is not the "
