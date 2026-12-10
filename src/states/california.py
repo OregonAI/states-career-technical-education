@@ -5,90 +5,36 @@ Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
 import re
-from html.parser import HTMLParser
+
+from src import html_reader as hr
 
 _LAST_UPDATED = "Last Updated:"
-_HEADINGS = {"h1", "h2", "h3", "h4", "h5", "h6"}
 
 
-def _squash(parts) -> str:
-    return " ".join("".join(parts).replace("\xa0", " ").split())
-
-
-class _Article(HTMLParser):
-    """The text of the page's `<article>`, one line per heading, paragraph and list item."""
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.in_article = False
-        self.done = False
-        self.lists: list[list] = []          # [kind, count] per open list
-        self.buf: list[str] = []
-        self.marker = ""                     # the open block's list marker, with its indent
-        self.lines: list[str] = []
-        self.cells: list[str] | None = None  # the open table row's cells
-
-    def _flush(self):
-        text = _squash(self.buf)
-        if text:
-            self.lines.append(self.marker + text)
-            self.done = self.done or text.startswith(_LAST_UPDATED)   # the page's own text ends here; the footer follows
-        self.buf, self.marker = [], ""
-
-    def handle_starttag(self, tag, attrs):
-        if tag == "article":
-            self.in_article = True
-        elif not self.in_article or self.done:
-            return
-        elif tag == "br":
-            self.buf.append(" ")
-        elif tag in ("ol", "ul"):
-            self._flush()
-            self.lists.append([tag, 0])
-        elif tag == "li":
-            self._flush()
-            kind = self.lists[-1]
-            kind[1] += 1
-            self.marker = "  " * (len(self.lists) - 1) + (f"{kind[1]}. " if kind[0] == "ol" else "- ")
-        elif tag in _HEADINGS or tag == "p":
-            self._flush()
-        elif tag == "tr":
-            self._flush()
-            self.cells = []
-
-    def handle_endtag(self, tag):
-        if tag == "article":
-            self.in_article = False
-        elif not self.in_article or self.done:
-            return
-        elif tag in ("ol", "ul"):
-            self._flush()
-            self.lists.pop()
-        elif tag in ("th", "td") and self.cells is not None:
-            self.cells.append(_squash(self.buf))
-            self.buf = []
-        elif tag == "tr" and self.cells is not None:
-            self.buf = [" | ".join(self.cells)]
-            self.cells = None
-            self._flush()
-        elif tag in _HEADINGS or tag in ("p", "li"):
-            self._flush()
-
-    def handle_data(self, data):
-        if self.in_article and not self.done:
-            self.buf.append(data)
+def _breaks_as_spaces(node) -> None:
+    """The leaflets set a line break inside a paragraph (`Reference:<br>Title 5, ...`, `under the new<br>program standards`);
+    the documents have always written it as a space, so the paragraph stays one line. The shared reader would start a line."""
+    node.children = [" " if isinstance(c, hr.Node) and c.tag == "br" else c for c in node.children]
+    for c in node.children:
+        if isinstance(c, hr.Node):
+            _breaks_as_spaces(c)
 
 
 def ctc_leaflet_to_text(raw: bytes) -> str:
-    """A leaflet's article, from its title (the `<h1>`) to the `Last Updated:` line the page prints at its end.
+    """A leaflet's article, from its title (the `<h1>`) to the `Last Updated:` line the page prints at its end, read by the
+    shared HTML reader (`html_reader`): one line per heading, paragraph, list item and table row; pictures are not read.
     A page whose article has no such line is refused: it is a challenge page, another page or a changed layout,
     and its footer would otherwise be committed as the instrument."""
-    p = _Article()
-    p.feed(raw.decode("utf-8"))
-    if not p.done:
-        raise ValueError(f"the page is not a leaflet: its article does not end with a {_LAST_UPDATED!r} line "
-                         f"(a challenge page, a changed layout, or another page)")
-    return "\n".join(p.lines) + "\n"
+    article = hr.find(hr.parse(raw), lambda n: n.tag == "article")
+    lines: list[str] = []
+    if article is not None:
+        _breaks_as_spaces(article)
+        for line in hr.render(article, skip=lambda n: n.tag == "img"):
+            lines.append(line)
+            if line.startswith(_LAST_UPDATED):          # the page's own text ends here; the footer follows
+                return "\n".join(lines) + "\n"
+    raise ValueError(f"the page is not a leaflet: its article does not end with a {_LAST_UPDATED!r} line "
+                     f"(a challenge page, a changed layout, or another page)")
 
 
 def to_text(raw, fmt, doc_type, slice_, host):
