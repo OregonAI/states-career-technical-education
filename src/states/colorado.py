@@ -208,10 +208,13 @@ def notes(src, fmt, text):
     if fmt != "html":
         return None
     if "cccs.edu" in src["url"]:
-        return ("Text taken from the page's <main> element, from its title (the <h1>) to the block that holds the share "
-                "links (the site's menus, breadcrumb, print button, footer and share links are not read), one line per "
-                "paragraph or line break; a list item is a line that starts with a bullet character, indented two spaces "
-                "for each level of nesting.")
+        out = ("Text taken from the page's <main> element, from its title (the <h1>) to the block that holds the share "
+               "links (the site's menus, breadcrumb, print button, footer and share links are not read), one line per "
+               "paragraph or line break; a list item is a line that starts with a bullet character, indented two spaces "
+               "for each level of nesting.")
+        if any(re.match(r" +[^ \u2022]", line) for line in text.splitlines()):
+            out += " A line that a <br> continues inside a list item is written at that item's indent, without a bullet."
+        return out
     if "cteincolorado.org" in src["url"]:
         return ("The page's title, then the text of its main content block down to the end of the table, one line per "
                 "paragraph, heading or list item (a link's target follows its text in brackets; the application form the "

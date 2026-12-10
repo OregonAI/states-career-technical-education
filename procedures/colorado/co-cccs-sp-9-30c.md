@@ -19,7 +19,8 @@ content_mode: verbatim
 conversion_notes: Text taken from the page's <main> element, from its title (the <h1>) to the block that
   holds the share links (the site's menus, breadcrumb, print button, footer and share links are not read),
   one line per paragraph or line break; a list item is a line that starts with a bullet character, indented
-  two spaces for each level of nesting.
+  two spaces for each level of nesting. A line that a <br> continues inside a list item is written at that
+  item's indent, without a bullet.
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -82,4 +83,4 @@ CCCS reserves the right to change any provision or requirement of this procedure
 
 ## Curator notes
 
-Text taken from the page's <main> element, from its title (the <h1>) to the block that holds the share links (the site's menus, breadcrumb, print button, footer and share links are not read), one line per paragraph or line break; a list item is a line that starts with a bullet character, indented two spaces for each level of nesting.
+Text taken from the page's <main> element, from its title (the <h1>) to the block that holds the share links (the site's menus, breadcrumb, print button, footer and share links are not read), one line per paragraph or line break; a list item is a line that starts with a bullet character, indented two spaces for each level of nesting. A line that a <br> continues inside a list item is written at that item's indent, without a bullet.
