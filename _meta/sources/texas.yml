@@ -75,7 +75,24 @@ sources:
     and preparation. Texas files Perkins in a WIOA combined plan (a 2 Year Modification), one document per Plan Guide block as
     the portal publishes them (spec, Perkins plans 1).'
   stub: true
-  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2). The portal node was fetched through the Fetcher on 2026-12-04; the snapshot is kept in _meta/snapshots/tx-perkins-plan-b.html. Texas pasted the Guide''s Text Boxes 1, 2 and 4 into its answer with changes (the statute''s (i), (ii) lettering becomes the portal''s list numbers, ''career and technical education'' becomes ''CTE'', words are missing), so after the 2026-12 reader fix (#97) about 40 lines of them are left in the text: the ''Text Box 1: ...'' title and its items from ''1. IN GENERAL.-'' to ''2. prior to submission of the plan to the Secretary.'' (lines 71 to 87 of the derived text), the ''Text Box 2: ...'' title and its item ''1. recruiting, preparing, or retaining CTE teachers ...'' (lines 144 to 146), and the ''Text Box 4'' items (lines 430 to 444, the ''(continued)'' title at line 438). The reader matches a pasted block only when it is all but a word or two of the portal''s own; no rule cuts these reliably. A stub until the owner chooses a rule for retyped statutory text boxes.'
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2). The portal node
+    was fetched through the Fetcher on 2026-12-04; the snapshot is kept in _meta/snapshots/tx-perkins-plan-b.html. Texas pasted the Guide''s Text Boxes 1,
+    2 and 4 into its answer with changes (the statute''s (i), (ii) lettering becomes the portal''s list numbers, ''career and technical education''
+    becomes ''CTE'', words are missing), so after the 2026-12 reader fix (#97) about 40 lines of them are left in the text: the ''Text Box 1: ...'' title
+    and its items from ''1. IN GENERAL.-'' to ''2. prior to submission of the plan to the Secretary.'' (lines 71 to 87 of the derived text), the ''Text
+    Box 2: ...'' title and its item ''1. recruiting, preparing, or retaining CTE teachers ...'' (lines 144 to 146), and the ''Text Box 4'' items (lines
+    430 to 444, the ''(continued)'' title at line 438). The reader matches a pasted block only when it is all but a word or two of the portal''s own; no
+    rule cuts these reliably. A stub until the owner chooses a rule for retyped statutory text boxes. Classified on 2026-12-09 for the owner''s decision
+    of the same day ("Keep the plan": a block held back only because heading lines join the state''s own label to Plan Guide wording is held with those
+    lines kept as published). H = a heading line the state printed that mixes its own label with Guide wording; P = a Guide prompt or instruction in the
+    body, retyped or pasted, that is not the state''s text. Read from the kept snapshot with src/dol_portal.py as it stands. This block stays a stub: it
+    has P lines, about 40 in all. P: the statutory text boxes Texas retyped into its answer, which are the Guide''s text and not Texas''s: ''Text Box 1:
+    Statutory Requirements for State plan Consultation ...''; ''1. IN GENERAL. ...''; ''3. CONSULTATION WITH THE GOVERNOR. ...''; ''2. prior to submission
+    of the plan to the Secretary. ...''; ''Text Box 2: Required Uses of State Leadership Funds ...''; ''1. conduct State leadership activities to improve
+    CTE ...''; ''1. information on the CTE course offerings and activities that the eligible recipient will ...''; ''Text Box 4: Statutory Requirements of
+    Local Applications (continued) ...''; ''3. COMPREHENSIVE LOCAL NEEDS ASSESSMENT. ...'' (and the items between them). A line to look at, not decided:
+    ''5. Describe how the eligible agency will —'', a retyped Guide stem with a list number, is the only line of this block that could be an H line; the P
+    lines hold the block back either way.'
 - id: tx-perkins-plan-c
   url: https://wioaplans.dol.gov/node/688866
   format: html
@@ -100,7 +117,20 @@ sources:
     of effort. Texas files Perkins in a WIOA combined plan (a 2 Year Modification), one document per Plan Guide block as the portal
     publishes them (spec, Perkins plans 1).'
   stub: true
-  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2). The portal node was fetched through the Fetcher on 2026-12-04; the snapshot is kept in _meta/snapshots/tx-perkins-plan-c.html. After the 2026-12 reader fix (#97) three lines of Guide wording are left in the text: ''1. each eligible recipient will enhance academic achievement;'' (a sub-item Texas retyped under the Guide''s criteria prompt, under the reader''s five-word floor for a line that could be the state''s own), ''Also indicate if this is a waiver request for which you received approval under the prior Carl D. Perkins CTE Act of 2006 (Perkins IV).'' (the Guide''s sentence with ''Career and Technical Education'' changed to ''CTE'', too different to match) and ''6. If the eligible agency will award reserve funds to eligible recipients under Section 112(c) of Perkins V, describe the process and criteria for awarding those funds.'' (no block''s prompt on the portal carries that item). A stub until those lines can be told from Texas''s words.'
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2). The portal node
+    was fetched through the Fetcher on 2026-12-04; the snapshot is kept in _meta/snapshots/tx-perkins-plan-c.html. After the 2026-12 reader fix (#97)
+    three lines of Guide wording are left in the text: ''1. each eligible recipient will enhance academic achievement;'' (a sub-item Texas retyped under
+    the Guide''s criteria prompt, under the reader''s five-word floor for a line that could be the state''s own), ''Also indicate if this is a waiver
+    request for which you received approval under the prior Carl D. Perkins CTE Act of 2006 (Perkins IV).'' (the Guide''s sentence with ''Career and
+    Technical Education'' changed to ''CTE'', too different to match) and ''6. If the eligible agency will award reserve funds to eligible recipients
+    under Section 112(c) of Perkins V, describe the process and criteria for awarding those funds.'' (no block''s prompt on the portal carries that item).
+    A stub until those lines can be told from Texas''s words. Classified on 2026-12-09 for the owner''s decision of the same day ("Keep the plan": a block
+    held back only because heading lines join the state''s own label to Plan Guide wording is held with those lines kept as published). H = a heading line
+    the state printed that mixes its own label with Guide wording; P = a Guide prompt or instruction in the body, retyped or pasted, that is not the
+    state''s text. Read from the kept snapshot with src/dol_portal.py as it stands. This block stays a stub: it has P lines (3 lines). P: ''1. each
+    eligible recipient will enhance academic achievement; ...''; ''Also indicate if this is a waiver request for which you received approval under the
+    prior Carl D. Perkins CTE Act of 2006 (Perkins IV). ...''; ''6. If the eligible agency will award reserve funds to eligible recipients under Section
+    112(c) of Perkins V ...''. No line of this block is an H line.'
 - id: tx-perkins-plan-d
   sha256: "3c9385d39cc1c14fe41db0f257d5e7383ea95e8087895741bd55f53455bb2a52"
   url: https://wioaplans.dol.gov/node/689151
