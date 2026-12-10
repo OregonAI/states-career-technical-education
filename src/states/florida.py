@@ -3,64 +3,26 @@ as the DOL WIOA State Plan Portal prints them. Florida's administrative rules (f
 (.doc) files, so they are stubs and need no reader here. Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
-import html as html_mod
 import re
-from html.parser import HTMLParser
 
 from src import dol_portal
+from src import html_reader as hr
 from src.html_reader import SKIP, Node, find_all
 from src.ingest_common import _squash
 
 
 # ---- the Legislature's section pages ----------------------------------------------------------
 
-def _squash_line(s: str) -> str:
-    return " ".join(html_mod.unescape(s).replace("\xa0", " ").replace(" ", " ").split())
-
-
-class _SectionParser(HTMLParser):
-    """Walks the page's `<div class="Section">`: a line for the heading, one for each numbered paragraph's own text
-    (a nested paragraph starts a new line) and one for the history note."""
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.lines: list[str] = []
-        self.cur: list[str] = []
-        self.stack: list[tuple[str, bool]] = []     # (tag, is_block) for every open tag inside the section
-        self.in_section = False
-
-    def flush(self):
-        line = _squash_line("".join(self.cur))
-        if line:
-            self.lines.append(line)
-        self.cur = []
-
-    def handle_starttag(self, tag, attrs):
-        cls = dict(attrs).get("class") or ""
-        if tag == "div" and cls == "Section":
-            self.in_section = True
-        if not self.in_section:
-            return
-        block = tag in ("div", "p")
-        if block:
-            self.flush()
-        self.stack.append((tag, block))
-
-    def handle_endtag(self, tag):
-        if not self.in_section:
-            return
-        while self.stack:
-            t, block = self.stack.pop()
-            if block:
-                self.flush()
-            if t == tag:
-                break
-        if not self.stack:
-            self.in_section = False
-
-    def handle_data(self, data):
-        if self.in_section:
-            self.cur.append(data)
+def _sections(node) -> list:
+    """The page's `<div class="Section">` nodes, outermost only, in page order (a chapter page holds many)."""
+    out = []
+    for c in node.children:
+        if isinstance(c, Node):
+            if c.tag == "div" and c.attrs.get("class") == "Section":
+                out.append(c)
+            else:
+                out.extend(_sections(c))
+    return out
 
 
 _SECTION_NUMBER = re.compile(r"\d+\.\d+")
@@ -75,12 +37,10 @@ def _begins(line: str, marker: str) -> bool:
 
 
 def fs_html_to_text(raw: bytes, slice_: dict | None = None) -> str:
-    """The section as lines. A slice is the lines from the first line that begins with `section_start` to the line
+    """The section as lines, read by the shared HTML reader (`html_reader`): a line for the heading, one for each numbered
+    paragraph's own text (a nested paragraph starts a new line) and one for the history note. A slice is the lines from the first line that begins with `section_start` to the line
     before the first later line that begins with `section_end_before` (a subsection range of a long section)."""
-    parser = _SectionParser()
-    parser.feed(raw.decode("utf-8"))
-    parser.flush()
-    lines = parser.lines
+    lines = [line for section in _sections(hr.parse(raw)) for line in hr.render(section)]
     if not lines:
         raise ValueError("Florida statute page has no section: the page layout changed or it is not a section page")
     if slice_:

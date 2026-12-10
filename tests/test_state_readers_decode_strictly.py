@@ -13,6 +13,7 @@ READERS = [
     ("california", "ctc_leaflet_to_text", ()),
     ("colorado", "policy_html_to_text", ()),
     ("colorado", "dcts_html_to_text", ()),
+    ("florida", "fs_html_to_text", ()),
     ("delaware", "code_html_to_text", ()),
 ]
 
