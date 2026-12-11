@@ -7,7 +7,7 @@ from __future__ import annotations
 import re
 
 from src import html_reader, perkins_pdf
-from src.ingest_common import _MONTHS, _squash
+from src.ingest_common import _MONTHS, _squash, restored_note
 from src.states import UNHANDLED
 
 _SECTION = re.compile(r"^SECTION (\d+-\d+-[\d.]+)\.")
@@ -186,15 +186,21 @@ _EXTRA_NOTES = {"sc-scde-school-counseling-career-guidance-model-2026": (
     "and 'work-based learning' 10 (12 counting a hyphen broken across a line). It cites S.C. Code Ann. 59-59-70, 59-59-100 "
     "and 59-59-120 and does not cite 59-59-40."),
     "sc-scde-perkins-v-nontraditional-programs": (
-    " The list is a table in two columns, programs nontraditional for females on the left and for males on the right; "
-    "pdftotext -layout keeps them side by side by position on each printed line, so a male-column row can sit between "
-    "female-column rows, and a program title that wraps continues on the next line.")}
+    " The page is two lists side by side, programs nontraditional for females on the left and for males on the right, each under "
+    "its own 'CIP Code | Program Title' header and set on its own line grid, under a full-width title. pdftotext -layout prints them "
+    "interleaved line by line, so the shared PDF reader (src/pdf_pages.py) reads the strip of the page that holds the two lists as "
+    "two panels, the left list top to bottom and then the right list top to bottom, one after the other, each as pdftotext -layout "
+    "prints that half of the page; the title above is read across the page. The note under the male list is in the right panel. "
+    "The letters and digits of the result are those of the page as pdftotext prints it, in another order. Two titles wrap onto a "
+    "second line and the page prints their code between the title's two lines, as pdftotext -layout reads a two-line cell and as "
+    "this document keeps it: 'Computer and Information Systems' / '111003' / 'Security/Information Assurance' and "
+    "'Environmental and Natural Resources' / '030101' / 'Management'. Nothing is moved: each code stays where the page prints it.")}
 
 
 def extra_notes(src, fmt, text, eff, version):
     """For a slice: the two printed markers it was cut between, and that what is outside them is not part of the document.
     For a PDF with screenshots: the pages they are on."""
-    out = _EXTRA_NOTES.get(src["id"], "")
+    out = _EXTRA_NOTES.get(src["id"], "") + restored_note(src["id"])
     if pages := _SCREENSHOT_PAGES.get(src["id"]):
         out += (f" PDF pages {', '.join(str(p) for p in pages[:-1])} and {pages[-1]} hold screenshots of the PowerSchool "
                 f"CTE page (dropdown lists and a Quick Export dialog); the pictures have no text layer and add no text here.")

@@ -2,6 +2,7 @@
 `pdftotext -layout`, the font styling `pdftohtml -xml` reports, the removal of the Plan Guide's prompt lines, and the cut.
 Fixtures are real bytes: Alaska's DEED plan (pages 33 to 41, with the prompts in blue italics) and its `pdftohtml -xml`
 of page 36, copied unchanged; the shared EIS memo PDF."""
+import subprocess
 from pathlib import Path
 
 import pytest
@@ -257,3 +258,34 @@ def test_a_labelled_heading_line_of_fewer_than_four_words_is_a_title_even_when_i
         assert perkins_pdf.heading_guide_lines([short], heading) == [], text
     four = title._replace(text="C2 one two three four;", inner="C2 one two three four;")
     assert perkins_pdf.heading_guide_lines([four], heading) == [["C2 one two three four;"]]
+
+
+# ---- layout_pages refuses a page the shared reader would have repaired (#103 review S4) ----------------------------------
+
+PAGES = FIX / "pdf-pages"
+
+
+@pytest.mark.parametrize("path, what", [
+    (FIX / "pdf-pages" / "mo-irc-previous-page-2.pdf", "a doubled text layer"),
+    (FIX.parent.parent / "_meta" / "snapshots" / "sc-scde-perkins-v-nontraditional-programs.pdf", "two panels side by side"),
+])
+def test_a_page_the_shared_reader_would_repair_is_refused_not_published_unrepaired(path, what):
+    """The 21 state modules that cut with `layout_pages` do not apply the repair (their cuts and checks are tied to the
+    lines `pdftotext -layout` prints), so a page with a doubled layer or two panels is refused and the source stays a stub."""
+    with pytest.raises(ValueError, match="stub"):
+        perkins_pdf.layout_pages(path.read_bytes())
+
+
+@pytest.mark.parametrize("name", ["al-cos-hosp-2024-page-5.pdf", "co-pathways-page-21.pdf", "mo-state-plan-page-80.pdf"])
+def test_a_page_the_reader_leaves_alone_is_still_the_page_pdftotext_prints(name):
+    raw = (PAGES / name).read_bytes()
+    plain = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True, check=True).stdout.decode("utf-8")
+    assert perkins_pdf.layout_pages(raw) == plain.split("\f")[:-1]
+
+
+
+def test_pdftohtml_xml_can_be_asked_for_points(tmp_path):
+    """`zoom=1` makes the XML's units points (the shared PDF reader needs that); with no zoom it is poppler's default 1.5."""
+    import re
+    height = lambda xml: int(re.search(r'<page number="1" position="absolute" top="0" left="0" height="(\d+)"', xml).group(1))
+    assert height(perkins_pdf.pdftohtml_xml(PLAN, zoom=1)) * 1.5 == pytest.approx(height(perkins_pdf.pdftohtml_xml(PLAN)), abs=2)

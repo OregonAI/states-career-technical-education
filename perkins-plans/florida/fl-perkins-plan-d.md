@@ -82,7 +82,7 @@ The percentage of CTE concentrators who, during the second quarter after program
 The percentage of CTE concentrators who receive a recognized postsecondary credential during participation in or within 1 year of program completion. | 2P1 | Earned Recognized Postsecondary Credential | Those students in the denominator who: - Earned a recognized postsecondary credential in the current year - Earned a recognized postsecondary credential in the prior year | CTE concentrators enrolled in the prior year and exited
 The percentage of CTE concentrators in career and technical education programs and programs of study that lead to non-traditional fields. | 3P1 | Non-traditional Program Concentration | Those students from the denominator who were concentrators in a program identified as non-traditional for their sex. | CTE Concentrators who were enrolled in the reporting year and whose concentrator status was in a program flagged as non-traditional.
 State Determined Performance Levels (SDPL) Form for Florida
- | Performance Levels
+| Performance Levels
 Secondary Indicators | FY 2023 | FY 2024 | FY2025 | FY2026*
 1S1: Four-Year Graduation Rate | 96.5% | 96% | 97.2% | 97.85%
 1S2: Extended Graduation Rate | N/A | N/A | N/A | N/A
@@ -95,7 +95,7 @@ Secondary Indicators | FY 2023 | FY 2024 | FY2025 | FY2026*
 5S2: Program Quality – Attained Postsecondary Credits | N/A | N/A | N/A | N/A
 5S3: Program Quality – Participated in Work- Based Learning | N/A | N/A | N/A | N/A
 S4: Program Quality – Other | N/A | N/A | N/A | N/A
- | Performance Levels
+| Performance Levels
 Postsecondary Indicators | FY 2023 | FY 2024 | FY2025 | FY2026*
 1P1: Post-Program Placement | 79.25% | 80.5% | 82.1% | 84.00%
 2P1: Earned Recognized Postsecondary Credential | 55.75% | 58.6% | 57.6% | 58.80%

@@ -50,7 +50,12 @@ One section of the Department's guidelines for CTE program approval: the program
 
 Program Content
 CR 100.5(6)(iv)(a)(2)(i) a technical and academic curriculum that achieves the commencement level of the appropriate New York State learning standards for all courses in the career and technical education program, including integrated and/or specialized English, mathematics, science, economics and government, and faculty with State certification in appropriate academic and/or technical subjects;
-Definitions: 1. Technical curriculum—CTE coursework which prepares students for employment opportunities and further study in the specific career area 2. Academic curriculum—Academic coursework in the area of English language arts, mathematics, science, and social studies 3. Commencement level standards—State learning standards and state assessments that reflect the knowledge, skills, and understandings all students are expected to know and be able to demonstrate upon receiving a high school diploma 4. Integrated and/or specialized coursework—see integrated and specialized academics 5. Faculty with appropriate state certification—see program faculty
+Definitions:
+1. Technical curriculum—CTE coursework which prepares students for employment opportunities and further study in the specific career area
+2. Academic curriculum—Academic coursework in the area of English language arts, mathematics, science, and social studies
+3. Commencement level standards—State learning standards and state assessments that reflect the knowledge, skills, and understandings all students are expected to know and be able to demonstrate upon receiving a high school diploma
+4. Integrated and/or specialized coursework—see integrated and specialized academics
+5. Faculty with appropriate state certification—see program faculty
 Content Requirements for a Secondary NYSED-Approved CTE Program
 - Program content must include a minimum of 3.5 units of credit of CTE coursework, inclusive of a ½ unit of credit of Career and Financial Management, that aligns with the federal definition of a program of study.
 - The program must align to the New York State CDOS standards, appropriate New York State Standards, and industry standards.

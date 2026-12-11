@@ -26,7 +26,8 @@ relationships:
   implements: []
   implemented_by: []
   references_external: []
-  related: []
+  related:
+  - tx-thecb-wfp-eligible-occupations
   supersedes: []
 tags:
 - program-approval

@@ -164,10 +164,17 @@ def effective_date(text, doc_type):
 _ISSUED = re.compile(r"^\s*Issued: ((?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4})\b", flags=re.M)
 
 
+_EDITION_SHEET = re.compile(r"^.*\((eff \d{2}-\d{2})\)\s*$")
+
+
 def source_version(text, doc_type, fmt):
-    """A CTECS board policy prints `Issued: <Month Year>` at the head of its first page, as printed."""
+    """A CTECS board policy prints `Issued: <Month Year>` at the head of its first page, as printed. A workbook prints
+    its edition in the name of its first sheet (the SCED course list: `Cluster Mappings (eff 26-27)`): `eff 26-27`, as
+    printed; a workbook whose first sheet names no edition has none."""
     if doc_type == "policy" and fmt == "pdf" and (m := _ISSUED.search(text)):
         return f"Issued: {m.group(1)}"
+    if fmt == "xlsx":
+        return m.group(1) if (m := _EDITION_SHEET.match(text.split("\n", 1)[0])) else ""
     return None
 
 

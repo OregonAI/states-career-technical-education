@@ -8,7 +8,7 @@ import re
 import subprocess
 
 from src import perkins_pdf
-from src.ingest_common import _LIGATURES, _MONTHS as _MONTH_NAMES, MIN_PDF_WORDS, _squash
+from src.ingest_common import _LIGATURES, _MONTHS as _MONTH_NAMES, MIN_PDF_WORDS, _squash, restore_ligature_holes
 from src.states import UNHANDLED
 
 
@@ -174,6 +174,57 @@ def _drop_text_boxes(lines: list[str]) -> list[str]:
     return out
 
 
+# Lost ligatures (#103 review S3). PDF pages 47 and 48 of the plan (inside block II.B, dc-perkins-plan-b) are set in the embedded font
+# VGVLAX+Calibri (Type0, Identity-H), whose ToUnicode CMap maps two ligature glyphs to U+FFFD, so `pdftotext` writes U+FFFD
+# where the page prints "ti" (glyph 415) or "ft" (glyph 332). 32 holes in 24 distinct words, and no other page of the file has
+# one. Each is proven from the PDF itself, in three ways that agree:
+#   1. The content stream: every one of the 31 holes in the "ti" words is the same two-byte code 0x019F (415) and the
+#      one in "after" is 0x014C (332); no hole is any other code.
+#   2. The font program (glyf table of the embedded TrueType): glyph 415 is a composite of two component glyphs whose joint ink
+#      box (x 33..1007, y -17..1327 in 2048 units) is the `t`'s left edge and foot and the `i`'s dot top, advance 1141 against
+#      686 (t) + 470 (i); glyph 332 is one outline whose ink box (x 37..1196, y -17..1400) is the `f`'s left edge and top and
+#      the `t`'s foot.
+#   3. The same word printed intact elsewhere in the same PDF (the ligature drawn as separate letters in other text): each of
+#      the 24 words, with the hole as `ti` (or `ft` for "after"), is printed at least twice elsewhere in the PDF
+#      (education 314 times, after 29, opportunities 142, "times" 2, "introduction" 3), and no other letter pair
+#      (tt, fi, fl, ff, tf, th, ffi, ffl) makes any of the 24 holes a word the PDF prints.
+# The rendered pages 47-48 were also read against the text: every hole is a "ti" ligature, "after" an "ft". The text differs
+# from what pdftotext printed only at those 32 characters. Anything else with a U+FFFD (a new plan PDF) still stops the reader.
+LIGATURE_HOLES = {
+    "addi\ufffdonal": "additional",
+    "a\ufffder": "after",
+    "defini\ufffdons": "definitions",
+    "determina\ufffdon": "determination",
+    "educa\ufffdon": "education",
+    "exis\ufffdng": "existing",
+    "gradua\ufffdon": "graduation",
+    "iden\ufffdfied": "identified",
+    "iden\ufffdfy": "identify",
+    "iden\ufffdfying": "identifying",
+    "ini\ufffdal": "initial",
+    "instruc\ufffdonal": "instructional",
+    "introduc\ufffdon": "introduction",
+    "mee\ufffdng": "meeting",
+    "na\ufffdonal": "national",
+    "occupa\ufffdons": "occupations",
+    "opportuni\ufffdes": "opportunities",
+    "par\ufffdcipa\ufffdng": "participating",
+    "poten\ufffdal": "potential",
+    "poten\ufffdally": "potentially",
+    "programma\ufffdc": "programmatic",
+    "ques\ufffdons": "questions",
+    "representa\ufffdves": "representatives",
+    "\ufffdmes": "times",
+}
+
+
+_LOST_LIGATURES_NOTE = ("On PDF pages 47 and 48 the embedded font has no Unicode mapping for its 'ti' and 'ft' ligature glyphs, so the "
+                        "PDF's text layer gives a replacement character (U+FFFD) in their place: 32 characters in 24 words "
+                        "('participating', 'representatives', 'after', 'times' and the like). Each is written as the letters the page "
+                        "prints (31 'ti', 1 'ft', in 'after'), proven from the PDF itself (the glyph code and outline, the page "
+                        "image, and the same word printed intact elsewhere in the plan); nothing else on those pages is changed.")
+
+
 def plan_pdf_to_text(raw: bytes, slice_: dict) -> str:
     """The lines from the first printed `section_start` to the line before the first `section_end_before` after it
     (each one or more whole printed lines of `pdftotext -layout`; `<end of file>` as the end means the last line),
@@ -182,7 +233,7 @@ def plan_pdf_to_text(raw: bytes, slice_: dict) -> str:
     lines = [l.rstrip() for l in text.split("\n")]
     start, stop = perkins_pdf.cut_lines(lines, slice_, END_OF_FILE)
     block = re.sub(r"\n{3,}", "\n\n", "\n".join(_drop_text_boxes(lines[start:stop]))).strip("\n")
-    return block + "\n"
+    return restore_ligature_holes(block, LIGATURE_HOLES) + "\n"
 
 
 _DATE_LINE = re.compile(r"^\s*((?:" + _MONTH_NAMES + r") \d{1,2}, \d{4})\s*$", flags=re.M)
@@ -256,7 +307,8 @@ def extra_notes(src, fmt, text, eff, version):
                 "closing line (federal-reference owns the statute); the page's number and running header stay."
                 + (" The Guide's prompt before the comprehensive local needs assessment template is printed on the same lines as "
                    "Text Box 4 (PDF page 51; the page is the one whose running header is printed unspaced), where the layout reading interleaves the two, so that one page is read in "
-                   "content-stream order (pdftotext -raw) and its layout is not kept." if "Education State Plan | 2024-2028" in text else ""))
+                   "content-stream order (pdftotext -raw) and its layout is not kept." if "Education State Plan | 2024-2028" in text else "")
+                + (f" {_LOST_LIGATURES_NOTE}" if src.get("id") == "dc-perkins-plan-b" else ""))
     return ""
 
 

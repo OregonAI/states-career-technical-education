@@ -1,0 +1,306 @@
+# Hand-listed expected documents per analyst question for Minnesota (issue #21).
+# Each document: where = the provision, why = one line on why it answers, quote = verbatim from its ## Full text.
+# A question with none_kind states what the CORPUS holds, never what the state's law says.
+jurisdiction: minnesota
+questions:
+- number: 1
+  expected:
+  - id: mn-stat-136f-79
+    where: Minn. Stat. 136F.79
+    why: The statute makes the Minnesota State board the sole state agency for federal vocational funds
+      and has it develop the state plan.
+    quote: The board is the sole state agency to receive and disburse federal funds authorized by the
+      Vocational Education Act of 1963
+  - id: mn-perkins-guide-s1-administration
+    where: Section 1, Administration
+    why: Names Minnesota State as eligible agency and splits the work with MDE at the secondary level.
+    quote: Board of Trustees is the eligible agency authorized to receive and disburse federal funds and
+      to supervise the administration of the state Career and Technical Education (CTE) programs.
+  - id: mn-perkins-plan-a
+    where: Plan Development and Consultation
+    why: The plan itself says Minnesota State oversees the grant with MDE partners.
+    quote: Minnesota State, the eligible agency, continues to oversee the administration and implementation
+      of the state’s Perkins grant with our Minnesota Department of Education partners.
+  - id: mn-rule-3505
+    where: Minn. R. 3505.1700
+    why: 'The instrument that splits the federal work between the sides: a cooperative agreement between
+      the commissioner of education and Minnesota State Colleges and Universities.'
+    quote: A cooperative agreement between the commissioner of education and Minnesota State Colleges
+      and Universities will annually provide for the distribution of federal funds between secondary and
+      postsecondary career and technical programs.
+- number: 2
+  expected:
+  - id: mn-perkins-plan-a
+    where: Plan Development and Consultation
+    why: The plan commits to keeping the 50:50 fiscal split.
+    quote: maintaining the 50:50 fiscal split between secondary and postsecondary, the fifteen percent
+      level for reserve funding
+  - id: mn-perkins-guide-s8-distribution-of-perkins-and-financial-requirements
+    where: Section 8, Perkins V Title I Funding Distribution
+    why: The state's grant manual restates the split for consortia awards.
+    quote: funds awarded to consortia are split 50/50 between secondary and postsecondary.
+  - id: mn-rule-3505
+    where: Minn. R. 3505.1700
+    why: 'The rule on the split: the commissioner and Minnesota State agree each year how federal funds
+      are distributed between secondary and postsecondary programs (it gives no percentage or reason).'
+    quote: will annually provide for the distribution of federal funds between secondary and postsecondary
+      career and technical programs
+- number: 3
+  expected: []
+  none_kind: no-provision-in-held-documents
+  none_reason: The held Minnesota documents set state CTE revenue for school districts (Minn. Stat. 124D.4531,
+    see question 4) and describe the Perkins college share, but none sets a state CTE funding formula,
+    weight or grant for Minnesota State colleges.
+- number: 4
+  expected:
+  - id: mn-stat-124d-4531
+    where: Minn. Stat. 124D.4531, subd. 1(a)
+    why: Sets career and technical revenue for districts with approved programs at 35 percent of approved
+      expenditures.
+    quote: is eligible for career and technical revenue equal to 35 percent of approved expenditures
+  - id: mn-rule-3505
+    where: Minn. R. 3505.5200(A)-(B)
+    why: 'Names the funding streams for secondary CTE: federal aid distributed under the state plan and
+      the local CTE levy under Minn. Stat. 124D.4531, with proration when revenue falls short.'
+    quote: Federal career and technical education aid provided to school districts and consortia of school
+      districts under the Carl D. Perkins Career and Technical Education Act and distributed according
+      to the Minnesota state plan for career and technical education.
+- number: 5
+  expected:
+  - id: mn-stat-136f-37
+    where: Minn. Stat. 136F.37, subd. 1 and 2
+    why: Requires the system to use labor market data when deciding course and program offerings.
+    quote: The board and its colleges and universities must use this market data when deciding upon course
+      and program offerings.
+  - id: mn-procedure-3-36-1
+    where: System Procedure 3.36.1, new academic awards
+    why: A college seeks Board of Trustees approval for a new award and must show readiness and capacity.
+    quote: The application must include demonstration of college or university readiness and capacity
+      to deliver the new award.
+  - id: mn-perkins-plan-b
+    where: Postsecondary program approval
+    why: 'Names who approves: only academic programs approved by the chancellor and recorded in the program
+      inventory may be offered by Minnesota State colleges.'
+    quote: Only academic programs approved by the chancellor as recorded in the academic program inventory
+      may be offered by Minnesota State colleges and universities.
+  - id: mn-stat-136f-32
+    where: Minn. Stat. 136F.32, subd. 1
+    why: 'Partial answer: the Board approves the awarding of certificates, diplomas and degrees for a
+      prescribed curriculum.'
+    quote: The board may approve awarding of appropriate certificates, diplomas, or degrees to persons
+      who complete a prescribed curriculum.
+- number: 6
+  expected:
+  - id: mn-stat-136f-37
+    where: Minn. Stat. 136F.37, subd. 1
+    why: Requires labor market data in the system's program reviews.
+    quote: The board must assess labor market data when conducting college program reviews.
+  - id: mn-perkins-plan-b
+    where: Program administration, program review
+    why: 'Describes program-of-study review: campus-level follow-up review and annual consortium submission.'
+    quote: All consortia submit their programs of study for review on an annual basis as part of the local
+      application for funding.
+- number: 7
+  expected:
+  - id: mn-procedure-3-36-1
+    where: System Procedure 3.36.1, undergraduate certificates
+    why: A short certificate may be approved when an employer, a licensing body, regulator or accreditor
+      requires it.
+    quote: is required by an employer, a licensing body or another regulatory agency, accrediting association,
+      or board.
+  - id: mn-perkins-plan-b
+    where: Program administration, program review
+    why: Follow-up program review follows campus policies according to accreditation standards.
+    quote: Follow-up program review is conducted at the campus level according to Minnesota State and
+      college policies and procedures according to accreditation standards.
+- number: 8
+  expected: []
+  none_kind: no-provision-in-held-documents
+  none_reason: A text search of every held Minnesota document for the words Workforce Pell finds none;
+    the held documents use Pell only as a Perkins formula and special-population factor.
+- number: 9
+  expected:
+  - id: mn-perkins-pos-guide
+    where: State-Recognized Programs of Study User Guide, overview
+    why: A state-recognized program of study needs both an MDE-approved CTE program and a Minnesota State
+      academic program.
+    quote: A consortium cannot establish a program of study without both an MDE-approved CTE program and
+      a Minnesota State academic program.
+  - id: mn-perkins-guide-s9-requirements-local-uses-of-funds
+    where: Section 9, Size, Scope, and Quality
+    why: Gives Minnesota's own size, scope and quality factors for programs of study, because the Act
+      leaves the definition to states.
+    quote: The Perkins V Act does not define size, scope, or quality, but leaves it to individual states
+      to interpret what those terms mean.
+- number: 10
+  expected:
+  - id: mn-perkins-pos-guide
+    where: State-Recognized Programs of Study User Guide, overview
+    why: 'Answers ''not adopted as of this document'': the state''s 16 career clusters follow the National
+      Career Clusters Framework; the guide does not mention the 2024 modernization.'
+    quote: The state divides six career fields into 16 career clusters and 72 career pathways—which are
+      aligned to the National Career Clusters Framework.
+- number: 11
+  expected:
+  - id: mn-perkins-pos-guide
+    where: State-Recognized Programs of Study User Guide, overview
+    why: 'Partial answer: the state approves technical skill assessments (not a credential list) for use
+      as program measures.'
+    quote: Over 750 technical skill assessments were identified and approved by the state for use to evaluate
+      student learning.
+- number: 12
+  expected:
+  - id: mn-procedure-3-36-1-4
+    where: Operating Instruction 3.36.1.4, Part 2
+    why: 'Partial answer: system procedure applies earned CTE certificate and diploma credits to a degree
+      in the same field at the same college.'
+    quote: apply all vocational and technical credits earned for a diploma or certificate to any available
+      degree program offered at the college in the same field of study.
+  - id: mn-perkins-plan-b
+    where: Program administration, transfer
+    why: The plan says the system encourages colleges to honor transfers and award credit for prior learning
+      (encouragement, not a requirement).
+    quote: encourages institutions to honor transfers, articulations, dual enrollment agreements, and
+      award credits for prior learning experiences, or competency-based education
+- number: 13
+  expected: []
+  none_kind: not-in-corpus
+  none_reason: The Minnesota seed list searched the Board policy index and Minn. Stat. chapter 178 and
+    found no college-side instrument on related instruction or apprenticeship credit; the labour-side
+    sections were left out under the apprenticeship scope rule, so the corpus holds no document that answers
+    this.
+  seed:
+  - College-side related instruction and credit for apprenticeship
+- number: 14
+  expected:
+  - id: mn-stat-175-46
+    where: Minn. Stat. 175.46, subd. 1 and 2
+    why: The Youth Skills Training Program lets the commissioner approve work-based skills training for
+      students 16 and older, with related instruction for school credit.
+    quote: The commissioner shall approve youth skills training programs established for the purpose of
+      providing work-based skills training for student learners ages 16 and older.
+- number: 15
+  expected:
+  - id: mn-perkins-plan-d
+    where: D, program quality indicator
+    why: Minnesota chose 5S3, work-based learning, and left out the optional 5S4.
+    quote: 'The final decision was to include (5S3) Program Quality: Work-Based Learning, definition as
+      follows: Numerator: Number of CTE Concentrators who successfully completed one or more work-based
+      learning courses prior to graduation.'
+  - id: mn-perkins-guide-s7-performance-indicators
+    where: Section 7, 5S3 Program Quality
+    why: 'Gives the state definition of the indicator it uses: concentrators who complete one or more
+      work-based learning courses before graduating.'
+    quote: '5S3 Program Quality: Work-Based Learning Statute Definition: The percentage of CTE concentrators
+      graduating from high school having participated in work-based learning.'
+- number: 16
+  expected:
+  - id: mn-perkins-guide-s10-monitoring
+    where: Section 10, Monitoring, compliance 4.4
+    why: Monitoring requires that students have a route to postsecondary credit through articulation,
+      PSEO or concurrent enrollment, with agreements on file. This document holds no teacher rule; see
+      the concurrent enrollment entry.
+    quote: Students are provided with an opportunity to earn postsecondary credits through dual enrollment,
+      such as articulation, PSEO, AP, IB, or concurrent enrollment.
+  - id: mn-perkins-plan-b
+    where: Program administration, concurrent enrollment
+    why: 'Partial answer on the teacher: concurrent enrollment (not CTE-specific) needs an agreement that
+      settles the qualifications of high school instructors, and the college partner approves them.'
+    quote: approval of high school instructors to teach college courses by the college or university partner
+- number: 17
+  expected:
+  - id: mn-stat-122a-181
+    where: Minn. Stat. 122A.181, subd. 2a
+    why: A Tier 1 licence to teach CTE needs no bachelor's degree if the applicant has an associate degree,
+      a professional certification or five years of relevant work.
+    quote: 'an applicant for a Tier 1 license to teach career and technical education or career pathways
+      courses of study if the applicant has: (i) an associate''s degree; (ii) a professional certification;
+      or (iii) five years of relevant work experience'
+  - id: mn-stat-136f-361
+    where: Minn. Stat. 136F.361(a)
+    why: 'Partial answer: Minnesota State must provide an alternative preparation program through which
+      individuals can be certified as a CTE instructor for school districts and charter schools.'
+    quote: must provide an alternative preparation program allowing individuals to be certified as a career
+      and technical education instructor able to teach career and technical education courses offered
+      by a school district or charter school
+- number: 18
+  expected: []
+  none_kind: not-in-corpus
+  none_reason: 'The corpus holds no Minnesota document on postsecondary CTE faculty qualifications. The
+    seed list names the gap: Minnesota State Board Policy 3.32 and System Procedure 3.32.1 were left out
+    because their CTE text does not use a term on the CTE term list.'
+  seed:
+  - Minnesota State Board Policies 3.32 and System Procedure 3.32.1 (faculty qualifications
+- number: 19
+  expected:
+  - id: mn-perkins-guide-s7-accountability-reporting-and-cte-data
+    where: Section 7, DEED UI wage data
+    why: Matches student records to Minnesota UI wage detail (in-state only) and to National Student Clearinghouse
+      for transfers outside the system.
+    quote: Through a data-sharing agreement with the Minnesota Department of Employment and Economic Development
+      (DEED), system research staff access summary Unemployment Insurance (UI) wage detail data.
+  - id: mn-perkins-guide-s7-accountability-reporting-and-cte-data
+    where: Section 7, National Student Clearinghouse
+    why: Same document; the clearinghouse link is how the system sees enrolments outside its own institutions.
+    quote: NSC data supplements ISRS by providing information on transfers to institutions outside the
+      system.
+- number: 20
+  expected:
+  - id: mn-perkins-guide-s9-fund-usage-guidelines
+    where: Section 9, Field Trips and Student Transport Activities
+    why: Perkins funds may support middle-school career awareness tied to high school CTE but may not
+      pay for individual middle-school classes.
+    quote: Funding may not be used to support individual classes at the middle-school level.
+  - id: mn-perkins-guide-s9-fund-usage-guidelines
+    where: Section 9, Middle School Career Exploration
+    why: 'The direct answer on spending below grade 9: Perkins funds may pay for broad career exploration
+      and counselor development in the middle grades, but not for students below grade five or for a single
+      career field.'
+    quote: Activities or equipment intended for broad career exploration across all career fields
+- number: 21
+  expected:
+  - id: mn-perkins-plan-a
+    where: Plan Development and Consultation, State Leadership
+    why: State institution funding stays in the postsecondary share of leadership funds.
+    quote: State Institutions and Nontraditional will continue to be part of the leadership funds allocated
+      to postsecondary.
+  - id: mn-perkins-guide-s14-glossary
+    where: Leadership Funds
+    why: 'Gives the amount: not more than two percent of state leadership funds is dedicated to individuals
+      in state correctional facilities.'
+    quote: Not more than two percent (2%) of state leadership funds must be dedicated to serve individuals
+      in state correctional facilities.
+- number: 22
+  expected:
+  - id: mn-stat-123a-22
+    where: Minn. Stat. 123A.22, subd. 1
+    why: Lets districts form cooperative centers for vocational education by agreement, with their own
+      governance.
+    quote: Two or more independent school districts may enter into an agreement to establish a cooperative
+      center to provide for vocational education and other educational services
+  - id: mn-perkins-plan-c
+    where: Fiscal responsibility, reserve funds
+    why: The reserve fund formula targets rural areas and applications serving high numbers of CTE students.
+    quote: The reserve fund calculation will be split by formula to target both rural areas and applications
+      serving high numbers of CTE students.
+  - id: mn-perkins-guide-s8-distribution-of-perkins-and-financial-requirements
+    where: Consortium Reserve Allocation
+    why: 'States reserve-fund priorities: reserve funds may go to consortia in rural areas, and up to
+      15 percent of a consortium''s funds may be designated as reserve.'
+    quote: 'reserve funds may be awarded to consortia in: - Rural areas'
+- number: 23
+  expected:
+  - id: mn-rule-3505
+    where: Minn. R. 3505.5900
+    why: 'Partial answer: secondary CTE may serve students from other states; state revenue is prorated
+      to Minnesota students.'
+    quote: Students from other states or provinces may be served. When nonresidents of Minnesota are provided
+      approved instructional programs, administrative and support services in Minnesota districts or centers,
+      revenue requests shall be prorated to reflect only the percentage of Minnesota students being served.
+- number: 24
+  expected:
+  - id: mn-perkins-plan-d
+    where: Accountability, SDPL alignment
+    why: Minnesota submits Perkins as part of the Combined WIOA State Plan and aligns goals with it.
+    quote: submitting this revised Perkins State Plan as part of the Combined WIOA State Plan is a testament
+      to that effort.

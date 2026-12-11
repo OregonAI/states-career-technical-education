@@ -1,0 +1,358 @@
+# Hand-listed expected documents per analyst question for Oregon (issue #21).
+# Each document: where = the provision, why = one line on why it answers, quote = verbatim from its ## Full text.
+# A question with none_kind states what the CORPUS holds, never what the state's law says.
+jurisdiction: oregon
+questions:
+- number: 1
+  expected:
+  - id: or-cte-policy-guidebook
+    where: Foreword; Section 1 on the eligible agency's responsibilities
+    why: Names ODE as the eligible agency and fiscal agent, and says an ODE-HECC memorandum of understanding
+      sets CCWD's shared role.
+    quote: The Oregon Department of Education (ODE) is the designated eligible agency responsible for
+      the administration of Perkins V, and ODE is the fiscal agent for Perkins funding to the state of
+      Oregon.
+  - id: or-cte-policy-guidebook
+    where: Foreword
+    why: Same document; the instrument that splits the work with the postsecondary side is a memorandum
+      of understanding (its text is not held).
+    quote: A Memorandum of Understanding is held between ODE and the Higher Education Coordinating Commission
+      (HECC) to outline the shared responsibility of the Office of Community Colleges and Workforce Development
+      (CCWD) in implementation and compliance.
+  - id: or-perkins-plan
+    where: Outcome 1
+    why: 'The plan gives the HECC board a reporting role: ODE and HECC staff update both the State Board
+      of Education and the Commission on the plan.'
+    quote: the CTE staff at ODE and HECC will provide annual updates on progress of our CTE State Plan
+      to both the State Board of Education as well as the Higher Education Coordinating Commission.
+- number: 2
+  expected:
+  - id: or-perkins-plan
+    where: Fiscal Guidance and Support
+    why: States the even split and the reason (long history of equitable sharing, reaffirmed in 2019).
+    quote: 'Our federal funds are split evenly between secondary and postsecondary recipients (see Appendix
+      H: Perkins Budget and Figure 3 on page 26). This is based on our long history of equitable sharing
+      of funds and was reaffirmed during partner discussions in 2019.'
+  - id: or-perkins-plan-app-h
+    where: Appendix H, budget lines 12 and 13
+    why: 'The budget shows the split in dollars: secondary recipients 50% of the allocation to eligible
+      recipients.'
+    quote: Secondary Recipients | 50% | $6,252,776
+- number: 3
+  expected:
+  - id: or-ors-660-390
+    where: ORS 660.390(2)
+    why: A state grant program, outside any general formula, that pays community colleges to develop postsecondary
+      career pathway programs.
+    quote: There is established a program in the Higher Education Coordinating Commission for the purpose
+      of making grants to community colleges for the development of post-secondary career pathway training
+      programs
+- number: 4
+  expected:
+  - id: or-ors-327-372
+    where: ORS 327.372(2)(b)
+    why: Sets aside 60 percent of the funds it covers for CTE activities, distributed by the Department
+      of Education.
+    quote: Sixty percent for activities related to career and technical education
+  - id: or-ors-327-865
+    where: ORS 327.865(1)
+    why: Requires each school district to use a portion of its state school fund apportionment to establish
+      or expand high school CTE programs.
+    quote: A school district shall use a portion of the funds apportioned under ORS 327.859 to establish
+      or expand career and technical education programs in high schools
+  - id: or-scp-overview
+    where: 'Secondary Career Pathways Funding: Overview'
+    why: Describes the per-learner distribution of the appropriated Secondary Career Pathway funds.
+    quote: 'Funds are distributed based on learners who: • earn three or more credits in approved CTE
+      POS and/or • earn approved industry-recognized credentials.'
+  - id: or-ors-344
+    where: ORS 344.075(1)-(2)
+    why: 'The competitive state grant for CTE: the Department of Education awards CTE Revitalization grants
+      each biennium to school districts, education service districts and public schools, for programs
+      of study and employer collaboration.'
+    quote: the department shall award grants each biennium to school districts, education service districts,
+      public schools or public charter schools
+- number: 5
+  expected:
+  - id: or-oar-589-006-0300
+    where: OAR 589-006-0300(1), (5)(d)
+    why: The Commission delegates approval of CTE courses and programs to the Office; its standards require
+      employer and industry input.
+    quote: Courses are developed and operated with the advice and counsel of employers, industry members,
+      or other persons knowledgeable about the requirements of the occupations involved.
+  - id: or-cc-policy-process-book
+    where: Program approval assurances
+    why: The Policy and Process Book makes a college assure that program need and labor market information
+      are re-evaluated.
+    quote: Program need and labor market information will be periodically re-evaluated, and changes will
+      be requested as needed
+  - id: or-perkins-plan
+    where: Alignment to labor needs and state priorities
+    why: 'States what a college must show for a new program: a Labor Market Analysis submitted with the
+      request for state approval.'
+    quote: Oregon requires community colleges to develop and submit a Labor Market Analysis when submitting
+      new programs for state approval
+- number: 6
+  expected:
+  - id: or-oar-589-006-0350
+    where: OAR 589-006-0350(1)
+    why: Approval continues until the program is changed or removed, and the Commission may disqualify
+      a program that no longer meets standards.
+    quote: The Commission or its designee may disqualify a previously approved Career and Technical Education
+      program if it no longer meets Commission program approval standards and criteria.
+  - id: or-oar-589-006-0300
+    where: OAR 589-006-0300(5)(e)
+    why: 'A duplication limit: courses may not unnecessarily duplicate similar courses offered locally.'
+    quote: Courses will not unnecessarily duplicate similar intersegmental courses offered locally.
+  - id: or-cc-policy-process-book
+    where: Program approval assurances, adverse impact and detrimental duplication
+    why: The college assures it has avoided or resolved detrimental duplication with other programs or
+      institutions.
+    quote: The college will follow all current laws, rules, and procedures and has made good faith efforts
+      to avoid or resolve adverse intersegmental and intrasegmental impact and detrimental duplication
+      problems with other relevant programs or institutions
+- number: 7
+  expected:
+  - id: or-cc-policy-process-book
+    where: Community college accountability, accreditation
+    why: 'Partial answer: Oregon relies on the regional accreditor (NWCCU) for accreditation standards.
+      The held documents do not describe a licensing-board role in approval.'
+    quote: Every community college is required to work with the Northwest Commission on Colleges and Universities
+      (NWCCU) to fulfill accreditation standards
+- number: 8
+  expected: []
+  none_kind: no-provision-in-held-documents
+  none_reason: 'A text search of every held Oregon document for the words Workforce Pell finds none, and
+    none of the four pilot states'' seed lists names a Workforce Pell instrument. The held Oregon documents
+    mention Pell only as a Perkins postsecondary formula factor. The corpus is not complete here: the
+    repo''s research note (docs/research/05-analyst-questions.md, lines 151, 152 and 195) cites the Higher
+    Education Coordinating Commission''s Workforce Pell policy (2026-07-29) as the instrument that names
+    HECC to act for the Governor, and the Oregon seed list does not carry that policy. For Oregon this
+    is a seed-list gap, not a finding that nothing exists.'
+- number: 9
+  expected:
+  - id: or-perkins-plan-app-e
+    where: Appendix E, Description
+    why: Defines a program of study as a secondary plus a postsecondary component, approved separately
+      or jointly.
+    quote: A CTE Program of Study consists of a secondary component and a postsecondary component leading
+      to a postsecondary certificate of completion, a degree, or an industry recognized credential.
+  - id: or-perkins-plan-app-f
+    where: Appendix F
+    why: Gives the size, scope and quality definition that underlies a program of study.
+    quote: The definition of size, scope, and quality creates the foundation for a CTE Program of Study.
+  - id: or-perkins-plan
+    where: Matching Strategies to the Vision
+    why: 'Says approval gates state CTE funding: only state-approved programs of study are eligible.'
+    quote: Only state-approved CTE Programs of Study are eligible for CTE funding in Oregon.
+- number: 10
+  expected:
+  - id: or-cte-policy-guidebook
+    where: Postsecondary CTE Program of Study (POS)
+    why: 'Answers ''not adopted as of this document'': the 2025-26 guidebook still defines an approved
+      postsecondary program of study by one of the 16 career clusters; it does not mention the 2024 framework.'
+    quote: The approved postsecondary CTE POS is a Classification of Instructional Program (CIP) code
+      in one of the 16 career clusters
+  - id: or-perkins-plan
+    where: Oregon's Vision for CTE
+    why: 'Answers ''not adopted as of this document'': the plan says Oregon''s programs of study rest
+      on the 16 clusters (the earlier framework).'
+    quote: Oregon’s Programs of Study are based on the 16 National Career Clusters
+- number: 11
+  expected:
+  - id: or-ode-irc-list
+    where: Oregon Secondary CTE IRC Approved List
+    why: 'The approved list itself: credential code, title and issuing organization by career learning
+      area.'
+    quote: Approved CTE IRC List CTE Career Learning Area | Credential Code | Industry Recognized Credential
+      Title | Issuing Organization
+  - id: or-secondary-cte-application-guide
+    where: CTE Industry Recognized Credentials
+    why: Says the list is the check for what a program may offer and how to request approval of a new
+      one.
+    quote: The current list of approved IRCs is available on the CTE Industry Recognized Credentials webpage
+      (IRC Look-Up Table).
+  - id: or-scp-overview
+    where: Legislative Requirements
+    why: 'Shows a use of the list: Secondary Career Pathway funds follow learners who earn approved credentials.'
+    quote: earn approved industry-recognized credentials.
+- number: 12
+  expected:
+  - id: or-oar-589-007-0150
+    where: OAR 589-007-0150(1), (4)
+    why: Apprentices get the same credit for prior learning and prior certification as other students,
+      and related-training credit transfers between Oregon colleges.
+    quote: Registered apprentices and journey persons will be provided with the same opportunities for
+      being awarded academic credit for prior learning or prior certification toward certificates of completion
+      and associate degrees as is available for other community college students.
+  - id: or-oar-589-007-0150
+    where: OAR 589-007-0150(4)
+    why: Same rule; it answers the transfer part of the question.
+    quote: Apprenticeship related training courses completed for academic credit and transcripted at one
+      Oregon community college will be evaluated toward meeting the requirements for college certificates
+      of completion and associate degrees at another Oregon community college.
+  - id: or-cc-policy-process-book
+    where: Glossary, Credit for Prior Learning
+    why: Defines credit for prior learning by ORS 350.110 to include work and military experience.
+    quote: ORS 350.110 defines “prior learning” as the knowledge and skills gained
+- number: 13
+  expected:
+  - id: or-oar-589-007-0140
+    where: OAR 589-007-0140(3)
+    why: Colleges must give apprentices and journey persons a route to an associate degree, including
+      an AAS in an apprenticeable trade.
+    quote: Community colleges will provide opportunities for apprentices and journey persons to achieve
+      an associate degree using knowledge and skills from current and prior education and experience.
+  - id: or-oar-589-007-0110
+    where: OAR 589-007-0110
+    why: Sets how colleges deliver related training with the apprenticeship council and joint committees.
+    quote: Community colleges will cooperate with the State Apprenticeship and Training Council, the Office,
+      and the local joint committees in providing the necessary related training courses
+- number: 14
+  expected:
+  - id: or-ors-344
+    where: ORS 344.745(1)-(2)
+    why: Directs ODE and the apprenticeship council to run youth apprenticeship programs for high school
+      students enrolled in a CTE program.
+    quote: Participating students must be 16 years of age or older and must be enrolled in a high school
+      career and technical education program that is applicable to the specific youth apprenticeship and
+      training or work based learning program for which they are applying.
+  - id: or-wbl-handbook
+    where: Registered Pre-Apprenticeship & Youth Apprenticeship
+    why: The handbook treats registered youth apprenticeship as work-based learning tied to a state-approved
+      high school CTE program of study.
+    quote: Youth apprentices must be 16 years of age or older and enrolled in a state-approved high school
+      CTE Program of Study that aligns with the specific apprenticeable occupation.
+- number: 15
+  expected:
+  - id: or-perkins-plan-app-i
+    where: Appendix I, 5S3
+    why: Oregon's program quality indicator is 5S3, work-based learning, with a state definition.
+    quote: '5S3: Program Quality – Participated in Work-Based Learning'
+  - id: or-cte-policy-guidebook
+    where: Perkins V Work-Based Learning Definition
+    why: The guidebook sets Oregon's definition of work-based learning for CTE.
+    quote: Work-based learning is defined as structured learning in the workplace or simulated work environment
+      that provides opportunities for sustained interactions with industry or community professionals
+  - id: or-perkins-plan
+    where: Performance targets and local implementation
+    why: 'States the choice outright: Oregon chose work-based learning as its program quality indicator
+      and keeps it for the 2024-2027 plan.'
+    quote: Oregon chose work-based learning as a program quality indicator and will continue to use this
+      indicator for the 2024-2027 plan
+- number: 16
+  expected:
+  - id: or-cc-policy-process-book
+    where: Glossary, Dual Credit (OAR 715-017)
+    why: A dual credit course may be a CTE course and must be taught by a high school teacher the college
+      approves and who meets the college's qualifications.
+    quote: The course must be taught by a high school teacher who has been approved by the college or
+      university and who meets the qualifications to teach the course for the college or university.
+  - id: or-perkins-plan-app-d
+    where: Appendix D, Activity 4.5
+    why: The action plan commits to clearer portability of CTE dual credit (whether other colleges must
+      accept it is not set in the held rules).
+    quote: Communicate clear pathways for portability of CTE dual credit and other credentials.
+- number: 17
+  expected:
+  - id: or-oar-584-230-0040
+    where: OAR 584-230-0040(1)
+    why: The Restricted CTE license is open to people with an associate's degree or equivalent and documented
+      industry work experience, without a teacher preparation program.
+    quote: The Restricted CTE Teaching License is issued to qualified individuals who have at least an
+      associate’s degree, or equivalent, and relevant and documented industry work experience, but has
+      not completed a teacher preparation program.
+  - id: or-oar-584-230-0020
+    where: OAR 584-230-0020(1)
+    why: The Preliminary CTE license is the next step after the restricted license.
+    quote: The Preliminary CTE License is issued to new teachers who have successfully completed requirement
+      of the Restricted CTE Teaching License as provided in OAR 584-230-0040.
+  - id: or-oar-584-230-0100
+    where: OAR 584-230-0100(1)
+    why: 'Partial answer: a waiver may set aside the industry work experience or associate degree requirement
+      of the Restricted CTE license on the Instructor Appraisal Committee''s recommendation (not a rural-area
+      rule).'
+    quote: The Instructor Appraisal Committee (IAC) may recommend to the ODE a waiver of the industry
+      work experience or the associate degree requirements for the Restricted CTE Teaching License.
+- number: 18
+  expected:
+  - id: or-oar-589-007-0130
+    where: OAR 589-007-0130(3)-(4)
+    why: 'Partial answer, for apprenticeship related training only: instructors must show occupational
+      competency and meet the college''s usual faculty requirements.'
+    quote: Community college apprenticeship related training instructors will be able to demonstrate the
+      occupational competency necessary for the courses to be taught and will have the necessary knowledge
+      and skills required of a practicing journey person.
+- number: 19
+  expected:
+  - id: or-cte-policy-guidebook
+    where: Postsecondary Performance Indicators, 1P1
+    why: 'Defines postsecondary placement: continuing education, advanced training, military or service,
+      or employment. It does not name the wage records matched.'
+    quote: '1P1: Postsecondary Placement The percentage of CTE concentrators who complete a program and
+      then continue in postsecondary education; are in advanced training, military service, or a service
+      or volunteer program; or are placed or retained in employment.'
+  - id: or-perkins-plan-app-i
+    where: Appendix I, Table 2
+    why: Gives the postsecondary indicator targets (1P1, 2P1, 3P1) by year.
+    quote: '1P1: Postsecondary Retention and Placement | 80.42% | 83.75% | 84.25% | 84.75% | 85.25%'
+- number: 20
+  expected:
+  - id: or-ors-327-820
+    where: ORS 327.820(2)(c)
+    why: The Connecting to the World of Work Program funds consortiums building pathways for students
+      in grades 6 through 12.
+    quote: Developing consortiums of school districts, education service districts and post-secondary
+      institutions of higher education committed to developing innovative and flexible pathways for students
+      in grades 6 through 12 and in community colleges.
+  - id: or-cte-policy-guidebook
+    where: Requirement for Local Use of Funds (Sec. 135(b))
+    why: Local Perkins funds must support career exploration and development, including in the middle
+      grades.
+    quote: provide career exploration and development activities through an organized, systematic framework
+      designed to aid learners, including middle grades
+- number: 21
+  expected:
+  - id: or-perkins-plan-app-h
+    where: Appendix H, line 4
+    why: Budgets up to 2 percent of state leadership for individuals in state institutions (about $346,000).
+    quote: Individuals in State Institutions | Up to 2% | $346,174
+  - id: or-perkins-plan
+    where: Perkins plan, youth corrections
+    why: Describes the team that supports career programming in youth correctional and juvenile detention
+      facilities (it does not say who approves the programs).
+    quote: Oregon has a team that helps youth correctional (YCEP) and juvenile detention (JDEP) facilities
+      provide career exploration, programming, certifications, and other opportunities for their students
+- number: 22
+  expected:
+  - id: or-perkins-plan
+    where: Perkins Reserve Fund Use
+    why: Sets 15 percent of the reserve to regional CTE support with a focus on small, rural and remote
+      areas, through 14 regional coordinators.
+    quote: Oregon sets aside 15% of its Perkins Reserve Fund to build regional support for CTE Program
+      of Study implementation and partnerships.
+  - id: or-oar-581-017-0306
+    where: OAR 581-017-0306(1)
+    why: Regional STEM Hubs are regional grantees set up by rule under the Connecting to the World of
+      Work Program.
+    quote: The Regional STEM Hub Grant is established as part of the Connecting to the World of Work Program.
+- number: 23
+  expected:
+  - id: or-cte-policy-guidebook
+    where: Outcome 2, state plan outcomes
+    why: 'Partial answer: a plan outcome to widen access to CTE and work-based learning within and across
+      state lines (no instrument is named).'
+    quote: expand learners’ access to high quality CTE and work-based learning opportunities within and
+      across state lines
+- number: 24
+  expected:
+  - id: or-perkins-plan
+    where: Introduction, WIOA alignment
+    why: Oregon's plan is its own CTE State Plan, written in coordination with the WIOA plan.
+    quote: Oregon state staff worked closely together to coordinate and align the development of the CTE
+      and WIOA state plans.
+  - id: or-cc-policy-process-book
+    where: CTE State Plan
+    why: Says the Oregon CTE State Plan is aligned with the Oregon WIOA Combined State Plan (it is not
+      part of it).
+    quote: and is aligned with the Oregon WIOA Combined State Plan.

@@ -926,10 +926,12 @@ sources:
     and internal controls), with the application''s forms and templates printed inside it. The guidelines are prose that sets obligations
     for the colleges, so the whole appendix is held, forms included, rather than split at the blank forms.'
 - id: il-isbe-irc-list-xlsx
+  sha256: "00a5365dbe938169df77beed92dc14c6d7d194afbaed2dc2adbe1e4f53372031"
   url: https://www.isbe.net/_layouts/Download.aspx?SourceUrl=https://www.isbe.net/Documents/IRC-list.xlsx
   format: xlsx
   citation: ISBE, Industry-Recognized Credentials Running List, workbook
   title: Industry Recognized Credentials (IRCs) list (IRC-list.xlsx)
+  identity_text: Industry Recognized Credentials Running List
   doc_type: procedure
   jurisdiction: illinois
   issuing_body: Illinois State Board of Education
@@ -937,10 +939,6 @@ sources:
   - credentials
   - level-secondary
   - level-middle-grades
-  stub: true
-  stub_reason: An Excel workbook (fetched 2026-12-04 as a 66,947-byte .xlsx, tabs by career area); the corpus has read
-    spreadsheets since 2026-12-05 (with the shared toolkit reader), but this workbook's bytes were not kept, so it stays a stub until
-    it is fetched again.
   why_relevant: The credential list itself, by career area, linked from ISBE's CTE page as 'Industry Recognized Credentials (IRCs)'.
 - id: il-isbe-form-73-23
   url: https://www.isbe.net/Documents/73-23-cte-lic-cte-prov.pdf

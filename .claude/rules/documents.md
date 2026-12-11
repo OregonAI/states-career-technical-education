@@ -25,6 +25,11 @@ One instrument per file at `<type>/<state>/<id>.md`, written by the ingester fro
 - **A stub has no document file.** It lives only in the seed list.
 - **Word files** (`.docx`) are read with pandoc 3.11 by the toolkit reader (`corpus_toolkit.docx_to_text`). A form or blank template stays a stub.
   A legacy `.doc` stays a stub. A scanned PDF (no text layer) is a stub until OCR is wired in (`src/ingest.py` has none yet).
+- **PDFs** are read by `pdftotext -layout`. Where a page has an invisible second copy of its text, or two panels side by side that the
+  layout would interleave, `src/pdf_pages.py` reads the page as its rule says (and the curator note of that document says so); where
+  that is not certain the PDF is refused and the entry stays a stub.
+  Readers that cut pages themselves (`perkins_pdf.layout_pages`, 21 state modules) do not repair such a page: they run the same detection and
+  refuse the PDF, so an unrepaired doubled or two-panel page is never published.
 - **Excel workbooks** (`.xlsx`) are read by the toolkit's reader (`corpus_toolkit.xlsx_to_text`, openpyxl 3.1.5 from the `[xlsx]` extra). Every visible sheet is read, then any hidden sheet that holds text
   under a line marking it hidden; hidden rows and columns are skipped and counted; dates show as Excel (en-US) shows them. A blank form or
   template stays a stub, and a macro workbook (`.xlsm`), a password-protected file or a legacy `.xls` is refused.

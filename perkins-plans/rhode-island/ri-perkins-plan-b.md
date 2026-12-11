@@ -426,7 +426,7 @@ SECTION 2: Budget
 Provide a full accounting of how you intend to fund your CTE programs to achieve your goals. Include both state categorical and federal Perkins V funding in the budget below.
 As a reminder, Effective July 1, 2020, CTE Categorical funding shall be invested into the program that generated the funds. Funds may not be reallocated to different CTE programs within the same school. Each recipient will be required to submit an annual expenditure report detailing how funding was invested. LEAs may request a waiver from some or all of this requirement. Waiver requests must be made to RIDE, which will evaluate the request based on standards set by the CTE Board, and notify the CTE Board of any waivers granted at the CTE Board’s next meeting.
 CTE Funding Budget Summary (by Object Code/UCOA) – Excel Spreadsheet
- | State Categorical | Perkins V Federal Funding | Total Budgeted
+| State Categorical | Perkins V Federal Funding | Total Budgeted
 51000-Personnel Services-Compensation |  |  |
 52000-Personnel Services-Employee Benefits |  |  |
 53000-Purchased Professional & Technical Services |  |  |

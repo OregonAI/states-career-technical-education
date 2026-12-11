@@ -12,7 +12,7 @@ issuing_body: New York State Education Department, Office of Career and Technica
 source_url: https://www.nysed.gov/career-technical-education/employability-profile
 source_format: html
 retrieved: '2026-12-05'
-source_sha256: cd0f88bdb7be6438c7299a0a08afaa84b4a6231183158c6759db66f941e171d1
+source_sha256: 7ab3eafd7a0e8654ef1d1e5c9f26e0b41d7b175553795c0377d08690021a7a7a
 effective_date: null
 source_version: ''
 status: current
@@ -50,7 +50,11 @@ One section of the Department's guidelines for CTE program approval: the work sk
 
 Employability Profile
 CR 100.5 (d)(6)(iv)(2)(v) a work skills employability profile to document student attainment of technical knowledge, work-related skills, endorsements and licenses
-Definitions: 1. Technical knowledge—Practical knowledge and skills specific to a particular CTE career area 2. Work-related skills—Universal knowledge and skills for employment that do not depend upon technical knowledge and are applicable to any career area, e.g., communication skills, teamwork, work ethic, CDOS 3a (universal foundation skills), etc. 1. Endorsements—Certifications and/or industry credentials as they relate to specific programs of study, e.g., ASE, AWS, Microsoft Office, NYSED-Approved CTE Program Technical Endorsement, etc. 1. Licenses—Professional licensure as it relates to a specific program of study, e.g., Cosmetologist, CNA, FAA, etc. (to be included only if applicable to the program)
+Definitions:
+1. Technical knowledge—Practical knowledge and skills specific to a particular CTE career area
+2. Work-related skills—Universal knowledge and skills for employment that do not depend upon technical knowledge and are applicable to any career area, e.g., communication skills, teamwork, work ethic, CDOS 3a (universal foundation skills), etc.
+3. Endorsements—Certifications and/or industry credentials as they relate to specific programs of study, e.g., ASE, AWS, Microsoft Office, NYSED-Approved CTE Program Technical Endorsement, etc.
+4. Licenses—Professional licensure as it relates to a specific program of study, e.g., Cosmetologist, CNA, FAA, etc. (to be included only if applicable to the program)
 Employability Profile Components
 - Reflects the program of study and aligns with program content, skills acquired from work-based learning experiences, and skills from the technical assessment
 - Identifies technical knowledge and work-related skills as actionable tasks and practices that can be measured

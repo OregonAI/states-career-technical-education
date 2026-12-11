@@ -126,7 +126,7 @@ def test_a_table_row_whose_last_cell_is_empty_ends_at_the_last_pipe_with_no_trai
     """The cells are joined by ' | ', so an empty last cell used to leave `x | ` with a space at the line's end."""
     raw = b"<table><tr><td>x</td><td></td></tr><tr><td>a</td><td></td><td>c</td></tr><tr><td></td><td>b</td></tr></table>"
     lines = html_reader.render(html_reader.parse(raw))
-    assert lines == ["x |", "a |  | c", " | b"]
+    assert lines == ["x |", "a |  | c", "| b"]
     assert all(line == line.rstrip() for line in lines)
 
 
@@ -273,3 +273,95 @@ def test_dot_bullets_writes_a_bulleted_item_with_a_dot_and_leaves_a_numbered_one
     """Colorado's, Idaho's and Delaware's documents print `• ` where the reader's own marker is `- ` (issue #108)."""
     page = "<ul><li>one<ol><li>two</li></ol></li></ul>"
     assert html_reader.render(html_reader.parse_text(page), marker=html_reader.dot_bullets) == ["• one", "  1. two"]
+
+
+# ---- a table with one cell in every row holds blocks, not data (issue #97) ------------------------------------------
+
+def test_a_table_with_one_cell_in_each_row_and_no_header_cell_is_read_as_the_blocks_inside_it():
+    """New York's self-study guideline sets a paragraph and a lower-roman list in the single cell of a bordered table
+    (`_meta/snapshots/ny-cte-guideline-self-study.html`): the paragraph and each item are lines, as outside the table."""
+    lines = render_fixture("ny-cte-guideline-self-study-one-cell-table.html")
+    assert len(lines) == 7
+    assert lines[0].startswith("CR 100.5 (d)(6)(iv)(a)(2) a certification that the board of education")
+    assert lines[1].startswith("i. a technical and academic curriculum that achieves the commencement level")
+    assert lines[6].startswith("vi. an assurance that data on student progress and performance")
+    assert not any(" | " in l for l in lines)
+
+
+def test_a_table_with_a_header_cell_or_a_second_column_is_still_one_line_per_row():
+    one_column_with_header = b"<table><tr><th>Head</th></tr><tr><td><p>a</p><p>b</p></td></tr></table>"
+    assert html_reader.render(html_reader.parse(one_column_with_header)) == ["Head", "a b"]
+    two_columns = b"<table><tr><td>k</td><td><p>a</p><p>b</p></td></tr></table>"
+    assert html_reader.render(html_reader.parse(two_columns)) == ["k | a b"]
+
+
+# ---- cells the page writes with no row of their own (issue #97) -----------------------------------------------------
+
+def test_a_cell_written_with_no_tr_of_its_own_is_read_in_a_row_of_its_own_as_a_browser_reads_it():
+    """South Dakota's certification page (`_meta/snapshots/sd-doe-cte-teacher-certification.html`) lists its link buttons
+    as cells of one table; seven of them follow a `</tr>` or an unclosed `<tr>` with a bare `<td>`, and the reader dropped
+    their words."""
+    lines = render_fixture("sd-doe-cte-teacher-certification-buttons-table.html")
+    assert lines == ["Educator Portal Log-in", "CTE Methods Options", "Administrator Approval Form for State Mentoring",
+                     "Application Options", "and Instructions", "Mentoring", "Options",
+                     "SDIS/Adolescent Psychology Course Options", "CTE Experience", "Verification EPV2",
+                     "CTE Alternative Certification", "Intent to Employ", "CTE Alternative Certification",
+                     "Annual Progress Report", "CTE Instructor Permit", "Intent to Employ", "CTE Instructor Permit",
+                     "Renewal Recommendations"]
+
+
+def test_cells_that_follow_each_other_without_a_tr_share_the_implied_row():
+    raw = b"<table><td>a</td><td>b</td><tr><td>c</td></tr></table>"
+    assert html_reader.render(html_reader.parse(raw)) == ["a | b", "c"]
+
+
+# ---- a table the page says is for layout; an item with a value (issue #97) -----------------------------------------
+
+def test_a_table_whose_summary_says_it_is_for_layout_is_read_as_the_blocks_in_its_cells():
+    """New York's 8 NYCRR 100.4(c) page sets its table of contents in a table with `summary="for layout only"`; the
+    second cell's list opens at `value="3"`, so its items are c., d. and e., the letters the page shows."""
+    lines = render_fixture("ny-nycrr-100-4-c-contents-table.html")
+    assert lines[:3] == ["a. Definitions:", "  - Technology education", "  - Home and career skills"]
+    assert lines[3] == "b. Program requirements for students in grades five and six"
+    assert lines[4:7] == ["c. Unit of study requirements in grades seven and eight",
+                          "d. Grade 8 acceleration for diploma credit",
+                          "e. Assessment requirements in grades seven and eight"]
+    assert not any(" | " in l for l in lines)
+
+
+def test_a_table_with_two_columns_and_no_layout_signal_stays_data_when_its_cells_hold_lists():
+    raw = b"<table><tr><td><ul><li>a</li><li>b</li></ul></td><td>c</td></tr></table>"
+    assert html_reader.render(html_reader.parse(raw)) == ["- a - b | c"]
+
+
+def test_an_item_with_a_value_is_numbered_by_it_and_the_items_after_it_go_on_from_there():
+    raw = b'<ol type="a"><li>x</li><li value="4">y</li><li>z</li></ol><ol><li value="oops">k</li></ol><ul><li value="9">u</li></ul>'
+    assert html_reader.render(html_reader.parse(raw)) == ["a. x", "d. y", "e. z", "1. k", "- u"]
+
+
+# ---- an empty first cell ----------------------------------------------------------------------------------------------
+
+def test_a_row_whose_first_cell_is_empty_starts_at_the_first_pipe_with_no_space_before_it():
+    """Alabama's block c has a header row whose corner cell is empty (`<th>&nbsp;</th>`)."""
+    lines = render_fixture("al-perkins-plan-c-corner-cell-table.html")
+    assert lines[0] == "| Description"
+    raw = b"<table><tr><td></td><td></td><td>c</td></tr><tr><td> </td><td>b</td></tr></table>"
+    assert html_reader.render(html_reader.parse(raw)) == ["|  | c", "| b"]
+
+
+# ---- a list in a table cell ------------------------------------------------------------------------------------------
+
+def test_a_nested_item_in_a_table_cell_stays_distinguishable_from_a_top_level_one():
+    """Florida's plan block b: an item with a sub-item, then two more top-level items, all in one cell. The cell is one
+    line; the nested item keeps the indentation that sets it off (three spaces), a top-level one has one space."""
+    cell = render_fixture("fl-perkins-plan-b-nested-list-cell-row.html")[0].split(" | ", 1)[1]
+    assert "process and method for:   - Evaluating existing efforts" in cell
+    assert "those efforts. - Evaluating whether the agency has underrepresented" in cell
+    assert "in the professions. - Provide a summary description" in cell
+
+
+def test_a_summary_that_only_mentions_layout_does_not_make_a_data_table_layout():
+    raw = b'<table summary="page layout of fees by county"><tr><td>a</td><td>b</td></tr><tr><td>c</td><td>d</td></tr></table>'
+    assert html_reader.render(html_reader.parse(raw)) == ["a | b", "c | d"]
+    raw = raw.replace(b"page layout of fees by county", b"layout table")
+    assert html_reader.render(html_reader.parse(raw)) == ["a", "b", "c", "d"]

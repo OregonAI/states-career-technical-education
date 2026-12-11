@@ -45,9 +45,10 @@ class Node:
 
 
 class TreeBuilder(HTMLParser):
-    """A forgiving tree: a stray end tag is ignored, an end tag closes everything open inside it, and a new
-    <p>, <li>, <td>, <th> or <tr> closes the open one of its kind (HTML's implied end tags). A fragment (a cut
-    out of a page) parses too: what is still open at the end is closed there."""
+    """A forgiving tree: a stray end tag is ignored, an end tag closes everything open inside it, and a new <p>, <li>,
+    <td>, <th> or <tr> closes the open one of its kind (HTML's implied end tags). A <td> or <th> with no row open gets
+    an implied <tr>, as in a browser. A fragment (a cut out of a page) parses too: what is still open at the end is
+    closed there."""
 
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -74,6 +75,10 @@ class TreeBuilder(HTMLParser):
         elif tag == "p" or tag in BLOCK | {"ul", "ol", "table"}:
             if self.stack[-1].tag == "p":
                 self.stack.pop()
+        if tag in ("td", "th") and self.stack[-1].tag in ("table", "thead", "tbody", "tfoot"):
+            row = Node("tr", {})                       # a cell with no row open: the browser opens one for it
+            self.stack[-1].children.append(row)
+            self.stack.append(row)
         node = Node(tag, attrs)
         self.stack[-1].children.append(node)
         if tag not in VOID:
@@ -218,22 +223,32 @@ def dot_bullets(lst, text) -> str:
 _MIN_LAYOUT_PARAGRAPHS = 3
 
 
+_LAYOUT_SUMMARY = re.compile(r"for layout|layout only|layout table", re.I)
+
+
 def is_layout_table(t) -> bool:
     """True for a table that lays out the page rather than holding data: one the page marks `role="presentation"` or
-    `role="none"`, or a `border="0"` table with no header cell (`th`) of its own in which a cell that spans
-    columns (`colspan` 2 or more) holds `_MIN_LAYOUT_PARAGRAPHS` paragraphs or more of its own (Michigan's
-    executive-order pages set the whole order in such a cell). A data table's cells hold a line or a few, whatever
-    their width (Arkansas's licence tables, exported from Word, are borderless and set each cell's text in `<p>`s, up
-    to four in a cell), so those stay rows. What is in a table nested in this one
-    is that table's."""
+    `role="none"`, one whose `summary` says "for layout", "layout only" or "layout table", one with a single cell in
+    every row and no header cell (`th`) or caption (a box or a column of blocks: no cell is read against another, so a
+    paragraph or list item in it stays a line), or a `border="0"` table with no header cell (`th`) of its own in which
+    a cell that spans columns (`colspan` 2 or more) holds `_MIN_LAYOUT_PARAGRAPHS` paragraphs or more of its own
+    (Michigan's executive-order pages set the whole order in such a cell). A data table's cells hold a line or a few,
+    whatever their width (Arkansas's licence tables, exported from Word, are borderless and set each cell's text in
+    `<p>`s, up to four in a cell), so those stay rows. What is in a table nested in this one is that table's."""
     if (t.attrs.get("role") or "").strip().lower() in ("presentation", "none"):
         return True
-    if (t.attrs.get("border") or "").strip() != "0":
-        return False
 
     def own(n, tag):                                   # elements of `tag` in `n`, not counting nested tables
         return [x for c in n.children if isinstance(c, Node) and c.tag != "table"
                 for x in ([c] if c.tag == tag else []) + own(c, tag)]
+    if _LAYOUT_SUMMARY.search(t.attrs.get("summary") or ""):                  # summary="for layout only"
+        return True
+    rows = own(t, "tr")
+    if (rows and not own(t, "th") and not own(t, "caption")
+            and all(len(own(r, "td")) == 1 for r in rows)):       # one cell in every row: nothing to relate
+        return True
+    if (t.attrs.get("border") or "").strip() != "0":
+        return False
     spanning = [c for c in own(t, "td") if list_start(c.attrs.get("colspan")) >= 2]
     return not own(t, "th") and any(len(own(c, "p")) >= _MIN_LAYOUT_PARAGRAPHS for c in spanning)
 
@@ -316,6 +331,8 @@ class Writer:
             for li in n.children:
                 if isinstance(li, Node) and li.tag == "li" and not self.skip(li):
                     counter += 1
+                    if tag == "ol" and re.fullmatch(r"-?\d+", (li.attrs.get("value") or "").strip()):
+                        counter = int(li.attrs["value"])          # the item's own number; the items after it go on from it
                     self.flush()
                     style = list_style(li) or list_style(n)
                     self.marker = (None if style == "none" else self.rewrite_marker(
@@ -395,7 +412,8 @@ class Writer:
                 w.flush()
                 cells.append(" ".join(w.lines))
         if any(cells):
-            self.lines.append(" | ".join(cells).removesuffix(" "))      # an empty last cell: no space after the last pipe
+            # an empty first or last cell: no space outside its pipe (`| b`, `a |`)
+            self.lines.append(" | ".join(cells).removeprefix(" ").removesuffix(" "))
 
 
 def render(node, skip=lambda n: False, trim=lambda line: line, glue: Glue | None = None,

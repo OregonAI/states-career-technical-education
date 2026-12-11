@@ -27,7 +27,7 @@ RESTORED = {
     "pa-perkins-plan-c": ("pennsylvania", "html", "stub"),
     "mo-irc-guidance-2026-27": ("missouri", "pdf", "stub"),
     "mo-irc-guidance-previous": ("missouri", "pdf", "stub"),
-    "sc-scde-perkins-v-nontraditional-programs": ("south-carolina", "pdf", "stub"),
+    "sc-scde-perkins-v-nontraditional-programs": ("south-carolina", "pdf", "document"),   # lifted 2026-12-11 (#103)
 }
 DOCS = {i: v for i, v in RESTORED.items() if v[2] == "document"}
 STUBS = {i: v for i, v in RESTORED.items() if v[2] == "stub"}

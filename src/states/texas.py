@@ -86,6 +86,16 @@ def notes(src, fmt, text):
     return None
 
 
+def extra_notes(src, fmt, text, eff, version):
+    """The Workforce Pell occupations workbook holds the pairs Appendix B of the Guidelines prints: said on the document."""
+    if src["id"] == "tx-thecb-wfp-eligible-occupations":
+        return (" Its 363 SOC/CIP pairs equal, pair for pair, the 363 pairs of Appendix B of tx-thecb-wfp-guidelines (checked "
+                "2026-12-11, nothing missing on either side), so the corpus holds the same list twice (docs/spec.md, Perkins "
+                "plans, rule 6: an appendix that reproduces another instrument points to that instrument). The workbook is "
+                "the THECB's own file of the list. Whether to hold both is put to the owner.")
+    return ""
+
+
 # ---- printed dates ------------------------------------------------------------------------------------------
 
 _SOURCE_NOTE = re.compile(r"^Source: (.*?)(?:\n\s*\n|\Z)", flags=re.M | re.S)
