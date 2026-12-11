@@ -1,3 +1,3 @@
-type: Changed
+type: Fixed
 
 Missouri: the Perkins V state plan and the nine rule PDFs (5 CSR 20-200.160, .170, .180, .190, .280 and 20-400.660, .670, .680, .690) were fetched again through the corpus Fetcher on 2026-12-11 (HTTP 200 each, three requests) to see whether the shared PDF reader (issue #103) now reads them. It does not: it refuses 58 of the plan's 65 pages (an invisible text layer that copies some visible lines and not others), and it prints the two columns of both rule chapters interleaved (its panel rule finds none of their 84 pages to be two panels). All ten stay stubs; their reasons now say what the reader answered. Nothing was loosened.

@@ -833,9 +833,7 @@ sources:
   - credentials
   - level-secondary
   stub: true
-  stub_reason: The two pages are a grid of about nine columns of course and exam names set side by side
-    across the page; the shared PDF reader (pdftotext -layout) prints the columns interleaved on each
-    line (known gap, wave 5), so the list would not be a faithful copy. Held as a stub, not patched locally.
+  stub_reason: 'Fetched again through the Fetcher on 2026-12-11 (HTTP 200, application/pdf, 206,247 bytes, 2 pages, sha256 2ec629ea33f00ea619de8600ce00d9ea285b4dd6f730be9db506a10f56ca336c; no snapshot is kept). The file is now marked with an owner password that sets copy:no (pdfinfo: ''Encrypted: yes (print:yes copy:no change:no addNotes:no algorithm:AES-256)''), the same marking as the owner-decision stubs ut-cte-pathways-list-2026 and ut-perkins-methods-of-administration, and poppler''s pdftohtml answers ''Permission Error: Copying of text from this document is not allowed'', so the shared PDF reader (src/pdf_pages.py, issue #103) refuses the file: it cannot rule out a doubled text layer or two panels. It stays a stub on two counts: the owner decides whether a copy-protected file is mirrored, and the page is a grid of about nine columns of course and exam names that pdftotext -layout interleaves (the original reason, which the panel rule does not address). Not patched locally.'
   why_relevant: The list of CTE skill certificate exams and industry exams that earn skill-certification
     funding under R277-911-8, by career cluster.
 - id: ut-cte-state-funding-minimum-requirements
