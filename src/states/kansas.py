@@ -4,7 +4,6 @@ checks and printed dates for them. PDFs (whole) are the shared reader's (`ingest
 (`corpus_toolkit.docx_to_text`). Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
-import html as html_mod
 import re
 
 from src import html_reader as hr, perkins_pdf
@@ -12,8 +11,9 @@ from src.ingest_common import _squash
 from src.states import UNHANDLED
 
 
-def _squash_line(s: str) -> str:
-    return " ".join(html_mod.unescape(s).replace("\xa0", " ").split())
+def _line(fragment: str) -> str:
+    """One fragment's words on one line, read by the shared tree reader (#116)."""
+    return " ".join(" ".join(hr.render(hr.parse_text(fragment))).split())
 
 
 # ---- the Revisor of Statutes' pages: K.S.A. ------------------------------------------------------
@@ -36,16 +36,16 @@ def ksa_html_to_text(raw: bytes) -> str:
     block = page[start:end if end > start else len(page)]
     number = re.search(r'<span class="stat_number">(.*?)</span>', block, flags=re.S)
     caption = re.search(r'<span class="stat_caption">(.*?)</span>', block, flags=re.S)
-    if not number or not caption or not _squash_line(re.sub(r"<[^>]+>", "", number.group(1))):
+    if not number or not caption or not _line(number.group(1)):
         raise ValueError("Revisor page has no section: the print block has no section number and caption")
     block = block.replace(number.group(0), "").replace(caption.group(0), "")
-    lines = [_squash_line(re.sub(r"<[^>]+>", "", number.group(1))) + " "
-             + _squash_line(re.sub(r"<[^>]+>", "", caption.group(1)))]
+    lines = [_line(number.group(1)) + " "
+             + _line(caption.group(1))]
     label = ""
     for para in re.finditer(r'<p class="([^"]*)">(.*?)</p>', block, flags=re.S):
         if para.group(1) == "lm_ksa_art_subhead":
             continue
-        line = _squash_line(re.sub(r"<[^>]+>", "", para.group(2)))
+        line = _line(para.group(2))
         if para.group(1) == "ksa_8pt_title":      # a note's label and its text are two paragraphs: one line, as History is
             label = line
         elif line:
