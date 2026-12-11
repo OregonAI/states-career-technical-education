@@ -1449,10 +1449,12 @@ sources:
     on a document host that page uses (files.smartsites.parentsquare.com), not on cttech.org: owner to confirm that host counts
     as the issuer''s own.'
 - id: ct-sced-course-list
+  sha256: "ce7fe392e76a8db8b941f2eb51df287101afd9144920da7182caaf5a0ae2d1b7"
   url: https://portal.ct.gov/-/media/sde/cte/files/perkins-v/cte-courses-cluster-subcluster-sced-code-organization.xlsx
   format: xlsx
   citation: CSDE, CTE Courses Cluster, Sub-Cluster, SCED Code Organization
   title: CTE Courses Cluster, Sub-Cluster, SCED Code Organization
+  identity_text: Course Title | SCED Code | New Clusters
   doc_type: procedure
   jurisdiction: connecticut
   issuing_body: Connecticut State Department of Education, Career and Technical Education Unit
@@ -1461,10 +1463,6 @@ sources:
   - level-secondary
   - level-postsecondary
   recheck: quarterly
-  stub: true
-  stub_reason: 'A spreadsheet (fetched through the Fetcher on 2026-12-03, an Excel 2007+ file). The corpus has read
-    spreadsheets since 2026-12-05 (with the shared toolkit reader), but this workbook''s bytes were not kept, so it stays a stub until
-    it is fetched again.'
   why_relevant: The list of CTE courses by career cluster, sub-cluster and SCED code. The plan's application (Appendix K) tells
     applicants to list only courses within the 14 approved career clusters, with their SCED codes, so the list designates which
     courses count.
