@@ -65,7 +65,7 @@ def test_a_slice_whose_end_is_not_printed_after_its_start_is_refused():
 def test_a_table_inside_a_section_is_one_line_per_row_with_its_cells_joined():
     lines = statute(CH20, {"section_start": "SECTION 59-20-40.", "section_end_before": "SECTION 59-20-41."}).splitlines()
     assert lines[0] == "SECTION 59-20-40. Determination of annual allocations."
-    assert " | (11) | Career and technology | 1.29" in lines
+    assert "| (11) | Career and technology | 1.29" in lines
 
 
 CHAPTER_SRC = {"id": "sc-code-59-59", "jurisdiction": "south-carolina", "doc_type": "statute",
