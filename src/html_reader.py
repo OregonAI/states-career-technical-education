@@ -45,10 +45,10 @@ class Node:
 
 
 class TreeBuilder(HTMLParser):
-    """A forgiving tree: a stray end tag is ignored, an end tag closes everything open inside it, and a new
-    <p>, <li>, <td>, <th> or <tr> closes the open one of its kind (HTML's implied end tags), and a <td> or <th> with no row open
-    gets an implied <tr>, as in a browser. A fragment (a cut
-    out of a page) parses too: what is still open at the end is closed there."""
+    """A forgiving tree: a stray end tag is ignored, an end tag closes everything open inside it, and a new <p>, <li>,
+    <td>, <th> or <tr> closes the open one of its kind (HTML's implied end tags). A <td> or <th> with no row open gets
+    an implied <tr>, as in a browser. A fragment (a cut out of a page) parses too: what is still open at the end is
+    closed there."""
 
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -223,22 +223,25 @@ def dot_bullets(lst, text) -> str:
 _MIN_LAYOUT_PARAGRAPHS = 3
 
 
+_LAYOUT_SUMMARY = re.compile(r"for layout|layout only|layout table", re.I)
+
+
 def is_layout_table(t) -> bool:
     """True for a table that lays out the page rather than holding data: one the page marks `role="presentation"` or
-    `role="none"`, one whose `summary` says it is for layout, one with a single cell in every row and no header cell (`th`) or caption (a box or a column of
-    blocks: no cell is read against another, so a paragraph or list item in it stays a line), or a `border="0"` table with no header cell (`th`) of its own in which a cell that spans
-    columns (`colspan` 2 or more) holds `_MIN_LAYOUT_PARAGRAPHS` paragraphs or more of its own (Michigan's
-    executive-order pages set the whole order in such a cell). A data table's cells hold a line or a few, whatever
-    their width (Arkansas's licence tables, exported from Word, are borderless and set each cell's text in `<p>`s, up
-    to four in a cell), so those stay rows. What is in a table nested in this one
-    is that table's."""
+    `role="none"`, one whose `summary` says "for layout", "layout only" or "layout table", one with a single cell in
+    every row and no header cell (`th`) or caption (a box or a column of blocks: no cell is read against another, so a
+    paragraph or list item in it stays a line), or a `border="0"` table with no header cell (`th`) of its own in which
+    a cell that spans columns (`colspan` 2 or more) holds `_MIN_LAYOUT_PARAGRAPHS` paragraphs or more of its own
+    (Michigan's executive-order pages set the whole order in such a cell). A data table's cells hold a line or a few,
+    whatever their width (Arkansas's licence tables, exported from Word, are borderless and set each cell's text in
+    `<p>`s, up to four in a cell), so those stay rows. What is in a table nested in this one is that table's."""
     if (t.attrs.get("role") or "").strip().lower() in ("presentation", "none"):
         return True
 
     def own(n, tag):                                   # elements of `tag` in `n`, not counting nested tables
         return [x for c in n.children if isinstance(c, Node) and c.tag != "table"
                 for x in ([c] if c.tag == tag else []) + own(c, tag)]
-    if re.search(r"\blayout\b", t.attrs.get("summary") or "", flags=re.I):   # summary="for layout only"
+    if _LAYOUT_SUMMARY.search(t.attrs.get("summary") or ""):                  # summary="for layout only"
         return True
     rows = own(t, "tr")
     if (rows and not own(t, "th") and not own(t, "caption")

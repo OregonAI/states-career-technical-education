@@ -358,3 +358,10 @@ def test_a_nested_item_in_a_table_cell_stays_distinguishable_from_a_top_level_on
     assert "process and method for:   - Evaluating existing efforts" in cell
     assert "those efforts. - Evaluating whether the agency has underrepresented" in cell
     assert "in the professions. - Provide a summary description" in cell
+
+
+def test_a_summary_that_only_mentions_layout_does_not_make_a_data_table_layout():
+    raw = b'<table summary="page layout of fees by county"><tr><td>a</td><td>b</td></tr><tr><td>c</td><td>d</td></tr></table>'
+    assert html_reader.render(html_reader.parse(raw)) == ["a | b", "c | d"]
+    raw = raw.replace(b"page layout of fees by county", b"layout table")
+    assert html_reader.render(html_reader.parse(raw)) == ["a", "b", "c", "d"]
