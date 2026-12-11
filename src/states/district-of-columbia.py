@@ -7,7 +7,7 @@ import html as html_mod
 import re
 import subprocess
 
-from src import perkins_pdf
+from src import html_reader, perkins_pdf
 from src.ingest_common import _LIGATURES, _MONTHS as _MONTH_NAMES, MIN_PDF_WORDS, _squash, restore_ligature_holes
 from src.states import UNHANDLED
 
@@ -22,7 +22,7 @@ _SECTION_HEAD = re.compile(r"^§ (\d+)[–-](\d+(?:\.\d+)?)\.")
 
 
 def _code_parts(raw: bytes):
-    page = raw.decode("utf-8")
+    page = html_reader.decode(raw)
     art = re.search(r'<article\b[^>]*>(.*?)</article>', page, flags=re.S)
     head = re.search(r"<h1\b[^>]*>(.*?)</h1>", art.group(1), flags=re.S) if art else None
     if not head or not _SECTION_HEAD.match(_squash_line(re.sub(r"<[^>]+>", "", head.group(1)))):
