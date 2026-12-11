@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1802,
+ "n_nodes": 1811,
  "n_edges": 2,
  "n_edges_external": 0,
  "nodes": [
@@ -4305,6 +4305,60 @@
    "title": "CAREER PATHWAYS TEACHER",
    "doc_type": "rule",
    "path": "rules/minnesota/mn-rule-8710-9010.md"
+  },
+  {
+   "id": "mo-5-csr-20-200-160",
+   "title": "State Plan for Career Education",
+   "doc_type": "rule",
+   "path": "rules/missouri/mo-5-csr-20-200-160.md"
+  },
+  {
+   "id": "mo-5-csr-20-200-170",
+   "title": "Implementation of Vocational Educational Programs",
+   "doc_type": "rule",
+   "path": "rules/missouri/mo-5-csr-20-200-170.md"
+  },
+  {
+   "id": "mo-5-csr-20-200-180",
+   "title": "Area Career Center Service Regions",
+   "doc_type": "rule",
+   "path": "rules/missouri/mo-5-csr-20-200-180.md"
+  },
+  {
+   "id": "mo-5-csr-20-200-190",
+   "title": "Vocational-Technical Education Enhancement Grant Award Program",
+   "doc_type": "rule",
+   "path": "rules/missouri/mo-5-csr-20-200-190.md"
+  },
+  {
+   "id": "mo-5-csr-20-200-280",
+   "title": "Private School Agriculture Programs",
+   "doc_type": "rule",
+   "path": "rules/missouri/mo-5-csr-20-200-280.md"
+  },
+  {
+   "id": "mo-5-csr-20-400-660",
+   "title": "Certification Requirements for Career Education (Secondary) 7-12 Certificates",
+   "doc_type": "rule",
+   "path": "rules/missouri/mo-5-csr-20-400-660.md"
+  },
+  {
+   "id": "mo-5-csr-20-400-670",
+   "title": "Certification Requirements for Career Education (Adult) Certificate",
+   "doc_type": "rule",
+   "path": "rules/missouri/mo-5-csr-20-400-670.md"
+  },
+  {
+   "id": "mo-5-csr-20-400-680",
+   "title": "Certification Requirements for Career Education (Secondary/Adult) Certificates",
+   "doc_type": "rule",
+   "path": "rules/missouri/mo-5-csr-20-400-680.md"
+  },
+  {
+   "id": "mo-5-csr-20-400-690",
+   "title": "Certification Requirements for Career Continuous Career Education Certificate",
+   "doc_type": "rule",
+   "path": "rules/missouri/mo-5-csr-20-400-690.md"
   },
   {
    "id": "nv-nac-389-562",
