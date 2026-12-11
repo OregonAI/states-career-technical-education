@@ -89,9 +89,10 @@ def test_an_embedded_document_head_inside_a_section_is_not_text():
 
 
 def test_a_table_is_one_line_per_row_with_its_cells_joined_by_a_bar():
+    """The rows of the schedule table start with an empty cell, so each begins at its pipe."""
     sl = text(WAC_FINANCE, "rule", {"section_start": "392-121-187", "section_end_before": "392-121-188"})
-    assert "December | 30%" in sl.splitlines()
-    assert "August | 20%" in sl.splitlines()
+    assert "| December | 30%" in sl.splitlines()
+    assert "| August | 20%" in sl.splitlines()
 
 
 def test_a_chapter_end_marker_slice_runs_to_the_last_section_of_a_rule_chapter():
