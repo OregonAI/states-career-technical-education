@@ -26,7 +26,8 @@ One instrument per file at `<type>/<state>/<id>.md`, written by the ingester fro
 - **Word files** (`.docx`) are read with pandoc 3.11 by the toolkit reader (`corpus_toolkit.docx_to_text`). A form or blank template stays a stub.
   A legacy `.doc` stays a stub. A scanned PDF (no text layer) is a stub until OCR is wired in (`src/ingest.py` has none yet).
 - **PDFs** are read by `pdftotext -layout`. Where a page has an invisible second copy of its text, or two panels side by side that the
-  layout would interleave, `src/pdf_pages.py` reads the page as its rule says (and the curator note of that document says so); where
+  layout would interleave, `src/pdf_pages.py` reads the page as its rule says (and the curator note of that document says so); a state may also opt in to the
+  running-text columns rule (`src/CLAUDE.md`: Missouri's rule slices do). Where
   that is not certain the PDF is refused and the entry stays a stub.
   Readers that cut pages themselves (`perkins_pdf.layout_pages`, 21 state modules) do not repair such a page: they run the same detection and
   refuse the PDF, so an unrepaired doubled or two-panel page is never published.

@@ -53,9 +53,13 @@ def _check_statute(src, text, what_is):
 # both held files, so the frame below sits in the free strips between them. A page that does not fit it is refused.
 FRAME = RunningFrame(header_bottom=72, footer_top=751)
 
-_ANNOTATION = re.compile(r"Op\. Atty\. Gen\.")      # what the chapter prints after a rule's notes: not part of the rule
+# What the chapter prints after a rule's notes (an Attorney General opinion): it is kept as part of the rule (the supervisor's ruling,
+# reversible, put to the owner); here it only ends the paragraph before it. The vocabulary is the two held chapters' (Chapter 200
+# prints it after 5 CSR 20-200.160 and .170; no other rule of the nine is followed by one).
+_ANNOTATION = re.compile(r"Op\. Atty\. Gen\.")
 _ORIGINAL = "*Original authority:"
-# A sentence of the history note that opens a line at the top of a column goes on the paragraph the column before ended:
+# A sentence of the history note that opens a line at the top of a column goes on the paragraph the column before ended. The words are
+# the openers of the Code's history notes as printed in the two held chapters (filing, amendment, move, rescission, emergency):
 _HISTORY_OPENS = re.compile(r"(Amended|Moved to|Rescinded|Emergency|Original rule filed|This rule previously filed)\b")
 
 
@@ -99,10 +103,10 @@ def _paragraph_end(rows: list[_Row], body: list[int], first: int, history: bool)
 
 
 def rule_pdf_to_text(raw: bytes, slice_: dict) -> str:
-    """One rule of a chapter file: from the line `section_start` prints (the rule's heading) to the end of its history note,
-    the `AUTHORITY:` paragraph and the `*Original authority:` paragraph after it, as printed; the annotations the chapter
-    prints after the note (`Op. Atty. Gen. ...`) and the next rule's heading (`section_end_before`, which must be printed
-    after the note) are not in it. The page furniture between the lines of the rule (the running header and footer of
+    """One rule of a chapter file: from the line `section_start` prints (the rule's heading) to just before the next rule's heading
+    (`section_end_before`), so it holds the `AUTHORITY:` paragraph, the `*Original authority:` paragraph and whatever annotation the
+    chapter prints after them (`Op. Atty. Gen. ...`), as printed; blank lines and the next page's running header and footer that
+    fall between the last line and the next heading are not part of the rule. The page furniture between the lines of the rule (the running header and footer of
     the pages it crosses) stays, as for every PDF this corpus reads. Every page from the heading to the end of the note
     must pass the columns rule: a page it refused is named, with the condition that failed."""
     rows = _rows(raw)
@@ -129,14 +133,28 @@ def rule_pdf_to_text(raw: bytes, slice_: dict) -> str:
     nxt = note + 1 + (note + 1 < len(body) and not rows[body[note + 1]].line.strip())       # past the blank line, if any
     if nxt >= len(body) or not rows[body[nxt]].line.startswith(_ORIGINAL):
         raise fail(f"a '{_ORIGINAL}' paragraph after the AUTHORITY paragraph")
-    last = _paragraph_end(rows, body, nxt, history=False)
-    if last == len(body) - 1 and stop < b:
-        raise fail("the end of the '*Original authority:' paragraph")
-    text = "\n".join(r.line for r in rows[a:body[last] + 1] if r.seg != "refused")
-    return re.sub(r"\n{3,}", "\n\n", text).strip("\n") + "\n"
+    _paragraph_end(rows, body, nxt, history=False)       # refuses an '*Original authority:' paragraph whose end at a column foot is not plain
+    if stop < b:
+        raise fail("the annotations the chapter may print after its notes, which are not all read")
+    end = max(i for i in range(a, b) if rows[i].seg in ("left", "right") and rows[i].line.strip())
+    text = "\n".join(r.line for r in rows[a:end + 1] if r.seg != "refused")
+    text = re.sub(r"\n{3,}", "\n\n", text).strip("\n") + "\n"
+    pages = {r.page for r in rows[a:end + 1]}
+    dates = []
+    for r in rows:             # the footer of every page the cut touches, also where the cut ends above it
+        if r.seg == "footer" and r.page in pages and "CODE OF STATE REGULATIONS" in r.line and (m := _PAGE_DATE.search(r.line)) and m.group(1) not in dates:
+            dates.append(m.group(1))
+    _PAGE_DATES[text] = "; ".join(dates)
+    return text
 
 
-_FURNITURE = re.compile(r"^\s*(5 CSR 20-\d+—DEPARTMENT OF ELEMENTARY|DIVISION 20—DIVISION OF LEARNING|AND SECONDARY EDUCATION\b|SERVICES\s*$|"
+_PAGE_DATE = re.compile(r"\((\d{1,2}/\d{1,2}/\d{2})\)")
+# The footer dates of the pages a cut touches, by the cut's text: `source_version` gets only the text, and a rule that ends above its
+# page's footer holds no date line in it. Filled by `rule_pdf_to_text`, which every derivation of a rule's text goes through first.
+_PAGE_DATES: dict[str, str] = {}
+
+_FURNITURE = re.compile(r"^\s*(5 CSR 20-\d+—DEPARTMENT OF ELEMENTARY|DIVISION 20—DIVISION OF LEARNING|AND SECONDARY EDUCATION\b|"
+                        r"SERVICES\s+AND SECONDARY EDUCATION\s*$|SERVICES\s*$|"
                         r"Secretary of State\s*$|.*CODE OF STATE REGULATIONS)")
 _MONTH = {m[:3].lower(): i for i, m in enumerate(("January", "February", "March", "April", "May", "June", "July", "August",
                                                   "September", "October", "November", "December"), 1)}
@@ -145,7 +163,8 @@ _EFFECTIVE = re.compile(r"effective\s+([A-Z][a-z]+)\.?\s+(\d{1,2}),\s+(\d{4})")
 
 def _paragraphs(text: str) -> list[str]:
     """The paragraphs of a rule's text: runs of lines between blank lines, the running header and footer lines of a page the rule
-    crosses left out (they are in the text, between the lines of a paragraph that goes over the page)."""
+    crosses left out (they are in the text, between the lines of a paragraph that goes over the page). A verso page prints its second
+    header line as 'SERVICES', a gap, 'AND SECONDARY EDUCATION'; a recto page prints the two halves in the other order."""
     out, cur = [], []
     for line in text.splitlines():
         if _FURNITURE.match(line):
@@ -169,7 +188,7 @@ def _history(text: str) -> str | None:
 def _check_rule(src, text, what_is):
     """A rule cut from a chapter file is the cited rule when its first paragraph is the heading the entry names (its citation and
     its title, as the chapter prints them over one line or two), it has one history note (`AUTHORITY:`, with the filing and the
-    effective date of the rule) and ends with the `*Original authority:` paragraph."""
+    effective date of the rule) and has one `*Original authority:` paragraph after it (an annotation the chapter prints after it is kept)."""
     paragraphs = _paragraphs(text)
     want = _squash(f"{src['citation']} {src['title']}")
     if not paragraphs or _squash(paragraphs[0]) != want:
@@ -179,8 +198,10 @@ def _check_rule(src, text, what_is):
     if history is None or "Original rule filed" not in history or not _EFFECTIVE.search(history):
         raise ValueError(f"{src['id']}: {what_is} has no AUTHORITY paragraph that prints the rule's original filing and an "
                          "effective date: its history is not certain")
-    if sum(p.startswith("AUTHORITY:") for p in paragraphs) != 1 or not paragraphs[-1].startswith(_ORIGINAL):
-        raise ValueError(f"{src['id']}: {what_is} does not end with its single AUTHORITY paragraph and the 'Original authority' "
+    kinds = [p.startswith("AUTHORITY:") for p in paragraphs]
+    originals = [i for i, p in enumerate(paragraphs) if p.startswith(_ORIGINAL)]
+    if sum(kinds) != 1 or len(originals) != 1 or originals[0] < kinds.index(True):
+        raise ValueError(f"{src['id']}: {what_is} does not have its single AUTHORITY paragraph and the 'Original authority' "
                          "note after it")
 
 
@@ -215,10 +236,13 @@ def effective_date(text, doc_type):
 
 
 def source_version(text, doc_type, fmt):
-    """The date each page of a chapter file prints beside the Secretary of State's name, as printed (`10/31/24`), for the pages
-    of the rule whose footer is in the cut: each date once, in the order the pages print them."""
+    """The date each page of a chapter file prints beside the Secretary of State's name, as printed (`10/31/24`), for every page the
+    cut touches, also where the cut ends above the page's footer: each date once, in the order the pages print them (`_PAGE_DATES`,
+    filled when the rule was cut). A text this module did not cut falls back to the footer lines it holds."""
     if doc_type != "rule" or fmt != "pdf":
         return None
+    if text in _PAGE_DATES:
+        return _PAGE_DATES[text] or None
     dates = []
     for line in text.splitlines():
         if "CODE OF STATE REGULATIONS" in line and (m := re.search(r"\((\d{1,2}/\d{1,2}/\d{2})\)", line)) and m.group(1) not in dates:
@@ -233,6 +257,22 @@ def notes(src, fmt, text):
                 "page's menus, search form, version table and footer are not read, and neither is the banner above "
                 "the text that prints the version's effective date. The separator line is two soft hyphens "
                 "followed by eight hyphens: the soft hyphens are dropped and the line stays as \"--------\". The seed url is the bookmark link the section's own page prints for it.")
+    if src["doc_type"] == "rule" and fmt == "pdf" and src.get("slice"):
+        out = ("Text read from one rule of the Secretary of State's chapter PDF, which prints two columns of running text on each page. "
+               "Each page is read as its running header across the page, the left column top to bottom, the right column top to "
+               "bottom, and its footer across the page (src/pdf_pages.py, the running-text columns rule: each part is "
+               "`pdftotext -layout` over its rectangle), and only where the order of the two columns by the word boxes equals, "
+               "character for character, the order the text is stored in the file; a rule with a page that fails that is not "
+               "published. Line breaks, hyphenation at the end of a line and the gaps between paragraphs are as the page prints "
+               "them; trailing spaces and form feeds are removed and ligature glyphs such as fi and fl are written as their "
+               "letters. The text runs from the rule's heading to just before the next rule's heading: its AUTHORITY paragraph and "
+               "the '*Original authority:' paragraph, and any annotation the chapter prints after them. The running header and "
+               "footer of a page the rule crosses stay between its lines, where they print.")
+        if any(l.startswith("Op. Atty. Gen.") for l in text.splitlines()):
+            out += (" The Attorney General opinion the chapter prints after this rule's notes ('Op. Atty. Gen. ...') is kept as part of "
+                    "the rule, as Kansas's Attorney General's Opinions notes are in this corpus. That is a supervisor's ruling, "
+                    "reversible, and it is put to the owner to confirm.")
+        return out
     return None
 
 
@@ -248,19 +288,15 @@ def extra_notes(src, fmt, text, eff, version):
                 "numbers, so this text lacks them. The cover prints a 6-year full plan for FY 2007 to FY 2013 under "
                 "the Perkins IV Plan Guide, whose prompts the text keeps.")
     if src["doc_type"] == "rule" and src.get("slice"):
-        sl = src["slice"]
-        out = (" The Secretary of State publishes the chapter as one PDF in two printed columns, and this document is one rule of it. "
-               "The columns are not read line by line as the sentence above says: each page is read as its running header across "
-               "the page, the left column top to bottom, the right column top to bottom, and its footer across the page "
-               "(src/pdf_pages.py, the running-text columns rule), and only where the order of the two columns by the word "
-               "boxes equals, character for character, the order the text is stored in the file; a rule with a page that "
-               "fails that is not published. Line breaks, hyphenation at the end of a line and the gaps between paragraphs are "
-               f"as the page prints them. The text runs from the heading '{sl['section_start'].splitlines()[0]}' to the end of the "
-               "rule's history note (its AUTHORITY paragraph and the '*Original authority:' paragraph after it); "
-               "whatever the chapter prints after the note, such as an Attorney General opinion, and the next rule are not in it. "
-               "The running header and footer of a page the rule crosses stay between its lines, where they print. "
-               "effective_date is the last effective date the history note prints; ")
-        out += (f"source_version is the date the footer of the page prints beside the Secretary of State's name ({version}), as printed."
-                if version else "source_version is empty because the rule ends above the footer of its page, so the cut holds no page date line.")
+        out = " effective_date is the last effective date the history note prints"
+        history = _history(text) or ""
+        last = list(_EFFECTIVE.finditer(history))[-1:]
+        if last and (m := re.search(r"Moved to (5 CSR [\d-]+\.\d+), " + re.escape(last[0].group(0)), history)):
+            out += (f", which here is the date of the renumbering to {m.group(1)} ('Moved to {m.group(1)}, {last[0].group(0)}' as the note "
+                    "prints it), not the date the rule's words last changed; the note prints those separately")
+        out += "; "
+        out += (f"source_version is the date the footer prints beside the Secretary of State's name ({version}), as printed, for the "
+                "page or pages the rule's text is on (a page's footer may lie below the rule's last line)."
+                if version else "source_version is empty because no footer date was found on the rule's pages.")
         return out
     return ""

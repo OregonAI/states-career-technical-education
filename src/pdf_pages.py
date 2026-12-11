@@ -329,7 +329,7 @@ def repair_pages(raw: bytes, pages: list[str]) -> list[str]:
 
 # ---- running-text columns (opt-in, issue: Missouri's Code of State Regulations) -------------------------------------------------
 # The panel rule above refuses columns of running text on purpose: they share one baseline grid and repeat no header. A source that
-# prints its text that way may opt in here (a state module calls `read_running_columns` or `column_page_text`; `ingest_common.pdf_to_text`
+# prints its text that way may opt in here (a state module calls `read_running_columns`; `ingest_common.pdf_to_text`
 # never does, so no document changes unless its module says so). The page is read as columns only on proof.
 
 class RunningFrame(NamedTuple):

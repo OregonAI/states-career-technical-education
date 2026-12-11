@@ -19,6 +19,11 @@ def rule(raw, start, end):
                           host="www.sos.mo.gov")
 
 
+def _is_furniture(line):
+    """A running header or footer line of the chapter, as the pages print them."""
+    return any(w in line for w in ("CODE OF STATE REGULATIONS", "Secretary of State", "DIVISION 20", "DEPARTMENT OF ELEMENTARY", "SECONDARY EDUCATION"))
+
+
 H = "5 CSR 20-200.{} {}"
 R160 = ("5 CSR 20-200.160 State Plan for Career Education", "5 CSR 20-200.170 Implementation of Vocational Educational\nPrograms")
 R170 = (R160[1], "5 CSR 20-200.180 Area Career Center Service Regions")
@@ -31,12 +36,19 @@ def test_a_rule_that_crosses_a_page_runs_from_its_heading_to_the_end_of_its_hist
     text = rule(C200, *R160)
     lines = text.splitlines()
     assert lines[0] == "5 CSR 20-200.160 State Plan for Career Education"
-    assert lines[-2:] == ["*Original authority: 161.092, RSMo 1963, amended 1973, 2002, 2003 and 178.430,", "RSMo 1963."]
+    assert lines[-10:] == ["*Original authority: 161.092, RSMo 1963, amended 1973, 2002, 2003 and 178.430,", "RSMo 1963.", "",
+                           "Op. Atty. Gen. No. 96, Wheeler (6-15-55). House Bill No. 202, 68th",
+                           "General Assembly (section 178.430, RSMo (1969)), authorizes State",
+                           "Board of Education to formulate and execute plan of agreement",
+                           "in carrying out provisions of federal Social Security Act in making",
+                           "determination of disability under Title II thereof. The state board",
+                           "has authority to designate Vocational Rehabilitation Section to",
+                           "administer such plan."]          # the annotation the chapter prints after the note is part of the rule
     i = lines.index("legislation and subsequent amendments enacted by the United")        # left column of page 3
     j = lines.index("the United States Department of Education. It serves as a guide")              # right column of page 3
     k = lines.index("effective Feb. 26, 1995. Amended: Filed Oct. 29, 1999, effective Jan.")        # left column of page 4
     assert i < j < k
-    assert "Op. Atty. Gen." not in text and "5 CSR 20-200.170" not in text.replace("Moved to 5 CSR 20-200.170", "")
+    assert "5 CSR 20-200.170" not in text.replace("Moved to 5 CSR 20-200.170", "")          # the next rule's heading is not in it
 
 
 def test_the_running_header_and_footer_of_a_page_the_rule_crosses_stay_where_the_page_prints_them():
@@ -46,11 +58,26 @@ def test_the_running_header_and_footer_of_a_page_the_rule_crosses_stay_where_the
     assert "(10/31/24)" in lines[foot[0]] and lines[foot[0] + 2].startswith("DIVISION 20")
 
 
-def test_a_rule_that_ends_at_the_foot_of_a_column_ends_at_its_note_not_at_the_annotation_in_the_next_column():
+def test_a_rule_that_ends_at_the_foot_of_a_column_keeps_the_annotation_the_next_column_opens_with():
     lines = rule(C200, *R170).splitlines()
     assert lines[0] == "5 CSR 20-200.170 Implementation of Vocational Educational"
     assert lines[1] == "Programs"
-    assert lines[-1] == "*Original authority: 178.430, RSMo 1963."
+    assert lines[-8:] == ["*Original authority: 178.430, RSMo 1963.",          # foot of p4 left; the annotation heads p4 right (the columns print no gap there)
+                           "Op. Atty. Gen. No. 96, Wheeler, (6-15-55). House Bill No.",
+                           "202, 68th General Assembly (see section 178.430, RSMo (1969)),",
+                           "authorizes State Board of Education to formulate and execute",
+                           "plan of agreement in carrying out provisions of federal Social",
+                           "Security Act in making determination of disability under Title II",
+                           "thereof. The state board has authority to designate Vocational",
+                           "Rehabilitation Section to administer such plan."]
+    assert "5 CSR 20-200.180" not in "\\n".join(lines) and lines[-1] == lines[-1].strip()
+
+
+def test_a_rule_followed_by_no_annotation_ends_at_its_note_with_no_blank_line_or_running_header_after_it():
+    for rows, raw in ((R180, C200), (R190, C200), (R280, C200), (R660, C400), (R670, C400), (R680, C400), (R690, C400)):
+        lines = rule(raw, *rows).splitlines()
+        assert lines[-1].strip() and lines[-1] == lines[-1].rstrip() and not _is_furniture(lines[-1])
+        assert any(l.startswith("*Original authority:") for l in lines[-8:])
 
 
 def test_a_rule_whose_next_heading_is_on_the_same_page_ends_at_its_note():
@@ -93,8 +120,15 @@ def test_a_next_heading_that_is_not_printed_after_the_rule_is_refused():
 def test_a_chapter_file_whose_pages_are_cut_off_before_the_end_of_the_note_is_refused(tmp_path):
     """Page 3 alone holds the start of 5 CSR 20-200.160 and no next heading after it."""
     one = (ROOT / "tests" / "fixtures" / "pdf-pages" / "mo-csr-200-page-3.pdf").read_bytes()
-    with pytest.raises(ValueError):
+    with pytest.raises(ValueError, match="not printed after"):
         rule(one, *R160)
+
+
+def test_a_heading_printed_twice_in_the_chapter_is_refused_not_guessed():
+    """Pages 3, 4, 3, 4 of Chapter 200 (a fixture made with pdfunite): 5 CSR 20-200.160's heading is printed twice."""
+    twice = (ROOT / "tests" / "fixtures" / "pdf-pages" / "mo-csr-200-pages-3-4-3-4.pdf").read_bytes()
+    with pytest.raises(ValueError, match="printed more than once"):
+        rule(twice, *R160)
 
 
 # ---- version facts and identity ----------------------------------------------------------------------------------------------
@@ -107,13 +141,13 @@ R690 = (R680[1], "5 CSR 20-400.700 Certification Requirements for Adult\nEducati
 # (chapter, markers, effective date = the last `effective` date of the history note as printed, the page date line the cut holds)
 NINE = {
     "mo-5-csr-20-200-160": (C200, R160, "2011-08-16", "10/31/24"),     # Moved to 5 CSR 20-200.160, effective Aug. 16, 2011.
-    "mo-5-csr-20-200-170": (C200, R170, "2011-08-16", ""),             # Moved to 5 CSR 20-200.170, effective Aug. 16, 2011.; one column of page 4: its footer is below the cut
+    "mo-5-csr-20-200-170": (C200, R170, "2011-08-16", "10/31/24"),     # Moved to 5 CSR 20-200.170, effective Aug. 16, 2011.; page 4 only: its footer is below the cut, its date is the page's
     "mo-5-csr-20-200-180": (C200, R180, "2024-11-30", "10/31/24"),     # Amended: Filed May 15, 2024, effective Nov. 30, 2024.
     "mo-5-csr-20-200-190": (C200, R190, "2011-08-16", "10/31/24"),     # Moved to 5 CSR 20-200.190, effective Aug. 16, 2011.
     "mo-5-csr-20-200-280": (C200, R280, "2013-05-30", "11/30/23"),     # Original rule filed Oct. 25, 2012, effective May 30, 2013.
     "mo-5-csr-20-400-660": (C400, R660, "2024-11-30", "4/30/26"),      # Amended: Filed May 15, 2024, effective Nov. 30, 2024.
     "mo-5-csr-20-400-670": (C400, R670, "2024-11-30", "4/30/26"),
-    "mo-5-csr-20-400-680": (C400, R680, "2014-05-30", ""),             # Original rule filed Oct. 29, 2013, effective May 30, 2014.; its page's date line is below the cut
+    "mo-5-csr-20-400-680": (C400, R680, "2014-05-30", "4/30/26"),      # Original rule filed Oct. 29, 2013, effective May 30, 2014.; page 64 only: its date line is below the cut
     "mo-5-csr-20-400-690": (C400, R690, "2014-05-30", "4/30/26"),
 }
 
@@ -161,3 +195,47 @@ def test_every_one_of_the_nine_cut_texts_is_the_cited_rule(sid):
     assert seed_["slice"] == {"section_start": start, "section_end_before": end}
     text = rule(raw, start, end)
     states.check_identity(seed_, text, "pdf")
+
+
+# ---- the running header of a verso page, the conversion note, the effective date's meaning ---------------------------------------
+
+def test_the_verso_running_header_is_furniture_like_every_other_header_line_and_is_not_in_the_history_paragraph():
+    """200.160's AUTHORITY note crosses from page 3 (verso layout: 'SERVICES ... AND SECONDARY EDUCATION') to page 4."""
+    from src.states import missouri
+    history = missouri._history(rule(C200, *R160))
+    assert history.startswith("AUTHORITY:") and "Filed Nov. 22, 1994," in history and "effective Feb. 26, 1995." in history
+    assert "SERVICES" not in history and "SECONDARY EDUCATION" not in history and "DIVISION 20" not in history
+
+
+def _notes(sid):
+    import yaml
+    from src import ingest
+    seed_ = {e["id"]: e for e in yaml.safe_load((ROOT / "_meta" / "sources" / "missouri.yml").read_text())["sources"]}[sid]
+    raw, (start, end), _, _ = NINE[sid]
+    return ingest.conversion_notes(seed_, "pdf", rule(raw, start, end))
+
+
+def test_the_conversion_note_of_a_rule_says_how_it_was_read_and_does_not_claim_the_columns_were_kept_as_extracted():
+    note = _notes("mo-5-csr-20-200-180")
+    assert "column layout kept as extracted" not in note and "not read line by line" not in note
+    assert "left column" in note and "right column" in note and "running-text columns" in note
+    assert "form feeds" in note and "ligature" in note            # what the shared note says and is still true of this reader
+    assert note.count("Text extracted with pdftotext -layout") <= 1
+
+
+def test_the_conversion_note_says_the_annotations_after_the_note_are_kept_and_that_this_is_the_owners_to_confirm():
+    for sid in ("mo-5-csr-20-200-160", "mo-5-csr-20-200-170"):
+        note = _notes(sid)
+        assert "Op. Atty. Gen." in note and "reversible" in note and "owner" in note
+    assert "reversible" not in _notes("mo-5-csr-20-200-180")
+
+
+def test_the_effective_date_of_a_moved_rule_is_said_to_be_the_renumbering():
+    for sid in ("mo-5-csr-20-200-160", "mo-5-csr-20-200-170", "mo-5-csr-20-200-190"):
+        assert "renumbering" in _notes(sid) and "Aug. 16, 2011" in _notes(sid)
+    for sid in ("mo-5-csr-20-200-180", "mo-5-csr-20-200-280", "mo-5-csr-20-400-660"):
+        assert "renumbering" not in _notes(sid)
+
+
+def test_the_source_version_note_names_the_pages_whose_footer_date_it_is():
+    assert "10/31/24" in _notes("mo-5-csr-20-200-170") and "empty" not in _notes("mo-5-csr-20-200-170")
