@@ -19,6 +19,7 @@
   `remove_prompt_lines`, `cut_between`, `cut_lines`, `font_sizes`, `heading_type`, `flagged_lines_at`; `heading_guide_lines` is the rule for heading lines that carry Plan Guide wording behind the plan's own label, kept as published under the owner decision of 2026-12-09, and `HEADING_LINES_KEPT` is its one switch, read by the state module; the state keeps its rule for which line is a Guide prompt).
   A fix to one of these reaches every state that uses it, so re-derive them all (compare every document with its
   committed `.txt`) and list each document whose text changes.
+- **Poppler output is decoded strictly** (`ingest_common.tool_text`, #116): `pdftotext` and `pdftohtml` write U+FFFD themselves as valid UTF-8, which is kept for each reader's own refusal or proven mapping; bytes that are not UTF-8 are refused (ValueError, a stub), never turned into U+FFFD. `tests/test_pdf_tool_output.py` fails on any replacing decode left in `src/`. `layout_pages` does not itself refuse U+FFFD (the District of Columbia and Wisconsin DWD readers restore proven holes from it); the same test file checks that no committed text holds one.
 - **Fetch honestly, with states-government-it's toolkit rules:** the toolkit's User-Agent and per-host rate
   limit, as shipped, plus its curl transport on a challenge (ADR-0018), all through `ingest.make_fetcher`.
   A host that still refuses is an error to report, and the entry becomes a stub.

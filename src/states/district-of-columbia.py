@@ -8,7 +8,7 @@ import re
 import subprocess
 
 from src import html_reader, perkins_pdf
-from src.ingest_common import _LIGATURES, _MONTHS as _MONTH_NAMES, MIN_PDF_WORDS, _squash, restore_ligature_holes
+from src.ingest_common import _LIGATURES, _MONTHS as _MONTH_NAMES, MIN_PDF_WORDS, _squash, restore_ligature_holes, tool_text
 from src.states import UNHANDLED
 
 
@@ -106,8 +106,8 @@ def _prompt_lines_from_xml(xml: str) -> list[tuple[int, list[str]]]:
 
 
 def _raw_page(raw: bytes, number: int) -> str:
-    text = subprocess.run(["pdftotext", "-raw", "-f", str(number), "-l", str(number), "-", "-"], input=raw,
-                          capture_output=True, check=True).stdout.decode("utf-8", "replace")
+    text = tool_text(subprocess.run(["pdftotext", "-raw", "-f", str(number), "-l", str(number), "-", "-"], input=raw,
+                          capture_output=True, check=True).stdout, "pdftotext")
     return text.translate(str.maketrans(_LIGATURES)).replace("\f", "")
 
 

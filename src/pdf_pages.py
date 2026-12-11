@@ -29,7 +29,7 @@ from collections import Counter
 from typing import NamedTuple
 
 from src import perkins_pdf
-from src.ingest_common import _LIGATURES, restore_ligature_holes
+from src.ingest_common import _LIGATURES, restore_ligature_holes, tool_text
 
 _EDGE = 1.0           # points added to each side of a band so that the whole line is inside it
 _TWIN_SLACK = 3.0     # points a visible element may stick out of the invisible element's box and still be its twin
@@ -152,9 +152,9 @@ def _crop(raw: bytes, page: int, top: float, bottom: float, left: float, right: 
     """`pdftotext -layout` over one rectangle of one page, ligature glyphs written as their letters, no trailing space."""
     top_i, bottom_i = int(top), int(bottom) + (0 if bottom == int(bottom) else 1)
     left_i, right_i = int(left), int(right) + (0 if right == int(right) else 1)
-    text = subprocess.run(["pdftotext", "-layout", "-f", str(page), "-l", str(page), "-x", str(left_i), "-y", str(top_i),
+    text = tool_text(subprocess.run(["pdftotext", "-layout", "-f", str(page), "-l", str(page), "-x", str(left_i), "-y", str(top_i),
                            "-W", str(right_i - left_i), "-H", str(bottom_i - top_i), "-", "-"], input=raw,
-                          capture_output=True, check=True).stdout.decode("utf-8", "replace")
+                          capture_output=True, check=True).stdout, "pdftotext")
     text = text.translate(str.maketrans(_LIGATURES)).replace("\f", "")
     return "\n".join(line.rstrip() for line in text.split("\n")).strip("\n")
 
@@ -169,8 +169,8 @@ class _Word(NamedTuple):
 
 def _bbox_pages(raw: bytes) -> list[tuple[float, list[_Word]]]:
     """(page width, words with their boxes in points, y down) of every page, from `pdftotext -bbox`."""
-    out = subprocess.run(["pdftotext", "-bbox", "-", "-"], input=raw, capture_output=True,
-                         check=True).stdout.decode("utf-8", "replace")
+    out = tool_text(subprocess.run(["pdftotext", "-bbox", "-", "-"], input=raw, capture_output=True,
+                         check=True).stdout, "pdftotext")
     pages: list[tuple[float, list[_Word]]] = []
     for m in re.finditer(r'<page width="([\d.]+)"|<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">(.*?)</word>', out):
         if m.group(1):
@@ -360,8 +360,8 @@ class ColumnsPage(NamedTuple):
 
 def _raw_strip(raw: bytes, page: int, top: int, bottom: int) -> str:
     """`pdftotext -raw` (the order the text is stored in) over a full-width strip of one page, ligature glyphs as letters."""
-    out = subprocess.run(["pdftotext", "-raw", "-f", str(page), "-l", str(page), "-x", "0", "-y", str(top), "-W", "100000",
-                          "-H", str(bottom - top), "-", "-"], input=raw, capture_output=True, check=True).stdout.decode("utf-8", "replace")
+    out = tool_text(subprocess.run(["pdftotext", "-raw", "-f", str(page), "-l", str(page), "-x", "0", "-y", str(top), "-W", "100000",
+                          "-H", str(bottom - top), "-", "-"], input=raw, capture_output=True, check=True).stdout, "pdftotext")
     return re.sub(r"\s+", "", out.translate(str.maketrans(_LIGATURES)))
 
 
@@ -415,8 +415,8 @@ def _read_columns_page(raw: bytes, n: int, width: float, words: list[_Word], ele
                            f"text is stored in ({len(stored)} characters): they first differ at character {at}, "
                            f"{geometry[at:at + 24]!r} against {stored[at:at + 24]!r}")
     runs = [_raw_strip(raw, n, 0, frame.header_bottom), stored, _raw_strip(raw, n, frame.footer_top, 100000)]
-    whole = re.sub(r"\s+", "", subprocess.run(["pdftotext", "-raw", "-f", str(n), "-l", str(n), "-", "-"], input=raw,
-                                              capture_output=True, check=True).stdout.decode("utf-8", "replace")
+    whole = re.sub(r"\s+", "", tool_text(subprocess.run(["pdftotext", "-raw", "-f", str(n), "-l", str(n), "-", "-"], input=raw,
+                                              capture_output=True, check=True).stdout, "pdftotext")
                    .translate(str.maketrans(_LIGATURES)))
     if not any(whole == "".join(p) for p in itertools.permutations(runs)):
         return no("runs", "the header, the body band and the footer are not three whole runs of the stored text: a line of the "
@@ -454,8 +454,8 @@ def _read_running_columns(raw: bytes, frame: RunningFrame) -> tuple[ColumnsPage 
     try:
         xml_pages = _xml_pages(raw)
         bbox_pages = _bbox_pages(raw)
-        layout = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
-                                check=True).stdout.decode("utf-8", "replace").translate(str.maketrans(_LIGATURES)).split("\f")
+        layout = tool_text(subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
+                                check=True).stdout, "pdftotext").translate(str.maketrans(_LIGATURES)).split("\f")
     except subprocess.CalledProcessError as e:
         raise ValueError(f"poppler cannot read the PDF ({e}): its columns cannot be proven") from None
     if len(layout) > 1 and not layout[-1].strip():

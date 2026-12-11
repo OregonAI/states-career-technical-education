@@ -64,6 +64,18 @@ def restore_ligature_holes(text: str, holes: dict[str, str] | None = None) -> st
     return text
 
 
+def tool_text(stdout: bytes, tool: str) -> str:
+    """What a poppler tool (`pdftotext`, `pdftohtml`) printed, as text. Strict: the tools write UTF-8, and write U+FFFD
+    themselves (a ligature no font maps) as valid UTF-8, which this keeps for the callers' own refusal or proven mapping
+    (`restore_ligature_holes`). Bytes that are NOT UTF-8 are refused (ValueError, so the source stays a stub), never turned
+    into U+FFFD, where a mapping that names U+FFFD words would restore them as if the PDF had drawn them."""
+    try:
+        return stdout.decode("utf-8")
+    except UnicodeDecodeError as e:
+        raise ValueError(f"{tool} wrote bytes that are not valid UTF-8 (byte 0x{stdout[e.start]:02x} at offset {e.start}): "
+                         "its text cannot be read as the PDF's words, make the entry a stub") from None
+
+
 def pdf_to_text(raw: bytes, no_text_pages=(), ligature_holes: dict[str, str] | None = None,
                 ligature_glyphs: dict[tuple[str, int], dict[int, int]] | None = None) -> str:
     """`pdftotext -layout`, as the drift detector reads PDFs, with form feeds and trailing
@@ -77,8 +89,8 @@ def pdf_to_text(raw: bytes, no_text_pages=(), ligature_holes: dict[str, str] | N
     glyph its font reads as one letter (t f i l h) yet sets about two letters wide (the "tt" of "Commitee") is refused too, unless
     `ligature_glyphs` carries the caller's proof of that glyph or a clearance is recorded for the file, see `pdf_ligatures`; the
     proof only lets the PDF be read: the caller rewrites the words it proved."""
-    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
-                          check=True).stdout.decode("utf-8", "replace")
+    text = tool_text(subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
+                          check=True).stdout, "pdftotext")
     pages = text.split("\f")
     if len(pages) > 1 and not pages[-1].strip():
         pages.pop()
