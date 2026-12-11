@@ -64,7 +64,8 @@ def restore_ligature_holes(text: str, holes: dict[str, str] | None = None) -> st
     return text
 
 
-def pdf_to_text(raw: bytes, no_text_pages=(), ligature_holes: dict[str, str] | None = None) -> str:
+def pdf_to_text(raw: bytes, no_text_pages=(), ligature_holes: dict[str, str] | None = None,
+                ligature_glyphs: dict[tuple[str, int], dict[int, int]] | None = None) -> str:
     """`pdftotext -layout`, as the drift detector reads PDFs, with form feeds and trailing
     space removed and ligature glyphs written as their letters. Page headers, footers and
     column layout are kept: removing furniture per document would be editing the instrument.
@@ -72,7 +73,10 @@ def pdf_to_text(raw: bytes, no_text_pages=(), ligature_holes: dict[str, str] | N
     would silently lack that page; only pages the seed entry lists in `no_text_pages` (a
     figure, a blank page or a scanned form it has looked at) are let through, and a listed page
     that does have text is refused too, so the list stays true. A text with a replacement character (U+FFFD: a ligature
-    the font does not map) is refused unless `ligature_holes` names every such word, see `restore_ligature_holes`."""
+    the font does not map) is refused unless `ligature_holes` names every such word, see `restore_ligature_holes`. A PDF that draws a
+    glyph its font reads as one letter (t f i l h) yet sets about two letters wide (the "tt" of "Commitee") is refused too, unless
+    `ligature_glyphs` carries the caller's proof of that glyph or a clearance is recorded for the file, see `pdf_ligatures`; the
+    proof only lets the PDF be read: the caller rewrites the words it proved."""
     text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
                           check=True).stdout.decode("utf-8", "replace")
     pages = text.split("\f")
@@ -94,6 +98,8 @@ def pdf_to_text(raw: bytes, no_text_pages=(), ligature_holes: dict[str, str] | N
     text = "\n".join(line.rstrip() for line in text.replace("\f", "\n").split("\n"))
     text = re.sub(r"\n{3,}", "\n\n", text).strip("\n") + "\n"
     text = restore_ligature_holes(text, ligature_holes)
+    from src.pdf_ligatures import check_ligature_glyphs
+    check_ligature_glyphs(raw, ligature_glyphs)
     if len(text.split()) < MIN_PDF_WORDS:
         raise ValueError("PDF has no text layer (a scan): needs OCR, make the entry a stub")
     return text

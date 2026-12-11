@@ -13,7 +13,7 @@ issuing_body: Office of the State Superintendent of Education (OSSE), the eligib
 source_url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
 source_format: pdf
 retrieved: '2026-12-04'
-source_sha256: e80855cf461753d2a00d5e7632f40100f996ed2e50b962f12856d07891133590
+source_sha256: 7c2af5c482e06368acb291b0ef612843a1ab8362bcb242f82bb0e77d9218beba
 effective_date: null
 source_version: ''
 status: current
@@ -34,7 +34,13 @@ conversion_notes: 'Text extracted with pdftotext -layout (page headers, footers 
   in their place: 32 characters in 24 words (''participating'', ''representatives'', ''after'', ''times''
   and the like). Each is written as the letters the page prints (31 ''ti'', 1 ''ft'', in ''after''), proven
   from the PDF itself (the glyph code and outline, the page image, and the same word printed intact elsewhere
-  in the plan); nothing else on those pages is changed.'
+  in the plan); nothing else on those pages is changed. The same pages'' font also maps its ''tt'' ligature
+  glyph (code 0x01A9 of VGVLAX+Calibri) to a single ''t'', so the PDF''s text layer lacks the second ''t''
+  of five words, ''Commitee'' three times, ''commitee'' once and ''atained'' once (two on PDF page 47,
+  three on page 48, the only five places the glyph is drawn in the whole PDF); each is written as the
+  page prints it (''Committee'', ''committee'', ''attained''), proven for each occurrence from the glyph
+  code in the content stream, the glyph''s width (634 against 335 for the plain ''t'' of the same font),
+  the rendered page and the same words printed intact elsewhere in the plan.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -1155,8 +1161,8 @@ In addition, OSSE plans to explore the following areas of expansion over the nex
          programming that requires specialized equipment or highly qualified teachers that are in
          short supply to open their programming to students from other schools and/or LEAs.
 
-Moreover, OSSE plans to establish an ATC Advisory Commitee to provide oversight, feedback, and
-guidance on programmatic decisions related to the ATC. The ATC Advisory Commitee will include,
+Moreover, OSSE plans to establish an ATC Advisory Committee to provide oversight, feedback, and
+guidance on programmatic decisions related to the ATC. The ATC Advisory Committee will include,
 but not be limited to, representatives from our higher education instructional partners, our
 
                                                        Page 46 of 230
@@ -1164,7 +1170,7 @@ but not be limited to, representatives from our higher education instructional p
 Di str ic t o f Co lu m b ia Ca r eer an d Tech n ic al Ed u c atio n S tat e Plan | 2 0 2 4 - 2 0 2 8
 
 participating LEA/school partners, our industry partners, and other stakeholders including student
-and parent representatives. The Commitee will meet no fewer than three times a year, including:
+and parent representatives. The Committee will meet no fewer than three times a year, including:
    • A meeting at the start of the school year to review the finalized annual report from the
        previous school year; review enrollment trends over the years; outline the enrollment and
        high-level plans for that school year; and discuss any proposed new courses, industry-
@@ -1179,7 +1185,7 @@ and parent representatives. The Commitee will meet no fewer than three times a y
        any lessons learned and potential changes for the following school year.
 
 Any updates to the program of study standards or what new programs of study could be offered at
-the ATC would also be presented to the advisory commitee for initial feedback before being
+the ATC would also be presented to the advisory committee for initial feedback before being
 validated by the relevant IABs and other industry partners to ensure all standards and pathways
 are industry-validated.
 
@@ -1202,7 +1208,7 @@ analysis will include the following:
                 regarding program of study equipment costs and CTE teacher shortages by program
                 of study.
             o Is it a program of study that could include at least one meaningful IRC that would be
-                atained prior to graduation and offer dual credit opportunities aligned to an
+                attained prior to graduation and offer dual credit opportunities aligned to an
                 associate or bachelor’s degree program offered at a local IHE partner?
             o Is there student and parent interest in participating in the program of study? This
                 would be informed by a District-wide survey and possibly additional focus groups.
@@ -1519,4 +1525,4 @@ experience.
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). OSSE posts its plan as one PDF; this document is Program Administration and Implementation, the lines from the first printed 'Program Administration and Implementation' to the line before the first printed 'Fiscal Responsibility'. The federal Plan Guide's prompt wording, which the PDF sets in dark red above each answer in section II, is left out line by line (docs/spec.md, Perkins plans 2). The Guide's 'Text Box' quotations of Perkins V are left out, from the printed 'Text Box N:' heading to the box's closing line (federal-reference owns the statute); the page's number and running header stay. The Guide's prompt before the comprehensive local needs assessment template is printed on the same lines as Text Box 4 (PDF page 51; the page is the one whose running header is printed unspaced), where the layout reading interleaves the two, so that one page is read in content-stream order (pdftotext -raw) and its layout is not kept. On PDF pages 47 and 48 the embedded font has no Unicode mapping for its 'ti' and 'ft' ligature glyphs, so the PDF's text layer gives a replacement character (U+FFFD) in their place: 32 characters in 24 words ('participating', 'representatives', 'after', 'times' and the like). Each is written as the letters the page prints (31 'ti', 1 'ft', in 'after'), proven from the PDF itself (the glyph code and outline, the page image, and the same word printed intact elsewhere in the plan); nothing else on those pages is changed.
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). OSSE posts its plan as one PDF; this document is Program Administration and Implementation, the lines from the first printed 'Program Administration and Implementation' to the line before the first printed 'Fiscal Responsibility'. The federal Plan Guide's prompt wording, which the PDF sets in dark red above each answer in section II, is left out line by line (docs/spec.md, Perkins plans 2). The Guide's 'Text Box' quotations of Perkins V are left out, from the printed 'Text Box N:' heading to the box's closing line (federal-reference owns the statute); the page's number and running header stay. The Guide's prompt before the comprehensive local needs assessment template is printed on the same lines as Text Box 4 (PDF page 51; the page is the one whose running header is printed unspaced), where the layout reading interleaves the two, so that one page is read in content-stream order (pdftotext -raw) and its layout is not kept. On PDF pages 47 and 48 the embedded font has no Unicode mapping for its 'ti' and 'ft' ligature glyphs, so the PDF's text layer gives a replacement character (U+FFFD) in their place: 32 characters in 24 words ('participating', 'representatives', 'after', 'times' and the like). Each is written as the letters the page prints (31 'ti', 1 'ft', in 'after'), proven from the PDF itself (the glyph code and outline, the page image, and the same word printed intact elsewhere in the plan); nothing else on those pages is changed. The same pages' font also maps its 'tt' ligature glyph (code 0x01A9 of VGVLAX+Calibri) to a single 't', so the PDF's text layer lacks the second 't' of five words, 'Commitee' three times, 'commitee' once and 'atained' once (two on PDF page 47, three on page 48, the only five places the glyph is drawn in the whole PDF); each is written as the page prints it ('Committee', 'committee', 'attained'), proven for each occurrence from the glyph code in the content stream, the glyph's width (634 against 335 for the plain 't' of the same font), the rendered page and the same words printed intact elsewhere in the plan.

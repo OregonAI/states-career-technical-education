@@ -253,6 +253,8 @@ LOST_LIGATURE_CUT = {"section_start": "Lastly, on a regular cadence at least onc
 def page_48_is_the_plan(monkeypatch):
     """Page 48 of the plan alone (cut verbatim) stands in for the file: the identity phrase is one it prints."""
     monkeypatch.setattr(DC, "_PLAN_IDENTITY", "A meeting after the completion of the first semester")
+    monkeypatch.setattr(DC, "TT_WORDS", {1: ["Commitee", "commitee", "atained"]})     # the fixture's one page stands for page 48
+    monkeypatch.setattr(DC, "LIGATURE_GLYPHS", {DC.TT_GLYPH: {1: 3}})
 
 
 def test_a_ligature_the_pdf_font_has_no_mapping_for_is_restored_from_the_proven_list(page_48_is_the_plan):
@@ -288,3 +290,56 @@ def test_the_note_of_block_b_says_which_characters_were_restored_and_how():
     assert "32 characters" in note and "PDF pages 47 and 48" in note and "U+FFFD" in note
     assert "ti" in note and "ft" in note and "proven from the PDF itself" in note
     assert "lost ligature" not in states.hook("district-of-columbia", "extra_notes")(src("x", BLOCK_A), "pdf", "", None, "")
+
+
+# ---- the "tt" glyph that reads as "t" (CTE ligature check) ---------------------------------------------------------------
+
+SNAPSHOT = Path(__file__).resolve().parent.parent.parent / "_meta" / "snapshots" / "dc-perkins-plan-b.pdf"
+
+
+def test_the_five_words_the_tt_glyph_leaves_short_are_restored_on_the_page_that_prints_them(page_48_is_the_plan):
+    [page] = DC._plan_pages(PAGE_48)
+    words = page.split()
+    assert "Committee" in words and "committee" in words and "attained" in words
+    assert not {"Commitee", "commitee", "atained"} & set(words)
+
+
+def test_the_proof_names_the_glyph_and_the_uses_on_each_page():
+    assert DC.TT_GLYPH == ("VGVLAX+Calibri", 0x01A9)
+    assert DC.TT_WORDS == {47: ["Commitee", "Commitee"], 48: ["Commitee", "commitee", "atained"]}
+    assert DC.LIGATURE_GLYPHS == {DC.TT_GLYPH: {47: 2, 48: 3}}
+
+
+def test_a_word_is_restored_only_on_the_pages_named_and_only_as_often_as_the_proof_says():
+    pages = ["a Commitee", "the Commitee and the Commitee", "Commitee"]
+    assert DC.restore_tt_words(pages, {2: ["Commitee", "Commitee"]}) == ["a Commitee", "the Committee and the Committee", "Commitee"]
+    with pytest.raises(ValueError, match="page 2"):
+        DC.restore_tt_words(pages, {2: ["Commitee"]})                 # the page prints it twice, the proof says once
+    with pytest.raises(ValueError, match="page 1"):
+        DC.restore_tt_words(pages, {1: ["Commitee", "atained"]})      # a word the page does not print
+
+
+def test_a_word_inside_a_longer_word_is_not_touched():
+    with pytest.raises(ValueError, match="page 1"):
+        DC.restore_tt_words(["Commiteeship"], {1: ["Commitee"]})
+
+
+def test_the_plan_pdf_reads_with_the_words_restored_on_pages_47_and_48():
+    pages = DC._plan_pages(SNAPSHOT.read_bytes())
+    p47, p48 = " ".join(pages[46].split()), " ".join(pages[47].split())
+    assert p47.count("Committee") == 2 and p48.count("Committee") == 1 and "committee" in p48.split() and "attained" in p48.split()
+    assert not [w for page in pages for w in page.split() if w.strip(".,;:()") in {"Commitee", "commitee", "atained"}]
+
+
+def test_the_note_of_block_b_says_what_the_tt_glyph_did_and_how_it_was_proven():
+    entry = src("Program Administration and Implementation", BLOCK_B, id="dc-perkins-plan-b")
+    note = " ".join(states.hook("district-of-columbia", "extra_notes")(entry, "pdf", "", None, "").split())
+    assert "0x01A9" in note and "'tt'" in note and "'Committee'" in note and "'attained'" in note
+    assert "width" in note and "rendered" in note
+    assert "tt" not in states.hook("district-of-columbia", "extra_notes")(src("x", BLOCK_A), "pdf", "", None, "")
+
+
+def test_a_plan_extract_that_draws_no_tt_glyph_has_nothing_to_prove_and_still_reads():
+    """The tests' page extracts do not hold pages 47 and 48; the shared check refuses a proof for a glyph the PDF never draws, so
+    the module offers the proof only for a glyph the PDF draws (a PDF that draws it on other pages is still refused)."""
+    assert "Fiscal Responsibility" in cut(BLOCK_C)

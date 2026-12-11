@@ -1,0 +1,77 @@
+# Recorded clearances of the PDF ligature-glyph check (src/pdf_ligatures.py).
+#
+# The check refuses a PDF that draws a glyph its font reads as one of t f i l h and sets at least 1.3 times as wide as the narrowest
+# code the PDF draws for that letter in that font (its plain glyph): it may be a ligature ("tt") whose second letter the text layer lacks ("Commitee" for "Committee").
+# A PDF in which every such glyph was examined and found to be a plain (or small-capital, or scanned) letter inside an intact
+# word is cleared here, by the sha256 of its bytes: a file that changes, or a rule that finds more or fewer glyphs or uses, no
+# longer matches (`glyphs` = distinct font and code, `uses` = times drawn, both as the check counts them) and the PDF is refused
+# again until it is examined again. A glyph that IS a ligature is not cleared here: the caller proves it and restores the
+# words (the District of Columbia module, TT_WORDS). Each record has a name, an ISO date, the sha256 and the evidence.
+#
+# A record is established from the PDF itself: which glyphs are wide, which words they sit in, and that the text reads intact
+# against the rendered page. Do not add one without that evidence.
+clearances:
+  - name: ak-cte-plan-2018-addendum-corbel-small-capitals
+    date: 2026-12-11
+    pdf_sha256: e2c3cfb36dbd8f8e76fc330d83bc471e86679f3725775462b9d07512fd4e0df6
+    snapshots: [ak-cte-plan-2018-addendum]
+    glyphs: 3
+    uses: 29
+    evidence: >-
+      Three codes of the font OKKUJL+Corbel are wide: 0x010B "f" (451 against 318), 0x0111 "l" (443 against 232) and 0x0119 "t"
+      (464 against 347), drawn 2, 9 and 18 times, all on page 4 (the contents page) and nowhere else in the 26 pages. The
+      rendered page (130 dpi) shows its twelve numbered entries set in small capitals ("2010 PLAN AND 2018 ADDENDUM", "CTE ACCOMPLISHMENTS"):
+      a small-capital f, l or t is wider than the lowercase letter, which is why they pass the width test. Read through the
+      ToUnicode map, the 29 uses sit in these words, each printed whole on the page: Plan (x2), Plans, Accomplishments,
+      Regional, Alaska's, Development, Additional, Implementation, Workforce, of, CTE-Supported (x2), Industries (x2), What's,
+      Positive, Impacts, Paths, Industry, Strategies, Strategy. No letter is missing from any of them. Over the whole PDF, no word
+      of the text layer becomes a well-known word of the corpus when a ligature letter group is inserted (the text screen,
+      4,183 words), and an OCR of all 26 pages at 250 dpi finds no text word the page prints with a letter more (one OCR
+      misreading, "education" read "educationi" on page 1).
+  - name: id-eo-2026-05-scanned-glyph-codes
+    date: 2026-12-11
+    pdf_sha256: 3426248797a16b2fddcdf41dc74213f971f68cacd1cb58a3eda0e78752ed961d
+    snapshots: [id-eo-2026-05]
+    glyphs: 33
+    uses: 42
+    evidence: >-
+      The order is a scan (a stamped page image) with a recognised text layer, set in Times New Roman Italic subsets
+      (*Times New Roman-Italic-8819, -8821 and -12373, Identity-H) that give every recognised glyph its own code and its own
+      width (thirteen codes read "f" in one subset, widths 254 to 637), so a wide code is a measured letter, not a ligature.
+      Against the narrowest code the PDF draws for each letter the rule finds 33 codes drawn 42 times. I decoded each of the 42
+      uses through the font's ToUnicode map in the content stream (19 on page 1, 23 on page 2); each sits in a word that the two
+      rendered pages (110 dpi) print whole: Executive, State, Capitol, Workforce (x2), of (x17), financial, Beautiful,
+      following, for (x3), implementing, performance, function, Director, Office (x2, both f's decoded), staff (both f's),
+      from, affixed (both f's), and the list letter "f". I read both pages against the text layer line by line: no letter the
+      page prints is missing from these words (the known recognition errors, "HR. 1" for "H.R. 1", "ofIdaho" and "LA UNCH",
+      are not ligature losses). An OCR of both pages at 250 dpi (233 words against the layer's 235) finds no text word that
+      lacks a letter the page prints.
+  - name: hi-har-8-54-9-6-clearscan-courier-new
+    date: 2026-12-11
+    pdf_sha256: 940688435035a5482170442d9286b72e40e73cad95128114c26e2b58fcc059b5
+    snapshots: [hi-har-8-54-9-6]
+    glyphs: 22
+    uses: 22917
+    evidence: >-
+      Cleared under the supervisor's rulings (the narrowest-drawn reference and this clearance), put to the owner; reversible.
+      The file is recognised text from a scan: pdfinfo gives Creator "Xerox AltaLink C8055" and Producer "Adobe Acrobat Pro DC
+      (32-bit) 21 Paper Capture Plug-in with ClearScan", 90 pages and 144 page images (150 dpi greyscale JPEG), and every font is a
+      `*`-named CID Type 0C Identity-H subset (`*Courier New-2817`, `-33934`, ...) that gives each recognised glyph its own code
+      and width. The 22 flagged codes are 546 to 598 wide (widest 0x23b "l" at 598), 0.95 to 1.04 times the font's use-weighted
+      median advance of 577; a two-letter glyph would need about 1,150, and no flagged code is near 1.6 times the median. All
+      22,917 uses were decoded from the content streams: t 0x04 (6,693 uses) and 0x14 (1,608); i 0x08 (3,982), 0x0f (2,097), 0x16
+      (1,233), 0x1d (644), 0xc8, 0xd5, 0x176, 0x22c, 0x22d; l 0x0c (2,937), 0x15 (1,307), 0x45 (133), 0x40 of the 33934 subset
+      (23), 0x119, 0x239, 0x23a, 0x23b, 0x23c; f 0x13 (1,611) and 0x1f (618). Their commonest words are the, to, that, with,
+      students (t); in, with, license, professional, individual (i); shall, license, school, will, following (l); of, for,
+      professional, from (f). Words that print a doubled letter are intact in the text layer, which a ligature-losing font would
+      not give: written (20), permittee (19), committed (16), setting (14), submitted (6), matter (4), letter (4); effective
+      (32), officer (20), office (10), staff (7), differences (10); shall (107), all (61), will (49). An OCR of all 90 pages
+      (tesseract, 250 dpi; 16,713 OCR words against 16,689 text-layer words) found ONE word where the page prints letters the
+      layer lacks: "established" on page 16, read "fifflished" with replacement characters, under a "SEP 05 2019" date stamp
+      overprinted on the text (page 14 has the same stamp); that is recognition garble beneath an overprint, not a ligature
+      glyph that reads as one letter, and the page is outside the held document (8-54-9.6 is cut from pages 23 to 25). It also
+      found five words the layer splits with a space, the letter present as its own fragment: "t itle", "compilat ion", "not ice",
+      "di ffering", "time ly", "Na tive". The raw text layer holds replacement characters on pages 9, 14, 16, 22, 27 and 51
+      (stamps and handwriting) and on none of pages 23, 24 and 25, which the held document is cut from (checked with pdftotext
+      -raw and -layout; the document holds none). The document's own last line carries the stamp as the layer recognised it
+      ("SEP O 5 2019"), as mirrored.

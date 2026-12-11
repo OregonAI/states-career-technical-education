@@ -40,7 +40,8 @@ def test_a_mapping_the_caller_supplies_restores_the_words_it_names():
     """CONSTRUCTED mapping, to show the mechanism only: every hole of the NY page read as `ti` (what the page prints, but
     this test proves nothing about the PDF). A real mapping is proven per document, see the District of Columbia module."""
     mapping = {h: h.replace("�", "ti") for h in _holes(NY)}
-    text = pdf_to_text(NY, ligature_holes=mapping)
+    # the page also draws the font's wide "tt" glyph (which the ligature-glyph check refuses); passed here as constructed too
+    text = pdf_to_text(NY, ligature_holes=mapping, ligature_glyphs={("ZKPKQK+Calibri", 0x01A9): {1: 2}})
     assert "�" not in text and "The allocations are determined" in text
 
 

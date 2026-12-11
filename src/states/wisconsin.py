@@ -9,7 +9,8 @@ import subprocess
 
 from src import html_reader as hr
 from src import perkins_pdf
-from src.ingest_common import _LIGATURES, _squash
+from src.ingest_common import _LIGATURES, _squash, restore_ligature_holes
+from src.pdf_ligatures import check_ligature_glyphs
 from src.states import UNHANDLED
 
 LEGIS_HOST = "docs.legis.wisconsin.gov"
@@ -23,10 +24,15 @@ def _raw_pdf_lines(raw: bytes) -> list[str]:
     """`pdftotext -raw`: the content stream's order. The Legislature's PDFs print two columns, and -layout reads
     across them, mixing the columns line by line; -raw reads one column and then the other. It keeps a hyphen at a
     line end as printed (the default mode removes it, and turns `full-time` into `fulltime`). Trailing spaces removed;
-    ligature glyphs written as their letters."""
+    ligature glyphs written as their letters. This reader runs `pdftotext` itself, so it applies the shared checks itself: a
+    PDF that draws a glyph its font reads as one letter yet sets about two wide (`src/pdf_ligatures.py`) and a text with a
+    replacement character (U+FFFD, a lost ligature; no mapping is proven for a Legislature PDF) are refused, as in
+    `ingest_common.pdf_to_text`. The DWD list's own proven mapping (`_LIGATURE_HOLES`) belongs to the other reader below."""
     text = subprocess.run(["pdftotext", "-raw", "-", "-"], input=raw, capture_output=True,
                           check=True).stdout.decode("utf-8", "replace")
     text = text.translate(str.maketrans(_LIGATURES)).replace("\f", "\n")
+    check_ligature_glyphs(raw)
+    restore_ligature_holes(text)
     lines = [line.rstrip() for line in text.split("\n")]
     while lines and not lines[-1]:
         lines.pop()

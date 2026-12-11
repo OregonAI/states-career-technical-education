@@ -114,7 +114,10 @@ def _raw_page(raw: bytes, number: int) -> str:
 def _plan_pages(raw: bytes) -> list[str]:
     """The PDF's pages as `pdftotext -layout` prints them, with the prompt lines removed, after the checks that the
     file is the plan and has a text layer."""
-    pages = perkins_pdf.layout_pages(raw)
+    from src.pdf_ligatures import wide_glyph_uses
+    drawn = {(g.font, g.code) for g in wide_glyph_uses(raw)}
+    proof = {glyph: uses for glyph, uses in LIGATURE_GLYPHS.items() if glyph in drawn}       # the check refuses a proof of a glyph the PDF never draws
+    pages = perkins_pdf.layout_pages(raw, ligature_glyphs=proof)
     if len(" ".join(pages).split()) < MIN_PDF_WORDS:
         raise ValueError("PDF has no text layer (a scan): needs OCR, make the entry a stub")
     if _squash(_PLAN_IDENTITY) not in _squash(" ".join(pages)):
@@ -127,7 +130,7 @@ def _plan_pages(raw: bytes) -> list[str]:
             # of its own.
             pages[number - 1] = _raw_page(raw, number)
         perkins_pdf.remove_prompt_lines(pages, [(number, keys)])
-    return pages
+    return restore_tt_words(pages, {n: w for n, w in TT_WORDS.items() if n <= len(pages)})   # a short extract has no such page
 
 
 _BOX_HEAD = re.compile(r"^Text Box \d+: \S")
@@ -218,11 +221,55 @@ LIGATURE_HOLES = {
 }
 
 
+# The "tt" glyph that reads as "t" (CTE ligature check). The same font maps a third ligature glyph, "tt" (code 0x01A9, ToUnicode "t"),
+# to ONE letter, so `pdftotext` writes "Commitee" for "Committee" and "atained" for "attained"; no replacement character marks it.
+# `src/pdf_ligatures.py` finds it by its width (634 against 335 for the plain "t" of the same font, 1.89 times) and refuses the PDF
+# unless the caller proves the glyph. Proven for each of its five occurrences, by page, in four ways that agree:
+#   1. The content stream: code 0x01A9 is drawn exactly five times in the whole PDF, twice on page 47 and three times on page 48. Read
+#      through the font's ToUnicode map, each use is inside "ommi[0x01A9]ee" (the capital C of a sentence-initial word is a run of its
+#      own just before it: Commitee x2 on page 47, Commitee on page 48), "commi[0x01A9]ee" (page 48) or "a[0x01A9]ained" (page 48).
+#   2. The width: the glyph advances 634 in the /W array of the font, the plain "t" (code 0x019A) 335: two t's.
+#   3. The rendered pages 47 and 48 (300 dpi crops of each of the five words) print "Committee" x3, "committee" and "attained" with
+#      the "tt" ligature drawn as one connected glyph.
+#   4. The words printed intact elsewhere in the same PDF: "committee" (5 times, with the capital) and "attained" (11), and no
+#      whole word "Commitee", "commitee" or "atained" anywhere else in the 233 pages (all five of the PDF's are the five uses).
+# So the words are restored by PAGE and by count, not by a whole-text replacement: on page 47 two "Commitee", on page 48 one
+# "Commitee", one "commitee" and one "atained"; a page that prints a different number of them, or a word that is not whole, stops the
+# reader. The pages are the proof the check holds (`LIGATURE_GLYPHS`: the font, the code and the uses per page the PDF must still show).
+TT_GLYPH = ("VGVLAX+Calibri", 0x01A9)
+TT_WORDS = {47: ["Commitee", "Commitee"], 48: ["Commitee", "commitee", "atained"]}
+LIGATURE_GLYPHS = {TT_GLYPH: {47: 2, 48: 3}}
+_TT_RESTORED = {"Commitee": "Committee", "commitee": "committee", "atained": "attained"}
+
+
+def restore_tt_words(pages: list[str], words: dict[int, list[str]]) -> list[str]:
+    """`pages` with, on each page number of `words` (1-based), each listed word written with its "tt" (`_TT_RESTORED`). The page
+    must print exactly the words listed, whole words and as many times as listed; anything else is a ValueError, so a proof for
+    one page is never applied to another or to a different text."""
+    pages = list(pages)
+    for number, listed in words.items():
+        text = pages[number - 1]
+        for word in set(listed):
+            found = len(re.findall(rf"(?<![^\W\d_]){word}(?![^\W\d_])", text))
+            if found != listed.count(word):
+                raise ValueError(f"page {number} prints {word!r} {found} time(s) as a whole word but the proof of the 'tt' glyph "
+                                 f"lists {listed.count(word)}: the proof does not match this text, make the entry a stub")
+            text = re.sub(rf"(?<![^\W\d_]){word}(?![^\W\d_])", _TT_RESTORED[word], text)
+        pages[number - 1] = text
+    return pages
+
+
 _LOST_LIGATURES_NOTE = ("On PDF pages 47 and 48 the embedded font has no Unicode mapping for its 'ti' and 'ft' ligature glyphs, so the "
                         "PDF's text layer gives a replacement character (U+FFFD) in their place: 32 characters in 24 words "
                         "('participating', 'representatives', 'after', 'times' and the like). Each is written as the letters the page "
                         "prints (31 'ti', 1 'ft', in 'after'), proven from the PDF itself (the glyph code and outline, the page "
-                        "image, and the same word printed intact elsewhere in the plan); nothing else on those pages is changed.")
+                        "image, and the same word printed intact elsewhere in the plan); nothing else on those pages is changed. The same pages' font also "
+                        "maps its 'tt' ligature glyph (code 0x01A9 of VGVLAX+Calibri) to a single 't', so the PDF's text layer lacks the "
+                        "second 't' of five words, 'Commitee' three times, 'commitee' once and 'atained' once (two on PDF page 47, three on "
+                        "page 48, the only five places the glyph is drawn in the whole PDF); each is written as the page prints it "
+                        "('Committee', 'committee', 'attained'), proven for each occurrence from the glyph code in the content stream, "
+                        "the glyph's width (634 against 335 for the plain 't' of the same font), the rendered page and the same words "
+                        "printed intact elsewhere in the plan.")
 
 
 def plan_pdf_to_text(raw: bytes, slice_: dict) -> str:

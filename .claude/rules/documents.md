@@ -31,6 +31,9 @@ One instrument per file at `<type>/<state>/<id>.md`, written by the ingester fro
   that is not certain the PDF is refused and the entry stays a stub.
   Readers that cut pages themselves (`perkins_pdf.layout_pages`, 21 state modules) do not repair such a page: they run the same detection and
   refuse the PDF, so an unrepaired doubled or two-panel page is never published.
+  A PDF that draws a glyph its font reads as one of t f i l h yet sets at least 1.3 times as wide as the narrowest code the PDF draws for that letter in that font (a "tt" ligature
+  read as "t": "Commitee") is refused by both shared readers and by Wisconsin's Legislature reader (`src/pdf_ligatures.py`) unless the state module proves the glyph and restores the
+  words it proved, or `_meta/ligature-clearances.yml` records that its glyphs were examined and decode to intact words.
 - **Excel workbooks** (`.xlsx`) are read by the toolkit's reader (`corpus_toolkit.xlsx_to_text`, openpyxl 3.1.5 from the `[xlsx]` extra). Every visible sheet is read, then any hidden sheet that holds text
   under a line marking it hidden; hidden rows and columns are skipped and counted; dates show as Excel (en-US) shows them. A blank form or
   template stays a stub, and a macro workbook (`.xlsm`), a password-protected file or a legacy `.xls` is refused.
