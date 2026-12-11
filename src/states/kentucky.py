@@ -4,19 +4,15 @@ Whole PDFs are the shared reader's (`ingest_common`), Word files the toolkit's. 
 src/states/__init__.py."""
 from __future__ import annotations
 
-import html as html_mod
 import re
 
 from src import html_reader, perkins_pdf
 from src.ingest_common import MIN_PDF_WORDS, _squash
 
 
-def _squash_line(s: str) -> str:
-    return " ".join(html_mod.unescape(s).replace("\xa0", " ").split())
-
-
 def _text(fragment: str) -> str:
-    return _squash_line(re.sub(r"<[^>]+>", "", fragment))
+    """One fragment's words on one line, read by the shared tree reader (#116)."""
+    return " ".join(" ".join(html_reader.render(html_reader.parse_text(fragment))).split())
 
 
 # ---- the LRC's regulation pages ---------------------------------------------------------------
