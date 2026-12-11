@@ -1,3 +1,3 @@
-type: Fixed
+type: Verified
 
-Utah: the Credentials of Value list (ut-cte-credentials-of-value) was fetched again through the corpus Fetcher on 2026-12-11 (HTTP 200, one request) to see whether the shared PDF reader (issue #103) now reads it. The file is now marked with an owner password that sets copy:no, so the reader refuses it. It stays a stub; its reason records the new marking, which makes it an owner decision like Utah's two other copy-protected files.
+Utah: the Credentials of Value list (ut-cte-credentials-of-value) was fetched again through the corpus Fetcher on 2026-12-11 (HTTP 200, one request) to see whether the shared PDF reader (issue #103) now reads it. These are the same bytes as the 2026-12-04 fetch (same sha256, same ModDate), so the file did not change: it was already marked with an owner password that sets copy:no (the earlier reason did not record it), so the reader refuses it. It stays a stub; its reason now records the marking, which makes it an owner decision like Utah's two other copy-protected files. The raw bytes are not committed, because they are copy-protected.
