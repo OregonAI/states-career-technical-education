@@ -21,3 +21,10 @@ that is itself a snapshot copy (#97):
 - `mi-eo-2000-07-no-charset.html`: `_meta/snapshots/mi-eo-2000-07.html`, no charset declared, Windows-1252 bytes.
 - `sd-perkins-plan-b-image.html`: two paragraphs and the alt-less image between them from `_meta/snapshots/sd-perkins-plan-b.html`.
 - `ar-car-6-pt-300-licence-table.html`, `ar-car-6-pt-300-table.html`, `ar-car-6-pt-368-table.html`: the first and the third `<table>` of `_meta/snapshots/ar-car-6-pt-300.html` and the one `<table>` of `ar-car-6-pt-368.html`, inside `<html><body>`, borderless Word-export data tables (#97).
+
+Fixtures added for the table and list work of #97 (part 2), each cut unchanged (byte for byte) from a committed snapshot, one `<table>` and nothing around it:
+
+- `ny-cte-guideline-self-study-one-cell-table.html`: the one `<table>` of `_meta/snapshots/ny-cte-guideline-self-study.html` (verbatim cut): one cell holding a paragraph and a lower-roman list.
+- `ny-nycrr-100-4-c-contents-table.html`: the one `<table>` of `_meta/snapshots/ny-nycrr-100-4-c.html` (verbatim cut): a table of contents the page marks `summary="for layout only"`, lower-alpha lists in its cells, one item with `value="3"`, a bulleted list nested in an item.
+- `sd-doe-cte-teacher-certification-buttons-table.html`: the one `<table>` of `_meta/snapshots/sd-doe-cte-teacher-certification.html` (verbatim cut): seven cells the page writes with no `<tr>` of their own.
+- `al-perkins-plan-c-corner-cell-table.html`: the second `<table>` of `_meta/snapshots/al-perkins-plan-c.html` (verbatim cut): a header row whose first cell is empty.
