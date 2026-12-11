@@ -1,0 +1,265 @@
+# Hand-listed expected documents per analyst question for Wisconsin (issue #21).
+# Each document: where = the provision, why = one line on why it answers, quote = verbatim from its ## Full text.
+# A question with none_kind states what the CORPUS holds, never what the state's law says.
+jurisdiction: wisconsin
+questions:
+- number: 1
+  expected:
+  - id: wi-perkins-plan-cover
+    where: Cover page, item II
+    why: Names the Wisconsin Technical College System Board as the eligible agency submitting the plan.
+    quote: 'II. Eligible Agency (State Board) Submitting Plan on Behalf of State: Wisconsin Technical
+      College System Board'
+  - id: wi-perkins-plan-b
+    where: Program administration, coordination between systems
+    why: 'Describes the secondary-postsecondary split: the WTCS Perkins State Director meets DPI monthly,
+      the State Superintendent sits on the WTCS Board, and a 2016 MOU is cited.'
+    quote: The WTCS Perkins State Director has regular monthly meetings with DPI’s leadership team for
+      career and technical education. In addition, the State Superintendent of Public Instruction is also
+      a member of the WTCS State Board.
+  - id: wi-perkins-plan-b
+    where: Program administration, coordination between systems
+    why: Same document; it cites the instrument (a memorandum of understanding signed September 2016;
+      the MOU itself is a stub in the seed list).
+    quote: In September 2016, Wisconsin’s educational entities signed a memorandum of understanding that
+      reinforces the role of career and technical education and career pathways among the state’s educational
+      entities.
+- number: 2
+  expected:
+  - id: wi-perkins-plan-c
+    where: C.2.a, Planned Distribution of Funds
+    why: 'Shows the split in the plan''s planned distribution table: postsecondary about 55 percent, secondary
+      about 45 percent.'
+    quote: Funding Category Total Postsecondary (approx. 55%) Secondary (approx. 45%)
+- number: 3
+  expected:
+  - id: wi-stat-38-27
+    where: Wis. Stat. 38.27(1)
+    why: The WTCS Board awards incentive grants to district boards for new or expanded occupational programs,
+      separate from state aid.
+    quote: The creation or expansion of programs, courses or ser- vices, and related staff and instructional
+      material development
+  - id: wi-wtcs-state-grant-guidelines
+    where: Section 1, Overview
+    why: The State Grants guidelines are the competitive grant channel for technical college programs
+      beyond the formula.
+    quote: invites Wisconsin technical colleges and other eligible Wisconsin agencies, when applicable,
+      to apply for State grant funds to support projects during the program year of July 1, 2026 – June
+      30, 2027
+- number: 4
+  expected:
+  - id: wi-stat-106-273
+    where: Wis. Stat. 106.273(3)(a)
+    why: Pays school districts a per-student incentive grant for industry-recognized certification programs.
+    quote: the amount of the incentive grant under this subdivision is equal to $1,000 for each student
+      in the school district to whom all of the following apply
+- number: 5
+  expected:
+  - id: wi-wtcs-policy-310
+    where: Policy 310
+    why: The WTCS Board approves programs on demonstrated need, cost and outcomes, and requires employer
+      relevance.
+    quote: The Board program approval process shall be based on demonstrated need, reasonable cost and
+      demonstrated outcomes
+  - id: wi-wtcs-esm
+    where: Program differentiation guidance
+    why: 'The ESM shows how need is demonstrated: distinct outcomes, labor market information or industry
+      need.'
+    quote: This need may be demonstrated through distinct program outcomes, clear labor market information,
+      or specific industry or educational need communicated during the approval process.
+- number: 6
+  expected:
+  - id: wi-wtcs-policy-310
+    where: Policy 310
+    why: The Board approves, suspends and discontinues programs under the processes in the ESM.
+    quote: Technical college districts shall develop, suspend and discontinue programs
+  - id: wi-wtcs-esm
+    where: Program differentiation guidance
+    why: Limits duplication by requiring that the need for two distinct programs be demonstrated.
+    quote: the need for two distinct programs must be demonstrated to the program director.
+- number: 7
+  expected:
+  - id: wi-wtcs-esm
+    where: Associate degree curriculum, credits over 70
+    why: Licensure or certification requirements are the stated reason programs may exceed 70 credits,
+      with President approval.
+    quote: Typically, these additional credits are needed to meet licensure or certification requirements.
+  - id: wi-wtcs-esm
+    where: Program admission requirements
+    why: Admission prerequisites may go no further than state licensure and accreditation require.
+    quote: These requirements must only include the minimum of what is outlined under state licensure
+      and accreditation requirements
+- number: 8
+  expected: []
+  none_kind: no-provision-in-held-documents
+  none_reason: A text search of every held Wisconsin document for the words Workforce Pell finds none;
+    the held documents use Pell only as a Perkins formula factor and in the State Grants emergency-assistance
+    category.
+- number: 9
+  expected:
+  - id: wi-dpi-perkins-ssq
+    where: Career Pathway Size, Scope and Quality Requirement
+    why: 'Defines the size, scope and quality test a pathway must pass: a sequence of courses plus two
+      other components.'
+    quote: To meet the definition of SSQ, applicants must offer an appropriate sequence of courses and
+      at least two other components listed below for a total of three components.
+  - id: wi-perkins-plan-b
+    where: Program administration, career pathways
+    why: Says DPI reviews and approves career pathways through the Perkins grant application.
+    quote: Review and approval of career pathways alignment with workforce needs and size, scope and quality
+      components will occur through the Perkins V Grant Application process.
+- number: 10
+  expected:
+  - id: wi-wtcs-esm
+    where: Career Cluster and Pathway Codes
+    why: WTCS moves to the modernized cluster titles and codes effective fiscal year 2026-27.
+    quote: Effective fiscal year 2026-27, modernized career cluster titles and updated CCP Portal codes
+      will be implemented
+  - id: wi-dwd-cte-certification-list
+    where: Introduction
+    why: DWD's 2026-27 certification list is organised by the newly adopted cluster framework.
+    quote: The Business and Industry certifications are divided into career clusters using the recently
+      adopted new career cluster framework.
+- number: 11
+  expected:
+  - id: wi-dwd-cte-certification-list
+    where: 2026-2027 Approved Certifications List
+    why: The approved list for the CTE Incentive Grants, in four categories.
+    quote: This list is composed of the industry-recognized certifications that may be earned during the
+      2026-2027 academic year and are eligible for the Career and Technical Education (CTE) Incentive
+      Grants program authorized by Wisconsin Statutes 106.273.
+  - id: wi-stat-106-273
+    where: Wis. Stat. 106.273(2)
+    why: The statute makes the department the approver and ties approval to workforce shortages.
+    quote: 'The department shall approve industry-recognized certification programs designed to do any
+      of the following:'
+- number: 12
+  expected:
+  - id: wi-wtcs-policy-323
+    where: Policy 323
+    why: 'Board policy: colleges give maximum recognition to pertinent work and training experience, with
+      credit transfer minimum grades.'
+    quote: Technical colleges shall provide maximum recognition for work completed through nationally
+      or regionally accredited postsecondary institutions or other education, training or work experiences
+      pertinent to the student’s new educational programming
+  - id: wi-wtcs-third-party-engagement
+    where: Credit for Prior Learning Solutions for Apprenticeship
+    why: Sets a credit amount for registered apprenticeship completers toward the Journey Worker AAS.
+    quote: WTCS allows colleges to grant 39 credits towards the 60 credit Technical Studies - Journey
+      Worker AAS degree
+- number: 13
+  expected:
+  - id: wi-wtcs-policy-300
+    where: Policy 300
+    why: Board policy makes the technical colleges the provider of apprentice-related technical instruction
+      and sets district duties.
+    quote: the Wisconsin Technical College System (WTCS), which provides apprentice- related technical
+      instruction as one of its principal purposes under s. 38.001(2)(a), Wis. Stats.
+  - id: wi-wtcs-third-party-engagement
+    where: Credit for Prior Learning Solutions for Apprenticeship
+    why: A completed Registered Apprenticeship with related instruction at a WTCS college earns 39 credits
+      toward the 60-credit Journey Worker AAS.
+    quote: WTCS allows colleges to grant 39 credits towards the 60 credit Technical Studies - Journey
+      Worker AAS degree to those apprentices that have completed a Registered Apprenticeship and completed
+      their related instruction at a WTCS college.
+- number: 14
+  expected:
+  - id: wi-stat-106-13
+    where: Wis. Stat. 106.13
+    why: DWD may run the youth apprenticeship program; the statute names the occupational areas and the
+      school and technical college roles.
+    quote: The department shall approve occupational areas and maintain a list of approved occupational
+      areas for the youth ap- prenticeship program.
+  - id: wi-stat-106-07
+    where: Wis. Stat. 106.07
+    why: A senior may enter an apprentice contract if the district agrees to award high school credit
+      for related instruction hours.
+    quote: Agrees to award high school credit to the high school se- nior for the hours of related instruction
+- number: 15
+  expected:
+  - id: wi-perkins-plan-d
+    where: D.1.a-c, Program Quality Indicators
+    why: Wisconsin chose work-based learning as its program quality indicator and says why.
+    quote: Wisconsin has identified the percentage of CTE concentrators graduating from high school having
+      participated in work-based learning as the program quality indicator for Perkins accountability
+      measures.
+- number: 16
+  expected:
+  - id: wi-stat-118-34
+    where: Wis. Stat. 118.34(1)
+    why: Each school board must run a technical preparation program of courses approved by the technical
+      college board, giving advanced standing.
+    quote: designed to allow high school pupils to gain advanced standing in the technical college district’s
+      associate degree program upon graduation from high school.
+- number: 17
+  expected:
+  - id: wi-stat-118-191
+    where: Wis. Stat. 118.191(2)
+    why: Experience-based initial teaching licence for technical and vocational subjects on a points system
+      for experience.
+    quote: who scores at least 100 points on the point system under sub. (5)
+  - id: wi-pi-34-037
+    where: PI 34.037(3)
+    why: The Tier I experience-based licence is tied to an offer of employment and a professional development
+      curriculum.
+    quote: Enters into an agreement with the school board of the school district in which the applicant
+      has received an offer of em- ployment
+- number: 18
+  expected:
+  - id: wi-wtcs-esm
+    where: Faculty Quality Assurance System
+    why: Sets 2,000 to 4,000 hours of occupational experience as the occupational-instructor minimum (the
+      same rule appears in TCS 3.04).
+    quote: Each occupational instructor shall have a minimum of 2 years (4,000 hours) of occupational
+      experience in a target job for the program or programs being taught
+- number: 19
+  expected:
+  - id: wi-wtcs-perkins-accountability-guide
+    where: Perkins V Accountability Guide, postsecondary placement
+    why: Placement uses DWD unemployment insurance wage data, National Student Clearinghouse matches and
+      a graduate outcomes survey.
+    quote: are employed based on DWD UI wage data or graduate outcomes survey results
+- number: 20
+  expected:
+  - id: wi-pi-26
+    where: PI 26.01(1)
+    why: Every school board must provide academic and career planning to pupils in grades 6 to 12.
+    quote: the state superinten- dent shall ensure that every school board is providing academic and career
+      planning services to pupils enrolled in grades 6 to 12 in the school district
+- number: 21
+  expected:
+  - id: wi-perkins-plan-b
+    where: Special populations, Corrections
+    why: DPI provides $25,000 a year to the Division of Juvenile Corrections for CTE programming.
+    quote: DPI also provides $25,000 annually to the Wisconsin Department of Corrections, Division of
+      Juvenile Corrections for career and technical education programming
+  - id: wi-stat-38-24
+    where: Wis. Stat. 38.24(1m)(d)
+    why: Sets uniform fees for vocational courses a technical college district offers to state prison
+      inmates.
+    quote: Programs for inmates. Uniform fees, for vocational pro- grams or courses offered to state prison
+      inmates at a district facil- ity
+- number: 22
+  expected:
+  - id: wi-stat-106-275
+    where: Wis. Stat. 106.275(1)(am)
+    why: Reserves at least one-third of technical education equipment grants for sparsity-aid school districts
+      or consortia that include them.
+    quote: not less than one-third of grant moneys awarded in a fiscal biennium are provided to applicants
+      that are either school dis- tricts that are eligible for sparsity aid under s. 115.436
+- number: 23
+  expected:
+  - id: wi-stat-38-24
+    where: Wis. Stat. 38.24(3)(a)
+    why: 'Partial answer: sets fees for nonresident students and recognises reciprocal agreements with
+      the board (for tuition, not Perkins accountability).'
+    quote: for all students who are not resi- dents of this state, nor subject to reciprocal agreements
+      with the board
+- number: 24
+  expected:
+  - id: wi-perkins-plan-cover
+    where: Cover page, item VI
+    why: 'Wisconsin files a Perkins-only plan: it answers No to submitting as part of a WIOA combined
+      plan.'
+    quote: VI. Submitting Perkins State Plan as Part of a Workforce Innovation and Opportunities Act (WIOA)
+      Combined State Plan – Subsequent Years (Check one) X No

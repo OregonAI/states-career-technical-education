@@ -49,5 +49,13 @@ instrument that state holds or is known to have. `corpus.yml` is toolkit configu
   plan that answers it (or why none does). Edit it by hand and run `python3 src/check_crosswalk.py --check` (its own
   `crosswalk` gate step). It records a hash of every plan document: a re-fetch that changes one fails the check
   until you re-review that state's rows and run `python3 src/check_crosswalk.py --stamp`. The pointer rule and the
-  heading caveat are in the file's header. `eval/` arrives with its own ticket (spec, Build order 5).
+  heading caveat are in the file's header.
+- `eval/` is the test set (spec, Test set): `questions.yml` (the 24 questions, verbatim from
+  `docs/research/05-analyst-questions.md`), `expected/<state>.yml` for the four pilot states (per question, the
+  documents that answer it, each with a `why` and a verbatim `quote`, or a `none_kind` that says what the corpus
+  holds: `no-provision-in-held-documents` or `not-in-corpus` with the seed entry in `seed`; never a claim about a
+  state's law) and `baseline.json`. `src/eval_questions.py --check` is the gate; `--write-baseline` rewrites the
+  baseline (never by hand) and `--report` also runs the hybrid leg where the embeddings can load. A low hit rate does
+  not fail the gate, a cell that passed in the baseline and no longer does, or an invalid expected file, does.
+  Do not edit expected documents to make a cell pass.
 - `snapshots/` holds what the source served, written by the ingester. Never edit.

@@ -1,0 +1,247 @@
+# Hand-listed expected documents per analyst question for Washington (issue #21).
+# Each document: where = the provision, why = one line on why it answers, quote = verbatim from its ## Full text.
+# A question with none_kind states what the CORPUS holds, never what the state's law says.
+jurisdiction: washington
+questions:
+- number: 1
+  expected:
+  - id: wa-perkins-plan-ii-c
+    where: Fiscal responsibility, Perkins formula funds
+    why: Names the Workforce Training and Education Coordinating Board as the eligible agency and OSPI
+      and SBCTC as the secondary and postsecondary partners.
+    quote: The Workforce Training and Education Coordinating Board, the eligible agency in Washington,
+      determines the relative portion of funds provided to the secondary and postsecondary partner agencies,
+      respectively the Office of Superintendent of Public Instruction and the State Board
+  - id: wa-perkins-plan-ii-b
+    where: Section 122(d)(4)(C)(vi)
+    why: Names the Workforce Board as the state Perkins V administrator and oversight body across both
+      levels.
+    quote: The state Perkins V administrator and oversight body, the Workforce Board, coordinates statewide
+      CTE conversations and initiatives across all relevant stakeholders.
+- number: 2
+  expected:
+  - id: wa-perkins-plan-ii-c
+    where: Section 122(d)(8)(A), fiscal responsibility
+    why: Sets the split at 44/56 and gives the reason (enrollment and FTE counts, other states' splits).
+    quote: the Board has determined that the split between secondary and postsecondary systems is set
+      at 44/56 percent of Basic Grant funds, respectively.
+- number: 3
+  expected:
+  - id: wa-sbctc-policy-4-40
+    where: SBCTC Policy Manual 4.40, Centers of Excellence
+    why: 'Partial answer: the State Board funds each Center of Excellence directly, apart from college
+      allocations (the amount rule is not in the held text).'
+    quote: Each center is funded by the State Board and is housed at a community or technical college.
+- number: 4
+  expected:
+  - id: wa-rcw-28a-150-265
+    where: RCW 28A.150.265(1)
+    why: CTE funding allocations above the general allocation may be used only for listed CTE purposes.
+    quote: school districts may use the difference only for the career and technical education purposes
+  - id: wa-wac-392-121-138
+    where: WAC 392-121-138
+    why: Enhanced funding is based on actual hours in state-approved vocational courses.
+    quote: For the purpose of enhanced funding for vocational education, full-time equivalent enrollment
+      in vocational and skills center programs shall be based upon the actual hours of enrollment in state
+      approved vocational courses.
+- number: 5
+  expected:
+  - id: wa-sbctc-par-guidelines
+    where: Program Approval Guidelines, advisory committee and collaboration
+    why: A new program needs an advisory committee and evidence of collaboration with other colleges before
+      the request goes to the State Board.
+    quote: An advisory committee must be appointed by the college administration for each professional-technical
+      program or program cluster.
+  - id: wa-sbctc-par-guidelines
+    where: Program Approval Guidelines, responsibilities of the college
+    why: Same document; the collaboration step is the regional-access check on a new program.
+    quote: Colleges must work collaboratively before submitting a request for a new program to the State
+      Board office, avoiding overly competitive or adversarial approaches to new program startups.
+- number: 6
+  expected:
+  - id: wa-sbctc-par-guidelines
+    where: Program Approval Guidelines, inactive status
+    why: 'Covers closing: a plan that has run out its teach-out period becomes inactive and returns only
+      through a new approval request.'
+    quote: Once a plan is inactive, a return to active status requires a new PAR (Program Approval Request)
+      process.
+  - id: wa-sbctc-par-guidelines
+    where: Program Approval Guidelines, responsibilities of the college
+    why: Same document; the collaboration requirement is the guard against competing programs.
+    quote: Colleges must work collaboratively before submitting a request for a new program to the State
+      Board office, avoiding overly competitive or adversarial approaches to new program startups.
+- number: 7
+  expected:
+  - id: wa-sbctc-par-guidelines
+    where: Program Approval Guidelines, introduction
+    why: The State Board leaves accreditation and licensure to the college and the external agencies and
+      does not interpret them.
+    quote: Colleges are responsible for ensuring degree and certificate programs meet accreditation and
+      licensure guidelines as established by NWCCU and other external regulatory agencies.
+  - id: wa-sbctc-par-guidelines
+    where: Program Approval Guidelines, after approval
+    why: Approval by the State Board comes with, and before offering, any accreditation or licensure requirement.
+    quote: Following approval by the State Board office and any accreditation/licensure requirements,
+      a college may advertise, offer, or conduct professional-technical programs.
+- number: 8
+  expected: []
+  none_kind: no-provision-in-held-documents
+  none_reason: A text search of every held Washington document for the words Workforce Pell finds none;
+    the held documents mention Pell only as a Perkins postsecondary formula factor ("Pell Plus").
+- number: 9
+  expected:
+  - id: wa-ospi-cte-approval
+    where: CTE Course and Program Approval
+    why: OSPI approves every secondary CTE course through a course application with a framework.
+    quote: Every CTE course is approved by OSPI through the Course Application process in EDS.
+  - id: wa-perkins-plan-ii-b
+    where: Career and Technical Education (OSPI)
+    why: 'The plan states approval conditions: alignment with in-demand sectors and labor market review.'
+    quote: All approved courses/programs must align with in-demand sectors, and review of labor market
+      data is a requirement of approval.
+- number: 10
+  expected:
+  - id: wa-perkins-plan-ii-b
+    where: Career and Technical Education (OSPI)
+    why: The plan describes the 16 national career clusters as the structure in use; it does not mention
+      the 2024 framework.
+    quote: the 16 national career clusters are administered
+- number: 11
+  expected: []
+  none_kind: not-in-corpus
+  none_reason: 'The held Washington documents refer to industry-recognized credentials of value (the plan,
+    RCW 28A.700) but hold no approved list. The seed list names the gap: OSPI''s industry recognized credentials
+    list (CEDARS Appendix AK) is a spreadsheet that was not fetched.'
+  seed:
+  - industry recognized credentials list (CEDARS Appendix AK
+- number: 12
+  expected:
+  - id: wa-perkins-plan-ii-b
+    where: Postsecondary, SBCTC
+    why: 'Partial answer: the plan lists credits for prior learning and stackable certificates among what
+      the colleges offer; it states no rule.'
+    quote: obtaining credits for prior learning, accumulating stackable certificates, and designing individualized
+      education programs to meet the career goals of individual students
+- number: 13
+  expected:
+  - id: wa-rcw-28b-50-880
+    where: RCW 28B.50.890(1)-(2)
+    why: Requires a college that provides related and supplemental instruction to develop an associate
+      degree pathway when the apprenticeship committee asks, crediting that instruction toward the degree.
+    quote: the community or technical college or colleges providing apprentice-related and supplemental
+      instruction for an apprenticeship program shall develop an associate degree pathway for the apprentices
+      in that program, if the necessary resources are available.
+- number: 14
+  expected:
+  - id: wa-rcw-28a-300-900
+    where: RCW 28A.300.900(1)
+    why: OSPI, with SBCTC and the apprenticeship council, examines recognized preapprenticeship and registered
+      youth apprenticeship for high school students.
+    quote: shall examine opportunities for promoting recognized preapprenticeship and registered youth
+      apprenticeship opportunities for high school students.
+  - id: wa-rcw-28a-630-145
+    where: RCW 28A.630.145
+    why: The regional apprenticeship preparation pilot gives students dual credit and direct entry into
+      a registered apprenticeship.
+    quote: Provide students with preferred or direct entry into an aligned state registered apprenticeship
+      program
+- number: 15
+  expected:
+  - id: wa-perkins-plan-ii-d
+    where: Accountability, performance indicator 5S3
+    why: Washington's plan reports 5S3, work-based learning, with its definition and 84.8 percent level.
+    quote: 'Indicator/Definition from Perkins 5S3: Program Quality – Participated in Work-Based Learning
+      Defined as: The percentage of CTE concentrators graduating from high school having participated
+      in work-based learning.'
+- number: 16
+  expected:
+  - id: wa-rcw-28b-50-531
+    where: RCW 28B.50.531(2)
+    why: Colleges must make dual-credit agreements with high schools and skill centers for secondary CTE
+      courses.
+    quote: Community and technical colleges shall create agreements with high schools and skill centers
+      to offer dual high school and college credit for secondary career and technical courses.
+  - id: wa-perkins-plan-ii-b
+    where: Postsecondary, dual credit
+    why: Says dual-credit courses must be taught by instructors who meet the college's faculty appointment
+      criteria.
+    quote: These programs are subject to the rigorous academic standards established by the college and
+      must be taught by qualified instructors who meet the college’s faculty appointment criteria.
+- number: 17
+  expected:
+  - id: wa-wac-181-77
+    where: WAC 181-77 initial certificate
+    why: The initial CTE certificate requires a baccalaureate degree and a state-approved preparation
+      program.
+    quote: Candidates for the initial certificate shall hold a baccalaureate degree or higher from an
+      accredited college or university.
+  - id: wa-rcw-28a-410-050
+    where: RCW 28A.410.050
+    why: Directs the educator standards board to set degree-equivalency standards for vocational instructors
+      (the route for trade experience).
+    quote: The Washington professional educator standards board shall develop and adopt rules establishing
+      baccalaureate and master's degree equivalency standards for vocational instructors
+- number: 18
+  expected:
+  - id: wa-wac-131-16-091
+    where: WAC 131-16-091(1)(b)
+    why: Lets professional-technical faculty qualify by training, industry certification and two years
+      of work or teaching experience where degrees are not commonly available.
+    quote: Professional teaching personnel in professional-technical fields for which bachelor's or master's
+      degrees are not commonly available shall be particularly qualified to provide instruction in their
+      area of specialization
+- number: 19
+  expected:
+  - id: wa-perkins-plan-ii-d
+    where: Accountability, postsecondary
+    why: SBCTC publishes college-level indicator data by subgroup and program on a dashboard open to the
+      public.
+    quote: SBCTC provides a data dashboard displaying each college’s performance on each indicator, that
+      displays data disaggregated by student subgroup, special population, and CTE program, and is accessible
+      to the colleges and the public.
+- number: 20
+  expected:
+  - id: wa-rcw-28a-700
+    where: RCW 28A.700 grant program
+    why: The OSPI grant program for high-demand CTE programs reaches middle schools as well as high schools
+      and skill centers.
+    quote: the office of the superintendent of public instruction shall allocate grants to middle schools,
+      high schools, or skill centers, to develop or upgrade high-demand career and technical education
+      programs
+- number: 21
+  expected:
+  - id: wa-perkins-plan-ii-b
+    where: State leadership funds
+    why: Reserves 1 percent for state correctional institutions, juvenile justice facilities and disability
+      institutions, split 50/50 between SBCTC and OSPI.
+    quote: 1% of the allocation to serve individuals in state correctional institutions, juvenile justice
+      facilities, and educational institutions that serve individuals with disabilities.
+- number: 22
+  expected:
+  - id: wa-wac-392-600
+    where: WAC 392-600-010(1)
+    why: A skill center is a regional CTE partnership run by a host district under an interdistrict agreement.
+    quote: A "skill center" is a regional career and technical education partnership.
+  - id: wa-perkins-plan-ii-c
+    where: Section 122(d)(8), reserve funds
+    why: OSPI has used Perkins reserve funds to encourage small, rural districts to form consortia.
+    quote: OSPI has utilized Perkins Reserve funds in the past to incentivize small, rural districts/STECs
+      to investigate possible consortia development
+- number: 23
+  expected: []
+  none_kind: no-provision-in-held-documents
+  none_reason: A search of the held Washington documents for state lines, interstate, reciprocal and border
+    finds no provision that lets students enrol in CTE across state lines; the only out-of-state provision
+    held is certification for out-of-state teacher candidates (WAC 181-77-120).
+- number: 24
+  expected:
+  - id: wa-perkins-plan-ii-d
+    where: Public comment
+    why: Perkins V is carried inside Washington's combined state plan, Talent and Prosperity for All.
+    quote: as Perkins V was included in Washington’s comprehensive state plan, Talent and Prosperity for
+      All (TAP)
+  - id: wa-perkins-plan-ii-a
+    where: Plan development and consultation
+    why: Aligns Perkins goals with the combined plan's five strategic priorities.
+    quote: As a component of Washington’s 2024-2028 combined state plan, Talent and Prosperity for all
+      (TAP), these goals align closely with the TAP plan’s guiding principles
