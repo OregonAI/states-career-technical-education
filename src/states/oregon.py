@@ -26,8 +26,8 @@ def ors_html_to_text(raw: bytes) -> str:
     body = hr.decode(raw)
     body = body[body.lower().find("<body"):]
     lines = []
-    for p in re.findall(r"<p[^>]*>(.*?)</p>", body, flags=re.S | re.I):
-        line = _clean_line(re.sub(r"<[^>]+>", "", p))
+    for p in hr.find_all(hr.parse_text(body), lambda n: n.tag == "p"):      # the shared tree reader (#116)
+        line = " ".join(" ".join(hr.render(p)).split())
         if line:
             lines.append(line)
     return "\n".join(lines) + "\n"
