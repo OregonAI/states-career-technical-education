@@ -84,7 +84,7 @@ def page_html_to_text(raw: bytes) -> str:
     """The page's content column (`div.col-xl-7` of `<main>`: the title and the body, one line per block, a table row
     on one line with its cells joined by ' | '), then the page's own `Page Last Updated` line when it prints one (a
     separate region after `<main>`). The department's menus, the side column of contacts and the footer are not read."""
-    page = raw.decode("utf-8")
+    page = html_reader.decode(raw)
     root = html_reader.parse(raw)
     column = html_reader.find(root, lambda n: n.tag == "div" and "col-xl-7" in n.classes)
     if column is None:
