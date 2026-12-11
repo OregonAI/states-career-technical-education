@@ -57,3 +57,21 @@ def test_identity_is_the_seed_phrase_in_the_text():
 def test_the_conversion_notes_say_what_was_read_and_what_was_not():
     n = states.hook("wisconsin", "notes")({"doc_type": "procedure"}, "html", page(EQUIV))
     assert "<h1>" in n and "links" in n
+
+
+# Markup below is copied from the 2026-11-19 snapshot of dpi.wi.gov/cte/equivalency (the shared reader, owner decision 2026-12-11).
+def _wrap(body):
+    return ('<html><body><main><h1><span>Title</span></h1><div>' + body + '</div></main></body></html>').encode()
+
+
+def test_a_list_item_that_holds_a_heading_still_opens_with_its_bullet():
+    raw = _wrap('<ul><li data-list-item-id="e1"><h2>Agriculture Education Science:</h2></li><li><a href="/m">Template</a></li></ul>')
+    assert page(raw).splitlines() == ["Title", "• Agriculture Education Science:", "• Template"]
+
+
+def test_a_line_a_br_continues_inside_a_nested_list_item_is_indented_with_the_item():
+    raw = _wrap('<ul><li>The approved equivalent course will be documented.&nbsp;<ul><li>This designation will be listed.<br>'
+                '(ES) = equivalent for science<br>(EE)= equivalent for English</li></ul></li></ul>')
+    assert page(raw).splitlines() == ["Title", "• The approved equivalent course will be documented.",
+                                      "  • This designation will be listed.",
+                                      "  (ES) = equivalent for science", "  (EE)= equivalent for English"]
