@@ -50,3 +50,16 @@ def test_the_entry_is_a_document_now_not_a_stub_and_the_document_mirrors_the_sna
     assert fm["source_format"] == "xlsx" and fm["content_mode"] == "verbatim"
     assert fm["retrieved"] == "2026-12-11"
     assert _text().rstrip("\n") in body
+
+
+def test_the_workbook_and_the_guidelines_that_hold_the_same_363_pairs_link_each_other_and_a_curator_note_puts_it_to_the_owner():
+    """Checked pair by pair on 2026-12-11: the 363 SOC/CIP pairs of the workbook equal the 363 of Appendix B of
+    tx-thecb-wfp-guidelines, nothing missing on either side (docs/spec.md, Perkins plans, rule 6)."""
+    other = "tx-thecb-wfp-guidelines"
+    fm, body = parse_frontmatter(ROOT / "procedures" / "texas" / f"{SID}.md")
+    assert fm["relationships"]["related"] == [other]
+    gfm, _ = parse_frontmatter(ROOT / "procedures" / "texas" / f"{other}.md")
+    assert gfm["relationships"]["related"] == [SID]
+    notes = body.split("## Curator notes", 1)[1]
+    assert "363 SOC/CIP pairs" in notes and "Appendix B of tx-thecb-wfp-guidelines" in notes
+    assert "put to the owner" in notes

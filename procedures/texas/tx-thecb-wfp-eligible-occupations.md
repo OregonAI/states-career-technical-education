@@ -28,7 +28,11 @@ conversion_notes: 'Text read from the Excel workbook (.xlsx) with openpyxl (the 
   in ISO form (YYYY-MM-DD, with the time of day only when the cell has one). A hidden sheet that holds
   text is mirrored after the visible sheets, under a line ''Sheet (hidden in the workbook): <name>''.
   Hidden rows and hidden columns are not read. No hidden row or column held text. Comments, pictures,
-  charts, headers and footers are not read.'
+  charts, headers and footers are not read. Its 363 SOC/CIP pairs equal, pair for pair, the 363 pairs
+  of Appendix B of tx-thecb-wfp-guidelines (checked 2026-12-11, nothing missing on either side), so the
+  corpus holds the same list twice (docs/spec.md, Perkins plans, rule 6: an appendix that reproduces another
+  instrument points to that instrument). The workbook is the THECB''s own file of the list. Whether to
+  hold both is put to the owner.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -36,7 +40,8 @@ relationships:
   implements: []
   implemented_by: []
   references_external: []
-  related: []
+  related:
+  - tx-thecb-wfp-guidelines
   supersedes: []
 tags:
 - program-approval
@@ -423,4 +428,4 @@ SOC Code | SOC Name | CIP Code | CIP Name
 
 ## Curator notes
 
-Text read from the Excel workbook (.xlsx) with openpyxl (the toolkit's corpus_toolkit.xlsx_to_text): every visible sheet in workbook order, each under a line naming the sheet as the workbook names it (spaces around the name dropped). Each row that has text is one line, its cells joined by ' | ' (a row with no text is left out; an empty cell between two filled ones is kept so columns stay aligned); a merged cell is written once, where the merge starts. Cell text is as the workbook stores it, whitespace inside a cell collapsed to one space; a formula is read as the result the workbook cached, never as the formula; numbers follow their cell's format where it is a plain decimal, zero-padded, thousands-separated, dollar or percent format (any other number format shows the stored number); a date is written as its cell's format shows it where that format is only year, month and day (such as m/d/yyyy or mm-dd-yy), otherwise in ISO form (YYYY-MM-DD, with the time of day only when the cell has one). A hidden sheet that holds text is mirrored after the visible sheets, under a line 'Sheet (hidden in the workbook): <name>'. Hidden rows and hidden columns are not read. No hidden row or column held text. Comments, pictures, charts, headers and footers are not read.
+Text read from the Excel workbook (.xlsx) with openpyxl (the toolkit's corpus_toolkit.xlsx_to_text): every visible sheet in workbook order, each under a line naming the sheet as the workbook names it (spaces around the name dropped). Each row that has text is one line, its cells joined by ' | ' (a row with no text is left out; an empty cell between two filled ones is kept so columns stay aligned); a merged cell is written once, where the merge starts. Cell text is as the workbook stores it, whitespace inside a cell collapsed to one space; a formula is read as the result the workbook cached, never as the formula; numbers follow their cell's format where it is a plain decimal, zero-padded, thousands-separated, dollar or percent format (any other number format shows the stored number); a date is written as its cell's format shows it where that format is only year, month and day (such as m/d/yyyy or mm-dd-yy), otherwise in ISO form (YYYY-MM-DD, with the time of day only when the cell has one). A hidden sheet that holds text is mirrored after the visible sheets, under a line 'Sheet (hidden in the workbook): <name>'. Hidden rows and hidden columns are not read. No hidden row or column held text. Comments, pictures, charts, headers and footers are not read. Its 363 SOC/CIP pairs equal, pair for pair, the 363 pairs of Appendix B of tx-thecb-wfp-guidelines (checked 2026-12-11, nothing missing on either side), so the corpus holds the same list twice (docs/spec.md, Perkins plans, rule 6: an appendix that reproduces another instrument points to that instrument). The workbook is the THECB's own file of the list. Whether to hold both is put to the owner.
