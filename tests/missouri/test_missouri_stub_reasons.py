@@ -59,3 +59,8 @@ def test_every_rule_keeps_its_own_copy_of_its_chapter_file_with_the_bytes_the_fe
     for digest, ids in CHAPTERS.items():
         for sid in ids:
             assert hashlib.sha256((SNAP / f"{sid}.pdf").read_bytes()).hexdigest() == digest, sid
+
+
+def test_no_seed_text_calls_a_lifted_rule_a_stub():
+    text = (ROOT / "_meta" / "sources" / "missouri.yml").read_text()
+    assert "5 CSR 20-200.190 (a stub here)" not in text
