@@ -25,6 +25,7 @@ MIN_PDF_WORDS = 30   # below this a PDF is a scan (or an image-only page), not a
 RESTORED_SNAPSHOTS = {
     "ma-603-cmr-4": ("cfaf30a", "a94a317624a7c8ea9fa6410f00a1e9ea0c61624eb10299b5cf8466a5a661d5f3", "2026-12-04"),
     "mi-eo-2007-04": ("1b68200", "71a5dfc9f484a4798e8222148ea98a2b1c92d14c9dc2e45c6b375f364216d11f", "2026-12-04"),
+    "sc-scde-perkins-v-nontraditional-programs": ("7f6dcb1", "78c14342fb6c13347766e68bf4266bf4c30cef4c9cbae7780f161a6afd9a59d9", "2026-12-04"),
 }
 
 
