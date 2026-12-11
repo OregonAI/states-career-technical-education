@@ -69,3 +69,46 @@ def test_a_page_whose_invisible_text_copies_a_link_inside_a_table_cell_is_refuse
     table cells. Reading around them would rewrite the table, so the PDF is refused and its entry stays a stub."""
     with pytest.raises(ValueError, match="stub"):
         pdf_to_text((FIX / "irc-previous-page-8.pdf").read_bytes())
+
+
+PAGES = Path(__file__).resolve().parent / "fixtures" / "pdf-pages"
+
+
+def test_visible_text_inside_the_strip_of_a_doubled_line_that_is_not_its_copy_is_refused():
+    """Check (b). Page 47 of the 2026-27 guidance (mo-irc-guidance-2026-27, cut verbatim with pdfseparate): the cluster
+    headings "Aircraft Mechanics, Airframe — CIP Code 47.0607" are in the file twice, once invisible; the visible text
+    "STS Cluster #14:" lies in the strip of one of those lines and is not its twin, so which words go where is not
+    certain and the PDF is refused (the entry stays a stub). This is the page where the check really fires."""
+    with pytest.raises(ValueError, match="lies in the strip of a doubled line"):
+        pdf_to_text((PAGES / "mo-irc-2026-27-page-47.pdf").read_bytes())
+
+
+def test_a_repaired_page_that_lost_a_word_is_refused(monkeypatch):
+    """Check (c). CONSTRUCTED: no held page trips it, so the repair is made to go wrong on purpose. A real page (page 2 of
+    the previous guidance, repaired correctly) has its first band's first line cut by one word, as a faulty band would
+    leave it; the letters of the result then differ from those of the page as pdftotext read it, less the invisible copy,
+    and the PDF is refused."""
+    from src import pdf_pages
+    real = pdf_pages._doubled_bands
+
+    def faulty(elements):
+        bands = real(elements)
+        if bands:
+            first = bands[0]
+            bands[0] = first._replace(lines=[" ".join(first.lines[0].split()[:-1])] + first.lines[1:])
+        return bands
+
+    monkeypatch.setattr(pdf_pages, "_doubled_bands", faulty)
+    with pytest.raises(ValueError, match="letters of the repaired page"):
+        pdf_to_text((FIX / "irc-previous-page-2.pdf").read_bytes())
+
+
+def test_a_page_of_invisible_text_with_no_visible_twin_is_left_exactly_as_pdftotext_prints_it():
+    """Page 1 of Missouri's Perkins V state determined performance levels FY21-FY24 (mo-perkins-sdpl-fy21-fy24, re-saved
+    with Ghostscript -dPDFSETTINGS=/screen to shrink the 300 dpi scan image; `pdftotext -layout` and `-raw` output equal the
+    original's, checked): every one of its 69 text elements is in a font with opacity 0 (a scan's recognised text) and nothing is
+    visible text, so there is no copy to remove and the page is read as pdftotext -layout prints it."""
+    path = PAGES / "mo-sdpl-fy21-fy24-page-1.pdf"
+    layout = subprocess.run(["pdftotext", "-layout", str(path), "-"], capture_output=True, check=True).stdout.decode("utf-8")
+    plain = "\n".join(l.rstrip() for l in layout.replace("\f", "\n").split("\n"))     # what pdf_to_text always does
+    assert pdf_to_text(path.read_bytes()) == re.sub(r"\n{3,}", "\n\n", plain).strip("\n") + "\n"
