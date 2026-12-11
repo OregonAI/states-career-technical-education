@@ -16,18 +16,21 @@ effective_date: null
 source_version: ''
 status: current
 content_mode: verbatim
-conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
+conversion_notes: 'Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
   letters). The page is two lists side by side, programs nontraditional for females on the left and for
-  males on the right, each under its own 'CIP Code | Program Title' header and set on its own line grid,
+  males on the right, each under its own ''CIP Code | Program Title'' header and set on its own line grid,
   under a full-width title. pdftotext -layout prints them interleaved line by line, so the shared PDF
   reader (src/pdf_pages.py) reads the strip of the page that holds the two lists as two panels, the left
   list top to bottom and then the right list top to bottom, one after the other, each as pdftotext -layout
   prints that half of the page; the title above is read across the page. The note under the male list
   is in the right panel. The letters and digits of the result are those of the page as pdftotext prints
-  it, in another order. The snapshot was restored from git history on 2026-12-05, commit 7f6dcb1, sha256
-  78c14342fb6c13347766e68bf4266bf4c30cef4c9cbae7780f161a6afd9a59d9, originally fetched 2026-12-04; the
-  bytes are those of the original fetch and were not requested again.
+  it, in another order. Two titles wrap onto a second line and the page prints their code between the
+  title''s two lines, as pdftotext -layout reads a two-line cell and as this document keeps it: ''Computer
+  and Information Systems'' / ''111003'' / ''Security/Information Assurance'' and ''Environmental and
+  Natural Resources'' / ''030101'' / ''Management''. Nothing is moved: each code stays where the page
+  prints it. The snapshot was restored from git history on 2026-12-05, commit 7f6dcb1, sha256 78c14342fb6c13347766e68bf4266bf4c30cef4c9cbae7780f161a6afd9a59d9,
+  originally fetched 2026-12-04; the bytes are those of the original fetch and were not requested again.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -120,4 +123,4 @@ at: [NAPEQUITY]
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). The page is two lists side by side, programs nontraditional for females on the left and for males on the right, each under its own 'CIP Code | Program Title' header and set on its own line grid, under a full-width title. pdftotext -layout prints them interleaved line by line, so the shared PDF reader (src/pdf_pages.py) reads the strip of the page that holds the two lists as two panels, the left list top to bottom and then the right list top to bottom, one after the other, each as pdftotext -layout prints that half of the page; the title above is read across the page. The note under the male list is in the right panel. The letters and digits of the result are those of the page as pdftotext prints it, in another order. The snapshot was restored from git history on 2026-12-05, commit 7f6dcb1, sha256 78c14342fb6c13347766e68bf4266bf4c30cef4c9cbae7780f161a6afd9a59d9, originally fetched 2026-12-04; the bytes are those of the original fetch and were not requested again.
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). The page is two lists side by side, programs nontraditional for females on the left and for males on the right, each under its own 'CIP Code | Program Title' header and set on its own line grid, under a full-width title. pdftotext -layout prints them interleaved line by line, so the shared PDF reader (src/pdf_pages.py) reads the strip of the page that holds the two lists as two panels, the left list top to bottom and then the right list top to bottom, one after the other, each as pdftotext -layout prints that half of the page; the title above is read across the page. The note under the male list is in the right panel. The letters and digits of the result are those of the page as pdftotext prints it, in another order. Two titles wrap onto a second line and the page prints their code between the title's two lines, as pdftotext -layout reads a two-line cell and as this document keeps it: 'Computer and Information Systems' / '111003' / 'Security/Information Assurance' and 'Environmental and Natural Resources' / '030101' / 'Management'. Nothing is moved: each code stays where the page prints it. The snapshot was restored from git history on 2026-12-05, commit 7f6dcb1, sha256 78c14342fb6c13347766e68bf4266bf4c30cef4c9cbae7780f161a6afd9a59d9, originally fetched 2026-12-04; the bytes are those of the original fetch and were not requested again.

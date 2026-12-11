@@ -191,7 +191,10 @@ _EXTRA_NOTES = {"sc-scde-school-counseling-career-guidance-model-2026": (
     "interleaved line by line, so the shared PDF reader (src/pdf_pages.py) reads the strip of the page that holds the two lists as "
     "two panels, the left list top to bottom and then the right list top to bottom, one after the other, each as pdftotext -layout "
     "prints that half of the page; the title above is read across the page. The note under the male list is in the right panel. "
-    "The letters and digits of the result are those of the page as pdftotext prints it, in another order.")}
+    "The letters and digits of the result are those of the page as pdftotext prints it, in another order. Two titles wrap onto a "
+    "second line and the page prints their code between the title's two lines, as pdftotext -layout reads a two-line cell and as "
+    "this document keeps it: 'Computer and Information Systems' / '111003' / 'Security/Information Assurance' and "
+    "'Environmental and Natural Resources' / '030101' / 'Management'. Nothing is moved: each code stays where the page prints it.")}
 
 
 def extra_notes(src, fmt, text, eff, version):

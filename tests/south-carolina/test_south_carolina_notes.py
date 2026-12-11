@@ -55,6 +55,18 @@ def test_the_nontraditional_list_note_says_its_two_lists_are_read_one_after_the_
     assert "restored from git history on 2026-12-05, commit 7f6dcb1" in n
 
 
+def test_the_nontraditional_list_note_names_the_two_titles_whose_code_prints_between_their_two_lines():
+    """As the page prints them (and pdftotext -layout reads a two-line cell): 111003 sits between "Computer and
+    Information Systems" and "Security/Information Assurance", 030101 between "Environmental and Natural Resources" and
+    "Management". The shared reader does not move them (that would be an edit), so the note says so."""
+    src = {"id": "sc-scde-perkins-v-nontraditional-programs", "jurisdiction": "south-carolina"}
+    n = " ".join(states.hook("south-carolina", "extra_notes")(src, "pdf", "", None, None).split())
+    assert "111003" in n and "030101" in n
+    assert "'Computer and Information Systems' / '111003' / 'Security/Information Assurance'" in n
+    assert "'Environmental and Natural Resources' / '030101' / 'Management'" in n
+    assert "between" in n
+
+
 def test_the_counseling_model_note_says_why_it_is_held_and_what_it_measured():
     # Owner decision 2026-12-05 ("Ok. Add it."): a pre-K-12 framework for all students, held whole. The counts are
     # whole words measured on the 47-page PDF with pdftotext (see the seed entry's stub history, PR #104).
