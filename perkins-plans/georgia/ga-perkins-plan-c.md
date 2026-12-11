@@ -324,7 +324,7 @@ System Number | System Name | Perkins V Program Improvement Grant | Perkins V Pr
 799 | State Schools |  |  |  |  | $17,102 | $17,102
 891 | Dept Juvenile Justice |  |  |  |  | $17,101 | $17,101
 890 | Dept Corrections |  |  |  |  | $17,101 | $17,101
- | Totals | $18,157,919 | $1,666,106 | $19,824,025 | $1,980,448 | $51,304 | $21,855,777
+| Totals | $18,157,919 | $1,666,106 | $19,824,025 | $1,980,448 | $51,304 | $21,855,777
 As shown in Table 10, in accordance with Section 132(a), TCSG will distribute postsecondary Perkins funds to eligible institutions within the state using a formula that allocates to each college funding proportionate to that college’s percentage of the statewide total of Pell grant recipients in occupationally specific programs. No grant provided to any institution under this section shall be for an amount less than $50,000. Any amount not allocated by reason of Section 132(c)(2) shall be redistributed to eligible institutions in accordance with the provisions of this section.
 Table 10: Technical College System of Georgia FY24 Estimated Perkins V Allocations
 Num | College | Pell ID | Fall FY22 Pells | 2022 Perkins % | Initial Perkins Amount | % Rural | Reserve | FY24 Est. Perkins Allocation |
@@ -350,8 +350,8 @@ Num | College | Pell ID | Fall FY22 Pells | 2022 Perkins % | Initial Perkins Amo
 837 | Southern Regional Technical College | 005255 | 1,788 | 5.78% | $ 1,256,613.00 | 53.28% | $ 55,000.00 | $ 1,311,613.00 |
 826 | West Georgia Technical College | 010487 | 1,983 | 6.41% | $ 1,393,659.00 | 38.23% | $ 55,000.00 | $ 1,448,659.00 |
 848 | Wiregrass Georgia Technical College | 005256 | 1,290 | 4.17% | $ 906,616.00 | 51.42% | $ 55,000.00 | $ 961,616.00 |
- | Statewide Totals |  | 30,922 |  | $ 21,732,088.00 |  | $ 605,000.00 | $ 22,337,088.00 |
- | * These allocations may be changed at any time to reflect updated allocations from the US Department of Education.
+| Statewide Totals |  | 30,922 |  | $ 21,732,088.00 |  | $ 605,000.00 | $ 22,337,088.00 |
+| * These allocations may be changed at any time to reflect updated allocations from the US Department of Education.
 Table 11: Georgia Perkins V Allotment for Fiscal Year 2024
 March 24, 2023 |  |  | FY24
 GEORGIA CAREER AND TECHNICAL EDUCATION (Perkins V) ALLOTMENT - FY24 (July 1, 2023 - June 30, 2024)

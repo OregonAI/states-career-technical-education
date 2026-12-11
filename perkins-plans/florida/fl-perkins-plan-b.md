@@ -506,14 +506,14 @@ The purpose of this section is to give local eligible recipients an opportunity 
 Populate the CLNA Program Summary Worksheet in the Secondary CLNA and Budget Excel Workbook with the required SSQ information. Report both middle grades and secondary.
 2. Complete the following narrative summaries.
 Middle Grades Narrative Summary for SSQ
- | RESPONSE
+| RESPONSE
 (a) SIZE: Intentionally Designed Pathways | Explain how your middle school CTE programs are selected and how they link to high school and postsecondary CTE programs. |
 (b) SCOPE: Engaging Instruction | Describe how your district’s middle grades exploratory courses provide instruction that integrates academic, technical, and employability skills. |
 (c) QUALITY: Appropriate Instructional Supports | Describe how your district’s middle grades exploratory courses provide instruction that incorporates relevant equipment, technology, and materials to support learning. |
 (d) QUALITY: Prepared and Effective Teachers | Describe how your district’s middle grades exploratory courses provide CTE instructors support to maintain up-to-date skills and knowledge necessary to support learning. |
 (e) QUALITY: Equal Access | Describe how your district’s middle grades exploratory courses implement measures to eliminate barriers and create opportunities for all students to succeed in CTE. |
 9-12 Career Preparatory/Technology Education Programs Narrative Summary for SSQ
- | RESPONSE
+| RESPONSE
 (f) SCOPE: Business and Industry Engagement and Workforce Alignment | Describe how your district’s CTE programs strategically engage business and industry to ensure the program meets workforce demand as substantiated by the CLNA Labor Market Alignment. |
 (g) QUALITY: Engaging Instruction | Describe how your district’s CTE programs provide instruction that integrates academic, technical and employability skills and how those programs support the integration of academic skills into your CTE programs. |
 (h) QUALITY: Appropriate Instructional Supports | Describe how your CTE programs provide instruction that incorporates relevant equipment, technology, and materials to support learning. |
@@ -539,7 +539,7 @@ Program Number | Program Name | Documentation of Local Need
 Add additional rows, as needed
 E. Development and Implementation of CTE Programs and Programs of Study (POS)
 The purpose of this section is to give local eligible recipients an opportunity to identify high priority needs related to program and program of study development and implementation.
- | RESPONSE
+| RESPONSE
 a. | Alignment: Which of your district’s locally offered programs would benefit from additional postsecondary program, course, and/or curriculum alignment? |
 b. | Acceleration: Which programs of study, or potential programs of study, would benefit from additional accelerated credit opportunities, including dual or concurrent enrollment, local/statewide articulation agreements, or aligned academic accelerated credit courses? |
 c. | Coordination: Which program areas are un- or underrepresented on your advisory council(s)? |
@@ -556,7 +556,7 @@ F. Recruitment, Retention, and Training of Teachers, Faculty and All Other Profe
 The purpose of this section is to give local eligible recipients an opportunity to provide information and identify high priority needs related to the recruitment, retention and training of CTE personnel.
 1. Complete the following narrative summary.
 Faculty and Staff:
- | RESPONSE
+| RESPONSE
 1. Provide an overview of your district’s process and method for evaluating existing efforts of recruitment, retention, and training of career and technical education teachers, faculty, specialized instructional support personnel, paraprofessionals, and career guidance and academic counselors, including individuals in groups underrepresented in such professions and what the evaluation revealed about those efforts. |
 2. Provide an overview of your district’s process and method for evaluating whether the agency has underrepresented individuals in the professions. |
 3. Provide a summary description of what the evaluations (existing efforts on recruitment, retention, and training; underrepresented individuals) revealed and any changes that will be made to address areas of concern that surfaced from conducting this needs assessment. |
@@ -572,7 +572,7 @@ G. Evaluation of Performance on Perkins Accountability Measures
 The purpose of this section is to give local eligible recipients an opportunity to provide information and to identify high priority needs related to Perkins performance data.
 Complete the following narrative summary.
 Performance Review:
- | RESPONSE
+| RESPONSE
 1. Underperformance: Using the last three years of available data, list by year the agency’s Perkins performance indicators that performed under 90% of the local agreed upon performance level. |
 2. Gaps: Using the most recent available data, identify subgroups and special populations that performed below the agency’s total performance level. |
 3. Trends: Using the last three years of available data, identify which Perkins performance indicators have trended upward or downward. |
@@ -589,7 +589,7 @@ H. Progress Toward Implementation of Equal Access to High-Quality Career and Tec
 The purpose of this section is to give local eligible recipients an opportunity to identify high priority needs related to equal access to CTE programs.
 1. Complete the following narrative summary.
 Equal Access:
- | RESPONSE
+| RESPONSE
 1. Evaluate the local implementation of strategies and policies to provide the resources, social services, and academic support that certain students need to succeed in school. |
 2. Evaluate the local implementation of strategies to overcome barriers, both intentional and unintentional, that result in lower rates of access to, participation in or performance gaps in, the courses and programs for special populations. |
 3. Evaluate the local implementation of programs that are designed to enable special populations to meet the local levels of performance. |
@@ -638,26 +638,26 @@ Secondary Program of Study Advisory Council Member List
 Name | Organization | Representation Category (Secondary, Postsecondary, Business and Industry, Other)
 E. Dissemination of Information on CTE Secondary Programs and Programs of Study
 Eligible recipients must respond to the narrative question in Part 2-E.
- | Response
+| Response
 Describe how secondary students, including students who are members of special populations, will learn about your agency’s CTE course offerings and whether each course is part of a CTE program of study in the 2025–2026 program year. |
 Section 3. Career Exploration and Guidance
 A. Collaboration related to Career Exploration and Guidance with Local Workforce Development Boards
 Eligible recipients must respond to the narrative questions in Part 3-A.
- | Response
+| Response
 9. Describe how your agency will collaborate with local workforce development agencies (e.g., CareerSource) to offer career exploration and career development coursework, activities, or services. |
 2. Describe how your agency will collaborate with local workforce development agencies (e.g., CareerSource) to offer career information on employment opportunities that incorporate the most up-to-date information on high-skill, high-wage, or in-demand industry sectors or occupations. |
 3. Describe how your agency will collaborate with local workforce development agencies (e.g., CareerSource) to offer an organized system of career guidance and academic counseling to students before enrolling and while participating in a career and technical education program. |
 Section 4. Continuous Academic Improvement and Academic Integration
 A. Promote and Support the Continuous Academic Improvement and Integration
 Eligible recipients must respond to the narrative questions in Part 4-A.
- | Response
+| Response
 1. Describe how your agency will promote continuous improvement in academic achievement of students in career and technical education programs through rigorous standards for the academic and technical skill components of the program. |
 2. Describe how your agency will support the integration of academic skills into your CTE secondary programs in the 2025–2026 program year. |
 Section 5. Equal Access for Special Populations
 A. Activities Related to Equal Access for Special Populations as Defined in the Perkins V Act.
 Eligible recipients must respond to the narrative questions in Part 5-A.
 Describe how your agency will:
- | Response
+| Response
 1. Describe how your agency will provide activities to prepare special populations for high-skill, high-wage, or in-demand industry sectors or occupations that will lead to self-sufficiency. |
 2. Describe how your agency will prepare CTE secondary participants for non-traditional fields. |
 3. Describe how your agency will provide equal access for special populations to career and technical education courses, programs, and programs of study. |
@@ -665,39 +665,39 @@ Describe how your agency will:
 Section 6. Opportunities for Work-Based Learning
 A. Activities Related to Work-Based Learning Opportunities.
 Eligible recipients must respond to the narrative questions in Part 6-A.
- | Response
+| Response
 1. Describe how your agency will provide work-based learning opportunities to students participating in your CTE secondary programs and the types of opportunities that will be available. |
 2. Describe how your agency will work with representatives from local businesses/industry to develop and/or expand work-based learning opportunities for CTE secondary students in the 2025–2026 program year. |
 Section 7. Opportunities for Postsecondary Credit for Secondary Students
 A. Activities Related to Postsecondary Education
 Eligible recipients must respond to the narrative question in Part 7-A.
- | Response
+| Response
 Describe how your agency will provide students participating in CTE programs with opportunities to gain postsecondary credit while attending high school, such as through dual or concurrent enrollment or early college high school in the 2025–2026 program year. |
 Section 8. Support for CTE personnel
 A. Activities Related to Support for CTE Personnel
 Eligible recipients must respond to the narrative questions in Part 8-A.
- | Response
+| Response
 1. Describe how your agency will coordinate with institutions of higher education to support the recruitment, preparation, retention, and training — including professional development — of teachers, faculty, administrators, school counselors and other guidance personnel (career advisors), specialized instructional support personnel and paraprofessionals, particularly those taking alternative routes to certifications. |
 Section 9. Performance of Special Populations and Subgroups
 A. Activities Related to Performance of Special Populations and Subgroups
 Eligible recipients must respond to the narrative question in Part 9-A.
- | Response
+| Response
 Describe how your agency will address disparities or gaps in performance in special subpopulations and subgroups in each year of the plan, and if no meaningful progress is achieved prior to the third program year, describe additional actions that will be taken to eliminate such disparities or gaps in the 2025–2026 program year. |
 Section 10. Accountability and Program Improvement
 All districts must maintain robust data collection and management systems. In addition, processes must be in place to review program performance on a regular basis. An overview of accountability requirements for Perkins V may be found in Attachment C and the Perkins V Implementation Guide.
 Eligible recipients must respond to the narrative questions in Part 10-A.
- | Response
+| Response
 Describe the agency’s data management information system and practices related to tracking student outcomes, maintaining quality of the data, data privacy, continuous monitoring of program performance, and the ability to identify and quantify any disparities or gaps in performance especially with regard to special populations. |
 Reminder: As part of the 2020–2021 application process, eligible recipients identified the agreed upon levels of performance for the core indicators for each of the program years covered by the local plan. Eligible recipients were held accountable for these performance targets beginning with the data from the 2020–2021 program year. Program Improvement Plans (PIP) were required for those measures not meeting at least 90% of the agreed upon performance level. Procedures for identifying measure performance and submitting PIPs will be provided under separate cover.
 Section 11. Support for Reading/Strategic Imperatives (FDOE Requirement)
 A. Activities Related to Reading and Strategic Imperatives Included in the State Board of Education’s K–20 Strategic Plan
 Eligible recipients must respond to the narrative question in Part 11-A.
- | Response
+| Response
 Describe how the project will incorporate one or more of the Goals included in the State Board of Education’s K–20 Strategic Plan. URL: http://www.fldoe.org/policy/state-board-of-edu/strategic-plan.stml. |
 Section 12. Federal Programs
 A. Description of Process to Ensure Equal Access
 Eligible recipients must respond to the narrative question in Part 12-A.
- | Response
+| Response
 For the fiscal year 2025–2026, provide a concise, one-page description of the process to ensure equal access to, and participation of students, teachers, and other program beneficiaries with special needs. |
 Section 13. Budget Narrative Requirements and Secondary CTE Assurances Form
 A. Complete Budget Narrative DOE 101 Form and Secondary CTE Assurances Form
@@ -1240,7 +1240,7 @@ The purpose of this section is to give local eligible recipients an opportunity 
 1. Populate the CLNA Program Summary Worksheet in the Postsecondary CLNA and Budget Excel Workbook with the required SSQ information.
 2. Complete the following narrative summary.
 Postsecondary Programs Narrative Summary for SSQ
- | RESPONSE
+| RESPONSE
 (a)SIZE: Intentionally Designed Pathways | Do all CTE postsecondary programs offered by your agency provide an opportunity for students to complete an entire CTE program? (Institution offers the entire program length and not just part of the program.) Identify those programs (CIP #, program number and title) that do not permit students to become a full program completer (if applicable). |
 (b)SCOPE: Business and Industry Engagement and Workforce Alignment | Provide a summary description for how your agency’s CTE postsecondary programs strategically engage business and industry to ensure the program meets workforce demand as substantiated by the CLNA Labor Market Alignment. |
 (c)QUALITY: Engaging Instruction | Provide a summary description for how your agency’s CTE postsecondary programs provide instruction that integrates academic, technical and employability skills and how those programs support the integration of academic skills into your CTE programs. |
@@ -1267,7 +1267,7 @@ Program Number/CIP | Program Name | Program Type (A.S., CCC, Career Certificate,
 Insert rows as needed
 E. Development and Implementation of CTE Postsecondary Programs and Programs of Study (POS)
 The purpose of this section is to give local eligible recipients an opportunity to identify high priority needs related to program and program of study development and implementation.
- | RESPONSE
+| RESPONSE
 a. | Alignment: Which of your district’s locally offered programs would benefit from additional secondary or postsecondary program, course, and/or curriculum alignment? |
 b. | Acceleration: Which programs of study, or potential programs of study, would benefit from additional accelerated credit opportunities, including dual or concurrent enrollment, local/statewide articulation agreements, or aligned, academic accelerated credit courses? |
 c. | Coordination: Which program areas are un- or underrepresented on your advisory council(s)? |
@@ -1281,7 +1281,7 @@ Reference Number | Need (Use for Planning and Budgeting)
 Add additional rows, as needed
 F. Recruitment, Retention, and Training of Teachers, Faculty and All Other Professionals
 The purpose of this section is to give local eligible recipients an opportunity to identify high priority needs related to recruitment, retention and training of CTE personnel.
- | RESPONSE
+| RESPONSE
 a. | Provide an overview of your district’s process and method for evaluating existing efforts of recruitment, retention, and training of career and technical education teachers, faculty, specialized instructional support personnel, paraprofessionals, and career guidance and academic counselors, including individuals in groups underrepresented in such professions and what the evaluation revealed about those efforts. |
 b. | Provide an overview of your district’s process and method for evaluating whether the agency has underrepresented individuals in the professions. |
 c. | Provide a summary description of what the evaluations (existing efforts on recruitment, retention, and training; underrepresented individuals) revealed and any changes that will be made to address areas of concern that surfaced from conducting this needs assessment. |
@@ -1297,7 +1297,7 @@ G. Evaluation of Performance on Perkins Accountability Measures
 The purpose of this section is to give local eligible recipients an opportunity to identify high priority needs related to Perkins performance data. Eligible recipients may use prior performance data, local level data reports, and/or projected performance data to identify anticipated performance gaps.
 1. Complete the following narrative summary.
 Performance Review:
- | RESPONSE
+| RESPONSE
 1. Underperformance: Using the last three years of available data, list by year the agency’s Perkins performance indicators that performed under 90% of the local agreed upon performance level. |
 2. Gaps: Using the most recent available data, identify subgroups and special populations that performed below the agency’s total performance level. |
 3. Trends: Using the last three years of available data, identify which Perkins performance indicators have trended upward or downward. |
@@ -1314,7 +1314,7 @@ H. Progress Toward Implementation of Equal Access to High-Quality Career and Tec
 The purpose of this section is to give local eligible recipients an opportunity to identify high priority needs related to equal access to CTE programs.
 1. Complete the following narrative summary.
 Equal Access:
- | RESPONSE
+| RESPONSE
 1. Evaluate the local implementation of strategies and policies to provide the resources, social services, and academic support that certain students need to succeed in school. |
 2. Evaluate the local implementation of strategies to overcome barriers, both intentional and unintentional, that result in lower rates of access to, participation in or performance gaps in, the courses and programs for special populations. |
 3. Evaluate the local implementation of programs that are designed to enable special populations to meet the local levels of performance; and |
@@ -1362,25 +1362,25 @@ Postsecondary Program of Study Advisory Council Member List
 Name | Organization | Representation Category (Secondary, Postsecondary, Business and Industry, Other)
 E. Dissemination of Information on CTE Postsecondary Programs and Programs of Study
 Eligible recipients must respond to the narrative question in Part 2-E.
- | Response
+| Response
 Describe how postsecondary students—including students who are members of special populations—will learn about your agency’s CTE course offerings, and whether each course is part of a CTE program of study in the 2025–2026 program year. |
 Section 3. Career Exploration and Guidance
 A. Collaboration related to Career Exploration and Guidance with Local Workforce Development Boards
 Eligible recipients must respond to the narrative questions in Part 3-A.
- | Response
+| Response
 1. Describe how your agency will collaborate with local workforce development agencies (e.g., CareerSource) to offer career exploration and career development coursework, activities, or services. |
 2. Describe how your agency will collaborate with local workforce development agencies (e.g., CareerSource) to offer career information on employment opportunities that incorporate the most up-to-date information on high-skill, high-wage, or in-demand industry sectors or occupations. |
 3. Describe how your agency will collaborate with local workforce development agencies (e.g., CareerSource) to offer an organized system of career guidance and academic counseling to students before enrolling and while participating in a career and technical education program. |
 Section 4. Continuous Academic Improvement and Academic Integration
 A. Promote and Support the Continuous Academic Improvement and Integration
 Eligible recipients must respond to the narrative questions in Part 4-A.
- | Response
+| Response
 1. Describe how your agency will promote continuous improvement in academic achievement of students in career and technical education programs through rigorous standards for the academic and technical skill components of the program. |
 2. Describe how your agency will support the integration of academic skills into your CTE postsecondary programs in the 2025–2026 program year. |
 Section 5. Equal Access for Special Populations
 A. Activities Related to Equal Access for Special Populations as Defined in the Perkins V Act.
 Eligible recipients must respond to the narrative questions in Part 5-A.
- | Response
+| Response
 1. Describe how your agency will provide activities to prepare special populations for high-skill, high-wage, or in-demand industry sectors or occupations that will lead to self-sufficiency. |
 2. Describe how your agency will prepare CTE postsecondary participants for non-traditional fields. |
 3. Describe how your agency will provide equal access for special populations to career and technical education courses, programs, and programs of study. |
@@ -1388,40 +1388,40 @@ Eligible recipients must respond to the narrative questions in Part 5-A.
 Section 6. Opportunities for Work-Based Learning
 A. Activities Related to Work-Based Learning Opportunities
 Eligible recipients must respond to the narrative questions in Part 6-A.
- | Response
+| Response
 1. Describe how your agency will provide work-based learning opportunities to students participating in your CTE postsecondary programs and the types of opportunities that will be available. |
 2. Describe how your agency will work with representatives from local businesses/industry to develop and/or expand work-based learning opportunities for CTE postsecondary students in the 2025–2026 program year. |
 Section 7. Opportunities for Postsecondary Credit for Secondary Students
 A. Activities Related to Postsecondary Credit for Secondary Students
 Eligible recipients must respond to the narrative question in Part 7-A.
- | Response
+| Response
 1. Describe how your agency will provide students participating in CTE programs with opportunities to gain postsecondary credit while attending high school, such as through dual or concurrent enrollment or early college high school in the 2025–2026 program year. |
 Section 8. Support for CTE personnel
 A. Activities Related to Support for CTE Personnel
 Eligible recipients must respond to the narrative questions in Part 8-A.
- | Response
+| Response
 1. Describe how your agency will coordinate with institutions of higher education to support the recruitment, preparation, retention, and training — including professional development —of teachers, faculty, administrators, school counselors and other guidance personnel (career advisors), specialized instructional support personnel and paraprofessionals, particularly those taking alternative routes to certifications. |
 2. Describe how you will identify and support those underrepresented in the teaching profession. |
 Section 9. Performance of Special Populations and Subgroups
 A. Activities Related to Performance of Special Populations and Subgroups
 Eligible recipients must respond to the narrative question in Part 9-A.
- | Response
+| Response
 Describe how your agency will address disparities or gaps in performance in special subpopulations and subgroups in each year of the plan. If no meaningful progress is achieved prior to the third program year, describe additional actions that will be taken to eliminate such disparities or gaps in the 2025–2026 program year. |
 Section 10. Accountability and Program Improvement
 All agencies must maintain robust data collection and management systems. In addition, processes must be in place to review program performance on a regular basis. An overview of accountability requirements for Perkins V may be found in Attachment C and the Perkins V Implementation Guide.
 Eligible recipients must respond to the narrative question in Part 10-A.
- | Response
+| Response
 Describe the agency’s data management information system and practices related to tracking student outcomes, maintaining quality of the data, data privacy, continuous monitoring of program performance, and the ability to identify and quantify any disparities or gaps in performance especially regarding special populations. |
 Reminder: As part of the 2020–2021 application process, eligible recipients identified the agreed upon levels of performance for the core indicators for each of the program years covered by the local plan. Eligible recipients were held accountable for these performance targets beginning with the data from the 2020–2021 program year. Program Improvement Plans (PIP) were required for those measures not meeting at least 90% of the agreed upon performance level. Procedures for identifying measure performance and submitting PIPs will be provided under separate cover.
 Section 11. Support for Reading/Strategic Imperatives (FDOE Requirement)
 A. Activities Related to Reading and Strategic Imperatives Included in the State Board of Education’s K–20 Strategic Plan
 Eligible recipients must respond to the narrative question in Part 11-A.
- | Response
+| Response
 Describe how the project will incorporate one or more of the Goals included in the State Board of Education’s K–20 Strategic Plan. URL: http://www.fldoe.org/policy/state-board-of-edu/strategic-plan.stml. |
 Section 12. Federal Programs (Federal Requirement)
 A. Description of process to ensure equal access
 Eligible recipients must respond to the narrative question in Part 12-A.
- | Response
+| Response
 For the fiscal year 2025–2026, provide a concise, one-page description of the process to ensure equal access to, and participation of, students teachers, and other program beneficiaries with special needs. |
 Section 13. Budget Narrative Requirements and Postsecondary CTE Assurances Form
 A. Complete Budget Narrative DOE 101 Form and Postsecondary CTE Assurances Form

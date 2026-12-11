@@ -49,7 +49,7 @@ The registered work-based learning programs (CEIP, GEWEP, Co-op): student age, p
 
 Registered Work-Based Learning Experiences
 Registered Work-Based Learning Experiences
- | CEIP Career Exploration Internship Program | GEWEP General Education Work Experience Program | CO-OP Cooperative CTE Work Experience Program
+| CEIP Career Exploration Internship Program | GEWEP General Education Work Experience Program | CO-OP Cooperative CTE Work Experience Program
 Student age | Age 14+ * | Age 14+* | Age 16+*
 Paid or unpaid | Unpaid | Paid and unpaid | Paid and unpaid
 Diploma credit permissible & worksite hours | .5/54 hrs. 1/108 hrs | .5/150 hrs. 1/300 hrs. 1.5/450 hrs. 2/600 hrs. | .5/150 hrs. 1/300 hrs. 1.5/450 hrs. 2/600 hrs.

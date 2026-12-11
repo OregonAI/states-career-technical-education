@@ -66,7 +66,7 @@ Denominator: Number of CTE concentrators who graduated from high school
 2. Levels of Performance
 Table 13 Determined Performance Levels
 B. State Determined Performance Levels (SDPL) Form
- |  | Performance Levels
+|  | Performance Levels
 Indicators | Baseline Level | FY 2025 | FY2026 | FY2027 | FY2028
 Secondary |  |  |  |  |
 1S1: Four-Year Graduation Rate | 88% | 89% | 90% | 91% | 92%

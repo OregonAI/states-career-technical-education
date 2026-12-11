@@ -409,7 +409,8 @@ class Writer:
                 w.flush()
                 cells.append(" ".join(l.strip() for l in w.lines))      # a nested list indents its lines; the cell is one line
         if any(cells):
-            self.lines.append(" | ".join(cells).removesuffix(" "))      # an empty last cell: no space after the last pipe
+            # an empty first or last cell: no space outside its pipe (`| b`, `a |`)
+            self.lines.append(" | ".join(cells).removeprefix(" ").removesuffix(" "))
 
 
 def render(node, skip=lambda n: False, trim=lambda line: line, glue: Glue | None = None,
