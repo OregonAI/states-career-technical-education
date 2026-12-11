@@ -1,0 +1,1571 @@
+# Perkins plan crosswalk for the four pilot plans (Oregon, Washington, Wisconsin, Minnesota).
+# Spec: docs/spec.md, Perkins plans item 5. Ticket: #20. Checked by src/check_crosswalk.py and
+# tests/test_perkins_crosswalk.py (gates: unit tests).
+#
+# Rows: the 35 rows of the Plan Guide in docs/research/07-plan-structure.md section 1.1 (29 narrative items:
+# II.A 3, II.B 14, II.C 7, II.D 5; plus the cover page, III.A, III.B, III.C, IV and V), in the Guide's
+# order. `key` is the Perkins V citation the Guide prints for the row (note 07 section 1.3: the citation is
+# the only key the Guide, ED's portal and DOL's template share); III.B and III.C print none and are keyed
+# by Guide number. `guide` is the Guide's own number, for reading only. `topic` is a few words of the
+# curator's, not the Guide's prompt (the repo holds no copy of the Guide).
+#
+# Per state: `coverage` is answered | partial | none (the note's present | partial | absent, re-judged
+# against the held text). `answers` are passages that answer the row: the document id, a `heading` printed
+# in that document (or the nearest printed label, when the plan prints none for the row) and a short
+# `quote` from the passage, which must come at or after the heading. `gap` says what is missing:
+# kind `no-passage` (the plan has no such passage) or `stub` (the part that would hold it is a stub of the
+# state's seed list, named in `stub`). `related` lists a passage that looks like an answer, or points at
+# one held elsewhere, and is not (with `why`). `note` is the curator's remark, e.g. where the held plan's
+# printed citation differs from the key. Quotes are copied from the `## Full text` of the document with
+# white space collapsed.
+#
+# The Guide prompts are not held in the documents (spec, Perkins plans 2), so a plan that prints no label
+# for a row is placed by what its text says, never by block letter or title alone.
+states:
+- oregon
+- washington
+- wisconsin
+- minnesota
+stubs:
+  oregon:
+    or-perkins-plan-portal: cover page, assurances and certifications, budget as filed in ED's Perkins
+      Web Portal (log-in page only)
+  washington:
+    wa-perkins-plan-portal: cover page, assurances and certifications, budget as filed in ED's Perkins
+      Web Portal (log-in page only)
+  wisconsin:
+    wi-perkins-plan-portal: assurances and certifications, budget as filed in ED's Perkins Web Portal
+      (log-in page only)
+    wi-wtcs-perkins-local-plan-template: WTCS blank Perkins Local Plan template
+    wi-wtcs-perkins-clna-template: WTCS blank needs assessment template
+  minnesota:
+    mn-perkins-plan-portal: cover page, assurances and certifications, budget as filed in ED's Perkins
+      Web Portal (log-in page only)
+    mn-perkins-form-local-application: blank local application form
+    mn-perkins-form-clna-results: blank CLNA results form
+coverage:
+  oregon:
+    answered: 19
+    partial: 11
+    none: 5
+  washington:
+    answered: 27
+    partial: 1
+    none: 7
+  wisconsin:
+    answered: 25
+    partial: 5
+    none: 5
+  minnesota:
+    answered: 23
+    partial: 6
+    none: 6
+items:
+- key: 3(18)
+  guide: I
+  topic: 'cover page: the state, eligible agency, representative, State director, type of submission,
+    signature'
+  states:
+    oregon:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The cover page is filed in ED''s Perkins Web Portal, which serves only a log-in page; the
+          seed entry or-perkins-plan-portal is a stub until the exports are obtained (spec, Perkins plans
+          4; #11).'
+        stub: or-perkins-plan-portal
+    washington:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The cover page is filed in ED''s Perkins Web Portal, which serves only a log-in page; the
+          seed entry wa-perkins-plan-portal is a stub until the exports are obtained (spec, Perkins plans
+          4; #11).'
+        stub: wa-perkins-plan-portal
+    wisconsin:
+      coverage: partial
+      answers:
+      - doc: wi-perkins-plan-cover
+        heading: I. COVER PAGE
+        quote: 'State Name: Wisconsin'
+      - doc: wi-perkins-plan-cover
+        heading: I. COVER PAGE
+        quote: 'Eligible Agency (State Board) Submitting Plan on Behalf of State: Wisconsin Technical
+          College System Board'
+      gap:
+        kind: no-passage
+        text: The cover prints seven items (state, eligible agency, authorized representative, State director,
+          type of submission, combined-plan status, agreement and signature); it has no item for the agency
+          delegated responsibilities and none for the Governor's joint signatory authority.
+    minnesota:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The cover page is filed in ED''s Perkins Web Portal, which serves only a log-in page; the
+          seed entry mn-perkins-plan-portal is a stub until the exports are obtained (spec, Perkins plans
+          4; #11).'
+        stub: mn-perkins-plan-portal
+- key: 122(c)
+  guide: II.A.1
+  topic: how the plan was developed in consultation with stakeholders
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan
+        heading: Achieving Our Vision
+        quote: The state consulted with over 1,000 CTE partners
+      - doc: or-perkins-plan-app-a
+        heading: 'Phase 1: Revisiting Our Vision'
+        quote: Oregon started engagement activities before drafting the State Plan
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-a
+        heading: PLAN DEVELOPMENT AND CONSULTATION
+        quote: Feedback for the 2024-28 overarching Talent and Prosperity for All, statewide workforce
+          combined plan was solicited from a wide cross section of stakeholders
+      - doc: wa-perkins-plan-ii-a
+        heading: PLAN DEVELOPMENT AND CONSULTATION
+        quote: maintains regular engagement opportunities with the providers of secondary CTE
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-a
+        heading: State Plan Development with Stakeholder Consultation (A.1.)
+        quote: This Wisconsin State Plan has been developed with the guidance and input of over 2,500
+          stakeholders
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-a
+        heading: a. Plan Development and Consultation
+        quote: While consultations occurred at the state level with interested community representatives
+- key: 122(e)
+  guide: II.A.2
+  topic: consultation with State agencies on reserved funds, and any objections
+  states:
+    oregon:
+      coverage: none
+      gap:
+        kind: no-passage
+        text: The plan and its appendices have no passage on consulting State agencies about reserved
+          funds, or on objections.
+    washington:
+      coverage: partial
+      answers:
+      - doc: wa-perkins-plan-ii-a
+        heading: PLAN DEVELOPMENT AND CONSULTATION
+        quote: N/A SBCTC and OSPI CTE staff worked with respective individuals
+      gap:
+        kind: no-passage
+        text: The plan answers "N/A" with no description of consultation with State agencies and no statement
+          on objections.
+      note: The Guide prompt is not held; the line sits between the stakeholder block and the public-comment
+        block, in the DOL order (note 07 section 1.3).
+    wisconsin:
+      coverage: partial
+      answers:
+      - doc: wi-perkins-plan-a
+        heading: Alignment of State Plan Across State Agencies (A.2.)
+        quote: No objections were made in the development of this State Plan.
+      gap:
+        kind: no-passage
+        text: Names only the two agencies, WTCS and DPI, and records that no objections were made; no
+          consultation with the agencies for corrections, juvenile justice or institutions for people
+          with disabilities, and none on reserved funds.
+    minnesota:
+      coverage: none
+      gap:
+        kind: no-passage
+        text: The plan has no passage on consulting State agencies about reserved funds, or on objections;
+          its reserve-fund consultation was with consortium leaders.
+      related:
+      - doc: mn-perkins-plan-a
+        heading: a. Plan Development and Consultation
+        quote: to provide an overview of the 2024 State Plan draft and to collect input on the use of
+          Reserve Funds
+        why: Consultation with consortium leaders, not with the State agencies the item names.
+- key: 122(d)(14)
+  guide: II.A.3
+  topic: opportunities for public comment in person and in writing
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan-app-a
+        heading: 'Phase 5: Public Comment'
+        quote: The plan became available for public comment on February 15, 2024
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-a
+        heading: PLAN DEVELOPMENT AND CONSULTATION
+        quote: The plan was also posted on the Workforce Board website to request public comment.
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-a
+        heading: Public Comment Opportunities (A.3.)
+        quote: was made available for online public comment for 30 days
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-a
+        heading: a. Plan Development and Consultation
+        quote: Opportunities for public comment in person and in writing were provided through face-to-face
+          meetings
+      - doc: mn-perkins-plan-a
+        heading: a. Plan Development and Consultation
+        quote: Minnesota sought public comment on the proposed 2024 State Plan
+- key: 122(d)(1)
+  guide: II.B.1.a
+  topic: State-supported workforce development activities and alignment with employer needs
+  states:
+    oregon:
+      coverage: partial
+      answers:
+      - doc: or-perkins-plan
+        heading: 'Alignment to labor needs and state priorities:'
+        quote: Approved CTE Programs of Study must lead to occupations in high-skill, high-wage, in-demand
+          career areas.
+      gap:
+        kind: no-passage
+        text: Alignment with labor needs is described; there is no summary of State-supported workforce
+          development activities.
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(1)
+        quote: 'State-supported workforce development activities include:'
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-b
+        heading: Wisconsin Workforce Needs and CTE Alignment (B.1.a.)
+        quote: The Governor’s Council on Workforce Investment (CWI) is charged with moving Wisconsin’s
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: The State of Minnesota continues to support workforce development activities through the
+          collaborative work led by the Governor’s Workforce Development Board
+- key: 122(d)(2)
+  guide: II.B.1.b
+  topic: strategic vision and goals for the workforce
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan
+        heading: Vision for CTE
+        quote: Oregon will reimagine and transform learner experiences to enhance learners’ future prospects
+      - doc: or-perkins-plan
+        heading: Building Equitable Aligned Career and Technical Education (CTE)
+        quote: 'By 2028, Oregon will make progress on achieving three overarching outcomes:'
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(2)
+        quote: The state’s workforce plan (Talent and Prosperity for All or TAP) guiding principles are
+          to close economic disparities
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-b
+        heading: Wisconsin CTE Vision and Goals (B.1.b.)
+        quote: The advancement of career and technical education is more critical than ever.
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-b
+        heading: 'Below are the vision, mission, principles, and strategic directions for the Minnesota
+          Perkins plan:'
+        quote: 'Our Vision: Advancing career and technical education empowers every learner to realize
+          a rewarding career.'
+- key: 122(d)(3)
+  guide: II.B.1.c
+  topic: joint planning, alignment and coordination with the workforce system, ESEA and HEA
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan
+        heading: 'Outcome 1: Career connected learning that is systemically integrated with education
+          and workforce development.'
+        quote: Oregon will continue to maintain close alignment between Secondary (ODE) and Postsecondary
+          (HECC) agencies through joint leadership
+      - doc: or-perkins-plan
+        heading: Achieving Our Vision
+        quote: Oregon’s CTE State Plan integrates with the broader priorities and goals of other Oregon
+          plans
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(3)
+        quote: The state’s strategies were developed in close partnership with education and training
+          providers statewide
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-b
+        heading: (B.1.c.)
+        quote: DPI and WTCS work with employers, Department of Workforce Development (DWD), and Workforce
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: As a partner with Minnesota’s Combined State Workforce Innovation and Opportunity Act (WIOA)
+          plan
+- key: 122(d)(7)
+  guide: II.B.1.d
+  topic: use of State leadership funds
+  states:
+    oregon:
+      coverage: partial
+      answers:
+      - doc: or-perkins-plan
+        heading: Leadership Set Asides
+        quote: Each year, Oregon reserves 10% of the federal funding for CTE (Perkins funds) for use by
+          state leadership.
+      gap:
+        kind: no-passage
+        text: The named uses of leadership funds are listed; technical assistance and reporting on the
+          effectiveness of their use are not described.
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(3)
+        quote: 'Leadership funding decisions include:'
+      note: The held plan prints no Section 122 (d)(7) label; its leadership-funds text sits at the end
+        of the block under Section 122 (d)(3).
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-b
+        heading: State Leadership Funds (B.1.d.)
+        quote: Leadership funds will be used to improve career and technical education at the secondary
+          level
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: Minnesota will use leadership funds to support initiatives and activities aligned with
+          our strategic directions
+- key: 122(d)(4)(A)
+  guide: II.B.2.a
+  topic: CTE programs and programs of study supported at State level
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan
+        heading: 'Consistency and Support Statewide:'
+        quote: The development of the statewide CTE Program of Study frameworks has been identified by
+          partners
+      - doc: or-perkins-plan
+        heading: Matching Strategies to the Vision
+        quote: CTE Programs of Study are the core of CTE in Oregon
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(A)
+        quote: The Career and Technical Education (CTE) Program standards are authorized by state law
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-b
+        heading: Organization of Career and Technical Education Programs (B.2.a.)
+        quote: The career and technical education programs that will be supported, developed or improved
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: Support for the development and implementation of programs of study at the local consortium
+          level is provided through state-approved frameworks
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: A consortium has a minimum requirement of six state-recognized programs of study.
+- key: 122(d)(4)(B)
+  guide: II.B.2.b
+  topic: process and criteria for approving locally developed programs of study
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan
+        heading: 'Quality Program Support:'
+        quote: The size, scope, and quality definition creates the foundation for a CTE Program of Study.
+      - doc: or-perkins-plan-app-e
+        heading: 'CTE Program of Study Approval Process Purpose:'
+        quote: Ensure a program is of sufficient size, scope, and quality to serve the needs of the students.
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(B)
+        quote: School districts/STECs will apply for Perkins funds on an annual basis.
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(B)(i)
+        quote: Programs approved through SBCTC’s Program Approval Request (PAR) process require the establishment
+          of program Advisory Committees
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(B)(ii)
+        quote: OSPI’s mission is to “transform K-12 education
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(B)(iii)
+        quote: Washington CTE 21st Century Leadership Skills
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-b
+        heading: Program Approval Process and Continuous Improvement (B.2.b.i.)
+        quote: Eligible recipients will outline the career pathway components and labor market information
+      - doc: wi-perkins-plan-b
+        heading: Expand Access to Special Populations (B.2.b.ii.)
+        quote: In completing their local application, secondary recipients must address how members of
+      - doc: wi-perkins-plan-b
+        heading: Inclusion of Employability Skills (B.2.b.iii.)
+        quote: Under the career pathway model, secondary recipients work collaboratively with
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-b
+        heading: Part 6. Academic Program Approval
+        quote: Approval of the chancellor is required for new academic programs
+      - doc: mn-perkins-plan-b
+        heading: 'Secondary: Minnesota Department of Education Program Approval'
+        quote: Districts, intermediates, cooperatives, and charter schools submit a program approval form
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: Once programs are completed and approved, the program is required to participate in a program
+          review process.
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: Employability skills are a required component of curriculum and instruction in all career
+          and technical programs
+- key: 122(d)(4)(C)
+  guide: II.B.2.c
+  topic: information to students, collaboration, labor market data, equal access, career pathways, outcomes
+    (i-vii)
+  states:
+    oregon:
+      coverage: partial
+      answers:
+      - doc: or-perkins-plan
+        heading: 'Outcome 3: Expanded communication, transparency, and diversity of voices and contributors
+          connected to education and workforce development partnerships.'
+        quote: A critical component is to ensure students, parents, and communities are informed about
+          career pathway options and resources.
+      - doc: or-perkins-plan
+        heading: 'Alignment to labor needs and state priorities:'
+        quote: Oregon requires community colleges to develop and submit a Labor Market Analysis
+      - doc: or-perkins-plan-app-e
+        heading: Program Design and Development—A Summary
+        quote: Information is available to students, parents, and other partners about programs and pathways
+          available to students.
+      - doc: or-perkins-plan-app-e
+        heading: Program Design and Development—A Summary
+        quote: Equal access to CTE programs of study by nontraditional and special populations reduces
+          performance gaps for CTE concentrators.
+      gap:
+        kind: no-passage
+        text: Sub-items i, ii, iii and iv appear in Appendix E's summary and i, iii in the main plan;
+          v (coordination with the State board on career pathways) is only in passing, and there is no
+          language-access statement for i.
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(C)(i)
+        quote: OSPI will continue to develop resources to be shared through multiple mediums.
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(C)(ii)
+        quote: The Workforce Board will explore ways to bring together secondary and postsecondary system
+          CTE
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(C)(iii)
+        quote: Both secondary and postsecondary state agencies have adopted standards for existing and
+          new programs.
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(C)(iv)
+        quote: Before Perkins funding is granted, colleges must agree in writing to comply with Title
+          VI
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(C)(v)
+        quote: A career pathway approach connects levels of education, training, advising, support services,
+          and credentials
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(C)(vi)
+        quote: The state Perkins V administrator and oversight body, the Workforce Board, coordinates
+          statewide CTE conversations
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(C)(vii)
+        quote: The state will analyze performance data for all disaggregated subpopulations
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-b
+        heading: Market and Communicate Programs (B.2.c.i.)
+        quote: DPI provides resources and support to local education agencies (LEAs), parents, and students
+      - doc: wi-perkins-plan-b
+        heading: Facilitate School and College Collaboration in Providing CTE Programs (B.2.c.ii.)
+        quote: The DPI state-wide career pathway collaboratives will bring together secondary schools
+      - doc: wi-perkins-plan-b
+        heading: Alignment of CTE with Labor Market Needs (B.2.c.iii.)
+        quote: The Wisconsin Department of Workforce Development (DWD) has developed an active labor
+      - doc: wi-perkins-plan-b
+        heading: Ensure Equal Access to CTE Programs (B.2.c.iv.)
+        quote: Equal access for all students is a requirement of LEAs who wish to receive funds.
+      - doc: wi-perkins-plan-b
+        heading: Coordinate with the State Board (B.2.c.v.)
+        quote: Development of career pathways will require alignment to state and local economic
+      - doc: wi-perkins-plan-b
+        heading: (B.2.c.vi.)
+        quote: Multilevel partnerships provide meaningful collaboration between secondary schools,
+      - doc: wi-perkins-plan-b
+        heading: Improve Student Outcomes and Reduce Gaps in Performance (B.2.c.vii.)
+        quote: DPI provides interactive data dashboards (WISEdash)
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: At the state level, career pathway inventories are available through MN Programs of Study
+          website
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: Minnesota requires consortium formation between secondary and postsecondary.
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: Each consortium is required to conduct local and regional needs assessments
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: The State will continue to ensure equal access to approved career and technical education
+          for all students
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: Local workforce development boards participate in all CTE work in Minnesota
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: The state places a strong emphasis on the incorporation of work-based learning (WBL), mentoring,
+          internships
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: Secondary and postsecondary reports highlighting performance gaps are made available to
+          local recipients
+- key: 122(d)(4)(D)
+  guide: II.B.2.d
+  topic: dual or concurrent enrollment, early college, competency-based education
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan
+        heading: Accelerated Learning
+        quote: have created a joint state team that manages approval, support, and guidance for accelerated
+          learning programs.
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(D)
+        quote: The Washington School Improvement Framework
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-b
+        heading: Dual Enrollment (B.2.d.)
+        quote: According to the U.S. Department of Education’s February 2017 report, dual enrollment
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: Minnesota has been increasing postsecondary opportunities for students through multiple
+          approaches and offers dual enrollment
+- key: 122(d)(12)
+  guide: II.B.2.e
+  topic: involvement of parents, teachers, faculty, counselors, business, labor, Tribes
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan
+        heading: Achieving Our Vision
+        quote: forming a standing Statewide CTE Advisory Council.
+      - doc: or-perkins-plan-app-a
+        heading: 'Phase 1: Revisiting Our Vision'
+        quote: This group included parents, mentors, CTE students and student leaders
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(E)
+        quote: School districts/STECs have identified new partnerships in light of the requirements of
+          the CLNA.
+      - doc: wa-perkins-plan-ii-d
+        heading: Section 122 (d)(12)
+        quote: School districts/STECs have identified new partnerships in light of the requirements of
+          the CLNA.
+      note: 'The held plan prints this answer twice: under Section 122 (d)(4)(E) in block b and under
+        Section 122 (d)(12) at the end of block d. The Guide keys the item to 122(d)(12) (note 07 section
+        4).'
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-b
+        heading: CTE Programs (B.2.e.)
+        quote: Through the development of the Perkins State Plan, engagement expanded to include students,
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: The groups listed in Section 122(d)(12) of Perkins V continue to be engaged
+- key: 134(b)
+  guide: II.B.2.f
+  topic: local application template
+  states:
+    oregon:
+      coverage: partial
+      answers:
+      - doc: or-perkins-plan
+        heading: Fiscal Guidance and Support
+        quote: Perkins for K-12 recipients is included in an integrated application process called Aligning
+          for Student Success
+      gap:
+        kind: no-passage
+        text: The application process is described and linked; no template is included in the plan.
+    washington:
+      coverage: none
+      gap:
+        kind: no-passage
+        text: The plan has no template and no description of one; it says only that the templates submitted
+          in 2024 are unchanged.
+      related:
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(F)
+        quote: 'Note: The form templates submitted with the 2024 State Plan are unchanged'
+        why: A pointer to the 2024 submission, not a template or a description.
+      note: The held plan labels the row Section 122 (d)(4)(F); the Guide keys it to 134(b).
+    wisconsin:
+      coverage: partial
+      answers:
+      - doc: wi-perkins-plan-b
+        heading: Local Application Plan Template (B.2.f.)
+        quote: WTCS has developed a template with guidance for colleges for their Local Application.
+      gap:
+        kind: stub
+        text: The plan describes the application and a college template; the template itself is not in
+          the plan, and the WTCS blank Perkins Local Plan template is a stub.
+        stub: wi-wtcs-perkins-local-plan-template
+    minnesota:
+      coverage: partial
+      answers:
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: In compliance with section 134(b) of Perkins V, the local application template was developed
+      gap:
+        kind: stub
+        text: The plan says a local application template was developed for the original plan; the template
+          is not in the plan, and the blank form is a stub.
+        stub: mn-perkins-form-local-application
+- key: 134(c)
+  guide: II.B.2.g
+  topic: comprehensive local needs assessment template or guidelines
+  states:
+    oregon:
+      coverage: partial
+      answers:
+      - doc: or-perkins-plan-app-b
+        heading: 'Appendix B: CTE Needs Assessment Templates'
+        quote: Crosswalk between Perkins Law and Integrated Needs Assessment
+      gap:
+        kind: no-passage
+        text: Appendix B lists and links the secondary and postsecondary guides; the templates themselves
+          are not in the file.
+    washington:
+      coverage: none
+      gap:
+        kind: no-passage
+        text: The plan has no CLNA template or guidelines; it says only that the templates submitted in
+          2024 are unchanged.
+      related:
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(G)
+        quote: 'Note: The form templates submitted with the 2024 State Plan are unchanged'
+        why: A pointer to the 2024 submission, not a template or a description.
+      note: The held plan labels the row Section 122 (d)(4)(G); the Guide keys it to 134(c).
+    wisconsin:
+      coverage: partial
+      answers:
+      - doc: wi-perkins-plan-b
+        heading: Local Needs Assessment Template (B.2.g.)
+        quote: DPI has provided a Wisconsin Guide for Completing the Local Needs Assessment
+      gap:
+        kind: stub
+        text: The plan names the DPI guide and the redesigned WTCS assessment form; the WTCS blank template
+          is a stub. DPI's guide is held as the procedure wi-dpi-perkins-clna-guide, outside the plan.
+        stub: wi-wtcs-perkins-clna-template
+    minnesota:
+      coverage: partial
+      answers:
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: To meet the requirements of section 134(c) of Perkins V the Comprehensive Local Needs Assessment
+          Guide and Framework have been developed
+      gap:
+        kind: stub
+        text: The plan says a CLNA guide and framework were developed for the original plan; they are
+          not in the plan, and the blank results form is a stub.
+        stub: mn-perkins-form-clna-results
+- key: 135(b)
+  guide: II.B.2.h
+  topic: definition of size, scope and quality
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan-app-f
+        heading: 'Appendix F: CTE Program Size, Scope, and Quality'
+        quote: The definition of size, scope, and quality creates the foundation for a CTE Program of
+          Study.
+      - doc: or-perkins-plan
+        heading: 'Quality Program Support:'
+        quote: This definition will be used jointly by secondary and postsecondary institutions
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-b
+        heading: Section 122 (d)(4)(H)
+        quote: 'Washington state defines size, scope, and quality in the following way:'
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-b
+        heading: Size, Scope, & Quality (B.2.h.)
+        quote: Approvals for all locally-developed career pathways will require addressing the required
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: Minnesota defines size, scope, and quality at the program level as documented below.
+- key: 122(d)(9)
+  guide: II.B.3.a
+  topic: meeting the needs of special populations (i-v)
+  states:
+    oregon:
+      coverage: partial
+      answers:
+      - doc: or-perkins-plan
+        heading: Improving Equity
+        quote: monitor access through the Methods of Administration plan
+      - doc: or-perkins-plan
+        heading: Achieving Equity
+        quote: Oregon’s vision for CTE requires that learners have equitable opportunities for success.
+      gap:
+        kind: no-passage
+        text: Equal access, the Methods of Administration plan and accommodations are covered; there is
+          no passage on integrated settings (v).
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-b
+        heading: PLAN CONTENT Section 122 (d)(9)
+        quote: Universal access is at the heart of Washington’s Perkins V Mission, Vision, and Values.
+      - doc: wa-perkins-plan-ii-b
+        heading: PLAN CONTENT Section 122 (d)(9)
+        quote: Individuals who are members of special populations are guaranteed equal access to activities
+          under Perkins V
+      - doc: wa-perkins-plan-ii-b
+        heading: PLAN CONTENT Section 122 (d)(9)
+        quote: SBCTC also provides support for accommodations, adaptive technologies
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-b
+        heading: Equal Access (B.3.a.i.)
+        quote: DPI maintains a comprehensive data management system for data collection and reporting
+      - doc: wi-perkins-plan-b
+        heading: Inclusion of Special Populations (B.3.a.ii.)
+        quote: DPI administers a state pupil nondiscrimination statute
+      - doc: wi-perkins-plan-b
+        heading: CTE Programs are Designed to Eliminate Gaps in Performance (B.3.a.iii.)
+        quote: At DPI, meeting the needs of each learner means...
+      - doc: wi-perkins-plan-b
+        heading: Provide Accommodations (B.3.a.iv.)
+        quote: Each secondary school provides accommodation services in accordance with Individuals with
+      - doc: wi-perkins-plan-b
+        heading: Competitive in the Job Market (B.3.a.v.)
+        quote: School and program policies and training agreements are required for participation in
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-b
+        heading: Meeting the Needs of Special Populations
+        quote: 'Meeting the needs of special populations under Perkins V involves similar efforts to Minnesota
+          State Equity 2030 goals:'
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: Under Perkins V, Minnesota will continue to follow the Office of Civil Rights guidelines
+          and requirements.
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: Work-based learning (WBL) provides appropriate accommodations for students of various ability
+          levels.
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: support for a competitive, integrated work environment for students with disabilities
+- key: 122(d)(6)
+  guide: II.B.4.a
+  topic: recruitment and preparation of teachers, faculty and support staff
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan
+        heading: 'Strategies to Achieve Outcome 2:'
+        quote: Strategy 3 - Create clear CTE educator retention and recruitment systems, resources, and
+          supportive spaces.
+      - doc: or-perkins-plan
+        heading: Leadership Set Asides
+        quote: Creating and implementing an onboarding program to support new CTE educators during their
+          first three years
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-b
+        heading: PLAN CONTENT Section 122 (d)(6)
+        quote: OSPI supports the recruitment and preparation of educators, administrators, and support
+          personnel through a variety of methods.
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-b
+        heading: Preparing Teachers and Faculty (B.4.a.)
+        quote: To support the recruitment and preparation of secondary-level educators, DPI has developed
+          a
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-b
+        heading: b. Program Administration and Implementation
+        quote: Minnesota will continue to prioritize the recruitment, retention, and preparation of CTE
+          educators
+- key: 122(d)(5)
+  guide: II.C.1
+  topic: criteria and process for approving eligible recipients
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan
+        heading: Fiscal Guidance and Support
+        quote: Perkins Basic Grant recipients will submit an application to the state to receive their
+          federal Perkins funds.
+      - doc: or-perkins-plan
+        heading: Fiscal Guidance and Support
+        quote: Prior to approval, ODE and HECC will review and approve the proposals to ensure that they
+          align with the identified needs.
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-c
+        heading: Section 122 (d)(5)(A)
+        quote: The application reflects the priorities and requirements of Perkins V.
+      - doc: wa-perkins-plan-ii-c
+        heading: Section 122 (d)(5)(B)
+        quote: SBCTC provides a data dashboard displaying each college’s performance on each indicator
+      - doc: wa-perkins-plan-ii-c
+        heading: Section 122 (d)(5)(C)
+        quote: All eligible recipients must engage with their local employers through the advisory committee
+          process
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-c
+        heading: Academic Achievement (C.1.a.)
+        quote: Applications are not approved for funds until a plan is developed and submitted with their
+          application
+      - doc: wi-perkins-plan-c
+        heading: Skill Attainment (C.1.b.)
+        quote: LEAs will include credentialing opportunities for students within their local application.
+      - doc: wi-perkins-plan-c
+        heading: Local Needs Assessment (C.1.c.)
+        quote: Approval of annual applications will be based on size, scope, and quality criteria.
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-c
+        heading: c. Fiscal Responsibility
+        quote: Continuing Minnesota’s consortium model, eligible recipients must offer Career and Technical
+          Education (CTE) programs
+      - doc: mn-perkins-plan-c
+        heading: c. Fiscal Responsibility
+        quote: As part of a local application, consortia must include a comprehensive local needs assessment
+          (CLNA)
+- key: 122(d)(8)
+  guide: II.C.2
+  topic: distribution of funds between secondary and postsecondary and among consortia
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan
+        heading: Fiscal Guidance and Support
+        quote: Our federal funds are split evenly between secondary and postsecondary recipients
+      - doc: or-perkins-plan
+        heading: Fiscal Guidance and Support
+        quote: Secondary eligible recipients that do not qualify for the $15,000 minimum
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-c
+        heading: Section 122 (d)(8)(A)
+        quote: Approximately 85% of Perkins Basic Grant funds for Washington are distributed to the local
+          level
+      - doc: wa-perkins-plan-ii-c
+        heading: Section 122 (d)(8)(B)
+        quote: The secondary system has 142 eligible recipients that meet the minimum $15,000 Perkins
+          grant.
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-c
+        heading: Distribution of Funds (C.2.a.)
+        quote: Monies allocated to DPI will be distributed to local educational agencies (LEAs) by the
+          following
+      - doc: wi-perkins-plan-c
+        heading: Distribution of Funds Among Consortia (C.2.b.)
+        quote: If the provisions of the disbursement results in an LEA receiving an allocation falling
+          below
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-c
+        heading: 'Distribution to Local Education Agencies (Consortia): 85%'
+        quote: 'Basic funding: Eighty-five percent of the 85% distributed to local applicants will be
+          distributed as basic funding'
+      - doc: mn-perkins-plan-c
+        heading: 'Distribution to Local Education Agencies (Consortia): 85%'
+        quote: While consortia will submit a single application and receive an overall award
+- key: 131(a)(3)
+  guide: II.C.3
+  topic: adjusting allocation data for boundary changes and LEAs without boundaries
+  states:
+    oregon:
+      coverage: partial
+      answers:
+      - doc: or-perkins-plan
+        heading: Perkins Reserve Fund Use
+        quote: The data used to calculate allocations takes into account all current data reflecting school
+          district boundaries.
+      gap:
+        kind: no-passage
+        text: Boundary changes are covered; there is no word on charter or Bureau of Indian Education
+          funded schools (LEAs without boundaries).
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-c
+        heading: Section 131 (a-e, g)
+        quote: Before any calculations are made, adjustments are made to the census data to account for
+          non-census Local Education Agencies
+      - doc: wa-perkins-plan-ii-c
+        heading: Section 132 (a)
+        quote: At this time, there are no secondary charter schools that offer state approved CTE programs.
+      note: The Guide prompt is not held in the plan; the passages were identified against the portal
+        prompt in the committed snapshot (_meta/snapshots/wa-perkins-plan-ii-c.html, DOL item 5 citing
+        section 131(a)(3)).
+    wisconsin:
+      coverage: none
+      gap:
+        kind: no-passage
+        text: The plan has no passage on adjusting allocation data for boundary changes or for LEAs without
+          boundaries.
+      related:
+      - doc: wi-perkins-plan-c
+        heading: Funding Adjustments for Secondary (C.5.)
+        quote: DPI annually re-allocates unrequested and carryover Perkins funds
+        why: Printed under the label C.5, the position of the data-adjustment prompt in the DOL numbering,
+          but it reallocates unspent funds from the previous year; it does not adjust allocation data.
+      note: 'A match on the label C.5 would be wrong: the text answers a different question.'
+    minnesota:
+      coverage: partial
+      answers:
+      - doc: mn-perkins-plan-c
+        heading: c. Fiscal Responsibility
+        quote: When a school district changes boundaries, splits or merges, Minnesota revises formula
+          populations
+      gap:
+        kind: no-passage
+        text: Boundary changes, splits and mergers are covered; there is no word on charter schools, Bureau
+          of Indian Education funded schools or other LEAs without boundaries.
+- key: 131(b)
+  guide: II.C.4
+  topic: waiver of the secondary allocation formula
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan
+        heading: Perkins Reserve Fund Use
+        quote: The agency does not seek a waiver to the secondary allocation formula.
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-c
+        heading: Section 132 (a)
+        quote: 'Agency Response: Not applicable at this time.'
+      note: The first of two consecutive 'Not applicable at this time.' answers. The prompts are not held
+        in the plan; the order (secondary waiver 6, then postsecondary waiver 7) is read from the committed
+        snapshot _meta/snapshots/wa-perkins-plan-ii-c.html.
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-c
+        heading: Waiver Requests, Reserve Funds and Fiscal Effort (C.6-7)
+        quote: Both secondary and postsecondary will not submit a waiver request for the funding allocation.
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-c
+        heading: c. Fiscal Responsibility
+        quote: Minnesota will not be submitting a waiver to the secondary allocation formula.
+- key: 132(b)
+  guide: II.C.5
+  topic: waiver of the postsecondary allocation formula
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan
+        heading: Perkins Reserve Fund Use
+        quote: The agency does not seek a waiver to the postsecondary allocation formula.
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-c
+        heading: Section 132 (a)
+        quote: 'Agency Response: Not applicable at this time. Agency Response: Not applicable at this
+          time.'
+      note: The second of two consecutive answers; see 131(b). The plan's own pointer, 'as described in
+        the postsecondary waiver request section', is in 122(d)(5)(A).
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-c
+        heading: Waiver Requests, Reserve Funds and Fiscal Effort (C.6-7)
+        quote: Both secondary and postsecondary will not submit a waiver request for the funding allocation.
+      note: One sentence answers both waiver rows.
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-c
+        heading: c. Fiscal Responsibility
+        quote: Minnesota will not be submitting a waiver to the postsecondary allocation formula.
+- key: 112(c)
+  guide: II.C.6
+  topic: process and criteria for awarding reserve funds
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan
+        heading: Perkins Reserve Fund Use
+        quote: Oregon sets aside 15% of its Perkins Reserve Fund to build regional support
+      - doc: or-perkins-plan
+        heading: Perkins Reserve Fund Use
+        quote: Regional coordinators submit a WBL and CTE Project Plan
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-c
+        heading: Section 211 (b)(1)(D)
+        quote: award reserve funds to eligible recipients under section 112(c) of Perkins V
+      - doc: wa-perkins-plan-ii-c
+        heading: Section 211 (b)(1)(D)
+        quote: OSPI will continue to strategically invest reserve funds to incentivize progress in priority
+          areas
+      note: The reserve answer follows the 211(b)(1)(D) answer in the held text; the plan prints a prompt
+        line that cites 112(c) just before it (kept as the state's own text).
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-c
+        heading: 'Reserve Funds: (C.8)'
+        quote: DPI may allocate up to 15% for reserve funds as allowed by Section 112(c)
+      - doc: wi-perkins-plan-c
+        heading: 'Reserve Funds: (C.8)'
+        quote: 'The WTCS will award grants to colleges using the reserve funds in two grant categories:'
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-c
+        heading: c. Fiscal Responsibility
+        quote: Fifteen percent of the 85% distributed to local education agencies (consortia) is allocated
+          for reserve funds.
+      - doc: mn-perkins-plan-c
+        heading: c. Fiscal Responsibility
+        quote: State priorities will guide the use of reserve funding by consortia.
+- key: 211(b)(1)(D)
+  guide: II.C.7
+  topic: fiscal effort baseline
+  states:
+    oregon:
+      coverage: partial
+      answers:
+      - doc: or-perkins-plan
+        heading: Perkins Reserve Fund Use
+        quote: Oregon intends to maintain the current level of effort.
+      gap:
+        kind: no-passage
+        text: States an intent to maintain the current level of effort; gives no baseline figure and does
+          not say whether it is continuing or new.
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-c
+        heading: Section 211 (b)(1)(D)
+        quote: 'The state will continue with the current baseline:'
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-c
+        heading: 'Wisconsin’s Fiscal Effort: (C.9)'
+        quote: Wisconsin has a continuing level for fiscal effort of $5,774,580 for Perkins V.
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-c
+        heading: c. Fiscal Responsibility
+        quote: the maintenance of effort for 2018 is equal to $124,944,120.00.
+- key: 113(b)(2)(A)(iv)
+  guide: II.D.1
+  topic: secondary program quality indicator
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan
+        heading: Accountability
+        quote: Four years ago, Oregon chose work-based learning as a program quality indicator
+      - doc: or-perkins-plan-app-i
+        heading: Table 1 Proposed Perkins Performance Targets, Secondary
+        quote: '5S3: Program Quality – Participated in Work-Based Learning'
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-d
+        heading: 'Narrative: d.'
+        quote: See table below for performance indicator 5S1 See table below for performance indicator
+          5S2 See table below for performance indicator 5S3
+      note: Block d prints no label for this row; the three lines open the block.
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-d
+        heading: Program Quality Indicators (D.1.a-c.)
+        quote: as the program quality indicator for Perkins accountability measures
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-d
+        heading: d. Accountability for Results
+        quote: 'Numerator: Number of CTE Concentrators who successfully completed one or more work-based
+          learning courses prior to graduation.'
+      - doc: mn-perkins-plan-d
+        heading: SDPL Alignment with Federal and State Goals
+        quote: Minnesota has chosen work-based learning (5S3) as our Perkins quality indicator.
+- key: 113(b)(3)(A)(i)(I)
+  guide: II.D.2
+  topic: State determined performance levels for each year
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan-app-i
+        heading: Table 1 Proposed Perkins Performance Targets, Secondary
+        quote: '1S1: Four-Year Graduation Rate | >95% | 93.25%'
+      - doc: or-perkins-plan-app-i
+        heading: Table 2 Proposed Perkins Performance Targets, Postsecondary
+        quote: '1P1: Postsecondary Retention and Placement | 80.42% | 83.75%'
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-d
+        heading: Secondary Indicators - 2027
+        quote: 'Indicator/Definition from Perkins 2027 1S1: Four-Year Graduation Rate'
+      - doc: wa-perkins-plan-ii-d
+        heading: Postsecondary Indicators
+        quote: 'Indicator/Definition from Perkins 1P1 Post College:'
+      note: The levels are printed inside the indicator definitions of block d.
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-d
+        heading: State Determined Levels of Performance (D.2.)
+        quote: '1S1: Four-Year Graduation Rate'
+      - doc: wi-perkins-plan-d
+        heading: State Determined Levels of Performance (D.2.)
+        quote: '1P1: Post-Program Placement'
+    minnesota:
+      coverage: partial
+      answers:
+      - doc: mn-perkins-plan-d
+        heading: State Determined Performance Levels (SDPL) Form
+        quote: '1S1: Graduation Rate (four-year) | 92.21% | 54.95%'
+      - doc: mn-perkins-plan-d
+        heading: Determining Secondary SDPLs
+        quote: Several methodologies were explored for determining secondary SDPLs for grant years 5 through
+          8
+      gap:
+        kind: no-passage
+        text: The SDPL form printed in the plan holds the levels of the original plan (baseline 2020 to
+          2024-25); the levels for program years 2025-2028 are discussed in the text, and no table of
+          their values is held.
+- key: 122(d)(10)
+  guide: II.D.3
+  topic: 'procedure for setting performance levels: public comment, alignment, baseline'
+  states:
+    oregon:
+      coverage: partial
+      answers:
+      - doc: or-perkins-plan-app-a
+        heading: 'Engagement on State Determined Performance Levels:'
+        quote: State staff recruited and convened a special workgroup to help set the State Determined
+          Performance Levels.
+      - doc: or-perkins-plan-app-i
+        heading: Performance Level Analysis & Proposed Targets
+        quote: The average performance of program years 2021-22 and 2022-23
+      gap:
+        kind: no-passage
+        text: Public comment, the process and the baselines are given; alignment with other laws (iii)
+          is not addressed.
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-d
+        heading: Section 122 (d)(10)
+        quote: (a) Following the July 2018 enactment of Perkins V, Washington state submitted a one-year
+          transition plan
+      - doc: wa-perkins-plan-ii-d
+        heading: Section 122 (d)(10)
+        quote: Washington state ensures that the core indicators of performance established by the eligible
+          agency
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-d
+        heading: statutory requirements, and alignment with goals (D.3.a-c.)
+        quote: The Wisconsin secondary levels of performance meet the statutory requirements as outlined
+          in
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-d
+        heading: Calculating SDPLs and Baseline Percentages
+        quote: Minnesota calculated the average actual performance of the two most recently completed
+          program years
+      - doc: mn-perkins-plan-d
+        heading: SDPL Public Comment Process
+        quote: The public comment requirement for determining the program year 2025-2028 SDPLs was combined
+          with the 2024 State Plan public comment process.
+      - doc: mn-perkins-plan-d
+        heading: SDPL Alignment with Federal and State Goals
+        quote: As one of the few states submitting a WIOA Combined State Plan
+- key: 113(b)(3)(B)(iii)
+  guide: II.D.4
+  topic: written response to comments on the performance levels
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan-app-a
+        heading: Oregon Public Comment Overview
+        quote: There were no comments received during the sixty-day public comment period.
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-d
+        heading: PLAN CONTENT Section 113(b)(3)(B)
+        quote: No comments were received.
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-d
+        heading: Response to Comments on the State Determined Levels of Performance (D.4.)
+        quote: We received no public comments for the PY2026-27 SDPL.
+      - doc: wi-perkins-plan-app-a
+        heading: 'Appendix A: Summary of Public Comments and the State Board’s Response'
+        quote: Public Comment Participation
+    minnesota:
+      coverage: answered
+      answers:
+      - doc: mn-perkins-plan-d
+        heading: Do the proposed state performance levels meet the requirements of the law?
+        quote: Feedback via Public Comment Process | State Response
+      - doc: mn-perkins-plan-d
+        heading: SDPL Alignment with Federal and State Goals
+        quote: 18 total comments were received over the 30-day period for the three proposed questions.
+- key: 122(d)(11)
+  guide: II.D.5
+  topic: addressing disparities or gaps in performance
+  states:
+    oregon:
+      coverage: partial
+      answers:
+      - doc: or-perkins-plan
+        heading: Accountability
+        quote: In the event any of the performance elements fall short, state level improvement plans
+          will be developed and monitored
+      gap:
+        kind: no-passage
+        text: State-level improvement plans are promised when performance falls short; there is no added
+          action before the third program year.
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-d
+        heading: Section 122(d)(11)
+        quote: If a district/STEC/skill center fails to meet the state target by at least 90%
+      - doc: wa-perkins-plan-ii-d
+        heading: Section 122(d)(11)
+        quote: If a college fails to meet its negotiated target on one or more performance indicators
+    wisconsin:
+      coverage: partial
+      answers:
+      - doc: wi-perkins-plan-d
+        heading: Process for Addressing Disparities or Gaps in Performance (D.5.)
+        quote: DPI will use data on the core indicators of performance to identify disparities or gaps
+          in
+      gap:
+        kind: no-passage
+        text: DPI and WTCS describe gap analysis and supports; there is no added action before the third
+          program year when progress is not made.
+    minnesota:
+      coverage: partial
+      answers:
+      - doc: mn-perkins-plan-d
+        heading: Priorities
+        quote: Both Minnesota State and the Minnesota Department of Education are committed to addressing
+          disparities or gaps in performance of our students.
+      gap:
+        kind: no-passage
+        text: Secondary and postsecondary gap reports and equity priorities are described; there is no
+          added action before the third program year when progress is not made.
+- key: 122(a)(4), 122(d)(13)
+  guide: III.A
+  topic: statutory assurances
+  states:
+    oregon:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The statutory assurances is filed in ED''s Perkins Web Portal, which serves only a log-in
+          page; the seed entry or-perkins-plan-portal is a stub until the exports are obtained (spec,
+          Perkins plans 4; #11).'
+        stub: or-perkins-plan-portal
+    washington:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The assurance forms are filed in ED''s Perkins Web Portal; the seed entry wa-perkins-plan-portal
+          is a stub until the exports are obtained (spec, Perkins plans 4; #11).'
+        stub: wa-perkins-plan-portal
+      related:
+      - doc: wa-perkins-plan-ii-d
+        heading: Section 122(d)(13)
+        quote: The Workforce Board will upload and sign electronically all required assurance forms into
+          the Perkins portal website
+        why: A statement that the forms will be filed in the portal, not the assurances.
+      note: The held plan labels the row Section 122(d)(13).
+    wisconsin:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The assurances are filed in ED''s Perkins Web Portal; the 91-page plan file encloses none.
+          The seed entry wi-perkins-plan-portal is a stub until the exports are obtained (spec, Perkins
+          plans 4; #11).'
+        stub: wi-perkins-plan-portal
+      related:
+      - doc: wi-perkins-plan-cover
+        heading: 'By signing this document, the eligible entity, through its authorized representative,
+          agrees:'
+        quote: To the assurances, certifications, and other forms enclosed in its State plan submission;
+        why: The cover's agreement to assurances that are not enclosed in the held file.
+    minnesota:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The statutory assurances is filed in ED''s Perkins Web Portal, which serves only a log-in
+          page; the seed entry mn-perkins-plan-portal is a stub until the exports are obtained (spec,
+          Perkins plans 4; #11).'
+        stub: mn-perkins-plan-portal
+- key: Guide III.B
+  guide: III.B
+  topic: EDGAR certifications (no statutory citation printed)
+  states:
+    oregon:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The EDGAR certifications is filed in ED''s Perkins Web Portal, which serves only a log-in
+          page; the seed entry or-perkins-plan-portal is a stub until the exports are obtained (spec,
+          Perkins plans 4; #11).'
+        stub: or-perkins-plan-portal
+    washington:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The EDGAR certifications is filed in ED''s Perkins Web Portal, which serves only a log-in
+          page; the seed entry wa-perkins-plan-portal is a stub until the exports are obtained (spec,
+          Perkins plans 4; #11).'
+        stub: wa-perkins-plan-portal
+    wisconsin:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The EDGAR certifications is filed in ED''s Perkins Web Portal, which serves only a log-in
+          page; the seed entry wi-perkins-plan-portal is a stub until the exports are obtained (spec,
+          Perkins plans 4; #11).'
+        stub: wi-perkins-plan-portal
+    minnesota:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The EDGAR certifications is filed in ED''s Perkins Web Portal, which serves only a log-in
+          page; the seed entry mn-perkins-plan-portal is a stub until the exports are obtained (spec,
+          Perkins plans 4; #11).'
+        stub: mn-perkins-plan-portal
+- key: Guide III.C
+  guide: III.C
+  topic: 'other forms: SF 424B, SF LLL, ED 80-0013, GEPA 427 (no statutory citation printed)'
+  states:
+    oregon:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The other forms (SF 424B, SF LLL, ED 80-0013, GEPA 427) is filed in ED''s Perkins Web Portal,
+          which serves only a log-in page; the seed entry or-perkins-plan-portal is a stub until the exports
+          are obtained (spec, Perkins plans 4; #11).'
+        stub: or-perkins-plan-portal
+    washington:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The other forms (SF 424B, SF LLL, ED 80-0013, GEPA 427) is filed in ED''s Perkins Web Portal,
+          which serves only a log-in page; the seed entry wa-perkins-plan-portal is a stub until the exports
+          are obtained (spec, Perkins plans 4; #11).'
+        stub: wa-perkins-plan-portal
+    wisconsin:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The other forms (SF 424B, SF LLL, ED 80-0013, GEPA 427) is filed in ED''s Perkins Web Portal,
+          which serves only a log-in page; the seed entry wi-perkins-plan-portal is a stub until the exports
+          are obtained (spec, Perkins plans 4; #11).'
+        stub: wi-perkins-plan-portal
+    minnesota:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The other forms (SF 424B, SF LLL, ED 80-0013, GEPA 427) is filed in ED''s Perkins Web Portal,
+          which serves only a log-in page; the seed entry mn-perkins-plan-portal is a stub until the exports
+          are obtained (spec, Perkins plans 4; #11).'
+        stub: mn-perkins-plan-portal
+- key: '112'
+  guide: IV
+  topic: budget form
+  states:
+    oregon:
+      coverage: partial
+      answers:
+      - doc: or-perkins-plan-app-h
+        heading: 'Appendix H: Perkins Budget'
+        quote: 'Fiscal Year (FY): 2023'
+      gap:
+        kind: stub
+        text: The posted budget form is the FY 2023 form; the current budget is filed in the Perkins Web
+          Portal (stub or-perkins-plan-portal).
+        stub: or-perkins-plan-portal
+    washington:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The budget form is filed in ED''s Perkins Web Portal, which serves only a log-in page;
+          the seed entry wa-perkins-plan-portal is a stub until the exports are obtained (spec, Perkins
+          plans 4; #11).'
+        stub: wa-perkins-plan-portal
+    wisconsin:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The 14-line budget form is filed in ED''s Perkins Web Portal; the seed entry wi-perkins-plan-portal
+          is a stub (spec, Perkins plans 4; #11).'
+        stub: wi-perkins-plan-portal
+      related:
+      - doc: wi-perkins-plan-app-c
+        heading: 'Appendix C: FY 2023-24 Postsecondary Basic Grant Planning Amounts'
+        quote: 'Appendix C: FY 2023-24 Postsecondary Basic Grant Planning Amounts'
+        why: Allocation amounts by college, not the budget form.
+    minnesota:
+      coverage: none
+      gap:
+        kind: stub
+        text: 'The budget form is filed in ED''s Perkins Web Portal, which serves only a log-in page;
+          the seed entry mn-perkins-plan-portal is a stub until the exports are obtained (spec, Perkins
+          plans 4; #11).'
+        stub: mn-perkins-plan-portal
+- key: 113(b)
+  guide: V
+  topic: SDPL form with the indicator levels by year
+  states:
+    oregon:
+      coverage: answered
+      answers:
+      - doc: or-perkins-plan-app-i
+        heading: Table 1 Proposed Perkins Performance Targets, Secondary
+        quote: '1S1: Four-Year Graduation Rate | >95% | 93.25%'
+      - doc: or-perkins-plan-app-i
+        heading: Table 2 Proposed Perkins Performance Targets, Postsecondary
+        quote: '3P1: Nontraditional Program Enrollment | 19.10% | 19.15%'
+    washington:
+      coverage: answered
+      answers:
+      - doc: wa-perkins-plan-ii-d
+        heading: Secondary Indicators - 2027
+        quote: 'Indicator/Definition from Perkins 2027 1S1: Four-Year Graduation Rate'
+      - doc: wa-perkins-plan-ii-d
+        heading: Postsecondary Indicators
+        quote: 'Indicator/Definition from Perkins 3P1 Post College:'
+      note: No separate form; the levels are inside the indicator definitions of block d. The FY 2025
+        portal export that printed the forms is not held.
+    wisconsin:
+      coverage: answered
+      answers:
+      - doc: wi-perkins-plan-d
+        heading: State Determined Levels of Performance (D.2.)
+        quote: '3P1: Non-traditional Program Concentration'
+      note: No separate form; the levels are the tables of block D.2.
+    minnesota:
+      coverage: partial
+      answers:
+      - doc: mn-perkins-plan-d
+        heading: State Determined Performance Levels (SDPL) Form
+        quote: '3P1: Nontraditional Program Enrollment | 13.98% | 14.00%'
+      gap:
+        kind: no-passage
+        text: The SDPL form printed in the plan holds the levels of the original plan (baseline 2020 to
+          2024-25); the current form for program years 2025-2028 is not held.
