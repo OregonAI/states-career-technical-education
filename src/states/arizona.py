@@ -7,6 +7,8 @@ from __future__ import annotations
 import html as html_mod
 import re
 
+from src import html_reader
+
 
 def _squash_line(s: str) -> str:
     return " ".join(html_mod.unescape(s).replace("\xa0", " ").split())
@@ -17,7 +19,7 @@ _HEADING = re.compile(r"\s*<font color=\"?GREEN\"?>\s*\d+-\d+(?:\.\d+)?\s*\.?\s*
 
 def azleg_html_to_text(raw: bytes) -> str:
     """The section's heading line and one line per `<p>` paragraph of the page."""
-    page = raw.decode("utf-8")
+    page = html_reader.decode(raw)
     raw_paras = re.findall(r"<p\b[^>]*>(.*?)</p>", page, flags=re.S | re.I)
     if not raw_paras or not _HEADING.match(raw_paras[0]):
         raise ValueError("Arizona page has no section heading (the Legislature's green section number): the page "
