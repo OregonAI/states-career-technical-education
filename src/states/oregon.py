@@ -5,16 +5,11 @@ reader are adapted from OregonAI/states-government-it `src/ingest_common.py` and
 from __future__ import annotations
 
 import datetime
-import html as html_mod
 import re
 
 from src import html_reader as hr
 from src.ingest_common import _squash
 from src.states import UNHANDLED
-
-
-def _clean_line(s: str) -> str:
-    return " ".join(html_mod.unescape(s).replace("\xa0", " ").split())
 
 
 # ---- ORS: the Legislative Counsel's chapter page -------------------------------------------
@@ -82,20 +77,14 @@ def oar_html_to_text(raw: bytes) -> str:
         raise ValueError("OAR page has no #content region: the page layout changed")
     start = page.index(">", start) + 1               # after the opening tag
     end = page.rindex("<", 0, end)                   # before the footer's opening tag
-    region = re.sub(r"<(script|style).*?</\1>", " ", page[start:end], flags=re.S | re.I)
-    region = re.sub(r"<div class='rule_div'>", "\n\x00", region)
-    region = re.sub(r"<br\s*/?>|</?(p|div|h[1-6])\b[^>]*>", "\n", region, flags=re.I)
-    region = re.sub(r"<[^>]+>", "", region)
     out: list[str] = []
-    for raw_line in region.split("\n"):
-        marked = raw_line.startswith("\x00")
-        line = _clean_line(raw_line.replace("\x00", ""))
-        if line == _BOOKMARK:
-            continue
-        if marked and out:
-            out.append("")
-        if line:
-            out.append(line)
+    for i, segment in enumerate(page[start:end].split("<div class='rule_div'>")):     # each rule of a division starts one
+        if i and out:
+            out.append("")                          # a blank line before each rule of a division
+        for line in hr.render(hr.parse_text(segment)):          # the shared tree reader (#116): scripts and styles are not text
+            line = " ".join(line.split())
+            if line and line != _BOOKMARK:
+                out.append(line)
     return "\n".join(out) + "\n"
 
 
