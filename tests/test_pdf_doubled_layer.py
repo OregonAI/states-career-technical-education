@@ -112,3 +112,17 @@ def test_a_page_of_invisible_text_with_no_visible_twin_is_left_exactly_as_pdftot
     layout = subprocess.run(["pdftotext", "-layout", str(path), "-"], capture_output=True, check=True).stdout.decode("utf-8")
     plain = "\n".join(l.rstrip() for l in layout.replace("\f", "\n").split("\n"))     # what pdf_to_text always does
     assert pdf_to_text(path.read_bytes()) == re.sub(r"\n{3,}", "\n\n", plain).strip("\n") + "\n"
+
+
+@pytest.mark.parametrize("tool", ["_xml_pages", "_bbox_pages"])
+def test_a_pdf_poppler_cannot_read_with_its_other_tools_is_refused_not_read_unchecked(monkeypatch, tool):
+    """`pdftotext -layout` reads the file but `pdftohtml` or `pdftotext -bbox` fails on it: the checks cannot run, so the
+    reader refuses (the entry stays a stub) and never publishes the text without them."""
+    from src import pdf_pages
+
+    def fails(raw):
+        raise subprocess.CalledProcessError(1, "pdftohtml")
+
+    monkeypatch.setattr(pdf_pages, tool, fails)
+    with pytest.raises(ValueError, match="stub"):
+        pdf_to_text((PAGES / "co-pathways-page-21.pdf").read_bytes())

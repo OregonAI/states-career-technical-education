@@ -282,3 +282,10 @@ def test_a_page_the_reader_leaves_alone_is_still_the_page_pdftotext_prints(name)
     plain = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True, check=True).stdout.decode("utf-8")
     assert perkins_pdf.layout_pages(raw) == plain.split("\f")[:-1]
 
+
+
+def test_pdftohtml_xml_can_be_asked_for_points(tmp_path):
+    """`zoom=1` makes the XML's units points (the shared PDF reader needs that); with no zoom it is poppler's default 1.5."""
+    import re
+    height = lambda xml: int(re.search(r'<page number="1" position="absolute" top="0" left="0" height="(\d+)"', xml).group(1))
+    assert height(perkins_pdf.pdftohtml_xml(PLAN, zoom=1)) * 1.5 == pytest.approx(height(perkins_pdf.pdftohtml_xml(PLAN)), abs=2)

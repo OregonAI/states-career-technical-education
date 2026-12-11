@@ -23,11 +23,10 @@ from __future__ import annotations
 import html as html_mod
 import re
 import subprocess
-import tempfile
 from collections import Counter
-from pathlib import Path
 from typing import NamedTuple
 
+from src import perkins_pdf
 from src.ingest_common import _LIGATURES
 
 _EDGE = 1.0           # points added to each side of a band so that the whole line is inside it
@@ -63,11 +62,7 @@ class Element(NamedTuple):
 
 def _xml_pages(raw: bytes) -> list[list[Element]]:
     """The text elements of every page. A font is invisible when its fontspec has an opacity of 0."""
-    with tempfile.TemporaryDirectory() as tmp:               # pdftohtml cannot read standard input
-        pdf = Path(tmp) / "in.pdf"
-        pdf.write_bytes(raw)
-        xml = subprocess.run(["pdftohtml", "-xml", "-i", "-zoom", "1", "-stdout", str(pdf)], capture_output=True,
-                             check=True).stdout.decode("utf-8", "replace")
+    xml = perkins_pdf.pdftohtml_xml(raw, zoom=1)
     pages: list[list[Element]] = []
     invisible: set[str] = set()
     for m in re.finditer(r'<page number="\d+"|<fontspec ([^>]*)/?>|<text ([^>]*)>(.*?)</text>', xml, flags=re.S):
@@ -160,13 +155,6 @@ def _crop(raw: bytes, page: int, top: float, bottom: float, left: float, right: 
                           capture_output=True, check=True).stdout.decode("utf-8", "replace")
     text = text.translate(str.maketrans(_LIGATURES)).replace("\f", "")
     return "\n".join(line.rstrip() for line in text.split("\n")).strip("\n")
-
-
-def _page_width(raw: bytes, page: int) -> float:
-    out = subprocess.run(["pdfinfo", "-f", str(page), "-l", str(page), "-"], input=raw, capture_output=True,
-                         check=True).stdout.decode("utf-8", "replace")
-    m = re.search(rf"Page\s+{page} size:\s+([\d.]+) x ([\d.]+)", out)
-    return float(m.group(1)) if m else 0.0
 
 
 class _Word(NamedTuple):
@@ -298,8 +286,9 @@ def repair_pages(raw: bytes, pages: list[str]) -> list[str]:
     try:
         xml_pages = _xml_pages(raw)
         bbox_pages = _bbox_pages(raw)
-    except subprocess.CalledProcessError:       # a file poppler's other tools cannot open: read as pdftotext -layout read it
-        return pages
+    except subprocess.CalledProcessError as e:  # pdftotext -layout read the file but its other tools cannot: the checks cannot run
+        raise ValueError(f"poppler's pdftohtml or pdftotext -bbox cannot read the PDF ({e}), so a doubled text layer or two "
+                         "panels cannot be ruled out: make the entry a stub") from None
     result = list(pages)
     for n, elements in enumerate(xml_pages, 1):
         bands = _doubled_bands(elements)

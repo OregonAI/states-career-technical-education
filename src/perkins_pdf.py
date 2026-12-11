@@ -39,13 +39,14 @@ def layout_pages(raw: bytes) -> list[str]:
     return pages
 
 
-def pdftohtml_xml(raw: bytes) -> str:
-    """`pdftohtml -xml`: every piece of text with its position and font."""
+def pdftohtml_xml(raw: bytes, zoom: float | None = None) -> str:
+    """`pdftohtml -xml`: every piece of text with its position and font. `zoom=1` makes the units points (poppler's default
+    is 1.5)."""
     with tempfile.TemporaryDirectory() as tmp:                 # pdftohtml cannot read standard input
         pdf = Path(tmp) / "plan.pdf"
         pdf.write_bytes(raw)
-        return subprocess.run(["pdftohtml", "-xml", "-i", "-stdout", str(pdf)], capture_output=True,
-                              check=True).stdout.decode("utf-8", "replace")
+        return subprocess.run(["pdftohtml", "-xml", "-i", *(["-zoom", str(zoom)] if zoom else []), "-stdout", str(pdf)],
+                              capture_output=True, check=True).stdout.decode("utf-8", "replace")
 
 
 class Element(NamedTuple):
