@@ -26,6 +26,7 @@ def note_questions() -> dict:
         level = re.search(r"^\*\*Level:\*\* (.+?)\. \*\*Tags:\*\* (.+?)\. \*\*From 03", block, re.M)
         question = re.search(r"^\*\*Question\.\*\* (.+)$", block, re.M)
         out[number] = {"text": question.group(1).strip(), "level": level.group(1),
+                       "heading": re.match(r"\d+\. (.+)", block).group(1).strip(),
                        "tags": re.findall(r"`([a-z-]+)`", level.group(2))}
     return out
 
@@ -52,6 +53,13 @@ def test_each_question_carries_the_notes_tags_and_level_from_the_repos_vocabular
         assert q["tags"] == want[n]["tags"], n
         assert q["level"] == LEVEL_WORDS[want[n]["level"]], n
         assert set(q["tags"]) | set(q["level"]) <= vocabulary, n
+
+
+def test_each_question_carries_the_notes_short_heading_verbatim():
+    want = note_questions()
+    for q in committed_questions():
+        assert q["heading"] == want[q["number"]]["heading"], q["number"]
+    assert want[2]["heading"] == "Secondary and postsecondary shares of Perkins formula funds"
 
 
 # ---- a tiny corpus with real documents on disk -------------------------------------------------------
@@ -116,12 +124,12 @@ def make_repo(tmp_path: Path) -> Path:
                     {"id": "watch-or-index", "watch_only": True}],
         "left_out": [{"text": "Oregon agreement with the community colleges: a form, not a document."}]}))
     (seed / "washington.yml").write_text(yaml.safe_dump({"sources": [{"id": "wa-a"}]}))
-    questions = [{"number": 1, "text": "career and technical education program of study approved", "tags": [],
-                  "level": []},
-                 {"number": 2, "text": "community colleges report work-based learning placements", "tags": [],
-                  "level": []},
-                 {"number": 3, "text": "state board for community and technical colleges approves", "tags": [],
-                  "level": []}]
+    questions = [{"number": 1, "text": "career and technical education program of study approved",
+                  "heading": "program of study", "tags": [], "level": []},
+                 {"number": 2, "text": "community colleges report work-based learning placements",
+                  "heading": "work-based learning", "tags": [], "level": []},
+                 {"number": 3, "text": "state board for community and technical colleges approves",
+                  "heading": "state board", "tags": [], "level": []}]
     (root / "_meta" / "eval" / "questions.yml").write_text(yaml.safe_dump({"questions": questions}))
     write_expected(root, "oregon", [
         entry(1, "or-a", "approve each career and technical education  program of study"),
@@ -441,3 +449,128 @@ def test_the_committed_baseline_records_the_four_pilot_states_and_a_cutoff_of_fi
     base = json.loads((REPO / "_meta" / "eval" / "baseline.json").read_text())
     assert base["cutoff"] == 5 and base["mode"] == "keyword"
     assert sorted(base["per_state"]) == ["minnesota", "oregon", "washington", "wisconsin"]
+
+
+# ---- the number: keyword leg split, the headings leg, and the baseline that covers both -------------------
+
+def junk_question_texts(repo):
+    q = repo / "_meta" / "eval" / "questions.yml"
+    d = yaml.safe_load(q.read_text())
+    for x in d["questions"]:
+        x["text"] = "zzzz qqqq unmatched words"
+    q.write_text(yaml.safe_dump(d))
+
+
+def test_a_question_without_a_heading_is_named(repo):
+    q = repo / "_meta" / "eval" / "questions.yml"
+    d = yaml.safe_load(q.read_text())
+    d["questions"][0].pop("heading")
+    q.write_text(yaml.safe_dump(d))
+    assert any("heading" in e and "1" in e for e in ev.validate(repo))
+
+
+def test_the_headings_leg_queries_with_the_short_heading_not_the_question(repo):
+    junk_question_texts(repo)
+    full = ev.run_leg(repo, "keyword", cutoff=5)
+    short = ev.run_leg(repo, "keyword", cutoff=5, query="heading")
+    assert full["overall"]["passed"] == 0 and short["overall"] == {"passed": 3, "cells": 3}
+    assert short["query"] == "heading" and full["query"] == "question"
+
+
+def test_misses_split_into_nothing_returned_and_other_documents_returned(repo):
+    junk_question_texts(repo)                                   # three cells, all return nothing
+    res = ev.run_leg(repo, "keyword", cutoff=5)
+    assert res["split"] == {"hit": 0, "nothing_returned": 3, "other_returned": 0}
+    q = repo / "_meta" / "eval" / "questions.yml"
+    d = yaml.safe_load(q.read_text())
+    d["questions"][0]["text"] = "work-based learning placements"  # returns or-b, not the expected or-a
+    q.write_text(yaml.safe_dump(d))
+    res = ev.run_leg(repo, "keyword", cutoff=5)
+    assert res["split"] == {"hit": 0, "nothing_returned": 2, "other_returned": 1}
+
+
+def test_the_printed_leg_names_the_split_and_the_query(repo, capsys):
+    write_baseline(repo)
+    assert ev.main(["--check"], root=repo) == 0
+    out = capsys.readouterr().out
+    assert "nothing returned" in out and "other documents returned" in out
+    assert "full question" in out and "short headings" in out
+
+
+def test_baseline_covers_both_keyword_legs(repo):
+    base = ev.build_baseline(repo)
+    assert base["cells"]["oregon"]["1"]["passed"] is True
+    heads = base["headings_leg"]
+    assert heads["query"] == "heading" and heads["overall"] == {"passed": 3, "cells": 3}
+    assert heads["cells"]["washington"]["3"]["passed"] is True
+
+
+def test_check_fails_on_a_regression_in_the_headings_leg(repo):
+    write_baseline(repo)
+    q = repo / "_meta" / "eval" / "questions.yml"
+    d = yaml.safe_load(q.read_text())
+    d["questions"][0]["heading"] = "zzzz"
+    q.write_text(yaml.safe_dump(d))
+    write_baseline_keep = ev._fingerprint(repo)
+    import json
+    b = json.loads((repo / "_meta" / "eval" / "baseline.json").read_text())
+    b["expected_fingerprint"] = write_baseline_keep           # the headings changed, the rest is current
+    (repo / "_meta" / "eval" / "baseline.json").write_text(json.dumps(b))
+    errs = ev.check(repo)[0]
+    assert any("regression" in e and "headings" in e and "question 1" in e for e in errs)
+
+
+def test_the_docs_say_the_hybrid_leg_has_not_been_run_and_item_one_is_not_met():
+    text = (REPO / "_meta" / "CLAUDE.md").read_text() + (REPO / "changelog.d" / "shared-eval-questions.md").read_text()
+    low = " ".join(text.lower().split())
+    assert "hybrid leg" in low and "has not been run" in low and "done item 1 is not met" in low
+    assert "do not compare" in low and "sibling" in low
+
+
+# ---- the gate on --write-baseline --------------------------------------------------------------------
+
+def crowd_out_oregon_q1(repo):
+    for i in range(6):
+        write_doc(repo, "oregon", f"or-y{i}", "career and technical education program of study approved " * 9)
+
+
+def test_write_baseline_refuses_a_cell_that_flips_from_pass_to_fail(repo, capsys):
+    import json
+    assert ev.main(["--write-baseline"], root=repo) == 0
+    before = (repo / "_meta" / "eval" / "baseline.json").read_text()
+    crowd_out_oregon_q1(repo)
+    assert ev.main(["--write-baseline"], root=repo) == 1
+    out = capsys.readouterr().out
+    assert "oregon" in out and "question 1" in out and "--accept-regressions" in out
+    assert (repo / "_meta" / "eval" / "baseline.json").read_text() == before
+
+
+def test_write_baseline_accepts_a_flip_when_asked(repo):
+    import json
+    assert ev.main(["--write-baseline"], root=repo) == 0
+    crowd_out_oregon_q1(repo)
+    assert ev.main(["--write-baseline", "--accept-regressions"], root=repo) == 0
+    base = json.loads((repo / "_meta" / "eval" / "baseline.json").read_text())
+    assert base["cells"]["oregon"]["1"]["passed"] is False
+
+
+def test_write_baseline_names_a_flip_in_the_headings_leg_too(repo, capsys):
+    assert ev.main(["--write-baseline"], root=repo) == 0
+    q = repo / "_meta" / "eval" / "questions.yml"
+    d = yaml.safe_load(q.read_text())
+    d["questions"][1]["heading"] = "zzzz"
+    q.write_text(yaml.safe_dump(d))
+    assert ev.main(["--write-baseline"], root=repo) == 1
+    out = capsys.readouterr().out
+    assert "headings" in out and "question 2" in out
+
+
+def test_write_baseline_without_an_earlier_baseline_is_not_a_flip(repo):
+    junk_question_texts(repo)
+    assert ev.main(["--write-baseline"], root=repo) == 0
+
+
+def test_write_baseline_allows_a_cell_that_was_failing_and_still_fails(repo):
+    junk_question_texts(repo)
+    assert ev.main(["--write-baseline"], root=repo) == 0
+    assert ev.main(["--write-baseline"], root=repo) == 0

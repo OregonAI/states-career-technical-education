@@ -1,9 +1,11 @@
 # The 24 analyst questions, copied verbatim from docs/research/05-analyst-questions.md section 3 (the
 # **Question.** line of each Qn). tags and level come from that note's Level and Tags line, in the repo's
-# own vocabulary (_meta/domain.yml). tests/test_eval_questions.py keeps this file equal to the note.
+# own vocabulary (_meta/domain.yml). `heading` is the note's short title of the question (`### Qn. <heading>`),
+# the query of the second, labelled keyword leg. tests/test_eval_questions.py keeps this file equal to the note.
 questions:
 - number: 1
   text: Which body is the Perkins eligible agency, which agency administers postsecondary CTE, by what instrument (statute, delegation agreement, memorandum of understanding) is the work split between the K-12 and postsecondary sides, and what role does the postsecondary agency's board have in the plan?
+  heading: "Who runs CTE at each level, and by what instrument"
   tags:
   - governance
   level:
@@ -11,6 +13,7 @@ questions:
   - level-postsecondary
 - number: 2
   text: How does each state split Perkins local formula funds between secondary and postsecondary recipients, and what reason does its plan give?
+  heading: "Secondary and postsecondary shares of Perkins formula funds"
   tags:
   - funding
   level:
@@ -18,30 +21,35 @@ questions:
   - level-postsecondary
 - number: 3
   text: Does the state fund postsecondary CTE separately from its general community college formula (a weight for high-cost CTE programs, CTE reimbursement, equipment or program grants), and how is the amount set?
+  heading: "State funding for postsecondary CTE outside the general formula"
   tags:
   - funding
   level:
   - level-postsecondary
 - number: 4
   text: What state funding supports secondary CTE programs beyond Perkins (a per-student weight, cost reimbursement, categorical or competitive grants), and how is it distributed?
+  heading: "State money for secondary CTE beyond Perkins"
   tags:
   - funding
   level:
   - level-secondary
 - number: 5
   text: 'Which body approves new postsecondary CTE certificates and associate of applied science programs, and what must a college show: labor market analysis, employer advisory input, wage or demand thresholds, access for special populations?'
+  heading: "Approval of new postsecondary CTE programs"
   tags:
   - program-approval
   level:
   - level-postsecondary
 - number: 6
   text: 'How do states review approved postsecondary CTE programs: periodic re-approval, closure for low enrollment or poor outcomes, and limits on duplicating a program already offered in the region?'
+  heading: "Review of existing postsecondary CTE programs and duplication"
   tags:
   - program-approval
   level:
   - level-postsecondary
 - number: 7
   text: When a CTE program leads to a licensed or certified occupation, what does state approval require from the licensing board, and does the state rely on accreditor review or run its own?
+  heading: "Licensing boards and accreditation in CTE program approval"
   tags:
   - program-approval
   - credentials
@@ -49,6 +57,7 @@ questions:
   - level-postsecondary
 - number: 8
   text: For Workforce Pell, which body acts for the Governor, how does it consult the state workforce board, how does it define high-skill, high-wage and in-demand occupations, and what credential tests (stackable, portable, employer-validated) does it apply?
+  heading: "Workforce Pell program approval"
   tags:
   - program-approval
   - credentials
@@ -57,6 +66,7 @@ questions:
   - level-postsecondary
 - number: 9
   text: How does each state define a CTE program of study (size, scope and quality; the required link from high school courses to a postsecondary credential), who approves the secondary component, does approval gate state CTE funding, and does the state publish statewide model programs of study?
+  heading: "What a program of study is, and who approves the secondary part"
   tags:
   - programs-of-study
   - program-approval
@@ -65,6 +75,7 @@ questions:
   - level-postsecondary
 - number: 10
   text: Which states have adopted the 2024 modernized National Career Clusters Framework to organize programs of study, on what timeline, and how did they crosswalk existing programs?
+  heading: "Adoption of the modernized Career Clusters"
   tags:
   - programs-of-study
   level:
@@ -72,6 +83,7 @@ questions:
   - level-postsecondary
 - number: 11
   text: Does the state keep an approved list of industry-recognized credentials or credentials of value; who approves it, on what tests (employer validation, wages, demand, portability), how often is it revalidated, and what is it used for (funding, accountability, graduation, aid eligibility)?
+  heading: "Approved lists of industry-recognized credentials"
   tags:
   - credentials
   level:
@@ -79,6 +91,7 @@ questions:
   - level-postsecondary
 - number: 12
   text: Must colleges award credit toward CTE certificates and degrees for industry credentials, apprenticeship or military training; is there a statewide crosswalk; and does that credit transfer between colleges?
+  heading: "Credit for industry credentials and other prior learning in CTE programs"
   tags:
   - credit-transfer
   - credentials
@@ -86,6 +99,7 @@ questions:
   - level-postsecondary
 - number: 13
   text: How do community colleges deliver and credit related instruction for registered apprentices, and can a completed apprenticeship count toward an associate degree?
+  heading: "Apprenticeship related instruction and associate degrees"
   tags:
   - work-based-learning
   - credit-transfer
@@ -93,6 +107,7 @@ questions:
   - level-postsecondary
 - number: 14
   text: 'How do states build youth apprenticeship and pre-apprenticeship into secondary CTE programs of study: eligibility, high school credit, which agency runs it, and what credential a student gets who graduates before finishing?'
+  heading: "Youth apprenticeship and pre-apprenticeship inside secondary CTE"
   tags:
   - work-based-learning
   - credentials
@@ -100,6 +115,7 @@ questions:
   - level-secondary
 - number: 15
   text: How does each state define work-based learning in CTE, is it required for program approval or funding, and which secondary program quality indicator did the state choose?
+  heading: "Work-based learning in secondary CTE and the program quality indicator"
   tags:
   - work-based-learning
   - accountability
@@ -107,6 +123,7 @@ questions:
   - level-secondary
 - number: 16
   text: Which rules govern dual or articulated credit for CTE courses, must other colleges accept it, and what must a high school teacher of a CTE dual credit course hold compared with the teacher of an academic one?
+  heading: "CTE dual credit and the teachers who teach it"
   tags:
   - credit-transfer
   - educators
@@ -115,24 +132,28 @@ questions:
   - level-postsecondary
 - number: 17
   text: What must a person show for an entry-level secondary CTE teaching licence, is there a route for people with trade or industry experience and no bachelor's degree, and does the state ease requirements in rural areas?
+  heading: "Secondary CTE teaching licences"
   tags:
   - educators
   level:
   - level-secondary
 - number: 18
   text: What qualifications must postsecondary CTE faculty meet under state rule or system policy, and may industry experience stand in for a degree?
+  heading: "Postsecondary CTE faculty qualifications"
   tags:
   - educators
   level:
   - level-postsecondary
 - number: 19
   text: How does each state measure postsecondary CTE outcomes (placement, credential attainment, earnings), which wage records does it match, can it see graduates who work in another state, and does it publish results by college and program?
+  heading: "Measuring and publishing postsecondary CTE outcomes"
   tags:
   - accountability
   level:
   - level-postsecondary
 - number: 20
   text: Does the state require or fund career exploration or individual career plans in the middle grades, may state CTE funds be spent below grade 9, and who must provide career advising?
+  heading: "Career exploration in the middle grades"
   tags:
   - career-advising
   - programs-of-study
@@ -140,6 +161,7 @@ questions:
   - level-secondary
 - number: 21
   text: How much of state leadership funds goes to CTE in correctional and other State institutions, who delivers postsecondary CTE inside prisons, and how are those programs approved?
+  heading: "CTE in correctional and other State institutions"
   tags:
   - special-populations
   level:
@@ -147,6 +169,7 @@ questions:
   - level-adult
 - number: 22
   text: 'How do states support CTE in rural and remote areas: reserve fund priorities, rural funding supplements, regional CTE centers set up in law (with their governance and capital funding), and the role of community colleges in those centers?'
+  heading: "Rural access, the reserve fund and regional CTE centers"
   tags:
   - funding
   - special-populations
@@ -156,6 +179,7 @@ questions:
   - level-postsecondary
 - number: 23
   text: Which states let students enroll in CTE programs or work-based learning across state lines, by what instrument (statute, interstate or institutional agreement, plan provision), and how are funding, credit and Perkins accountability handled for those students?
+  heading: "CTE across state lines"
   tags:
   - governance
   - funding
@@ -165,6 +189,7 @@ questions:
   - level-postsecondary
 - number: 24
   text: Does the state file Perkins in a WIOA Combined State Plan; if so, which Perkins items does the combined plan carry, which performance measures are shared, and how is alignment with the workforce board's in-demand occupations documented?
+  heading: "Perkins inside a WIOA Combined State Plan"
   tags:
   - governance
   - accountability

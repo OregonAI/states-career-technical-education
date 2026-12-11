@@ -3,7 +3,9 @@
 states-government-it's src/eval_questions.py (its PR #63).
 
   python3 src/eval_questions.py --check             # the gate: offline, keyword leg, no embedder
-  python3 src/eval_questions.py --write-baseline    # record the keyword leg per cell (never by hand)
+  python3 src/eval_questions.py --write-baseline    # record both keyword legs per cell (never by hand);
+                                                    # refuses a cell that flips pass -> fail unless
+                                                    # --accept-regressions is given
   python3 src/eval_questions.py --report [--json F] # keyword leg, and the hybrid leg when it can run
 
 Inputs: `_meta/eval/questions.yml` (the 24 questions, verbatim from docs/research/05-analyst-questions.md,
@@ -17,18 +19,27 @@ quote appears in that document's `## Full text` with whitespace collapsed. `none
 about the CORPUS, never about the state's law: `no-provision-in-held-documents` (the held documents of the
 state hold nothing that answers) or `not-in-corpus` (the instrument that would answer is a stub, a watch
 page or a left-out item of the seed list, cited in `seed`). A reason that says the state itself has no
-provision, law or rule is refused.
+provision, law or rule is refused. Both checks are heuristics: LAW_CLAIM is a narrow phrase match ("Washington
+law is silent" passes it), and a `not-in-corpus` seed reference matches any substring over 12 characters of a left-out
+item's text. The reviewer reads the reason; the check only catches the common slips.
 
 RETRIEVAL (b). For each (state, question) with at least one expected document, the question text as typed is
 run through CorpusFramework.compare (the code path the MCP `compare` tool uses) for that one jurisdiction.
 The cell PASSES when an expected document is among the first CUTOFF hits. CUTOFF is 5, as in
 states-government-it.
 
-LEGS (c). `keyword` is the toolkit's BM25 leg alone. `hybrid` fuses BM25 with the semantic index
-(_meta/embeddings, never committed) and needs the embedder to load; it is never part of the gate.
+LEGS (c). `keyword` is the toolkit's BM25 leg alone. It runs with two queries, both reported and neither the
+pilot's pass: `question` (the full question as typed; the toolkit ANDs every word, so a 30-word question returns
+nothing in most cells) and `heading` (the research note's own short title of the question, verbatim, a
+sensitivity figure). Misses are split into "nothing returned" and "other documents returned": only the second
+says anything about ranking. `hybrid` fuses BM25 with the semantic index
+(_meta/embeddings, never committed) and needs the embedder to load; it is never part of the gate. It has NOT
+been run for this corpus (no embeddings are built).
 
 THE GATE fails when an expected file is invalid, when the baseline is out of date with the questions or the
-expected document ids, or when a cell that passes in `_meta/eval/baseline.json` no longer passes. It does
+expected document ids, or when a cell that passes in `_meta/eval/baseline.json` (either keyword leg) no longer
+passes. `--write-baseline` applies the same test to the old baseline and the new run and exits 1 on a flip,
+unless `--accept-regressions` is given. It does
 not fail because the pass rate is low: the rate is recorded, and that is the result (the same known-failing
 baseline states-government-it uses).
 """
@@ -47,6 +58,8 @@ ROOT = Path(__file__).resolve().parent.parent
 CUTOFF = 5
 SEMANTIC_MODULE = "corpus_toolkit.semantic.search"
 EVAL = Path("_meta") / "eval"
+LEGS = {"question": "full question", "heading": "short headings"}
+HEADINGS_KEY = "headings_leg"      # in baseline.json; the full-question leg stays at the top level
 NONE_KINDS = ("no-provision-in-held-documents", "not-in-corpus")
 # A reason is a statement about the corpus. These say the state's law is silent, which the corpus cannot show.
 LAW_CLAIM = re.compile(
@@ -66,6 +79,12 @@ def _collapse(text: str) -> str:
 def load_questions(root: Path) -> dict[int, str]:
     data = _load_yaml(root / EVAL / "questions.yml")
     return {int(q["number"]): str(q["text"]) for q in data["questions"]}
+
+
+def load_headings(root: Path) -> dict[int, str]:
+    """The note's short title of each question, the query of the second keyword leg."""
+    data = _load_yaml(root / EVAL / "questions.yml")
+    return {int(q["number"]): str(q.get("heading") or "") for q in data["questions"]}
 
 
 def load_expected(root: Path) -> dict[str, dict[int, dict]]:
@@ -145,6 +164,9 @@ def validate(root: Path = ROOT) -> list[str]:
         return [f"cannot read the questions or expected files: {type(e).__name__}: {e}"]
     if not questions:
         return ["_meta/eval/questions.yml holds no questions"]
+    for n, h in sorted(load_headings(root).items()):
+        if not h.strip():
+            errors.append(f"questions.yml: question {n} has no heading")
     if not expected:
         return ["_meta/eval/expected/ holds no expected files"]
     for state, entries in expected.items():
@@ -209,10 +231,22 @@ def _summary(cells: dict) -> dict:
     return {"overall": overall, "per_state": per_state, "per_question": per_question}
 
 
-def run_leg(root: Path = ROOT, mode: str = "keyword", cutoff: int = CUTOFF) -> dict:
+def _split(cells: dict) -> dict:
+    """Hits, misses that returned nothing, and misses that returned other documents."""
+    out = {"hit": 0, "nothing_returned": 0, "other_returned": 0}
+    for qs in cells.values():
+        for cell in qs.values():
+            out["hit" if cell["passed"] else "nothing_returned" if not cell["top"] else "other_returned"] += 1
+    return out
+
+
+def run_leg(root: Path = ROOT, mode: str = "keyword", cutoff: int = CUTOFF, query: str = "question") -> dict:
     """Run one leg. `cells` holds a pass/fail per (state, question) with expected documents; `tops` holds the
-    top ids for every (state, question), expected or not."""
-    base = {"mode": mode, "cutoff": cutoff}
+    top ids for every (state, question), expected or not. `query` is `question` (the full text as typed) or
+    `heading` (the note's short title)."""
+    if query not in LEGS:
+        raise ValueError(f"query must be one of {', '.join(LEGS)}")
+    base = {"mode": mode, "cutoff": cutoff, "query": query}
     if mode == "hybrid":
         if not (root / "_meta" / "embeddings" / "meta.json").exists():
             return {**base, "available": False, "reason": "no _meta/embeddings (the semantic index is not built)"}
@@ -222,7 +256,8 @@ def run_leg(root: Path = ROOT, mode: str = "keyword", cutoff: int = CUTOFF) -> d
                     "the embedder needs torch)"}
     else:
         fw = _framework(root, False)
-    questions, expected = load_questions(root), load_expected(root)
+    questions = load_questions(root) if query == "question" else load_headings(root)
+    expected = load_expected(root)
     cells: dict = {}
     tops: dict = {}
     for state, entries in expected.items():
@@ -236,7 +271,7 @@ def run_leg(root: Path = ROOT, mode: str = "keyword", cutoff: int = CUTOFF) -> d
             ids = [i["id"] for i in (entries.get(n) or {}).get("expected") or []]
             if ids:
                 cells[state][str(n)] = {"passed": any(t in ids for t in top), "top": top, "expected": ids}
-    return {**base, "available": True, "cells": cells, "tops": tops, **_summary(cells)}
+    return {**base, "available": True, "cells": cells, "tops": tops, "split": _split(cells), **_summary(cells)}
 
 
 def _fingerprint(root: Path) -> str:
@@ -244,16 +279,45 @@ def _fingerprint(root: Path) -> str:
     not change it (the quote is validated, not run)."""
     expected = load_expected(root)
     payload = {"questions": {str(n): t for n, t in sorted(load_questions(root).items())},
+               "headings": {str(n): t for n, t in sorted(load_headings(root).items())},
                "expected": {s: {str(n): sorted(i["id"] for i in e.get("expected") or [])
                                 for n, e in sorted(es.items())} for s, es in sorted(expected.items())}}
     return hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest()
 
 
+def _leg_record(res: dict) -> dict:
+    return {"query": res["query"], "overall": res["overall"], "per_state": res["per_state"],
+            "split": res["split"], "cells": res["cells"]}
+
+
 def build_baseline(root: Path = ROOT) -> dict:
-    res = run_leg(root, "keyword", CUTOFF)
-    return {"mode": "keyword", "cutoff": CUTOFF, "query": "the question text as typed, one jurisdiction at a time",
+    res = run_leg(root, "keyword", CUTOFF, "question")
+    heads = run_leg(root, "keyword", CUTOFF, "heading")
+    return {"mode": "keyword", "cutoff": CUTOFF,
+            "query": "question: the question text as typed, one jurisdiction at a time",
             "expected_fingerprint": _fingerprint(root), "overall": res["overall"],
-            "per_state": res["per_state"], "cells": res["cells"]}
+            "per_state": res["per_state"], "split": res["split"], "cells": res["cells"],
+            HEADINGS_KEY: {**_leg_record(heads), "query": "heading"}}
+
+
+def regressions(old_cells: dict, now_cells: dict, query: str, how: str) -> list[str]:
+    """Cells that pass in `old_cells` and do not pass in `now_cells`."""
+    out = []
+    for state, qs in old_cells.items():
+        for n, was in qs.items():
+            now = now_cells.get(state, {}).get(n)
+            if was["passed"] and not (now and now["passed"]):
+                out.append(f"regression ({LEGS[query]} leg): {state} question {n} passed {how} and no longer "
+                           f"does (expected {was['expected']}, top now {now['top'] if now else None})")
+    return out
+
+
+def baseline_regressions(old: dict, new: dict) -> list[str]:
+    out = regressions(old.get("cells", {}), new["cells"], "question", "in the old baseline")
+    if HEADINGS_KEY in old:
+        out += regressions(old[HEADINGS_KEY]["cells"], new[HEADINGS_KEY]["cells"], "heading",
+                           "in the old baseline")
+    return out
 
 
 def check(root: Path = ROOT) -> tuple[list[str], dict]:
@@ -264,17 +328,15 @@ def check(root: Path = ROOT) -> tuple[list[str], dict]:
     if not path.exists():
         return [f"{EVAL / 'baseline.json'} is missing: run python3 src/eval_questions.py --write-baseline"], {}
     base = json.loads(path.read_text(encoding="utf-8"))
-    if base.get("cutoff") != CUTOFF or base.get("expected_fingerprint") != _fingerprint(root):
+    if (base.get("cutoff") != CUTOFF or base.get("expected_fingerprint") != _fingerprint(root)
+            or HEADINGS_KEY not in base):
         return ["the baseline is out of date with the questions or the expected files: "
                 "run python3 src/eval_questions.py --write-baseline and commit it"], {}
-    res = run_leg(root, "keyword", CUTOFF)
-    for state, qs in base["cells"].items():
-        for n, was in qs.items():
-            now = res["cells"].get(state, {}).get(n)
-            if was["passed"] and not (now and now["passed"]):
-                errors.append(f"regression: {state} question {n} passed in the baseline and no longer does "
-                              f"(expected {was['expected']}, top now {now['top'] if now else None})")
-    return errors, res
+    res = run_leg(root, "keyword", CUTOFF, "question")
+    heads = run_leg(root, "keyword", CUTOFF, "heading")
+    errors += regressions(base["cells"], res["cells"], "question", "in the baseline")
+    errors += regressions(base[HEADINGS_KEY]["cells"], heads["cells"], "heading", "in the baseline")
+    return errors, {**res, "headings_result": heads}
 
 
 def _fmt(r: dict) -> str:
@@ -282,14 +344,24 @@ def _fmt(r: dict) -> str:
 
 
 def _print_leg(res: dict) -> None:
-    print(f"== {res['mode']} leg, cut-off {res['cutoff']}")
+    label = LEGS.get(res.get("query", "question"), "full question")
+    print(f"== {res['mode']} leg, {label} query, cut-off {res['cutoff']}")
     if not res["available"]:
         print(f"   not run: {res['reason']}")
         return
-    print(f"   overall {_fmt(res['overall'])}")
+    sp = res["split"]
+    print(f"   overall {_fmt(res['overall'])}: {sp['hit']} hit, {sp['nothing_returned']} nothing returned, "
+          f"{sp['other_returned']} other documents returned")
     for s, v in res["per_state"].items():
         print(f"   {s}: {_fmt(v)}")
     print("   per question: " + ", ".join(f"{n}={_fmt(v)}" for n, v in res["per_question"].items()))
+
+
+def _print_legs(res: dict) -> None:
+    _print_leg(res)
+    _print_leg(res["headings_result"])
+    print("== neither keyword leg is the pilot's pass. The hybrid leg the issue asks for has NOT been run "
+          "(no embeddings are built); spec Done item 1 is not met until it is.")
 
 
 def main(argv: list[str] | None = None, root: Path = ROOT) -> int:
@@ -298,6 +370,8 @@ def main(argv: list[str] | None = None, root: Path = ROOT) -> int:
     g.add_argument("--check", action="store_true", help="the gate: offline, keyword leg only")
     g.add_argument("--write-baseline", action="store_true", help="record the keyword leg per cell")
     g.add_argument("--report", action="store_true", help="keyword leg, and the hybrid leg when it can run")
+    ap.add_argument("--accept-regressions", action="store_true",
+                    help="with --write-baseline: record cells that passed in the old baseline and now fail")
     ap.add_argument("--json", metavar="FILE", help="with --report: write both legs in full")
     args = ap.parse_args(argv)
 
@@ -306,7 +380,7 @@ def main(argv: list[str] | None = None, root: Path = ROOT) -> int:
         for e in errors:
             print(f"FAIL: {e}")
         if res:
-            _print_leg(res)
+            _print_legs(res)
         return 1 if errors else 0
     if args.write_baseline:
         errors = validate(root)
@@ -315,17 +389,30 @@ def main(argv: list[str] | None = None, root: Path = ROOT) -> int:
                 print(f"FAIL: {e}")
             return 1
         base = build_baseline(root)
+        old_path = root / EVAL / "baseline.json"
+        if old_path.exists() and not args.accept_regressions:
+            flips = baseline_regressions(json.loads(old_path.read_text(encoding="utf-8")), base)
+            if flips:
+                for f in flips:
+                    print(f"FAIL: {f}")
+                print("FAIL: the baseline was not written. Re-run with --accept-regressions only if each flip is "
+                      "a change you mean to record.")
+                return 1
         (root / EVAL / "baseline.json").write_text(json.dumps(base, indent=1) + "\n", encoding="utf-8")
-        print(f"wrote {EVAL / 'baseline.json'}: keyword leg {_fmt(base['overall'])}")
+        print(f"wrote {EVAL / 'baseline.json'}: keyword legs: full question {_fmt(base['overall'])}, "
+              f"short headings {_fmt(base[HEADINGS_KEY]['overall'])}")
         return 0
     errors = validate(root)
     for e in errors:
         print(f"FAIL: {e}")
     if errors:
         return 1
-    legs = {m: run_leg(root, m, CUTOFF) for m in ("keyword", "hybrid")}
+    legs = {"keyword": run_leg(root, "keyword", CUTOFF, "question"),
+            "keyword_headings": run_leg(root, "keyword", CUTOFF, "heading"),
+            "hybrid": run_leg(root, "hybrid", CUTOFF, "question")}
     for leg in legs.values():
         _print_leg(leg)
+    print("== neither keyword leg is the pilot's pass; the hybrid leg is the one the issue asks for.")
     if args.json:
         Path(args.json).write_text(json.dumps(legs, indent=1) + "\n", encoding="utf-8")
     return 0

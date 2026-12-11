@@ -51,11 +51,21 @@ instrument that state holds or is known to have. `corpus.yml` is toolkit configu
   until you re-review that state's rows and run `python3 src/check_crosswalk.py --stamp`. The pointer rule and the
   heading caveat are in the file's header.
 - `eval/` is the test set (spec, Test set): `questions.yml` (the 24 questions, verbatim from
-  `docs/research/05-analyst-questions.md`), `expected/<state>.yml` for the four pilot states (per question, the
-  documents that answer it, each with a `why` and a verbatim `quote`, or a `none_kind` that says what the corpus
-  holds: `no-provision-in-held-documents` or `not-in-corpus` with the seed entry in `seed`; never a claim about a
-  state's law) and `baseline.json`. `src/eval_questions.py --check` is the gate; `--write-baseline` rewrites the
-  baseline (never by hand) and `--report` also runs the hybrid leg where the embeddings can load. A low hit rate does
-  not fail the gate, a cell that passed in the baseline and no longer does, or an invalid expected file, does.
-  Do not edit expected documents to make a cell pass.
+  `docs/research/05-analyst-questions.md`, each with the note's short heading), `expected/<state>.yml` for the four
+  pilot states (per question, the documents that answer it, each with a `where`, a `why` and a verbatim `quote`, or a
+  `none_kind` that says what the corpus holds: `no-provision-in-held-documents` or `not-in-corpus` with the seed entry
+  in `seed`; never a claim about a state's law) and `baseline.json`. `src/eval_questions.py --check` is the gate;
+  `--write-baseline` rewrites the baseline (never by hand) and refuses a cell that passed in the old baseline and now
+  fails unless `--accept-regressions` is given; `--report` also runs the hybrid leg where the embeddings can load. A
+  low hit rate does not fail the gate; a cell that passed in the baseline and no longer does, or an invalid expected
+  file, does. Do not edit expected documents to make a cell pass.
+  - The check prints two keyword legs, both at cut-off 5, and neither is the pilot's pass. "Full question" runs the
+    question as typed; the toolkit's keyword search requires every word, so a 30-word question returns nothing in most
+    cells, and the output splits each miss into "nothing returned" and "other documents returned" (only the second says
+    anything about ranking). "Short headings" runs the research note's own short title of each question (for example
+    "Secondary and postsecondary shares of Perkins formula funds") as a labelled sensitivity figure.
+  - The hybrid leg the issue asks for has not been run, because no embeddings are built for this corpus. Spec Done
+    item 1 is not met until it is: build `_meta/embeddings` on the GPU machine and run `--report`.
+  - Do not compare the full-question keyword rate with the sibling corpus's (states-government-it): its questions
+    average 14 words and these average 33, so the two rates measure different queries.
 - `snapshots/` holds what the source served, written by the ingester. Never edit.
