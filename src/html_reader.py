@@ -46,7 +46,8 @@ class Node:
 
 class TreeBuilder(HTMLParser):
     """A forgiving tree: a stray end tag is ignored, an end tag closes everything open inside it, and a new
-    <p>, <li>, <td>, <th> or <tr> closes the open one of its kind (HTML's implied end tags). A fragment (a cut
+    <p>, <li>, <td>, <th> or <tr> closes the open one of its kind (HTML's implied end tags), and a <td> or <th> with no row open
+    gets an implied <tr>, as in a browser. A fragment (a cut
     out of a page) parses too: what is still open at the end is closed there."""
 
     def __init__(self):
@@ -74,6 +75,10 @@ class TreeBuilder(HTMLParser):
         elif tag == "p" or tag in BLOCK | {"ul", "ol", "table"}:
             if self.stack[-1].tag == "p":
                 self.stack.pop()
+        if tag in ("td", "th") and self.stack[-1].tag in ("table", "thead", "tbody", "tfoot"):
+            row = Node("tr", {})                       # a cell with no row open: the browser opens one for it
+            self.stack[-1].children.append(row)
+            self.stack.append(row)
         node = Node(tag, attrs)
         self.stack[-1].children.append(node)
         if tag not in VOID:

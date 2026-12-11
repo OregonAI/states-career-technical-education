@@ -294,3 +294,23 @@ def test_a_table_with_a_header_cell_or_a_second_column_is_still_one_line_per_row
     two_columns = b"<table><tr><td>k</td><td><p>a</p><p>b</p></td></tr></table>"
     assert html_reader.render(html_reader.parse(two_columns)) == ["k | a b"]
 
+
+# ---- cells the page writes with no row of their own (issue #97) -----------------------------------------------------
+
+def test_a_cell_written_with_no_tr_of_its_own_is_read_in_a_row_of_its_own_as_a_browser_reads_it():
+    """South Dakota's certification page (`_meta/snapshots/sd-doe-cte-teacher-certification.html`) lists its link buttons
+    as cells of one table; seven of them follow a `</tr>` or an unclosed `<tr>` with a bare `<td>`, and the reader dropped
+    their words."""
+    lines = render_fixture("sd-doe-cte-teacher-certification-buttons-table.html")
+    assert lines == ["Educator Portal Log-in", "CTE Methods Options", "Administrator Approval Form for State Mentoring",
+                     "Application Options", "and Instructions", "Mentoring", "Options",
+                     "SDIS/Adolescent Psychology Course Options", "CTE Experience", "Verification EPV2",
+                     "CTE Alternative Certification", "Intent to Employ", "CTE Alternative Certification",
+                     "Annual Progress Report", "CTE Instructor Permit", "Intent to Employ", "CTE Instructor Permit",
+                     "Renewal Recommendations"]
+
+
+def test_cells_that_follow_each_other_without_a_tr_share_the_implied_row():
+    raw = b"<table><td>a</td><td>b</td><tr><td>c</td></tr></table>"
+    assert html_reader.render(html_reader.parse(raw)) == ["a | b", "c"]
+
