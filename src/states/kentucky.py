@@ -7,7 +7,7 @@ from __future__ import annotations
 import html as html_mod
 import re
 
-from src import perkins_pdf
+from src import html_reader, perkins_pdf
 from src.ingest_common import MIN_PDF_WORDS, _squash
 
 
@@ -36,7 +36,7 @@ def kar_html_to_text(raw: bytes) -> str:
     and what the page prints under it (signature lines, filing items, the agency's impact analysis). The page also
     carries a hidden `alternate-content` copy (the text before it was engrossed), the site menus and download links;
     none of that is the regulation."""
-    page = raw.decode("utf-8")
+    page = html_reader.decode(raw)
     start = page.find('<div id="regular-content">')
     if start < 0:
         raise ValueError("Kentucky regulation page has no regular-content block: the page layout changed or it is not "
