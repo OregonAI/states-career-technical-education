@@ -28,3 +28,4 @@ Fixtures added for the table and list work of #97 (part 2), each cut unchanged (
 - `ny-nycrr-100-4-c-contents-table.html`: the one `<table>` of `_meta/snapshots/ny-nycrr-100-4-c.html` (verbatim cut): a table of contents the page marks `summary="for layout only"`, lower-alpha lists in its cells, one item with `value="3"`, a bulleted list nested in an item.
 - `sd-doe-cte-teacher-certification-buttons-table.html`: the one `<table>` of `_meta/snapshots/sd-doe-cte-teacher-certification.html` (verbatim cut): seven cells the page writes with no `<tr>` of their own.
 - `al-perkins-plan-c-corner-cell-table.html`: the second `<table>` of `_meta/snapshots/al-perkins-plan-c.html` (verbatim cut): a header row whose first cell is empty.
+- `fl-perkins-plan-b-nested-list-cell-row.html`: one `<tr>` of `_meta/snapshots/fl-perkins-plan-b.html` (verbatim cut, wrapped in `<table>` and `</table>`): a cell holding a list with a nested item followed by two top-level items.

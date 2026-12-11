@@ -339,13 +339,6 @@ def test_an_item_with_a_value_is_numbered_by_it_and_the_items_after_it_go_on_fro
     assert html_reader.render(html_reader.parse(raw)) == ["a. x", "d. y", "e. z", "1. k", "- u"]
 
 
-# ---- a list in a table cell ------------------------------------------------------------------------------------------
-
-def test_a_nested_list_in_a_table_cell_joins_its_items_with_single_spaces():
-    raw = b"<table><tr><td>k</td><td><ul><li>a<ul><li>b</li></ul></li><li>c</li></ul></td></tr></table>"
-    assert html_reader.render(html_reader.parse(raw)) == ["k | - a - b - c"]
-
-
 # ---- an empty first cell ----------------------------------------------------------------------------------------------
 
 def test_a_row_whose_first_cell_is_empty_starts_at_the_first_pipe_with_no_space_before_it():
@@ -354,3 +347,14 @@ def test_a_row_whose_first_cell_is_empty_starts_at_the_first_pipe_with_no_space_
     assert lines[0] == "| Description"
     raw = b"<table><tr><td></td><td></td><td>c</td></tr><tr><td> </td><td>b</td></tr></table>"
     assert html_reader.render(html_reader.parse(raw)) == ["|  | c", "| b"]
+
+
+# ---- a list in a table cell ------------------------------------------------------------------------------------------
+
+def test_a_nested_item_in_a_table_cell_stays_distinguishable_from_a_top_level_one():
+    """Florida's plan block b: an item with a sub-item, then two more top-level items, all in one cell. The cell is one
+    line; the nested item keeps the indentation that sets it off (three spaces), a top-level one has one space."""
+    cell = render_fixture("fl-perkins-plan-b-nested-list-cell-row.html")[0].split(" | ", 1)[1]
+    assert "process and method for:   - Evaluating existing efforts" in cell
+    assert "those efforts. - Evaluating whether the agency has underrepresented" in cell
+    assert "in the professions. - Provide a summary description" in cell
