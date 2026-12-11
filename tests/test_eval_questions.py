@@ -520,10 +520,13 @@ def test_check_fails_on_a_regression_in_the_headings_leg(repo):
     assert any("regression" in e and "headings" in e and "question 1" in e for e in errs)
 
 
-def test_the_docs_say_the_hybrid_leg_has_not_been_run_and_item_one_is_not_met():
+def test_the_docs_say_the_hybrid_leg_is_not_gated_and_item_one_is_the_owners_call():
+    # The hybrid leg ran once (2026-12-11, embeddings built locally); the docs must not present that single,
+    # ungated run as the pilot's pass.
     text = (REPO / "_meta" / "CLAUDE.md").read_text() + (REPO / "changelog.d" / "shared-eval-questions.md").read_text()
     low = " ".join(text.lower().split())
-    assert "hybrid leg" in low and "has not been run" in low and "done item 1 is not met" in low
+    assert "hybrid leg" in low and "not gated" in low and "69 of 87" in low
+    assert "done item 1 is the owner's call" in low
     assert "do not compare" in low and "sibling" in low
 
 
