@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1811,
+ "n_nodes": 1812,
  "n_edges": 2,
  "n_edges_external": 0,
  "nodes": [
@@ -9771,6 +9771,12 @@
    "title": "Adult Perkins",
    "doc_type": "procedure",
    "path": "procedures/new-york/ny-perkins-adult.md"
+  },
+  {
+   "id": "ny-perkins-allocations-2026-27",
+   "title": "2026-2027 Perkins Allocations",
+   "doc_type": "procedure",
+   "path": "procedures/new-york/ny-perkins-allocations-2026-27.md"
   },
   {
    "id": "ny-perkins-application",
