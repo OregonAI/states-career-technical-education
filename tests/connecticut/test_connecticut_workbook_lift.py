@@ -50,3 +50,15 @@ def test_the_entry_is_a_document_now_not_a_stub_and_the_document_mirrors_the_sna
     assert fm["source_format"] == "xlsx" and fm["content_mode"] == "verbatim"
     assert fm["retrieved"] == "2026-12-11"
     assert _text().rstrip("\n") in body
+
+
+def test_source_version_is_the_edition_the_first_sheet_prints_as_printed():
+    """The first sheet is named 'Cluster Mappings (eff 26-27)'; the workbook prints no other date or edition."""
+    assert states.source_version(_text(), "procedure", "connecticut", "xlsx") == "eff 26-27"
+    fm, _ = parse_frontmatter(ROOT / "procedures" / "connecticut" / f"{SID}.md")
+    assert fm["source_version"] == "eff 26-27"
+    assert fm["effective_date"] is None
+
+
+def test_a_workbook_whose_first_sheet_prints_no_edition_has_no_source_version():
+    assert states.source_version("Sheet One\nA | B\n", "procedure", "connecticut", "xlsx") == ""

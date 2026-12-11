@@ -13,7 +13,7 @@ source_format: xlsx
 retrieved: '2026-12-11'
 source_sha256: 8523f5cac750f079d0610e422f1304c7318d3c80fc4ab687c2b0fc4d136ca6cc
 effective_date: null
-source_version: ''
+source_version: eff 26-27
 status: current
 content_mode: verbatim
 conversion_notes: 'Text read from the Excel workbook (.xlsx) with openpyxl (the toolkit''s corpus_toolkit.xlsx_to_text):
