@@ -1,6 +1,7 @@
 """Seam: the Missouri seed list. The ten stubs whose reason was "the shared reader cannot read the file" were fetched
-again on 2026-12-11 (issue #103 readers); the shared reader still refuses or interleaves them, so they stay stubs, and
-each reason records what the reader now answers. A stub with the old wave-5 reason would claim a state nobody checked."""
+again on 2026-12-11 (issue #103 readers); the shared reader still refuses the plan, so it stays a stub and its reason records what
+the reader answers. The nine rule PDFs are no longer stubs: the running-text columns rule reads them (tests/missouri/test_missouri_rules.py),
+and each keeps the chapter's bytes as its own snapshot."""
 from pathlib import Path
 
 import yaml
@@ -18,12 +19,12 @@ def test_the_plan_stays_a_stub_and_says_what_the_reader_answered_on_the_second_f
         assert needle in e["stub_reason"], needle
 
 
-def test_the_nine_rule_pdfs_stay_stubs_and_say_the_panel_rule_does_not_fire():
+def test_the_nine_rule_pdfs_are_documents_cut_from_their_chapter_by_a_slice():
     for sid in RULES:
         e = ENTRIES[sid]
-        assert e["stub"] is True, sid
-        assert "2026-12-11" in e["stub_reason"] and "finds no two-panel page" in e["stub_reason"], sid
-        assert "Fetched 2026-12-04" not in e["stub_reason"], sid
+        assert not e.get("stub") and "stub_reason" not in e, sid
+        assert set(e["slice"]) == {"section_start", "section_end_before"}, sid
+        assert (ROOT / "rules" / "missouri" / f"{sid}.md").is_file(), sid
 
 
 # The raw bytes of the three source files are kept as snapshots, as mo-irc-guidance-* and tx-perkins-plan-b keep theirs:
@@ -32,14 +33,12 @@ import hashlib
 import re
 
 SNAP = ROOT / "_meta" / "snapshots"
-KEPT = {  # id of the entry that holds the file name -> ids whose reasons point at it
+KEPT = {  # the plan's stub reason points at its kept snapshot; every rule keeps its own copy of the chapter file
     "mo-perkins-v-state-plan": ["mo-perkins-v-state-plan"],
-    "mo-5-csr-20-200-160": [f"mo-5-csr-20-{n}" for n in ("200-160", "200-170", "200-180", "200-190", "200-280")],
-    "mo-5-csr-20-400-660": [f"mo-5-csr-20-{n}" for n in ("400-660", "400-670", "400-680", "400-690")],
 }
 
 
-def test_each_reason_names_the_kept_snapshot_whose_bytes_hash_to_the_sha256_it_records():
+def test_the_plans_reason_names_the_kept_snapshot_whose_bytes_hash_to_the_sha256_it_records():
     for snap, ids in KEPT.items():
         raw = (SNAP / f"{snap}.pdf").read_bytes()
         for sid in ids:
@@ -47,9 +46,21 @@ def test_each_reason_names_the_kept_snapshot_whose_bytes_hash_to_the_sha256_it_r
             assert hashlib.sha256(raw).hexdigest() == re.search(r"sha256 ([0-9a-f]{64})", reason).group(1), sid
             assert f"snapshot kept at _meta/snapshots/{snap}.pdf" in reason, sid
             assert "no snapshot is kept" not in reason, sid
+    assert "the same bytes as the 2026-12-04 fetch" in ENTRIES["mo-perkins-v-state-plan"]["stub_reason"]
 
 
-def test_each_reason_says_the_bytes_equal_the_2026_12_04_bytes():
-    for ids in KEPT.values():
+CHAPTERS = {  # the sha256 the 2026-12-11 fetch recorded (the same bytes as 2026-12-04); every rule of the chapter keeps a copy
+    "0211de6278f53bf149e123a122c4b2af6d7d87f707165d9f0d8b32fff5d29bec": RULES[:5],
+    "50af042e3494a5e462dbe8fd70df3c559c4521cee3cfce615a6f64095fdcb18d": RULES[5:],
+}
+
+
+def test_every_rule_keeps_its_own_copy_of_its_chapter_file_with_the_bytes_the_fetch_recorded():
+    for digest, ids in CHAPTERS.items():
         for sid in ids:
-            assert "the same bytes as the 2026-12-04 fetch" in ENTRIES[sid]["stub_reason"], sid
+            assert hashlib.sha256((SNAP / f"{sid}.pdf").read_bytes()).hexdigest() == digest, sid
+
+
+def test_no_seed_text_calls_a_lifted_rule_a_stub():
+    text = (ROOT / "_meta" / "sources" / "missouri.yml").read_text()
+    assert "5 CSR 20-200.190 (a stub here)" not in text

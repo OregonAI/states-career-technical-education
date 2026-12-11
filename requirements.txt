@@ -11,3 +11,7 @@ corpus-toolkit[mcp,semantic,xlsx] @ git+https://github.com/OregonAI/corpus-toolk
 # tests/ runner. Pinned so a pytest major cannot turn the suite red on its own.
 pytest==9.1.1
 
+
+# src/pdf_ligatures.py reads every PDF's font dictionaries and content streams (a ligature glyph that reads as one letter, "Commitee").
+# Pinned exactly: a pypdf release that parses a content stream differently would change what the check finds. Pure Python.
+pypdf==7.2.0

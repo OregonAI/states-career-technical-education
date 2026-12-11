@@ -20,7 +20,7 @@ def key(line: str) -> str:
     return re.sub(r"\W+", "", line.translate(str.maketrans(_LIGATURES))).casefold()
 
 
-def layout_pages(raw: bytes) -> list[str]:
+def layout_pages(raw: bytes, ligature_glyphs: dict[tuple[str, int], dict[int, int]] | None = None) -> list[str]:
     """The PDF's pages as `pdftotext -layout` prints them, ligature glyphs written as their letters; the empty string
     after the last form feed is not a page. Readers that cut pages from here do not repair a doubled text layer or two
     panels side by side (`src/pdf_pages.py`, which `ingest_common.pdf_to_text` applies): their cuts and checks are tied to the
@@ -36,6 +36,8 @@ def layout_pages(raw: bytes) -> list[str]:
     if changed:
         raise ValueError(f"PDF page(s) {', '.join(str(n) for n in changed)} have a doubled text layer or two panels side by side "
                          "that this reader would publish unrepaired: make the entry a stub")
+    from src.pdf_ligatures import check_ligature_glyphs
+    check_ligature_glyphs(raw, ligature_glyphs)
     return pages
 
 

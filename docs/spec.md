@@ -245,7 +245,7 @@ No outside baseline is run: note 01 found no comparable tool, and Vaquill covers
 
 ## Open
 
-- **Public or private.** The repo is private. Whether it goes public is an owner decision, taken before deploy.
+- **Public or private.** Decided: the owner made the repo public on 2026-12-11, before deploy. GitHub Pages publishes its `corpus-index.json`.
 - **Outside asks and counsel** (#11):
   - Oregon's federal plan record;
   - ED-portal exports;

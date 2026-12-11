@@ -70,4 +70,10 @@ instrument that state holds or is known to have. `corpus.yml` is toolkit configu
     and run `--report`. Whether that rate meets spec Done item 1 is the owner's call.
   - Do not compare the full-question keyword rate with the sibling corpus's (states-government-it): its questions
     average 14 words and these average 33, so the two rates measure different queries.
+- `ligature-clearances.yml` records PDFs whose wide single-letter glyphs (a possible "tt" ligature read as "t") were
+  examined and decode to intact words, so the PDF readers' ligature-glyph check (`../src/pdf_ligatures.py`) lets them
+  through. A record is bound to the file's sha256 and the counts of glyphs and uses the rule finds, so a changed file or
+  a changed rule voids it. Only an agent that examined the glyphs in the PDF itself (which words they sit in, against the
+  rendered page) adds one, with the evidence in the record and a date; a glyph that IS a ligature is proven and restored
+  by the state module instead. A record that no longer matches fails `tests/test_pdf_ligature_held_pdfs.py`.
 - `snapshots/` holds what the source served, written by the ingester. Never edit.

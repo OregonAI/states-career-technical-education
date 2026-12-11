@@ -98,6 +98,9 @@ def _conversion_notes(src: dict, fmt: str, text: str) -> str:
                   "'Sheet (hidden in the workbook): <name>'. Hidden rows and hidden columns are not read. "
                   + _hidden_skipped(text) +
                   " Comments, pictures, charts, headers and footers are not read.")
+    if fmt == "pdf" and src.get("slice") and (h := states.hook(src["jurisdiction"], "notes")):
+        if (text_ := h(src, fmt, text)) is not None:           # a state that cuts a rule from a PDF in its own way says how it read it
+            return text_
     if fmt == "pdf":
         pages = sorted(set(src.get("no_text_pages") or ()))
         return ("Text extracted with pdftotext -layout (page headers, footers and column layout "
