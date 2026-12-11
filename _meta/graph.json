@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1799,
+ "n_nodes": 1802,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -8429,6 +8429,12 @@
    "path": "procedures/connecticut/ct-perkins-teacher-endorsement-codes.md"
   },
   {
+   "id": "ct-sced-course-list",
+   "title": "CTE Courses Cluster, Sub-Cluster, SCED Code Organization",
+   "doc_type": "procedure",
+   "path": "procedures/connecticut/ct-sced-course-list.md"
+  },
+  {
    "id": "dc-osse-cte-course-pos-closure-guide",
    "title": "Career and Technical Education Course/Program of Study Closure Guide",
    "doc_type": "procedure",
@@ -8499,6 +8505,12 @@
    "title": "New CTE Program Structure for SY 2024-25",
    "doc_type": "procedure",
    "path": "procedures/illinois/il-isbe-cte-program-alignment-sy25.md"
+  },
+  {
+   "id": "il-isbe-irc-list-xlsx",
+   "title": "Industry Recognized Credentials (IRCs) list (IRC-list.xlsx)",
+   "doc_type": "procedure",
+   "path": "procedures/illinois/il-isbe-irc-list-xlsx.md"
   },
   {
    "id": "il-isbe-irc-running-list",
@@ -10317,6 +10329,12 @@
    "title": "Respiratory Care Program of Study",
    "doc_type": "procedure",
    "path": "procedures/texas/tx-thecb-pos-respiratory-care.md"
+  },
+  {
+   "id": "tx-thecb-wfp-eligible-occupations",
+   "title": "Workforce Pell Grant Eligible Occupations and Programs",
+   "doc_type": "procedure",
+   "path": "procedures/texas/tx-thecb-wfp-eligible-occupations.md"
   },
   {
    "id": "tx-thecb-wfp-guidelines",
