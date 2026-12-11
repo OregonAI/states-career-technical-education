@@ -407,7 +407,7 @@ class Writer:
                 w = Writer(self.skip, glue=self.glue_cfg, marker=self.rewrite_marker, link=self.link)
                 w.walk(cell)
                 w.flush()
-                cells.append(" ".join(w.lines))
+                cells.append(" ".join(l.strip() for l in w.lines))      # a nested list indents its lines; the cell is one line
         if any(cells):
             self.lines.append(" | ".join(cells).removesuffix(" "))      # an empty last cell: no space after the last pipe
 

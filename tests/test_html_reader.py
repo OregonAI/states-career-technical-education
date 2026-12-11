@@ -337,3 +337,10 @@ def test_a_table_with_two_columns_and_no_layout_signal_stays_data_when_its_cells
 def test_an_item_with_a_value_is_numbered_by_it_and_the_items_after_it_go_on_from_there():
     raw = b'<ol type="a"><li>x</li><li value="4">y</li><li>z</li></ol><ol><li value="oops">k</li></ol><ul><li value="9">u</li></ul>'
     assert html_reader.render(html_reader.parse(raw)) == ["a. x", "d. y", "e. z", "1. k", "- u"]
+
+
+# ---- a list in a table cell ------------------------------------------------------------------------------------------
+
+def test_a_nested_list_in_a_table_cell_joins_its_items_with_single_spaces():
+    raw = b"<table><tr><td>k</td><td><ul><li>a<ul><li>b</li></ul></li><li>c</li></ul></td></tr></table>"
+    assert html_reader.render(html_reader.parse(raw)) == ["k | - a - b - c"]
