@@ -59,7 +59,9 @@ def test_the_conversion_notes_say_what_was_read_and_what_was_not():
     assert "<h1>" in n and "links" in n
 
 
-# Markup below is copied from the 2026-11-19 snapshot of dpi.wi.gov/cte/equivalency (the shared reader, owner decision 2026-12-11).
+# Fixtures below are shortened, hand-written markup shaped like the 2026-11-19 snapshot of dpi.wi.gov/cte/equivalency, not its bytes:
+# sentences are cut short, the <a href="/m">Template</a> item is invented and the data-list-item-id values on most items are dropped.
+# What is the snapshot's: an <li> holding only an <h2>, and <br>-separated lines inside a nested <li> (shared reader, owner decision 2026-12-11).
 def _wrap(body):
     return ('<html><body><main><h1><span>Title</span></h1><div>' + body + '</div></main></body></html>').encode()
 

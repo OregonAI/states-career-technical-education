@@ -33,9 +33,17 @@ def test_rural_teaching_apprenticeship_grant_160_1_4_323_is_seeded_with_its_deci
     assert not e.get("last_verified") and not e.get("verified_by")
 
 
+def names_323_as_left_out(text):
+    return ".323" in text
+
+
+def test_the_left_out_check_catches_323_wherever_it_is_named():
+    assert names_323_as_left_out("rules .307 and .312 (two grants). Rule .323 is now seeded.")
+    assert not names_323_as_left_out("rules .307 and .312 (two grants).")
+
+
 def test_160_1_4_323_is_no_longer_left_out_but_307_and_312_still_are():
     left = " ".join(" ".join(LEFT_OUT).split())
     assert "Rule 160-1-4-.323 was read again" not in left and "stays out for now" not in left
-    i = item("160-1-4", "rules .307 and .312")
-    assert ".323" not in i.split("rules .307 and .312")[0].split("Not seeded")[-1]
-    assert "seeded under the apprenticeship rule" in i or "ga-rule-160-1-4-323" in i
+    i = item("160-1-4", "rules .307 and .312 (")
+    assert not names_323_as_left_out(i)
