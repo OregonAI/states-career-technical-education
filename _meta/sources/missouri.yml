@@ -8,9 +8,9 @@
 # The statute urls are the Revisor of Missouri's bookmark link for one section (OneSection.aspx?section=NNN.NNN), the link each section page prints
 # The two DESE IRC guidance PDFs are stubs too: the shared reader (src/pdf_pages.py) reads their doubled banners once but refuses the 11 pages (3 of the previous-system file, 8 of the 2026-27 file) that carry other invisible copies (see their stub_reason).
 # for itself ("use this link to bookmark section"), built from the PageSelect.aspx links the chapter index pages print. A section is one entry.
-# The rule entries are stubs: the Secretary of State publishes a chapter as one two-column PDF that the shared PDF reader (checked again 2026-12-11, issue #103) still prints interleaved: the columns are running text and the panel rule does not fire.
+# The nine rule entries (5 CSR 20-200.160, .170, .180, .190, .280 and 20-400.660 to .690) each carry a slice: the Secretary of State publishes a chapter as one two-column PDF, and the state's to_text hook cuts one rule from its heading to the end of its history note, reading the columns with the shared running-text columns rule (src/pdf_pages.py), which refuses any page whose column order it cannot prove. A rule with a refused page would stay a stub with its slice kept and the page named.
 # Executive Order 25-16 is a stub: the page's list styles (upper-roman, lower-alpha) are read by the shared html_reader as 1., 2., 3.
-# No plan slices are used (no entry carries a slice). Missouri's CCQI and plan PDFs are whole files read by the shared PDF reader.
+# No Perkins plan slices are used. Missouri's CCQI and plan PDFs are whole files read by the shared PDF reader; the only slices are the nine rules above, each document keeps its own copy of the chapter PDF as its raw snapshot (as Alaska's plan blocks do).
 # No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms ("vocational", "career and technical education",
 # "technical education", "program of study", "CTE").
 sources:
@@ -673,6 +673,7 @@ sources:
     stub: true
     stub_reason: 'Fetched again through the Fetcher on 2026-12-11 (HTTP 200, application/pdf, 1,148,211 bytes, 65 pages, sha256 4bdc239337764486c8ea726699d5474d44d7c36769522eec1782ac38ccddecf7; the same bytes as the 2026-12-04 fetch; snapshot kept at _meta/snapshots/mo-perkins-v-state-plan.pdf). The shared PDF reader (src/pdf_pages.py, issue #103) now reads a text layer doubled by an invisible copy of the visible text, but it REFUSES this file: 58 of its 65 pages carry an invisible text layer that copies some of the page''s visible lines and not others (its words: ''which text is the document''''s is not certain, make the entry a stub''), and on page 23 a visible bullet lies in the strip of a doubled line that is not its twin. No text is derived, so no cut at the Plan Guide''s blocks can be made. Reading the plan needs a reader rule that tells the plan''s own lines from their invisible copies with proof, which is a shared-reader change; this change makes none.'
   - id: mo-5-csr-20-200-160
+    sha256: "bfaec642fb84a81a8a240bec10492bdf998171de14d5d0453f562b07bfe3237b"
     url: https://www.sos.mo.gov/cmsimages/adrules/csr/current/5csr/5c20-200.pdf
     format: pdf
     citation: 5 CSR 20-200.160
@@ -687,11 +688,13 @@ sources:
       - level-secondary
       - level-postsecondary
       - level-adult
+    slice:
+      section_start: "5 CSR 20-200.160 State Plan for Career Education"
+      section_end_before: "5 CSR 20-200.170 Implementation of Vocational Educational\nPrograms"
     why_relevant: Incorporates the current state plan for career education as the basis for operating and administering Missouri's
       federally assisted career education program.
-    stub: true
-    stub_reason: 'The Secretary of State''s file is the whole of Chapter 200 as one PDF (18 pages, no encryption) in two printed columns. Fetched again through the Fetcher on 2026-12-11 (HTTP 200, 223,663 bytes, sha256 0211de6278f53bf149e123a122c4b2af6d7d87f707165d9f0d8b32fff5d29bec; the same bytes as the 2026-12-04 fetch; snapshot kept at _meta/snapshots/mo-5-csr-20-200-160.pdf, the file of all five Chapter 200 rules). The shared PDF reader (src/pdf_pages.py, issue #103) accepts the file but finds no two-panel page in it (0 of 18): the columns are running text with no header repeated at the top of both, which the panel rule requires on purpose (a table, or running text on one leading, must stay whole), so it still prints the two columns interleaved line by line (the line that opens 5 CSR 20-200.160 on page 3 carries the right column''s ''2007 and section 178.430, RSMo 2000.* This rule previously filed'' on the same line). The rule''s text would not be its own text, and the entry has no slice for a single rule of the chapter besides. A stub until a reader rule reads running-text columns with proof; loosening the panel rule was not done.'
   - id: mo-5-csr-20-200-170
+    sha256: "bfaec642fb84a81a8a240bec10492bdf998171de14d5d0453f562b07bfe3237b"
     url: https://www.sos.mo.gov/cmsimages/adrules/csr/current/5csr/5c20-200.pdf
     format: pdf
     citation: 5 CSR 20-200.170
@@ -707,12 +710,14 @@ sources:
       - level-secondary
       - level-postsecondary
       - level-adult
+    slice:
+      section_start: "5 CSR 20-200.170 Implementation of Vocational Educational\nPrograms"
+      section_end_before: "5 CSR 20-200.180 Area Career Center Service Regions"
     why_relevant: Incorporates the Handbook for Vocational Education in Missouri, which sets the guidelines for implementing and
       operating vocational education programs (applications, terminating programs, reimbursement, teacher certification, facilities,
       evaluation, advisory committees).
-    stub: true
-    stub_reason: 'The Secretary of State''s file is the whole of Chapter 200 as one PDF (18 pages, no encryption) in two printed columns. Fetched again through the Fetcher on 2026-12-11 (HTTP 200, 223,663 bytes, sha256 0211de6278f53bf149e123a122c4b2af6d7d87f707165d9f0d8b32fff5d29bec; the same bytes as the 2026-12-04 fetch; snapshot kept at _meta/snapshots/mo-5-csr-20-200-160.pdf, the file of all five Chapter 200 rules). The shared PDF reader (src/pdf_pages.py, issue #103) accepts the file but finds no two-panel page in it (0 of 18): the columns are running text with no header repeated at the top of both, which the panel rule requires on purpose (a table, or running text on one leading, must stay whole), so it still prints the two columns interleaved line by line (the line that opens 5 CSR 20-200.160 on page 3 carries the right column''s ''2007 and section 178.430, RSMo 2000.* This rule previously filed'' on the same line). The rule''s text would not be its own text, and the entry has no slice for a single rule of the chapter besides. A stub until a reader rule reads running-text columns with proof; loosening the panel rule was not done.'
   - id: mo-5-csr-20-200-180
+    sha256: "bfaec642fb84a81a8a240bec10492bdf998171de14d5d0453f562b07bfe3237b"
     url: https://www.sos.mo.gov/cmsimages/adrules/csr/current/5csr/5c20-200.pdf
     format: pdf
     citation: 5 CSR 20-200.180
@@ -727,11 +732,13 @@ sources:
       - level-secondary
       - level-postsecondary
       - level-adult
+    slice:
+      section_start: "5 CSR 20-200.180 Area Career Center Service Regions"
+      section_end_before: "5 CSR 20-200.190 Vocational-Technical Education\nEnhancement Grant Award Program"
     why_relevant: Assigns sending school districts to area career centers (service regions) and sets the procedure for altering
       an assignment.
-    stub: true
-    stub_reason: 'The Secretary of State''s file is the whole of Chapter 200 as one PDF (18 pages, no encryption) in two printed columns. Fetched again through the Fetcher on 2026-12-11 (HTTP 200, 223,663 bytes, sha256 0211de6278f53bf149e123a122c4b2af6d7d87f707165d9f0d8b32fff5d29bec; the same bytes as the 2026-12-04 fetch; snapshot kept at _meta/snapshots/mo-5-csr-20-200-160.pdf, the file of all five Chapter 200 rules). The shared PDF reader (src/pdf_pages.py, issue #103) accepts the file but finds no two-panel page in it (0 of 18): the columns are running text with no header repeated at the top of both, which the panel rule requires on purpose (a table, or running text on one leading, must stay whole), so it still prints the two columns interleaved line by line (the line that opens 5 CSR 20-200.160 on page 3 carries the right column''s ''2007 and section 178.430, RSMo 2000.* This rule previously filed'' on the same line). The rule''s text would not be its own text, and the entry has no slice for a single rule of the chapter besides. A stub until a reader rule reads running-text columns with proof; loosening the panel rule was not done.'
   - id: mo-5-csr-20-200-190
+    sha256: "bfaec642fb84a81a8a240bec10492bdf998171de14d5d0453f562b07bfe3237b"
     url: https://www.sos.mo.gov/cmsimages/adrules/csr/current/5csr/5c20-200.pdf
     format: pdf
     citation: 5 CSR 20-200.190
@@ -746,11 +753,13 @@ sources:
       - level-secondary
       - level-postsecondary
       - level-adult
+    slice:
+      section_start: "5 CSR 20-200.190 Vocational-Technical Education\nEnhancement Grant Award Program"
+      section_end_before: "5 CSR 20-200.200 Flag Etiquette"
     why_relevant: 'Sets the minimum requirements for the Vocational-Technical Education Enhancement Grant Award Program under section
       178.585: eligibility, advisory committee, matching funds, proposals, demand occupations.'
-    stub: true
-    stub_reason: 'The Secretary of State''s file is the whole of Chapter 200 as one PDF (18 pages, no encryption) in two printed columns. Fetched again through the Fetcher on 2026-12-11 (HTTP 200, 223,663 bytes, sha256 0211de6278f53bf149e123a122c4b2af6d7d87f707165d9f0d8b32fff5d29bec; the same bytes as the 2026-12-04 fetch; snapshot kept at _meta/snapshots/mo-5-csr-20-200-160.pdf, the file of all five Chapter 200 rules). The shared PDF reader (src/pdf_pages.py, issue #103) accepts the file but finds no two-panel page in it (0 of 18): the columns are running text with no header repeated at the top of both, which the panel rule requires on purpose (a table, or running text on one leading, must stay whole), so it still prints the two columns interleaved line by line (the line that opens 5 CSR 20-200.160 on page 3 carries the right column''s ''2007 and section 178.430, RSMo 2000.* This rule previously filed'' on the same line). The rule''s text would not be its own text, and the entry has no slice for a single rule of the chapter besides. A stub until a reader rule reads running-text columns with proof; loosening the panel rule was not done.'
   - id: mo-5-csr-20-200-280
+    sha256: "bfaec642fb84a81a8a240bec10492bdf998171de14d5d0453f562b07bfe3237b"
     url: https://www.sos.mo.gov/cmsimages/adrules/csr/current/5csr/5c20-200.pdf
     format: pdf
     citation: 5 CSR 20-200.280
@@ -762,11 +771,13 @@ sources:
     tags:
       - program-approval
       - level-secondary
+    slice:
+      section_start: "5 CSR 20-200.280 Private School Agriculture Programs"
+      section_end_before: "5 CSR 20-200.290 Physical Fitness Challenge/Assessment"
     why_relevant: Sets how a private school may adopt the State Board of Education's agricultural education standards under section
       178.530.2.
-    stub: true
-    stub_reason: 'The Secretary of State''s file is the whole of Chapter 200 as one PDF (18 pages, no encryption) in two printed columns. Fetched again through the Fetcher on 2026-12-11 (HTTP 200, 223,663 bytes, sha256 0211de6278f53bf149e123a122c4b2af6d7d87f707165d9f0d8b32fff5d29bec; the same bytes as the 2026-12-04 fetch; snapshot kept at _meta/snapshots/mo-5-csr-20-200-160.pdf, the file of all five Chapter 200 rules). The shared PDF reader (src/pdf_pages.py, issue #103) accepts the file but finds no two-panel page in it (0 of 18): the columns are running text with no header repeated at the top of both, which the panel rule requires on purpose (a table, or running text on one leading, must stay whole), so it still prints the two columns interleaved line by line (the line that opens 5 CSR 20-200.160 on page 3 carries the right column''s ''2007 and section 178.430, RSMo 2000.* This rule previously filed'' on the same line). The rule''s text would not be its own text, and the entry has no slice for a single rule of the chapter besides. A stub until a reader rule reads running-text columns with proof; loosening the panel rule was not done.'
   - id: mo-5-csr-20-400-660
+    sha256: "b824d399af637febdc84f11e40ca6b66405dc1e5a17baf55e748e905293e5c52"
     url: https://www.sos.mo.gov/CMSImages/AdRules/csr/current/5csr/5c20-400.pdf
     format: pdf
     citation: 5 CSR 20-400.660
@@ -778,11 +789,13 @@ sources:
     tags:
       - educators
       - level-secondary
+    slice:
+      section_start: "5 CSR 20-400.660 Certification Requirements for Career\nEducation (Secondary) 7-12 Certificates"
+      section_end_before: "5 CSR 20-400.670 Certification Requirements for Career\nEducation (Adult) Certificate"
     why_relevant: Sets the certification requirements for the career education certificate named in the title; the table of contents
       of the chapter file lists it as 5 CSR 20-400.660.
-    stub: true
-    stub_reason: 'The Secretary of State''s file is the whole of Chapter 400 (Office of Educator Quality) as one PDF (66 pages, no encryption) in two printed columns; most of the chapter is out of scope (general educator certification), so the whole file is not held as a document (the snapshot keeps its bytes). Fetched again through the Fetcher on 2026-12-11 (HTTP 200, 966,742 bytes, sha256 50af042e3494a5e462dbe8fd70df3c559c4521cee3cfce615a6f64095fdcb18d; the same bytes as the 2026-12-04 fetch; snapshot kept at _meta/snapshots/mo-5-csr-20-400-660.pdf, the file of all four Chapter 400 rules). The shared PDF reader (src/pdf_pages.py, issue #103) accepts the file but finds no two-panel page in it (0 of 66): the columns are running text with no header repeated at the top of both, which the panel rule requires on purpose, so it still prints the two columns interleaved line by line (a left-column line of 5 CSR 20-400.650 stands beside this rule''s heading in the right column). The rule''s text would not be its own text, and the entry has no slice for a single rule of the chapter besides. A stub until a reader rule reads running-text columns with proof; loosening the panel rule was not done.'
   - id: mo-5-csr-20-400-670
+    sha256: "b824d399af637febdc84f11e40ca6b66405dc1e5a17baf55e748e905293e5c52"
     url: https://www.sos.mo.gov/CMSImages/AdRules/csr/current/5csr/5c20-400.pdf
     format: pdf
     citation: 5 CSR 20-400.670
@@ -794,11 +807,13 @@ sources:
     tags:
       - educators
       - level-adult
+    slice:
+      section_start: "5 CSR 20-400.670 Certification Requirements for Career\nEducation (Adult) Certificate"
+      section_end_before: "5 CSR 20-400.680 Certification Requirements for Career\nEducation (Secondary/Adult) Certificates"
     why_relevant: Sets the certification requirements for the career education certificate named in the title; the table of contents
       of the chapter file lists it as 5 CSR 20-400.670.
-    stub: true
-    stub_reason: 'The Secretary of State''s file is the whole of Chapter 400 (Office of Educator Quality) as one PDF (66 pages, no encryption) in two printed columns; most of the chapter is out of scope (general educator certification), so the whole file is not held as a document (the snapshot keeps its bytes). Fetched again through the Fetcher on 2026-12-11 (HTTP 200, 966,742 bytes, sha256 50af042e3494a5e462dbe8fd70df3c559c4521cee3cfce615a6f64095fdcb18d; the same bytes as the 2026-12-04 fetch; snapshot kept at _meta/snapshots/mo-5-csr-20-400-660.pdf, the file of all four Chapter 400 rules). The shared PDF reader (src/pdf_pages.py, issue #103) accepts the file but finds no two-panel page in it (0 of 66): the columns are running text with no header repeated at the top of both, which the panel rule requires on purpose, so it still prints the two columns interleaved line by line (a left-column line of 5 CSR 20-400.650 stands beside this rule''s heading in the right column). The rule''s text would not be its own text, and the entry has no slice for a single rule of the chapter besides. A stub until a reader rule reads running-text columns with proof; loosening the panel rule was not done.'
   - id: mo-5-csr-20-400-680
+    sha256: "b824d399af637febdc84f11e40ca6b66405dc1e5a17baf55e748e905293e5c52"
     url: https://www.sos.mo.gov/CMSImages/AdRules/csr/current/5csr/5c20-400.pdf
     format: pdf
     citation: 5 CSR 20-400.680
@@ -811,11 +826,13 @@ sources:
       - educators
       - level-secondary
       - level-adult
+    slice:
+      section_start: "5 CSR 20-400.680 Certification Requirements for Career\nEducation (Secondary/Adult) Certificates"
+      section_end_before: "5 CSR 20-400.690 Certification Requirements for Career\nContinuous Career Education Certificate"
     why_relevant: Sets the certification requirements for the career education certificate named in the title; the table of contents
       of the chapter file lists it as 5 CSR 20-400.680.
-    stub: true
-    stub_reason: 'The Secretary of State''s file is the whole of Chapter 400 (Office of Educator Quality) as one PDF (66 pages, no encryption) in two printed columns; most of the chapter is out of scope (general educator certification), so the whole file is not held as a document (the snapshot keeps its bytes). Fetched again through the Fetcher on 2026-12-11 (HTTP 200, 966,742 bytes, sha256 50af042e3494a5e462dbe8fd70df3c559c4521cee3cfce615a6f64095fdcb18d; the same bytes as the 2026-12-04 fetch; snapshot kept at _meta/snapshots/mo-5-csr-20-400-660.pdf, the file of all four Chapter 400 rules). The shared PDF reader (src/pdf_pages.py, issue #103) accepts the file but finds no two-panel page in it (0 of 66): the columns are running text with no header repeated at the top of both, which the panel rule requires on purpose, so it still prints the two columns interleaved line by line (a left-column line of 5 CSR 20-400.650 stands beside this rule''s heading in the right column). The rule''s text would not be its own text, and the entry has no slice for a single rule of the chapter besides. A stub until a reader rule reads running-text columns with proof; loosening the panel rule was not done.'
   - id: mo-5-csr-20-400-690
+    sha256: "b824d399af637febdc84f11e40ca6b66405dc1e5a17baf55e748e905293e5c52"
     url: https://www.sos.mo.gov/CMSImages/AdRules/csr/current/5csr/5c20-400.pdf
     format: pdf
     citation: 5 CSR 20-400.690
@@ -829,10 +846,11 @@ sources:
       - level-secondary
       - level-postsecondary
       - level-adult
+    slice:
+      section_start: "5 CSR 20-400.690 Certification Requirements for Career\nContinuous Career Education Certificate"
+      section_end_before: "5 CSR 20-400.700 Certification Requirements for Adult\nEducation and Literacy"
     why_relevant: Sets the certification requirements for the career education certificate named in the title; the table of contents
       of the chapter file lists it as 5 CSR 20-400.690.
-    stub: true
-    stub_reason: 'The Secretary of State''s file is the whole of Chapter 400 (Office of Educator Quality) as one PDF (66 pages, no encryption) in two printed columns; most of the chapter is out of scope (general educator certification), so the whole file is not held as a document (the snapshot keeps its bytes). Fetched again through the Fetcher on 2026-12-11 (HTTP 200, 966,742 bytes, sha256 50af042e3494a5e462dbe8fd70df3c559c4521cee3cfce615a6f64095fdcb18d; the same bytes as the 2026-12-04 fetch; snapshot kept at _meta/snapshots/mo-5-csr-20-400-660.pdf, the file of all four Chapter 400 rules). The shared PDF reader (src/pdf_pages.py, issue #103) accepts the file but finds no two-panel page in it (0 of 66): the columns are running text with no header repeated at the top of both, which the panel rule requires on purpose, so it still prints the two columns interleaved line by line (a left-column line of 5 CSR 20-400.650 stands beside this rule''s heading in the right column). The rule''s text would not be its own text, and the entry has no slice for a single rule of the chapter besides. A stub until a reader rule reads running-text columns with proof; loosening the panel rule was not done.'
   - id: mo-eo-25-16
     url: https://www.sos.mo.gov/library/reference/orders/2025/eo16
     format: html
