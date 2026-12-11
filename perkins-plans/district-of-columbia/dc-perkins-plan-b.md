@@ -13,23 +13,28 @@ issuing_body: Office of the State Superintendent of Education (OSSE), the eligib
 source_url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
 source_format: pdf
 retrieved: '2026-12-04'
-source_sha256: 749b3dc3ebdf0fa3bcc6accb8650d72ffb4298d5d379039eb3c6ac6c8d40983b
+source_sha256: e80855cf461753d2a00d5e7632f40100f996ed2e50b962f12856d07891133590
 effective_date: null
 source_version: ''
 status: current
 content_mode: verbatim
-conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
+conversion_notes: 'Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
   letters). OSSE posts its plan as one PDF; this document is Program Administration and Implementation,
-  the lines from the first printed 'Program Administration and Implementation' to the line before the
-  first printed 'Fiscal Responsibility'. The federal Plan Guide's prompt wording, which the PDF sets in
-  dark red above each answer in section II, is left out line by line (docs/spec.md, Perkins plans 2).
-  The Guide's 'Text Box' quotations of Perkins V are left out, from the printed 'Text Box N:' heading
-  to the box's closing line (federal-reference owns the statute); the page's number and running header
-  stay. The Guide's prompt before the comprehensive local needs assessment template is printed on the
+  the lines from the first printed ''Program Administration and Implementation'' to the line before the
+  first printed ''Fiscal Responsibility''. The federal Plan Guide''s prompt wording, which the PDF sets
+  in dark red above each answer in section II, is left out line by line (docs/spec.md, Perkins plans 2).
+  The Guide''s ''Text Box'' quotations of Perkins V are left out, from the printed ''Text Box N:'' heading
+  to the box''s closing line (federal-reference owns the statute); the page''s number and running header
+  stay. The Guide''s prompt before the comprehensive local needs assessment template is printed on the
   same lines as Text Box 4 (PDF page 51; the page is the one whose running header is printed unspaced),
   where the layout reading interleaves the two, so that one page is read in content-stream order (pdftotext
-  -raw) and its layout is not kept.
+  -raw) and its layout is not kept. On PDF pages 47 and 48 the embedded font has no Unicode mapping for
+  its ''ti'' and ''ft'' ligature glyphs, so the PDF''s text layer gives a replacement character (U+FFFD)
+  in their place: 32 characters in 24 words (''participating'', ''representatives'', ''after'', ''times''
+  and the like). Each is written as the letters the page prints (31 ''ti'', 1 ''ft'', in ''after''), proven
+  from the PDF itself (the glyph code and outline, the page image, and the same word printed intact elsewhere
+  in the plan); nothing else on those pages is changed.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -1151,15 +1156,15 @@ In addition, OSSE plans to explore the following areas of expansion over the nex
          short supply to open their programming to students from other schools and/or LEAs.
 
 Moreover, OSSE plans to establish an ATC Advisory Commitee to provide oversight, feedback, and
-guidance on programma�c decisions related to the ATC. The ATC Advisory Commitee will include,
-but not be limited to, representa�ves from our higher educa�on instruc�onal partners, our
+guidance on programmatic decisions related to the ATC. The ATC Advisory Commitee will include,
+but not be limited to, representatives from our higher education instructional partners, our
 
                                                        Page 46 of 230
 
 Di str ic t o f Co lu m b ia Ca r eer an d Tech n ic al Ed u c atio n S tat e Plan | 2 0 2 4 - 2 0 2 8
 
-par�cipa�ng LEA/school partners, our industry partners, and other stakeholders including student
-and parent representa�ves. The Commitee will meet no fewer than three �mes a year, including:
+participating LEA/school partners, our industry partners, and other stakeholders including student
+and parent representatives. The Commitee will meet no fewer than three times a year, including:
    • A meeting at the start of the school year to review the finalized annual report from the
        previous school year; review enrollment trends over the years; outline the enrollment and
        high-level plans for that school year; and discuss any proposed new courses, industry-
@@ -1169,38 +1174,38 @@ and parent representa�ves. The Commitee will meet no fewer than three �mes a
        passed the first semester courses, the number of postsecondary credits earned, the
        number of IRC exams taken and passed, high-level breakdown of grades and WBL
        opportunities offered, and any significant accomplishments or challenges.
-   • A mee�ng a�er the end of the school year to review the ini�al student performance data
+   • A meeting after the end of the school year to review the initial student performance data
        from that school year (inclusive of the elements listed in the mid-year review) and discuss
-       any lessons learned and poten�al changes for the following school year.
+       any lessons learned and potential changes for the following school year.
 
 Any updates to the program of study standards or what new programs of study could be offered at
-the ATC would also be presented to the advisory commitee for ini�al feedback before being
+the ATC would also be presented to the advisory commitee for initial feedback before being
 validated by the relevant IABs and other industry partners to ensure all standards and pathways
 are industry-validated.
 
 Lastly, on a regular cadence at least once every four years, OSSE CTE will conduct an analysis of the
-CTE landscape to inform opportuni�es for programma�c expansion of the ATC, including the
-introduc�on of new programs of study at exis�ng ATCs or poten�ally opening new ATC sites. The
+CTE landscape to inform opportunities for programmatic expansion of the ATC, including the
+introduction of new programs of study at existing ATCs or potentially opening new ATC sites. The
 analysis will include the following:
-    • An LMI analysis to iden�fy gaps in the District’s CTE programming. This analysis would
-        focus on iden�fying any occupa�ons that meet or exceed both the District’s high-wage and
-        in-demand defini�ons that are not sufficiently available to students in the District. The
-        analysis will also include local discussions with IHEs and industry partners to iden�fy any
+    • An LMI analysis to identify gaps in the District’s CTE programming. This analysis would
+        focus on identifying any occupations that meet or exceed both the District’s high-wage and
+        in-demand definitions that are not sufficiently available to students in the District. The
+        analysis will also include local discussions with IHEs and industry partners to identify any
         emerging industries that may not yet be reflected in most LMI trends that take a
-        longitudinal approach. If there are missing programs of study iden�fied or key programs of
-        study that are not equitably accessible, the following guiding ques�ons would be
+        longitudinal approach. If there are missing programs of study identified or key programs of
+        study that are not equitably accessible, the following guiding questions would be
         considered:
             o Would the program of study be best offered through the ATC model or the school-
                 based model? For a program of study to be offered through the ATC model, it must
                 require expensive specialized equipment or other costs or highly qualified faculty
-                that are hard to find. This determina�on will be based on na�onal research
+                that are hard to find. This determination will be based on national research
                 regarding program of study equipment costs and CTE teacher shortages by program
                 of study.
             o Is it a program of study that could include at least one meaningful IRC that would be
-                atained prior to gradua�on and offer dual credit opportuni�es aligned to an
+                atained prior to graduation and offer dual credit opportunities aligned to an
                 associate or bachelor’s degree program offered at a local IHE partner?
-            o Is there student and parent interest in par�cipa�ng in the program of study? This
-                would be informed by a District-wide survey and possibly addi�onal focus groups.
+            o Is there student and parent interest in participating in the program of study? This
+                would be informed by a District-wide survey and possibly additional focus groups.
                                               Page 47 of 230
 
 Di str ic t o f Co lu m b ia Ca r eer an d Tech n ic al Ed u c atio n S tat e Plan | 2 0 2 4 - 2 0 2 8
@@ -1514,4 +1519,4 @@ experience.
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). OSSE posts its plan as one PDF; this document is Program Administration and Implementation, the lines from the first printed 'Program Administration and Implementation' to the line before the first printed 'Fiscal Responsibility'. The federal Plan Guide's prompt wording, which the PDF sets in dark red above each answer in section II, is left out line by line (docs/spec.md, Perkins plans 2). The Guide's 'Text Box' quotations of Perkins V are left out, from the printed 'Text Box N:' heading to the box's closing line (federal-reference owns the statute); the page's number and running header stay. The Guide's prompt before the comprehensive local needs assessment template is printed on the same lines as Text Box 4 (PDF page 51; the page is the one whose running header is printed unspaced), where the layout reading interleaves the two, so that one page is read in content-stream order (pdftotext -raw) and its layout is not kept.
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). OSSE posts its plan as one PDF; this document is Program Administration and Implementation, the lines from the first printed 'Program Administration and Implementation' to the line before the first printed 'Fiscal Responsibility'. The federal Plan Guide's prompt wording, which the PDF sets in dark red above each answer in section II, is left out line by line (docs/spec.md, Perkins plans 2). The Guide's 'Text Box' quotations of Perkins V are left out, from the printed 'Text Box N:' heading to the box's closing line (federal-reference owns the statute); the page's number and running header stay. The Guide's prompt before the comprehensive local needs assessment template is printed on the same lines as Text Box 4 (PDF page 51; the page is the one whose running header is printed unspaced), where the layout reading interleaves the two, so that one page is read in content-stream order (pdftotext -raw) and its layout is not kept. On PDF pages 47 and 48 the embedded font has no Unicode mapping for its 'ti' and 'ft' ligature glyphs, so the PDF's text layer gives a replacement character (U+FFFD) in their place: 32 characters in 24 words ('participating', 'representatives', 'after', 'times' and the like). Each is written as the letters the page prints (31 'ti', 1 'ft', in 'after'), proven from the PDF itself (the glyph code and outline, the page image, and the same word printed intact elsewhere in the plan); nothing else on those pages is changed.

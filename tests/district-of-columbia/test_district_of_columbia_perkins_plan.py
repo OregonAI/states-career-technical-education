@@ -240,3 +240,51 @@ def test_the_plan_block_check_is_final_so_the_shared_title_check_does_not_also_r
                 identity_text="Career and Technical Education State Approved Programs of Study")
     assert DC.check_identity(entry, cut(app), "pdf") is True
     assert DC.check_identity({**src("x", BLOCK_A), "doc_type": "rule"}, "", "pdf") is False
+
+
+# ---- lost ligatures (#103 review S3) ---------------------------------------------------------------------------------
+
+PAGE_48 = (Path(__file__).resolve().parent.parent / "fixtures" / "pdf-pages" / "dc-plan-page-48.pdf").read_bytes()
+LOST_LIGATURE_CUT = {"section_start": "Lastly, on a regular cadence at least once every four years, OSSE CTE will conduct an analysis of the",
+                     "section_end_before": "<end of file>"}
+
+
+@pytest.fixture
+def page_48_is_the_plan(monkeypatch):
+    """Page 48 of the plan alone (cut verbatim) stands in for the file: the identity phrase is one it prints."""
+    monkeypatch.setattr(DC, "_PLAN_IDENTITY", "A meeting after the completion of the first semester")
+
+
+def test_a_ligature_the_pdf_font_has_no_mapping_for_is_restored_from_the_proven_list(page_48_is_the_plan):
+    """Page 48 prints "ti" and "ft" ligatures that its font maps to no Unicode character: pdftotext writes U+FFFD. The
+    module's LIGATURE_HOLES names every word with one (24 words, 32 holes), each proven from the PDF itself (see the
+    comment on it)."""
+    text = cut(LOST_LIGATURE_CUT, PAGE_48)
+    assert "�" not in text
+    assert "opportunities for programmatic expansion" in " ".join(lines_of(text))
+    for word in ("introduction", "potentially", "identifying", "occupations", "definitions", "determination", "national"):
+        assert word in text
+
+
+def test_a_hole_the_list_does_not_name_stops_the_reader(page_48_is_the_plan, monkeypatch):
+    """A new replacement character is never guessed: with one word removed from the list the block is refused."""
+    monkeypatch.setattr(DC, "LIGATURE_HOLES", {k: v for k, v in DC.LIGATURE_HOLES.items() if k != "na�onal"})
+    with pytest.raises(ValueError, match=r"U\+FFFD.*stub"):
+        cut(LOST_LIGATURE_CUT, PAGE_48)
+
+
+def test_every_entry_of_the_list_differs_from_its_word_in_the_hole_alone():
+    """Structure of the list: each value is its key with each U+FFFD written as the ligature's two letters, `ti` for
+    glyph 415 of the plan's Calibri subset and `ft` for glyph 332 (the one word "after")."""
+    assert len(DC.LIGATURE_HOLES) == 24
+    for hole, word in DC.LIGATURE_HOLES.items():
+        assert "�" in hole and "�" not in word
+        assert word == hole.replace("�", "ft" if hole == "a�er" else "ti")
+
+
+def test_the_note_of_block_b_says_which_characters_were_restored_and_how():
+    entry = src("Program Administration and Implementation", BLOCK_B, id="dc-perkins-plan-b")
+    note = " ".join(states.hook("district-of-columbia", "extra_notes")(entry, "pdf", "", None, "").split())
+    assert "32 characters" in note and "PDF pages 47 and 48" in note and "U+FFFD" in note
+    assert "ti" in note and "ft" in note and "proven from the PDF itself" in note
+    assert "lost ligature" not in states.hook("district-of-columbia", "extra_notes")(src("x", BLOCK_A), "pdf", "", None, "")
