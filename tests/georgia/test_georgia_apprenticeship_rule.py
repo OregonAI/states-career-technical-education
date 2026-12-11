@@ -12,15 +12,30 @@ def item(*needles):
     return next(i for i in LEFT_OUT if all(n in i for n in needles))
 
 
-def test_rural_teaching_apprenticeship_grant_160_1_4_323_is_left_out_with_its_sentence():
-    i = item("160-1-4", "Rural Teaching Apprenticeship", "owner decision 2026-12-09")
-    assert "The creation of registered teaching apprenticeship programs will address educator shortages by filling teacher pipelines" in i
-    assert "from the held 160-1-4 page" in i
+SOURCES = SEED["sources"]
 
 
-def test_160_1_4_323_records_the_pre_apprenticeship_and_pathway_clauses_and_is_put_to_the_owner_as_leaning_in():
-    i = item("160-1-4", "Rural Teaching Apprenticeship", "owner decision 2026-12-09")
-    assert "development and expansion of registered teaching apprenticeships and pre-apprenticeships in rural Georgia" in i
-    assert "Grant funds must be used to develop or expand rural Georgia pre-apprenticeship programs or registered teaching apprenticeship programs" in i
-    assert "Teaching as a Profession and Early Childhood Care & Education pathways in rural high schools" in i
-    assert "CTAE pathways" in i and "put to the owner as leaning in" in i and "stays out for now" in i
+def entry(sid):
+    return next(e for e in SOURCES if e["id"] == sid)
+
+
+def test_rural_teaching_apprenticeship_grant_160_1_4_323_is_seeded_with_its_deciding_sentence_and_the_decision():
+    e = entry("ga-rule-160-1-4-323")
+    assert e["slice"] == {"section_start": "Rule 160-1-4-.323 ", "section_end_before": "Rule 160-1-4-.324 "}
+    assert e["url"] == "https://rules.sos.ga.gov/gac/160-1-4" and e["doc_type"] == "rule" and "stub" not in e
+    assert e["title"] == "Rule 160-1-4-.323 Rural Teaching Apprenticeship Grant"
+    # same held page and hash as its seeded sibling rules: no request was made for it
+    assert e["sha256"] == entry("ga-rule-160-1-4-294")["sha256"]
+    why = " ".join((e["why_relevant"] + " " + e["currency_note"]).split())
+    assert "registered teaching apprenticeships and pre-apprenticeships in rural Georgia" in why
+    assert "Grant funds must be used to develop or expand rural Georgia pre-apprenticeship programs or registered teaching apprenticeship programs" in why
+    assert "supervisor's recommendation" in why and "owner on 2026-12-11" in why
+    assert not e.get("last_verified") and not e.get("verified_by")
+
+
+def test_160_1_4_323_is_no_longer_left_out_but_307_and_312_still_are():
+    left = " ".join(" ".join(LEFT_OUT).split())
+    assert "Rule 160-1-4-.323 was read again" not in left and "stays out for now" not in left
+    i = item("160-1-4", "rules .307 and .312")
+    assert ".323" not in i.split("rules .307 and .312")[0].split("Not seeded")[-1]
+    assert "seeded under the apprenticeship rule" in i or "ga-rule-160-1-4-323" in i

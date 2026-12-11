@@ -1,0 +1,2 @@
+type: Added
+Georgia: Rule 160-1-4-.323 (Rural Teaching Apprenticeship Grant) is held, under the apprenticeship scope rule: its terms fund rural pre-apprenticeship programs and the expansion of the Teaching as a Profession and Early Childhood Care & Education pathways in rural high schools. This was the supervisor's recommendation, accepted by the owner on 2026-12-11. Rules .307 and .312 stay out. It is cut from the 160-1-4 page already held as a snapshot, so no request was made. Georgia now holds one more rule.
