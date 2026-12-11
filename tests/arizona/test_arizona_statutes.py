@@ -147,3 +147,13 @@ def test_a_lettered_cut_takes_the_numbered_paragraph_that_opens_its_list_and_a_r
              "(i) Advanced placement.", "(ii) Dual credit.", "4. Support."]
     assert sliced(paras, "(a) Developing", "4. Support").splitlines()[1] == "3. Allowable uses, including:"
     assert sliced(paras, "(ii) Dual", "4. Support").splitlines()[1] == "(e) Expanding college courses, including:"
+
+
+def test_a_paragraph_is_read_by_the_tree_reader_so_a_greater_than_sign_in_an_attribute_is_not_text():
+    """#116 item 2: the paragraph flattener is `html_reader`, not a tag-stripping regex (which ends a tag at the `>` inside
+    an attribute value and keeps the rest of the tag as words)."""
+    page = read("ars-15-781.html")
+    marked = page.replace(b"In this article,", b'<a title="a>b">In</a> this article,', 1)
+    assert marked != page
+    got = states.to_text(marked, "html", "statute", jurisdiction="arizona", host="www.azleg.gov")
+    assert got == to_text("ars-15-781.html")
