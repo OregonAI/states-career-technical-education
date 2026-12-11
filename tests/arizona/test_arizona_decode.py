@@ -18,8 +18,11 @@ def read(raw):
 
 def test_a_page_that_declares_windows_1252_is_read_in_it():
     assert ANCHOR in PAGE
-    page = b'<meta charset="windows-1252">' + PAGE.replace(ANCHOR, ANCHOR + b" it\x92s")
-    assert "it\u2019s" in read(page)
+    text = PAGE.decode("utf-8").replace(ANCHOR.decode(), ANCHOR.decode() + " it\u2019s")
+    in_utf8 = read(PAGE.replace(ANCHOR, ANCHOR + " it\u2019s".encode()))
+    in_1252 = read(b'<meta charset="windows-1252">' + text.encode("cp1252"))
+    assert "it\u2019s" in in_1252
+    assert in_1252 == in_utf8
 
 
 def test_a_byte_the_charset_cannot_decode_is_refused_by_name():
