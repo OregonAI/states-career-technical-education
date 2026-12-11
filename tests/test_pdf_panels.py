@@ -14,7 +14,7 @@ from src.ingest_common import pdf_to_text
 
 ROOT = Path(__file__).resolve().parent.parent
 PDF = ROOT / "_meta" / "snapshots" / "sc-scde-perkins-v-nontraditional-programs.pdf"
-GUTTER = 315          # the free strip between the lists is 310.7 to 320.3 points on the page
+GUTTER = 315          # any x in the free strip between the lists: the left list ends at 310.7 points, the right begins at 349.2
 
 
 def _boxes():

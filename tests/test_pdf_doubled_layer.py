@@ -1,10 +1,12 @@
 """Seam: src.ingest_common.pdf_to_text over PDFs whose text layer is doubled by an invisible copy (issue #103 item 1).
 
-Fixtures are single pages cut verbatim (pdfseparate) from two held Missouri snapshots, `mo-irc-guidance-previous` (pages 2 and
-8) and `mo-irc-guidance-2026-27` (pages 2 and 7), fetched 2026-12-04. On those pages DESE's banner and its "Back to Table of
-Contents" link are in the file twice: once visible, once as a second text object in a font with opacity 0 (`pdftohtml -xml`
-reports it as `opacity="0.000000"`), drawn over the first. `pdftotext -layout` prints the two together, offset: "Thisisis the
-thePrevious". The expected lines are the visible layer as `pdftotext -raw` reads it, which keeps the layers apart."""
+Fixtures (in tests/fixtures/pdf-pages/) are single pages cut with pdfseparate from two held Missouri snapshots,
+`mo-irc-guidance-previous` (pages 2 and 8) and `mo-irc-guidance-2026-27` (pages 2, 7 and 47), fetched 2026-12-04. Pages 2, 7 and 8
+were then re-saved with Ghostscript pdfwrite to shed the document's shared resources (250 KB each become 70-95 KB); the reader's
+output on each is identical before and after, checked. Page 47 is verbatim, because a re-save changed which check fires on it.
+On those pages DESE's banner and its "Back to Table of Contents" link are in the file twice: once visible, once as a second text
+object in a font with opacity 0 (`pdftohtml -xml` reports it as `opacity="0.000000"`), drawn over the first. `pdftotext -layout`
+prints the two together, offset: "Thisisis the thePrevious". The expected lines are the visible layer as `pdftotext -raw` reads it, which keeps the layers apart."""
 import re
 import subprocess
 from pathlib import Path
@@ -13,7 +15,7 @@ import pytest
 
 from src.ingest_common import pdf_to_text
 
-FIX = Path(__file__).resolve().parent / "fixtures" / "missouri"
+FIX = Path(__file__).resolve().parent / "fixtures" / "pdf-pages"
 
 BANNER_PREVIOUS = ("Created October 2026 – This is the Previous System Guidance Document which can be used for class of 2027 "
                    "and 2028 (can also use “new system guidance”). You must use the “new system guidance” "
@@ -29,7 +31,7 @@ def _raw(path: Path) -> str:
     return subprocess.run(["pdftotext", "-raw", str(path), "-"], capture_output=True, check=True).stdout.decode("utf-8")
 
 
-@pytest.mark.parametrize("name", ["irc-previous-page-2.pdf"])
+@pytest.mark.parametrize("name", ["mo-irc-previous-page-2.pdf"])
 def test_the_banner_of_the_previous_system_guidance_is_read_once_in_the_visible_layers_own_words(name):
     text = pdf_to_text((FIX / name).read_bytes())
     assert _squash(text).count(BANNER_PREVIOUS) == 1
@@ -37,7 +39,7 @@ def test_the_banner_of_the_previous_system_guidance_is_read_once_in_the_visible_
     assert '"new system guidance"' not in text           # the invisible copy's straight quotes
 
 
-@pytest.mark.parametrize("name", ["irc-2026-27-page-2.pdf", "irc-2026-27-page-7.pdf"])
+@pytest.mark.parametrize("name", ["mo-irc-2026-27-page-2.pdf", "mo-irc-2026-27-page-7.pdf"])
 def test_the_banner_and_back_links_of_the_new_system_guidance_are_read_once(name):
     text = pdf_to_text((FIX / name).read_bytes())
     assert _squash(text).count(BANNER_NEW) == 1
@@ -45,7 +47,7 @@ def test_the_banner_and_back_links_of_the_new_system_guidance_are_read_once(name
     assert _squash(text).count("Back to Table of Contents") == 1
 
 
-@pytest.mark.parametrize("name", ["irc-previous-page-2.pdf", "irc-2026-27-page-2.pdf"])
+@pytest.mark.parametrize("name", ["mo-irc-previous-page-2.pdf", "mo-irc-2026-27-page-2.pdf"])
 def test_the_page_keeps_every_letter_of_the_visible_layer_and_nothing_else(name):
     """Independent of the reader: `pdftotext -raw` lists the visible layer and the invisible copy as separate lines, the
     copy being a line whose letters and digits another line has too. The result has every letter and digit of the raw page
@@ -68,10 +70,10 @@ def test_a_page_whose_invisible_text_copies_a_link_inside_a_table_cell_is_refuse
     """Page 8 of the previous system guidance also has invisible copies of two e-mail addresses (link overlays) inside
     table cells. Reading around them would rewrite the table, so the PDF is refused and its entry stays a stub."""
     with pytest.raises(ValueError, match="stub"):
-        pdf_to_text((FIX / "irc-previous-page-8.pdf").read_bytes())
+        pdf_to_text((FIX / "mo-irc-previous-page-8.pdf").read_bytes())
 
 
-PAGES = Path(__file__).resolve().parent / "fixtures" / "pdf-pages"
+PAGES = FIX
 
 
 def test_visible_text_inside_the_strip_of_a_doubled_line_that_is_not_its_copy_is_refused():
@@ -100,7 +102,7 @@ def test_a_repaired_page_that_lost_a_word_is_refused(monkeypatch):
 
     monkeypatch.setattr(pdf_pages, "_doubled_bands", faulty)
     with pytest.raises(ValueError, match="letters of the repaired page"):
-        pdf_to_text((FIX / "irc-previous-page-2.pdf").read_bytes())
+        pdf_to_text((FIX / "mo-irc-previous-page-2.pdf").read_bytes())
 
 
 def test_a_page_of_invisible_text_with_no_visible_twin_is_left_exactly_as_pdftotext_prints_it():

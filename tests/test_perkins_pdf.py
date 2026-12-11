@@ -266,7 +266,7 @@ PAGES = FIX / "pdf-pages"
 
 
 @pytest.mark.parametrize("path, what", [
-    (FIX / "missouri" / "irc-previous-page-2.pdf", "a doubled text layer"),
+    (FIX / "pdf-pages" / "mo-irc-previous-page-2.pdf", "a doubled text layer"),
     (FIX.parent.parent / "_meta" / "snapshots" / "sc-scde-perkins-v-nontraditional-programs.pdf", "two panels side by side"),
 ])
 def test_a_page_the_shared_reader_would_repair_is_refused_not_published_unrepaired(path, what):
