@@ -64,8 +64,10 @@ instrument that state holds or is known to have. `corpus.yml` is toolkit configu
     cells, and the output splits each miss into "nothing returned" and "other documents returned" (only the second says
     anything about ranking). "Short headings" runs the research note's own short title of each question (for example
     "Secondary and postsecondary shares of Perkins formula funds") as a labelled sensitivity figure.
-  - The hybrid leg the issue asks for has not been run, because no embeddings are built for this corpus. Spec Done
-    item 1 is not met until it is: build `_meta/embeddings` on the GPU machine and run `--report`.
+  - The hybrid leg the issue asks for is not gated (CI has no embedder). It was run once on 2026-12-11 with embeddings
+    built locally (BAAI/bge-m3): 69 of 87 cells with the full question. To repeat it, build `_meta/embeddings` on the
+    GPU machine (`python3 -m corpus_toolkit.semantic.build --config _meta/corpus.yml --backend sentence-transformers`)
+    and run `--report`. Whether that rate meets spec Done item 1 is the owner's call.
   - Do not compare the full-question keyword rate with the sibling corpus's (states-government-it): its questions
     average 14 words and these average 33, so the two rates measure different queries.
 - `snapshots/` holds what the source served, written by the ingester. Never edit.
