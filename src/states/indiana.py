@@ -3,7 +3,6 @@ Plan PDF cut by its printed block headings with the federal Plan Guide's prompts
 shared reader's (`ingest_common`). Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
-import html as html_mod
 import re
 
 from src import html_reader as hr
@@ -19,7 +18,8 @@ _SPAN = re.compile(r'<span id="(ic_number|shortdescription)"[^>]*>(.*?)</span>',
 
 
 def _line(markup: str) -> str:
-    return " ".join(html_mod.unescape(re.sub(r"<[^>]+>", "", markup)).replace("\xa0", " ").split())
+    """One block's words on one line, read by the shared tree reader (#116)."""
+    return " ".join(" ".join(hr.render(hr.parse_text(markup))).split())
 
 
 def _blocks(raw: bytes) -> list[tuple[str, str, str]]:
