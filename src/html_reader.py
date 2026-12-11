@@ -220,7 +220,8 @@ _MIN_LAYOUT_PARAGRAPHS = 3
 
 def is_layout_table(t) -> bool:
     """True for a table that lays out the page rather than holding data: one the page marks `role="presentation"` or
-    `role="none"`, or a `border="0"` table with no header cell (`th`) of its own in which a cell that spans
+    `role="none"`, one with a single cell in every row and no header cell (`th`) or caption (a box or a column of
+    blocks: no cell is read against another, so a paragraph or list item in it stays a line), or a `border="0"` table with no header cell (`th`) of its own in which a cell that spans
     columns (`colspan` 2 or more) holds `_MIN_LAYOUT_PARAGRAPHS` paragraphs or more of its own (Michigan's
     executive-order pages set the whole order in such a cell). A data table's cells hold a line or a few, whatever
     their width (Arkansas's licence tables, exported from Word, are borderless and set each cell's text in `<p>`s, up
@@ -228,12 +229,16 @@ def is_layout_table(t) -> bool:
     is that table's."""
     if (t.attrs.get("role") or "").strip().lower() in ("presentation", "none"):
         return True
-    if (t.attrs.get("border") or "").strip() != "0":
-        return False
 
     def own(n, tag):                                   # elements of `tag` in `n`, not counting nested tables
         return [x for c in n.children if isinstance(c, Node) and c.tag != "table"
                 for x in ([c] if c.tag == tag else []) + own(c, tag)]
+    rows = own(t, "tr")
+    if (rows and not own(t, "th") and not own(t, "caption")
+            and all(len(own(r, "td")) == 1 for r in rows)):       # one cell in every row: nothing to relate
+        return True
+    if (t.attrs.get("border") or "").strip() != "0":
+        return False
     spanning = [c for c in own(t, "td") if list_start(c.attrs.get("colspan")) >= 2]
     return not own(t, "th") and any(len(own(c, "p")) >= _MIN_LAYOUT_PARAGRAPHS for c in spanning)
 

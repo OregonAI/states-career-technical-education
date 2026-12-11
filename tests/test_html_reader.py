@@ -273,3 +273,24 @@ def test_dot_bullets_writes_a_bulleted_item_with_a_dot_and_leaves_a_numbered_one
     """Colorado's, Idaho's and Delaware's documents print `• ` where the reader's own marker is `- ` (issue #108)."""
     page = "<ul><li>one<ol><li>two</li></ol></li></ul>"
     assert html_reader.render(html_reader.parse_text(page), marker=html_reader.dot_bullets) == ["• one", "  1. two"]
+
+
+# ---- a table with one cell in every row holds blocks, not data (issue #97) ------------------------------------------
+
+def test_a_table_with_one_cell_in_each_row_and_no_header_cell_is_read_as_the_blocks_inside_it():
+    """New York's self-study guideline sets a paragraph and a lower-roman list in the single cell of a bordered table
+    (`_meta/snapshots/ny-cte-guideline-self-study.html`): the paragraph and each item are lines, as outside the table."""
+    lines = render_fixture("ny-cte-guideline-self-study-one-cell-table.html")
+    assert len(lines) == 7
+    assert lines[0].startswith("CR 100.5 (d)(6)(iv)(a)(2) a certification that the board of education")
+    assert lines[1].startswith("i. a technical and academic curriculum that achieves the commencement level")
+    assert lines[6].startswith("vi. an assurance that data on student progress and performance")
+    assert not any(" | " in l for l in lines)
+
+
+def test_a_table_with_a_header_cell_or_a_second_column_is_still_one_line_per_row():
+    one_column_with_header = b"<table><tr><th>Head</th></tr><tr><td><p>a</p><p>b</p></td></tr></table>"
+    assert html_reader.render(html_reader.parse(one_column_with_header)) == ["Head", "a b"]
+    two_columns = b"<table><tr><td>k</td><td><p>a</p><p>b</p></td></tr></table>"
+    assert html_reader.render(html_reader.parse(two_columns)) == ["k | a b"]
+
