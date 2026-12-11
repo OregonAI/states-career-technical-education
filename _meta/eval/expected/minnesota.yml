@@ -21,6 +21,13 @@ questions:
     why: The plan itself says Minnesota State oversees the grant with MDE partners.
     quote: Minnesota State, the eligible agency, continues to oversee the administration and implementation
       of the state’s Perkins grant with our Minnesota Department of Education partners.
+  - id: mn-rule-3505
+    where: Minn. R. 3505.1700
+    why: 'The instrument that splits the federal work between the sides: a cooperative agreement between
+      the commissioner of education and Minnesota State Colleges and Universities.'
+    quote: A cooperative agreement between the commissioner of education and Minnesota State Colleges
+      and Universities will annually provide for the distribution of federal funds between secondary and
+      postsecondary career and technical programs.
 - number: 2
   expected:
   - id: mn-perkins-plan-a
@@ -32,6 +39,12 @@ questions:
     where: Section 8, Perkins V Title I Funding Distribution
     why: The state's grant manual restates the split for consortia awards.
     quote: funds awarded to consortia are split 50/50 between secondary and postsecondary.
+  - id: mn-rule-3505
+    where: Minn. R. 3505.1700
+    why: 'The rule on the split: the commissioner and Minnesota State agree each year how federal funds
+      are distributed between secondary and postsecondary programs (it gives no percentage or reason).'
+    quote: will annually provide for the distribution of federal funds between secondary and postsecondary
+      career and technical programs
 - number: 3
   expected: []
   none_kind: no-provision-in-held-documents
@@ -45,6 +58,13 @@ questions:
     why: Sets career and technical revenue for districts with approved programs at 35 percent of approved
       expenditures.
     quote: is eligible for career and technical revenue equal to 35 percent of approved expenditures
+  - id: mn-rule-3505
+    where: Minn. R. 3505.5200(A)-(B)
+    why: 'Names the funding streams for secondary CTE: federal aid distributed under the state plan and
+      the local CTE levy under Minn. Stat. 124D.4531, with proration when revenue falls short.'
+    quote: Federal career and technical education aid provided to school districts and consortia of school
+      districts under the Carl D. Perkins Career and Technical Education Act and distributed according
+      to the Minnesota state plan for career and technical education.
 - number: 5
   expected:
   - id: mn-stat-136f-37
@@ -57,6 +77,18 @@ questions:
     why: A college seeks Board of Trustees approval for a new award and must show readiness and capacity.
     quote: The application must include demonstration of college or university readiness and capacity
       to deliver the new award.
+  - id: mn-perkins-plan-b
+    where: Postsecondary program approval
+    why: 'Names who approves: only academic programs approved by the chancellor and recorded in the program
+      inventory may be offered by Minnesota State colleges.'
+    quote: Only academic programs approved by the chancellor as recorded in the academic program inventory
+      may be offered by Minnesota State colleges and universities.
+  - id: mn-stat-136f-32
+    where: Minn. Stat. 136F.32, subd. 1
+    why: 'Partial answer: the Board approves the awarding of certificates, diplomas and degrees for a
+      prescribed curriculum.'
+    quote: The board may approve awarding of appropriate certificates, diplomas, or degrees to persons
+      who complete a prescribed curriculum.
 - number: 6
   expected:
   - id: mn-stat-136f-37
@@ -94,12 +126,18 @@ questions:
       academic program.
     quote: A consortium cannot establish a program of study without both an MDE-approved CTE program and
       a Minnesota State academic program.
+  - id: mn-perkins-guide-s9-requirements-local-uses-of-funds
+    where: Section 9, Size, Scope, and Quality
+    why: Gives Minnesota's own size, scope and quality factors for programs of study, because the Act
+      leaves the definition to states.
+    quote: The Perkins V Act does not define size, scope, or quality, but leaves it to individual states
+      to interpret what those terms mean.
 - number: 10
   expected:
   - id: mn-perkins-pos-guide
     where: State-Recognized Programs of Study User Guide, overview
-    why: The state's 16 career clusters follow the National Career Clusters Framework; the guide does
-      not mention the 2024 modernization.
+    why: 'Answers ''not adopted as of this document'': the state''s 16 career clusters follow the National
+      Career Clusters Framework; the guide does not mention the 2024 modernization.'
     quote: The state divides six career fields into 16 career clusters and 72 career pathways—which are
       aligned to the National Career Clusters Framework.
 - number: 11
@@ -149,15 +187,26 @@ questions:
     quote: 'The final decision was to include (5S3) Program Quality: Work-Based Learning, definition as
       follows: Numerator: Number of CTE Concentrators who successfully completed one or more work-based
       learning courses prior to graduation.'
+  - id: mn-perkins-guide-s7-performance-indicators
+    where: Section 7, 5S3 Program Quality
+    why: 'Gives the state definition of the indicator it uses: concentrators who complete one or more
+      work-based learning courses before graduating.'
+    quote: '5S3 Program Quality: Work-Based Learning Statute Definition: The percentage of CTE concentrators
+      graduating from high school having participated in work-based learning.'
 - number: 16
   expected:
   - id: mn-perkins-guide-s10-monitoring
     where: Section 10, Monitoring, compliance 4.4
     why: Monitoring requires that students have a route to postsecondary credit through articulation,
-      PSEO or concurrent enrollment, with agreements on file. The held documents do not set a teacher
-      rule for CTE dual credit.
+      PSEO or concurrent enrollment, with agreements on file. This document holds no teacher rule; see
+      the concurrent enrollment entry.
     quote: Students are provided with an opportunity to earn postsecondary credits through dual enrollment,
       such as articulation, PSEO, AP, IB, or concurrent enrollment.
+  - id: mn-perkins-plan-b
+    where: Program administration, concurrent enrollment
+    why: 'Partial answer on the teacher: concurrent enrollment (not CTE-specific) needs an agreement that
+      settles the qualifications of high school instructors, and the college partner approves them.'
+    quote: approval of high school instructors to teach college courses by the college or university partner
 - number: 17
   expected:
   - id: mn-stat-122a-181
@@ -167,6 +216,13 @@ questions:
     quote: 'an applicant for a Tier 1 license to teach career and technical education or career pathways
       courses of study if the applicant has: (i) an associate''s degree; (ii) a professional certification;
       or (iii) five years of relevant work experience'
+  - id: mn-stat-136f-361
+    where: Minn. Stat. 136F.361(a)
+    why: 'Partial answer: Minnesota State must provide an alternative preparation program through which
+      individuals can be certified as a CTE instructor for school districts and charter schools.'
+    quote: must provide an alternative preparation program allowing individuals to be certified as a career
+      and technical education instructor able to teach career and technical education courses offered
+      by a school district or charter school
 - number: 18
   expected: []
   none_kind: not-in-corpus
@@ -195,6 +251,12 @@ questions:
     why: Perkins funds may support middle-school career awareness tied to high school CTE but may not
       pay for individual middle-school classes.
     quote: Funding may not be used to support individual classes at the middle-school level.
+  - id: mn-perkins-guide-s9-fund-usage-guidelines
+    where: Section 9, Middle School Career Exploration
+    why: 'The direct answer on spending below grade 9: Perkins funds may pay for broad career exploration
+      and counselor development in the middle grades, but not for students below grade five or for a single
+      career field.'
+    quote: Activities or equipment intended for broad career exploration across all career fields
 - number: 21
   expected:
   - id: mn-perkins-plan-a
@@ -202,6 +264,12 @@ questions:
     why: State institution funding stays in the postsecondary share of leadership funds.
     quote: State Institutions and Nontraditional will continue to be part of the leadership funds allocated
       to postsecondary.
+  - id: mn-perkins-guide-s14-glossary
+    where: Leadership Funds
+    why: 'Gives the amount: not more than two percent of state leadership funds is dedicated to individuals
+      in state correctional facilities.'
+    quote: Not more than two percent (2%) of state leadership funds must be dedicated to serve individuals
+      in state correctional facilities.
 - number: 22
   expected:
   - id: mn-stat-123a-22
@@ -215,14 +283,20 @@ questions:
     why: The reserve fund formula targets rural areas and applications serving high numbers of CTE students.
     quote: The reserve fund calculation will be split by formula to target both rural areas and applications
       serving high numbers of CTE students.
+  - id: mn-perkins-guide-s8-distribution-of-perkins-and-financial-requirements
+    where: Consortium Reserve Allocation
+    why: 'States reserve-fund priorities: reserve funds may go to consortia in rural areas, and up to
+      15 percent of a consortium''s funds may be designated as reserve.'
+    quote: 'reserve funds may be awarded to consortia in: - Rural areas'
 - number: 23
-  expected: []
-  none_kind: not-in-corpus
-  none_reason: The corpus holds no Minnesota document on enrolling in CTE across state lines. The seed
-    list names the nearest instrument, Minn. Stat. 124D.05 (attending school in another state), and left
-    it out.
-  seed:
-  - 124D.05 (attending school in another state
+  expected:
+  - id: mn-rule-3505
+    where: Minn. R. 3505.5900
+    why: 'Partial answer: secondary CTE may serve students from other states; state revenue is prorated
+      to Minnesota students.'
+    quote: Students from other states or provinces may be served. When nonresidents of Minnesota are provided
+      approved instructional programs, administrative and support services in Minnesota districts or centers,
+      revenue requests shall be prorated to reflect only the percentage of Minnesota students being served.
 - number: 24
   expected:
   - id: mn-perkins-plan-d

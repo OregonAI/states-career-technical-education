@@ -44,6 +44,18 @@ questions:
     quote: For the purpose of enhanced funding for vocational education, full-time equivalent enrollment
       in vocational and skills center programs shall be based upon the actual hours of enrollment in state
       approved vocational courses.
+  - id: wa-rcw-28a-700
+    where: RCW 28A.700 grant program
+    why: 'A competitive state grant for secondary CTE: grants are awarded through a competitive process
+      run by the Superintendent of Public Instruction.'
+    quote: Grants must be awarded through a competitive grant process administered by the office of the
+      superintendent of public instruction.
+  - id: wa-wac-392-121-465
+    where: WAC 392-121-465
+    why: 'How a state incentive grant is distributed: calculated from increased enrollment in vocational
+      skills centers and paid to school districts.'
+    quote: the calculation and distribution of state incentive moneys to school districts and, if appropriate,
+      public charter schools increasing their enrollments in vocational skills centers
 - number: 5
   expected:
   - id: wa-sbctc-par-guidelines
@@ -57,6 +69,12 @@ questions:
     why: Same document; the collaboration step is the regional-access check on a new program.
     quote: Colleges must work collaboratively before submitting a request for a new program to the State
       Board office, avoiding overly competitive or adversarial approaches to new program startups.
+  - id: wa-perkins-plan-ii-b
+    where: Postsecondary, program approval
+    why: 'Names the body and what the college must show: a program approval request to SBCTC with well-documented
+      local or regional demand data.'
+    quote: Community and technical colleges that wish to offer a new or substantively revise an existing
+      program must submit a program approval request to SBCTC.
 - number: 6
   expected:
   - id: wa-sbctc-par-guidelines
@@ -103,8 +121,8 @@ questions:
   expected:
   - id: wa-perkins-plan-ii-b
     where: Career and Technical Education (OSPI)
-    why: The plan describes the 16 national career clusters as the structure in use; it does not mention
-      the 2024 framework.
+    why: 'Answers ''not adopted as of this document'': the plan describes the 16 national career clusters
+      as the structure in use; it does not mention the 2024 framework.'
     quote: the 16 national career clusters are administered
 - number: 11
   expected: []
@@ -131,6 +149,20 @@ questions:
     quote: the community or technical college or colleges providing apprentice-related and supplemental
       instruction for an apprenticeship program shall develop an associate degree pathway for the apprentices
       in that program, if the necessary resources are available.
+  - id: wa-sbctc-policy-4-40
+    where: 4.40.30 Apprenticeship Programs
+    why: 'How related instruction is delivered: apprenticeship programs partner with a community or technical
+      college to provide the related supplemental instruction.'
+    quote: Many Washington Registered Apprenticeship programs choose to partner with one of the 34 community
+      and technical colleges within our system to provide the associated RSI.
+  - id: wa-sbctc-par-guidelines
+    where: Program Approval Guidelines, Multi-Occupational Trades degree
+    why: 'Answers the associate-degree half: a completed state registered apprenticeship of at least three
+      years leads to the Multi-Occupational Trades associate degree once the college general education
+      requirements are met.'
+    quote: Multi-Occupational Trades (MOT) Degree is designed for students who have completed a state
+      registered or federally recognized apprenticeship program of at least three years in length earning
+      a journey card in that occupation.
 - number: 14
   expected:
   - id: wa-rcw-28a-300-900
@@ -153,6 +185,12 @@ questions:
     quote: 'Indicator/Definition from Perkins 5S3: Program Quality – Participated in Work-Based Learning
       Defined as: The percentage of CTE concentrators graduating from high school having participated
       in work-based learning.'
+  - id: wa-perkins-plan-ii-b
+    where: Programs of study and work-based learning
+    why: 'Partial answer: the foundational CTE standards require work-based learning as an integrated
+      element of all CTE coursework (the plan says the OSPI manual defines it but does not print the definition).'
+    quote: Foundational CTE standards require that work-based learning is an integrated element of all
+      CTE coursework.
 - number: 16
   expected:
   - id: wa-rcw-28b-50-531
@@ -167,20 +205,52 @@ questions:
       criteria.
     quote: These programs are subject to the rigorous academic standards established by the college and
       must be taught by qualified instructors who meet the college’s faculty appointment criteria.
+  - id: wa-sbctc-direct-transcription-guidelines
+    where: Direct Transcription Guidelines, purpose
+    why: 'Answers whether other colleges must accept it: the model exists to ensure the quality and transferability
+      of articulated credits between high schools and colleges and between two-year colleges statewide.'
+    quote: ensuring the quality and transferability of articulated credits from high schools to community
+      and technical colleges and between two-year colleges statewide
+  - id: wa-sbctc-direct-transcription-guidelines
+    where: Direct Transcription Guidelines, instructors
+    why: 'Answers the teacher half: articulated courses should be taught by vocationally certified and
+      endorsed instructors, and the colleges accept secondary vocational certification.'
+    quote: All articulated courses taken by high school students for college credit should be taught by
+      vocationally-certified and endorsed instructors.
+  - id: wa-sbctc-policy-4-60-30
+    where: SBCTC Policy Manual 4.60.30
+    why: 'The board policy on CTE dual credit: one class gives both high school and college credit, with
+      the statute and the transcription guidelines named.'
+    quote: All CTE Dual Credit courses offer high school and college credit for successfully completing
+      the same class
 - number: 17
   expected:
   - id: wa-wac-181-77
+    where: WAC 181-77-041, initial certificate
+    why: 'The direct answer to the trade-experience route: certification on the basis of business and
+      industry work experience, which needs 6,000 hours of occupational experience and an approved preparation
+      program, with no baccalaureate required.'
+    quote: Candidates for the initial certificate shall provide documentation of occupational experience
+      in the specialty area for which certification is sought.
+  - id: wa-wac-181-77
     where: WAC 181-77 initial certificate
-    why: The initial CTE certificate requires a baccalaureate degree and a state-approved preparation
-      program.
+    why: 'The entry-level route through teacher preparation: the initial certificate requires a baccalaureate
+      degree and a state-approved preparation program.'
     quote: Candidates for the initial certificate shall hold a baccalaureate degree or higher from an
       accredited college or university.
   - id: wa-rcw-28a-410-050
     where: RCW 28A.410.050
-    why: Directs the educator standards board to set degree-equivalency standards for vocational instructors
-      (the route for trade experience).
+    why: 'Directs the educator standards board to make rules on degree-equivalency standards for vocational
+      instructors: a rule-making mandate. The route itself is in WAC 181-77-041.'
     quote: The Washington professional educator standards board shall develop and adopt rules establishing
       baccalaureate and master's degree equivalency standards for vocational instructors
+  - id: wa-wac-181-77a
+    where: WAC 181-77A-025
+    why: Approval standards for the preparation programs that business-and-industry candidates under WAC
+      181-77-041 must complete.
+    quote: All programs leading to career and technical education certification based on business and
+      industry work experience offered in Washington state to prepare career and technical education teachers
+      shall be approved under the requirements of this chapter.
 - number: 18
   expected:
   - id: wa-wac-131-16-091
@@ -227,6 +297,13 @@ questions:
     why: OSPI has used Perkins reserve funds to encourage small, rural districts to form consortia.
     quote: OSPI has utilized Perkins Reserve funds in the past to incentivize small, rural districts/STECs
       to investigate possible consortia development
+  - id: wa-rcw-28a-245
+    where: RCW 28A.245.010
+    why: 'The law that sets up regional centers: a skill center is a regional CTE partnership run by a
+      host district and governed by an administrative council under a cooperative agreement; 28A.245.030
+      sets the capital plan.'
+    quote: A skill center is a regional career and technical education partnership established to provide
+      access to comprehensive industry-defined career and technical programs of study
 - number: 23
   expected: []
   none_kind: no-provision-in-held-documents

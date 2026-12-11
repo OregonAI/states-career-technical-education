@@ -65,6 +65,13 @@ questions:
     why: Describes the per-learner distribution of the appropriated Secondary Career Pathway funds.
     quote: 'Funds are distributed based on learners who: • earn three or more credits in approved CTE
       POS and/or • earn approved industry-recognized credentials.'
+  - id: or-ors-344
+    where: ORS 344.075(1)-(2)
+    why: 'The competitive state grant for CTE: the Department of Education awards CTE Revitalization grants
+      each biennium to school districts, education service districts and public schools, for programs
+      of study and employer collaboration.'
+    quote: the department shall award grants each biennium to school districts, education service districts,
+      public schools or public charter schools
 - number: 5
   expected:
   - id: or-oar-589-006-0300
@@ -79,6 +86,12 @@ questions:
       are re-evaluated.
     quote: Program need and labor market information will be periodically re-evaluated, and changes will
       be requested as needed
+  - id: or-perkins-plan
+    where: Alignment to labor needs and state priorities
+    why: 'States what a college must show for a new program: a Labor Market Analysis submitted with the
+      request for state approval.'
+    quote: Oregon requires community colleges to develop and submit a Labor Market Analysis when submitting
+      new programs for state approval
 - number: 6
   expected:
   - id: or-oar-589-006-0350
@@ -109,9 +122,13 @@ questions:
 - number: 8
   expected: []
   none_kind: no-provision-in-held-documents
-  none_reason: A text search of every held Oregon document for the words Workforce Pell finds none, and
-    none of the four pilot states' seed lists names a Workforce Pell instrument. The held Oregon documents
-    mention Pell only as a Perkins postsecondary formula factor.
+  none_reason: 'A text search of every held Oregon document for the words Workforce Pell finds none, and
+    none of the four pilot states'' seed lists names a Workforce Pell instrument. The held Oregon documents
+    mention Pell only as a Perkins postsecondary formula factor. The corpus is not complete here: the
+    repo''s research note (docs/research/05-analyst-questions.md, lines 151, 152 and 195) cites the Higher
+    Education Coordinating Commission''s Workforce Pell policy (2026-07-29) as the instrument that names
+    HECC to act for the Governor, and the Oregon seed list does not carry that policy. For Oregon this
+    is a seed-list gap, not a finding that nothing exists.'
 - number: 9
   expected:
   - id: or-perkins-plan-app-e
@@ -124,17 +141,22 @@ questions:
     where: Appendix F
     why: Gives the size, scope and quality definition that underlies a program of study.
     quote: The definition of size, scope, and quality creates the foundation for a CTE Program of Study.
+  - id: or-perkins-plan
+    where: Matching Strategies to the Vision
+    why: 'Says approval gates state CTE funding: only state-approved programs of study are eligible.'
+    quote: Only state-approved CTE Programs of Study are eligible for CTE funding in Oregon.
 - number: 10
   expected:
-  - id: or-cc-policy-process-book
-    where: Career and Technical Education, National Career Clusters Framework
-    why: Records that the National Career Clusters Framework was modernized in 2024; it does not say Oregon
-      has moved its programs to it.
-    quote: Created in 2002 and modernized in 2024, the National Career Clusters Framework has provided
-      a shared structure and language for CTE program design across the United States.
+  - id: or-cte-policy-guidebook
+    where: Postsecondary CTE Program of Study (POS)
+    why: 'Answers ''not adopted as of this document'': the 2025-26 guidebook still defines an approved
+      postsecondary program of study by one of the 16 career clusters; it does not mention the 2024 framework.'
+    quote: The approved postsecondary CTE POS is a Classification of Instructional Program (CIP) code
+      in one of the 16 career clusters
   - id: or-perkins-plan
     where: Oregon's Vision for CTE
-    why: The plan itself says Oregon's programs of study rest on the 16 clusters (the earlier framework).
+    why: 'Answers ''not adopted as of this document'': the plan says Oregon''s programs of study rest
+      on the 16 clusters (the earlier framework).'
     quote: Oregon’s Programs of Study are based on the 16 National Career Clusters
 - number: 11
   expected:
@@ -212,6 +234,12 @@ questions:
     why: The guidebook sets Oregon's definition of work-based learning for CTE.
     quote: Work-based learning is defined as structured learning in the workplace or simulated work environment
       that provides opportunities for sustained interactions with industry or community professionals
+  - id: or-perkins-plan
+    where: Performance targets and local implementation
+    why: 'States the choice outright: Oregon chose work-based learning as its program quality indicator
+      and keeps it for the 2024-2027 plan.'
+    quote: Oregon chose work-based learning as a program quality indicator and will continue to use this
+      indicator for the 2024-2027 plan
 - number: 16
   expected:
   - id: or-cc-policy-process-book
@@ -239,6 +267,13 @@ questions:
     why: The Preliminary CTE license is the next step after the restricted license.
     quote: The Preliminary CTE License is issued to new teachers who have successfully completed requirement
       of the Restricted CTE Teaching License as provided in OAR 584-230-0040.
+  - id: or-oar-584-230-0100
+    where: OAR 584-230-0100(1)
+    why: 'Partial answer: a waiver may set aside the industry work experience or associate degree requirement
+      of the Restricted CTE license on the Instructor Appraisal Committee''s recommendation (not a rural-area
+      rule).'
+    quote: The Instructor Appraisal Committee (IAC) may recommend to the ODE a waiver of the industry
+      work experience or the associate degree requirements for the Restricted CTE Teaching License.
 - number: 18
   expected:
   - id: or-oar-589-007-0130
@@ -270,6 +305,12 @@ questions:
     quote: Developing consortiums of school districts, education service districts and post-secondary
       institutions of higher education committed to developing innovative and flexible pathways for students
       in grades 6 through 12 and in community colleges.
+  - id: or-cte-policy-guidebook
+    where: Requirement for Local Use of Funds (Sec. 135(b))
+    why: Local Perkins funds must support career exploration and development, including in the middle
+      grades.
+    quote: provide career exploration and development activities through an organized, systematic framework
+      designed to aid learners, including middle grades
 - number: 21
   expected:
   - id: or-perkins-plan-app-h

@@ -19,8 +19,10 @@ questions:
       a member of the WTCS State Board.
   - id: wi-perkins-plan-b
     where: Program administration, coordination between systems
-    why: Same document; it cites the instrument (a memorandum of understanding signed September 2016;
-      the MOU itself is a stub in the seed list).
+    why: Same document; the only instrument it cites is a memorandum of understanding signed in September
+      2016 among the state's educational entities on CTE and career pathways. The plan does not say the
+      MOU splits the Perkins work between K-12 and postsecondary; the MOU itself is a stub in the seed
+      list.
     quote: In September 2016, Wisconsin’s educational entities signed a memorandum of understanding that
       reinforces the role of career and technical education and career pathways among the state’s educational
       entities.
@@ -67,6 +69,18 @@ questions:
       need.'
     quote: This need may be demonstrated through distinct program outcomes, clear labor market information,
       or specific industry or educational need communicated during the approval process.
+  - id: wi-stat-38-04
+    where: Wis. Stat. 38.04(4)(a)
+    why: 'The statute that names the approver: the technical college board approves the courses of study
+      for each program offered in district schools.'
+    quote: The qualifi- cations of educational personnel and the courses of study for each program offered
+      in district schools shall be approved by the board.
+  - id: wi-perkins-plan-b
+    where: Postsecondary program approval
+    why: 'States what the approval process involves: the WTCS Board approves all new and updated programs,
+      with labor market research and local advisory committee input.'
+    quote: The Wisconsin Technical College System Board reviews and approves all new and updated programs
+      as part of the program approval process
 - number: 6
   expected:
   - id: wi-wtcs-policy-310
@@ -77,16 +91,23 @@ questions:
     where: Program differentiation guidance
     why: Limits duplication by requiring that the need for two distinct programs be demonstrated.
     quote: the need for two distinct programs must be demonstrated to the program director.
+  - id: wi-perkins-plan-c
+    where: Postsecondary program review
+    why: 'Covers review and closure: every program is re-evaluated annually for viability against labor
+      market needs, and a program no longer viable is suspended and may be discontinued.'
+    quote: All programs are re-evaluated annually to determine whether the program is still viable based
+      on labor market needs.
 - number: 7
   expected:
   - id: wi-wtcs-esm
     where: Associate degree curriculum, credits over 70
-    why: Licensure or certification requirements are the stated reason programs may exceed 70 credits,
-      with President approval.
+    why: 'Partial answer: licensure or certification requirements are the stated reason programs may exceed
+      70 credits, with President approval. It does not say what approval requires from a licensing board.'
     quote: Typically, these additional credits are needed to meet licensure or certification requirements.
   - id: wi-wtcs-esm
     where: Program admission requirements
-    why: Admission prerequisites may go no further than state licensure and accreditation require.
+    why: 'Partial answer: admission prerequisites may go no further than state licensure and accreditation
+      require. It does not say what approval requires from a licensing board.'
     quote: These requirements must only include the minimum of what is outlined under state licensure
       and accreditation requirements
 - number: 8
@@ -133,6 +154,11 @@ questions:
     why: The statute makes the department the approver and ties approval to workforce shortages.
     quote: 'The department shall approve industry-recognized certification programs designed to do any
       of the following:'
+  - id: wi-dpi-perkins-ssq
+    where: Size, Scope and Quality, industry-recognized credentials
+    why: 'States the tests for an accepted credential in a pathway: essential to entry, recognizable by
+      employers in the region, and portable.'
+    quote: Recognizable by employers in the region
 - number: 12
   expected:
   - id: wi-wtcs-policy-323
@@ -162,6 +188,13 @@ questions:
     quote: WTCS allows colleges to grant 39 credits towards the 60 credit Technical Studies - Journey
       Worker AAS degree to those apprentices that have completed a Registered Apprenticeship and completed
       their related instruction at a WTCS college.
+  - id: wi-wtcs-esm
+    where: Associate Degree Pathway for Completers of Qualifying Registered Apprenticeship
+    why: 'Answers the associate-degree half: all WTCS colleges treat a completed apprenticeship with 400
+      paid related-instruction hours as the 39-credit technical studies minimum of the 60-credit Journey
+      Worker AAS.'
+    quote: All WTCS colleges recognize successful completion of an apprenticeship program with at least
+      400 hours of paid related instruction
 - number: 14
   expected:
   - id: wi-stat-106-13
@@ -175,6 +208,12 @@ questions:
     why: A senior may enter an apprentice contract if the district agrees to award high school credit
       for related instruction hours.
     quote: Agrees to award high school credit to the high school se- nior for the hours of related instruction
+  - id: wi-wtcs-esm
+    where: Youth Apprenticeship
+    why: 'Names the credential: the Youth Apprenticeship program leads to a high school diploma and a
+      Certificate of Occupational Proficiency, in one or two years for juniors and seniors.'
+    quote: provides high school students with academic and work experiences and skills that lead to both
+      a high school diploma and a Certificate of Occupational Proficiency in a specific career cluster
 - number: 15
   expected:
   - id: wi-perkins-plan-d
@@ -183,6 +222,11 @@ questions:
     quote: Wisconsin has identified the percentage of CTE concentrators graduating from high school having
       participated in work-based learning as the program quality indicator for Perkins accountability
       measures.
+  - id: wi-dpi-wbl-criteria
+    where: Work-Based Learning
+    why: 'Gives the state definition: six programs, each meeting six criteria, and the data feeds report
+      cards and Perkins V accountability.'
+    quote: Work-based learning (WBL) is defined by six programs in Wisconsin
 - number: 16
   expected:
   - id: wi-stat-118-34
@@ -191,6 +235,12 @@ questions:
       college board, giving advanced standing.
     quote: designed to allow high school pupils to gain advanced standing in the technical college district’s
       associate degree program upon graduation from high school.
+  - id: wi-wtcs-third-party-engagement
+    where: Third-party engagement, dual enrollment
+    why: 'Partial answer on the teacher: dual-enrollment courses delivered by high school teachers are
+      a third-party case, and all instructors, college or third-party, must meet the system faculty hiring
+      requirements (TCS 3.07). No CTE-specific rule.'
+    quote: Two examples of this situation are dual-enrollment courses delivered by high school teachers
 - number: 17
   expected:
   - id: wi-stat-118-191
@@ -212,6 +262,17 @@ questions:
       same rule appears in TCS 3.04).
     quote: Each occupational instructor shall have a minimum of 2 years (4,000 hours) of occupational
       experience in a target job for the program or programs being taught
+  - id: wi-stat-38-04
+    where: Wis. Stat. 38.04(4)(a)
+    why: The statute puts the qualifications of postsecondary educational personnel under board approval.
+    quote: The qualifi- cations of educational personnel and the courses of study for each program offered
+      in district schools shall be approved by the board.
+  - id: wi-tcs-3
+    where: TCS 3.04(1)
+    why: 'The rule itself: every academic and occupational instructor must meet the accreditor''s and
+      federal and state licensing requirements; sub. (2) adds the occupational experience minimum.'
+    quote: Each aca- demic and occupational instructor shall meet applicable require- ments established
+      by the higher learning commission and federal and state licensing requirements.
 - number: 19
   expected:
   - id: wi-wtcs-perkins-accountability-guide
@@ -235,10 +296,22 @@ questions:
       Juvenile Corrections for career and technical education programming
   - id: wi-stat-38-24
     where: Wis. Stat. 38.24(1m)(d)
-    why: Sets uniform fees for vocational courses a technical college district offers to state prison
-      inmates.
+    why: 'Partial answer: sets uniform fees for vocational courses a technical college district offers
+      to state prison inmates.'
     quote: Programs for inmates. Uniform fees, for vocational pro- grams or courses offered to state prison
       inmates at a district facil- ity
+  - id: wi-stat-38-04
+    where: Wis. Stat. 38.04(12), Prison inmate educational program
+    why: 'Answers who delivers and on what terms: the technical college board may establish vocational
+      programs for inmates within the state correctional system and contract with the corrections department
+      for reimbursement.'
+    quote: The board may establish vocational educational programs for inmates within the state correctional
+      system
+  - id: wi-wtcs-third-party-engagement
+    where: Third-party engagement, curriculum
+    why: 'Names the instructors: post-secondary courses delivered by Department of Corrections instructors
+      in the prisons, which must still meet WTCS course requirements.'
+    quote: post-secondary courses delivered by Department of Corrections instructors in the prisons
 - number: 22
   expected:
   - id: wi-stat-106-275
@@ -255,6 +328,12 @@ questions:
       the board (for tuition, not Perkins accountability).'
     quote: for all students who are not resi- dents of this state, nor subject to reciprocal agreements
       with the board
+  - id: wi-wtcs-esm
+    where: Program admission, out-of-state residents
+    why: 'Partial answer: non-state residents are admitted after state residents as spaces remain, and
+      colleges may decide to disallow out-of-state applications.'
+    quote: Non-state residents shall be admitted to programs after in-district and non-district state
+      residents as spaces remain available.
 - number: 24
   expected:
   - id: wi-perkins-plan-cover

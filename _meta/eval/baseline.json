@@ -2,18 +2,18 @@
  "mode": "keyword",
  "cutoff": 5,
  "query": "question: the question text as typed, one jurisdiction at a time",
- "expected_fingerprint": "21d1e161e2506d2ae4d3d5d5d8186811756d5a6c105a5f5f9a6fa4d578a62741",
+ "expected_fingerprint": "08dc530d733c44c4142fd50901adee65e957dfdaf5d0429eb5e9887cb855a8c9",
  "overall": {
-  "passed": 6,
-  "cells": 86
+  "passed": 8,
+  "cells": 87
  },
  "per_state": {
   "minnesota": {
    "passed": 0,
-   "cells": 19
+   "cells": 20
   },
   "oregon": {
-   "passed": 5,
+   "passed": 6,
    "cells": 23
   },
   "washington": {
@@ -21,14 +21,14 @@
    "cells": 21
   },
   "wisconsin": {
-   "passed": 1,
+   "passed": 2,
    "cells": 23
   }
  },
  "split": {
-  "hit": 6,
-  "nothing_returned": 63,
-  "other_returned": 17
+  "hit": 8,
+  "nothing_returned": 64,
+  "other_returned": 15
  },
  "cells": {
   "minnesota": {
@@ -38,7 +38,8 @@
     "expected": [
      "mn-stat-136f-79",
      "mn-perkins-guide-s1-administration",
-     "mn-perkins-plan-a"
+     "mn-perkins-plan-a",
+     "mn-rule-3505"
     ]
    },
    "2": {
@@ -46,14 +47,16 @@
     "top": [],
     "expected": [
      "mn-perkins-plan-a",
-     "mn-perkins-guide-s8-distribution-of-perkins-and-financial-requirements"
+     "mn-perkins-guide-s8-distribution-of-perkins-and-financial-requirements",
+     "mn-rule-3505"
     ]
    },
    "4": {
     "passed": false,
     "top": [],
     "expected": [
-     "mn-stat-124d-4531"
+     "mn-stat-124d-4531",
+     "mn-rule-3505"
     ]
    },
    "5": {
@@ -61,7 +64,9 @@
     "top": [],
     "expected": [
      "mn-stat-136f-37",
-     "mn-procedure-3-36-1"
+     "mn-procedure-3-36-1",
+     "mn-perkins-plan-b",
+     "mn-stat-136f-32"
     ]
    },
    "6": {
@@ -84,7 +89,8 @@
     "passed": false,
     "top": [],
     "expected": [
-     "mn-perkins-pos-guide"
+     "mn-perkins-pos-guide",
+     "mn-perkins-guide-s9-requirements-local-uses-of-funds"
     ]
    },
    "10": {
@@ -120,21 +126,24 @@
     "passed": false,
     "top": [],
     "expected": [
-     "mn-perkins-plan-d"
+     "mn-perkins-plan-d",
+     "mn-perkins-guide-s7-performance-indicators"
     ]
    },
    "16": {
     "passed": false,
     "top": [],
     "expected": [
-     "mn-perkins-guide-s10-monitoring"
+     "mn-perkins-guide-s10-monitoring",
+     "mn-perkins-plan-b"
     ]
    },
    "17": {
     "passed": false,
     "top": [],
     "expected": [
-     "mn-stat-122a-181"
+     "mn-stat-122a-181",
+     "mn-stat-136f-361"
     ]
    },
    "19": {
@@ -149,6 +158,7 @@
     "passed": false,
     "top": [],
     "expected": [
+     "mn-perkins-guide-s9-fund-usage-guidelines",
      "mn-perkins-guide-s9-fund-usage-guidelines"
     ]
    },
@@ -156,7 +166,8 @@
     "passed": false,
     "top": [],
     "expected": [
-     "mn-perkins-plan-a"
+     "mn-perkins-plan-a",
+     "mn-perkins-guide-s14-glossary"
     ]
    },
    "22": {
@@ -164,7 +175,15 @@
     "top": [],
     "expected": [
      "mn-stat-123a-22",
-     "mn-perkins-plan-c"
+     "mn-perkins-plan-c",
+     "mn-perkins-guide-s8-distribution-of-perkins-and-financial-requirements"
+    ]
+   },
+   "23": {
+    "passed": false,
+    "top": [],
+    "expected": [
+     "mn-rule-3505"
     ]
    },
    "24": {
@@ -210,7 +229,8 @@
     "expected": [
      "or-ors-327-372",
      "or-ors-327-865",
-     "or-scp-overview"
+     "or-scp-overview",
+     "or-ors-344"
     ]
    },
    "5": {
@@ -220,7 +240,8 @@
     ],
     "expected": [
      "or-oar-589-006-0300",
-     "or-cc-policy-process-book"
+     "or-cc-policy-process-book",
+     "or-perkins-plan"
     ]
    },
    "6": {
@@ -244,14 +265,15 @@
     "top": [],
     "expected": [
      "or-perkins-plan-app-e",
-     "or-perkins-plan-app-f"
+     "or-perkins-plan-app-f",
+     "or-perkins-plan"
     ]
    },
    "10": {
     "passed": false,
     "top": [],
     "expected": [
-     "or-cc-policy-process-book",
+     "or-cte-policy-guidebook",
      "or-perkins-plan"
     ]
    },
@@ -301,7 +323,8 @@
     ],
     "expected": [
      "or-perkins-plan-app-i",
-     "or-cte-policy-guidebook"
+     "or-cte-policy-guidebook",
+     "or-perkins-plan"
     ]
    },
    "16": {
@@ -320,7 +343,8 @@
     "top": [],
     "expected": [
      "or-oar-584-230-0040",
-     "or-oar-584-230-0020"
+     "or-oar-584-230-0020",
+     "or-oar-584-230-0100"
     ]
    },
    "18": {
@@ -345,13 +369,14 @@
     ]
    },
    "20": {
-    "passed": false,
+    "passed": true,
     "top": [
      "or-cte-policy-guidebook",
      "or-cc-policy-process-book"
     ],
     "expected": [
-     "or-ors-327-820"
+     "or-ors-327-820",
+     "or-cte-policy-guidebook"
     ]
    },
    "21": {
@@ -421,7 +446,9 @@
     "top": [],
     "expected": [
      "wa-rcw-28a-150-265",
-     "wa-wac-392-121-138"
+     "wa-wac-392-121-138",
+     "wa-rcw-28a-700",
+     "wa-wac-392-121-465"
     ]
    },
    "5": {
@@ -429,7 +456,8 @@
     "top": [],
     "expected": [
      "wa-sbctc-par-guidelines",
-     "wa-sbctc-par-guidelines"
+     "wa-sbctc-par-guidelines",
+     "wa-perkins-plan-ii-b"
     ]
    },
    "6": {
@@ -476,7 +504,9 @@
      "wa-perkins-plan-ii-b"
     ],
     "expected": [
-     "wa-rcw-28b-50-880"
+     "wa-rcw-28b-50-880",
+     "wa-sbctc-policy-4-40",
+     "wa-sbctc-par-guidelines"
     ]
    },
    "14": {
@@ -491,7 +521,8 @@
     "passed": false,
     "top": [],
     "expected": [
-     "wa-perkins-plan-ii-d"
+     "wa-perkins-plan-ii-d",
+     "wa-perkins-plan-ii-b"
     ]
    },
    "16": {
@@ -499,7 +530,10 @@
     "top": [],
     "expected": [
      "wa-rcw-28b-50-531",
-     "wa-perkins-plan-ii-b"
+     "wa-perkins-plan-ii-b",
+     "wa-sbctc-direct-transcription-guidelines",
+     "wa-sbctc-direct-transcription-guidelines",
+     "wa-sbctc-policy-4-60-30"
     ]
    },
    "17": {
@@ -507,7 +541,9 @@
     "top": [],
     "expected": [
      "wa-wac-181-77",
-     "wa-rcw-28a-410-050"
+     "wa-wac-181-77",
+     "wa-rcw-28a-410-050",
+     "wa-wac-181-77a"
     ]
    },
    "18": {
@@ -543,7 +579,8 @@
     "top": [],
     "expected": [
      "wa-wac-392-600",
-     "wa-perkins-plan-ii-c"
+     "wa-perkins-plan-ii-c",
+     "wa-rcw-28a-245"
     ]
    },
    "24": {
@@ -597,7 +634,9 @@
     "top": [],
     "expected": [
      "wi-wtcs-policy-310",
-     "wi-wtcs-esm"
+     "wi-wtcs-esm",
+     "wi-stat-38-04",
+     "wi-perkins-plan-b"
     ]
    },
    "6": {
@@ -605,7 +644,8 @@
     "top": [],
     "expected": [
      "wi-wtcs-policy-310",
-     "wi-wtcs-esm"
+     "wi-wtcs-esm",
+     "wi-perkins-plan-c"
     ]
    },
    "7": {
@@ -639,7 +679,8 @@
     "top": [],
     "expected": [
      "wi-dwd-cte-certification-list",
-     "wi-stat-106-273"
+     "wi-stat-106-273",
+     "wi-dpi-perkins-ssq"
     ]
    },
    "12": {
@@ -654,7 +695,7 @@
     ]
    },
    "13": {
-    "passed": false,
+    "passed": true,
     "top": [
      "wi-wtcs-esm",
      "wi-wtcs-state-grant-guidelines",
@@ -663,7 +704,8 @@
     ],
     "expected": [
      "wi-wtcs-policy-300",
-     "wi-wtcs-third-party-engagement"
+     "wi-wtcs-third-party-engagement",
+     "wi-wtcs-esm"
     ]
    },
    "14": {
@@ -671,7 +713,8 @@
     "top": [],
     "expected": [
      "wi-stat-106-13",
-     "wi-stat-106-07"
+     "wi-stat-106-07",
+     "wi-wtcs-esm"
     ]
    },
    "15": {
@@ -680,7 +723,8 @@
      "wi-wtcs-perkins-grant-guidelines"
     ],
     "expected": [
-     "wi-perkins-plan-d"
+     "wi-perkins-plan-d",
+     "wi-dpi-wbl-criteria"
     ]
    },
    "16": {
@@ -689,7 +733,8 @@
      "wi-wtcs-perkins-grant-guidelines"
     ],
     "expected": [
-     "wi-stat-118-34"
+     "wi-stat-118-34",
+     "wi-wtcs-third-party-engagement"
     ]
    },
    "17": {
@@ -706,7 +751,9 @@
      "wi-wtcs-perkins-grant-guidelines"
     ],
     "expected": [
-     "wi-wtcs-esm"
+     "wi-wtcs-esm",
+     "wi-stat-38-04",
+     "wi-tcs-3"
     ]
    },
    "19": {
@@ -732,7 +779,9 @@
     "top": [],
     "expected": [
      "wi-perkins-plan-b",
-     "wi-stat-38-24"
+     "wi-stat-38-24",
+     "wi-stat-38-04",
+     "wi-wtcs-third-party-engagement"
     ]
    },
    "22": {
@@ -746,7 +795,8 @@
     "passed": false,
     "top": [],
     "expected": [
-     "wi-stat-38-24"
+     "wi-stat-38-24",
+     "wi-wtcs-esm"
     ]
    },
    "24": {
@@ -761,31 +811,31 @@
  "headings_leg": {
   "query": "heading",
   "overall": {
-   "passed": 32,
-   "cells": 86
+   "passed": 40,
+   "cells": 87
   },
   "per_state": {
    "minnesota": {
-    "passed": 8,
-    "cells": 19
+    "passed": 12,
+    "cells": 20
    },
    "oregon": {
-    "passed": 7,
+    "passed": 8,
     "cells": 23
    },
    "washington": {
-    "passed": 11,
+    "passed": 12,
     "cells": 21
    },
    "wisconsin": {
-    "passed": 6,
+    "passed": 8,
     "cells": 23
    }
   },
   "split": {
-   "hit": 32,
+   "hit": 40,
    "nothing_returned": 16,
-   "other_returned": 38
+   "other_returned": 31
   },
   "cells": {
    "minnesota": {
@@ -797,7 +847,8 @@
      "expected": [
       "mn-stat-136f-79",
       "mn-perkins-guide-s1-administration",
-      "mn-perkins-plan-a"
+      "mn-perkins-plan-a",
+      "mn-rule-3505"
      ]
     },
     "2": {
@@ -811,18 +862,20 @@
      ],
      "expected": [
       "mn-perkins-plan-a",
-      "mn-perkins-guide-s8-distribution-of-perkins-and-financial-requirements"
+      "mn-perkins-guide-s8-distribution-of-perkins-and-financial-requirements",
+      "mn-rule-3505"
      ]
     },
     "4": {
      "passed": false,
      "top": [],
      "expected": [
-      "mn-stat-124d-4531"
+      "mn-stat-124d-4531",
+      "mn-rule-3505"
      ]
     },
     "5": {
-     "passed": false,
+     "passed": true,
      "top": [
       "mn-perkins-accountability-resources",
       "mn-perkins-consortia",
@@ -832,7 +885,9 @@
      ],
      "expected": [
       "mn-stat-136f-37",
-      "mn-procedure-3-36-1"
+      "mn-procedure-3-36-1",
+      "mn-perkins-plan-b",
+      "mn-stat-136f-32"
      ]
     },
     "6": {
@@ -861,7 +916,7 @@
      ]
     },
     "9": {
-     "passed": false,
+     "passed": true,
      "top": [
       "mn-perkins-plan-d",
       "mn-perkins-guide-s6-the-local-application",
@@ -870,7 +925,8 @@
       "mn-perkins-guide-s9-requirements-local-uses-of-funds"
      ],
      "expected": [
-      "mn-perkins-pos-guide"
+      "mn-perkins-pos-guide",
+      "mn-perkins-guide-s9-requirements-local-uses-of-funds"
      ]
     },
     "10": {
@@ -915,7 +971,7 @@
      ]
     },
     "15": {
-     "passed": false,
+     "passed": true,
      "top": [
       "mn-perkins-guide-s7-performance-indicators",
       "mn-perkins-plan-a",
@@ -924,18 +980,20 @@
       "mn-perkins-guide-s6-the-local-application"
      ],
      "expected": [
-      "mn-perkins-plan-d"
+      "mn-perkins-plan-d",
+      "mn-perkins-guide-s7-performance-indicators"
      ]
     },
     "16": {
-     "passed": false,
+     "passed": true,
      "top": [
       "mn-perkins-plan-b",
       "mn-perkins-guide-s14-glossary",
       "mn-perkins-plan-d"
      ],
      "expected": [
-      "mn-perkins-guide-s10-monitoring"
+      "mn-perkins-guide-s10-monitoring",
+      "mn-perkins-plan-b"
      ]
     },
     "17": {
@@ -948,7 +1006,8 @@
       "mn-rule-8710-9010"
      ],
      "expected": [
-      "mn-stat-122a-181"
+      "mn-stat-122a-181",
+      "mn-stat-136f-361"
      ]
     },
     "19": {
@@ -974,6 +1033,7 @@
       "mn-rule-8710-8030"
      ],
      "expected": [
+      "mn-perkins-guide-s9-fund-usage-guidelines",
       "mn-perkins-guide-s9-fund-usage-guidelines"
      ]
     },
@@ -987,7 +1047,8 @@
       "mn-rule-3505"
      ],
      "expected": [
-      "mn-perkins-plan-a"
+      "mn-perkins-plan-a",
+      "mn-perkins-guide-s14-glossary"
      ]
     },
     "22": {
@@ -1000,7 +1061,19 @@
      ],
      "expected": [
       "mn-stat-123a-22",
-      "mn-perkins-plan-c"
+      "mn-perkins-plan-c",
+      "mn-perkins-guide-s8-distribution-of-perkins-and-financial-requirements"
+     ]
+    },
+    "23": {
+     "passed": false,
+     "top": [
+      "mn-perkins-guide-s9-fund-usage-guidelines",
+      "mn-perkins-plan-d",
+      "mn-perkins-plan-b"
+     ],
+     "expected": [
+      "mn-rule-3505"
      ]
     },
     "24": {
@@ -1050,7 +1123,8 @@
      "expected": [
       "or-ors-327-372",
       "or-ors-327-865",
-      "or-scp-overview"
+      "or-scp-overview",
+      "or-ors-344"
      ]
     },
     "5": {
@@ -1064,7 +1138,8 @@
      ],
      "expected": [
       "or-oar-589-006-0300",
-      "or-cc-policy-process-book"
+      "or-cc-policy-process-book",
+      "or-perkins-plan"
      ]
     },
     "6": {
@@ -1096,7 +1171,7 @@
      ]
     },
     "9": {
-     "passed": false,
+     "passed": true,
      "top": [
       "or-wbl-handbook",
       "or-cte-policy-guidebook",
@@ -1106,16 +1181,17 @@
      ],
      "expected": [
       "or-perkins-plan-app-e",
-      "or-perkins-plan-app-f"
+      "or-perkins-plan-app-f",
+      "or-perkins-plan"
      ]
     },
     "10": {
-     "passed": true,
+     "passed": false,
      "top": [
       "or-cc-policy-process-book"
      ],
      "expected": [
-      "or-cc-policy-process-book",
+      "or-cte-policy-guidebook",
       "or-perkins-plan"
      ]
     },
@@ -1182,7 +1258,8 @@
      ],
      "expected": [
       "or-perkins-plan-app-i",
-      "or-cte-policy-guidebook"
+      "or-cte-policy-guidebook",
+      "or-perkins-plan"
      ]
     },
     "16": {
@@ -1200,7 +1277,7 @@
      ]
     },
     "17": {
-     "passed": false,
+     "passed": true,
      "top": [
       "or-oar-584-230-0100",
       "or-oar-584-230-0080",
@@ -1210,7 +1287,8 @@
      ],
      "expected": [
       "or-oar-584-230-0040",
-      "or-oar-584-230-0020"
+      "or-oar-584-230-0020",
+      "or-oar-584-230-0100"
      ]
     },
     "18": {
@@ -1248,7 +1326,8 @@
       "or-integrated-needs-assessment"
      ],
      "expected": [
-      "or-ors-327-820"
+      "or-ors-327-820",
+      "or-cte-policy-guidebook"
      ]
     },
     "21": {
@@ -1341,11 +1420,13 @@
      ],
      "expected": [
       "wa-rcw-28a-150-265",
-      "wa-wac-392-121-138"
+      "wa-wac-392-121-138",
+      "wa-rcw-28a-700",
+      "wa-wac-392-121-465"
      ]
     },
     "5": {
-     "passed": false,
+     "passed": true,
      "top": [
       "wa-perkins-plan-ii-b",
       "wa-wac-392-600",
@@ -1355,7 +1436,8 @@
      ],
      "expected": [
       "wa-sbctc-par-guidelines",
-      "wa-sbctc-par-guidelines"
+      "wa-sbctc-par-guidelines",
+      "wa-perkins-plan-ii-b"
      ]
     },
     "6": {
@@ -1422,7 +1504,9 @@
       "wa-rcw-28a-700"
      ],
      "expected": [
-      "wa-rcw-28b-50-880"
+      "wa-rcw-28b-50-880",
+      "wa-sbctc-policy-4-40",
+      "wa-sbctc-par-guidelines"
      ]
     },
     "14": {
@@ -1442,7 +1526,8 @@
       "wa-perkins-plan-ii-c"
      ],
      "expected": [
-      "wa-perkins-plan-ii-d"
+      "wa-perkins-plan-ii-d",
+      "wa-perkins-plan-ii-b"
      ]
     },
     "16": {
@@ -1453,7 +1538,10 @@
      ],
      "expected": [
       "wa-rcw-28b-50-531",
-      "wa-perkins-plan-ii-b"
+      "wa-perkins-plan-ii-b",
+      "wa-sbctc-direct-transcription-guidelines",
+      "wa-sbctc-direct-transcription-guidelines",
+      "wa-sbctc-policy-4-60-30"
      ]
     },
     "17": {
@@ -1461,7 +1549,9 @@
      "top": [],
      "expected": [
       "wa-wac-181-77",
-      "wa-rcw-28a-410-050"
+      "wa-wac-181-77",
+      "wa-rcw-28a-410-050",
+      "wa-wac-181-77a"
      ]
     },
     "18": {
@@ -1513,7 +1603,8 @@
      ],
      "expected": [
       "wa-wac-392-600",
-      "wa-perkins-plan-ii-c"
+      "wa-perkins-plan-ii-c",
+      "wa-rcw-28a-245"
      ]
     },
     "24": {
@@ -1572,7 +1663,7 @@
      ]
     },
     "5": {
-     "passed": false,
+     "passed": true,
      "top": [
       "wi-wtcs-cip-soc-protocol",
       "wi-wtcs-state-grant-guidelines",
@@ -1582,7 +1673,9 @@
      ],
      "expected": [
       "wi-wtcs-policy-310",
-      "wi-wtcs-esm"
+      "wi-wtcs-esm",
+      "wi-stat-38-04",
+      "wi-perkins-plan-b"
      ]
     },
     "6": {
@@ -1594,7 +1687,8 @@
      ],
      "expected": [
       "wi-wtcs-policy-310",
-      "wi-wtcs-esm"
+      "wi-wtcs-esm",
+      "wi-perkins-plan-c"
      ]
     },
     "7": {
@@ -1645,7 +1739,8 @@
      ],
      "expected": [
       "wi-dwd-cte-certification-list",
-      "wi-stat-106-273"
+      "wi-stat-106-273",
+      "wi-dpi-perkins-ssq"
      ]
     },
     "12": {
@@ -1663,7 +1758,7 @@
      ]
     },
     "13": {
-     "passed": false,
+     "passed": true,
      "top": [
       "wi-wtcs-esm",
       "wi-wtcs-aid-code-definitions",
@@ -1673,7 +1768,8 @@
      ],
      "expected": [
       "wi-wtcs-policy-300",
-      "wi-wtcs-third-party-engagement"
+      "wi-wtcs-third-party-engagement",
+      "wi-wtcs-esm"
      ]
     },
     "14": {
@@ -1681,7 +1777,8 @@
      "top": [],
      "expected": [
       "wi-stat-106-13",
-      "wi-stat-106-07"
+      "wi-stat-106-07",
+      "wi-wtcs-esm"
      ]
     },
     "15": {
@@ -1694,7 +1791,8 @@
       "wi-perkins-plan-b"
      ],
      "expected": [
-      "wi-perkins-plan-d"
+      "wi-perkins-plan-d",
+      "wi-dpi-wbl-criteria"
      ]
     },
     "16": {
@@ -1706,7 +1804,8 @@
       "wi-wtcs-perkins-grant-guidelines"
      ],
      "expected": [
-      "wi-stat-118-34"
+      "wi-stat-118-34",
+      "wi-wtcs-third-party-engagement"
      ]
     },
     "17": {
@@ -1723,7 +1822,9 @@
       "wi-wtcs-perkins-grant-guidelines"
      ],
      "expected": [
-      "wi-wtcs-esm"
+      "wi-wtcs-esm",
+      "wi-stat-38-04",
+      "wi-tcs-3"
      ]
     },
     "19": {
@@ -1762,7 +1863,9 @@
      ],
      "expected": [
       "wi-perkins-plan-b",
-      "wi-stat-38-24"
+      "wi-stat-38-24",
+      "wi-stat-38-04",
+      "wi-wtcs-third-party-engagement"
      ]
     },
     "22": {
@@ -1785,7 +1888,8 @@
       "wi-perkins-plan-b"
      ],
      "expected": [
-      "wi-stat-38-24"
+      "wi-stat-38-24",
+      "wi-wtcs-esm"
      ]
     },
     "24": {
