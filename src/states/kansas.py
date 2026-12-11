@@ -28,7 +28,7 @@ def ksa_html_to_text(raw: bytes) -> str:
     paragraph is joined to its text). The
     article sub-heading the Revisor prints above the first section of an article (`lm_ksa_art_subhead`), the Previous
     and Next links and the page's menus and side bars are not the section."""
-    page = raw.decode("utf-8")
+    page = hr.decode(raw)
     start = page.find('<div id="print">')
     if start < 0:
         raise ValueError("Revisor page has no section: no print block, the page layout changed or it is not a statute page")
