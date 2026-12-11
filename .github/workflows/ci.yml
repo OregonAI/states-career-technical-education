@@ -92,6 +92,9 @@ jobs:
       # The seed list (_meta/sources/<state>.yml, one file per state) is hand-written, not generated, but it
       # is the owner's approval gate and must stay valid against domain.yml.
       - run: python3 src/check_seed_list.py --check
+      # The Perkins crosswalk (_meta/perkins-crosswalk.yml) is hand-written too: its quotes must be found in the plans, and a
+      # plan whose text changed since the review fails it (re-review that state's rows, then --stamp).
+      - run: python3 src/check_crosswalk.py --check
       # llms.txt (its states are the seed files) and CHANGELOG.md (built from changelog.d/) are generated
       # by scripts/regen.sh, like graph.json and STATUS.md (those two are template-gates' job above).
       - run: python3 src/build_llms.py --check

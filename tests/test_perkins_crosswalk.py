@@ -1,10 +1,12 @@
-"""Seam: src.check_crosswalk.problems(crosswalk, root, expected_keys) -> list of error strings, and the
-committed _meta/perkins-crosswalk.yml read through it.
+"""Seam: src.check_crosswalk.check(crosswalk, root) -> list of error strings (and problems(), its structural
+part), and the committed _meta/perkins-crosswalk.yml read through it.
 
-The expected Guide items are literals taken from docs/research/07-plan-structure.md section 1.1 (key =
-the Perkins V citation the Guide prints for the item, never recomputed from the file under test). The
-unit tests build a tiny tree and break one rule each, so every rule is shown able to fail."""
+The one list of Guide items is src.check_crosswalk.GUIDE, taken from docs/research/07-plan-structure.md
+section 1.1 (key = the Perkins V citation the Guide prints for the item); the tests below pin its size and
+the rows that matter. The unit tests build a tiny tree and break one rule each, so every rule is shown able
+to fail."""
 import copy
+import hashlib
 from pathlib import Path
 
 import pytest
@@ -15,32 +17,12 @@ from src import check_crosswalk as c
 ROOT = Path(__file__).resolve().parent.parent
 STATES = ["oregon", "washington", "wisconsin", "minnesota"]
 
-# The 35 rows of note 07 section 1.1 (29 narrative items, the cover page, III.A, III.B, III.C, IV, V).
-# (key, Guide number). III.B and III.C print no statutory citation, so they are keyed by Guide number.
-GUIDE = [
-    ("3(18)", "I"),
-    ("122(c)", "II.A.1"), ("122(e)", "II.A.2"), ("122(d)(14)", "II.A.3"),
-    ("122(d)(1)", "II.B.1.a"), ("122(d)(2)", "II.B.1.b"), ("122(d)(3)", "II.B.1.c"),
-    ("122(d)(7)", "II.B.1.d"),
-    ("122(d)(4)(A)", "II.B.2.a"), ("122(d)(4)(B)", "II.B.2.b"), ("122(d)(4)(C)", "II.B.2.c"),
-    ("122(d)(4)(D)", "II.B.2.d"), ("122(d)(12)", "II.B.2.e"), ("134(b)", "II.B.2.f"),
-    ("134(c)", "II.B.2.g"), ("135(b)", "II.B.2.h"),
-    ("122(d)(9)", "II.B.3.a"), ("122(d)(6)", "II.B.4.a"),
-    ("122(d)(5)", "II.C.1"), ("122(d)(8)", "II.C.2"), ("131(a)(3)", "II.C.3"), ("131(b)", "II.C.4"),
-    ("132(b)", "II.C.5"), ("112(c)", "II.C.6"), ("211(b)(1)(D)", "II.C.7"),
-    ("113(b)(2)(A)(iv)", "II.D.1"), ("113(b)(3)(A)(i)(I)", "II.D.2"), ("122(d)(10)", "II.D.3"),
-    ("113(b)(3)(B)(iii)", "II.D.4"), ("122(d)(11)", "II.D.5"),
-    ("122(a)(4), 122(d)(13)", "III.A"), ("Guide III.B", "III.B"), ("Guide III.C", "III.C"),
-    ("112", "IV"), ("113(b)", "V"),
-]
-KEYS = [k for k, _ in GUIDE]
 
-
-def write_doc(root, state, doc_id, text, doc_type="perkins_plan"):
-    d = root / "perkins-plans" / state
+def write_doc(root, state, doc_id, text, doc_type="perkins_plan", jurisdiction=None, folder="perkins-plans"):
+    d = root / folder / state
     d.mkdir(parents=True, exist_ok=True)
     (d / f"{doc_id}.md").write_text(
-        f"---\nid: {doc_id}\njurisdiction: {state}\ndoc_type: {doc_type}\n---\n\n# T\n\n"
+        f"---\nid: {doc_id}\njurisdiction: {jurisdiction or state}\ndoc_type: {doc_type}\n---\n\n# T\n\n"
         f"## Full text\n\n{text}\n\n## Curator notes\n\nNOTES-ONLY-TEXT\n")
 
 
@@ -80,6 +62,10 @@ def good():
 
 
 def run(cw, tree):
+    """Problems of `cw` against the tree. The documents block is stamped from the tree first, unless the
+    test sets one itself, so each test breaks one rule and the hash rule has its own tests below."""
+    if "documents" not in cw:
+        cw["documents"] = c.document_hashes(cw, tree, ["oregon", "washington"])
     return c.problems(cw, tree, expected_keys=["A", "B"], states=["oregon", "washington"])
 
 
@@ -199,17 +185,170 @@ def test_an_unknown_coverage_value_is_reported(tree):
     assert any("coverage" in p for p in run(cw, tree))
 
 
+def test_a_document_that_is_not_a_perkins_plan_is_reported(tree):
+    write_doc(tree, "oregon", "or-a-procedure", "Achieving Our Vision\nThe state consulted", doc_type="procedure")
+    cw = good()
+    cw["items"][0]["states"]["oregon"]["answers"][0]["doc"] = "or-a-procedure"
+    assert any("or-a-procedure" in p and "perkins_plan" in p for p in run(cw, tree))
+
+
+def test_a_document_whose_jurisdiction_is_another_state_is_reported(tree):
+    write_doc(tree, "oregon", "or-misfiled", "Achieving Our Vision\nThe state consulted", jurisdiction="washington")
+    cw = good()
+    cw["items"][0]["states"]["oregon"]["answers"][0]["doc"] = "or-misfiled"
+    assert any("or-misfiled" in p and "oregon" in p for p in run(cw, tree))
+
+
+def test_an_answered_item_that_also_gives_a_gap_is_reported(tree):
+    cw = good()
+    cw["items"][0]["states"]["oregon"]["gap"] = {"kind": "no-passage", "text": "Something missing."}
+    assert any("answered" in p and "gap" in p for p in run(cw, tree))
+
+
+def test_a_gap_kind_that_is_not_known_is_reported(tree):
+    cw = good()
+    cw["items"][1]["states"]["oregon"]["gap"]["kind"] = "other"
+    assert any("kind" in p for p in run(cw, tree))
+
+
+def test_a_gap_with_empty_text_is_reported(tree):
+    cw = good()
+    cw["items"][1]["states"]["oregon"]["gap"]["text"] = "  "
+    assert any("text" in p for p in run(cw, tree))
+
+
+def test_a_related_passage_may_be_a_held_procedure_of_the_same_state_and_no_other(tree):
+    write_doc(tree, "oregon", "or-guide", "How to apply", doc_type="procedure", folder="procedures")
+    write_doc(tree, "washington", "wa-guide", "How to apply", doc_type="procedure", folder="procedures")
+    rel = {"doc": "or-guide", "heading": "How to apply", "quote": "How to apply", "why": "A guide, not the plan."}
+    cw = good()
+    cw["items"][1]["states"]["oregon"]["related"] = [rel]
+    assert run(cw, tree) == []
+    cw["items"][1]["states"]["oregon"]["related"] = [dict(rel, doc="wa-guide")]
+    assert any("wa-guide" in p for p in run(cw, tree))
+
+
+def test_an_answer_may_not_be_a_procedure_even_of_the_same_state(tree):
+    write_doc(tree, "oregon", "or-guide", "How to apply", doc_type="procedure", folder="procedures")
+    cw = good()
+    cw["items"][0]["states"]["oregon"]["answers"] = [{"doc": "or-guide", "heading": "How to apply",
+                                                      "quote": "How to apply"}]
+    assert any("or-guide" in p and "perkins_plan" in p for p in run(cw, tree))
+
+
+def test_a_key_that_is_a_prefix_of_another_is_not_that_row(tree):
+    cw = good()
+    cw["items"][1]["key"] = "A"
+    problems = c.problems(cw, tree, expected_keys=["A", "AB"], states=["oregon", "washington"])
+    assert any("'AB'" in p and "missing" in p for p in problems)
+    assert any("'A'" in p and "twice" in p for p in problems)
+
+
+# --- the document hashes: a changed plan must not leave "none" cells standing ----------------------------
+
+
+def sha(text):
+    return hashlib.sha256(" ".join(text.split()).encode()).hexdigest()
+
+
+OR_TEXT = "Intro line\nAchieving Our Vision\nThe state consulted\n  with over 1,000 partners.\nAfter"
+
+
+def test_the_hash_of_a_document_is_the_sha256_of_its_collapsed_full_text(tree):
+    got = c.document_hashes(good(), tree, ["oregon", "washington"])
+    assert got["or-perkins-plan-a"] == sha(OR_TEXT)
+    assert got["wa-perkins-plan-a"] == sha("Section 122 (c)\nWe consulted everyone.")
+
+
+def test_text_outside_the_full_text_section_does_not_change_the_hash(tree):
+    before = c.document_hashes(good(), tree, ["oregon", "washington"])
+    path = tree / "perkins-plans" / "oregon" / "or-perkins-plan-a.md"
+    path.write_text(path.read_text().replace("NOTES-ONLY-TEXT", "Other notes."))
+    assert c.document_hashes(good(), tree, ["oregon", "washington"]) == before
+
+
+def test_a_plan_whose_text_changed_fails_and_says_to_re_review_that_state(tree):
+    cw = good()
+    cw["documents"] = c.document_hashes(cw, tree, ["oregon", "washington"])
+    assert run(cw, tree) == []
+    path = tree / "perkins-plans" / "oregon" / "or-perkins-plan-a.md"
+    path.write_text(path.read_text().replace("After", "After, and a new passage the crosswalk never saw."))
+    msgs = [p for p in run(cw, tree) if "or-perkins-plan-a" in p]
+    assert msgs and "re-review" in msgs[0] and "oregon" in msgs[0] and "--stamp" in msgs[0]
+
+
+def test_a_plan_that_is_not_quoted_anywhere_is_hashed_too(tree):
+    write_doc(tree, "oregon", "or-perkins-plan-appendix", "Nothing quoted from here.")
+    cw = good()
+    cw["documents"] = {"or-perkins-plan-a": sha(OR_TEXT),
+                       "wa-perkins-plan-a": sha("Section 122 (c)\nWe consulted everyone.")}
+    assert any("or-perkins-plan-appendix" in p and "no recorded hash" in p for p in run(cw, tree))
+
+
+def test_a_recorded_hash_for_a_document_no_longer_tracked_is_reported(tree):
+    cw = good()
+    cw["documents"] = dict(c.document_hashes(cw, tree, ["oregon", "washington"]), **{"or-gone": "0" * 64})
+    assert any("or-gone" in p for p in run(cw, tree))
+
+
+def test_stamping_records_the_hashes_and_is_idempotent(tree):
+    cw = good()
+    text = "states:\n- oregon\nitems: []\n"
+    stamped = c.stamp_text(text, c.document_hashes(cw, tree, ["oregon", "washington"]))
+    again = c.stamp_text(stamped, c.document_hashes(cw, tree, ["oregon", "washington"]))
+    assert stamped == again
+    assert yaml.safe_load(stamped)["documents"]["or-perkins-plan-a"] == sha(OR_TEXT)
+    assert stamped.startswith(text)
+
+
+# --- the declared counts ---------------------------------------------------------------------------------
+
+
+def test_declared_counts_that_differ_from_the_rows_are_reported():
+    cw = good()
+    cw["states"] = ["oregon", "washington"]
+    cw["coverage"] = c.summary(cw)
+    assert c.coverage_problems(cw) == []
+    cw["coverage"]["oregon"]["answered"] += 1
+    assert any("oregon" in p for p in c.coverage_problems(cw))
+
+
+def test_summary_of_a_row_that_misses_a_state_does_not_raise():
+    cw = good()
+    cw["states"] = ["oregon", "washington"]
+    del cw["items"][0]["states"]["washington"]
+    assert c.summary(cw)["washington"] == {"answered": 1, "partial": 0, "none": 0}
+
+
+def test_check_reports_a_missing_state_instead_of_raising(tree):
+    cw = good()
+    cw["states"] = ["oregon", "washington"]
+    cw["coverage"] = {}
+    del cw["items"][0]["states"]["washington"]
+    cw["documents"] = c.document_hashes(cw, tree, ["oregon", "washington"])
+    got = c.check(cw, tree, expected_keys=["A", "B"], states=["oregon", "washington"])
+    assert any("washington" in p and "missing" in p for p in got)
+
+
 # --- the committed crosswalk -------------------------------------------------------------------------
 
 CW = yaml.safe_load((ROOT / "_meta" / "perkins-crosswalk.yml").read_text())
 
 
-def test_the_expected_list_is_the_thirty_five_rows_of_note_07():
-    assert len(KEYS) == 35 and len(set(KEYS)) == 35
+def test_the_guide_has_thirty_five_rows_each_key_once():
+    assert len(c.GUIDE) == 35 and len({k for k, _ in c.GUIDE}) == 35
+    assert c.GUIDE_KEYS == [k for k, _ in c.GUIDE]
+
+
+def test_the_two_rows_without_a_statutory_citation_are_the_named_exceptions():
+    # Note 07 section 1.1 prints 34 CFR 76.104 for III.B; III.C (four forms) prints no single citation.
+    keyed = {number: key for key, number in c.GUIDE}
+    assert keyed["III.B"] == "34 CFR 76.104" and keyed["III.C"] == "Guide III.C"
+    assert keyed["II.A.2"] == "122(e)" and keyed["IV"] == "112" and keyed["V"] == "113(b)"
 
 
 def test_every_guide_item_appears_once_with_its_guide_number():
-    assert [(i["key"], i["guide"]) for i in CW["items"]] == GUIDE
+    assert [(i["key"], i["guide"]) for i in CW["items"]] == c.GUIDE
 
 
 def test_the_crosswalk_covers_the_four_pilot_states():
@@ -217,11 +356,4 @@ def test_the_crosswalk_covers_the_four_pilot_states():
 
 
 def test_the_committed_crosswalk_has_no_problems():
-    assert c.problems(CW, ROOT, expected_keys=KEYS, states=STATES) == []
-
-
-def test_the_declared_coverage_counts_are_the_counts_of_the_items():
-    got = c.summary(CW)
-    assert got == CW["coverage"]
-    for s in STATES:
-        assert sum(got[s].values()) == 35
+    assert c.check(CW, ROOT) == []
