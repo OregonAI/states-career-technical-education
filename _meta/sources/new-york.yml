@@ -1151,10 +1151,13 @@ sources:
   - funding
   - level-secondary
   stub: true
-  stub_reason: 'Held back by a gap in the shared PDF reader (src/ingest_common.py pdf_to_text), not a refusal: the file was fetched through the
+  stub_reason: 'Held back by a gap in the PDF itself as the shared reader sees it, not a refusal by the host: the file was fetched through the
     Fetcher on 2026-12-05 (HTTP 200, 18 pages) and its snapshot is kept at _meta/snapshots/ny-perkins-allocations-2026-27.pdf, but pdftotext writes
-    the ''ti'' ligature as the replacement character U+FFFD (''alloca�ons'', ''Sec�on'', ''alloca�ons'' throughout) and the reader neither maps
-    it nor refuses it, so the committed text would not be the instrument''s words. The reader is shared and not patched here.'
+    the ''ti'' ligature as the replacement character U+FFFD (''alloca�ons'', ''Sec�on'', ''alloca�ons'' throughout; 26 of them). The shared
+    reader (src/ingest_common.py pdf_to_text) now refuses a text with U+FFFD unless the caller supplies a mapping proven from the PDF itself
+    (restore_ligature_holes); none has been proven for this file, so the committed text would not be the instrument''s words. What would lift it:
+    the same proof the District of Columbia module gives for its 32 holes (src/states/district-of-columbia.py, LIGATURE_HOLES), made for this
+    font, and a state hook that passes it to pdf_to_text.'
   why_relevant: The Department's table of each recipient's 2026-27 secondary Perkins allocation, with the formula's source.
   jurisdiction: new-york
 - id: ny-perkins-application-form-2026-27
