@@ -29,7 +29,7 @@ from collections import Counter
 from typing import NamedTuple
 
 from src import perkins_pdf
-from src.ingest_common import _LIGATURES
+from src.ingest_common import _LIGATURES, restore_ligature_holes
 
 _EDGE = 1.0           # points added to each side of a band so that the whole line is inside it
 _TWIN_SLACK = 3.0     # points a visible element may stick out of the invisible element's box and still be its twin
@@ -428,8 +428,19 @@ def _read_columns_page(raw: bytes, n: int, width: float, words: list[_Word], ele
     return page
 
 
-@functools.lru_cache(maxsize=8)
 def read_running_columns(raw: bytes, frame: RunningFrame) -> tuple[ColumnsPage | ColumnsRefusal, ...]:
+    """The pages of `_read_running_columns`, after the two checks every PDF reader of this repo runs (`ValueError` for the whole
+    PDF, so the source becomes a stub): the text layer holds no replacement character (U+FFFD, a lost ligature; no mapping is
+    proven for these files), and no wide single-letter glyph (`pdf_ligatures`) is left unproven or uncleared for these bytes.
+    The glyph check is not cached with the pages, because the clearances it reads can change."""
+    pages = _read_running_columns(raw, frame)
+    from src.pdf_ligatures import check_ligature_glyphs
+    check_ligature_glyphs(raw)
+    return pages
+
+
+@functools.lru_cache(maxsize=8)
+def _read_running_columns(raw: bytes, frame: RunningFrame) -> tuple[ColumnsPage | ColumnsRefusal, ...]:
     """Every page of the PDF, read as running-text columns (`ColumnsPage`) or refused (`ColumnsRefusal`, with the condition that
     failed). Conditions, all of which must hold: (frame) no word crosses the frame's edges;
     (gutter) the body band between them has exactly one vertical strip of at least GUTTER_MIN points, in the
@@ -449,8 +460,12 @@ def read_running_columns(raw: bytes, frame: RunningFrame) -> tuple[ColumnsPage |
         raise ValueError(f"poppler cannot read the PDF ({e}): its columns cannot be proven") from None
     if len(layout) > 1 and not layout[-1].strip():
         layout.pop()
+    restore_ligature_holes("\f".join(layout))           # refuses U+FFFD, as every other reader does
     if not (len(xml_pages) == len(bbox_pages) == len(layout)):
         raise ValueError(f"the PDF has {len(xml_pages)} pages for pdftohtml, {len(bbox_pages)} for the word boxes and {len(layout)} "
                          "for pdftotext: a page cannot be matched to its text")
     return tuple(_read_columns_page(raw, n, width, words, xml_pages[n - 1], layout[n - 1], frame)
                  for n, (width, words) in enumerate(bbox_pages, 1))
+
+
+read_running_columns.cache_clear = _read_running_columns.cache_clear

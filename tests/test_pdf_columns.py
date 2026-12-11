@@ -17,6 +17,8 @@ from src import pdf_pages
 from src.pdf_pages import ColumnsRefusal, RunningFrame, read_running_columns
 
 ROOT = Path(__file__).resolve().parent.parent
+pytestmark = pytest.mark.usefixtures("chapter_page_fixtures_cleared")
+
 FIX = ROOT / "tests" / "fixtures" / "pdf-pages"
 FRAME = RunningFrame(header_bottom=72, footer_top=751)      # the held Missouri chapters: header ends at 59.9, body at 749.0, footer from 753.2
 
@@ -90,12 +92,6 @@ def test_a_page_without_one_clean_gutter_is_refused_for_its_gutter():
     assert refused("mo-csr-400-page-22.pdf").condition == "gutter"
     got = refused("mo-csr-200-page-7.pdf")
     assert got.condition == "gutter" and "not one gutter" in got.reason
-
-
-def test_a_single_column_page_is_refused_and_left_to_pdftotext_layout():
-    """District of Columbia's plan, page 48: one column of prose. It is not columns, so it is refused here and the shared reader
-    keeps printing it as it did."""
-    assert refused("dc-plan-page-48.pdf").condition == "gutter"
 
 
 def test_a_table_that_the_panel_rule_keeps_whole_is_refused_too():

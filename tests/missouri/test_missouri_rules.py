@@ -117,14 +117,14 @@ def test_a_next_heading_that_is_not_printed_after_the_rule_is_refused():
         rule(C200, R160[0], "5 CSR 20-200.999 Nothing")
 
 
-def test_a_chapter_file_whose_pages_are_cut_off_before_the_end_of_the_note_is_refused(tmp_path):
+def test_a_chapter_file_whose_pages_are_cut_off_before_the_end_of_the_note_is_refused(chapter_page_fixtures_cleared):
     """Page 3 alone holds the start of 5 CSR 20-200.160 and no next heading after it."""
     one = (ROOT / "tests" / "fixtures" / "pdf-pages" / "mo-csr-200-page-3.pdf").read_bytes()
     with pytest.raises(ValueError, match="not printed after"):
         rule(one, *R160)
 
 
-def test_a_heading_printed_twice_in_the_chapter_is_refused_not_guessed():
+def test_a_heading_printed_twice_in_the_chapter_is_refused_not_guessed(chapter_page_fixtures_cleared):
     """Pages 3, 4, 3, 4 of Chapter 200 (a fixture made with pdfunite): 5 CSR 20-200.160's heading is printed twice."""
     twice = (ROOT / "tests" / "fixtures" / "pdf-pages" / "mo-csr-200-pages-3-4-3-4.pdf").read_bytes()
     with pytest.raises(ValueError, match="printed more than once"):

@@ -75,3 +75,40 @@ clearances:
       (stamps and handwriting) and on none of pages 23, 24 and 25, which the held document is cut from (checked with pdftotext
       -raw and -layout; the document holds none). The document's own last line carries the stamp as the layer recognised it
       ("SEP O 5 2019"), as mirrored.
+  - name: mo-csr-chapter-200-demos-small-capitals-in-the-footer-name
+    date: 2026-12-11
+    pdf_sha256: 0211de6278f53bf149e123a122c4b2af6d7d87f707165d9f0d8b32fff5d29bec
+    snapshots: [mo-5-csr-20-200-160, mo-5-csr-20-200-170, mo-5-csr-20-200-180, mo-5-csr-20-200-190, mo-5-csr-20-200-280]
+    glyphs: 2
+    uses: 36
+    evidence: >-
+      The file is Chapter 200 of 5 CSR 20 (18 pages, one file held under five rule ids). Two codes of the font
+      SLTGUY+DemosNextPro-Medium (a simple Type 1 font) are wide: 0x18 "t" (502 against 365) and 0x19 "f" (487 against 335),
+      each drawn once on every one of pages 1 to 18 (2 glyphs, 36 uses) and nowhere else. The font's own encoding settles what
+      they are: its /Encoding /Differences array begins at code 24 with /t.sc /f.sc /r.sc /c.sc /s.sc /n.sc /h.sc /o.sc, so 0x18 is
+      the small-capital t and 0x19 the small-capital f, and the other wide small capitals of the same font are as wide against their
+      lowercase letters (r.sc 569 against 409). A small capital is wider than the lowercase letter, which is why they pass the
+      width test. I decoded every use in its content stream (the footer drawn by a form XObject, or by the page, on each page):
+      each sits in one text-showing operation, the Secretary of State's name at the foot of the page, "John R. A" then the codes
+      0x1C 0x1E 0x1B 0x1A 0x1F 0x19 0x18 which the ToUnicode map reads s h c r o f t, so the text layer holds "John R. Ashcroft",
+      every letter present. The rendered footers (250 dpi, all 18 pages, read by OCR as well as by eye) print "JOHN R. ASHCROFT" in
+      small capitals. `pdftotext -layout` reads "John R. Ashcroft"
+      on every one of the 18 pages. No use is a ligature and no letter is lost. The uses are in the running footer, which the held
+      rule documents keep where the page they cross carries it (5 CSR 20-200.160, .180, .190 and .280 hold the line, 200.170 holds
+      none); none is in a rule's own words.
+  - name: mo-csr-chapter-400-demos-small-capitals-in-the-footer-name
+    date: 2026-12-11
+    pdf_sha256: 50af042e3494a5e462dbe8fd70df3c559c4521cee3cfce615a6f64095fdcb18d
+    snapshots: [mo-5-csr-20-400-660, mo-5-csr-20-400-670, mo-5-csr-20-400-680, mo-5-csr-20-400-690]
+    glyphs: 2
+    uses: 8
+    evidence: >-
+      The file is Chapter 400 of 5 CSR 20 (66 pages, one file held under four rule ids). The same two codes of the font
+      GEDXUM+DemosNextPro-Medium are wide: 0x18 "t" (502 against 365) and 0x19 "f" (487 against 335), each drawn once on each of
+      pages 19 to 22 and on no other page (2 glyphs, 8 uses). The font's /Encoding /Differences array begins at code 24 with /t.sc
+      /f.sc /r.sc /c.sc /s.sc /n.sc /h.sc /o.sc: they are the small-capital t and f. I decoded all 8 uses in the page content
+      stream: each is in the footer name, "John R. A" then the codes 0x1C 0x1E 0x1B 0x1A 0x1F 0x19 0x18 (s h c r o f t), so the text
+      layer holds "John R. Ashcroft" whole on those four pages (pages 19 to 22 are the only pages whose footer names him: the
+      other pages name "Denny Hoskins" in the same small capitals, which holds no t or f, so nothing there is flagged). The rendered footers of pages 19 to 22 (250 dpi, OCR and by eye) print
+      "JOHN R. ASHCROFT" in small capitals. No use is a ligature and no letter is lost. The uses are in the running footer, outside
+      every rule's own words.
