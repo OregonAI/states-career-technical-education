@@ -6,7 +6,6 @@ from __future__ import annotations
 import datetime
 import re
 import subprocess
-from html.parser import HTMLParser
 
 from src import html_reader as hr
 from src import perkins_pdf
@@ -38,63 +37,6 @@ def _raw_pdf_lines(raw: bytes) -> list[str]:
 
 # ---- DPI web pages ---------------------------------------------------------------------------
 
-_BLOCKS = {"p", "div", "h1", "h2", "h3", "h4", "h5", "h6", "ul", "ol", "li", "dl", "dt", "dd", "br", "table", "tr",
-           "blockquote", "section", "article", "main"}
-_SKIPPED = {"script", "style", "noscript", "svg"}      # <img> is a void tag with no text: nothing to skip
-
-
-# Left private on purpose (issue #108, owner ruling): the shared reader (`html_reader`), given the dot bullet `\u2022 `, would
-# change 8 lines of wi-dpi-cte-equivalency: it restores the marker on 3 `<li><h2>` items that this reader writes without
-# one, and it indents 5 lines that a `<br>` continues inside a list item (this reader writes them at column 0). Whether
-# Wisconsin's bullet is `\u2022 ` or `- `, and whether a lost marker is restored or a continuation indented, is the owner's
-# decision; until it is made this reader keeps the document as it is. (wi-dpi-wbl-criteria's one picture is no reason:
-# `skip=img`, as California does, reads that page identically.)
-class _Body(HTMLParser):
-    """The text of a Drupal page's title and body: one line per block element, list items as `• ` (or `1. ` in an
-    ordered list; a nested list is indented two spaces a level), links as their text, pictures not read."""
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.lines: list[str] = []
-        self.buf: list[str] = []
-        self.lists: list[list] = []            # [kind, count] per open list
-        self.prefix = ""
-        self.skip = 0
-
-    def flush(self):
-        line = " ".join("".join(self.buf).split())
-        self.buf = []
-        if line:
-            self.lines.append(self.prefix + line)
-        self.prefix = ""
-
-    def handle_starttag(self, tag, attrs):
-        if tag in _SKIPPED:
-            self.skip += 1
-            return
-        if tag in _BLOCKS:
-            self.flush()
-        if tag in ("ul", "ol"):
-            self.lists.append([tag, 0])
-        elif tag == "li" and self.lists:
-            kind = self.lists[-1]
-            kind[1] += 1
-            self.prefix = "  " * (len(self.lists) - 1) + ("• " if kind[0] == "ul" else f"{kind[1]}. ")
-
-    def handle_endtag(self, tag):
-        if tag in _SKIPPED:
-            self.skip = max(0, self.skip - 1)
-            return
-        if tag in _BLOCKS:
-            self.flush()
-        if tag in ("ul", "ol") and self.lists:
-            self.lists.pop()
-
-    def handle_data(self, data):
-        if not self.skip:
-            self.buf.append(data)
-
-
 def dpi_html_to_text(raw: bytes) -> str:
     """A DPI page: from its one <h1> (the page title) to the end of <main>. The site navigation, breadcrumb, footer
     and scripts are outside that. A page without both is refused."""
@@ -103,11 +45,8 @@ def dpi_html_to_text(raw: bytes) -> str:
     if start < 0 or end < start:
         raise ValueError("DPI page has no <h1> title inside its <main>: the page layout changed or the page is not the "
                          "one cited (an access-denied or error page)")
-    parser = _Body()
-    parser.feed(page[start:end])
-    parser.close()
-    parser.flush()
-    return "\n".join(parser.lines) + "\n"
+    lines = hr.render(hr.parse_text(page[start:end]), skip=lambda n: n.tag == "img", marker=hr.dot_bullets)
+    return "\n".join(lines) + "\n"
 
 
 # ---- the Legislative Reference Bureau's text layer ---------------------------------------------

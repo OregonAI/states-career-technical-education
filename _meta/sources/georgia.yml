@@ -380,6 +380,39 @@ sources:
   currency_note: Read from the Secretary of State's Rules and Regulations site subject page, fetched through the Fetcher on 2026-12-04.
     The page prints no effective date for a rule and no administrative history, so none is recorded; it lists the subject's rules
     that are repealed or reserved by heading only.
+- id: ga-rule-160-1-4-323
+  sha256: "43742125119a3b8af156fe2375e59cac7dc03e01f6eada0c675647228c50ae97"
+  url: https://rules.sos.ga.gov/gac/160-1-4
+  format: html
+  citation: Rules and Regulations of the State of Georgia, Rule 160-1-4-.323
+  title: Rule 160-1-4-.323 Rural Teaching Apprenticeship Grant
+  doc_type: rule
+  jurisdiction: georgia
+  issuing_body: Georgia State Board of Education and Georgia Department of Education (published by the Georgia Secretary of State,
+    Rules and Regulations of the State of Georgia)
+  tags:
+  - funding
+  - work-based-learning
+  - level-secondary
+  identity_text: Rule 160-1-4-.323 Rural Teaching Apprenticeship Grant
+  recheck: quarterly
+  slice:
+    section_start: 'Rule 160-1-4-.323 '
+    section_end_before: 'Rule 160-1-4-.324 '
+  why_relevant: 'In under the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml), by the supervisor''s recommendation, accepted
+    by the owner on 2026-12-11. Deciding sentences: its purpose
+    is "to support the development and expansion of registered teaching apprenticeships and pre-apprenticeships in rural Georgia";
+    "Grant funds must be used to develop or expand rural Georgia pre-apprenticeship programs or registered teaching apprenticeship
+    programs"; and "Grant funds must also be used to support the expansion of Teaching as a Profession and Early Childhood Care &
+    Education pathways in rural high schools" (both CTAE pathways, the review''s reading). Against: the registered teaching apprenticeship
+    is itself an adult educator-entry route (its purpose sentence ends "filling teacher pipelines through a new pathway to become
+    an educator"). Left out until 2026-12-11 (recorded "out, leaning in" on 2026-12-09); it is in because the pre-apprenticeship and secondary-pathway
+    clauses tie the grant to secondary CTE. Grants to rural local education agencies and regional educational service agencies.
+    One rule cut from the Grant Programs subject page.'
+  currency_note: 'Read from the Secretary of State''s subject page for 160-1-4 (fetched through the Fetcher on 2026-12-04, the held
+    snapshot; no new request), cut at rule .323. The page prints no effective date and no administrative history. This was the
+    supervisor''s recommendation, accepted by the owner on 2026-12-11 ("I will take accept your recommendations"); the owner may
+    reverse it. Rules .307 and .312 stay out.'
 - id: ga-rule-160-5-1-22-9
   sha256: "5014fc43ae3cd0052a890b84d820c3eeb9e223ea86886a7cc96a83ffbfeafa93"
   url: https://rules.sos.ga.gov/gac/160-5-1
@@ -910,7 +943,7 @@ left_out:
     materials, school nutrition) and the repealed subjects 160-2-2, 160-2-3, 160-6-1 and 160-6-2 were not fetched. Seeded: 160-4-3
     and 160-4-10 whole, and rules or items of 160-1-4, 160-4-9, 160-5-1 and 160-5-2. Not seeded: in 160-1-4 (Grant Programs) rule
     .291 Title IV, Part A E3 (Entrepreneurship) Grant, which names CTAE pathways but whose one-time funds ran ''from January 1,
-    2019 through September 30, 2020'' as printed (the rule is still listed; owner decision), and rules .307, .312 and .323 (a computer science teacher-capacity grant, and two teacher pipeline grants, one of them a ''Rural Teaching Apprenticeship'': general teacher-supply rules that name CTAE only as an audience or an apprenticeship model). Rule 160-1-4-.323 was read again on 2026-12-09 from the held 160-1-4 page, under the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml), and stays out for now: it is a 50/50 call, put to the owner as leaning in. Its purpose sentence, "The purpose of the Rural Teaching Apprenticeship Grant is to support the development and expansion of registered teaching apprenticeships and pre-apprenticeships in rural Georgia", is followed by "The creation of registered teaching apprenticeship programs will address educator shortages by filling teacher pipelines through a new pathway to become an educator", which makes the registered teaching apprenticeship an educator-entry route (the reason it is out). Against that: (1) its terms say "Grant funds must be used to develop or expand rural Georgia pre-apprenticeship programs or registered teaching apprenticeship programs under the Georgia Department of Education''s (GaDOE) Registered Teaching Apprenticeship Program" and name "costs associated with pre-apprenticeship programs" among the costs; (2) "Grant funds must also be used to support the expansion of Teaching as a Profession and Early Childhood Care & Education pathways in rural high schools", and both of those are CTAE pathways (the review''s reading), so the rule ties pre-apprenticeship funding to secondary CTAE pathways. The reviewer''s call is that it leans in; the registered teaching apprenticeship itself is an adult educator-entry route. The owner decides. No request was made; 160-4-2 (General Instruction, 1.8 MB page): graduation
+    2019 through September 30, 2020'' as printed (the rule is still listed; owner decision), and rules .307 and .312 (a computer science teacher-capacity grant, and a teacher pipeline grant: general teacher-supply rules that name CTAE only as an audience). 160-4-2 (General Instruction, 1.8 MB page): graduation
     requirements (.06, .30, .36, .46-.49) and the state-funded course lists (.03, .20) are general education law (spec, Out), .23
     Georgia Scholar, .09 Governor''s Honors and .38 gifted education are general programs, .05 Middle School Program Criteria lists
     an agricultural/technical education course area among general middle school courses, and .34 Dual Enrollment is general dual

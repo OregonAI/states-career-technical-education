@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1797,
+ "n_nodes": 1798,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -3639,6 +3639,12 @@
    "title": "Rule 160-1-4-.294 CTAE Opportunities Equipment Grant",
    "doc_type": "rule",
    "path": "rules/georgia/ga-rule-160-1-4-294.md"
+  },
+  {
+   "id": "ga-rule-160-1-4-323",
+   "title": "Rule 160-1-4-.323 Rural Teaching Apprenticeship Grant",
+   "doc_type": "rule",
+   "path": "rules/georgia/ga-rule-160-1-4-323.md"
   },
   {
    "id": "ga-rule-160-4-10",
