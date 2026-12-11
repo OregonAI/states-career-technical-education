@@ -15,6 +15,7 @@ from src import pdf_ligatures
 
 ROOT = Path(__file__).resolve().parent.parent
 DC = importlib.import_module("src.states.district-of-columbia")
+NY = importlib.import_module("src.states.new-york")
 
 
 def stub_ids() -> set[str]:
@@ -25,8 +26,8 @@ def stub_ids() -> set[str]:
 
 
 def unaccounted(snapshots: Path, clearances: list[dict]) -> list[str]:
-    """The snapshot names whose PDF the check refuses, one per distinct file, leaving out the District of Columbia plan's
-    proven glyph and the stubs."""
+    """The snapshot names whose PDF the check refuses, one per distinct file, leaving out the glyphs the District of Columbia plan
+    and New York's allocations table prove and the stubs."""
     seen, out = set(), []
     stubs = stub_ids()
     for path in sorted(snapshots.glob("*.pdf")):
@@ -36,7 +37,8 @@ def unaccounted(snapshots: Path, clearances: list[dict]) -> list[str]:
             continue
         seen.add(sha)
         try:
-            proven = DC.LIGATURE_GLYPHS if path.stem.startswith("dc-perkins-plan") else None
+            proven = (DC.LIGATURE_GLYPHS if path.stem.startswith("dc-perkins-plan")
+                      else NY.LIGATURE_GLYPHS if path.stem == "ny-perkins-allocations-2026-27" else None)
             pdf_ligatures.check_ligature_glyphs(raw, proven=proven, clearances=clearances)
         except ValueError:
             if path.stem not in stubs:
@@ -70,14 +72,15 @@ def test_every_clearance_matches_a_held_file_and_what_the_check_finds_in_it_now(
             assert (len(found), sum(g.uses for g in found)) == (rec["glyphs"], rec["uses"]), rec["name"]
 
 
-def test_the_dc_plan_is_proven_by_its_module_and_its_stub_sibling_is_not_cleared():
+def test_the_dc_plan_and_the_ny_allocations_table_are_proven_by_their_modules():
     plan = (ROOT / "_meta" / "snapshots" / "dc-perkins-plan-b.pdf").read_bytes()
     pdf_ligatures.check_ligature_glyphs(plan, proven=DC.LIGATURE_GLYPHS, clearances=[])
     ny = (ROOT / "_meta" / "snapshots" / "ny-perkins-allocations-2026-27.pdf").read_bytes()
     assert sorted(g.uses for g in pdf_ligatures.wide_glyph_uses(ny)) == [2, 21]
+    pdf_ligatures.check_ligature_glyphs(ny, proven=NY.LIGATURE_GLYPHS, clearances=[])
 
 
-def test_the_ny_stub_is_found_in_both_faces_all_23_uses():
+def test_the_ny_allocations_table_is_found_in_both_faces_all_23_uses():
     """BHSQCW+Calibri-Bold draws its "tt" glyph (0x01A9) 21 times and its plain "t" (0x019A) 13 times, SJETGO+Calibri 2:
     the reference is the narrowest code drawn, so the ligature is found however often it is drawn."""
     ny = (ROOT / "_meta" / "snapshots" / "ny-perkins-allocations-2026-27.pdf").read_bytes()

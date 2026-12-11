@@ -96,9 +96,11 @@ def test_the_education_law_stub_names_the_refusal_it_got_and_that_nothing_else_w
     assert "no retry, no other client" in stub["stub_reason"] and "no unofficial copy" in stub["stub_reason"]
 
 
-def test_the_allocations_stub_keeps_its_snapshot_and_names_the_shared_reader_gap():
-    stub = next(s for s in STUBS if s["id"] == "ny-perkins-allocations-2026-27")
-    assert "pdf_to_text" in stub["stub_reason"] and "U+FFFD" in stub["stub_reason"]
+def test_the_allocations_table_is_a_document_no_longer_a_stub():
+    """It was held back for two defects of the PDF's text layer (26 replacement characters, 23 "tt" glyphs read as "t"); every use is
+    now proven and restored by page and count (tests/new-york/test_new_york_allocations.py)."""
+    assert "ny-perkins-allocations-2026-27" not in {s["id"] for s in STUBS}
+    assert "ny-perkins-allocations-2026-27" in {s["id"] for s in DOCS}
     assert (ROOT / "_meta" / "snapshots" / "ny-perkins-allocations-2026-27.pdf").is_file()
 
 

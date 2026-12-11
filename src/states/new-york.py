@@ -152,9 +152,122 @@ def plan_pdf_to_text(raw: bytes, slice_: dict) -> str:
     return re.sub(r"\n{3,}", "\n\n", "\n".join(lines[a:b])).strip("\n") + "\n"
 
 
+# ---- the allocations table: a PDF whose two Calibri faces lose letters in the text layer -------------------------------------
+# `ny-perkins-allocations-2026-27` (18 pages) is set in two Calibri subsets, SJETGO+Calibri (page 1) and BHSQCW+Calibri-Bold (pages 2
+# to 18). Their ligature glyphs are wrong in the text layer in two ways, proven for every one of the 49 uses from the PDF itself:
+#   1. Four codes of the bold face (0x014C, 0x019E, 0x019F, 0x01AB) and one of the regular face (0x019F) have a ToUnicode entry of
+#      U+FFFD, so pdftotext writes a replacement character (26 uses). Widths in the font's /W array against the plain letters it
+#      joins (bold, t 347, i 246, f 316): 0x019F 585 (t+i = 593) "ti"; 0x014C 636 (f+t = 663) "ft" (Afton, Clifton); 0x019E 633
+#      (t+f = 663) "tf" (Westfield, Hartford, Wheatfield); 0x01AB 895 (t+t+i = 940) "tti" (Attica, Mattituck); regular face 0x019F 557
+#      (t 335 + i 229 = 564) "ti".
+#   2. Code 0x01A9 of both faces is mapped to a single "t" but is the "tt" ligature: 634 wide in the regular face (plain t 335), 656
+#      in the bold (plain t 347). It is drawn 23 times (page 1 twice, pages 2 to 15 twenty-one times), so "Cattaraugus" reads
+#      "Cataraugus" and "Plattsburgh" "Platsburgh". The shared check (`src/pdf_ligatures.py`) finds both faces' glyph and refuses the PDF
+#      unless the caller proves it (`LIGATURE_GLYPHS`: font, code, page and uses, which the PDF must show exactly).
+# Evidence for each use, in four ways that agree: (a) the content stream: the code drawn at that place, read through the font's
+# ToUnicode map, sits in the run named in PROVEN_WORDS ("Sco" + 0x019F + "a"); (b) the glyph's width against the plain letters, above;
+# (c) the page rendered at 250 dpi and read (every one of the 49 prints the word as written in PROVEN_WORDS, the ligature drawn as one
+# connected glyph); (d) where the word is printed intact elsewhere in the PDF (in the regular TrueType faces, which carry no ligature),
+# that print. No place name but Cattaraugus has a second printing to lean on; the glyph and the rendered page carry it. Every other
+# code the two faces draw reads as one character; none is unmapped or reads as a capital standing for two letters.
+# The words are restored by PAGE and by count (`restore_words`): a page that prints a different number of a word stops the reader.
+ALLOCATIONS_SLICE = {"section_start": "2026-2027 Perkins Allocations", "section_end_before": END_OF_FILE}
+_REGULAR, _BOLD = "SJETGO+Calibri", "BHSQCW+Calibri-Bold"
+TT_CODE = 0x01A9
+LIGATURE_GLYPHS = {(_REGULAR, TT_CODE): {1: 2},
+                   (_BOLD, TT_CODE): {2: 2, 3: 4, 6: 2, 7: 1, 8: 2, 9: 2, 10: 2, 11: 3, 13: 1, 15: 2}}
+_H = "\ufffd"
+# page -> [(the word as pdftotext writes it, the word the page prints, uses on that page)]
+PROVEN_WORDS = {
+    1: [("alloca" + _H + "ons", "allocations", 2), ("legisla" + _H + "on", "legislation", 2), ("popula" + _H + "on", "population", 1),
+        ("Sec" + _H + "on", "Section", 1), ("defini" + _H + "on", "definition", 1), ("Cataraugus", "Cattaraugus", 2)],
+    2: [("Sco" + _H + "a", "Scotia", 1), ("Roterdam", "Rotterdam", 1), ("Endicot", "Endicott", 1)],
+    3: [("Ellicotville", "Ellicottville", 1), ("Cataraugus", "Cattaraugus", 1), ("Litle", "Little", 1), ("Platsburgh", "Plattsburgh", 1)],
+    4: [("A" + _H + "on", "Afton", 1)],
+    5: [("Fron" + _H + "er", "Frontier", 1), ("Wes" + _H + "ield", "Westfield", 1), ("Ins" + _H + "tute", "Institute", 1)],
+    6: [("Charlote", "Charlotte", 1), ("Jewet", "Jewett", 1)],
+    7: [("Litle", "Little", 1)],
+    8: [("A" + _H + "ca", "Attica", 1), ("Pitsford", "Pittsford", 1), ("Henrieta", "Henrietta", 1)],
+    9: [("Levitown", "Levittown", 1), ("Hewlet", "Hewlett", 1)],
+    10: [("Har" + _H + "ord", "Hartford", 1), ("U" + _H + "ca", "Utica", 1), ("Chitenango", "Chittenango", 1), ("Dewit", "Dewitt", 1)],
+    11: [("Lafayete", "Lafayette", 1), ("Fayeteville", "Fayetteville", 1), ("Cli" + _H + "on", "Clifton", 1), ("Wolcot", "Wolcott", 1)],
+    12: [("Whea" + _H + "ield", "Wheatfield", 1)],
+    13: [("Britonkill", "Brittonkill", 1)],
+    14: [("Cli" + _H + "on", "Clifton", 1)],
+    15: [("Pratsburgh", "Prattsburgh", 1), ("Eten", "Etten", 1)],
+    16: [("Ma" + _H + "tuck", "Mattituck", 1), ("Hun" + _H + "ngton", "Huntington", 2), ("Mon" + _H + "cello", "Monticello", 1)],
+    17: [("Sauger" + _H + "es", "Saugerties", 1), ("S" + _H + "llwater", "Stillwater", 1), ("Har" + _H + "ord", "Hartford", 1)],
+    18: [("Has" + _H + "ngs", "Hastings", 1)],
+}
+
+
+_ALLOCATIONS_NOTE = (
+    " The PDF's text layer is wrong in 49 places, which are written here as the pages print them (nothing else is changed). Its two "
+    "Calibri faces (SJETGO+Calibri on page 1, BHSQCW+Calibri-Bold on pages 2 to 18) draw ligature glyphs that the text layer loses. "
+    "26 replacement characters (U+FFFD: glyph codes the font maps to no character) stand for the \"ti\" ligature in 'allocations', "
+    "'legislation', 'population', 'Section', 'definition' (page 1) and in Scotia, Frontier, Institute, Utica, Huntington (twice), "
+    "Monticello, Saugerties, Stillwater and Hastings, for \"ft\" in Afton and Clifton (twice), for \"tf\" in Westfield, Hartford "
+    "(twice) and Wheatfield, and for \"tti\" in Attica and Mattituck. The \"tt\" ligature (glyph code 0x01A9 of both faces, which the "
+    "font reads as a single 't') was drawn 23 times (page 1 twice, pages 2 to 15 twenty-one times), so place names read one letter "
+    "short ('Cataraugus', 'Platsburgh', 'Eten'); they are written Cattaraugus (three times), Rotterdam, Endicott, Ellicottville, Little "
+    "(twice), Plattsburgh, Charlotte, Jewett, Pittsford, Henrietta, Levittown, Hewlett, Chittenango, Dewitt, Lafayette, Fayetteville, "
+    "Wolcott, Brittonkill, Prattsburgh and Van Etten. Each of the 49 was proven from the PDF itself: the glyph code drawn at that place in "
+    "the content stream; the glyph's width against the plain letters it joins in the same face (the \"tt\" glyph 634 in the regular face "
+    "against 335 for a plain t, 656 in the bold against 347; \"ti\" 585 against 593 for t and i in the bold and 557 against 564 in the regular; \"ft\" 636, \"tf\" 633 and "
+    "\"tti\" 895 against sums of 663, 663 and 940); the page rendered at 250 dpi and read, which prints each name with the ligature "
+    "drawn as one connected glyph; and, where the word is printed intact elsewhere in the PDF (Cattaraugus in capitals in two BOCES "
+    "names; 'Allocations' in the page title, set in a face without ligatures), that print. No other place name has a second printing in the PDF, so for those the glyph evidence and "
+    "the rendered page carry it. No other glyph of either face is one the text layer gets wrong. Every row (12-digit identifier, "
+    "recipient, amount: 673 rows) was compared with a second reading of the same PDF (the word boxes of pdftotext -bbox) and agrees, "
+    "and the rows of each of the 37 service areas add up to the printed 'SERVICE AREA TOTAL' within the rounding of the printed "
+    "dollars. The reader (src/states/new-york.py) restores the words by page and by count and refuses a PDF that differs. The "
+    "table's column alignment moves by a character or two where a word was lengthened.")
+
+
+def restore_words(proven: dict, pages: list[str]) -> list[str]:
+    """`pages` with, on each page number of `proven` (1-based), each word written as the page prints it. A page must print each
+    word as a whole word exactly as often as listed (a word that is only part of another does not count); anything else is a
+    ValueError, so a proof for one page is never applied to another page or to a different text. A U+FFFD left on any page after
+    the restoration is a ValueError too: nothing is guessed."""
+    pages = list(pages)
+    for number, words in proven.items():
+        if number > len(pages):
+            raise ValueError(f"page {number} of the proof does not exist: the PDF has {len(pages)} pages")
+        text = pages[number - 1]
+        for short, word, uses in words:
+            found = len(re.findall(rf"(?<![^\W\d_]){re.escape(short)}(?![^\W\d_])", text))
+            if found != uses:
+                raise ValueError(f"page {number} prints {short!r} {found} time(s) as a whole word but the proof lists {uses}: the "
+                                 "proof does not match this text, make the entry a stub")
+            text = re.sub(rf"(?<![^\W\d_]){re.escape(short)}(?![^\W\d_])", lambda _: word, text)
+        pages[number - 1] = text
+    for number, text in enumerate(pages, 1):
+        if _H in text:
+            at = text.index(_H)
+            raise ValueError(f"page {number} still has a replacement character (U+FFFD) near {text[max(0, at - 20):at + 20]!r} that "
+                             "no proof names: make the entry a stub")
+    return pages
+
+
+def allocations_pdf_to_text(raw: bytes, slice_: dict) -> str:
+    """The whole PDF as `pdftotext -layout` prints it, assembled as `ingest_common.pdf_to_text` assembles it, with the 49 proven uses
+    written as the pages print them. The entry's slice must be the whole file (the shared reader of a whole PDF cannot be given a
+    proof, so the entry is cut as the whole file to reach this module)."""
+    if slice_ != ALLOCATIONS_SLICE:
+        raise ValueError(f"the allocations PDF is read whole: its slice must be {ALLOCATIONS_SLICE}, not {slice_}")
+    pages = perkins_pdf.layout_pages(raw, ligature_glyphs=LIGATURE_GLYPHS)           # refuses a PDF the proof does not cover
+    if any(not page.split() for page in pages):
+        raise ValueError("a page of the allocations PDF has no text layer")
+    pages = restore_words(PROVEN_WORDS, pages)
+    text = "\n".join(line.rstrip() for line in "\n".join(pages).split("\n"))
+    return re.sub(r"\n{3,}", "\n\n", text).strip("\n") + "\n"
+
+
 def to_text(raw, fmt, doc_type, slice_, host):
     if fmt == "pdf" and doc_type == "perkins_plan" and slice_:
         return plan_pdf_to_text(raw, slice_)
+    if fmt == "pdf" and doc_type == "procedure" and slice_ and host == _NYSED:
+        return allocations_pdf_to_text(raw, slice_)
     if fmt == "html" and host == _NYSED and doc_type == "rule" and slice_:
         return rule_page_to_text(raw, slice_)
     if fmt == "html" and host == _NYSED and not slice_:
@@ -274,6 +387,8 @@ def extra_notes(src, fmt, text, eff, version):
     out = ""
     if src["doc_type"] == "perkins_plan" and (sl := src.get("slice")):
         out += _plan_notes(sl)
+    if src["id"] == "ny-perkins-allocations-2026-27":
+        out += _ALLOCATIONS_NOTE
     if src.get("currency_note"):
         out += " " + src["currency_note"].strip()
     return out + _private_use(text)
