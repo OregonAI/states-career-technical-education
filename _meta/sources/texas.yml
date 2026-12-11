@@ -972,10 +972,12 @@ sources:
   why_relevant: The Coordinating Board's rule on approval of a career and technical education certificate, which the CTE Guidelines
     (chapter 3) restate and which makes the approval process binding.
 - id: tx-thecb-wfp-eligible-occupations
+  sha256: "43938b95bc245f1c799f9547b3433ab22572fbefe4842895aaf3503b3cebac87"
   url: https://reportcenter.highered.texas.gov/agency-publication/miscellaneous/wpg-eligible-occupations-and-programs/
   format: xlsx
   citation: THECB Workforce Pell Grant Eligible Occupations and Programs (SOC and CIP codes)
   title: Workforce Pell Grant Eligible Occupations and Programs
+  identity_text: SOC Code | SOC Name | CIP Code | CIP Name
   doc_type: procedure
   jurisdiction: texas
   issuing_body: Texas Higher Education Coordinating Board, Workforce Education Division
@@ -985,9 +987,6 @@ sources:
   - level-postsecondary
   - level-adult
   recheck: quarterly
-  stub: true
-  stub_reason: 'Fetched through the Fetcher on 2026-12-04: the address answers with an Excel workbook (xlsx, 33,537 bytes, one
-    sheet of SOC Code, SOC Name, CIP Code and CIP Name columns). The corpus reads Excel workbooks (with the shared toolkit reader), so the reader is not what stops it. The designation list is the list the Workforce Pell Guidelines (seeded) name as Appendix B, and that appendix is mirrored in full in tx-thecb-wfp-guidelines (363 SOC rows, the workbook''s 364 rows less its header), so the same list is already held as text.'
   why_relevant: The designation list of occupations and programs eligible for Workforce Pell consideration, which the Guidelines'
     certification process requires a program to match.
 - id: watch-tx-dol-plan-page
