@@ -69,6 +69,9 @@ def pdf_to_text(raw: bytes, no_text_pages=()) -> str:
         raise ValueError(f"seed entry lists page(s) {', '.join(str(n) for n in listed if n not in empty)} "
                          f"as no_text_pages but the PDF has text there")
     text = text.translate(str.maketrans(_LIGATURES))
+    from src.pdf_pages import repair_pages        # doubled layers (and nothing else) are rewritten, see its docstring
+    pages = repair_pages(raw, [p.translate(str.maketrans(_LIGATURES)) for p in pages])
+    text = "\f".join(pages)
     text = "\n".join(line.rstrip() for line in text.replace("\f", "\n").split("\n"))
     text = re.sub(r"\n{3,}", "\n\n", text).strip("\n") + "\n"
     if len(text.split()) < MIN_PDF_WORDS:
