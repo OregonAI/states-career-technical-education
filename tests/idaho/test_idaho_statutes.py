@@ -80,3 +80,20 @@ def test_a_statute_prints_no_effective_date_and_no_version():
 def test_a_seed_title_writes_a_dash_as_a_double_hyphen_and_the_page_prints_it_as_a_dash():
     src = {**SRC_1614, "citation": "Idaho Code section 33-9999", "title": "33-9999: Alpha -- Beta -- Gamma"}
     states.check_identity(src, "TITLE 33\n33-9999. ALPHA \u2014 BETA \u2014 GAMMA. The text.\n", "html")
+
+
+def test_a_table_in_the_statute_region_is_one_line_per_row_and_its_words_keep_their_order():
+    """#116 item 2: the region is read by `html_reader` (a regex over <div> printed each cell of a table on its own line;
+    Idaho Code 33-1004B's four allocation tables). The words and their order are those of the source."""
+    page = (b'<html><body><div class="pgbrk"><div>(c) Effective July 1, 2021, the allocation shall be:</div>'
+            b'<table><tr><td><div>Base</div></td><td><div>Allocation</div></td></tr>'
+            b'<tr><td><div>Residency</div></td><td><div>$40,369</div></td></tr></table><div>(d) Next.</div></div></body></html>')
+    assert idc(page).splitlines() == ["(c) Effective July 1, 2021, the allocation shall be:", "Base | Allocation",
+                                      "Residency | $40,369", "(d) Next."]
+
+
+def test_a_paragraph_is_read_by_the_tree_reader_so_a_greater_than_sign_in_an_attribute_is_not_text():
+    """#116 item 2: a tag-stripping regex ends a tag at the `>` inside an attribute value and keeps the rest as words."""
+    marked = S1614.replace(b"Career exploration", b'<a title="a>b">Career</a> exploration', 1)
+    assert marked != S1614
+    assert idc(marked) == idc(S1614)

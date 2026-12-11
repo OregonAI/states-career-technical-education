@@ -3,7 +3,6 @@ Idaho source. PDFs are the shared reader's (`ingest_common`), Word files the too
 that need Idaho's own reading are here. Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
-import html as html_mod
 import json
 import re
 
@@ -18,9 +17,10 @@ def _text_line(s: str) -> str:
     return " ".join(s.replace("\xa0", " ").split())
 
 
-def _clean_line(s: str) -> str:
-    """A string cut from the page source by a regular expression: decode its entities once."""
-    return _text_line(html_mod.unescape(s))
+def _fragment_line(markup: str) -> str:
+    """A fragment cut from the page source (a widget's cell or header): its words on one line, read by the shared tree
+    reader (#116)."""
+    return _text_line(" ".join(hr.render(hr.parse_text(markup))))
 
 
 def _norm(s: str) -> str:
@@ -46,11 +46,7 @@ def idc_html_to_text(raw: bytes) -> str:
     if _PAGE_FURNITURE.search(region):
         raise ValueError("page furniture (a script, footer, form or navigation element) inside the statute region: the region "
                          "did not stop at the `</body>` the page embeds after the statute, or the layout changed")
-    lines = []
-    for div in re.findall(r"<div[^>]*>(.*?)</div>", region, flags=re.S | re.I):
-        line = _clean_line(re.sub(r"<[^>]+>", "", div))
-        if line:
-            lines.append(line)
+    lines = [line for line in map(_text_line, hr.render(hr.parse_text(region))) if line]     # the shared tree reader (#116)
     return "\n".join(lines) + "\n"
 
 
@@ -63,15 +59,15 @@ def _cell_text(value) -> str:
         return ""
     value = str(value)
     if "<table" in value:
-        rows = [" ".join(_clean_line(re.sub(r"<[^>]+>", "", td)) for td in re.findall(r"<td[^>]*>(.*?)</td>", tr, flags=re.S))
+        rows = [" ".join(_fragment_line(td) for td in re.findall(r"<td[^>]*>(.*?)</td>", tr, flags=re.S))
                 for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", value, flags=re.S)]
         return "; ".join(r for r in rows if r)
-    return _clean_line(re.sub(r"<[^>]+>", "", value))
+    return _fragment_line(value)
 
 
 def _widget_rows(blob: str) -> list[str]:
     x = json.loads(blob)["x"]
-    columns = [_clean_line(re.sub(r"<[^>]+>", "", th)) for th in re.findall(r"<th[^>]*>(.*?)</th>", x["container"], flags=re.S)]
+    columns = [_fragment_line(th) for th in re.findall(r"<th[^>]*>(.*?)</th>", x["container"], flags=re.S)]
     data = x["data"]
     if not columns or len(columns) != len(data) or len({len(c) for c in data}) > 1:
         raise ValueError(f"a table widget has {len(columns)} column names and {len(data)} data columns: the layout changed")
