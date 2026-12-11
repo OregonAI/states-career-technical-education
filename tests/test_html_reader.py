@@ -314,3 +314,26 @@ def test_cells_that_follow_each_other_without_a_tr_share_the_implied_row():
     raw = b"<table><td>a</td><td>b</td><tr><td>c</td></tr></table>"
     assert html_reader.render(html_reader.parse(raw)) == ["a | b", "c"]
 
+
+# ---- a table the page says is for layout; an item with a value (issue #97) -----------------------------------------
+
+def test_a_table_whose_summary_says_it_is_for_layout_is_read_as_the_blocks_in_its_cells():
+    """New York's 8 NYCRR 100.4(c) page sets its table of contents in a table with `summary="for layout only"`; the
+    second cell's list opens at `value="3"`, so its items are c., d. and e., the letters the page shows."""
+    lines = render_fixture("ny-nycrr-100-4-c-contents-table.html")
+    assert lines[:3] == ["a. Definitions:", "  - Technology education", "  - Home and career skills"]
+    assert lines[3] == "b. Program requirements for students in grades five and six"
+    assert lines[4:7] == ["c. Unit of study requirements in grades seven and eight",
+                          "d. Grade 8 acceleration for diploma credit",
+                          "e. Assessment requirements in grades seven and eight"]
+    assert not any(" | " in l for l in lines)
+
+
+def test_a_table_with_two_columns_and_no_layout_signal_stays_data_when_its_cells_hold_lists():
+    raw = b"<table><tr><td><ul><li>a</li><li>b</li></ul></td><td>c</td></tr></table>"
+    assert html_reader.render(html_reader.parse(raw)) == ["- a - b | c"]
+
+
+def test_an_item_with_a_value_is_numbered_by_it_and_the_items_after_it_go_on_from_there():
+    raw = b'<ol type="a"><li>x</li><li value="4">y</li><li>z</li></ol><ol><li value="oops">k</li></ol><ul><li value="9">u</li></ul>'
+    assert html_reader.render(html_reader.parse(raw)) == ["a. x", "d. y", "e. z", "1. k", "- u"]

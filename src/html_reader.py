@@ -225,7 +225,7 @@ _MIN_LAYOUT_PARAGRAPHS = 3
 
 def is_layout_table(t) -> bool:
     """True for a table that lays out the page rather than holding data: one the page marks `role="presentation"` or
-    `role="none"`, one with a single cell in every row and no header cell (`th`) or caption (a box or a column of
+    `role="none"`, one whose `summary` says it is for layout, one with a single cell in every row and no header cell (`th`) or caption (a box or a column of
     blocks: no cell is read against another, so a paragraph or list item in it stays a line), or a `border="0"` table with no header cell (`th`) of its own in which a cell that spans
     columns (`colspan` 2 or more) holds `_MIN_LAYOUT_PARAGRAPHS` paragraphs or more of its own (Michigan's
     executive-order pages set the whole order in such a cell). A data table's cells hold a line or a few, whatever
@@ -238,6 +238,8 @@ def is_layout_table(t) -> bool:
     def own(n, tag):                                   # elements of `tag` in `n`, not counting nested tables
         return [x for c in n.children if isinstance(c, Node) and c.tag != "table"
                 for x in ([c] if c.tag == tag else []) + own(c, tag)]
+    if re.search(r"\blayout\b", t.attrs.get("summary") or "", flags=re.I):   # summary="for layout only"
+        return True
     rows = own(t, "tr")
     if (rows and not own(t, "th") and not own(t, "caption")
             and all(len(own(r, "td")) == 1 for r in rows)):       # one cell in every row: nothing to relate
@@ -326,6 +328,8 @@ class Writer:
             for li in n.children:
                 if isinstance(li, Node) and li.tag == "li" and not self.skip(li):
                     counter += 1
+                    if tag == "ol" and re.fullmatch(r"-?\d+", (li.attrs.get("value") or "").strip()):
+                        counter = int(li.attrs["value"])          # the item's own number; the items after it go on from it
                     self.flush()
                     style = list_style(li) or list_style(n)
                     self.marker = (None if style == "none" else self.rewrite_marker(
