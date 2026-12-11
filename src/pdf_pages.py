@@ -20,7 +20,9 @@ is checked against the page as `pdftotext -layout` read it: every letter and dig
 and no fewer, except the invisible copies. Needs poppler-utils (`pdftotext`, `pdftohtml`)."""
 from __future__ import annotations
 
+import functools
 import html as html_mod
+import itertools
 import re
 import subprocess
 from collections import Counter
@@ -323,3 +325,132 @@ def repair_pages(raw: bytes, pages: list[str]) -> list[str]:
                              f"{', less the invisible copy' if bands else ''}: make the entry a stub")
         result[n - 1] = repaired
     return result
+
+
+# ---- running-text columns (opt-in, issue: Missouri's Code of State Regulations) -------------------------------------------------
+# The panel rule above refuses columns of running text on purpose: they share one baseline grid and repeat no header. A source that
+# prints its text that way may opt in here (a state module calls `read_running_columns` or `column_page_text`; `ingest_common.pdf_to_text`
+# never does, so no document changes unless its module says so). The page is read as columns only on proof.
+
+class RunningFrame(NamedTuple):
+    """Where a source's running header and footer end and begin, in whole points from the page top (y down). Measured over the
+    held file, not guessed per page: every page is then checked against it (no word crosses either edge, and the header, body
+    and footer are runs of the stored text), so a page that does not fit the frame is refused, never read."""
+    header_bottom: int
+    footer_top: int
+
+
+class ColumnsRefusal(NamedTuple):
+    page: int
+    condition: str        # "frame", "gutter", "order", "letters", "runs" or "other rule": which condition failed
+    reason: str
+
+
+class ColumnsPage(NamedTuple):
+    page: int
+    header: str
+    left: str
+    right: str
+    footer: str
+
+    @property
+    def text(self) -> str:
+        return "\n".join(s for s in (self.header, self.left, self.right, self.footer) if s) + "\n"
+
+
+def _raw_strip(raw: bytes, page: int, top: int, bottom: int) -> str:
+    """`pdftotext -raw` (the order the text is stored in) over a full-width strip of one page, ligature glyphs as letters."""
+    out = subprocess.run(["pdftotext", "-raw", "-f", str(page), "-l", str(page), "-x", "0", "-y", str(top), "-W", "100000",
+                          "-H", str(bottom - top), "-", "-"], input=raw, capture_output=True, check=True).stdout.decode("utf-8", "replace")
+    return re.sub(r"\s+", "", out.translate(str.maketrans(_LIGATURES)))
+
+
+def _spelled(words: list[_Word]) -> str:
+    """The words of one column as they print, top to bottom (lines by `_lines`, each left to right), whitespace dropped."""
+    return re.sub(r"\s+", "", "".join(w.text for line in _lines(words) for w in sorted(line, key=lambda w: w.x0))
+                  .translate(str.maketrans(_LIGATURES)))
+
+
+def _gutters(body: list[_Word], width: float) -> list[float]:
+    """The middle of every vertical strip in the middle four fifths of the page, at least GUTTER_MIN wide, that no word of the body
+    touches and that has words on both sides."""
+    spans: list[list[float]] = []
+    for a, b in sorted((w.x0, w.x1) for w in body):
+        if spans and a <= spans[-1][1]:
+            spans[-1][1] = max(spans[-1][1], b)
+        else:
+            spans.append([a, b])
+    return [(spans[i][1] + spans[i + 1][0]) / 2 for i in range(len(spans) - 1)
+            if spans[i + 1][0] - spans[i][1] >= GUTTER_MIN and 0.1 * width <= (spans[i][1] + spans[i + 1][0]) / 2 <= 0.9 * width]
+
+
+def _read_columns_page(raw: bytes, n: int, width: float, words: list[_Word], elements: list[Element], layout: str,
+                       frame: RunningFrame) -> ColumnsPage | ColumnsRefusal:
+    no = lambda condition, reason: ColumnsRefusal(n, condition, f"page {n}: {reason}")
+    try:
+        defect = bool(_doubled_bands(elements)) or bool(_panel_bands(width, words))
+    except ValueError:
+        defect = True
+    if defect:
+        return no("other rule", "the doubled-layer or the two-panel rule applies to this page, which only that rule reads")
+    for edge in frame:
+        if any(w.y0 < edge < w.y1 for w in words):
+            return no("frame", f"a word crosses the frame edge at {edge} points")
+    header = [w for w in words if w.y1 <= frame.header_bottom]
+    footer = [w for w in words if w.y0 >= frame.footer_top]
+    body = [w for w in words if w.y1 > frame.header_bottom and w.y0 < frame.footer_top]
+    gutters = _gutters(body, width)
+    if len(gutters) != 1:
+        return no("gutter", f"the body band has {len(gutters)} vertical strips of at least {GUTTER_MIN:g} points that no word "
+                            "crosses in the middle four fifths of the page, not one gutter")
+    g = gutters[0]
+    left, right = [w for w in body if w.x1 <= g], [w for w in body if w.x0 >= g]
+    if len(_lines(left)) < PANEL_LINES_MIN or len(_lines(right)) < PANEL_LINES_MIN:
+        return no("gutter", f"a column of the body band has fewer than {PANEL_LINES_MIN} lines")
+    geometry = _spelled(left) + _spelled(right)
+    stored = _raw_strip(raw, n, frame.header_bottom, frame.footer_top)
+    if geometry != stored:
+        at = next((i for i, (a, b) in enumerate(zip(geometry, stored)) if a != b), min(len(geometry), len(stored)))
+        return no("order", f"the left column then the right column by geometry ({len(geometry)} characters) is not the order the "
+                           f"text is stored in ({len(stored)} characters): they first differ at character {at}, "
+                           f"{geometry[at:at + 24]!r} against {stored[at:at + 24]!r}")
+    runs = [_raw_strip(raw, n, 0, frame.header_bottom), stored, _raw_strip(raw, n, frame.footer_top, 100000)]
+    whole = re.sub(r"\s+", "", subprocess.run(["pdftotext", "-raw", "-f", str(n), "-l", str(n), "-", "-"], input=raw,
+                                              capture_output=True, check=True).stdout.decode("utf-8", "replace")
+                   .translate(str.maketrans(_LIGATURES)))
+    if not any(whole == "".join(p) for p in itertools.permutations(runs)):
+        return no("runs", "the header, the body band and the footer are not three whole runs of the stored text: a line of the "
+                          "body is cut off by a frame edge, or the file stores them mixed")
+    page = ColumnsPage(n, _crop(raw, n, 0, frame.header_bottom, 0.0, width), _crop(raw, n, frame.header_bottom, frame.footer_top, 0.0, g),
+                       _crop(raw, n, frame.header_bottom, frame.footer_top, g, width), _crop(raw, n, frame.footer_top, 1_000_000.0, 0.0, width))
+    if _letters(page.text) != _letters(layout):
+        return no("letters", "the letters and digits read are not those of the page as pdftotext -layout prints it")
+    return page
+
+
+@functools.lru_cache(maxsize=8)
+def read_running_columns(raw: bytes, frame: RunningFrame) -> tuple[ColumnsPage | ColumnsRefusal, ...]:
+    """Every page of the PDF, read as running-text columns (`ColumnsPage`) or refused (`ColumnsRefusal`, with the condition that
+    failed). Conditions, all of which must hold: (frame) no word crosses the frame's edges;
+    (gutter) the body band between them has exactly one vertical strip of at least GUTTER_MIN points, in the
+    middle four fifths of the page, that no word crosses, and each column has at least PANEL_LINES_MIN lines; (order) the left column then the right column,
+    read by geometry, spell character for character what `pdftotext -raw` gives for the band, the order the text is stored in;
+    (runs) the stored text of the whole page is the header, the band and the footer, each whole and in some order; (letters) the
+    letters and digits of the result are those of the page as `pdftotext -layout` prints it. A page the doubled-layer or
+    panel rule reads is refused to that rule. The header and the footer are read across the page, each column with
+    `pdftotext -layout` over its rectangle, so line breaks, hyphenation at a line's end and the gaps between paragraphs are as
+    printed (as the repo reads a single-column PDF: nothing is joined or de-hyphenated)."""
+    try:
+        xml_pages = _xml_pages(raw)
+        bbox_pages = _bbox_pages(raw)
+        layout = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
+                                check=True).stdout.decode("utf-8", "replace").translate(str.maketrans(_LIGATURES)).split("\f")
+    except subprocess.CalledProcessError as e:
+        raise ValueError(f"poppler cannot read the PDF ({e}): its columns cannot be proven") from None
+    if len(layout) > 1 and not layout[-1].strip():
+        layout.pop()
+    if not (len(xml_pages) == len(bbox_pages) == len(layout)):
+        raise ValueError(f"the PDF has {len(xml_pages)} pages for pdftohtml, {len(bbox_pages)} for the word boxes and {len(layout)} "
+                         "for pdftotext: a page cannot be matched to its text")
+    return tuple(_read_columns_page(raw, n, width, words, xml_pages[n - 1], layout[n - 1], frame)
+                 for n, (width, words) in enumerate(bbox_pages, 1))
