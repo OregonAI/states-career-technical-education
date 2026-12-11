@@ -57,3 +57,11 @@ def test_the_effective_date_is_the_one_the_order_says_it_takes_effect():
 def test_an_order_that_names_no_date_of_effect_has_none():
     assert states.effective_date("Administrative Order No. 1\nDATED at Juneau, May 13, 1987.\n",
                                  "executive_order", "alaska") is None
+
+
+def test_a_paragraph_is_read_by_the_tree_reader_so_a_greater_than_sign_in_an_attribute_is_not_text():
+    """#116 item 2: the order's paragraphs are read by `html_reader`, not by a tag-stripping regex (which ends a tag at the
+    `>` inside an attribute value and keeps the rest of the tag as words)."""
+    marked = ORDER.replace(b"Under the authority of", b'<a title="a>b">Under</a> the authority of', 1)
+    assert marked != ORDER
+    assert order(marked) == order(ORDER)

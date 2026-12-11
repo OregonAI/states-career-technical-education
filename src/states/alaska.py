@@ -18,6 +18,11 @@ def _squash_line(s: str) -> str:
     return " ".join(html_mod.unescape(s).replace("\xa0", " ").split())
 
 
+def _line(fragment: str) -> str:
+    """One fragment's words on one line, read by the shared tree reader (#116)."""
+    return " ".join(" ".join(html_reader.render(html_reader.parse_text(fragment))).split())
+
+
 # ---- the Legislature's print pages: AS and AAC ----------------------------------------------
 
 _MONTHS = _MONTH_NAMES.split("|")
@@ -115,10 +120,8 @@ def order_html_to_text(raw: bytes) -> str:
     region = page[body.end():]
     end = region.find('<div class="et_pb_column')
     region = region[:end] if end >= 0 else region
-    region = re.sub(r"<br\s*/?>|</?(?:p|div)\b[^>]*>", "\n", region, flags=re.I)
-    region = re.sub(r"<[^>]+>", "", region)
-    lines = [_squash_line(re.sub(r"<[^>]+>", "", title.group(1)))]
-    lines += [l for l in map(_squash_line, region.split("\n")) if l]
+    lines = [_line(title.group(1))]
+    lines += [l for l in map(_line, html_reader.render(html_reader.parse_text(region))) if l]      # the shared tree reader (#116)
     return "\n".join(lines) + "\n"
 
 
@@ -142,16 +145,16 @@ def tsa_html_to_text(raw: bytes) -> str:
     table = re.search(r"<table\b[^>]*>(.*?)</table>", page, flags=re.S)
     if not legend or not table:
         raise ValueError("Alaska TSA page has no TSA table: the page layout changed or it is a log-in page")
-    lines = [_squash_line(re.sub(r"<[^>]+>", "", legend.group(1)))]
+    lines = [_line(legend.group(1))]
     for row in re.findall(r"<tr\b[^>]*>(.*?)</tr>", table.group(1), flags=re.S):
         cells = re.findall(r"<t[hd]\b[^>]*>(.*?)</t[hd]>", row, flags=re.S)
         if len(cells) != 5:
-            raise ValueError(f"Alaska TSA row has {len(cells)} cells, not 5: {_squash_line(row)[:60]!r}")
+            raise ValueError(f"Alaska TSA row has {len(cells)} cells, not 5: {_line(row)[:60]!r}")
         out = []
         for cell in cells:
-            text = _squash_line(re.sub(r"<[^>]+>", "", cell))
-            if href := re.search(r'<a\b[^>]*\bhref="([^"]*)"', cell):
-                text += f" [{html_mod.unescape(href.group(1))}]"
+            text = _line(cell)
+            if link := html_reader.find(html_reader.parse_text(cell), lambda n: n.tag == "a" and "href" in n.attrs):
+                text += f" [{link.attrs['href']}]"
             out.append(text)
         lines.append(" | ".join(out))
     return "\n".join(lines) + "\n"
