@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1798,
+ "n_nodes": 1799,
  "n_edges": 0,
  "n_edges_external": 0,
  "nodes": [
@@ -10131,6 +10131,12 @@
    "title": "CTE Federal Perkins V Guidelines",
    "doc_type": "procedure",
    "path": "procedures/south-carolina/sc-scde-perkins-v-guidelines.md"
+  },
+  {
+   "id": "sc-scde-perkins-v-nontraditional-programs",
+   "title": "Nontraditional CTE Programs",
+   "doc_type": "procedure",
+   "path": "procedures/south-carolina/sc-scde-perkins-v-nontraditional-programs.md"
   },
   {
    "id": "sc-scde-renewal-cte-innovative-course-application",
