@@ -50,3 +50,17 @@ def test_the_entry_is_a_document_now_not_a_stub_and_the_document_mirrors_the_sna
     assert fm["source_format"] == "xlsx" and fm["content_mode"] == "verbatim"
     assert fm["retrieved"] == "2026-12-11"
     assert _text().rstrip("\n") in body
+
+
+def test_the_fragment_records_the_four_credential_names_that_changed_since_the_2026_12_04_fetch():
+    """Read from the two byte copies (12-04 sha256 1fe7f4d7..., 12-11 the snapshot) with openpyxl: four rows of the
+    Agriculture, Foods, Nat Resources sheet differ; docProps modified moved to 2026-12-10."""
+    text = (ROOT / "changelog.d" / "illinois-irc-list-lift.md").read_text()
+    assert "were not kept" not in text
+    assert "re-saved the workbook on 2026-12-10" in text
+    for name in ("AMSA Food Safety and Science", "BASF Plant Science", "Ducks Unlimited Ecology Conservation & Manage Cert",
+                 "Elanco Animal Medical Application Certification", "Elanco Veterinary Medical Applications Certification"):
+        assert name in text, name
+    for new in ("AMSA Food Safety and Science Certification", "BASF Plant Science Certification",
+                "Ducks Unlimited Ecology Conservation & Manage Certification"):
+        assert new in _text()
