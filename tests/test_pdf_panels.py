@@ -83,3 +83,25 @@ def test_a_table_whose_rows_run_across_the_page_is_not_split():
     """Page 21 of Colorado's secondary pathways table (co-cte-secondary-pathways-2026-27, cut verbatim)."""
     path = FIXTURES / "co-pathways-page-21.pdf"
     assert [l.strip() for l in pdf_to_text(path.read_bytes()).splitlines() if l.strip()] == _plain_lines(path)
+
+
+MO_PLAN_PAGE_80 = FIXTURES / "mo-state-plan-page-80.pdf"
+
+
+def test_a_six_column_indicator_table_is_not_split():
+    """Page 80 of Missouri's state plan (mo-state-plan-career-education, cut verbatim with pdfseparate): a table of
+    Perkins indicators with six columns, one indicator per row. Its left and right halves both start "Column Column
+    Column", the one thing the rule's repeated-header test used to ask for, and the page was kept whole only by a
+    baseline share of 0.28 against a limit of 0.25."""
+    path = MO_PLAN_PAGE_80
+    assert [l.strip() for l in pdf_to_text(path.read_bytes()).splitlines() if l.strip()] == _plain_lines(path)
+
+
+def test_the_repeated_header_alone_keeps_the_six_column_table_whole(monkeypatch):
+    """The baseline limit is loosened to 0.30 (it would split the page: the share is 0.28), so only the header test is
+    left standing between the table and the split. A header of one word repeated ("Column", "Column", "Column") is
+    not two panels' header: it needs at least two distinct words."""
+    from src import pdf_pages
+    monkeypatch.setattr(pdf_pages, "MAX_ALIGNED", 0.30)
+    path = MO_PLAN_PAGE_80
+    assert [l.strip() for l in pdf_to_text(path.read_bytes()).splitlines() if l.strip()] == _plain_lines(path)

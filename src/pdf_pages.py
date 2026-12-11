@@ -228,7 +228,7 @@ def _panel_bands(width: float, words: list[_Word]) -> list[_Panels]:
     and the free space around x between the strip's own words is at least GUTTER_MIN points wide: that is the gutter. A
     full-width heading above or a note below is in no strip and is read across the page. (2) Each side of the gutter has at
     least PANEL_LINES_MIN lines in the strip. (3) The panels repeat a header: one of the first two lines of the left panel
-    has the same words (at least two) as one of the first two lines of the right panel, no more than HEADER_APART points higher or lower (`CIP Code | Program Title` twice). Rule 3 is what
+    has the same words (at least two DISTINCT words: a header of one word repeated, "Column Column Column", is a table's) as one of the first two lines of the right panel, no more than HEADER_APART points higher or lower (`CIP Code | Program Title` twice). Rule 3 is what
     tells two panels of one list from one table whose rows run across the page (a row's left cell and its right cell are
     related, and reading the left column first would separate them): a strip with no repeated header is not split. (4) The
     panels are independent: each is at least a quarter of the page wide, and at most MAX_ALIGNED of the shorter panel's lines
@@ -270,7 +270,7 @@ def _panel_bands(width: float, words: list[_Word]) -> list[_Panels]:
                 continue
             head = lambda side: [([_key(w.text) for w in sorted(line, key=lambda w: w.x0)], sum(w.y0 for w in line) / len(line))
                                  for line in _lines(side)[:2]]
-            if not any(len(h) >= 2 and any(h == g and abs(y - z) <= HEADER_APART for g, z in head(right))
+            if not any(len(set(h)) >= 2 and any(h == g and abs(y - z) <= HEADER_APART for g, z in head(right))
                        for h, y in head(left)):
                 continue
             if min(max(w.x1 for w in side) - min(w.x0 for w in side) for side in (left, right)) < 0.25 * width:
