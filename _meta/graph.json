@@ -1,7 +1,7 @@
 {
  "corpus": "states-career-technical-education",
  "n_nodes": 1802,
- "n_edges": 0,
+ "n_edges": 2,
  "n_edges_external": 0,
  "nodes": [
   {
@@ -10817,5 +10817,16 @@
    "path": "procedures/wisconsin/wi-wtcs-third-party-engagement.md"
   }
  ],
- "edges": []
+ "edges": [
+  {
+   "from": "tx-thecb-wfp-eligible-occupations",
+   "type": "related",
+   "to": "tx-thecb-wfp-guidelines"
+  },
+  {
+   "from": "tx-thecb-wfp-guidelines",
+   "type": "related",
+   "to": "tx-thecb-wfp-eligible-occupations"
+  }
+ ]
 }
