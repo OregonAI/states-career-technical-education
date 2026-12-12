@@ -1,6 +1,7 @@
 """Seam: src.states (to_text, check_identity) and src.ingest.conversion_notes for the Montana Code Annotated's section
 pages (one section per page, mca.legmt.gov). Fixtures in tests/fixtures/montana/ are the unchanged bytes of pages fetched
-on 2026-12-11 through the corpus Fetcher. The expected lines below were read from those pages' markup by hand."""
+on 2026-12-11 through the corpus Fetcher, from an earlier fetch than the committed snapshots: they differ from the snapshots only in the
+host's bot-defence token, which the reader drops. The 20-15-105 fixture tests the reader on lettered items; that section is not seeded. The expected lines below were read from those pages' markup by hand."""
 from pathlib import Path
 
 import pytest

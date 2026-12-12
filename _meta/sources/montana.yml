@@ -22,8 +22,9 @@
 # mca.legmt.gov addresses. Each was built only from the links the Code's own pages print (the table of contents, then Title 20's chapters index,
 # the chapter's parts index and the part's sections index). rules.mt.gov answered 200 with 894 bytes: a script shell titled 'Montana SOS' with an empty
 # body and two script bundles, no text; work on that host stopped there and no other address was tried (see left_out).
-# No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms ('career and technical education', 'vocational',
-# 'occupational program', 'career certificate', 'technical program', 'program of study').
+# No scope term was added to _meta/domain.yml: every seeded entry prints a term already in cte_terms ('career and technical education',
+# 'vocational', 'technical education', 'career and technical skills' and the like). 20-15-105 prints none (it says 'career and technical, and adult
+# postsecondary education') and is left out until the owner rules on adding a term; see left_out.
 sources:
 - id: mt-perkins-plan-cover
   sha256: "d237980728ffb44b79485a2f2a998a05fa0e8b54710f1ebd940ec922d063df04"
@@ -703,24 +704,6 @@ sources:
   recheck: quarterly
   why_relevant: High school districts may use career coaches for career counseling and for internship and apprenticeship opportunities
     within career technical education programs; the section sets the qualifications a career coach must have.
-- id: mt-mca-20-15-105
-  sha256: "56a155ebe76c0ed27576d4979ac01e19a997c5297260a1ab289db631486a2250"
-  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0150/part_0010/section_0050/0200-0150-0010-0050.html
-  format: html
-  citation: MCA 20-15-105
-  title: Courses of instruction -- tuition and fees
-  identity_text: 20-15-105. Courses of instruction -- tuition and fees.
-  doc_type: statute
-  jurisdiction: montana
-  issuing_body: Montana Legislature (publisher of the Montana Code Annotated)
-  tags:
-  - governance
-  - program-approval
-  - level-postsecondary
-  recheck: quarterly
-  why_relevant: Community college districts must provide instruction in transfer, career and technical, and adult postsecondary education,
-    subject to the Board of Regents' approval; the section also sets who may prescribe tuition and fees. Named in Board of Regents Policy
-    310.2.
 left_out:
 - text: 'The Perkins State Plan page (state-plan.html) was fetched on 2026-12-04 and every link reconciled. Seeded: the 2024-2027 plan.
     Left out: the 2024 Montana Perkins V State Plan Executive Summary (a short state-written summary of the plan: the plan is the instrument
@@ -805,23 +788,23 @@ left_out:
 - text: 'Montana Code Annotated, Title 20, fetched 2026-12-11 through the Fetcher from mca.legmt.gov (the redirect target of the owner-approved
     archive.legmt.gov/bills/mca/). Rows reconciled: the Title 20 chapters index, the chapter 7 parts index, the part 3 (Vocational and Technical
     Education) sections index and the chapter 15 (Community College Districts) part 1 and part 3 sections indexes. Seeded: 20-7-301, 303, 305, 306, 307,
-    308, 309, 320, 321, 328, 329, 330 and 335 (part 3) and 20-15-105, each of which prints a term of the CTE term list in _meta/domain.yml
-    (20-15-105 prints ''career and technical'' in the list of instruction a community college district must provide, which is the term
-    ''career and technical education'' spoken in a series; the owner may rule otherwise in review). Read and left out for printing no term of the list:
-    20-7-310 (credit for employment at congregate-care and child-care facilities and school-age programs; no CTE term), 20-7-334 (the advancing
+    308, 309, 320, 321, 328, 329, 330 and 335 (part 3), each of which prints a term of the CTE term list in _meta/domain.yml. Read and left out for printing no term of the list:
+    20-15-105 (courses of instruction at a community college district; it prints ''career and technical, and adult postsecondary education'', which is not a term
+    of the list: the owner may add a term to _meta/domain.yml, or rule that it reads as ''career and technical education'', and the section follows, one entry;
+    named in Policy 310.2), 20-7-310 (credit for employment at congregate-care and child-care facilities and school-age programs; no CTE term), 20-7-334 (the advancing
     agricultural education program account; it prints ''agricultural education'', which is not on the term list, and sits in part 3 beside the
     CTE sections: the owner may add the term to _meta/domain.yml and the section follows, one entry), 20-15-103 (the Regents'' supervision of
     community college districts, named in Policy 310.2; no CTE term), 20-15-108 (no baccalaureate degrees at a community college; applied-baccalaureate
     and program approval belong to corpus 3) and 20-15-305 (the adult education tax levy named in Policy 310.2; adult education is corpus 2 and the
-    section prints no CTE term). Not read: 20-7-302, 304, 313, 323, 326 and 331 (Repealed), 20-7-302.1, 311, 312, 314, 322, 324, 325, 327, 332 and 333
-    (Renumbered; chapter 16 (Vocational-Technical Center System) is Repealed in all nine of its part 1 sections, 20-16-101 to 109), 20-7-315 to 319
+    section prints no CTE term). The task scope named 20-15-103, 108 and 305 as sections to look at; they were left out by the term test and the owner may overrule, one entry each. Not read: 20-7-302, 304, 313, 323, 326 and 331 (Repealed), 20-7-302.1, 311, 312, 314, 322, 324, 325, 327, 332 and 333
+    (Renumbered). Chapter 16 (Vocational-Technical Center System) is Repealed in all nine of its part 1 sections, 20-16-101 to 109., 20-7-315 to 319
     (reserved), and the rest of chapter 15 and of Title 20, which was not searched: a CTE term printed in another Title 20 section (for example
     20-7-1510, the work-based learning section that 20-7-307 cites) is a lead for the owner, not read. The Code''s root page prints ''Updated on
     December 1, 2026''; no section page prints an effective date, so effective_date is empty.'
 - text: 'Administrative Rules of Montana (ARM): the owner approved https://rules.mt.gov/ on 2026-12-11. It was requested once through the
     Fetcher the same day: HTTP 200, text/html, 894 bytes, no redirect. The bytes are a script shell: the title ''Montana SOS'', a meta description
     of the vendor''s platform, an empty div id=root and two script bundles (vendors and index), with no text, no link and no index of rules. A page
-    that is a script shell with no text is a stop (the brief for this item), so work on this host ended after the one request: no other address on
+    that is a script shell with no text is a stop (the rule for this item: a host that serves a script shell with no text is not worked further), so work on this host ended after the one request: no other address on
     rules.mt.gov, no mirror and no other client were tried, and no rule is seeded or stubbed (a stub needs a link the host printed). The Board of Public Education''s and the
     Office of Public Instruction''s ARM chapters that print a CTE term were therefore not found, and no ARM row is reconciled. The owner must
     say how the rules are to be reached (another official address, or a decision that they are not published here). The fixture
