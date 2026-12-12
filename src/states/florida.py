@@ -199,7 +199,7 @@ def snapshot(src, fetcher, dest, refetch):
         return None
     if dest.is_file() and not refetch:
         return dest.read_bytes(), False
-    page = fetcher.get(src["url"]).body.decode("utf-8", errors="strict")
+    page = fetcher.get(src["url"]).body.decode("utf-8")
     if "Adopted Document(s)" not in page or "Proposed Document(s)" not in page:
         raise ValueError(f"{src['id']}: the reference page has no 'Adopted Document(s)' section: the page layout changed")
     adopted = page.split("Adopted Document(s)", 1)[1].split("Proposed Document(s)", 1)[0]
