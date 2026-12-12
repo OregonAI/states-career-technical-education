@@ -851,7 +851,7 @@ offered to any career field | offered to any pathway | Pre-Apprenticeship | 9903
 *Column Header Information
 Subject Code: A six-digit code that is assigned to a specific course.
 Curriculum Code/Min-Max Course Hours - Defined as the minimum and maximum number of instructional hours required for each course per year.
- | V3/60-280, VP/280-450
+| V3/60-280, VP/280-450
 Workforce Development Type1 Codes:
 CC | Career Field Courses
 PC | Pathway Courses
@@ -1827,7 +1827,7 @@ Transportation Systems | (TA) Air Transportation | Unmanned Aircraft Systems | 1
 *Column Header Information
 Subject Code: A six-digit code that is assigned to a specific course.
 Curriculum Code/Min-Max Course Hours - Defined as the minimum and maximum number of instructional hours required for each course per year.
- | V3/60-280, VP/280-450
+| V3/60-280, VP/280-450
 Workforce Development Type1 Codes:
 CC | Career Field Courses
 PC | Pathway Courses
@@ -1909,8 +1909,8 @@ FY27 ICO
 The Career-Technical Education Program Matrix has been designed to provide school districts with information needed for designing programs, submitting program approval applications and for EMIS data reporting.
 CTE Program Name & Code | Credential Description Reference Table 10. EMIS Manaual 2.8.1 | Subject Code These subject codes start with “38” and end with the four character Assessment Area Code (FA205; see EMIS Manual Section 2.8 Student Assessment Record) of the Industry Credential Code that is associated with the course | Curriculum Code/Min-Max Course Hours for VT, VM; Min Course Hours for V3, Vp (see table at bottom of sheet) | Student Grade Level for VT; V3; VP | Student Grade Level for VM | WFD Type | CTSO
 Industry Credential Only (ICO) |  | (38XXXX) | VT; 10-900 | *11,12, 23 | N/A | N/A | N/A
- |  |  |  | *Limited to students enrolled in drop out recovery and prevention community schools; Or
- |  |  |  | students enrolled in secondary CTE through an Ohio Technical Center (Delivery Method TC).
+|  |  |  | *Limited to students enrolled in drop out recovery and prevention community schools; Or
+|  |  |  | students enrolled in secondary CTE through an Ohio Technical Center (Delivery Method TC).
 
 Added Codes for FY27
 Career Field Name | CTE Program Name & Code | Subject Name | Subject Code

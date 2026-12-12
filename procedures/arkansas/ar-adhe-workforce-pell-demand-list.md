@@ -58,9 +58,9 @@ The list of high-wage or in-demand occupations that Workforce Pell programs must
 Overview
 Arkansas Workforce Pell High-wage and/or In-Demand Occupations List AY 26-27
 This list is based upon Arkansas’s 5-Star Occupation Rating Methodology, which goes into effect July 1, 2026. Workforce Pell (WFP) programs must map CIP codes to SOC codes rated: 3+ stars, OR 2 stars with demand score >60. State or regional data may be referenced. Note the statewide tab as well as tabs for each workforce region. Some occupations listed may be beyond the scope of WFP training programs, e.g., those that typically require a degree.
- |  |  |  | Alternative Labor Market Information Policy listed here:
- |  |  |  | https://adhe.edu/institutions/workforce-pell.
- | Last Updated 6.3.26
+|  |  |  | Alternative Labor Market Information Policy listed here:
+|  |  |  | https://adhe.edu/institutions/workforce-pell.
+| Last Updated 6.3.26
 
 Statewide 3S & 2S+D
 Occupation | SOC

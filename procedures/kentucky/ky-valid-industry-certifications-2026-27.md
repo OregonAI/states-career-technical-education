@@ -54,13 +54,13 @@ The list of industry-recognized certifications that count for a pathway in the a
 ## Full text
 
 26-27 v1.2
- |  |  | VALID INDUSTRY CERTIFICATIONS 2026-2027
- |  |  | Industry Certification List Version History
+|  |  | VALID INDUSTRY CERTIFICATIONS 2026-2027
+|  |  | Industry Certification List Version History
 Version | Author | Date | Changes
 1.2 | Claude Christian | 10/28/2026 | NEW High Demand Certificates ServSafe Food Manager (SAHD) ProStart Certificate of Achievement (SAHD) Hospitality and Tourism Specialist (HTS) (SAHD) AAFCS Pre-PAC Family and Community Services (SAHD) AAFCS Pre-PAC Personal and Family Finance (SAHD) AAFCS Pre-PAC Culinary Arts (SAHD) AAFCS Pre-PAC Fashion, Textiles, Apparel (SAHD) AAFCS Pre-PAC Interior Design Fundamentals (SAHD) AAFCS Pre-PAC Food Science Fundamentals (SAHD) AAFCS Pre-PAC Nutrition, Food and Wellness (SAHD) FAA - Private Pilot Written Exam (SAHD)
 1.1 | Claude Christian | 10/20/2026 | NEW Lean Six Sigma Yellow Belt UPDATED/NAME CHANGE FCR-O1 FANUC Certified Robot Operator-1 changed to NOCTI - FANUC Certified Robot Operator with ROBOGUIDE National Law Enforcement Certification (NLEC: IADLEST Endorsed) changed to National Law Enforcement Cadet Certification (NLEC: IADLEST Endorsed) PHASED OUT CERTIFICATIONS National Center for Construction Education Research (NCCER) - Electronics Systems Technician phases out June 2027 Certiport Digital Literacy IC3 GS5 phases out June 2028 Certiport IC3 GS6 Level 2 phases out June 2028 Certiport IC3 GS6 Level 3 phases out June 2028
 1.0 | Claude Christian | 7/15/2026 | CHANGES from the 25-26 Industry Certification List (v. 1.1) NOTE: Several industry certifications were advanced to High Demand due to the KWIB HD review process. Please note all High Demand certificates are identified as HD. NEW Unity Certified User: VR Developer Certiport - Generative AI Foundations Certification UPDATED/NAME CHANGE CompTIA IT Fundamentals changed to CompTIA Tech Plus FAA Remote Pilot Certificate changed to FAA Remote Pilot Certificate (Part 107) Testout Network Pro changed to CompTIA Network Pro TestOut Office Pro changed to CompTIA Microsoft Office Pro V8 TestOut PC Pro changed to CompTIA PC Pro Testout Routing and Switching Pro changed to CompTIA Cisco Network Pro V8 TestOut Security Pro changed to CompTIA Security Pro PHASED OUT PATHWAYS Diesel Front End Mech/Special Problems Option Diesel Engine/Electrician Technician/Preventative Maintenance Entry Level Mechanical and Electrical Repair Technican Entry Level Structural Analysis and Damage Repair Technician Master Automobile Service Technician PHASED OUT CERTIFICATIONS None
- |  |  | Industry Certification Process
+|  |  | Industry Certification Process
 KRS 158.6455 establishes the process used to determine which industry certifications are recommended for the list and the level of demand for certifications on the list. In order to be considered “industry-recognized,”
 certifications must go through a verification process. KY Stats works with each local workforce investment board to give job and demand data for the region.
 Local workforce investment boards work with local economic development organizations and business to compile a list of industry-recognized certifications, licensures, and credentials, ranked by demand for that region.

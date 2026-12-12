@@ -18,7 +18,7 @@ def test_the_toolkit_pin_names_the_installed_release_with_the_xlsx_extra():
     m = re.fullmatch(r"corpus-toolkit\[([a-z,]+)\] @ git\+https://github\.com/OregonAI/corpus-toolkit@v(\S+)", pins[0])
     assert m, pins[0]
     assert {"mcp", "semantic", "xlsx"} <= set(m.group(1).split(","))
-    assert m.group(2) == version("corpus-toolkit") == "1.40.1"
+    assert m.group(2) == version("corpus-toolkit") == "1.40.2"
 
 
 def test_openpyxl_comes_from_the_toolkits_xlsx_extra_not_a_pin_of_this_repo():
