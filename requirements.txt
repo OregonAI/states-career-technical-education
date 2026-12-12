@@ -6,7 +6,7 @@
 # [mcp,semantic]: every live corpus serves both the MCP server and semantic search; the
 # semantic arm needs numpy, which the extra carries. [xlsx]: the toolkit's Excel reader
 # (corpus_toolkit.xlsx_to_text); the extra pins openpyxl==3.1.5, so this file no longer does.
-corpus-toolkit[mcp,semantic,xlsx] @ git+https://github.com/OregonAI/corpus-toolkit@v1.40.1
+corpus-toolkit[mcp,semantic,xlsx] @ git+https://github.com/OregonAI/corpus-toolkit@v1.40.2
 
 # tests/ runner. Pinned so a pytest major cannot turn the suite red on its own.
 pytest==9.1.1
