@@ -22,7 +22,7 @@ def ors_html_to_text(raw: bytes) -> str:
     body = body[body.lower().find("<body"):]
     lines = []
     for p in hr.find_all(hr.parse_text(body), lambda n: n.tag == "p"):      # the shared tree reader (#116)
-        line = " ".join(" ".join(hr.render(p)).split())
+        line = hr.line(p)
         if line:
             lines.append(line)
     return "\n".join(lines) + "\n"

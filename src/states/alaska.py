@@ -18,11 +18,6 @@ def _squash_line(s: str) -> str:
     return " ".join(html_mod.unescape(s).replace("\xa0", " ").split())
 
 
-def _line(fragment: str) -> str:
-    """One fragment's words on one line, read by the shared tree reader (#116)."""
-    return " ".join(" ".join(html_reader.render(html_reader.parse_text(fragment))).split())
-
-
 # ---- the Legislature's print pages: AS and AAC ----------------------------------------------
 
 _MONTHS = _MONTH_NAMES.split("|")
@@ -120,8 +115,8 @@ def order_html_to_text(raw: bytes) -> str:
     region = page[body.end():]
     end = region.find('<div class="et_pb_column')
     region = region[:end] if end >= 0 else region
-    lines = [_line(title.group(1))]
-    lines += [l for l in map(_line, html_reader.render(html_reader.parse_text(region))) if l]      # the shared tree reader (#116)
+    lines = [html_reader.line(title.group(1))]
+    lines += [l for l in map(html_reader.line, html_reader.render(html_reader.parse_text(region))) if l]      # the shared tree reader (#116)
     return "\n".join(lines) + "\n"
 
 
@@ -145,14 +140,14 @@ def tsa_html_to_text(raw: bytes) -> str:
     table = re.search(r"<table\b[^>]*>(.*?)</table>", page, flags=re.S)
     if not legend or not table:
         raise ValueError("Alaska TSA page has no TSA table: the page layout changed or it is a log-in page")
-    lines = [_line(legend.group(1))]
+    lines = [html_reader.line(legend.group(1))]
     for row in re.findall(r"<tr\b[^>]*>(.*?)</tr>", table.group(1), flags=re.S):
         cells = re.findall(r"<t[hd]\b[^>]*>(.*?)</t[hd]>", row, flags=re.S)
         if len(cells) != 5:
-            raise ValueError(f"Alaska TSA row has {len(cells)} cells, not 5: {_line(row)[:60]!r}")
+            raise ValueError(f"Alaska TSA row has {len(cells)} cells, not 5: {html_reader.line(row)[:60]!r}")
         out = []
         for cell in cells:
-            text = _line(cell)
+            text = html_reader.line(cell)
             if link := html_reader.find(html_reader.parse_text(cell), lambda n: n.tag == "a" and "href" in n.attrs):
                 text += f" [{link.attrs['href']}]"
             out.append(text)

@@ -11,11 +11,6 @@ from src.ingest_common import _LIGATURES, _MONTHS as _MONTH_NAMES, MIN_PDF_WORDS
 from src.states import UNHANDLED
 
 
-def _line(fragment: str) -> str:
-    """One fragment's words on one line, read by the shared tree reader (#116)."""
-    return " ".join(" ".join(html_reader.render(html_reader.parse_text(fragment))).split())
-
-
 # ---- the D.C. Law Library's section pages ------------------------------------------------------
 
 _SECTION_HEAD = re.compile(r"^§ (\d+)[–-](\d+(?:\.\d+)?)\.")
@@ -25,12 +20,12 @@ def _code_parts(raw: bytes):
     page = html_reader.decode(raw)
     art = re.search(r'<article\b[^>]*>(.*?)</article>', page, flags=re.S)
     head = re.search(r"<h1\b[^>]*>(.*?)</h1>", art.group(1), flags=re.S) if art else None
-    if not head or not _SECTION_HEAD.match(_line(head.group(1))):
+    if not head or not _SECTION_HEAD.match(html_reader.line(head.group(1))):
         raise ValueError("D.C. Code page has no section heading: the page layout changed or it is not a Code section")
     body = art.group(1)[head.end():]
     aside = re.search(r'<aside\b[^>]*class="annotations"[^>]*>', body)
     main, notes = (body[:aside.start()], body[aside.end():]) if aside else (body, "")
-    text = _line
+    text = html_reader.line
     paragraphs = [t for p in re.findall(r"<p\b[^>]*>(.*?)</p>", main, flags=re.S) if (t := text(p))]
     credit = re.search(r"<p\b[^>]*>(.*?)</p>", notes, flags=re.S)
     return text(head.group(1)), paragraphs, (text(credit.group(1)) if credit else "")

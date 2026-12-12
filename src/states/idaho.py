@@ -17,12 +17,6 @@ def _text_line(s: str) -> str:
     return " ".join(s.replace("\xa0", " ").split())
 
 
-def _fragment_line(markup: str) -> str:
-    """A fragment cut from the page source (a widget's cell or header): its words on one line, read by the shared tree
-    reader (#116)."""
-    return _text_line(" ".join(hr.render(hr.parse_text(markup))))
-
-
 def _norm(s: str) -> str:
     """`_squash`, with a double hyphen (how the seed titles write a dash) read as one."""
     return _squash(s).replace("--", "-")
@@ -59,15 +53,15 @@ def _cell_text(value) -> str:
         return ""
     value = str(value)
     if "<table" in value:
-        rows = [" ".join(_fragment_line(td) for td in re.findall(r"<td[^>]*>(.*?)</td>", tr, flags=re.S))
+        rows = [" ".join(hr.line(td) for td in re.findall(r"<td[^>]*>(.*?)</td>", tr, flags=re.S))
                 for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", value, flags=re.S)]
         return "; ".join(r for r in rows if r)
-    return _fragment_line(value)
+    return hr.line(value)
 
 
 def _widget_rows(blob: str) -> list[str]:
     x = json.loads(blob)["x"]
-    columns = [_fragment_line(th) for th in re.findall(r"<th[^>]*>(.*?)</th>", x["container"], flags=re.S)]
+    columns = [hr.line(th) for th in re.findall(r"<th[^>]*>(.*?)</th>", x["container"], flags=re.S)]
     data = x["data"]
     if not columns or len(columns) != len(data) or len({len(c) for c in data}) > 1:
         raise ValueError(f"a table widget has {len(columns)} column names and {len(data)} data columns: the layout changed")

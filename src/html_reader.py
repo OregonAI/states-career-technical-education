@@ -422,3 +422,10 @@ def render(node, skip=lambda n: False, trim=lambda line: line, glue: Glue | None
     w.walk(node)
     w.flush()
     return w.lines
+
+
+def line(part) -> str:
+    """A cut of a page (a markup fragment, or a node already parsed) as one line: its words, read by the tree reader,
+    joined by single spaces."""
+    node = parse_text(part) if isinstance(part, str) else part
+    return " ".join(" ".join(render(node)).split())

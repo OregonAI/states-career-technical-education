@@ -365,3 +365,11 @@ def test_a_summary_that_only_mentions_layout_does_not_make_a_data_table_layout()
     assert html_reader.render(html_reader.parse(raw)) == ["a | b", "c | d"]
     raw = raw.replace(b"page layout of fees by county", b"layout table")
     assert html_reader.render(html_reader.parse(raw)) == ["a", "b", "c", "d"]
+
+
+def test_line_reads_a_markup_fragment_or_a_node_as_one_line_of_its_words():
+    """#116 review: the one shared way to read a cut of a page as one line (states had five private copies)."""
+    line, parse_text = html_reader.line, html_reader.parse_text
+    assert line('<b>a</b>\n  <i title="x>y">b</i>\xa0c<br>d') == "a b c d"
+    node = parse_text("<p>one <b>two</b></p>")
+    assert line(node) == "one two"

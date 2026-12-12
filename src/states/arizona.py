@@ -25,7 +25,7 @@ def azleg_html_to_text(raw: bytes) -> str:
     if not paragraphs or not _starts_with_green_section_number(paragraphs[0]):
         raise ValueError("Arizona page has no section heading (the Legislature's green section number): the page "
                          "layout changed or it is not a section page")
-    lines = [" ".join(" ".join(html_reader.render(p)).split()) for p in paragraphs]
+    lines = [html_reader.line(p) for p in paragraphs]
     return "\n".join(line for line in lines if line) + "\n"
 
 
