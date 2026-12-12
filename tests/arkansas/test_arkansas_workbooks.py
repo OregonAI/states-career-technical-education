@@ -17,7 +17,7 @@ def _text(sid):
 
 
 WORKBOOKS = [
-    ('ar-adhe-workforce-pell-demand-list', ['Overview', 'Statewide 3S & 2S+D', 'West 3S & 2S+D'], ['Chief Executives | 11-1011', ' | Last Updated 6.3.26']),
+    ('ar-adhe-workforce-pell-demand-list', ['Overview', 'Statewide 3S & 2S+D', 'West 3S & 2S+D'], ['Chief Executives | 11-1011', '| Last Updated 6.3.26']),
 ]
 
 
