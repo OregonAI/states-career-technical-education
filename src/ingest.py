@@ -148,6 +148,10 @@ def derive(src: dict, raw: bytes) -> tuple[str, str]:
                        no_text_pages=src.get("no_text_pages") or ())
     except UndecodableBytes as e:                    # the corpus mirrors verbatim: never a replacement character
         raise UndecodableBytes(f"{src['id']}: {e}") from None
+    if "\ufffd" in text:                              # a reader may pass one through; none is ever published
+        at = text.index("\ufffd")
+        raise ValueError(f"{src['id']}: the text holds a replacement character (U+FFFD) near "
+                         f"{text[max(0, at - 30):at + 30]!r}: a source byte was lost, so the document is not the source's words")
     check_identity(src, text, fmt)
     return fmt, text
 
