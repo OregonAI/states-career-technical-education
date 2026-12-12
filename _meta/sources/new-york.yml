@@ -1141,6 +1141,7 @@ sources:
     council for career education; the Perkins plan quotes it and prints this address.
   jurisdiction: new-york
 - id: ny-perkins-allocations-2026-27
+  sha256: "e572940cd60829f3369b3564eeac9d3b433a6b21756c1ad0ce91d9db40d5f329"
   url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/2026-2027-perkins-allocations.pdf
   format: pdf
   citation: NYSED, 2026-2027 Perkins Allocations
@@ -1150,18 +1151,10 @@ sources:
   tags:
   - funding
   - level-secondary
-  stub: true
-  stub_reason: 'Held back by a gap in the PDF itself as the shared reader sees it, not a refusal by the host: the file was fetched through the
-    Fetcher on 2026-12-05 (HTTP 200, 18 pages) and its snapshot is kept at _meta/snapshots/ny-perkins-allocations-2026-27.pdf, but pdftotext writes
-    the ''ti'' ligature as the replacement character U+FFFD (''alloca�ons'', ''Sec�on'', ''alloca�ons'' throughout; 26 of them). The shared
-    reader (src/ingest_common.py pdf_to_text) now refuses a text with U+FFFD unless the caller supplies a mapping proven from the PDF itself
-    (restore_ligature_holes); none has been proven for this file, so the committed text would not be the instrument''s words. The same
-    fonts also draw a ''tt'' ligature glyph (code 0x01A9, ToUnicode ''t'') 23 times (SJETGO+Calibri twice on page 1, BHSQCW+Calibri-Bold 21
-    times on pages 2 to 15), which reads as a single ''t'', so the place names would be wrong too (''Ellicotville'' for Ellicottville,
-    ''Platsburgh'' for Plattsburgh, ''Charlote'', ''Pitsford'', ''Levitown'', ''Litle'', ''Cataraugus'' for Cattaraugus and others); the
-    shared reader''s ligature-glyph check (src/pdf_ligatures.py) refuses the PDF for it until a mapping is proven for each of the 23 uses.
-    What would lift it: the same proof the District of Columbia module gives for its 32 holes and its five ''tt'' words
-    (src/states/district-of-columbia.py, LIGATURE_HOLES, TT_WORDS), made for this font, and a state hook that passes both to pdf_to_text.'
+  identity_text: 2026-2027 Perkins Allocations
+  slice:
+    section_start: 2026-2027 Perkins Allocations
+    section_end_before: (end of file)
   why_relevant: The Department's table of each recipient's 2026-27 secondary Perkins allocation, with the formula's source.
   jurisdiction: new-york
 - id: ny-perkins-application-form-2026-27
