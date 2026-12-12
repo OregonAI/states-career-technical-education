@@ -4,6 +4,7 @@ as the DOL WIOA State Plan Portal prints them. Florida's administrative rules (f
 from __future__ import annotations
 
 import re
+import urllib.parse
 
 from src import dol_portal
 from src import html_reader as hr
@@ -187,6 +188,29 @@ def to_text(raw, fmt, doc_type, slice_, host):
     if fmt == "html" and doc_type == "statute":
         return fs_html_to_text(raw, slice_)
     return None
+
+
+def snapshot(src, fetcher, dest, refetch):
+    """flrules.org prints a rule's incorporated list on a reference page (`reference.asp?No=Ref-n`), under 'Adopted
+    Document(s)', as a link to the workbook the Board adopted; the 'Proposed Document(s)' beside it are the coded draft
+    and are not the list. The snapshot is the adopted workbook's own bytes, read from that link on the page the seed
+    entry records. A page with no adopted document is an error: nothing is kept."""
+    if (src.get("format") or "") != "xlsx" or not urllib.parse.urlsplit(src["url"]).path.lower().endswith("/reference.asp"):
+        return None
+    if dest.is_file() and not refetch:
+        return dest.read_bytes(), False
+    page = fetcher.get(src["url"]).body.decode("utf-8")
+    if "Adopted Document(s)" not in page or "Proposed Document(s)" not in page:
+        raise ValueError(f"{src['id']}: the reference page has no 'Adopted Document(s)' section: the page layout changed")
+    adopted = page.split("Adopted Document(s)", 1)[1].split("Proposed Document(s)", 1)[0]
+    link = re.search(r'href="([^"]+\.xlsx)"', adopted, re.I)
+    if link is None:
+        raise ValueError(f"{src['id']}: the reference page lists no adopted .xlsx document")
+    href = urllib.parse.quote(link.group(1), safe="/:?&=%")
+    raw = fetcher.get(urllib.parse.urljoin(src["url"], href)).body
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_bytes(raw)
+    return raw, True
 
 
 def _is_whole_cut(src) -> bool:

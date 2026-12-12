@@ -1218,10 +1218,7 @@ sources:
   - level-postsecondary
   recheck: quarterly
   stub: true
-  stub_reason: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 36,561 bytes, an Excel 2007+ workbook
-    with one sheet). The workbook''s only sheet is named ''Tier 2 IRCs SY25-26'' and the file prints no other year, while this entry (from
-    the Agency''s page) is the SY 2026-27 list; the bytes may be last year''s list under this year''s file name, so no document is written
-    from them until the owner or the Agency confirms. The earlier reason (no Excel reader) no longer applies.'
+  stub_reason: 'Fetched through the Fetcher again on 2026-12-12 from the address recorded here (HTTP 200, 36,561 bytes, an Excel 2007+ workbook with one sheet; the same byte count as the fetch of 2026-12-05). The workbook''s only sheet is still named ''Tier 2 IRCs SY25-26'' and the file prints no other year, while this entry (from the Agency''s page) is the SY 2026-27 list; the bytes may be last year''s list under this year''s file name, so no document is written from them until the owner or the Agency confirms (owner''s rule of 2026-12-11: lift only if the workbook itself prints 2026-27; decided 2026-12-12 that it does not). The earlier reason (no Excel reader) no longer applies.'
   why_relevant: The approved postsecondary industry-recognized credentials per CTE program area (a designation list the Agency's
     credential sheet makes the standard for state-approved programs).
   jurisdiction: vermont

@@ -526,7 +526,7 @@ sources:
     recheck: monthly
     why_relevant: Directs the State Board of Education to adopt the CAPE Industry Certification Funding List at least annually,
       from the Master Credentials List, and makes the list the basis for performance funding to school districts and Florida College
-      System institutions (ss. 1011.80 and 1011.81). Rule 6A-6.0576 adopts the list. The list itself is held as a stub.
+      System institutions (ss. 1011.80 and 1011.81). Rule 6A-6.0576 adopts the list; the list itself is held as fl-cape-industry-certification-funding-list.
   - id: fl-fs-1009-22
     sha256: "b357a8f097f38819388cdaa2c3226fab5a9a35737167c8ced4443fbc5a5861b1"
     url: http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1009/Sections/1009.22.html
@@ -1271,6 +1271,7 @@ sources:
     why_relevant: 'Governs the optional financial aid fee charged in workforce education (s. 1009.22): the district''s separate
       workforce education student financial aid trust fund and how it is spent.'
   - id: fl-cape-industry-certification-funding-list
+    sha256: "46cdde4990fda8b075d11a095b0cd7a88136f27294d40b46ac854661387f2000"
     url: http://flrules.org/Gateway/reference.asp?No=Ref-20024
     format: xlsx
     citation: CAPE Industry Certification Funding List (Reference Ref-20024, incorporated by Rule 6A-6.0576(19)(a), Florida Administrative Code)
@@ -1286,10 +1287,9 @@ sources:
       - level-postsecondary
       - level-adult
     recheck: monthly
-    stub: true
-    stub_reason: 'Rule 6A-6.0576 (fetched 2026-12-04 from flrules.org, 200) prints this address in paragraph (19) as the place the list is incorporated by reference, and the reference page (fetched 2026-12-04, 200) links the adopted file as a spreadsheet (''2026-27 CAPE Industry Certification Funding List CLEAN 6A-6.0576.xlsx'', fetched 2026-12-04 through the Fetcher, 200, Microsoft Excel 2007+ workbook). The corpus reads Excel workbooks (with the shared toolkit reader), so the reader is not what stops this list. The recorded address is the rule''s reference page, an HTML page, and the ingester makes one GET of it; lifting the list needs a fetch step that reads the .xlsx link from that page''s bytes, so it is held as a stub. A designation list made binding by the rule. The fldoe.org page the rule prints only for Forms FCAPE-03 and FCAPE-04 is not the list''s address and was not used.'
-    why_relevant: 'The list of industry certifications that decides performance funding for school districts and Florida College System institutions (s. 1008.44) and defines career-themed courses (s. 1003.493); the rule adopts it effective October 2026.'
+    why_relevant: 'The list of industry certifications that decides performance funding for school districts and Florida College System institutions (s. 1008.44) and defines career-themed courses (s. 1003.493); the rule adopts it effective October 2026. Lifted 2026-12-12 under the owner''s rule of 2026-12-11 (case by case), legs (a) and (b) met. (a) Incorporated by reference: the workbook prints ''Rule 6A-6.0576, F.A.C. - Effective October 2026'' under its title, and the reference page flrules.org serves for it (fetched 2026-12-12) lists ''Final 6A-6.0576 CAPE Industry Certification Funding List, Effective 10/20/2026'' among the rules using this reference material, with the workbook as its ''Adopted Document(s)'' (dated 9/24/2026; the CODED file under ''Proposed Document(s)'' is not mirrored). (b) An approved list the issuing body applies: s. 1008.44(1) and (2) (held, fl-fs-1008-44): ''The State Board of Education shall adopt, at least annually, ... the CAPE Industry Certification Funding List'' and ''The CAPE Industry Certification Funding List adopted under subsection (1) must be used to determine annual performance funding distributions to school districts or Florida College System institutions''. Fetched through the Fetcher on 2026-12-12: the reference page, then the adopted .xlsx its link names (one sheet, read whole).'
   - id: fl-secondary-cte-program-certification-linkage-list
+    sha256: "ff2b2b2ba0743de7f0fe9952298e03263dc1d5b9e0db20ed6814b149a769de9d"
     url: http://flrules.org/Gateway/reference.asp?No=Ref-20020
     format: xlsx
     citation: Secondary Career and Technical Education Program to Industry Certification Linkage List (Reference Ref-20020, incorporated by Rule 6A-6.0576(19)(i), Florida Administrative Code)
@@ -1303,10 +1303,9 @@ sources:
       - programs-of-study
       - level-secondary
     recheck: monthly
-    stub: true
-    stub_reason: 'Rule 6A-6.0576 (fetched 2026-12-04 from flrules.org, 200) prints this address in paragraph (19) as the place the list is incorporated by reference, and the reference page (fetched 2026-12-04, 200) links the adopted file as a spreadsheet (''2026-27 Secondary CTE Program to Industry Certification Linkage List CLEAN 6A-6.0576.xlsx'', fetched 2026-12-04 through the Fetcher, 200, Microsoft Excel 2007+ workbook). The corpus reads Excel workbooks (with the shared toolkit reader), so the reader is not what stops this list. The recorded address is the rule''s reference page, an HTML page, and the ingester makes one GET of it; lifting the list needs a fetch step that reads the .xlsx link from that page''s bytes, so it is held as a stub. A designation list made binding by the rule. The fldoe.org page the rule prints only for Forms FCAPE-03 and FCAPE-04 is not the list''s address and was not used.'
-    why_relevant: 'Links each secondary career and technical education program to the industry certifications that count for it; rule 6A-6.0576(11) uses it to decide which students are CAPE Pathways completers (value 0.3 in the FEFP calculation).'
+    why_relevant: 'Links each secondary career and technical education program to the industry certifications that count for it; rule 6A-6.0576(11) uses it to decide which students are CAPE Pathways completers (value 0.3 in the FEFP calculation). Lifted 2026-12-12 under the owner''s rule of 2026-12-11 (case by case), leg (a) met. (a) Incorporated by reference: the workbook prints ''Rule 6A-6.0576, F.A.C. - Effective October, 2026'' under its title, and the reference page flrules.org serves for it (fetched 2026-12-12) lists ''Final 6A-6.0576 CAPE Industry Certification Funding List, Effective 10/20/2026'' among the rules using this reference material, with the workbook as its ''Adopted Document(s)'' (dated 9/24/2026; the CODED file under ''Proposed Document(s)'' is not mirrored). Fetched through the Fetcher on 2026-12-12: the reference page, then the adopted .xlsx its link names (one sheet, read whole). The workbook also prints ''This is a list of CTE programs and the CAPE industry certifications with which alignment has been demonstrated.'''
   - id: fl-secondary-cte-programs-courses-dual-enrollment-substitutions-list
+    sha256: "61d16b104d7bc62db2506f182e2ffeff9a6b56ea0646d81af80bf353728b1ac1"
     url: http://flrules.org/Gateway/reference.asp?No=Ref-20019
     format: xlsx
     citation: Secondary Career and Technical Education Programs and Associated Courses with Dual Enrollment Course Substitutions (Reference Ref-20019, incorporated by Rule 6A-6.0576(19)(j), Florida Administrative Code)
@@ -1321,9 +1320,7 @@ sources:
       - level-secondary
       - level-postsecondary
     recheck: monthly
-    stub: true
-    stub_reason: 'Rule 6A-6.0576 (fetched 2026-12-04 from flrules.org, 200) prints this address in paragraph (19) as the place the list is incorporated by reference, and the reference page (fetched 2026-12-04, 200) links the adopted file as a spreadsheet (''2026-27 Secondary CTE Programs and Courses with Dual Enrollment Course Substitutions CLEAN 6A-6.0576.xlsx'', fetched 2026-12-04 through the Fetcher, 200, Microsoft Excel 2007+ workbook). The corpus reads Excel workbooks (with the shared toolkit reader), so the reader is not what stops this list. The recorded address is the rule''s reference page, an HTML page, and the ingester makes one GET of it; lifting the list needs a fetch step that reads the .xlsx link from that page''s bytes, so it is held as a stub. A designation list made binding by the rule. The fldoe.org page the rule prints only for Forms FCAPE-03 and FCAPE-04 is not the list''s address and was not used.'
-    why_relevant: 'Lists each secondary career and technical education program with its course sequence and the dual enrollment courses that may be substituted; rule 6A-6.0576 defines a CTE Concentrator and a CAPE Pathways completer by it.'
+    why_relevant: 'Lists each secondary career and technical education program with its course sequence and the dual enrollment courses that may be substituted; rule 6A-6.0576 defines a CTE Concentrator and a CAPE Pathways completer by it. Lifted 2026-12-12 under the owner''s rule of 2026-12-11 (case by case), leg (a) met. (a) Incorporated by reference: the workbook prints ''Rule 6A-6.0576, F.A.C. - Effective October 2026'' under its title, and the reference page flrules.org serves for it (fetched 2026-12-12) lists ''Final 6A-6.0576 CAPE Industry Certification Funding List, Effective 10/20/2026'' among the rules using this reference material, with the workbook as its ''Adopted Document(s)'' (dated 9/24/2026; the CODED file under ''Proposed Document(s)'' is not mirrored). Fetched through the Fetcher on 2026-12-12: the reference page, then the adopted .xlsx its link names (one sheet, read whole).'
   - id: fl-career-dual-enrollment-course-list
     url: https://www.fldoe.org/academics/career-adult-edu/cape-secondary/resources.stml
     format: html

@@ -664,9 +664,7 @@ sources:
   - program-approval
   - level-secondary
   stub: true
-  stub_reason: 'An Excel workbook: this corpus reads Excel workbooks (with the shared toolkit reader), so the reader is not what stops it. It was held back in the Excel pass for the owner to decide whether it is an instrument. Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It is the list of designated
-    Innovation Career Pathways (district, high school, city, MassHire board, sector, designation year). Linked from DESE''s Innovation
-    Career Pathways page.'
+  stub_reason: 'Decided 2026-12-12 under the owner''s rule of 2026-12-11 (case by case): stays a stub, because it is a plain directory of who holds a designation and no held rule or plan incorporates it. Fetched through the Fetcher on 2026-12-12 (HTTP 200, 39,376 bytes, an Excel 2007+ workbook, one sheet ''Spring 2026'', 313 lines, read whole by the toolkit reader): ''Innovation Career Pathways Designated Programs, as of Spring 2026'', ''Last Updated June 2026'', with district, high school, city, MassHire board, sector and designation year per row. (a) The held Innovation Pathways documents (ma-icp-criteria, the intent-to-apply guide) and 603 CMR 4.00 do not name this list. (b) It sets no rate, fee or approved list of credentials, certifications, programs or courses that DESE applies: it records which schools were designated.'
   why_relevant: 'Schools and districts that have received the Innovation Career Pathways designation: linked from the official
     DESE page named in the reason; held as a stub so the instrument is known and its place is recorded.'
   jurisdiction: massachusetts
@@ -682,8 +680,7 @@ sources:
   - funding
   - level-secondary
   stub: true
-  stub_reason: 'An Excel workbook: this corpus reads Excel workbooks (with the shared toolkit reader), so the reader is not what stops it. It was held back in the Excel pass for the owner to decide whether it is an instrument. Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It holds the school year 2026-2027
-    average tuition cost by district behind a district selector. Linked from DESE''s CTE admissions page.'
+  stub_reason: 'Decided 2026-12-12 under the owner''s rule of 2026-12-11 (case by case): stays a stub, because the toolkit''s Excel reader refuses this workbook and it is not converted by hand. Fetched through the Fetcher on 2026-12-12 (HTTP 200, 41,021 bytes, an Excel 2007+ workbook with five sheets: ''listing'' and ''rate summary'' visible, ''dataout'', ''distlist'' and ''criterea'' hidden). The reader stops with XlsxReaderError: sheet ''rate summary'' cell C9 is a formula with no cached value, so its result is unknown. ''rate summary'' is the district selector (''Select a district'', then lookups into the hidden ''dataout'' sheet), whose cells hold formulas with no stored results; the visible ''listing'' sheet holds FY26 and FY27 rates by district as stored values, which would pass the owner''s leg (b) (rates DESE sets) if the reader could read the workbook. The reader''s refusal is a toolkit matter (issue text handed to the owner in the 2026-12-12 report), not this entry''s decision on the rule.'
   why_relevant: 'Career Technical Education Chapter 74 Nonresident Tuition Rates for School Year 2026-2027: linked from the official
     DESE page named in the reason; held as a stub so the instrument is known and its place is recorded.'
   jurisdiction: massachusetts
@@ -699,8 +696,7 @@ sources:
   - career-advising
   - level-middle-grades
   stub: true
-  stub_reason: 'An Excel workbook: this corpus reads Excel workbooks (with the shared toolkit reader), so the reader is not what stops it. It was held back in the Excel pass for the owner to decide whether it is an instrument. Fetched through the Fetcher on 2026-12-04 (a 200 with an Excel workbook). It lists the districts that must
-    have a Middle School Pathway Exploration Policy. Linked from DESE''s Middle School Pathway Awareness page.'
+  stub_reason: 'Decided 2026-12-12 under the owner''s rule of 2026-12-11 (case by case): stays a stub, because it is a plain directory of which districts are in a group and no held rule or plan incorporates it. Fetched through the Fetcher on 2026-12-12 (HTTP 200, 28,638 bytes, an Excel 2007+ workbook, one sheet ''Sheet1'', 217 lines, read whole by the toolkit reader): ''Districts Required to Submit a Middle School Pathway Exploration Policy'', with district code, name and CTE program or school membership per row. (a) 603 CMR 4.03(6)(i) (held, ma-603-cmr-4) sets the requirement on ''Sending districts'' and does not name this list; the held DESE page (ma-middle-school-pathway-policy) only links it (''This list of districts required to maintain and implement a Middle School Pathway Exploration Policy can be found here''), which is a link, not incorporation by reference. (b) It sets no rate, fee or approved list of credentials, programs or courses.'
   why_relevant: 'Districts for Middle School Pathway Exploration Policies: linked from the official DESE page named in the reason;
     held as a stub so the instrument is known and its place is recorded.'
   jurisdiction: massachusetts
