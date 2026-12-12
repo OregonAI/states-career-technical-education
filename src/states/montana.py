@@ -1,12 +1,13 @@
-"""Montana: the Perkins V state plan's blocks cut from OCHE's one PDF. The Regents' policies, the Perkins guidance
-PDFs and the Word procedure are read whole by the shared readers (`ingest_common` for PDFs, the toolkit's
-`corpus_toolkit.docx_to_text` for Word), so this module holds only what is particular to the plan file. Hooks are
+"""Montana: the Perkins V state plan's blocks cut from OCHE's one PDF, and the Montana Code Annotated's section pages
+(mca.legmt.gov). The Regents' policies, the Perkins guidance PDFs and the Word procedure are read whole by the shared
+readers (`ingest_common` for PDFs, the toolkit's `corpus_toolkit.docx_to_text` for Word; the HTML tree is the shared
+`html_reader`), so this module holds only what is particular to the plan file and the Code's pages. Hooks are
 described in src/states/__init__.py."""
 from __future__ import annotations
 
 import re
 
-from src import perkins_pdf
+from src import html_reader as hr, perkins_pdf
 from src.ingest_common import _squash
 
 
@@ -33,15 +34,47 @@ def plan_pdf_to_text(raw: bytes, slice_: dict) -> str:
     return "\n".join(lines).strip("\n") + "\n"
 
 
+MCA_HOST = "mca.legmt.gov"      # archive.legmt.gov/bills/mca/ (the owner-approved address) redirects here
+
+
+def mca_section_to_text(raw: bytes) -> str:
+    """A Code section's page: the section text (`div.section-content`: the catchline and the paragraphs) and its
+    History (`div.history-content`), one line per paragraph. The navigation bar, the breadcrumb, the title, chapter and
+    part headings above the section, the disclaimer footer and the scripts are not the section."""
+    tree = hr.parse(raw)
+    section = hr.find(tree, lambda n: "section-content" in n.classes)
+    history = hr.find(tree, lambda n: "history-content" in n.classes)
+    if section is None or history is None:
+        raise ValueError("the page has no section text (section-content) and history (history-content): not a "
+                         "Montana Code Annotated section page, or its layout changed")
+    lines = hr.render(section) + hr.render(history)
+    if not any(line.strip() for line in lines):
+        raise ValueError("the page has no section text: its section-content block is empty")
+    return "\n".join(lines) + "\n"
+
+
 def to_text(raw, fmt, doc_type, slice_, host):
     if fmt == "pdf" and slice_ and doc_type == "perkins_plan":
         return plan_pdf_to_text(raw, slice_)
+    if fmt == "html" and doc_type == "statute" and host == MCA_HOST:
+        return mca_section_to_text(raw)
     return None
 
 
 def check_identity(src, text, what_is):
     """The file's identity was checked when it was read; a plan block must open on the heading the entry names (the
     cover block's table of contents prints every block's title as a row, so a mention is not the block)."""
+    if src["doc_type"] == "statute" and src.get("format") == "html":
+        # The section's page opens on its number and catchline ("20-7-328. Legislative intent."); a page for a section
+        # whose number only begins with the cited one has a longer number, so the full stop after it settles that.
+        want = src.get("identity_text")
+        if not want:
+            raise ValueError(f"{src['id']}: a statute entry needs identity_text (the number and catchline the page "
+                             "opens on, e.g. '20-7-328. Legislative intent.')")
+        first = text.splitlines()[0] if text.strip() else ""
+        if not _squash(first).startswith(_squash(want)):
+            raise ValueError(f"{src['id']}: {what_is} is not the cited section: it opens {first[:70]!r}, not {want!r}")
+        return True
     if src["doc_type"] == "perkins_plan" and src.get("slice"):
         want = src.get("identity_text") or src["title"]
         first = text.splitlines()[0] if text.strip() else ""
@@ -74,3 +107,12 @@ def extra_notes(src, fmt, text, eff, version):
                 "of the federal Plan Guide's prompt wording (it answers in the state's own headings), so no prompt line "
                 "was removed (docs/spec.md, Perkins plans 2)." + out)
     return out
+
+
+def notes(src, fmt, text):
+    if fmt == "html" and src["doc_type"] == "statute":
+        return ("Text taken from the section page on mca.legmt.gov, the Legislature's Montana Code Annotated: the section's "
+                "catchline and paragraphs, then its History line, one line per paragraph, spacing as the reader sets it. "
+                "The menus, the breadcrumb, the title, chapter and part headings, the disclaimer footer and the scripts "
+                "are not read. The page prints no effective date for the section, so none is given.")
+    return None
