@@ -10,11 +10,18 @@
 # to_text hook cuts at the first occurrence of section_start and stops before the first section_end_before after it; `(end of file)` runs the
 # last block to the end of the file. The table of contents prints every block title in mixed case, so the uppercase headings (and the
 # two-line markers) identify the blocks themselves.
-# Blocked: nothing was refused. Not found: the Montana Code Annotated, the Administrative Rules of Montana and the Governor's executive
-# orders. No page fetched in this run prints an official address for any of them. The Office of Public Instruction (the secondary-side
-# agency) is linked at two addresses (the resources page and the plan PDF); both answered 404. The Montana Career Pathways address the
-# plan PDF prints on mus.edu answered 403 (refused, not requested again). The left_out entries below say what the owner must supply.
-# No addresses were guessed.
+# Blocked: nothing was refused on 2026-12-04. Not found on 2026-12-04: the Montana Code Annotated, the Administrative Rules of Montana and the
+# Governor's executive orders (no page fetched then printed an official address for any of them). The Office of Public Instruction (the
+# secondary-side agency) is linked at two addresses (the resources page and the plan PDF); both answered 404. The Montana Career Pathways
+# address the plan PDF prints on mus.edu answered 403 (refused, not requested again). No addresses were guessed.
+# 2026-12-11, owner decision (issue #49, "owner approved the host"): the owner approved seeding from two hosts that had not been fetched to confirm
+# them: the Legislature's Montana Code Annotated at https://archive.legmt.gov/bills/mca/ and the Administrative Rules of Montana at
+# https://rules.mt.gov/ . Executive orders were not approved and stay a recorded gap. Each root was fetched once through the Fetcher on 2026-12-11.
+# archive.legmt.gov/bills/mca/ answered 200 and redirected to https://mca.legmt.gov/bills/mca/ (the same publisher: the page is "Montana Code
+# Annotated 2025", with the Montana Legislature's logo and the Code's own table of contents and disclaimer), so the statute entries (mt-mca-*) carry
+# mca.legmt.gov addresses. Each was built only from the links the Code's own pages print (the table of contents, then Title 20's chapters index,
+# the chapter's parts index and the part's sections index). rules.mt.gov answered 200 with 894 bytes: a script shell titled 'Montana SOS' with an empty
+# body and two script bundles, no text; work on that host stopped there and no other address was tried (see left_out).
 # No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms ('career and technical education', 'vocational',
 # 'occupational program', 'career certificate', 'technical program', 'program of study').
 sources:
@@ -460,6 +467,260 @@ sources:
   watch_only: true
   why_relevant: The section that holds Policies 301.12 and 310.2 (associate degrees, certificates and community-college degree programs)
     and program approval (every row reconciled in seeded or left_out).
+- id: mt-mca-20-7-301
+  sha256: "76450974a2d0980a22ef823f7ad128cdf06e3320d52c54cea9d792cad1844094"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0030/section_0010/0200-0070-0030-0010.html
+  format: html
+  citation: MCA 20-7-301
+  title: Duties of superintendent of public instruction
+  identity_text: 20-7-301. Duties of superintendent of public instruction.
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (publisher of the Montana Code Annotated)
+  tags:
+  - governance
+  - program-approval
+  - funding
+  - educators
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The Superintendent of Public Instruction is the state's governing agent and executive officer for K-12 career and vocational/technical
+    education and must adopt policies that include a state plan, course and program standards, a review process for establishing and
+    deleting programs, instructor qualifications, approval criteria, the apportionment of state and federal money and an evaluation
+    system that considers workforce needs.
+- id: mt-mca-20-7-303
+  sha256: "234709016c136f82fc76bba2dbe6be7993a6f53ab09bca05f6f2ab416a27908e"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0030/section_0030/0200-0070-0030-0030.html
+  format: html
+  citation: MCA 20-7-303
+  title: Authorization to establish and maintain K-12 career and vocational/technical education courses and programs
+  identity_text: 20-7-303. Authorization to establish and maintain K-12 career and vocational/technical education courses and programs.
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (publisher of the Montana Code Annotated)
+  tags:
+  - governance
+  - program-approval
+  - level-secondary
+  recheck: quarterly
+  why_relevant: School district trustees may establish K-12 career and vocational/technical education courses and programs that meet
+    the Superintendent's standards, and a course or program must be approved by the Superintendent to be eligible for state or federal
+    funding.
+- id: mt-mca-20-7-305
+  sha256: "164735b7b64ba3c6441af3e1884422b46b96d5c0eb2d3787385237306abbf0e1"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0030/section_0050/0200-0070-0030-0050.html
+  format: html
+  citation: MCA 20-7-305
+  title: Funding for secondary K-12 career and vocational/technical education programs -- application -- rules
+  identity_text: 20-7-305. Funding for secondary K-12 career and vocational/technical education programs -- application -- rules.
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (publisher of the Montana Code Annotated)
+  tags:
+  - funding
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'How the Superintendent distributes the biennial appropriation for secondary career and vocational/technical education
+    to high school districts: application, rules for the method of distribution, and a one-year wait before a new program is funded.'
+- id: mt-mca-20-7-306
+  sha256: "763f69ae7b1405c3b9af03afceca66c01147e7539b7b0a87a9fca26729268d99"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0030/section_0060/0200-0070-0030-0060.html
+  format: html
+  citation: MCA 20-7-306
+  title: Distribution of secondary K-12 career and vocational/technical education funds
+  identity_text: 20-7-306. Distribution of secondary K-12 career and vocational/technical education funds.
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (publisher of the Montana Code Annotated)
+  tags:
+  - funding
+  - work-based-learning
+  - credentials
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The weighted factors the Superintendent uses to categorize and fund secondary career and vocational/technical education
+    programs (enrollment, approved career and technical student organizations, field supervision, district expenditures, and student
+    attainment of industry-recognized certifications and work-based learning), the November 1 distribution and the rule that increases
+    expand rather than replace district spending.
+- id: mt-mca-20-7-307
+  sha256: "b59ac8185014bd2fb34f825615d945af63512fd067ad0d317d869ac19d296fed"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0030/section_0070/0200-0070-0030-0070.html
+  format: html
+  citation: MCA 20-7-307
+  title: Work-based learning programs -- requirements of agreements
+  identity_text: 20-7-307. Work-based learning programs -- requirements of agreements.
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (publisher of the Montana Code Annotated)
+  tags:
+  - work-based-learning
+  - level-secondary
+  recheck: quarterly
+  why_relevant: The written agreement a work-based learning program must have among the pupil, the school and the work-based learning
+    partner (academic accommodation, periodic assessment, supervision, academic credit) and the added terms that qualify an unpaid experience
+    for exclusion under 39-3-406(1)(a).
+- id: mt-mca-20-7-308
+  sha256: "794fadae8ffc81b70d66cc799784957456e426760fd78b4e94a6e0ce4d1507d7"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0030/section_0080/0200-0070-0030-0080.html
+  format: html
+  citation: MCA 20-7-308
+  title: State director of K-12 career and vocational/technical education -- duties
+  identity_text: 20-7-308. State director of K-12 career and vocational/technical education -- duties.
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (publisher of the Montana Code Annotated)
+  tags:
+  - governance
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The state director of K-12 career and vocational/technical education, appointed by the Superintendent: administers
+    the policies, prepares curriculum guides, employs staff in agriculture, business and marketing, family and consumer sciences and
+    industrial technology education, and reports to the Superintendent and the Legislature.'
+- id: mt-mca-20-7-309
+  sha256: "f08bed5ecca83d917867f6d6761cdbd4801fdbded5731bde1d5562dec0099a25"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0030/section_0090/0200-0070-0030-0090.html
+  format: html
+  citation: MCA 20-7-309
+  title: Funding for career and technical education programs in middle grades
+  identity_text: 20-7-309. Funding for career and technical education programs in middle grades.
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (publisher of the Montana Code Annotated)
+  tags:
+  - funding
+  - level-middle-grades
+  recheck: quarterly
+  why_relevant: The Superintendent's annual distribution of the appropriation for middle grades career and technical education to districts
+    with approved junior high, middle school or 7th and 8th grade programs, meant to enhance Perkins funds in line with the state plan
+    under 20-7-330.
+- id: mt-mca-20-7-320
+  sha256: "c4e7512a9ff7d951e22a60d40bff5379053ec6e3d0ed0cba5ded4523ea58add2"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0030/section_0200/0200-0070-0030-0200.html
+  format: html
+  citation: MCA 20-7-320
+  title: State-level strengthening career and technical student organizations
+  identity_text: 20-7-320. State-level strengthening career and technical student organizations.
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (publisher of the Montana Code Annotated)
+  tags:
+  - funding
+  - accountability
+  - level-secondary
+  recheck: quarterly
+  why_relevant: 'The state program that funds career and technical student organizations (HOSA, BPA, DECA, FFA, TSA, SkillsUSA and FCCLA):
+    eligibility, the equal base funding and the competitive performance grants the Superintendent distributes, with their proposals
+    and reports.'
+- id: mt-mca-20-7-321
+  sha256: "4011bb8e55661914d19e04cf41f23b3d41f019d2bbc61808de8d7d56e51e504c"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0030/section_0210/0200-0070-0030-0210.html
+  format: html
+  citation: MCA 20-7-321
+  title: Acceptance of acts of congress for vocational education
+  identity_text: 20-7-321. Acceptance of acts of congress for vocational education.
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (publisher of the Montana Code Annotated)
+  tags:
+  - governance
+  - funding
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: Montana's acceptance of the federal Vocational Education Acts of 1963 and 1968 and of all acts amending them or providing
+    funds for vocational education.
+- id: mt-mca-20-7-328
+  sha256: "48be0fa9dc8d0e4ce2a3421bd28cf50f8662720e030831275bf69dec80872504"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0030/section_0280/0200-0070-0030-0280.html
+  format: html
+  citation: MCA 20-7-328
+  title: Legislative intent
+  identity_text: 20-7-328. Legislative intent.
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (publisher of the Montana Code Annotated)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: The Legislature's intent for administering Perkins programs as a seamless system, with the Superintendent of Public
+    Instruction and the Commissioner of Higher Education working cooperatively on the state plan at both levels. Named in Board of Regents
+    Policy 272.
+- id: mt-mca-20-7-329
+  sha256: "2be4a7e9659d92220db3c01d390e4af1432e1f79251cea05e8cb3e6fb1ec2385"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0030/section_0290/0200-0070-0030-0290.html
+  format: html
+  citation: MCA 20-7-329
+  title: Eligible agency for federal vocational education requirements
+  identity_text: 20-7-329. Eligible agency for federal vocational education requirements.
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (publisher of the Montana Code Annotated)
+  tags:
+  - governance
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: Makes the Board of Regents the eligible agency for Perkins and requires it to contract with the Superintendent of Public
+    Instruction for the administration and supervision of K-12 career and technical education.
+- id: mt-mca-20-7-330
+  sha256: "9cba66c2df06ac5a56de37cb70bc7414470aeaf50fd23276c3fcb994becf44a1"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0030/section_0300/0200-0070-0030-0300.html
+  format: html
+  citation: MCA 20-7-330
+  title: Creation of state plan committee -- meetings -- report
+  identity_text: 20-7-330. Creation of state plan committee -- meetings -- report.
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (publisher of the Montana Code Annotated)
+  tags:
+  - governance
+  - accountability
+  - level-secondary
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: Creates the state plan committee (appointees of the Commissioner of Higher Education, the Superintendent and the Commissioner
+    of Labor and Industry), requires three meetings a year held during meetings of the Board of Regents, the Board of Public Education
+    and the State Workforce Innovation Board, and a report to the Legislature; a new four-year plan is to coordinate with the WIOA combined
+    state plan.
+- id: mt-mca-20-7-335
+  sha256: "c7450c68a71e37c236d9394963fce1527ed449dc26a7a6ba4144081d92b0c075"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0070/part_0030/section_0350/0200-0070-0030-0350.html
+  format: html
+  citation: MCA 20-7-335
+  title: Career coaching for career technical education and K-12 career and vocational/technical education -- duties
+  identity_text: 20-7-335. Career coaching for career technical education and K-12 career and vocational/technical education -- duties.
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (publisher of the Montana Code Annotated)
+  tags:
+  - career-advising
+  - educators
+  - work-based-learning
+  - level-secondary
+  recheck: quarterly
+  why_relevant: High school districts may use career coaches for career counseling and for internship and apprenticeship opportunities
+    within career technical education programs; the section sets the qualifications a career coach must have.
+- id: mt-mca-20-15-105
+  sha256: "56a155ebe76c0ed27576d4979ac01e19a997c5297260a1ab289db631486a2250"
+  url: https://mca.legmt.gov/bills/mca/title_0200/chapter_0150/part_0010/section_0050/0200-0150-0010-0050.html
+  format: html
+  citation: MCA 20-15-105
+  title: Courses of instruction -- tuition and fees
+  identity_text: 20-15-105. Courses of instruction -- tuition and fees.
+  doc_type: statute
+  jurisdiction: montana
+  issuing_body: Montana Legislature (publisher of the Montana Code Annotated)
+  tags:
+  - governance
+  - program-approval
+  - level-postsecondary
+  recheck: quarterly
+  why_relevant: Community college districts must provide instruction in transfer, career and technical, and adult postsecondary education,
+    subject to the Board of Regents' approval; the section also sets who may prescribe tuition and fees. Named in Board of Regents Policy
+    310.2.
 left_out:
 - text: 'The Perkins State Plan page (state-plan.html) was fetched on 2026-12-04 and every link reconciled. Seeded: the 2024-2027 plan.
     Left out: the 2024 Montana Perkins V State Plan Executive Summary (a short state-written summary of the plan: the plan is the instrument
@@ -541,19 +802,31 @@ left_out:
     dual or occupational programs. Sections 100, 600 (listed without a link), 700, 800, 900, 1000, 1200 and 1300 were not fetched (introduction,
     planning, personnel, compensation, financial affairs, physical plant, athletics and information technology: out by their titles,
     not read). Dual enrollment (corpus 4) and prior learning (corpus 4) are in sibling corpora and their pages were not fetched.'
-- text: 'Montana Code Annotated: MCA 20-7-328 (the Board of Regents as the eligible agency for Perkins), 20-7-329 and 20-7-330 (the
-    State Plan Advisory Committee, whose composition the plan says ''is in compliance with Montana statute'') are named in Board of
-    Regents Policy 272 (''in accordance with Sections 20-7-328, 329 and 330, MCA'') and in the plan, and MCA 20-15-103, 20-15-105, 20-15-108
-    and 20-15-305 (community colleges: degrees offered, no baccalaureates, the adult and community service mill levy) are named in Policies
-    310.2 and 303.2. These are the state''s CTE statutes (secondary and postsecondary) and ARE in scope, but no page fetched in this
-    run prints an official address for the Code (the Regents'' policies, the plan, the Perkins pages and the site index print none;
-    the only other state host the pages link, opi.mt.gov, answered 404). An address built from a pattern is allowed only where a fetched
-    page prints that pattern, and none does, so no statute is seeded or stubbed (a stub needs a link). The owner must supply the official
-    address of the Montana Code Annotated (Title 20 chapter 7 part 3 on career and technical education, chapter 15 on community colleges,
-    and whichever Title 20 sections the secondary side cites).'
-- text: 'Administrative Rules of Montana (ARM) and executive orders: no rule and no executive order is named in any page fetched, and
-    no official address for either is printed in them. Any rules of the Board of Public Education or OPI on CTE and any Governor''s
-    order on workforce or CTE (none is named in the fetched pages) could not be searched without guessing addresses. The owner must
-    supply the official ARM address and the Governor''s executive order list if they are to be searched. Ticket #49 also notes a
-    snippet that 2025 HB 823 gives the workforce board a role in the next plan: no page fetched mentions it, so it is neither confirmed
-    nor seeded, and it needs the Legislature''s address from the owner.'
+- text: 'Montana Code Annotated, Title 20, fetched 2026-12-11 through the Fetcher from mca.legmt.gov (the redirect target of the owner-approved
+    archive.legmt.gov/bills/mca/). Rows reconciled: the Title 20 chapters index, the chapter 7 parts index, the part 3 (Vocational and Technical
+    Education) sections index and the chapter 15 (Community College Districts) part 1 and part 3 sections indexes. Seeded: 20-7-301, 303, 305, 306, 307,
+    308, 309, 320, 321, 328, 329, 330 and 335 (part 3) and 20-15-105, each of which prints a term of the CTE term list in _meta/domain.yml
+    (20-15-105 prints ''career and technical'' in the list of instruction a community college district must provide, which is the term
+    ''career and technical education'' spoken in a series; the owner may rule otherwise in review). Read and left out for printing no term of the list:
+    20-7-310 (credit for employment at congregate-care and child-care facilities and school-age programs; no CTE term), 20-7-334 (the advancing
+    agricultural education program account; it prints ''agricultural education'', which is not on the term list, and sits in part 3 beside the
+    CTE sections: the owner may add the term to _meta/domain.yml and the section follows, one entry), 20-15-103 (the Regents'' supervision of
+    community college districts, named in Policy 310.2; no CTE term), 20-15-108 (no baccalaureate degrees at a community college; applied-baccalaureate
+    and program approval belong to corpus 3) and 20-15-305 (the adult education tax levy named in Policy 310.2; adult education is corpus 2 and the
+    section prints no CTE term). Not read: 20-7-302, 304, 313, 323, 326 and 331 (Repealed), 20-7-302.1, 311, 312, 314, 322, 324, 325, 327, 332 and 333
+    (Renumbered; chapter 16 (Vocational-Technical Center System) is Repealed in all nine of its part 1 sections, 20-16-101 to 109), 20-7-315 to 319
+    (reserved), and the rest of chapter 15 and of Title 20, which was not searched: a CTE term printed in another Title 20 section (for example
+    20-7-1510, the work-based learning section that 20-7-307 cites) is a lead for the owner, not read. The Code''s root page prints ''Updated on
+    December 1, 2026''; no section page prints an effective date, so effective_date is empty.'
+- text: 'Administrative Rules of Montana (ARM): the owner approved https://rules.mt.gov/ on 2026-12-11. It was requested once through the
+    Fetcher the same day: HTTP 200, text/html, 894 bytes, no redirect. The bytes are a script shell: the title ''Montana SOS'', a meta description
+    of the vendor''s platform, an empty div id=root and two script bundles (vendors and index), with no text, no link and no index of rules. A page
+    that is a script shell with no text is a stop (the brief for this item), so work on this host ended after the one request: no other address on
+    rules.mt.gov, no mirror and no other client were tried, and no rule is seeded or stubbed (a stub needs a link the host printed). The Board of Public Education''s and the
+    Office of Public Instruction''s ARM chapters that print a CTE term were therefore not found, and no ARM row is reconciled. The owner must
+    say how the rules are to be reached (another official address, or a decision that they are not published here). The fixture
+    tests/fixtures/montana/arm-root-script-shell.html is the 894 bytes.'
+- text: 'Governor''s executive orders: not approved for this item (owner decision of 2026-12-11 named only the Code and the Rules). No order is named in
+    any page fetched and no address for the Governor''s order list is printed in them; the gap recorded on 2026-12-04 stands. The snippet that 2025
+    HB 823 gives the workforce board a role in the next plan was not searched (a bill page is on neither approved host); the Code''s 20-7-330 as the page
+    prints it now cites the State Workforce Innovation Board (53-2-1203) and an amendment by Ch. 538, L. 2025, which the History line records, and is seeded.'
