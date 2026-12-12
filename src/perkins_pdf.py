@@ -12,7 +12,7 @@ import tempfile
 from pathlib import Path
 from typing import NamedTuple
 
-from src.ingest_common import _LIGATURES, _squash
+from src.ingest_common import _LIGATURES, _squash, tool_text
 
 
 def key(line: str) -> str:
@@ -25,9 +25,10 @@ def layout_pages(raw: bytes, ligature_glyphs: dict[tuple[str, int], dict[int, in
     after the last form feed is not a page. Readers that cut pages from here do not repair a doubled text layer or two
     panels side by side (`src/pdf_pages.py`, which `ingest_common.pdf_to_text` applies): their cuts and checks are tied to the
     lines `pdftotext -layout` prints. A PDF with a page the shared rule would have changed is therefore refused (ValueError,
-    so the source becomes a stub) and never published unrepaired. No held document has such a page."""
-    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
-                          check=True).stdout.decode("utf-8", "replace").translate(str.maketrans(_LIGATURES))
+    so the source becomes a stub) and never published unrepaired. No held document has such a page. A U+FFFD in the text is NOT refused here: the readers that restore it from a proven
+    mapping (District of Columbia, Wisconsin's DWD list) read it through this function."""
+    text = tool_text(subprocess.run(["pdftotext", "-layout", "-", "-"], input=raw, capture_output=True,
+                          check=True).stdout, "pdftotext").translate(str.maketrans(_LIGATURES))
     pages = text.split("\f")
     if len(pages) > 1 and not pages[-1].strip():
         pages.pop()
@@ -47,8 +48,8 @@ def pdftohtml_xml(raw: bytes, zoom: float | None = None) -> str:
     with tempfile.TemporaryDirectory() as tmp:                 # pdftohtml cannot read standard input
         pdf = Path(tmp) / "plan.pdf"
         pdf.write_bytes(raw)
-        return subprocess.run(["pdftohtml", "-xml", "-i", *(["-zoom", str(zoom)] if zoom else []), "-stdout", str(pdf)],
-                              capture_output=True, check=True).stdout.decode("utf-8", "replace")
+        return tool_text(subprocess.run(["pdftohtml", "-xml", "-i", *(["-zoom", str(zoom)] if zoom else []), "-stdout", str(pdf)],
+                              capture_output=True, check=True).stdout, "pdftohtml")
 
 
 class Element(NamedTuple):

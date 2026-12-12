@@ -142,3 +142,11 @@ def test_the_conversion_notes_say_how_the_title_file_was_cut_and_flag_two_printe
     twice = {"section_start": "20-43-8-7.5", "section_end_before": "20-43-8-8"}
     both = conversion_notes(entry(slice=twice), "html", ic(twice))
     assert "two versions" in both
+
+
+def test_a_paragraph_is_read_as_the_tree_reader_reads_it_so_a_greater_than_sign_in_an_attribute_is_not_text():
+    """#116 item 2: the paragraph flattener is `html_reader`, not a tag-stripping regex (which ends a tag at the `>` inside
+    an attribute value and keeps the rest of the tag as words)."""
+    marked = PAGE.replace(b"As added by P.L.250-2023, SEC.40.", b'<a title="a>b">As added</a> by P.L.250-2023, SEC.40.', 1)
+    assert marked != PAGE
+    assert ic(CH3, marked) == ic(CH3)

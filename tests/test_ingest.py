@@ -322,3 +322,12 @@ def test_a_page_with_a_byte_that_cannot_be_decoded_stops_the_source_by_name_and_
     at = raw.index(b"<body")
     with pytest.raises(ValueError, match=rf"wa-ospi-cte-approval.*byte 0x81 at offset {at}"):
         ing.derive(src, raw[:at] + b"\x81" + raw[at:])
+
+
+def test_derive_refuses_a_text_with_a_replacement_character_whatever_reader_made_it():
+    """#116 review: no path publishes U+FFFD. A reader may pass one through (a valid UTF-8 U+FFFD on a page or in poppler
+    output); derive names the source and the place and refuses, so the source is never written with it."""
+    page = (HANDBOOK + "An allocation of 5 �ons.\n").encode()
+    with pytest.raises(ValueError, match=r"nv-handbook.*U\+FFFD.*5 �ons"):
+        ing.derive(SRC_HTML, page)
+    assert ing.derive(SRC_HTML, HANDBOOK.encode())[0] == "html"

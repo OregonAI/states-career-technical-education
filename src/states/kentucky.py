@@ -4,19 +4,10 @@ Whole PDFs are the shared reader's (`ingest_common`), Word files the toolkit's. 
 src/states/__init__.py."""
 from __future__ import annotations
 
-import html as html_mod
 import re
 
-from src import perkins_pdf
+from src import html_reader, perkins_pdf
 from src.ingest_common import MIN_PDF_WORDS, _squash
-
-
-def _squash_line(s: str) -> str:
-    return " ".join(html_mod.unescape(s).replace("\xa0", " ").split())
-
-
-def _text(fragment: str) -> str:
-    return _squash_line(re.sub(r"<[^>]+>", "", fragment))
 
 
 # ---- the LRC's regulation pages ---------------------------------------------------------------
@@ -36,7 +27,7 @@ def kar_html_to_text(raw: bytes) -> str:
     and what the page prints under it (signature lines, filing items, the agency's impact analysis). The page also
     carries a hidden `alternate-content` copy (the text before it was engrossed), the site menus and download links;
     none of that is the regulation."""
-    page = raw.decode("utf-8")
+    page = html_reader.decode(raw)
     start = page.find('<div id="regular-content">')
     if start < 0:
         raise ValueError("Kentucky regulation page has no regular-content block: the page layout changed or it is not "
@@ -47,14 +38,14 @@ def kar_html_to_text(raw: bytes) -> str:
                      r'<span class="citation-text">(.*?)</span></h1>', block, flags=re.S)
     if not cite:
         raise ValueError("Kentucky regulation page has no citation heading: the page layout changed")
-    lines = [f"{_text(cite.group(1))} {_text(cite.group(2))}"]
+    lines = [f"{html_reader.line(cite.group(1))} {html_reader.line(cite.group(2))}"]
     if tech := re.search(r'<div class="technical-content[^"]*">(.*?)</div>', block[:cite.start()], flags=re.S):
-        if body := _text(tech.group(1)):       # the Commission's own label, printed above the regulation
+        if body := html_reader.line(tech.group(1)):       # the Commission's own label, printed above the regulation
             lines.append(body)
     for m in re.finditer(r'<h2 class="metadata-item-header">(.*?)</h2><span class="metadata-item-text">(.*?)</span>',
                          block, flags=re.S):
-        if body := _text(m.group(2)):
-            lines.append(f"{_text(m.group(1))} {body}")
+        if body := html_reader.line(m.group(2)):
+            lines.append(f"{html_reader.line(m.group(1))} {body}")
     for chunk in re.split(r'(?=<section class="section")', block)[1:]:
         chunk = chunk.split("</section>", 1)[0]        # a section's text span is sometimes left unclosed: cut at the section
         head = re.match(r'<section[^>]*>\s*<h2 class="headers"[^>]*>(.*?)</h2>', chunk, flags=re.S)
@@ -62,21 +53,21 @@ def kar_html_to_text(raw: bytes) -> str:
             continue
         rest = chunk[head.end():]
         rest, _, figures = rest.partition('<div class="figures">')
-        lines.append(f"{_text(head.group(1))} {_text(rest)}".strip())
+        lines.append(f"{html_reader.line(head.group(1))} {html_reader.line(rest)}".strip())
         for row in re.findall(r"<tr[^>]*>(.*?)</tr>", figures, flags=re.S):
-            lines.append(" | ".join(_text(cell) for cell in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, flags=re.S)))
+            lines.append(" | ".join(html_reader.line(cell) for cell in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, flags=re.S)))
     if hist := re.search(r'<span class="history-header[^"]*">(.*?)</span><span class="history-body">(.*?)</span>',
                          block, flags=re.S):
-        lines.append(f"{_text(hist.group(1))} {_text(hist.group(2))}")
+        lines.append(f"{html_reader.line(hist.group(1))} {html_reader.line(hist.group(2))}")
         for m in _ADDENDUM.finditer(block[hist.end():]):    # what the page prints under the history, in source order
             if m.group("sig") is not None:
-                lines.append(_text(m.group("sig")))
+                lines.append(html_reader.line(m.group("sig")))
             elif m.group("head") is not None:
-                lines.append(f"{_text(m.group('head'))} {_text(m.group('body'))}".strip())
+                lines.append(f"{html_reader.line(m.group('head'))} {html_reader.line(m.group('body'))}".strip())
             elif m.group("title") is not None:
-                lines.append(_text(m.group("title")))
+                lines.append(html_reader.line(m.group("title")))
             else:
-                lines.append(f"{_text(m.group('ask'))} {_text(m.group('answer'))}".strip())
+                lines.append(f"{html_reader.line(m.group('ask'))} {html_reader.line(m.group('answer'))}".strip())
     return "\n".join(lines) + "\n"
 
 

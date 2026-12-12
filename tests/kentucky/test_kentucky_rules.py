@@ -108,3 +108,11 @@ def test_a_table_in_a_section_is_read_one_line_per_row_with_the_cells_joined_by_
     assert lines[i + 1:i + 4] == ["Months of Service | Annual Leave Days", "0-59 months | 1 day per month",
                                   "60-119 months | 1 1/4 days per month"]
     assert lines[i + 6] == "240 months & over | 2 days per month"
+
+
+def test_a_fragment_is_read_by_the_tree_reader_so_a_greater_than_sign_in_an_attribute_is_not_text():
+    """#116 item 2: the fragment flattener is `html_reader`, not a tag-stripping regex (which ends a tag at the `>` inside
+    an attribute value and keeps the rest of the tag as words)."""
+    marked = R081.replace(b"The Kentucky FFA Leadership", b'The <a title="a>b">Kentucky</a> FFA Leadership')
+    assert marked != R081
+    assert read(marked) == read(R081)

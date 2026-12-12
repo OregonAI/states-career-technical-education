@@ -131,3 +131,12 @@ def test_a_section_citation_with_a_decimal_number_is_matched_whole_not_by_its_pr
     entry = src("D.C. Code § 38-2612", "CTE and dual enrollment reporting")
     with pytest.raises(ValueError, match="is not D.C. Code § 38-2612"):
         check(entry, "dc-code-38-2612-01.html")           # § 38-2612.01 is not § 38-2612
+
+
+def test_a_paragraph_is_read_by_the_tree_reader_so_a_greater_than_sign_in_an_attribute_is_not_text():
+    """#116 item 2: the fragment flattener is `html_reader`, not a tag-stripping regex (which ends a tag at the `>` inside
+    an attribute value and keeps the rest of the tag as words)."""
+    raw = page("dc-code-38-2612.html")
+    marked = raw.replace(b"There is established the", b'There is <a title="a>b">established</a> the', 1)
+    assert marked != raw
+    assert states.to_text(marked, "html", "statute", jurisdiction="district-of-columbia", host=HOST) == cut("dc-code-38-2612.html")

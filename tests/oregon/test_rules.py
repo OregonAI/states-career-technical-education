@@ -101,3 +101,11 @@ def test_the_rule_notes_say_what_was_removed():
 ])
 def test_a_history_entry_printed_with_four_digit_years_is_read_the_same_way(entry, want):
     assert states.effective_date(f"581-017-0001\nX\nHistory:\n{entry}\nPlease use this link\n", "rule", "oregon") == want
+
+
+def test_a_rule_page_is_read_by_the_tree_reader_so_a_greater_than_sign_in_an_attribute_is_not_text():
+    """#116 item 2: the OAR flattener is `html_reader`, not a tag-stripping regex (which ends a tag at the `>` inside an
+    attribute value and keeps the rest of the tag as words), in a single rule and in a division."""
+    marked = RULE.replace(b"The following entities shall", b'The <a title="a>b">following</a> entities shall', 1)
+    assert marked != RULE
+    assert oar(marked) == oar(RULE)

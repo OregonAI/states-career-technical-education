@@ -3,7 +3,6 @@ Plan PDF cut by its printed block headings with the federal Plan Guide's prompts
 shared reader's (`ingest_common`). Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
-import html as html_mod
 import re
 
 from src import html_reader as hr
@@ -18,10 +17,6 @@ _BLOCK = re.compile(_HEADING.pattern + "|" + _PARAGRAPH.pattern, re.S)
 _SPAN = re.compile(r'<span id="(ic_number|shortdescription)"[^>]*>(.*?)</span>', re.S)
 
 
-def _line(markup: str) -> str:
-    return " ".join(html_mod.unescape(re.sub(r"<[^>]+>", "", markup)).replace("\xa0", " ").split())
-
-
 def _blocks(raw: bytes) -> list[tuple[str, str, str]]:
     """(kind, id, line) of every heading and paragraph of a title file, in order. The contents lists the file
     prints under each article and chapter are neither (they repeat the headings), and are not read. A kind is
@@ -31,9 +26,9 @@ def _blocks(raw: bytes) -> list[tuple[str, str, str]]:
     out = []
     for m in _BLOCK.finditer(page):
         if m.group(1):
-            parts = {k: _line(v) for k, v in _SPAN.findall(m.group(3))}
+            parts = {k: hr.line(v) for k, v in _SPAN.findall(m.group(3))}
             out.append((m.group(1), m.group(2), f"{parts.get('ic_number', '')} {parts.get('shortdescription', '')}".strip()))
-        elif line := _line(m.group(4)):
+        elif line := hr.line(m.group(4)):
             out.append(("p", "", line))
     return out
 

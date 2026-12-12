@@ -4,26 +4,29 @@ on hosts that refuse the Fetcher (Cloudflare challenge), so they are stubs or le
 described in src/states/__init__.py."""
 from __future__ import annotations
 
-import html as html_mod
 import re
 
-
-def _squash_line(s: str) -> str:
-    return " ".join(html_mod.unescape(s).replace("\xa0", " ").split())
+from src import html_reader
 
 
-_HEADING = re.compile(r"\s*<font color=\"?GREEN\"?>\s*\d+-\d+(?:\.\d+)?\s*\.?\s*</font>", re.I)
+_SECTION_NUMBER = re.compile(r"\d+-\d+(?:\.\d+)?\s*\.?")
+
+
+def _starts_with_green_section_number(paragraph) -> bool:
+    """The Legislature prints a section's number in green, first in its heading paragraph."""
+    first = next((c for c in paragraph.children if not (isinstance(c, str) and not c.strip())), None)
+    return (isinstance(first, html_reader.Node) and first.tag == "font" and (first.attrs.get("color") or "").upper() == "GREEN"
+            and _SECTION_NUMBER.fullmatch(first.text()) is not None)
 
 
 def azleg_html_to_text(raw: bytes) -> str:
-    """The section's heading line and one line per `<p>` paragraph of the page."""
-    page = raw.decode("utf-8")
-    raw_paras = re.findall(r"<p\b[^>]*>(.*?)</p>", page, flags=re.S | re.I)
-    if not raw_paras or not _HEADING.match(raw_paras[0]):
+    """The section's heading line and one line per `<p>` paragraph of the page, read by the shared tree reader."""
+    paragraphs = html_reader.find_all(html_reader.parse(raw), lambda n: n.tag == "p")
+    if not paragraphs or not _starts_with_green_section_number(paragraphs[0]):
         raise ValueError("Arizona page has no section heading (the Legislature's green section number): the page "
                          "layout changed or it is not a section page")
-    paras = [_squash_line(re.sub(r"<[^>]+>", "", p)) for p in raw_paras]
-    return "\n".join(p for p in paras if p) + "\n"
+    lines = [html_reader.line(p) for p in paragraphs]
+    return "\n".join(line for line in lines if line) + "\n"
 
 
 _CITE = re.compile(r"A\.R\.S\. (\d+-\d+(?:\.\d+)?)((?:\([A-Za-z0-9]+\))*)")

@@ -83,3 +83,11 @@ def test_the_caption_must_be_the_printed_caption():
 
 def test_a_statute_gets_no_effective_date():
     assert states.effective_date(statute(SHORT), "statute", "kansas") is None
+
+
+def test_a_paragraph_is_read_by_the_tree_reader_so_a_greater_than_sign_in_an_attribute_is_not_text():
+    """#116 item 2: the paragraph flattener is `html_reader`, not a tag-stripping regex (which ends a tag at the `>` inside
+    an attribute value and keeps the rest of the tag as words)."""
+    marked = ONE.replace(b"The state board shall be", b'The <a title="a>b">state</a> board shall be', 1)
+    assert marked != ONE
+    assert statute(marked) == statute(ONE)

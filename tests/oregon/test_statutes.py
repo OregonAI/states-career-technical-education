@@ -136,3 +136,12 @@ def test_a_chapter_page_of_another_edition_is_not_the_edition_in_the_seed_title(
         states.check_identity(CHAPTER_SRC, newer, "html")
     with pytest.raises(ValueError, match="edition"):
         states.check_identity({**CHAPTER_SRC, "title": CHAPTER_SRC["title"].replace("(2025 Edition)", "")}, ors(), "html")
+
+
+def test_a_paragraph_is_read_by_the_tree_reader_so_a_greater_than_sign_in_an_attribute_is_not_text():
+    """#116 item 2: the ORS paragraph flattener is `html_reader`, not a tag-stripping regex (which ends a tag at the `>`
+    inside an attribute value and keeps the rest of the tag as words)."""
+    marked = PAGE.replace(b"shall distribute moneys", b'shall <a title="a>b">distribute</a> moneys', 1)
+    assert marked != PAGE
+    got = states.to_text(marked, "html", "statute", jurisdiction="oregon", slice_=SLICE, host="www.oregonlegislature.gov")
+    assert got == ors(SLICE)

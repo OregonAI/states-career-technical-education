@@ -46,3 +46,11 @@ def test_the_page_is_the_cited_list_when_it_prints_the_title():
 def test_a_page_that_is_not_the_list_is_not_the_cited_instrument():
     with pytest.raises(ValueError, match="not the cited instrument"):
         states.check_identity({**SRC, "title": "Complete TSAs List (2030)"}, tsa(PAGE), "html")
+
+
+def test_a_cell_is_read_by_the_tree_reader_so_a_greater_than_sign_in_an_attribute_is_not_text():
+    """#116 item 2: a cell's words come from `html_reader`, not a tag-stripping regex (which ends a tag at the `>` inside
+    an attribute value and keeps the rest of the tag as words)."""
+    marked = PAGE.replace(b"NECC: National Emergency", b'<span title="a>b">NECC:</span> National Emergency', 1)
+    assert marked != PAGE
+    assert tsa(marked) == tsa(PAGE)

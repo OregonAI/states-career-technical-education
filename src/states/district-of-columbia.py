@@ -3,17 +3,12 @@ OSSE's one PDF, and the identity checks and printed dates for them. PDFs (whole)
 (`ingest_common`). Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
-import html as html_mod
 import re
 import subprocess
 
-from src import perkins_pdf
-from src.ingest_common import _LIGATURES, _MONTHS as _MONTH_NAMES, MIN_PDF_WORDS, _squash, restore_ligature_holes
+from src import html_reader, perkins_pdf
+from src.ingest_common import _LIGATURES, _MONTHS as _MONTH_NAMES, MIN_PDF_WORDS, _squash, restore_ligature_holes, tool_text
 from src.states import UNHANDLED
-
-
-def _squash_line(s: str) -> str:
-    return " ".join(html_mod.unescape(s).replace("\xa0", " ").split())
 
 
 # ---- the D.C. Law Library's section pages ------------------------------------------------------
@@ -22,15 +17,15 @@ _SECTION_HEAD = re.compile(r"^§ (\d+)[–-](\d+(?:\.\d+)?)\.")
 
 
 def _code_parts(raw: bytes):
-    page = raw.decode("utf-8")
+    page = html_reader.decode(raw)
     art = re.search(r'<article\b[^>]*>(.*?)</article>', page, flags=re.S)
     head = re.search(r"<h1\b[^>]*>(.*?)</h1>", art.group(1), flags=re.S) if art else None
-    if not head or not _SECTION_HEAD.match(_squash_line(re.sub(r"<[^>]+>", "", head.group(1)))):
+    if not head or not _SECTION_HEAD.match(html_reader.line(head.group(1))):
         raise ValueError("D.C. Code page has no section heading: the page layout changed or it is not a Code section")
     body = art.group(1)[head.end():]
     aside = re.search(r'<aside\b[^>]*class="annotations"[^>]*>', body)
     main, notes = (body[:aside.start()], body[aside.end():]) if aside else (body, "")
-    text = lambda frag: _squash_line(re.sub(r"<[^>]+>", "", frag))
+    text = html_reader.line
     paragraphs = [t for p in re.findall(r"<p\b[^>]*>(.*?)</p>", main, flags=re.S) if (t := text(p))]
     credit = re.search(r"<p\b[^>]*>(.*?)</p>", notes, flags=re.S)
     return text(head.group(1)), paragraphs, (text(credit.group(1)) if credit else "")
@@ -106,8 +101,8 @@ def _prompt_lines_from_xml(xml: str) -> list[tuple[int, list[str]]]:
 
 
 def _raw_page(raw: bytes, number: int) -> str:
-    text = subprocess.run(["pdftotext", "-raw", "-f", str(number), "-l", str(number), "-", "-"], input=raw,
-                          capture_output=True, check=True).stdout.decode("utf-8", "replace")
+    text = tool_text(subprocess.run(["pdftotext", "-raw", "-f", str(number), "-l", str(number), "-", "-"], input=raw,
+                          capture_output=True, check=True).stdout, "pdftotext")
     return text.translate(str.maketrans(_LIGATURES)).replace("\f", "")
 
 
