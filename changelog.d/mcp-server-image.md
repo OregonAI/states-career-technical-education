@@ -1,0 +1,3 @@
+type: Added
+
+A `Dockerfile` and `.dockerignore` build this corpus as an MCP server image (issue #22, step 0; merging deploys nothing). The server mounts at `/states-career-technical-education/mcp` and indexes the 1,812 documents at build. The raw sources in `_meta/snapshots` (3,648 files, 1,313 MB) stay out of the image: the toolkit's server code never opens them and `_meta/corpus.yml` loads no module that would. `tests/test_image.py` rebuilds the build context from `.dockerignore`, starts the server framework over it, and fails if `corpus.yml` gains a plugin that would need the snapshots. No image has been built (docker is not available on the build machine).
