@@ -27,7 +27,8 @@ CORPUS_ID = "states-career-technical-education"
 # corpus id cannot silently change what is asserted: platform-deploy's ingress rule and
 # healthcheck name this literal.
 MOUNT = "/states-career-technical-education/mcp"
-CONTENT_ROOTS = ("statutes", "rules", "executive-orders", "policies", "perkins-plans", "procedures")
+# The content roots come from corpus.yml, so a root added later is counted by the tests below.
+CONTENT_ROOTS = tuple(r.path for r in config_mod.load(ROOT / "_meta" / "corpus.yml").content_roots)
 
 
 def dockerignore_patterns() -> list[str]:
@@ -49,7 +50,12 @@ def excluded(rel: str, patterns: list[str]) -> bool:
 
 def build_context(dest: Path) -> Path:
     """Copy the working tree to `dest` the way `docker build` would see it, minus `.git`
-    (the image keeps it; the server only shells out to it) and the local `.venv`."""
+    (the image keeps it; the server only shells out to it) and the local `.venv`.
+
+    Because `.git` is left out here, the server test never sees the image's real run-time state:
+    in the image `.git` is present and the 3,648 tracked snapshot files are absent from the tree,
+    so `git status --porcelain` lists them as deleted. The FTS cache key is still stable, since
+    the build and the running container see the same state, but this test does not exercise it."""
     patterns = dockerignore_patterns()
 
     def ignore(directory, names):
@@ -82,6 +88,15 @@ def test_dockerignore_drops_the_heavy_inputs_the_server_never_opens():
     assert excluded("_meta/snapshots/x.pdf", patterns), "raw snapshots must stay out of the image"
     assert excluded("_meta/.cache/fts.db", patterns), "a host-built index has the wrong cache key"
     assert excluded("_meta/embeddings/vectors.i8.npy", patterns), "vectors are bind-mounted"
+
+
+def test_dockerignore_drops_bytecode_at_any_depth():
+    """Docker matches a bare `__pycache__/` or `*.pyc` only at the root of the build context, so
+    a nested one needs a `**/` pattern."""
+    patterns = dockerignore_patterns()
+    assert excluded("src/__pycache__/x.cpython-312.pyc", patterns)
+    assert excluded("src/__pycache__", patterns)
+    assert excluded("src/x.pyc", patterns)
 
 
 def test_dockerignore_keeps_git_and_the_content():

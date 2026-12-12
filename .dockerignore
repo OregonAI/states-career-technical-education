@@ -51,6 +51,7 @@ site/
 # Never inputs to the server.
 .github/
 .obsidian/
-__pycache__/
-*.pyc
+# Docker matches a bare `__pycache__/` or `*.pyc` only at the context root; `**/` reaches nested ones.
+**/__pycache__/
+**/*.pyc
 .venv/
