@@ -59,7 +59,7 @@ Course Description
 Keyboarding is identified as a foundation knowledge and skill area for all students regardless of their career interest. This middle-level course is designed for students to learn touch typing techniques and proper keystroking while continuing to develop composition and proofreading skills as well as speed and accuracy. Students will demonstrate keyboarding proficiency in document formatting (letters, reports, and tables). Students will demonstrate acceptable ethical and social behavior while developing keyboarding skills.
 Program of Study to which the course applies | Course Code 033501
 Middle Level
- | Course Content | CTE Reference
+| Course Content | CTE Reference
 Standard 1 | Students will demonstrate proper touch typing technique and work station management. | VDE: Keyboarding Apps 37, 41
 Benchmark 1.1 | Demonstrate appropriate keyboarding skills using home row keys, proper finger placement, and key reaches. | OPS Level 1 CA01-A 1.2
 Sample Performance Indicator 1.1.1 | Use the home row and correct reaches. | MKSS 1.2.1
@@ -134,15 +134,15 @@ Additional Resources for Educators
 Suggestions for innovative teaching and learning strategies | Listed here (not sentences)
 Related Assessments
 Extended Learning Opportunities | Typeracer.com
- | EduTyping.com
+| EduTyping.com
 Professional Development Opportunities | NDE - Elementary Keyboarding Training
- | Conferences (e.g., NCE Conference, NBEA, NETA)
- | NDE Elementary Keyboarding Virtual Workshop - http://www.education.ne.gov/BMIT/vekw.html
- | Professional Associations (e.g., NSBEA, NETA, ACTE)
+| Conferences (e.g., NCE Conference, NBEA, NETA)
+| NDE Elementary Keyboarding Virtual Workshop - http://www.education.ne.gov/BMIT/vekw.html
+| Professional Associations (e.g., NSBEA, NETA, ACTE)
 Community Links/Resources available | internet4classrooms.com
- | www.teachervision.com
- | www.tammyworcester.com/
- | FBLA Formatting Guide: http://www.fbla-pbl.org/docs/FBLA-PBLFormat%20Guide2010.pdf
+| www.teachervision.com
+| www.tammyworcester.com/
+| FBLA Formatting Guide: http://www.fbla-pbl.org/docs/FBLA-PBLFormat%20Guide2010.pdf
 
 Contributors
 Contributors
@@ -156,7 +156,7 @@ Carrie | Pratt | McMillan Middle School - Omaha
 Heather | Steiner | Schoo Middle School - Lincoln
 
 Dates
- | Date
+| Date
 Creation Date | 7/11/2012
 Approval Date
 Revision Date
