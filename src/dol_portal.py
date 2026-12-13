@@ -347,6 +347,8 @@ class OverlapPrompt:
             """Where in the held prompts' words the block starts and ends."""
             words = " ".join(_segments(n)).split()
             found = [b for b in difflib.SequenceMatcher(None, words, guide_words, autojunk=False).get_matching_blocks() if b.size >= _RUN_WORDS]
+            if not found:
+                return None
             return min(b.b for b in found), max(b.b + b.size for b in found)
 
         guide_hit = [not v and _guide_block(n) for n, v in zip(blocks, verdict)]
@@ -364,7 +366,10 @@ class OverlapPrompt:
         for n, hit in zip(blocks, guide_hit):
             if not hit:
                 continue
-            start, here = _guide_span(n)
+            span = _guide_span(n)
+            if span is None:
+                continue
+            start, here = span
             if id(n) in run_dropped:
                 last = here
             elif last is not None and 0 <= start - last <= _NEXT_WORDS:

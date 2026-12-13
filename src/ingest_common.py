@@ -28,7 +28,6 @@ RESTORED_SNAPSHOTS = {
     "sc-scde-perkins-v-nontraditional-programs": ("7f6dcb1", "78c14342fb6c13347766e68bf4266bf4c30cef4c9cbae7780f161a6afd9a59d9", "2026-12-04"),
     "oh-perkins-plan-d": ("767466a", "221c78e886e2d8d8793a3e45d0175096f7a973271d817c7e00eeffdf3d7e99d7", "2026-12-04"),     # lifted 2026-12-12 (#97)
     "pa-perkins-plan-b": ("5efc9c7", "3741fc02aa8c8b8ccff4d754541db8a3f384c77488c881c03b7972c45f2f8726", "2026-12-04"),     # lifted 2026-12-12 (#97)
-    "pa-perkins-plan-c": ("5efc9c7", "2617d221b395faf86865d32856e29680b692d6aeb397bef03b0f945cda79baa9", "2026-12-04"),     # lifted 2026-12-12 (#97)
 }
 
 

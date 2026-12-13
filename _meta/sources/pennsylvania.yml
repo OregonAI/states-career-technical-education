@@ -87,7 +87,6 @@ sources:
     Pennsylvania files Perkins in a WIOA combined plan (its plan page lists the Perkins partner program), one document per Plan
     Guide block as the portal publishes them (spec, Perkins plans 1, 4).'
 - id: pa-perkins-plan-c
-  sha256: "f5aaa345f2dedfa323e86617594b8392e85da3292c075d3c365a459d35b80808"
   url: https://wioaplans.dol.gov/node/544441
   format: html
   citation: Pennsylvania PYs 2024-2027 (WIOA Combined State Plan), Perkins Career and Technical Education Program, c. Fiscal Responsibility
@@ -107,6 +106,32 @@ sources:
   - level-middle-grades
   identity_text: 'Plan: Pennsylvania PYs 2024-2027'
   recheck: quarterly
+  stub: true
+  stub_reason: 'Held back by the owner''s rule that the federal Plan Guide''s prompt wording is left out of a Perkins plan (spec, Perkins plans 2). In this block the
+    state pasted the Guide''s accountability prompts (items such as ''(d) Accountability for Results'', ''(1) Identify and include at least one (1) of the
+    following indicators'', ''(5) Describe the procedure'', ''7. Provide a written response'' and 14 lines ending ''of Perkins V)'') into its fiscal
+    answer, and the shared portal reader (src/dol_portal.py OverlapPrompt) compares a narrative only with the portal''s prompt for the block it reads, so
+    it keeps them. The block was read on 2026-12-04 through the Fetcher at the address above (200, the block''s own page); nothing refused. A stub until
+    the shared reader can match prompts across blocks, or the owner waives the rule for this block (recorded in the fix report as a decision). Update
+    (owner decision, 2026-12-05): Restored from git history on 2026-12-05, commit 5efc9c7, sha256
+    2617d221b395faf86865d32856e29680b692d6aeb397bef03b0f945cda79baa9, originally fetched 2026-12-04: the snapshot _meta/snapshots/pa-perkins-plan-c.html
+    (and its .txt) is back, byte for byte, not fetched again; its toolkit content hash equals the seed baseline recorded at that commit. The snapshot was
+    fetched on 2026-12-04 and git keeps no file dates, so whoever lifts this stub must first set the snapshot''s modification time to that day (touch -d
+    ''2026-12-04 12:00'' _meta/snapshots/pa-perkins-plan-c.html), because the ingester takes `retrieved` for a new document from that time and would
+    otherwise stamp the day of the lift. Read from that snapshot in a scratch run, the fixed reader still leaves the block d prompts the state pasted
+    (about 15 lines from ''(1) Identify and include at least one (1) of the following indicators ...'' to ''(8) Describe how the eligible agency will
+    address disparities or gaps in performance ...''), because it compares an answer only with its own block''s prompt. Classified on 2026-12-09 for the
+    owner''s decision of the same day ("Keep the plan": a block held back only because heading lines join the state''s own label to Plan Guide wording is
+    held with those lines kept as published). H = a heading line the state printed that mixes its own label with Guide wording; P = a Guide prompt or
+    instruction in the body, retyped or pasted, that is not the state''s text. Read from the kept snapshot with src/dol_portal.py as it stands. This block
+    stays a stub: it has P lines, about 17 body lines in all. P: the Guide''s accountability items pasted into the fiscal answer, set apart by the
+    Guide''s own item numbers: ''(1) Identify and include at least one (1) of the following indicators of career and technical education program quality
+    ...''; ''(A) the percentage of CTE concentrators (see Text Box 6 ...''; ''(2) Include any other measure(s) of student success ...''; ''(3) Provide the
+    eligible agency’s measurement definition ...''; ''(4) Provide on the form in Section V.B ...''; ''(5) Describe the procedure the eligible agency
+    adopted ...''; ''(6) As part of the procedures for determining State determined levels ...''; ''1. Meet the requirements of the law; ...''; ''7.
+    Provide a written response to the comments regarding State determined performance levels ...''; ''(8) Describe how the eligible agency will address
+    disparities or gaps in performance ...'' (and the lines between them that continue those items, such as (B) and (C) under (1) and (5), and the
+    three-item list that follows (6)). No line of this block is an H line. Update (#97 part 1, 2026-12-12): the shared reader now drops the pasted block d prompts, items (1) to (8) with their options and `7.`, so what is left of the Guide is two things. (a) `8. If the eligible agency will award reserve funds to eligible recipients under section 112(c) of Perkins V, describe the process and criteria for awarding those funds.`, set in italics in the snapshot (about byte 44790) ahead of the state''s answer `Pennsylvania is not electing to award reserve funds.`: the Guide''s reserve-funds prompt, which no portal page prints, so the reader has no Guide text to match it with; the owner decides what is done with that prompt in every block (it is also in sd, tx and va block c and in three held documents). (b) `(d) Accountability for Results`, the Guide''s block d heading in italics, straight before the pasted items: three words, below the reader''s minimum. The block stays a stub until the owner decides.'
   why_relevant: 'Block II.C: how PDE approves eligible recipients and distributes Perkins V funds (secondary formula, postsecondary
     and adult allocation, consortia, waivers, the reserve and state leadership funds), the fiscal rules for recipients, and the
     plan''s budget statements. Pennsylvania files Perkins in a WIOA combined plan (its plan page lists the Perkins partner program),

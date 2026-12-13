@@ -294,12 +294,32 @@ def test_a_paragraph_whose_every_sentence_is_a_sentence_of_the_prompt_is_dropped
     assert "See Appendix C for the Postsecondary Local Application template." in lines
 
 
-_LIFTED = {"oh-perkins-plan-d": "ohio", "pa-perkins-plan-b": "pennsylvania", "pa-perkins-plan-c": "pennsylvania"}
+_LIFTED = {"oh-perkins-plan-d": "ohio", "pa-perkins-plan-b": "pennsylvania"}
+_RESERVE_FUNDS = "If the eligible agency will award reserve funds to eligible recipients under section 112(c) of Perkins V"
+
+
+def test_pennsylvania_block_c_still_carries_the_reserve_funds_prompt_so_it_stays_a_stub():
+    """No portal page prints the Guide's section 112(c) reserve-funds prompt, so the filter cannot match it; Pennsylvania's block c
+    holds it as `8. If the eligible agency will award ...` (italic paragraph, then the state's answer). The block stays a stub
+    until the owner decides what is done with that prompt (it is also in sd, tx, va block c and three held documents)."""
+    root = Path(__file__).resolve().parent.parent
+    assert any(l.startswith("8. " + _RESERVE_FUNDS) for l in lines_of("pa-perkins-plan-c"))
+    entry = next(s for s in yaml.safe_load((root / "_meta" / "sources" / "pennsylvania.yml").read_text(encoding="utf-8"))["sources"]
+                 if s["id"] == "pa-perkins-plan-c")
+    assert entry.get("stub") is True
+    assert "112(c)" in entry["stub_reason"] and "(d) Accountability for Results" in entry["stub_reason"]
+    assert not (root / "perkins-plans" / "pennsylvania" / "pa-perkins-plan-c.md").exists()
+
+
+@pytest.mark.parametrize("sid", sorted(_LIFTED))
+def test_a_lifted_block_holds_no_reserve_funds_prompt(sid):
+    """The independent check below measures only against prompts a portal page prints; this one names a Guide prompt none prints."""
+    assert not [l for l in lines_of(sid) if _RESERVE_FUNDS in l]
 
 
 @pytest.mark.parametrize("sid", sorted(_LIFTED))
 def test_a_block_the_reader_now_reads_clean_is_a_document_and_holds_no_long_run_of_the_guides_words(sid):
-    """The three blocks (#97) that held back only for retyped or other-block prompts are documents. Checked apart from the filter's own
+    """The two blocks (#97) that held back only for retyped or other-block prompts are documents. Checked apart from the filter's own
     rules: no line of the text has a run of 25 words or more in common with the prompts the held portal pages print (the largest
     run left is 24 words, Ohio's `Note: Each eligible recipient shall agree ...`, which quotes the statute's Text Box 8 in the state's
     own paragraph; a pasted prompt is 20 to 160 words and was found at its whole length)."""

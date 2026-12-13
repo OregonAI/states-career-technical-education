@@ -24,7 +24,7 @@ RESTORED = {
     "mi-eo-2007-04": ("michigan", "html", "document"),
     "oh-perkins-plan-d": ("ohio", "html", "document"),                       # lifted 2026-12-12 (#97 part 1)
     "pa-perkins-plan-b": ("pennsylvania", "html", "document"),               # lifted 2026-12-12 (#97 part 1)
-    "pa-perkins-plan-c": ("pennsylvania", "html", "document"),               # lifted 2026-12-12 (#97 part 1)
+    "pa-perkins-plan-c": ("pennsylvania", "html", "stub"),                   # still a stub (#97 part 1): the 112(c) reserve-funds prompt and `(d) Accountability for Results`
     "mo-irc-guidance-2026-27": ("missouri", "pdf", "stub"),
     "mo-irc-guidance-previous": ("missouri", "pdf", "stub"),
     "sc-scde-perkins-v-nontraditional-programs": ("south-carolina", "pdf", "document"),   # lifted 2026-12-11 (#103)
