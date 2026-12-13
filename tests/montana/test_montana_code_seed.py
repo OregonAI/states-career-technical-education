@@ -97,4 +97,5 @@ def test_the_other_rulings_of_2026_12_12_are_recorded_in_left_out():
     assert "agricultural education" in code and "not added as a term" in code and "20-7-334" in code
     arm = left("rules.mt.gov", "script shell")
     assert "2026-12-12" in arm and "no other official address" in arm
-    assert "2026-12-12" in left("executive orders", "not approved") and "no host approved" in left("executive orders", "not approved")
+    assert "or elsewhere" not in arm and "until the owner supplies one" not in arm
+    assert "2026-12-12" not in left("executive orders", "not approved")
