@@ -203,6 +203,12 @@ says so. It returns text and the agent reasons; there are no coded per-state ans
   corpus config.
 - **Word files.** Read by the toolkit's shared reader, `corpus_toolkit.docx_to_text` (pandoc 3.11), since toolkit v1.38.0.
   Owner decision recorded in OregonAI/corpus-toolkit#219 and ADR-0020.
+- **Search index.** Built in the image build, not by hand and not mounted: stage `embeddings` of the `Dockerfile`
+  fetches the static model `minishlab/potion-retrieval-32M` at the commit `_meta/corpus.yml` names (checked against
+  `_meta/semantic-model.manifest.json`) and builds the index from the documents the image holds into `/embeddings`;
+  the final image takes only that folder. The model runs on the CPU (model2vec); neither it nor the library is in the
+  served image: queries are encoded by the shared encoder named by `CORPUS_SEMANTIC_ENCODER_URL`, which must serve that
+  model. The toolkit pin is in `requirements.txt` alone; the build stage derives its install from it. corpus-toolkit#256, #130.
 - **Hosting.** One service on the deploy box at `oregonai.morficflux.com/states-career-technical-education/mcp`,
   added to corpus-gateway only after the pilot passes its test.
 - **Licence.** CC0-1.0 for the content; MIT for the tooling, structure and metadata.

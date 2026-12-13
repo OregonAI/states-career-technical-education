@@ -40,9 +40,9 @@ _meta/snapshots/
 # host-built index in would ship one keyed to the host's repo state.
 _meta/.cache/
 
-# Mounted at runtime from the host, not copied. The artifact is built out of band on a GPU
-# machine and arrives by platform-deploy's reconcile loop; a git-clone build cannot see it
-# (it is untracked) and COPYing it would put the vectors in an image that reads a bind mount.
+# A local, hand-built index (gitignored). The image builds its own, from the documents it holds,
+# into /embeddings (Dockerfile, stage `embeddings`); copying a host-built one in would ship an
+# index that is not keyed to this image's content.
 _meta/embeddings/
 
 # Generated at deploy time by the pages workflow; never needed at runtime.

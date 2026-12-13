@@ -33,9 +33,15 @@ content_roots:                       # one doc_type per root; each root holds on
     doc_type: "procedure"
 
 plugins:
-  # Vector search over the prebuilt embeddings artifact (corpus_toolkit.semantic.search).
-  # `_meta/embeddings/` is gitignored; platform-deploy bind-mounts it at runtime.
+  # Vector search over the embeddings index (corpus_toolkit.semantic.search). The index is built in
+  # the image build (Dockerfile, stage `embeddings`) with the model named below, from the pinned
+  # commit and the checksums in _meta/semantic-model.manifest.json, and is served from /embeddings.
+  # Queries are encoded by the shared encoder (CORPUS_SEMANTIC_ENCODER_URL). These three keys sit
+  # under plugins: because that is where the toolkit reads them; they are not document fields.
   semantic_search_module: "corpus_toolkit.semantic.search"
+  semantic_backend: "model2vec"
+  semantic_model: "minishlab/potion-retrieval-32M"
+  semantic_model_revision: "6fc8051fab2a1e0ee76689cf08c853792ac285e7"
   extra_schema_checks: []
 
 disclaimer_marker: "NON-AUTHORITATIVE"
