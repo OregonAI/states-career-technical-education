@@ -145,7 +145,7 @@ HISTORICAL NOTE: Promulgated by the Board of Elementary and Secondary Education,
 
 A. Strands, Standards, Benchmarks, and Performance Activities
 
- | Definition | Example
+| Definition | Example
 Subject Area | domain or content area | Health Occupations
 Strand | major category | 1.0 Communication
 Standard | description of what students should know and be able to do through subject matter, knowledge, and proficiencies gained as a result of their education | 2.1 Health Occupations students will use appropriate verbal and nonverbal communication to establish an effective therapeutic relationship.
