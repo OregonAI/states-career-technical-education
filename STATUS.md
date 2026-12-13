@@ -1,19 +1,19 @@
 # STATUS — State Career and Technical Education Policy
 
-Generated 2026-12-12. Non-authoritative; see DISCLAIMER.md.
+Generated 2026-12-13. Non-authoritative; see DISCLAIMER.md.
 
 ## Documents by type
 
 | doc_type | count |
 |---|---|
 | statute | 607 |
-| procedure | 515 |
+| procedure | 517 |
 | perkins_plan | 289 |
 | rule | 286 |
 | policy | 127 |
 | executive_order | 7 |
 
-**Total: 1831**
+**Total: 1833**
 
 ## Source manifest
 
@@ -21,7 +21,7 @@ Generated 2026-12-12. Non-authoritative; see DISCLAIMER.md.
 
 ## Freshness (reverify every 90 days)
 
-1831 of 1831 document(s) overdue for re-verification.
+1833 of 1833 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -75,5 +75,5 @@ Generated 2026-12-12. Non-authoritative; see DISCLAIMER.md.
 | ct-statute-10-21a | statute | never |
 | ct-statute-10-21g | statute | never |
 | ct-statute-10-21j | statute | never |
-| … | *1781 more* | |
+| … | *1783 more* | |
 
