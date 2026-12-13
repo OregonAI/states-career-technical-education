@@ -256,7 +256,7 @@ def run_leg(root: Path = ROOT, mode: str = "keyword", cutoff: int = CUTOFF, quer
         fw = _framework(root, True)
         if not (fw._semantic and fw._semantic.available()):
             return {**base, "available": False, "reason": "the embeddings could not be loaded (see stderr; "
-                    "the embedder needs torch)"}
+                    "check the encoder URL, the embeddings folder and the model pin in _meta/corpus.yml)"}
     else:
         fw = _framework(root, False)
     questions = load_questions(root) if query == "question" else load_headings(root)
@@ -363,8 +363,8 @@ def _print_leg(res: dict) -> None:
 def _print_legs(res: dict) -> None:
     _print_leg(res)
     _print_leg(res["headings_result"])
-    print("== neither keyword leg is the pilot's pass. The hybrid leg the issue asks for has NOT been run "
-          "(no embeddings are built); spec Done item 1 is not met until it is.")
+    print("== neither keyword leg is the pilot's pass. The hybrid leg the issue asks for is not gated "
+          "(it needs the image-built index and the shared encoder; run --report); spec Done item 1 is the owner's call.")
 
 
 def main(argv: list[str] | None = None, root: Path = ROOT) -> int:

@@ -293,7 +293,7 @@ def test_the_dockerfile_has_no_toolkit_version_of_its_own():
     """requirements.txt is the one place the pin lives; Renovate moves it at each release. A
     second literal in the Dockerfile would be a place nothing moves."""
     text = (ROOT / "Dockerfile").read_text(encoding="utf-8")
-    assert not re.search(r"corpus-toolkit@|@v\d+\.\d+", text), "a toolkit ref in the Dockerfile"
+    assert not re.search(r"corpus-toolkit\S*\s*(==|@)|@v\d+\.\d+", text), "a toolkit ref in the Dockerfile"
 
 
 def test_the_build_stage_installs_the_toolkit_at_the_pin_in_requirements_txt():

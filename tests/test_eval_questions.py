@@ -530,6 +530,30 @@ def test_the_docs_say_the_hybrid_leg_is_not_gated_and_item_one_is_the_owners_cal
     assert "do not compare" in low and "sibling" in low
 
 
+def test_check_does_not_claim_no_embeddings_are_built(repo, capsys):
+    """The index is built in the image build now; the gate's closing line must not say it is not built."""
+    assert ev.main(["--write-baseline"], root=repo) == 0
+    capsys.readouterr()
+    assert ev.main(["--check"], root=repo) == 0
+    out = capsys.readouterr().out
+    assert "no embeddings are built" not in out and "NOT been run" not in out
+    assert "not gated" in out.lower()
+
+
+def test_the_unavailable_hybrid_reason_does_not_blame_torch(repo):
+    res = ev.run_leg(repo, "hybrid", 5, "question")
+    assert res["available"] is False
+    assert "torch" not in res["reason"]
+
+
+def test_the_docs_describe_the_image_built_index_route_not_the_gpu_rebuild():
+    text = (REPO / "_meta" / "CLAUDE.md").read_text()
+    assert "--backend sentence-transformers" not in text
+    low = " ".join(text.lower().split())
+    assert "65 of 87" in low and "potion-retrieval-32m" in low and "69 of 87" in low
+    assert "corpus_semantic_encoder_url" in low and "corpus_embeddings_dir" in low
+
+
 # ---- the gate on --write-baseline --------------------------------------------------------------------
 
 def crowd_out_oregon_q1(repo):
