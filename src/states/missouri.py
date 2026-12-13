@@ -7,7 +7,7 @@ import re
 from typing import NamedTuple
 
 from src import html_reader
-from src.ingest_common import _squash
+from src.ingest_common import _squash, restored_note
 from src.pdf_pages import ColumnsPage, RunningFrame, read_running_columns
 from src.perkins_pdf import cut_lines
 
@@ -302,11 +302,7 @@ def _irc_note(sid):
             "them; those pages are read with the invisible text left out of the file, so the visible words print once, in the "
             "order `pdftotext -layout` gives them (src/pdf_pages.py, issue #103), and every invisible letter is among the visible "
             "text of its lines. On every page of the PDF the invisible second copy of the page banner (and of the "
-            "'Back to Table of Contents' links) is read once, as the visible copy prints it. The snapshot was restored from git "
-            "history on 2026-12-05, commit 0a393b8, sha256 "
-            + {"mo-irc-guidance-2026-27": "58728e4125b7a17781d2ba56653aeb9593641938f08c1c85084b549df9a991b7",
-               "mo-irc-guidance-previous": "d923e1ad31df13b310d6f663295682e942ff949e655b8b77e8519d716d0bf2f1"}[sid]
-            + ", originally fetched 2026-12-04, and was not fetched again.")
+            "'Back to Table of Contents' links) is read once, as the visible copy prints it." + restored_note(sid))
 
 
 def extra_notes(src, fmt, text, eff, version):

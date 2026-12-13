@@ -67,8 +67,6 @@ def test_no_seed_text_calls_a_lifted_rule_a_stub():
 
 
 # ---- the two IRC guidance PDFs, lifted 2026-12-12 (issue #103, src/pdf_pages.py rule 3) ----------------------------------------------
-import subprocess
-import sys
 
 IRC = {"mo-irc-guidance-2026-27": ("15 to 20, 43 and 47", "ghost-pages"), "mo-irc-guidance-previous": ("8, 9 and 24", "ghost-pages")}
 

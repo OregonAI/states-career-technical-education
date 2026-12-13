@@ -28,8 +28,8 @@ conversion_notes: 'Text extracted with pdftotext -layout (page headers, footers 
   and every invisible letter is among the visible text of its lines. On every page of the PDF the invisible
   second copy of the page banner (and of the ''Back to Table of Contents'' links) is read once, as the
   visible copy prints it. The snapshot was restored from git history on 2026-12-05, commit 0a393b8, sha256
-  58728e4125b7a17781d2ba56653aeb9593641938f08c1c85084b549df9a991b7, originally fetched 2026-12-04, and
-  was not fetched again.'
+  58728e4125b7a17781d2ba56653aeb9593641938f08c1c85084b549df9a991b7, originally fetched 2026-12-04; the
+  bytes are those of the original fetch and were not requested again.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -1774,4 +1774,4 @@ Back to Table of Contents
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). PDF pages 15 to 20, 43 and 47 also carry invisible copies (text with opacity 0) of e-mail addresses, link text or headings laid over the visible words in table cells, which `pdftotext -layout` prints run together with them; those pages are read with the invisible text left out of the file, so the visible words print once, in the order `pdftotext -layout` gives them (src/pdf_pages.py, issue #103), and every invisible letter is among the visible text of its lines. On every page of the PDF the invisible second copy of the page banner (and of the 'Back to Table of Contents' links) is read once, as the visible copy prints it. The snapshot was restored from git history on 2026-12-05, commit 0a393b8, sha256 58728e4125b7a17781d2ba56653aeb9593641938f08c1c85084b549df9a991b7, originally fetched 2026-12-04, and was not fetched again.
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). PDF pages 15 to 20, 43 and 47 also carry invisible copies (text with opacity 0) of e-mail addresses, link text or headings laid over the visible words in table cells, which `pdftotext -layout` prints run together with them; those pages are read with the invisible text left out of the file, so the visible words print once, in the order `pdftotext -layout` gives them (src/pdf_pages.py, issue #103), and every invisible letter is among the visible text of its lines. On every page of the PDF the invisible second copy of the page banner (and of the 'Back to Table of Contents' links) is read once, as the visible copy prints it. The snapshot was restored from git history on 2026-12-05, commit 0a393b8, sha256 58728e4125b7a17781d2ba56653aeb9593641938f08c1c85084b549df9a991b7, originally fetched 2026-12-04; the bytes are those of the original fetch and were not requested again.

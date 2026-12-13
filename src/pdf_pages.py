@@ -154,7 +154,7 @@ def _strip_invisible_text(raw: bytes, pages: set[int]) -> bytes:
 def _ghost_free_pages(raw: bytes, pages: list[str], refused: dict[int, ValueError], xml_pages: list[list[Element]]) -> dict[int, str]:
     """Rule 3 of the module. For each page in `refused` (the page numbers the doubled-layer rule could not read), the page as
     `pdftotext -layout` prints it from the PDF with the invisible text taken out, when ALL of these hold, else the page's own
-    refusal is raised: (a) every invisible text element's letters and digits are among the letters and digits of the
+    refusal is raised: (a) every invisible text element's letters and digits, in order, are a run of the letters and digits of the
     visible text elements on the same lines of the page (no word exists only in the invisible layer, so nothing is lost);
     (b) in the changed file the page's visible text elements are exactly the original's, same text and place, and none
     is invisible (so what was taken out is the invisible layer and the visible layer did not move); (c) the letters and digits
@@ -179,7 +179,7 @@ def _ghost_free_pages(raw: bytes, pages: list[str], refused: dict[int, ValueErro
         seen = [e for e in elements if not e.invisible and e.text.strip()]
         for g in ghosts:
             near = "".join(v.text for v in seen if v.bottom > g.top and v.top < g.bottom)
-            if _letters(g.text) - _letters(near):
+            if _key(g.text) not in _key(near):
                 raise ValueError(f"{error}; page {n} cannot be read without its invisible text either: the invisible text "
                                  f"{g.text.strip()[:40]!r} is not all in the visible text on its lines") from None
         if [e for e in now if e.invisible and _key(e.text)] or [e for e in now if not e.invisible] != [e for e in elements if not e.invisible]:

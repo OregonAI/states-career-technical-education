@@ -111,9 +111,12 @@ def test_visible_text_inside_the_strip_of_a_doubled_line_is_read_once_with_the_i
 
 def test_a_page_with_invisible_text_that_is_not_in_the_visible_text_is_refused():
     """Page 2 of Missouri's Perkins V state plan (mo-perkins-v-state-plan, cut with pdfseparate and re-saved with Ghostscript
-    -dPDFSETTINGS=/screen, 1 MB to 107 KB): its invisible layer has 'Lbl' tags and lines in the document's own words with a
-    superscript mark the visible layer prints another way, so some invisible letters are not among the visible text of their
-    lines. Which text is the document's is not certain and the PDF is refused (the entry stays a stub)."""
+    -dPDFSETTINGS=/screen, 1 MB to 107 KB; the re-save dropped the 'Lbl' structure tags the original's invisible layer has, so this
+    fixture is NOT a verbatim cut and shows only the second defect): its invisible layer has lines in the document's own words
+    with a superscript footnote mark ('(Check one):²', 'one box below):³') that the visible layer prints on another line or
+    not at all, so three invisible lines are not a run of the visible text of their lines (measured on this file). The 'Lbl' tags
+    and the scanned page 3 of the whole plan are refused too, but that is not shown here; no fixture of them is kept.
+    Which text is the document's is not certain and the PDF is refused (the entry stays a stub)."""
     with pytest.raises(ValueError, match="is not all in the visible text on its lines"):
         pdf_to_text((PAGES / "mo-perkins-plan-page-2.pdf").read_bytes())
 
@@ -170,3 +173,94 @@ def test_a_pdf_poppler_cannot_read_with_its_other_tools_is_refused_not_read_unch
     monkeypatch.setattr(pdf_pages, tool, fails)
     with pytest.raises(ValueError, match="stub"):
         pdf_to_text((PAGES / "co-pathways-page-21.pdf").read_bytes())
+
+
+# ---- the guards of rule 3, each proved by a CONSTRUCTED fault: no held page trips them, so each is made to go wrong on purpose ----
+
+def test_a_stripped_file_whose_visible_text_changed_is_refused(monkeypatch):
+    """Check (b), its visible half. The file read with its invisible text left out is made to report one visible text element
+    with other words, as if the removal had touched the visible layer; the invisible text is gone, so only this half can
+    refuse, and the page is never read from that file."""
+    from src import pdf_pages
+    real, calls = pdf_pages._xml_pages, []
+
+    def changed(raw):
+        pages = real(raw)
+        calls.append(raw)
+        if len(calls) > 1:
+            first = next(i for i, e in enumerate(pages[0]) if not e.invisible and e.text.strip())
+            pages[0][first] = pages[0][first]._replace(text=pages[0][first].text + " moved")
+        return pages
+
+    monkeypatch.setattr(pdf_pages, "_xml_pages", changed)
+    with pytest.raises(ValueError, match="taking it out of the file changed the visible text"):
+        pdf_to_text((PAGES / "mo-irc-previous-page-8.pdf").read_bytes())
+
+
+def test_a_refused_page_that_also_shows_two_panels_is_refused(monkeypatch):
+    """Check (d). The page-8 fixture is read by rule 3; its word boxes are made to show two panels, and the page is refused
+    because two defects on one page are not read here."""
+    from src import pdf_pages
+    monkeypatch.setattr(pdf_pages, "_panel_bands", lambda *a: [object()])
+    with pytest.raises(ValueError, match="also has two panels"):
+        pdf_to_text((PAGES / "mo-irc-previous-page-8.pdf").read_bytes())
+
+
+def test_a_page_read_without_its_invisible_text_that_has_other_letters_than_the_page_less_its_copy_is_refused(monkeypatch):
+    """Check (c). pdftotext's reading of the changed file is made to print three letters the page does not have; the letters
+    of the new page then differ from those of the page as pdftotext read it less the invisible copy, and the page is refused."""
+    from src import pdf_pages
+    real, inputs = subprocess.run, []
+
+    def run(cmd, *a, **k):
+        done = real(cmd, *a, **k)
+        if cmd[:2] == ["pdftotext", "-layout"] and isinstance(k.get("input"), bytes):
+            inputs.append(k["input"])
+            if k["input"] != inputs[0]:                       # the changed file, not the original
+                done.stdout = done.stdout.replace(b"\f", b"zzz\f", 1)
+        return done
+
+    monkeypatch.setattr(pdf_pages.subprocess, "run", run)
+    with pytest.raises(ValueError, match="are not those of the page as pdftotext read it less the invisible copy"):
+        pdf_to_text((PAGES / "mo-irc-previous-page-8.pdf").read_bytes())
+
+
+def test_an_object_painted_while_the_alpha_is_zero_is_refused():
+    """The strip cannot tell the text inside a form XObject painted while the alpha is 0 from the page's own, so it refuses.
+    CONSTRUCTED: a one-page PDF whose content is `q /G0 gs /F0 Do Q`, with G0 an ExtGState whose `ca` is 0."""
+    from io import BytesIO
+    from pypdf import PdfWriter
+    from pypdf.generic import ArrayObject, DecodedStreamObject, DictionaryObject, FloatObject, NameObject
+    from src import pdf_pages
+    writer = PdfWriter()
+    page = writer.add_blank_page(width=200, height=200)
+    gs = DictionaryObject({NameObject("/ca"): FloatObject(0)})
+    page[NameObject("/Resources")] = DictionaryObject(
+        {NameObject("/ExtGState"): DictionaryObject({NameObject("/G0"): writer._add_object(gs)})})
+    content = DecodedStreamObject()
+    content.set_data(b"q /G0 gs /F0 Do Q")
+    page[NameObject("/Contents")] = writer._add_object(content)
+    out = BytesIO()
+    writer.write(out)
+    with pytest.raises(ValueError, match="an object is painted while the alpha is 0"):
+        pdf_pages._strip_invisible_text(out.getvalue(), {1})
+
+
+def test_an_invisible_text_whose_letters_are_in_the_visible_text_in_another_order_is_refused(monkeypatch):
+    """Check (a) asks for the invisible element's letters in order, not only the same letters somewhere on its lines.
+    CONSTRUCTED: the first invisible element of the page-8 fixture is reported with its letters reversed, so every letter is
+    among the visible text of its lines but no word of it is."""
+    from src import pdf_pages
+    real, calls = pdf_pages._xml_pages, []
+
+    def reversed_ghost(raw):
+        pages = real(raw)
+        calls.append(raw)
+        if len(calls) == 1:
+            i = next(i for i, e in enumerate(pages[0]) if e.invisible and len(pdf_pages._key(e.text)) > 4)
+            pages[0][i] = pages[0][i]._replace(text=pages[0][i].text[::-1])
+        return pages
+
+    monkeypatch.setattr(pdf_pages, "_xml_pages", reversed_ghost)
+    with pytest.raises(ValueError, match="is not all in the visible text on its lines"):
+        pdf_to_text((PAGES / "mo-irc-previous-page-8.pdf").read_bytes())
