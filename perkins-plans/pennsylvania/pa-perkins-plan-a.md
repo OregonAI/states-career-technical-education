@@ -24,10 +24,10 @@ conversion_notes: 'Text taken from the plan block''s page on the DOL WIOA State 
   and section names and the block heading the page prints, then the state''s narrative (div.plan-answer__value),
   one line per paragraph, list item and table row. The federal Plan Guide''s prompt, which the portal
   prints apart from the answer, is not read (docs/spec.md, Perkins plans 2), and a paragraph or list item
-  of the narrative that repeats the block''s own prompt is dropped. Prompt wording of another block of
-  the Guide that the state typed into this one, or a prompt retyped with changes too large for the reader
-  to match, may remain in the text: the reader compares the narrative only with the portal''s prompt for
-  this block. A numbered list is numbered as the portal''s markup shows it.'
+  of the narrative that repeats the block''s own prompt is dropped, and so are the prompts of the Guide''s
+  other blocks that the state pasted into this one, as the held portal pages print them (src/plan_guide_prompts.txt).
+  A prompt retyped with changes too large for the reader to match may remain in the text. A numbered list
+  is numbered as the portal''s markup shows it.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -94,4 +94,4 @@ All public comments were considered and, where applicable, used to inform develo
 
 ## Curator notes
 
-Text taken from the plan block's page on the DOL WIOA State Plan Portal: the plan and section names and the block heading the page prints, then the state's narrative (div.plan-answer__value), one line per paragraph, list item and table row. The federal Plan Guide's prompt, which the portal prints apart from the answer, is not read (docs/spec.md, Perkins plans 2), and a paragraph or list item of the narrative that repeats the block's own prompt is dropped. Prompt wording of another block of the Guide that the state typed into this one, or a prompt retyped with changes too large for the reader to match, may remain in the text: the reader compares the narrative only with the portal's prompt for this block. A numbered list is numbered as the portal's markup shows it.
+Text taken from the plan block's page on the DOL WIOA State Plan Portal: the plan and section names and the block heading the page prints, then the state's narrative (div.plan-answer__value), one line per paragraph, list item and table row. The federal Plan Guide's prompt, which the portal prints apart from the answer, is not read (docs/spec.md, Perkins plans 2), and a paragraph or list item of the narrative that repeats the block's own prompt is dropped, and so are the prompts of the Guide's other blocks that the state pasted into this one, as the held portal pages print them (src/plan_guide_prompts.txt). A prompt retyped with changes too large for the reader to match may remain in the text. A numbered list is numbered as the portal's markup shows it.

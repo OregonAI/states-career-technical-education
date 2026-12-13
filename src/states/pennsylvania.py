@@ -9,7 +9,7 @@ from __future__ import annotations
 import re
 
 from src import dol_portal, html_reader as hr, perkins_pdf
-from src.ingest_common import _LONG_DATE, _MONTHS, _squash, pdf_to_text
+from src.ingest_common import _LONG_DATE, _MONTHS, _squash, pdf_to_text, restored_note
 from src.states import UNHANDLED
 
 
@@ -167,10 +167,9 @@ def notes(src, fmt, text):
                 "block heading the page prints, then the state's narrative (div.plan-answer__value), one line per paragraph, "
                 "list item and table row. The federal Plan Guide's prompt, which the portal prints apart from the answer, is "
                 "not read (docs/spec.md, Perkins plans 2), and a paragraph or list item of the narrative that repeats the "
-                "block's own prompt is dropped. Prompt wording of another block of the Guide that the state typed into this "
-                "one, or a prompt retyped with changes too large for the reader to match, may remain in the text: the reader "
-                "compares the narrative only with the portal's prompt for this block. A numbered list is numbered as the "
-                "portal's markup shows it.")
+                "block's own prompt is dropped, and so are the prompts of the Guide's other blocks that the state pasted into this one, "
+                "as the held portal pages print them (src/plan_guide_prompts.txt). A prompt retyped with changes too large for the "
+                "reader to match may remain in the text. A numbered list is numbered as the portal's markup shows it.")
     if src["doc_type"] == "rule":
         return ("Text taken from the section page's text window (div#pacode-text-window) of the Pennsylvania Code and "
                 "Bulletin, one line per paragraph: the group heading the Code prints above the section, the section, and its "
@@ -192,4 +191,4 @@ def extra_notes(src, fmt, text, eff, version):
         return (f" The state posts the chapter as one PDF; this document is {src['title']}: the lines from the first printed "
                 f"'{mark(sl['section_start'])}' to the line before the first printed '{mark(sl['section_end_before'])}', "
                 "with the page heads and feet that fall inside the cut.")
-    return ""
+    return restored_note(src["id"])
