@@ -60,11 +60,12 @@ instrument that state holds or is known to have. `corpus.yml` is toolkit configu
   low hit rate does not fail the gate; a cell that passed in the baseline and no longer does, or an invalid expected
   file, does. Do not edit expected documents to make a cell pass.
   - The check prints two keyword legs, both at cut-off 5, and neither is the pilot's pass. "Full question" runs the
-    question as typed; since toolkit v1.41.0 the keyword search lists documents holding every word first, then fills the
-    limit with documents holding every non-function word, then some of them (hits carry `terms_matched` and `terms_total`
-    when partial), so a 30-word question returns documents; before v1.41.0 it required every word and returned nothing in
-    most cells (8 of 87 cells hit then, 66 of 87 now). The output splits each miss into "nothing returned" and "other documents returned" (only the second says
-    anything about ranking). "Short headings" runs the research note's own short title of each question (for example
+    question as typed; since toolkit v1.41.0 the keyword search lists documents holding every word first, then fills
+    the limit with documents holding every non-function word, then some of them (hits carry `terms_matched` and
+    `terms_total` when partial), so a 30-word question returns documents; before v1.41.0 it required every word and
+    returned nothing in most cells (8 of 87 cells hit then; the current figure is in the baseline). The output splits
+    each miss into "nothing returned" and "other documents returned" (only the second says anything about ranking).
+    "Short headings" runs the research note's own short title of each question (for example
     "Secondary and postsecondary shares of Perkins formula funds") as a labelled sensitivity figure.
   - The hybrid leg the issue asks for is not gated (CI has no embedder). It was run once on 2026-12-11 with embeddings
     built locally (BAAI/bge-m3): 69 of 87 cells with the full question. To repeat it, build `_meta/embeddings` on the

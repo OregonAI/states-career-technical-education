@@ -29,10 +29,11 @@ The cell PASSES when an expected document is among the first CUTOFF hits. CUTOFF
 states-government-it.
 
 LEGS (c). `keyword` is the toolkit's BM25 leg alone. It runs with two queries, both reported and neither the
-pilot's pass: `question` (the full question as typed; since toolkit v1.41.0 the keyword leg lists documents holding every word
-first, then fills the limit with documents holding every non-function word, then some of them, so a 30-word
-question returns documents; before v1.41.0 it required every word and returned nothing in most cells) and `heading` (the research note's own short title of the question, verbatim, a
-sensitivity figure). Misses are split into "nothing returned" and "other documents returned": only the second
+pilot's pass: `question` (the full question as typed; since toolkit v1.41.0 the keyword leg lists documents holding
+every word first, then fills the limit with documents holding every non-function word, then some of them, so a
+30-word question returns documents; before v1.41.0 it required every word and returned nothing in most cells) and
+`heading` (the research note's own short title of the question, verbatim, a sensitivity figure). Misses are split
+into "nothing returned" and "other documents returned": only the second
 says anything about ranking. `hybrid` fuses BM25 with the semantic index
 (_meta/embeddings, never committed) and needs the embedder to load; it is never part of the gate. It has NOT
 been run for this corpus (no embeddings are built).
