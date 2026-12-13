@@ -64,3 +64,49 @@ def test_every_rule_keeps_its_own_copy_of_its_chapter_file_with_the_bytes_the_fe
 def test_no_seed_text_calls_a_lifted_rule_a_stub():
     text = (ROOT / "_meta" / "sources" / "missouri.yml").read_text()
     assert "5 CSR 20-200.190 (a stub here)" not in text
+
+
+# ---- the two IRC guidance PDFs, lifted 2026-12-12 (issue #103, src/pdf_pages.py rule 3) ----------------------------------------------
+import subprocess
+import sys
+
+IRC = {"mo-irc-guidance-2026-27": ("15 to 20, 43 and 47", "ghost-pages"), "mo-irc-guidance-previous": ("8, 9 and 24", "ghost-pages")}
+
+
+def _doc(sid):
+    from corpus_toolkit.repo import parse_frontmatter
+    return parse_frontmatter(ROOT / "procedures" / "missouri" / f"{sid}.md")
+
+
+def test_the_two_irc_guidance_pdfs_are_documents_not_stubs():
+    for sid in IRC:
+        e = ENTRIES[sid]
+        assert not e.get("stub") and "stub_reason" not in e, sid
+        assert (ROOT / "procedures" / "missouri" / f"{sid}.md").is_file(), sid
+
+
+def test_each_irc_document_says_which_pages_were_read_without_their_invisible_text():
+    for sid, (pages, _) in IRC.items():
+        notes = _doc(sid)[0]["conversion_notes"]
+        assert f"PDF pages {pages}" in notes, sid
+        assert "invisible" in notes and "left out" in notes, sid
+        assert "restored from git history on 2026-12-05, commit 0a393b8" in notes, sid
+
+
+def test_no_irc_document_prints_the_overlaid_words_twice_or_run_together():
+    for sid in IRC:
+        body = _doc(sid)[1]
+        assert "Tableofof" not in body and "nccer.orgto" not in body and "Thisisis" not in body, sid
+
+
+def test_the_pages_the_notes_name_are_the_pages_the_band_rule_refuses():
+    from src import pdf_pages
+    for sid in IRC:
+        refused = []
+        for n, els in enumerate(pdf_pages._xml_pages((ROOT / "_meta" / "snapshots" / f"{sid}.pdf").read_bytes()), 1):
+            try:
+                pdf_pages._doubled_bands(els)
+            except ValueError:
+                refused.append(n)
+        from src.states import missouri
+        assert tuple(refused) == missouri._INVISIBLE_PAGES[sid], sid

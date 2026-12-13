@@ -1,0 +1,3 @@
+type: Added
+
+Missouri: the two DESE guidance documents for DESE-approved industry-recognized credentials, stackable credentials and technical skill attainment assessments (the 2026-27 new-system guidance and the previous-system guidance) are lifted from stubs to documents. The shared PDF reader now reads a page whose invisible text (opacity 0) lies over e-mail addresses, link text or headings inside table cells with that invisible text left out, but only when every invisible letter is among the visible text of its lines and the visible text is unchanged by the removal; the Perkins V state plan still stays a stub (its invisible layer holds text the visible layer does not).
