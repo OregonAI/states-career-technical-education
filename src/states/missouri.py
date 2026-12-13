@@ -7,7 +7,7 @@ import re
 from typing import NamedTuple
 
 from src import html_reader
-from src.ingest_common import _squash
+from src.ingest_common import _squash, restored_note
 from src.pdf_pages import ColumnsPage, RunningFrame, read_running_columns
 from src.perkins_pdf import cut_lines
 
@@ -281,7 +281,33 @@ def notes(src, fmt, text):
 _PLAN_IMAGE_PAGES = (75, 134, 136, 138, 139, 141, 143, 145)
 
 
+# The two DESE guidance PDFs: pages whose invisible text is not whole copied lines, read with that text left out of the file
+# (src/pdf_pages.py rule 3). The pages are the ones the band rule refuses; tests/missouri checks the list against the snapshots.
+_INVISIBLE_PAGES = {"mo-irc-guidance-2026-27": (15, 16, 17, 18, 19, 20, 43, 47), "mo-irc-guidance-previous": (8, 9, 24)}
+
+
+def _page_list(pages):
+    runs, start = [], pages[0]
+    for a, b in zip(pages, pages[1:] + (None,)):
+        if b != a + 1:
+            runs.append((start, a))
+            start = b
+    parts = [p for a, b in runs for p in ([f"{a} to {b}"] if b - a >= 2 else [str(n) for n in range(a, b + 1)])]
+    return ", ".join(parts[:-1]) + (" and " if len(parts) > 1 else "") + parts[-1]
+
+
+def _irc_note(sid):
+    return (f" PDF pages {_page_list(_INVISIBLE_PAGES[sid])} also carry invisible copies (text with opacity 0) of e-mail addresses, "
+            "link text or headings laid over the visible words in table cells, which `pdftotext -layout` prints run together with "
+            "them; those pages are read with the invisible text left out of the file, so the visible words print once, in the "
+            "order `pdftotext -layout` gives them (src/pdf_pages.py, issue #103), and every invisible letter is among the visible "
+            "text of its lines. On every page of the PDF the invisible second copy of the page banner (and of the "
+            "'Back to Table of Contents' links) is read once, as the visible copy prints it." + restored_note(sid))
+
+
 def extra_notes(src, fmt, text, eff, version):
+    if src["id"] in _INVISIBLE_PAGES:
+        return _irc_note(src["id"])
     if src["id"] == "mo-state-plan-career-education":
         return (f" Pages {', '.join(str(n) for n in _PLAN_IMAGE_PAGES)} of the PDF are images (the Part B budget table "
                 "and Appendices D to I, the signed certifications and assurances): the text layer holds only their page "

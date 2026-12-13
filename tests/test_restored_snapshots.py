@@ -25,8 +25,8 @@ RESTORED = {
     "oh-perkins-plan-d": ("ohio", "html", "document"),                       # lifted 2026-12-12 (#97 part 1)
     "pa-perkins-plan-b": ("pennsylvania", "html", "document"),               # lifted 2026-12-12 (#97 part 1)
     "pa-perkins-plan-c": ("pennsylvania", "html", "stub"),                   # still a stub (#97 part 1): the 112(c) reserve-funds prompt and `(d) Accountability for Results`
-    "mo-irc-guidance-2026-27": ("missouri", "pdf", "stub"),
-    "mo-irc-guidance-previous": ("missouri", "pdf", "stub"),
+    "mo-irc-guidance-2026-27": ("missouri", "pdf", "document"),     # lifted 2026-12-12 (#103: partial invisible copies, pdf_pages rule 3)
+    "mo-irc-guidance-previous": ("missouri", "pdf", "document"),
     "sc-scde-perkins-v-nontraditional-programs": ("south-carolina", "pdf", "document"),   # lifted 2026-12-11 (#103)
 }
 DOCS = {i: v for i, v in RESTORED.items() if v[2] == "document"}

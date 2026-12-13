@@ -25,6 +25,8 @@ MIN_PDF_WORDS = 30   # below this a PDF is a scan (or an image-only page), not a
 RESTORED_SNAPSHOTS = {
     "ma-603-cmr-4": ("cfaf30a", "a94a317624a7c8ea9fa6410f00a1e9ea0c61624eb10299b5cf8466a5a661d5f3", "2026-12-04"),
     "mi-eo-2007-04": ("1b68200", "71a5dfc9f484a4798e8222148ea98a2b1c92d14c9dc2e45c6b375f364216d11f", "2026-12-04"),
+    "mo-irc-guidance-2026-27": ("0a393b8", "58728e4125b7a17781d2ba56653aeb9593641938f08c1c85084b549df9a991b7", "2026-12-04"),
+    "mo-irc-guidance-previous": ("0a393b8", "d923e1ad31df13b310d6f663295682e942ff949e655b8b77e8519d716d0bf2f1", "2026-12-04"),
     "sc-scde-perkins-v-nontraditional-programs": ("7f6dcb1", "78c14342fb6c13347766e68bf4266bf4c30cef4c9cbae7780f161a6afd9a59d9", "2026-12-04"),
     "oh-perkins-plan-d": ("767466a", "221c78e886e2d8d8793a3e45d0175096f7a973271d817c7e00eeffdf3d7e99d7", "2026-12-04"),     # lifted 2026-12-12 (#97)
     "pa-perkins-plan-b": ("5efc9c7", "3741fc02aa8c8b8ccff4d754541db8a3f384c77488c881c03b7972c45f2f8726", "2026-12-04"),     # lifted 2026-12-12 (#97)

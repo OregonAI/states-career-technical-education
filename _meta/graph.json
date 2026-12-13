@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1831,
+ "n_nodes": 1833,
  "n_edges": 2,
  "n_edges_external": 0,
  "nodes": [
@@ -9441,6 +9441,18 @@
    "title": "Common Criteria and Quality Indicators for Secondary Career and Technical Education Programs Evaluation and Program Improvement Tool",
    "doc_type": "procedure",
    "path": "procedures/missouri/mo-ccqi-secondary.md"
+  },
+  {
+   "id": "mo-irc-guidance-2026-27",
+   "title": "2026-27 Guidance Document for DESE-Approved Industry-Recognized Credentials, Stackable Credentials, and Technical Skill Attainment Assessments",
+   "doc_type": "procedure",
+   "path": "procedures/missouri/mo-irc-guidance-2026-27.md"
+  },
+  {
+   "id": "mo-irc-guidance-previous",
+   "title": "Guidance Document for DESE-Approved Industry-Recognized Credentials, Stackable Credentials, and Technical Skill Attainment Assessments",
+   "doc_type": "procedure",
+   "path": "procedures/missouri/mo-irc-guidance-previous.md"
   },
   {
    "id": "mo-state-plan-career-education",
