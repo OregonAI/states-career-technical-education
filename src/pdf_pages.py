@@ -13,6 +13,9 @@ neither defect is left exactly as `pdftotext -layout` printed it, so no other do
    all (a scan's recognised text, the only text there is) the page is left alone, and when it is on a page that also has
    twins the page is refused.
 2. Side-by-side panels (two-column pages): see `_panel_bands`.
+3. Partial invisible copies: on a page the rule of 1 refuses (invisible words laid over e-mail addresses, link text or a
+   heading inside a table cell, which are not whole lines and cannot be told from their neighbours by place), the page is read
+   with its invisible text left out of the file: see `_ghost_free_pages`, which proves it before the page is trusted.
 
 A page is rewritten as bands from top to bottom. A band that is neither defect is `pdftotext -layout` over that strip of the
 page (`-x -y -W -H`; a character belongs to a strip by its baseline, so every strip edge is put where no text is). The result
@@ -95,6 +98,102 @@ def _join(pieces: list[Element]) -> str:
         out += p.text
         last = p
     return " ".join(out.split())
+
+
+_INVISIBLE_ALPHA = 0.0
+
+
+def _strip_invisible_text(raw: bytes, pages: set[int]) -> bytes:
+    """The PDF with, on each of `pages` (1-based), every text-showing operator (Tj, TJ, ', ") that runs while the graphics state's
+    fill alpha (`ca` of an ExtGState set by `gs`, tracked through q and Q) is 0 taken out of the page's content. The invisible
+    copies of this repo's held files are drawn that way, and `pdftohtml` reports exactly that as a font with opacity 0. A form
+    XObject painted while the alpha is 0 is refused (its text would be left in). Nothing here is trusted: `_ghost_free_pages`
+    compares the result with the original."""
+    from io import BytesIO
+    from pypdf import PdfReader, PdfWriter
+    from pypdf.generic import ContentStream, NameObject
+    reader = PdfReader(BytesIO(raw))
+    writer = PdfWriter(clone_from=reader)
+    for n in pages:
+        page = writer.pages[n - 1]
+        resources = page.get("/Resources")
+        resources = resources.get_object() if resources is not None else {}
+        gstates = resources.get("/ExtGState")
+        gstates = gstates.get_object() if gstates is not None else {}
+        content = page.get_contents()
+        if content is None:
+            continue
+        stream = ContentStream(content, writer)
+        alpha, stack, kept = 1.0, [], []
+        for operands, operator in stream.operations:
+            if operator == b"q":
+                stack.append(alpha)
+            elif operator == b"Q":
+                alpha = stack.pop() if stack else alpha
+            elif operator == b"gs":
+                state = gstates.get(operands[0])
+                state = state.get_object() if state is not None else {}
+                if "/ca" in state:
+                    alpha = float(state["/ca"])
+            elif alpha == _INVISIBLE_ALPHA and operator in (b"Tj", b"TJ"):
+                continue
+            elif alpha == _INVISIBLE_ALPHA and operator in (b"'", b'"'):
+                raise ValueError(f"page {n}: an invisible line is shown with the operator {operator.decode()}, which also moves the "
+                                 "line: make the entry a stub")
+            elif alpha == _INVISIBLE_ALPHA and operator == b"Do":
+                raise ValueError(f"page {n}: an object is painted while the alpha is 0, so the invisible text cannot be told apart "
+                                 "in it: make the entry a stub")
+            kept.append((operands, operator))
+        stream.operations = kept
+        page.replace_contents(stream)
+    out = BytesIO()
+    writer.write(out)
+    return out.getvalue()
+
+
+def _ghost_free_pages(raw: bytes, pages: list[str], refused: dict[int, ValueError], xml_pages: list[list[Element]]) -> dict[int, str]:
+    """Rule 3 of the module. For each page in `refused` (the page numbers the doubled-layer rule could not read), the page as
+    `pdftotext -layout` prints it from the PDF with the invisible text taken out, when ALL of these hold, else the page's own
+    refusal is raised: (a) every invisible text element's letters and digits are among the letters and digits of the
+    visible text elements on the same lines of the page (no word exists only in the invisible layer, so nothing is lost);
+    (b) in the changed file the page's visible text elements are exactly the original's, same text and place, and none
+    is invisible (so what was taken out is the invisible layer and the visible layer did not move); (c) the letters and digits
+    of the new page are those of the page as pdftotext read it less those of the invisible elements. A page whose boxes
+    show two panels is refused too: two defects on one page are not read here."""
+    stripped = _strip_invisible_text(raw, set(refused))
+    try:
+        new_xml = _xml_pages(stripped)
+        new_layout = tool_text(subprocess.run(["pdftotext", "-layout", "-", "-"], input=stripped, capture_output=True,
+                                              check=True).stdout, "pdftotext").translate(str.maketrans(_LIGATURES)).split("\f")
+        bbox_pages = _bbox_pages(raw)
+    except subprocess.CalledProcessError as e:
+        raise ValueError(f"poppler cannot read the PDF with its invisible text left out ({e}): make the entry a stub") from None
+    if len(new_layout) > 1 and not new_layout[-1].strip():
+        new_layout.pop()
+    if not (len(new_xml) == len(xml_pages) == len(new_layout) == len(pages) == len(bbox_pages)):
+        raise ValueError("the PDF with its invisible text left out has a different number of pages: make the entry a stub")
+    out: dict[int, str] = {}
+    for n, error in refused.items():
+        elements, now = xml_pages[n - 1], new_xml[n - 1]
+        ghosts = [e for e in elements if e.invisible and _key(e.text)]
+        seen = [e for e in elements if not e.invisible and e.text.strip()]
+        for g in ghosts:
+            near = "".join(v.text for v in seen if v.bottom > g.top and v.top < g.bottom)
+            if _letters(g.text) - _letters(near):
+                raise ValueError(f"{error}; page {n} cannot be read without its invisible text either: the invisible text "
+                                 f"{g.text.strip()[:40]!r} is not all in the visible text on its lines") from None
+        if [e for e in now if e.invisible and _key(e.text)] or [e for e in now if not e.invisible] != [e for e in elements if not e.invisible]:
+            raise ValueError(f"{error}; page {n} cannot be read without its invisible text either: taking it out of the "
+                             "file changed the visible text") from None
+        if _panel_bands(*bbox_pages[n - 1]):
+            raise ValueError(f"{error}; page {n} also has two panels: two defects on one page are not read here") from None
+        text = new_layout[n - 1]
+        if _letters(text) != _letters(pages[n - 1]) - _letters("".join(g.text for g in ghosts)) or \
+                _letters("".join(g.text for g in ghosts)) - _letters(pages[n - 1]):
+            raise ValueError(f"{error}; page {n}: the letters of the page read without its invisible text are not those of the "
+                             "page as pdftotext read it less the invisible copy: make the entry a stub") from None
+        out[n] = text
+    return out
 
 
 class _Band(NamedTuple):
@@ -292,8 +391,13 @@ def repair_pages(raw: bytes, pages: list[str]) -> list[str]:
         raise ValueError(f"poppler's pdftohtml or pdftotext -bbox cannot read the PDF ({e}), so a doubled text layer or two "
                          "panels cannot be ruled out: make the entry a stub") from None
     result = list(pages)
+    refused: dict[int, ValueError] = {}
     for n, elements in enumerate(xml_pages, 1):
-        bands = _doubled_bands(elements)
+        try:
+            bands = _doubled_bands(elements)
+        except ValueError as e:
+            refused[n] = e
+            continue
         width, words = bbox_pages[n - 1] if n <= len(bbox_pages) else (0.0, [])
         panels = _panel_bands(width, words) if not bands else []
         if not bands and not panels:
@@ -324,6 +428,11 @@ def repair_pages(raw: bytes, pages: list[str]) -> list[str]:
             raise ValueError(f"page {n}: the letters of the repaired page are not those of the page as pdftotext read it"
                              f"{', less the invisible copy' if bands else ''}: make the entry a stub")
         result[n - 1] = repaired
+    if refused:
+        if len(xml_pages) != len(pages):
+            raise next(iter(refused.values()))
+        for n, text in _ghost_free_pages(raw, pages, refused, xml_pages).items():
+            result[n - 1] = text
     return result
 
 

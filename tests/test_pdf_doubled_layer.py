@@ -66,23 +66,65 @@ def test_the_page_keeps_every_letter_of_the_visible_layer_and_nothing_else(name)
     assert letters(text) == letters(" ".join(kept))
 
 
-def test_a_page_whose_invisible_text_copies_a_link_inside_a_table_cell_is_refused():
-    """Page 8 of the previous system guidance also has invisible copies of two e-mail addresses (link overlays) inside
-    table cells. Reading around them would rewrite the table, so the PDF is refused and its entry stays a stub."""
-    with pytest.raises(ValueError, match="stub"):
-        pdf_to_text((FIX / "mo-irc-previous-page-8.pdf").read_bytes())
+def _letters(text: str) -> list[str]:
+    return sorted(re.sub(r"[\W_]+", "", text).casefold())
+
+
+def test_invisible_copies_of_links_inside_table_cells_are_dropped_and_the_visible_table_is_read_as_printed():
+    """Issue #103 item 1, the partial copies. Page 8 of the previous system guidance has, besides the doubled banner, invisible
+    text (opacity 0) laid over two e-mail addresses and the word "to" in table cells, so `pdftotext -layout` prints
+    "NKitler@nccer.orgto / to". The copies are not whole lines, so they are not rewritten band by band: the page is read with
+    the invisible text left out, which is the page's visible layer in the order `pdftotext -layout` gives it. The address is in
+    the visible text three times (the Carpentry, Construction and Electrical rows) and must be printed three times."""
+    path = FIX / "mo-irc-previous-page-8.pdf"
+    text = pdf_to_text(path.read_bytes())
+    assert text.count("NKitler@nccer.org") == 3
+    assert "nccer.orgto" not in text
+    assert _squash(text).count("Contact Nicole Kitler at 386-518-6922 or email NKitler@nccer.org to") == 2
+    assert "NKitler@nccer.org to set up and purchase the exam." in text
+    # Independent oracle: pdftotext -raw lists every letter of both layers; the invisible copies are the two addresses, the
+    # word "to" and the banner line printed again at the end. Nothing else may be missing and nothing added.
+    banner_copy = next(l for l in reversed(_raw(path).splitlines()) if l.startswith("Created October 2026"))
+    extra = _letters(banner_copy + " NKitler@nccer.org NKitler@nccer.org to")
+    left = list(_letters(_raw(path)))
+    for ch in extra:
+        left.remove(ch)
+    assert _letters(text) == left
 
 
 PAGES = FIX
 
 
-def test_visible_text_inside_the_strip_of_a_doubled_line_that_is_not_its_copy_is_refused():
-    """Check (b). Page 47 of the 2026-27 guidance (mo-irc-guidance-2026-27, cut verbatim with pdfseparate): the cluster
-    headings "Aircraft Mechanics, Airframe — CIP Code 47.0607" are in the file twice, once invisible; the visible text
-    "STS Cluster #14:" lies in the strip of one of those lines and is not its twin, so which words go where is not
-    certain and the PDF is refused (the entry stays a stub). This is the page where the check really fires."""
-    with pytest.raises(ValueError, match="lies in the strip of a doubled line"):
-        pdf_to_text((PAGES / "mo-irc-2026-27-page-47.pdf").read_bytes())
+def test_visible_text_inside_the_strip_of_a_doubled_line_is_read_once_with_the_invisible_copy_left_out():
+    """Page 47 of the 2026-27 guidance (mo-irc-guidance-2026-27, cut verbatim with pdfseparate): the cluster headings
+    "Aircraft Mechanics, Airframe - CIP Code 47.0607" are in the file twice, once invisible, and the visible text
+    "STS Cluster #14:" lies in the strip of one of them and is not its twin, so the band rule cannot place the words and
+    refuses. The page is read with the invisible text left out of the file (rule 3 of src/pdf_pages.py), which prints the
+    visible layer as it is drawn: the heading words once, the banner and the back link once."""
+    text = _squash(pdf_to_text((PAGES / "mo-irc-2026-27-page-47.pdf").read_bytes()))
+    assert text.count("Aircraft Mechanics, Airframe – CIP Code 47.0607") == 1
+    assert text.count("Aircraft Mechanics, Powerframe – CIP Code 47.0608") == 1
+    assert text.count("STS Cluster #14:") == 3
+    assert text.count("Back to Table of Contents") == 1
+    assert text.count("Updated September 2026") == 1
+
+
+def test_a_page_with_invisible_text_that_is_not_in_the_visible_text_is_refused():
+    """Page 2 of Missouri's Perkins V state plan (mo-perkins-v-state-plan, cut with pdfseparate and re-saved with Ghostscript
+    -dPDFSETTINGS=/screen, 1 MB to 107 KB): its invisible layer has 'Lbl' tags and lines in the document's own words with a
+    superscript mark the visible layer prints another way, so some invisible letters are not among the visible text of their
+    lines. Which text is the document's is not certain and the PDF is refused (the entry stays a stub)."""
+    with pytest.raises(ValueError, match="is not all in the visible text on its lines"):
+        pdf_to_text((PAGES / "mo-perkins-plan-page-2.pdf").read_bytes())
+
+
+def test_a_page_whose_invisible_text_is_not_taken_out_by_the_stripped_file_is_refused(monkeypatch):
+    """CONSTRUCTED. If the changed file still has the invisible text (the file shows it another way than the alpha), the
+    page is refused and never read with the copy in it."""
+    from src import pdf_pages
+    monkeypatch.setattr(pdf_pages, "_strip_invisible_text", lambda raw, pages: raw)
+    with pytest.raises(ValueError, match="taking it out of the file changed the visible text"):
+        pdf_to_text((PAGES / "mo-irc-previous-page-8.pdf").read_bytes())
 
 
 def test_a_repaired_page_that_lost_a_word_is_refused(monkeypatch):
