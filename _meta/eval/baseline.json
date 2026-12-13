@@ -4,7 +4,7 @@
  "query": "question: the question text as typed, one jurisdiction at a time",
  "expected_fingerprint": "08dc530d733c44c4142fd50901adee65e957dfdaf5d0429eb5e9887cb855a8c9",
  "overall": {
-  "passed": 66,
+  "passed": 65,
   "cells": 87
  },
  "per_state": {
@@ -21,14 +21,14 @@
    "cells": 21
   },
   "wisconsin": {
-   "passed": 16,
+   "passed": 15,
    "cells": 23
   }
  },
  "split": {
-  "hit": 66,
+  "hit": 65,
   "nothing_returned": 0,
-  "other_returned": 21
+  "other_returned": 22
  },
  "cells": {
   "minnesota": {
@@ -208,8 +208,8 @@
      "mn-perkins-guide-s14-glossary",
      "mn-procedure-3-36-1",
      "mn-perkins-guide-s10-monitoring",
-     "mn-rule-8710-0311",
-     "mn-perkins-plan-b"
+     "mn-perkins-plan-b",
+     "mn-rule-8710-0311"
     ],
     "expected": [
      "mn-perkins-guide-s10-monitoring",
@@ -676,8 +676,8 @@
     "passed": false,
     "top": [
      "wa-sbctc-perkins-grant-guidelines",
-     "wa-rcw-28a-700",
      "wa-perkins-plan-ii-c",
+     "wa-rcw-28a-700",
      "wa-wac-392-121-465",
      "wa-wac-392-121-570"
     ],
@@ -1116,13 +1116,13 @@
     ]
    },
    "14": {
-    "passed": true,
+    "passed": false,
     "top": [
      "wi-dwd-cte-certification-list",
      "wi-dpi-perkins-clna-guide",
      "wi-wtcs-state-grant-guidelines",
      "wi-wtcs-perkins-accountability-guide",
-     "wi-wtcs-esm"
+     "wi-perkins-plan-b"
     ],
     "expected": [
      "wi-stat-106-13",
@@ -1260,8 +1260,8 @@
     "passed": false,
     "top": [
      "wi-perkins-plan-b",
-     "wi-wtcs-state-grant-guidelines",
      "wi-dpi-perkins-budgeting",
+     "wi-wtcs-state-grant-guidelines",
      "wi-wtcs-perkins-grant-guidelines",
      "wi-perkins-plan-app-a"
     ],
@@ -1479,7 +1479,7 @@
       "mn-perkins-guide-s14-glossary",
       "mn-perkins-plan-d",
       "mn-procedure-3-36-1",
-      "mn-stat-122a-182"
+      "mn-perkins-guide-s10-monitoring"
      ],
      "expected": [
       "mn-perkins-guide-s10-monitoring",
@@ -1848,8 +1848,8 @@
      "passed": false,
      "top": [
       "or-perkins-plan-app-d",
-      "or-perkins-plan-app-c",
       "or-perkins-plan",
+      "or-perkins-plan-app-c",
       "or-oar-581-017-0478",
       "or-integrated-needs-assessment"
      ],
