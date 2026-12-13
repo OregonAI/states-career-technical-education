@@ -1,7 +1,7 @@
 """Seam: src.states (to_text, check_identity) and src.ingest.conversion_notes for the Montana Code Annotated's section
 pages (one section per page, mca.legmt.gov). Fixtures in tests/fixtures/montana/ are the unchanged bytes of pages fetched
 on 2026-12-11 through the corpus Fetcher, from an earlier fetch than the committed snapshots: they differ from the snapshots only in the
-host's bot-defence token, which the reader drops. The 20-15-105 fixture tests the reader on lettered items; that section is not seeded. The expected lines below were read from those pages' markup by hand."""
+host's bot-defence token, which the reader drops. The 20-15-105 fixture tests the reader on lettered items; that section is seeded by owner ruling 2026-12-12. The expected lines below were read from those pages' markup by hand."""
 from pathlib import Path
 
 import pytest
@@ -56,6 +56,22 @@ def test_a_section_with_lettered_items_is_read_whole():
     assert lines[1] == ("(a) tuition rates for in-district students, out-of-district students who are residents of the "
                         "state of Montana, and students who are not residents of the state of Montana;")
     assert lines[3] == "(c) incidental fees, including building fees, for students in the community college."
+
+
+def test_20_15_105_is_its_exact_heading_first_and_last_sentence_and_the_ruled_phrase():
+    lines = mca(S105).splitlines()
+    assert lines[0].startswith("20-15-105. Courses of instruction -- tuition and fees. (1) A community college district "
+                               "shall provide instruction in transfer, career and technical, and adult postsecondary education, ")
+    assert lines[0].endswith("upon approval of the board of regents, prescribe:")
+    assert lines[-2] == ("(2) The board of trustees of a community college district may prescribe other fees it considers "
+                         "necessary to maintain courses, taking into consideration other funds available under law for the "
+                         "support of courses.")
+    assert lines[-1] == ("History: En. 75-8119 by Sec. 466, Ch. 5, L. 1971; amd. Sec. 8, Ch. 406, L. 1971; amd. Sec. 4, Ch. 121, "
+                         "L. 1977; R.C.M. 1947, 75-8119; amd. Sec. 11, Ch. 351, L. 2021.")
+    assert len(lines) == 6
+    assert "career and technical, and adult postsecondary education" in lines[0]
+    states.check_identity(src("MCA 20-15-105", "Courses of instruction -- tuition and fees",
+                              "20-15-105. Courses of instruction -- tuition and fees."), mca(S105), "html")
 
 
 def test_no_navigation_script_or_footer_is_in_the_text():
