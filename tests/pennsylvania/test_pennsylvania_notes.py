@@ -1,5 +1,5 @@
 """Seam: src.ingest.conversion_notes for Pennsylvania's sources: the curator note says how each source was read, and what
-the reader could not do (a plan block's leftover Plan Guide wording; a subchapter's cut)."""
+the reader could not do (a plan block's Plan Guide wording and what may remain; a subchapter's cut)."""
 from pathlib import Path
 
 from src import ingest, states
@@ -15,10 +15,11 @@ def note(doc_type, fixture, host, src_extra=None, fmt="html"):
                                                             slice_=src.get("slice"), host=host))
 
 
-def test_a_plan_block_note_says_the_prompt_is_left_out_and_that_a_pasted_one_may_remain():
+def test_a_plan_block_note_says_the_prompt_is_left_out_and_that_a_pasted_one_is_dropped_and_a_retyped_one_may_remain():
     n = note("perkins_plan", "dol-plan-a.html", "wioaplans.dol.gov")
     assert "prompt" in n and "div.plan-answer__value" in n
-    assert "may remain" in n and "typed into this one" in n
+    assert "other blocks that the state pasted into this one" in n and "src/plan_guide_prompts.txt" in n
+    assert "retyped with changes too large for the reader to match may remain" in n
 
 
 def test_a_section_page_note_names_the_text_window_and_the_dropped_site_notices():
