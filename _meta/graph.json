@@ -1,6 +1,6 @@
 {
  "corpus": "states-career-technical-education",
- "n_nodes": 1829,
+ "n_nodes": 1831,
  "n_edges": 2,
  "n_edges_external": 0,
  "nodes": [
@@ -7427,6 +7427,12 @@
    "path": "perkins-plans/ohio/oh-perkins-plan-c.md"
   },
   {
+   "id": "oh-perkins-plan-d",
+   "title": "d. Accountability for Results",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/ohio/oh-perkins-plan-d.md"
+  },
+  {
    "id": "ok-perkins-plan-a",
    "title": "a. Plan Development and Consultation",
    "doc_type": "perkins_plan",
@@ -7521,6 +7527,12 @@
    "title": "a. Plan Development and Consultation",
    "doc_type": "perkins_plan",
    "path": "perkins-plans/pennsylvania/pa-perkins-plan-a.md"
+  },
+  {
+   "id": "pa-perkins-plan-b",
+   "title": "b. Program Administration and Implementation",
+   "doc_type": "perkins_plan",
+   "path": "perkins-plans/pennsylvania/pa-perkins-plan-b.md"
   },
   {
    "id": "pa-perkins-plan-d",
