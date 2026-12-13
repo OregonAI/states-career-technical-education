@@ -35,8 +35,9 @@ every word first, then fills the limit with documents holding every non-function
 `heading` (the research note's own short title of the question, verbatim, a sensitivity figure). Misses are split
 into "nothing returned" and "other documents returned": only the second
 says anything about ranking. `hybrid` fuses BM25 with the semantic index
-(_meta/embeddings, never committed) and needs the embedder to load; it is never part of the gate. It has NOT
-been run for this corpus (no embeddings are built).
+(an index in _meta/embeddings, never committed: copy the image's /embeddings there, and set
+CORPUS_EMBEDDINGS_DIR and CORPUS_SEMANTIC_ENCODER_URL to the static encoder that serves the model corpus.yml names)
+and needs that encoder to answer; it is never part of the gate. The image builds its own index (Dockerfile, #130).
 
 THE GATE fails when an expected file is invalid, when the baseline is out of date with the questions or the
 expected document ids, or when a cell that passes in `_meta/eval/baseline.json` (either keyword leg) no longer
