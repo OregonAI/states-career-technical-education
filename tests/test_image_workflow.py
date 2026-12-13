@@ -39,10 +39,12 @@ def test_it_runs_after_the_workflow_ci_yml_names():
 
 
 def test_it_builds_only_a_successful_push_run_of_ci_or_a_manual_run():
-    cond = image_job()["if"]
-    assert "github.event.workflow_run.conclusion == 'success'" in cond
-    assert "github.event.workflow_run.event == 'push'" in cond
-    assert "workflow_dispatch" in cond
+    # The whole condition, so `||` -> `&&` or a changed dispatch clause fails here.
+    assert image_job()["if"] == (
+        "github.event_name == 'workflow_dispatch' || "
+        "(github.event.workflow_run.conclusion == 'success' && "
+        "github.event.workflow_run.event == 'push')"
+    )
 
 
 def test_it_calls_the_shared_build_with_the_default_image_name():
