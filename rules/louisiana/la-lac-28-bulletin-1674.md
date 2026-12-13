@@ -669,7 +669,7 @@ Subchapter B. Hazard Identification
 
 A. Medical Care
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are provisions made in advance of any project or class involving potential hazards for prompt medical attention in case of any injury? | Y N N/A
 2. Is an injury/illness response program in place? | Y N N/A
 3. Have persons with disabilities and/or chronic illnesses been identified? | Y N N/A
@@ -689,7 +689,7 @@ HISTORICAL NOTE: Promulgated by the Board of Elementary and Secondary Education,
 
 A. Emergency Plans and Systems
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Has an emergency action plan and procedures to respond to emergency situations been established? | Y N N/A
 2. Have high potential hazards such as fire hazards, hazardous materials locations, hazardous equipment locations and other hazards and issues specific to the site been identified? | Y N N/A
 3. Have emergency systems (i.e., fire alarms, sprinkler systems, etc.) and emergency equipment used for fire and spill control. etc., been identified? | Y N N/A
@@ -707,7 +707,7 @@ HISTORICAL NOTE: Promulgated by the Board of Elementary and Secondary Education,
 
 A. Certification and Training
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are all personnel and students instructed on injury, illness, emergency response procedures and their specific roles on a regular basis? | Y N N/A
 2. Do designated certified persons obtain and maintain their certifications through the American Red Cross or other qualified organizations? | Y N N/A
 3. Are periodic drills conducted to prepare students and personnel in the event of an emergency? | Y N N/A
@@ -877,19 +877,19 @@ Subchapter B. Hazard Identification
 
 A. Air Pollution Control Permits
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are air pollution permits on file for the equipment or operations permitted under state regulations? | Y N N/A
 2. Is a procedure in place to ensure air pollution control permits and certificates are applied for and received before the installation and operation of new equipment? | Y N N/A
 
 B. Requirements for Gasoline-Powered Engines
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is the removal of any emission control device from a gasoline-powered engine prohibited except during repairs or replacement activities? | Y N N/A
 2. When catalytic converters are replaced on automobiles, are they only replaced by the same type of converter as the original (i.e., oxidation, three-way, or three-way plus oxidation), and are they the same type of converter specified by the vehicle catalog? | Y N N/A
 
 C. Volatile Organic Compound (VOC) Surface Cleaners. Questions in this Subsection C are based on EPA Reasonable Available Control Technology (RACT) guidelines for solvent cleaners.
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are all tanks that contain VOC equipped with a lid to prevent evaporation or escape of vapors when the tank is not in use? (e.g., auto body shops, metalworking shops, etc.) | Y N N/A
 2. Do all unheated open-top surface cleaners with openings between 6 and 25 square feet (auto body shops): a. have a high liquid mark to prevent overfilling; b. have a wand that produces mist or droplets or delivers spray below 15 pounds per square inch (psi); c. have a freeboard ratio of 0.5 or greater? | Y N N/A
 3. Do all unheated open-top surface cleaners with openings >25 square feet have either: a. a freeboard ratio of 0.75 or greater; or b. a freeboard ratio of 0.5 or greater and separation from windows, exhaust systems, and other sources of drafts? | Y N N/A
@@ -901,12 +901,12 @@ C. Volatile Organic Compound (VOC) Surface Cleaners. Questions in this Subsectio
 
 D. Surface Coating and Graphic Arts
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are all surface-coating operations done with controls to prevent emissions of VOCs? (paint spray booths, graphic arts shops) [RACT Reference 2, RACT Reference 3] | Y N N/A
 
 E. Dry Cleaning Operations
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are petroleum-using dry cleaning operations with a manufacturer's total dryer capacity equal to or greater than 84 pounds equipped with a cartridge filter? | Y N N/A
 2. Are all solvent filtration systems operated so that cartridge filters are allowed to drain for eight hours before removal? | Y N N/A
 3. Are all leaking washers, dryers, filters, etc., that could result in VOC emissions corrected immediately? | Y N N/A
@@ -914,7 +914,7 @@ E. Dry Cleaning Operations
 
 F. Dry Cleaning Operations Using Perchloroethylene
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are all dry cleaning machines connected to a properly operated and maintained air pollution control device? | Y N N/A
 2. Are all transfer dry cleaning units operated in a room or enclosure that vents all solvent vapors to an air pollution control device? | Y N N/A
 3. Are policies in place to prevent the venting or release of perchloroethylene vapors at any time? | Y N N/A
@@ -924,7 +924,7 @@ F. Dry Cleaning Operations Using Perchloroethylene
 
 G. Toxic Substances
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Do all cold-cleaning machines using toxic substances have a 1-inch layer of water on the solvent surface, or a freeboard ratio of 0.75 or more? | Y N N/A
 2. Are all waste solvents stored in closed containers with pressure relief systems? | Y N N/A
 3. Are all spills cleaned up immediately, and are the wipe rags stored in covered containers? | Y N N/A
@@ -941,7 +941,7 @@ HISTORICAL NOTE: Promulgated by the Board of Elementary and Secondary Education,
 
 A. General
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is someone designated to develop and implement an indoor air quality management plan for your school district? | Y N N/A
 2. Does your district have an indoor air quality management plan that includes steps for preventing and resolving indoor air quality problems? | Y N N/A
 3. Has your school district been tested for radon, and have radon-mitigation systems been installed where needed? | Y N N/A
@@ -968,13 +968,13 @@ A. General
 
 B. Smoking
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is smoking in school buildings prohibited except as part of a classroom instruction or a theatrical production? | Y N N/A
 2. Do written district board of education policies and procedures prohibit smoking in school buildings? | Y N N/A
 
 C. Renovations and Remodeling
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. During renovation work or new construction, are local ventilation or other protective devices used to safeguard employees and students from dust, stones, other small particles, and toxic gases, which may be harmful in certain quantities? | Y N N/A
 2. Are renovation areas in occupied buildings isolated so that dust and debris is confined to the renovation or construction area? | Y N N/A
 3. Are precautions implemented in case lead-based paint is disturbed during renovation or new construction? | Y N N/A
@@ -983,7 +983,7 @@ C. Renovations and Remodeling
 
 D. Shafting
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is the maintenance schedule updated to show all maintenance performed on the building systems? | Y N N/A
 2. Does the maintenance schedule include the dates that the building systems maintenance was performed and the names of the persons or companies performing the work? | Y N N/A
 3. Are maintenance schedules retained for at least three years? | Y N N/A
@@ -996,7 +996,7 @@ HISTORICAL NOTE: Promulgated by the Board of Elementary and Secondary Education,
 
 A. Generators of Regulated Amounts of Hazardous Waste
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Does the container storing hazardous waste meet U.S. Department of Transportation container requirements? | Y N N/A
 2. Is the container storing hazardous waste in good condition? | Y N N/A
 3. Is the container storing hazardous waste compatible with the waste material? (For instance, solvents and paint waste should be placed in steel drums, but acidic or alkaline waste should not be placed in steel drums.) | Y N N/A
@@ -1017,13 +1017,13 @@ A. Generators of Regulated Amounts of Hazardous Waste
 
 B. Satellite Accumulation Sites
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is the quantity of acutely toxic waste less than 55 gallons or less that one quart for acutely toxic waste? | Y N N/A
 2. If the quantities of hazardous waste exceed the amounts in question 1 above, are the containers moved within three days to a less than 90-day accumulation area, or off-site to an authorized facility? | Y N N/A
 
 C. Small Quantity-Generator (Generate between 100 and 1,000 Kilograms of Hazardous Waste Per Month)
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Have hazardous waste containers been accumulated at your facility for 180 days or less? Note: If you store hazardous waste for more than 180 days, additional regulations apply which are not covered in this checklist. Contact your state environmental agency for additional information. The quantity of waste accumulated on-site may never exceed 6,000 kilograms. Wastes may be stored longer than 180 days for certain situations. | Y N N/A
 2. Are containers marked with accumulation start date? | Y N N/A
 3. Are container labels visible? | Y N N/A
@@ -1044,7 +1044,7 @@ C. Small Quantity-Generator (Generate between 100 and 1,000 Kilograms of Hazardo
 
 D. Large Quantity Generator (Generate More than 1,000 Kilograms of Hazardous Wastes per Month)
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Have hazardous waste containers been accumulated at your facility for 90 days or less? Note: If you store hazardous wastes for more than 90 days, additional regulations apply which are not covered in this checklist. Contact the Louisiana Department of Environmental Quality (LDEQ) at 225-342-1234 for additional information. | Y N N/A
 2. Are containers marked with accumulation start dates? | Y N N/A
 3. Are container labels visible? | Y N N/A
@@ -1278,7 +1278,7 @@ Subchapter B. Hazard Identification
 
 A. Hazard Communication Program
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Has a written hazard communication program been developed, implemented, and maintained at your worksite? | Y N N/A
 2. Has a list of known hazardous chemicals at your facility been prepared? | Y N N/A
 3. Have methods been developed to inform personnel and students of the hazards of non-routine tasks? Note: Such tasks may include emergency response or equipment. | Y N N/A
@@ -1286,7 +1286,7 @@ A. Hazard Communication Program
 
 B. Labels
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are all containers of hazardous chemicals in the workplace labeled, tagged, or marked with the identity of the hazardous chemical(s)? | Y N N/A
 2. Are all containers of hazardous chemicals in the workplace labeled, tagged, or marked with the appropriate warnings? | Y N N/A
 3. Are all containers of hazardous chemicals in the facility labeled, tagged, or marked with the name and address of the chemical manufacturer, importer, or other responsible party? | Y N N/A
@@ -1296,14 +1296,14 @@ B. Labels
 
 C. Material Safety Data Sheets
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are material safety data sheets on hand for each hazardous chemical used and identified on the hazardous chemicals list? | Y N N/A
 2. If a hazardous chemical has no material safety data sheet, are attempts made to obtain one from the chemical manufacturer or imported as soon as possible? | Y N N/A
 3. Are material safety data sheets for the hazardous chemical kept in the facility and made readily accessible to personnel and students? | Y N N/A
 
 D. Information and Training
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is information and training on hazardous chemicals in the worksite provided on initial assignment and whenever new physical hazards or health hazards are introduced into a facility area? | Y N N/A
 2. Does the information provided include the operations performed at the worksite where hazardous chemicals are present? | Y N N/A
 3. Does the information provided include the location and availability of the written hazard communication program, including the list of hazardous chemicals and material safety data sheets? | Y N N/A
@@ -1471,7 +1471,7 @@ Subchapter B. Hazard Identification
 
 A. Buildings and Functions
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are classroom and laboratory facilities separated? | Y N N/A
 2. Are classes being conducted in more than one part of the building at a time? | Y N N/A
 3. Do classrooms, laboratories, offices, lavatories, and other facilities empty into a common interior hallway? | Y N N/A
@@ -1496,14 +1496,14 @@ A. Buildings and Functions
 
 B. Occupants
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are any of the occupants handicapped in anyway? | Y N N/A
 2. Are there ever any individuals in the facility who are not part of the regular occupants of the buildings? | Y N N/A
 3. Are there ever times when there are only one or two occupants in the building/ | Y N N/A
 
 C. Applicable Codes
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Have the NFPA Building, Life, Safety, and Electrical Codes been identified and consulted for applicability to this building and its purpose? | Y N N/A
 2. Have municipality and school board safety codes been identified and consulted for applicability to this building and its purpose? | Y N N/A
 3. Are all applicable codes being followed regarding the occupation use of this building? | Y N N/A
@@ -1517,13 +1517,13 @@ HISTORICAL NOTE: Promulgated by the Board of Elementary and Secondary Education,
 
 A. Flammable and Combustible Materials
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are flammable materials of any kind stored or used in the Area? a. Flammable materials are usually in either the liquid or gas form and include, but are not limited to: i. fuels; ii. welding gases; iii. paints; iv. solvents; v. thinners; vi. etc. b. These fuels are usually considered quite volatile, i.e., they are very watery and they evaporate rapidly. | Y N N/A
 2. Are combustible materials of any kind stored or used in the area? a. Combustible materials are usually in the solid form and include, but are not limited to: i. wood; ii. plastics; iii. paper; iv. etc. b. Combustible materials may also include heavier liquid fuels such as lubricating oils and heating oils. | Y N N/A
 
 B. Potential Ignition Sources
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is all electrical equipment, such as switches, portable power tools, motors, and other devices which may serve as a source of ignition, either prohibited in areas where flammable materials are stores or used, or allowed only when special procedures such as a "Hot Work Permit" are in force? | Y N N/A
 2. Is internal-combustion-engine powered equipment located so that their exhausts are well away from combustible materials? | Y N N/A
 3. When internal combustion engine exhausts are piped outside the building, is a clearance of at least 6 inches maintained between such piping and combustible materials? | Y N N/A
@@ -1531,7 +1531,7 @@ B. Potential Ignition Sources
 
 C. Fire Protection Equipment
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are telephone numbers and other means for summoning the fire department clearly posted and available for all to use? | Y N N/A
 2. Is access to firefighting equipment maintained at all times? | Y N N/A
 3. Is firefighting equipment conspicuously located and visible, and is each location marked and identified? | Y N N/A
@@ -1551,19 +1551,19 @@ HISTORICAL NOTE: Promulgated by the Board of Elementary and Secondary Education,
 
 A. Material Handling Use
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are volatile, flammable materials used in such a way that gases and vapors from such materials are not allowed to escape the storage container, or are gases or vapors vented to a safe area? | Y N N/A
 2. When not in use, are flammable and combustible materials kept in containers that are specifically designed for holding and storing such materials? | Y N N/A
 
 B. Material Storage—Outdoor
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is stability maintained when combustible materials are piled? | Y N N/A
 2. Are weeds and grass kept down and a regular procedure provided for periodic cleanup of outside storage areas? | Y N N/A
 
 C. Material Storage—Indoor
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are indoor materials stored so that they do not obstruct or adversely affect the means of exit? | Y N N/A
 2. Are indoor materials stored, handled, and piled to minimize the spread of fire, and permit convenient access for firefighting? | Y N N/A
 3. Where sprinkler systems are installed, are indoor materials stored so that a clearance of at least 36 inches is maintained between the top level of stored materials and the sprinkler deflectors? | Y N N/A
@@ -1736,20 +1736,20 @@ Subchapter B. Hazard Identification
 
 A. Evaluation
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Have all operations or equipment believed to be excessively noisy (85 dBA or above) been measured to determine their noise levels? | Y N N/A
 2. Are noise measurements repeated when a change in operations or equipment may increase noise exposure? | Y N N/A
 
 B. Training
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Does the school administer a continuing, effective hearing conservation program? | Y N N/A
 2. Do all students or employees exposed to 85 dBA or above receive hearing conservation training at least annually? | Y N N/A
 3. Are training materials and literature on hearing conservation available to employees or students? | Y N N/A
 
 C. Noise Control and Hearing Protection
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Have feasible engineering and/or administrative controls been used to reduce operation or equipment noise levels determined to be excessive (85 dBA or above)? | Y N N/A
 2. Are hearing protectors evaluated to verify that they effectively reduce noise to levels below 85 dBA? | Y N N/A
 3. Are hearing protectors available to all persons exposed to noise levels at or above 85 dBA? | Y N N/A
@@ -1911,7 +1911,7 @@ Subchapter B. Hazard Identification
 
 §2511. General Requirements
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are all machines guarded to protect the operator and other people in the machine area from hazards such as those created by point of operation, ingoing nip points, rotating parts, flying chips, and sparks? | Y N N/A
 2. Is the point of operation guarded in conformity with appropriate standards, if operation of machinery exposes individuals to injury? Note: In the absence of applicable specific standards, guarding shall be so designed and constructed as to prevent the operator from having any part of his/her body in the danger zone during the operating cycle. Examples of cited violations include: i. paper cutters had no finger guards; ii. a radial arm saw's blade protruded beyond the edge of the cutting table during its operating cycle; iii. bench and pedestal drills had no bit guards; and iv. lathes had no shields. | Y N N/A
 3. Are guards attached to the machine when possible, and if that is not possible, attached elsewhere? | Y N N/A
@@ -1937,7 +1937,7 @@ HISTORICAL NOTE: Promulgated by the Board of Elementary and Secondary Education,
 
 A. General Energy Control
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Does the program require that all hazardous energy sources be isolated, locked or tagged, and otherwise disabled before anyone performs any activity where the unexpected energization, startup, or release of stored energy could occur and cause injury? | Y N N/A
 2. Have procedures been developed, documented, and implemented for the control of hazardous energy when working with such equipment? | Y N N/A
 3. Do the procedures clearly outline the scope, purpose, responsibility, authorization, rules, and techniques to be applied to the control of hazardous energy, and measures to enforce compliance? | Y N N/A
@@ -1946,7 +1946,7 @@ A. General Energy Control
 
 B. Protective Materials and Hardware
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are locks, tags, chains, adapter pins, or other hardware available for securing or blocking energy sources? | Y N N/A
 2. Are these devices standardized in either color, shape, size, or format? | Y N N/A
 3. Do these devices have a provision for identifying the person applying the device? | Y N N/A
@@ -1954,29 +1954,29 @@ B. Protective Materials and Hardware
 
 C. Inspection
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are inspections conducted at least annually by an authorized person (other than the ones using the energy control procedures) to ensure control procedures are being implemented? | Y N N/A
 2. Is each inspection certified by identifying: a. the machine or equipment on which the energy control procedure was being used; b. the date of the inspection; and c. the person performing the inspection? | Y N N/A
 
 D. Training and Communication
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is training provided and documented to ensure that: a. the purpose and function of the energy control procedures are understood; and b. the knowledge and skills required for the safe application and removal of energy controls are acquired? | Y N N/A
 2. Is this training repeated periodically when changes or deviations occur in the energy control procedure? | Y N N/A
 
 E. Energy-Isolating Devices
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are all energy-isolated devices operated only by authorized persons or under the direct supervision of an authorized person? | Y N N/A
 
 F. Notification of Employees
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are all employees notified of the application and removal of lockout and tagout controls whenever such controls directly affect their work activities? | Y N N/A
 
 G. Application of Control
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Does the application of energy control follow the sequence listed below? Step 1. Machine or equipment shutdown by authorized personnel. Step 2. Machine or Equipment Isolation. All energy-isolated devices that are needed shall be located and operated in a manner that isolates the machine or equipment from the energy source(s). Step 3. Lockout and Tagout Application i. Lockout devices shall be affixed in a manner that will hold the energy-isolating device in a safe or off position. ii. Tagout devices shall be affixed in a manner that clearly indicates that the operation or movement of energy isolating devices from the safe or off position is prohibited. iii. If a tag cannot be affixed directly to the energy isolating device, the tag shall be located as close as safely permissible to the device, in a position that will be immediately obvious to anyone operating the device. Step 4. Stored Energy. Following the application of lockout and tagout devices, all hazardous, stored, or residual energy shall be relieved, disconnected, restrained, or otherwise rendered safe. Step 5. Verification of Isolation. Before starting work on the isolated equipment or process, an authorized person must verify that isolation and de-energization of the machine or equipment has been accomplished. | Y N N/A
 2. Has the work area been inspected before the removal of lockout and tagout devices? | Y N N/A
 3. Has the lockout and tagout device been removed by the person who put it on? Note: This rule has some limited exceptions. | Y N N/A
@@ -1990,7 +1990,7 @@ HISTORICAL NOTE: Promulgated by the Board of Elementary and Secondary Education,
 
 A. Care of Equipment
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is all power-transmission equipment inspected every 60 days or less and kept in good working condition at all times? | Y N N/A
 2. Are hangers inspected to make certain that all supporting bolts and screws are tight and that supports of hanger boxes are adjusted properly? | Y N N/A
 3. Is machinery oiled wherever possible when not in motion? | Y N N/A
@@ -1998,14 +1998,14 @@ A. Care of Equipment
 
 B. Prime-Mover Guards
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. When exposed to contact, are flywheels guarded by an enclosure, guard rail, or toeboard? | Y N N/A
 2. Are crank and connecting rods guarded when exposed to contact? | Y N N/A
 3. Are tail rods or extension piston rods guarded? | Y N N/A
 
 C. Shafting
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is each continuous line of shafting secured against excessive end movement? | Y N N/A
 2. Are inclined and vertical shafts (particularly inclined idler shafts) securely held in position against end-wise thrust? | Y N N/A
 3. For horizontal shafting 7 feet or less above the floor or working platform, are all exposed parts protected by: a. a stationary casing completely enclosing the shafting; or b. a trough enclosing the side and top, or sides and bottom of the shafting (as the location requires)? | Y N N/A
@@ -2018,43 +2018,43 @@ C. Shafting
 
 D. Pulleys
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are pulleys 7 feet or less from the floor guarded? | Y N N/A
 2. Are pulleys with cracks or pieces broken out of the rims taken out of service? | Y N N/A
 3. Are pulleys kept in proper alignment to prevent belts from running off? | Y N N/A
 
 E. Belt, Rope, and Chain Drives
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are horizontal belts 7 feet or less from the floor level guarded? | Y N N/A
 2. Are belts, lacings, and fasteners inspected and maintained in good repair? | Y N N/A
 
 F. Gears, Sprockets, and Chains
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are all gears fully guarded? | Y N N/A
 2. Are all sprocket wheels and chains that are less than 7 feet above the floor or platform fully guarded? | Y N N/A
 3. Are openings with hinged or sliding self-closing covers provided when frequent oiling must be done on gears, sprockets, and chains? | Y N N/A
 
 G. Keys, Set-Screws, and Other Projections
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are all projecting keys, set-screws, and other projections in revolving parts guarded by metal covers or made flush? | Y N N/A
 
 H. Collars and Couplings
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are shaft couplings constructed so they do not present hazards from bolts, nuts, set-screws, or revolving surfaces? Note: Bolts, nuts, and set-screws are permitted if covered with safety sleeves. | Y N N/A
 
 I. Bearings and Facilities for Oiling
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are all drip cups and pans securely fastened? | Y N N/A
 2. Are bearings kept in alignment and properly adjusted? | Y N N/A
 
 J. Guards
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are all metal guards free from burrs and sharp edges? | Y N N/A
 2. Are all metal guards securely fastened to the floor or to frame of the machine? | Y N N/A
 3. Are all guards rigidly braced every 3 feet or fractional part of their height to a fixed part of machinery or building structure? | Y N N/A
@@ -2067,7 +2067,7 @@ HISTORICAL NOTE: Promulgated by the Board of Elementary and Secondary Education,
 
 A. General Requirements
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Do grinding wheels fit freely on the spindle? | Y N N/A
 2. Is forcing the grinding wheel on the spindle prohibited? | Y N N/A
 3. Are all wheels closely inspected and sounded by the user (ring test) to make sure they have not been damaged before being mounted? Note: Before mounting the wheel, make sure the spindle speed of the machine does not exceed the maximum operating speed marked on the wheel. | Y N N/A
@@ -2078,7 +2078,7 @@ A. General Requirements
 
 B. Floor and Bench-Grinding Machines
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are all floor- and bench-mounted abrasive wheels equipped with safety guards? | Y N N/A
 2. Does the safety guard cover the spindle end, nut, and flange projections? | Y N N/A
 3. Is the maximum angular exposure of the grinding wheel and side 90º or less? Exception. When work requires contact with the wheel below the horizontal plane of the spindle, the angular exposure shall not exceed 125º. In either case, the exposure shall begin at not more than 65º above the horizontal place of the spindle. | Y N N/A
@@ -2087,7 +2087,7 @@ B. Floor and Bench-Grinding Machines
 
 C. Portable and Other Abrasive Wheels
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Do all machines with abrasive wheels greater than 2 inches in diameter have safety guards? Note: Some abrasive wheels may be equipped with flanges. | Y N N/A
 2. Is the maximum exposure angle on all grinding wheels 180º or less? | Y N N/A
 3. When in use, is the guard on right angle head or vertical portable grinders located between the operator and the wheel? | Y N N/A
@@ -2096,7 +2096,7 @@ C. Portable and Other Abrasive Wheels
 
 D. General Requirements for Guards
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are the guard and its fastenings strong enough to retain fragments of the wheel in case of breakage? | Y N N/A
 2. Are guards mounted to maintain proper alignment with the wheel? | Y N N/A
 3. Are tongue guards at the top of the wheel bench, floor stand, and cylindrical grinders adjusted to the decreasing diameter of the wheel so that the gap is never more than one-fourth of an inch? | Y N N/A
@@ -2113,7 +2113,7 @@ HISTORICAL NOTE: Promulgated by the Board of Elementary and Secondary Education,
 
 A. General Machine Construction
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is each machine constructed and installed so it is free from sensible vibration when the largest tool is mounted and run at full speed? | Y N N/A
 2. Are arbors and mandrels constructed to have firm and secure bearing and be free from play? | Y N N/A
 3. Are saw frames on tables constructed with lugs cast on the frame or with equivalent means to limit the size of the saw blade that can be mounted? Note: This is done to avoid overspeed caused by mounting a saw larger than intended. | Y N N/A
@@ -2132,7 +2132,7 @@ A. General Machine Construction
 
 B. Machine Controls and Equipment
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are mechanical or electrical power controls provided on each machine to make it possible for the operator to cut off the power without leaving his or her operating position? | Y N N/A
 2. On machines driven by belts and shaftings, is a locking type belt shifter or equivalent positive device used? | Y N N/A
 3. Is each operating treadle protected against unexpected tripping? | Y N N/A
@@ -2141,7 +2141,7 @@ B. Machine Controls and Equipment
 
 C. Inspection and Maintenance of Woodworking Machinery
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are dull, badly set, improperly filed, or improperly tensioned saws immediately removed from service before they cause the material to stick, jam, or kickback when it is fed to the saw at normal speed? | Y N N/A
 2. Are all knives and cutting heads of woodworking machines kept sharp, properly adjusted, and firmly secured? | Y N N/A
 3. Are all bearings well lubricated and kept free from lost motion? | Y N N/A
@@ -2154,7 +2154,7 @@ C. Inspection and Maintenance of Woodworking Machinery
 
 D. Hand-Fed Ripsaws
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is each circular hand-fed ripsaw guarded by a hood that completely encloses the portions of the saw that are above the table and above the material being cut? | Y N N/A
 2. Is the hood and mounting arranged so that the hood will automatically adjust itself to the thickness of the material and remain in contact with the material being cut? Note: The hood should not offer considerable resistance to insertion of the material. | Y N N/A
 3. Is each hand-fed circular ripsaw furnished with a spreader to prevent material from squeezing the saw or being thrown back on the operator? | Y N N/A
@@ -2162,25 +2162,25 @@ D. Hand-Fed Ripsaws
 
 E. Hand-Fed Crosscut Table Saws
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is each hand-fed crosscut table saw guarded by a hood that completely encloses portions of the saw that are above the table and above the material being cut? | Y N N/A
 2. Is the hood and mounting arranged so that the hood will automatically adjust itself to the thickness of and remain in contact with the material being cut? Note: The hood should not offer considerable resistance to insertion of the material. | Y N N/A
 
 F. Circular Resaws
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is each circular resaw guarded by a hood or shield of metal above the saw? | Y N N/A
 2. Does each circular resaw have a spreader fastened securely behind the saw? | Y N N/A
 
 G. Self-Feed Circular Saws
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are feed rolls and saws protected by a hood or guard to prevent the hands of the operator from coming into contact with the in-running rolls at any point? Note: The guard must be constructed of heavy material (preferable metal), and the bottom of the guard must come down to within 3/8 inch of the plane formed by the bottom or working surfaces of the feed rolls. This distance may be increased to 3/4 inch, provided the lead edge of the hood is extended to at least 5-1/2 inches in front of the nip point between the front roll and the work. | Y N N/A
 2. Is each self-feed circular ripsaw provided with sectional non-kickback fingers for the full width of the feed rolls? | Y N N/A
 
 H. Swing and Sliding Cutoff Saws
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are swing and sliding cutoff saws provided with a hood that completely encloses the upper half of the saw, the arbor end, and the point of operation of all positions of the saw? Note: The hood must be constructed to protect the operator from flying splinters and broken saw teeth. It must automatically cover the lower portion of the blade so that when the saw is returned to the back of the table, the hood will rise on top of the fence, and when the saw is moved forward, the hood will drop on top of and remain in contact with the table or material being cut. | Y N N/A
 2. Are swing and sliding cutoff saws equipped with an effective device to return the saw automatically to the back of the table when released at any point of its travel? | Y N N/A
 3. Are swing and sliding cutoff saws equipped with limit chains or other equally effective devices to prevent the saw from swinging beyond the front or back edges of the table, or beyond a forward position where the gullets of the lowest saw teeth rise above the table top? | Y N N/A
@@ -2188,7 +2188,7 @@ H. Swing and Sliding Cutoff Saws
 
 I. Radial Saws
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Does the upper hood completely enclose the upper portion of the blade down to the point that will include the end of the saw arbor? | Y N N/A
 2. Are the sides of the lower exposed portion of the blade guarded to the full diameter of the blade by a device that automatically adjusts itself to the thickness of the stock? Does this device remain in contact with the stock being cut to give maximum protection for the operation being performed? | Y N N/A
 3. Are radial saws used for ripping provided with non-kickback fingers or dogs located on both sides of the saw to oppose the thrust or tendency of the saw to throw material back toward the operator? | Y N N/A
@@ -2199,7 +2199,7 @@ I. Radial Saws
 
 J. Bandsaws and Band Resaws
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are all portions of the band saws and band resaws enclosed or guarded, except for the working portion of the blade between the bottom of the guide rolls and the table? | Y N N/A
 2. Does a self-adjusting guard raise and lower the guide? | Y N N/A
 3. Is each bandsaw machine provided with a tension control device to indicate the proper tension for the standard saws used on the machine? | Y N N/A
@@ -2207,7 +2207,7 @@ J. Bandsaws and Band Resaws
 
 K. Jointers
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is each hand-fed planer or jointer with a horizontal head equipped with a cylindrical cutting head? Note: The knife projection of the cylindrical cutting head cannot exceed 1/8 inch beyond the cylindrical body of the head. | Y N N/A
 2. Is the opening in the table kept as small as possible? Note: The clearance between the edge of the rear table and the cutting head shall be 1/8 inch or less. The table throat opening shall not be more than 1 1/2 inches when tables are set or aligned with each other for a zero cut. | Y N N/A
 3. Does each hand-fed jointer with a horizontal cutting head have an automatic guard that covers all sections of the head on the working side of the fence or gauge? | Y N N/A
@@ -2216,7 +2216,7 @@ K. Jointers
 
 L. Tenoning Machines
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are feed chains and sprockets of double-end tenoning machines completely enclosed, except for the portion of chain used for conveying the stock? | Y N N/A
 2. Are sprockets and chains at the rear ends of frames guarded at the sides by plates projecting beyond the edges of sprockets and lugs? | Y N N/A
 3. If used on tenoning machines, are cutting heads and saws covered by metal guards? Note: The guards must cover at least the unused part of the periphery of the cutting head. If the guard is made of sheet metal, the material used must be at least 1/16 inch thick, and if it is cast iron, it must be at least 3/16 inch thick. | Y N N/A
@@ -2224,7 +2224,7 @@ L. Tenoning Machines
 
 M. Boring and Mortising Machines
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are safety-bit chucks with projecting-set screws prohibited? | Y N N/A
 2. Are boring bits provided with a guard that encloses all portions of the bit and chuck above the material being worked? | Y N N/A
 3. Is the top of the cutting chain and driving mechanism enclosed? | Y N N/A
@@ -2234,12 +2234,12 @@ M. Boring and Mortising Machines
 
 N. Wood Shapers and Similar Equipment
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is the cutting head of each wood shaper or hand-fed panel raiser (or other similar machine that is not automatically fed) enclosed with a cage or adjustable guard designed to keep the operator's hand away from the cutting edge? | Y N N/A
 
 O. Planing, Molding, Sticking, and Matching Machines
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is each planing, molding, sticking, and matching machine equipped with a metal guard covering the cutting heads? | Y N N/A
 2. When an exhaust system is used, does the guard form part of the exhaust hood? Note: If the guard is constructed of sheet metal, the material used shall be at least 1/16 inch thick, and if it is constructed of cast iron, it must be at least 3/16 inch thick. | Y N N/A
 3. Are feed rolls guarded by a hood or suitable guard to prevent the hands of the operator from contacting the in-running rolls? | Y N N/A
@@ -2247,7 +2247,7 @@ O. Planing, Molding, Sticking, and Matching Machines
 
 P. Profile and Swing-Head Lathes and Wood Heel Turning Machines
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are the cutting heads of each profile and swing head lathe covered by a metal guard? | Y N N/A
 2. Are cutting heads on wood-turning lathes covered as much as possible by hoods or shields? | Y N N/A
 3. Do the following have hoods enclosing the cutter blades completely? (except at the contact points where the stock is being cut): a. shoe last and spoke lathes; b. doweling machines; c. wood heal-turning machines; and d. other automatic wood-turning lathes of the rotating knife type. | Y N N/A
@@ -2256,7 +2256,7 @@ P. Profile and Swing-Head Lathes and Wood Heel Turning Machines
 
 Q. Sanding Machines
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are the feed rolls of self-feeding sanding machines protected with a semi-cylindrical guard to prevent contact with the in-running rolls? | Y N N/A
 2. Does the bottom guard come to within 3/8 inch of a plane formed by the bottom or contact face of the feed roll where it touches the stock? | Y N N/A
 3. Is each drum-sanding machine equipped with an exhaust hood or other guard if no exhaust hood is required? | Y N N/A
@@ -2265,7 +2265,7 @@ Q. Sanding Machines
 
 R. Veneer, Cutting and Wringers
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are veneer-slicer knives guarded at the front and ready to prevent contact with the knife edge? | Y N N/A
 2. Do veneer clippers have automatic feeds, or are they provided with a guard that makes it impossible to place a finger or fingers under the knife while feeding or removing the stock? | Y N N/A
 3. Are sockets on chain or slat-belt conveyors enclosed? | Y N N/A
@@ -2274,7 +2274,7 @@ R. Veneer, Cutting and Wringers
 
 S. Miscellaneous Woodworking Machinery
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are the feed rolls of roll-type glue spreaders guarded by a semi-cylindrical guard? Note: The bottom of the guard shall come to within 3/8 inch of a plane formed by the bottom or contact face of the feed roll where it touches the stock. | Y N N/A
 2. Is each point of operation for combination or universal woodworking machines guarded as required for such a tool in a separate machine? | Y N N/A
 
@@ -2437,7 +2437,7 @@ Subchapter B. Hazard Identification
 
 A. Stairs
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are fixed stairs (rather than ladders or other means of access) provided where access to elevation is necessary on a daily or regular basis? | Y N N/A
 2. Do fixed stairs have a minimum width of 22 inches? | Y N N/A
 3. Are fixed stairs installed at angles to the horizontal between 30º and 50º? | Y N N/A
@@ -2449,7 +2449,7 @@ A. Stairs
 
 B. Classrooms, Lavatories, etc.
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are all changes in classroom use and alterations, repairs, construction, or installation of new equipment reviewed with the appropriate state and local agencies that have jurisdiction over school modifications? | Y N N/A
 2. Is an electric solenoid key-operated gas shut-off switch installed on each gas supply line to your shop, lab or instructional area? | Y N N/A
 3. Are classrooms kept clean and free from debris to the greatest extent practical given the types of activities being performed? | Y N N/A
@@ -2477,7 +2477,7 @@ B. Classrooms, Lavatories, etc.
 
 C. Guarding Floors, Stairs and Other Openings
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is every skylight floor opening and hole guarded by a standard skylight screen or a fixed standard railing on all exposed sides? | Y N N/A
 2. Are all floor openings to stairways, ladderways, hatchways, chutes, or manholes guarded by a standard railing and toeboard (on all sides except the entrance) or other protective cover? | Y N N/A
 3. Is every temporary floor opening guarded by a standard railing or constantly attended by someone? | Y N N/A
@@ -2662,7 +2662,7 @@ Subchapter B. General
 
 A. Checklist
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are exits provided to permit the prompt escape of occupants in case of fire or other emergency? | Y N N/A
 2. Is every exit, way of approach, and way to travel from the exit to the street continuously maintained and free of all obstructions or impediments? Note: The following items, if they block fire exists, are examples of violations: i. boxes of light tubes; ii. empty boxes; iii. a cart; iv. metal fence posts; v. lawnmowers; vi. steel racks; vii. wood; viii. tools; ix. scales; x. ball racks; xi. soccer balls; xii. stored equipment; xiii. machines on the floor; and xiv. tripping hazards such as electric cords, tools, lumber, and hoses. | Y N N/A
 3. Are exits maintained so as to provide free and obstructed egress or escape when the room is occupied? Note: No locks, chains, or fastenings to prevent free escape from the inside are permitted. | Y N N/A
@@ -2685,7 +2685,7 @@ HISTORICAL NOTE: Promulgated by the Board of Elementary and Secondary Education,
 
 A. Exit Signs
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is access to exits marked by readily visible signs and arrows when the way to reach it is not immediately visible? | Y N N/A
 2. Are doors, passage ways or stairways that are neither exits nor a way to an exit, and which can be mistaken for an exit, marked with a sign reading "Not An Exit" or similar designation? Note: Other appropriate markings would be: i. "To Basement"; ii. "To Storeroom"; iii. "To Linen Closet"; iv. etc. | Y N N/A
 3. Are exit signs clearly visible, distinctive in color, and easily distinguished from decorations, interior finish, and other signs? Note: The following are prohibited: i. decorations, furnishings or equipment that impair the visibility of exit signs; and ii. any brightly illuminated sign, display, or object in or near the line of vision of the egress sign that detracts attention from the egress sign so that it is not noticeable. | Y N N/A
@@ -2854,13 +2854,13 @@ Subchapter B. Hazard Identification
 
 A. Physical Stress
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Does the job require contact of fingers or wrist with sharp edges? | Y N N/A
 2. Do hand tools or process equipment vibrate the worker's hands, arms, or whole body? | Y N N/A
 
 B. Force
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Does the job require more than 10 pounds of force? | Y N N/A
 2. Does the job require using a pinch grip (between thumb and finger)? | Y N N/A
 3. Are gloves used, increasing the force needed for motion of the fingers? | Y N N/A
@@ -2870,7 +2870,7 @@ B. Force
 
 C. Posture
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Does the job require flexion or extension (bending up or down) of the wrist? | Y N N/A
 2. Does the job require deviating the wrist side to side (ulnar or radial deviation)? | Y N N/A
 3. Is the worker seated while performing the job? | Y N N/A
@@ -2883,7 +2883,7 @@ C. Posture
 
 D. Workstation
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is the orientation of the work surface nonadjustable? | Y N N/A
 2. Does the work surface appear to be too high or too low for many operators? | Y N N/A
 3. Is the location of the tool nonadjustable? | Y N N/A
@@ -2893,14 +2893,14 @@ D. Workstation
 
 E. Repetitiveness
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Does the job require that one motion pattern be repeated at a high frequency? | Y N N/A
 2. Is the cycle time for repetitive operations less than 30 seconds? | Y N N/A
 3. Is the work pace rapid and not under the operator's control? | Y N N/A
 
 F. Tool Design
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Is the handle too large for the thumb and finger to slightly overlap around a closed grip? | Y N N/A
 2. Is the span of the tool's handle less than 5 cm (2 inches)? | Y N N/A
 3. Is the handle of the tool made of metal? | Y N N/A
@@ -2911,7 +2911,7 @@ F. Tool Design
 
 G. Work Environment
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are housekeeping practices poor, e.g., aisles cluttered, waste on the floor? | Y N N/A
 2. Are floors uneven or slippery? | Y N N/A
 3. Does the job require frequent (daily) stair or ladder climbing? | Y N N/A
@@ -2921,7 +2921,7 @@ G. Work Environment
 
 H. Computer Work Stations
 
- | Circle the Appropriate Answer
+| Circle the Appropriate Answer
 1. Are Video Display Terminals (VDT) Stations arranged so that lighting does not reflect directly off the screen? | Y N N/A
 2. Do the seat and backrest of the chair support comfortable posture permitting occasional variation in the sitting positions? | Y N N/A
 3. Is the seat height adjustable so that the entire sole of the foot rests on the floor or a footrest, and the back of the knee is slightly higher than the seat of the chair? | Y N N/A
