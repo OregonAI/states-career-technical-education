@@ -8,12 +8,12 @@ Generated 2026-12-12. Non-authoritative; see DISCLAIMER.md.
 |---|---|
 | statute | 607 |
 | procedure | 515 |
-| perkins_plan | 287 |
+| perkins_plan | 289 |
 | rule | 286 |
 | policy | 127 |
 | executive_order | 7 |
 
-**Total: 1829**
+**Total: 1831**
 
 ## Source manifest
 
@@ -21,7 +21,7 @@ Generated 2026-12-12. Non-authoritative; see DISCLAIMER.md.
 
 ## Freshness (reverify every 90 days)
 
-1829 of 1829 document(s) overdue for re-verification.
+1831 of 1831 document(s) overdue for re-verification.
 
 | id | doc_type | last_verified |
 |---|---|---|
@@ -75,5 +75,5 @@ Generated 2026-12-12. Non-authoritative; see DISCLAIMER.md.
 | ct-statute-10-21a | statute | never |
 | ct-statute-10-21g | statute | never |
 | ct-statute-10-21j | statute | never |
-| … | *1779 more* | |
+| … | *1781 more* | |
 

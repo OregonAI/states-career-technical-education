@@ -8,7 +8,7 @@ from __future__ import annotations
 import re
 
 from src import dol_portal, html_reader as hr
-from src.ingest_common import _squash
+from src.ingest_common import _squash, restored_note
 
 
 # ---- codes.ohio.gov: one section, one rule or one chapter of sections --------------------------------
@@ -210,8 +210,8 @@ def extra_notes(src, fmt, text, eff, version):
     if src["doc_type"] == "perkins_plan" and fmt == "html" and (n := len(_IMAGE.findall(text))):
         return (f" The portal publishes {n} figure{'s' if n != 1 else ''} of this block as images. "
                 f"{'Each appears' if n != 1 else 'It appears'} as an `[Image: ...]` line and adds no text, so what "
-                f"{'a figure' if n != 1 else 'the figure'} shows is not in this document.")
-    return ""
+                f"{'a figure' if n != 1 else 'the figure'} shows is not in this document." + restored_note(src["id"]))
+    return restored_note(src["id"])
 
 
 def notes(src, fmt, text):

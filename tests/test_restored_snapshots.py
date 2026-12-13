@@ -22,9 +22,9 @@ CFG = config_mod.load(ROOT / "_meta" / "corpus.yml")
 RESTORED = {
     "ma-603-cmr-4": ("massachusetts", "html", "document"),
     "mi-eo-2007-04": ("michigan", "html", "document"),
-    "oh-perkins-plan-d": ("ohio", "html", "stub"),
-    "pa-perkins-plan-b": ("pennsylvania", "html", "stub"),
-    "pa-perkins-plan-c": ("pennsylvania", "html", "stub"),
+    "oh-perkins-plan-d": ("ohio", "html", "document"),                       # lifted 2026-12-12 (#97 part 1)
+    "pa-perkins-plan-b": ("pennsylvania", "html", "document"),               # lifted 2026-12-12 (#97 part 1)
+    "pa-perkins-plan-c": ("pennsylvania", "html", "stub"),                   # still a stub (#97 part 1): the 112(c) reserve-funds prompt and `(d) Accountability for Results`
     "mo-irc-guidance-2026-27": ("missouri", "pdf", "stub"),
     "mo-irc-guidance-previous": ("missouri", "pdf", "stub"),
     "sc-scde-perkins-v-nontraditional-programs": ("south-carolina", "pdf", "document"),   # lifted 2026-12-11 (#103)
@@ -104,15 +104,3 @@ def test_a_restored_stub_stays_a_stub_with_no_document(sid):
     state = STUBS[sid][0]
     assert entry(sid, state)["stub"] is True
     assert not list(ROOT.glob(f"*/{state}/{sid}.md"))
-
-
-@pytest.mark.parametrize("sid", ["oh-perkins-plan-d", "pa-perkins-plan-b"])
-def test_a_stub_whose_text_file_is_an_earlier_readers_output_says_so(sid):
-    # The ingest gate derives documents, not stubs, so these two .txt files stay as restored.
-    assert "earlier reader" in entry(sid, STUBS[sid][0])["stub_reason"]
-
-
-@pytest.mark.parametrize("sid", ["oh-perkins-plan-d", "pa-perkins-plan-b", "pa-perkins-plan-c"])
-def test_a_restored_perkins_stub_does_not_attribute_the_restore_to_the_reader_fix(sid):
-    said = entry(sid, STUBS[sid][0])["stub_reason"]
-    assert "Update (#97, 2026-12): Restored" not in said

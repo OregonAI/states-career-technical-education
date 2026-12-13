@@ -211,10 +211,6 @@ def test_a_page_that_declares_iso_8859_1_is_read_as_windows_1252_as_browsers_do(
 import yaml
 
 _P_LINES = {
-    "oh-perkins-plan-d": ("ohio", ["a. the percentage of career-technical education concentrators (see Text Box 6",
-                                   "b. an explanation for the State determined levels of performance that meet each of the statutory requirements in Text Box 8."]),
-    "pa-perkins-plan-b": ("pennsylvania", ["G. Include a copy of the comprehensive local needs assessment template and/or guidelines"]),
-    "pa-perkins-plan-c": ("pennsylvania", ["(1) Identify and include at least one (1) of the following indicators", "7. Provide a written response to the comments"]),
     "sd-perkins-plan-c": ("south-dakota", ["4. If the eligible agency will award reserve funds to eligible recipients under section 112(c) of Perkins V"]),
     "tx-perkins-plan-b": ("texas", ["Text Box 1: Statutory Requirements for State plan Consultation", "1. IN GENERAL.", "Text Box 2: Required Uses of State Leadership Funds"]),
     "tx-perkins-plan-c": ("texas", ["1. each eligible recipient will enhance academic achievement;", "6. If the eligible agency will award reserve funds"]),
@@ -241,3 +237,102 @@ def test_a_text_that_prints_an_escaped_entity_is_mirrored_as_printed_not_unescap
     raw = (b'<html><head><title>Plan: X - 0a1b2c3d-0a1b-0a1b-0a1b-0a1b2c3d4e5f | WIOA State Plan Portal</title></head>'
            b'<body><h3>a. Block</h3><div class="plan-answer__value"><p>Use &amp;lt;b&amp;gt; for bold</p></div></div></body></html>')
     assert dol_portal.portal_blocks_to_text(raw).splitlines()[-1] == "Use &lt;b&gt; for bold"
+
+
+# ---- #97 part 1: retyped prompts and prompts of another block -----------------------------------------------------
+
+def test_a_prompt_the_state_retyped_with_career_technical_education_for_cte_is_dropped():
+    """Ohio's block d sets the Guide's three quality-indicator options in bold with its own letters (`a.`) and writes
+    `career-technical education` where the Guide's prompt has `CTE`; the Guide's `An explanation for the State determined levels
+    ...` follows the state's public-comment sentence in the same paragraph, after a line break."""
+    lines = lines_of("oh-perkins-plan-d")
+    assert not [l for l in lines if l.startswith(("a. the percentage of career-technical education concentrators",
+                                                  "b. the percentage of career-technical education concentrators",
+                                                  "c. the percentage of career-technical education concentrators"))]
+    # the state's own words around them stay whole
+    assert not [l for l in lines if l.startswith("b. an explanation for the State determined levels")]
+    assert any(l.startswith("The public comment period for the State-determined levels of performance opened on December 5, 2023") for l in lines)
+    assert any(l.startswith("The following tables provide a summary description of the baseline") for l in lines)
+    assert any(l.startswith("The State of Ohio will use the percentage of Career-Technical Education concentrators") for l in lines)
+
+
+def test_a_short_heading_that_spells_cte_out_is_not_taken_for_a_prompt():
+    """Georgia's block b heads a sub-item `ii. expand access to career-technical education for special populations;`
+    (the Guide prints `CTE`): nine words, too few to tell a retyped prompt from the state's own heading."""
+    assert "ii. expand access to career-technical education for special populations;" in lines_of("ga-perkins-plan-b")
+
+
+def test_a_prompt_of_another_block_pasted_into_the_answer_is_dropped():
+    """Pennsylvania's block c (fiscal responsibility) pastes the Guide's block d prompts (`(1) Identify and include at least
+    one (1) of the following indicators ...`, `(5) Describe the procedure ...`, Text Box 7's list) into its answer. The portal
+    prints block c's own prompt only, so the reader compares a block with the prompts every held portal page prints."""
+    lines = lines_of("pa-perkins-plan-c")
+    for opening in ("(1) Identify and include at least one (1) of the following indicators", "(A) the percentage of CTE concentrators",
+                    "(5) Describe the procedure the eligible agency adopted", "(8) Describe how the eligible agency will address disparities"):
+        assert not [l for l in lines if l.startswith(opening)], opening
+    # Pennsylvania's own words about the fiscal answer stay
+    assert any(l.startswith("Steel Center for Career and Technical Education |") for l in lines)
+
+
+def test_the_guide_prompts_the_reader_knows_are_the_ones_the_held_portal_pages_print():
+    """`src/plan_guide_prompts.txt` is not typed: it is every block of the Guide's prompt that a held portal page prints apart
+    from the answer (`div.plan-description`) at five words or more, as `dol_portal._segments` reads them. A page re-fetched with a
+    new prompt fails here until the file is written again (`dol_portal.write_guide_prompts()`)."""
+    pages = [p.read_bytes() for p in sorted(SNAPSHOTS.glob("*.html")) if b"plan-description" in p.read_bytes()]
+    assert pages
+    assert dol_portal.guide_prompts_from(pages) == dol_portal.GUIDE_PROMPTS
+    assert len(dol_portal.GUIDE_PROMPTS) > 100
+
+
+def test_a_paragraph_whose_every_sentence_is_a_sentence_of_the_prompt_is_dropped_though_the_state_added_one():
+    """Pennsylvania's block b pastes the Guide's item G with a sentence of its own making inserted: `See Text Box 3 for the
+    requirements of the comprehensive local needs assessment` where the Guide prints `Text Box 5` (the state wrote both). Each
+    sentence is a sentence of the Guide's prompt, as near as the state's retyping left it; the state's `See Appendix D.` after it stays."""
+    lines = lines_of("pa-perkins-plan-b")
+    assert not [l for l in lines if l.startswith("G. Include a copy of the comprehensive local needs assessment")]
+    assert "See Appendix D." in lines
+    assert "See Appendix C for the Postsecondary Local Application template." in lines
+
+
+_LIFTED = {"oh-perkins-plan-d": "ohio", "pa-perkins-plan-b": "pennsylvania"}
+_RESERVE_FUNDS = "If the eligible agency will award reserve funds to eligible recipients under section 112(c) of Perkins V"
+
+
+def test_pennsylvania_block_c_still_carries_the_reserve_funds_prompt_so_it_stays_a_stub():
+    """No portal page prints the Guide's section 112(c) reserve-funds prompt, so the filter cannot match it; Pennsylvania's block c
+    holds it as `8. If the eligible agency will award ...` (italic paragraph, then the state's answer). The block stays a stub
+    until the owner decides what is done with that prompt (it is also in sd, tx, va block c and three held documents)."""
+    root = Path(__file__).resolve().parent.parent
+    assert any(l.startswith("8. " + _RESERVE_FUNDS) for l in lines_of("pa-perkins-plan-c"))
+    entry = next(s for s in yaml.safe_load((root / "_meta" / "sources" / "pennsylvania.yml").read_text(encoding="utf-8"))["sources"]
+                 if s["id"] == "pa-perkins-plan-c")
+    assert entry.get("stub") is True
+    assert "112(c)" in entry["stub_reason"] and "(d) Accountability for Results" in entry["stub_reason"]
+    assert not (root / "perkins-plans" / "pennsylvania" / "pa-perkins-plan-c.md").exists()
+
+
+@pytest.mark.parametrize("sid", sorted(_LIFTED))
+def test_a_lifted_block_holds_no_reserve_funds_prompt(sid):
+    """The independent check below measures only against prompts a portal page prints; this one names a Guide prompt none prints."""
+    assert not [l for l in lines_of(sid) if _RESERVE_FUNDS in l]
+
+
+@pytest.mark.parametrize("sid", sorted(_LIFTED))
+def test_a_block_the_reader_now_reads_clean_is_a_document_and_holds_no_long_run_of_the_guides_words(sid):
+    """The two blocks (#97) that held back only for retyped or other-block prompts are documents. Checked apart from the filter's own
+    rules: no line of the text has a run of 25 words or more in common with the prompts the held portal pages print (the largest
+    run left is 24 words, Ohio's `Note: Each eligible recipient shall agree ...`, which quotes the statute's Text Box 8 in the state's
+    own paragraph; a pasted prompt is 20 to 160 words and was found at its whole length)."""
+    import difflib
+    import re
+    root = Path(__file__).resolve().parent.parent
+    state = _LIFTED[sid]
+    entry = next(s for s in yaml.safe_load((root / "_meta" / "sources" / f"{state}.yml").read_text(encoding="utf-8"))["sources"] if s["id"] == sid)
+    assert not entry.get("stub") and (root / "perkins-plans" / state / f"{sid}.md").is_file()
+    short = lambda words: re.sub(r"\bcareer (?:and )?technical education\b", "cte", " ".join(words)).split()
+    guide = short(" ".join(dol_portal.GUIDE_PROMPTS).split())
+    for line in dol_portal.portal_to_text(page(sid), dol_portal.OverlapPrompt()).splitlines():
+        words = short(dol_portal._words(line))
+        if len(words) >= 25:
+            run = max(b.size for b in difflib.SequenceMatcher(None, words, guide, autojunk=False).get_matching_blocks())
+            assert run < 25, line
