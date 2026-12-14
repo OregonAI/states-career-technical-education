@@ -36,7 +36,7 @@ from corpus_toolkit.repo import parse_frontmatter
 from corpus_toolkit.sources.fetch import UNSUPPORTED, FetchError, Fetcher, sniff
 from corpus_toolkit.sources.snapshots import record_snapshot, retrieved_date
 
-from src import states
+from src import perkins_links, states
 from src.html_reader import UndecodableBytes
 from src.ingest_common import CONFIG, ROOT, _printed_version
 from corpus_toolkit.docx_to_text import same_words
@@ -184,12 +184,24 @@ def frontmatter_for(src: dict, fmt: str, text: str, snap, path: Path, config=CON
         "conversion_notes": conversion_notes(src, fmt, text),
         "maintainer": src.get("maintainer", ""),
         "relationships": {"implements": [], "implemented_by": [],
-                          "references_external": [], "related": [], "supersedes": []},
+                          "references_external": perkins_links.links_for(text), "related": [], "supersedes": []},
         "tags": list(src["tags"]),
     }
     if src.get("erf_id"):          # the matching executive-regulatory-frameworks record(s): one id or a list
         fm["erf_id"] = src["erf_id"]
     return fm
+
+
+def link_problems(sid: str, fm: dict, text: str) -> list[str]:
+    """The Perkins Act links (issue #141) are derived from the document's own text: report a document whose
+    federal-reference links are not exactly the ones its text cites."""
+    have = [e for e in (fm.get("relationships") or {}).get("references_external") or []
+            if e.startswith(perkins_links.PREFIX)]
+    want = perkins_links.links_for(text)
+    if have == want:
+        return []
+    return [f"{sid}: references_external has federal-reference links {have}, its text cites {want} "
+            f"(run python3 src/perkins_links.py)"]
 
 
 def ingest(src: dict, fetcher: Fetcher, refetch: bool, config=CONFIG) -> Path:
@@ -261,6 +273,7 @@ def check(sources, config=CONFIG) -> list[str]:
         if body.strip() != body_for(src, text, notes, config).strip():
             problems.append(f"{sid}: document body differs from what the ingester derives "
                             f"from the snapshot and seed entry")
+        problems += link_problems(sid, fm, text)
         eff, version = doc_dates(src, text)
         for key, want in (("effective_date", eff), ("source_version", version),
                           ("source_format", fmt), ("conversion_notes", notes),

@@ -26,7 +26,8 @@ maintainer: ''
 relationships:
   implements: []
   implemented_by: []
-  references_external: []
+  references_external:
+  - federal-reference:20-usc-2302
   related: []
   supersedes: []
 tags:

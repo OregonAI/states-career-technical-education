@@ -34,3 +34,8 @@
 - **Shared tests do not pin today's counts.** A state's PR adds files only (CLAUDE.md, Workflow).
 - Search, filters, `compare` and `coverage` are toolkit features: build them in `OregonAI/corpus-toolkit`
   and move this repo's pin.
+- **Perkins Act links (#141) are derived from the document's own text** by `src/perkins_links.py` (cites by the Act's
+  section number beside its name, and 20 U.S.C. cites; never from a plan block's position). `ingest.frontmatter_for`
+  writes them, `ingest --check` fails a document whose links differ, `python3 src/perkins_links.py` rewrites the
+  frontmatter of ingested documents (the text is not touched). The section list `_meta/perkins-act-sections.yml` is
+  generated from a checkout of OregonAI/federal-reference with `--refresh PATH` and records its commit.
