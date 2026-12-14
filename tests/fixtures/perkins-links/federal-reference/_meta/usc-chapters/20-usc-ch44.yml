@@ -1,0 +1,9 @@
+# A subset of federal-reference _meta/usc-chapters/20-usc-ch44.yml (release point 119-154), enough for the mapping tests.
+release_point: "119-154"
+printed:
+  - section: "2306a"
+    act_section: "8"
+  - section: "2308"
+    act_section: null
+  - section: "2342"
+    act_section: "122"
