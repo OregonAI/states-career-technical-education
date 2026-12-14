@@ -3,7 +3,8 @@ federal-reference), the mapping file it reads (`_meta/perkins-act-sections.yml`)
 are written and checked (`src.ingest.frontmatter_for` / `check`, and `perkins_links.apply_to_file`, the offline
 pass for documents already ingested).
 
-Every sentence below is a real sentence of the document named beside it (issue #141). Expected ids are literals
+Every sentence below is a real sentence of the document named beside it (issue #141), except the cases whose
+name starts with "made-up", which are written to pin a rule the corpus does not yet exercise. Expected ids are literals
 read from federal-reference's own frontmatter (`act_section`, `citation`), never computed from the mapping."""
 import re
 import shutil
@@ -89,7 +90,7 @@ def test_the_committed_mapping_carries_the_ids_the_issue_names():
     ("fl-perkins-plan-b", "professional development as defined in Perkins V Section 3(40) for staff", ["20-usc-2302"]),
     ("ga-tcsg-perkins-local-application-handbook", "Perkins V Local Application\n\nSEC. 134. [20 U.S.C. 2354] LOCAL APPLICATION", ["20-usc-2354"]),
     ("ct-perkins-plan-app-k", "Section 3(48) of the Perkins V law, in CCP with high quality", ["20-usc-2302"]),
-    ("alaska-style-wrapped", "in accordance with Section\n    122 of Perkins V. Ten percent", ["20-usc-2342"]),
+    ("made-up: wrapped line", "in accordance with Section\n    122 of Perkins V. Ten percent", ["20-usc-2342"]),
 ])
 def test_a_section_number_the_text_ties_to_perkins_in_the_same_phrase_is_linked(doc, sentence, want):
     assert refs(sentence) == [f"federal-reference:{i}" for i in want], doc
@@ -127,9 +128,13 @@ def test_a_cite_to_a_section_federal_reference_does_not_hold_is_reported_not_lin
     ("mn-perkins-plan-c", "is outlined in Section 4 of the Minnesota Perkins V Operational Guide. Minnesota State partners"),
     ("ny-perkins-plan-a", "(as such term is defined in section 101(a)(4) of title 10, United States Code)"),
     ("co-cte-administrators-handbook", "as further outlined in section 12.8. 10.12.1 Complaint Procedures"),
-    ("or-cte-policy-guidebook", "According to Section 2 of the Perkins IV Act-with language as amended by"),
-    ("or-cte-policy-guidebook", "as amended by Section 6 of Perkins\n   V-the purpose of the Act is to develop"),
-    ("vt-perkins-plan-approval-letter-2020", "a Perkins V plan must meet section 122, and the State's own Section 12 applies"),
+    ("or-cte-policy-guidebook", "According to Section 2 of the Perkins IV Act—with language as amended by"),
+    ("or-cte-policy-guidebook", "as amended by Section 6 of Perkins\n   V—the purpose of the Act is to develop"),
+    ("made-up: state section beside Perkins", "a Perkins V plan must meet section 122, and the State's own Section 12 applies"),
+    ("made-up: older Act", "under section 135 of Perkins III the State shall"),
+    ("made-up: older Act", "under section 135 of Perkins II the State shall"),
+    ("made-up: 1984 Act", "Section 113 of the Perkins Act of 1984 requires"),
+    ("made-up: regulations", "Section 3 of the Perkins V regulations defines"),
     ("ak-perkins-plan-c", "Alaska will distribute the funds allocated in Section 111 of the Act to districts"),   # "the Act" never defined
 ])
 def test_a_section_number_that_is_not_the_perkins_acts_is_not_linked(doc, sentence):

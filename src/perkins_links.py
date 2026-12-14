@@ -135,8 +135,9 @@ _ACT = (r"(?:the\s+)?(?:federal\s+)?(?:"
         r"Carl\s+D\.\s+Perkins\s+(?:Career\s+and\s+Technical\s+Education\s+)?(?:Improvement\s+)?Act(?:\s+of\s+2006)?"
         r"|Strengthening\s+Career\s+and\s+Technical\s+Education\s+for\s+the\s+21\s?st\s+Century\s+Act"
         r"|Perkins(?:\s+V)?(?:\s+(?:Act|law|legislation))?)")
-# what may not follow the Act's name: "Perkins IV", or a title that goes on ("Perkins V Operational Guide")
-_TAIL = r"(?!\s+(?:IV|V)\b)(?![ \t]+(?!Sections?\b|Sec\b)[A-Z][a-z])"
+# what may not follow the Act's name: an older Act ("Perkins III", "Perkins Act of 1984"), its regulations, or a
+# title that goes on ("Perkins V Operational Guide")
+_TAIL = r"(?!\s+(?:I{1,3}|IV|V)\b)(?!\s+of\s+19\d\d\b)(?!\s+regulations?\b)(?![ \t]+(?!Sections?\b|Sec\b)[A-Z][a-z])"
 _OF_ACT = re.compile(rf"{_SEC}\s+(?P<n>{_LIST})\s+of\s+{_ACT}{_TAIL}")
 _ACT_SEC = re.compile(rf"\b(?:{_ACT})\s*,?\s*{_SEC}\s+(?P<n>{_LIST})(?!\s*:)"
                       rf"(?!\s+of\s+(?!(?:the\s+)?(?:federal\s+)?(?:Carl|Perkins|Strengthening)))")
