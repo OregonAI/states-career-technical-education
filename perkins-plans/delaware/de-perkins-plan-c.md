@@ -31,7 +31,12 @@ maintainer: ''
 relationships:
   implements: []
   implemented_by: []
-  references_external: []
+  references_external:
+  - federal-reference:20-usc-2322
+  - federal-reference:20-usc-2351
+  - federal-reference:20-usc-2352
+  - federal-reference:20-usc-2353
+  - federal-reference:20-usc-2391
   related: []
   supersedes: []
 tags:

@@ -36,6 +36,7 @@ relationships:
   implemented_by: []
   references_external:
   - federal-reference:20-usc-2342
+  - federal-reference:20-usc-2344
   related: []
   supersedes: []
 tags:
