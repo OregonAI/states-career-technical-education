@@ -1,8 +1,8 @@
 {
  "corpus": "states-career-technical-education",
  "n_nodes": 1833,
- "n_edges": 284,
- "n_edges_external": 282,
+ "n_edges": 328,
+ "n_edges_external": 326,
  "nodes": [
   {
    "id": "ak-as-14-17-420",
@@ -11180,6 +11180,11 @@
    "to": "federal-reference:20-usc-2342"
   },
   {
+   "from": "al-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2351"
+  },
+  {
    "from": "al-perkins-plan-d",
    "type": "references_external",
    "to": "federal-reference:20-usc-2323"
@@ -11190,9 +11195,54 @@
    "to": "federal-reference:20-usc-2354"
   },
   {
+   "from": "ak-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2321"
+  },
+  {
+   "from": "ak-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2342"
+  },
+  {
+   "from": "ak-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2351"
+  },
+  {
+   "from": "ak-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2352"
+  },
+  {
+   "from": "ak-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2353"
+  },
+  {
    "from": "ak-perkins-plan-cover",
    "type": "references_external",
    "to": "federal-reference:20-usc-2342"
+  },
+  {
+   "from": "ar-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2351"
+  },
+  {
+   "from": "ar-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2352"
+  },
+  {
+   "from": "co-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2322"
+  },
+  {
+   "from": "co-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2351"
   },
   {
    "from": "co-perkins-plan-c",
@@ -11265,6 +11315,51 @@
    "to": "federal-reference:20-usc-2391"
   },
   {
+   "from": "de-perkins-plan-a",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2322"
+  },
+  {
+   "from": "de-perkins-plan-a",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2342"
+  },
+  {
+   "from": "de-perkins-plan-b",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2354"
+  },
+  {
+   "from": "de-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2322"
+  },
+  {
+   "from": "de-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2351"
+  },
+  {
+   "from": "de-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2352"
+  },
+  {
+   "from": "de-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2353"
+  },
+  {
+   "from": "de-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2391"
+  },
+  {
+   "from": "de-perkins-plan-d",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2353"
+  },
+  {
    "from": "dc-perkins-plan-app-c",
    "type": "references_external",
    "to": "federal-reference:20-usc-2355"
@@ -11278,6 +11373,16 @@
    "from": "dc-perkins-plan-app-g",
    "type": "references_external",
    "to": "federal-reference:20-usc-2301"
+  },
+  {
+   "from": "dc-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2321"
+  },
+  {
+   "from": "dc-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2351"
   },
   {
    "from": "fl-perkins-plan-a",
@@ -11297,12 +11402,22 @@
   {
    "from": "fl-perkins-plan-b",
    "type": "references_external",
+   "to": "federal-reference:20-usc-2323"
+  },
+  {
+   "from": "fl-perkins-plan-b",
+   "type": "references_external",
    "to": "federal-reference:20-usc-2354"
   },
   {
    "from": "fl-perkins-plan-b",
    "type": "references_external",
    "to": "federal-reference:20-usc-2355"
+  },
+  {
+   "from": "fl-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2322"
   },
   {
    "from": "fl-perkins-plan-c",
@@ -11345,6 +11460,26 @@
    "to": "federal-reference:20-usc-2354"
   },
   {
+   "from": "id-perkins-plan-b",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2322"
+  },
+  {
+   "from": "id-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2321"
+  },
+  {
+   "from": "id-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2351"
+  },
+  {
+   "from": "id-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2354"
+  },
+  {
    "from": "il-perkins-plan-app-j",
    "type": "references_external",
    "to": "federal-reference:20-usc-2355"
@@ -11353,6 +11488,11 @@
    "from": "il-perkins-plan-b",
    "type": "references_external",
    "to": "federal-reference:20-usc-2302"
+  },
+  {
+   "from": "il-perkins-plan-b",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2321"
   },
   {
    "from": "il-perkins-plan-b",
@@ -11370,6 +11510,11 @@
    "to": "federal-reference:20-usc-2342"
   },
   {
+   "from": "in-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2352"
+  },
+  {
    "from": "ia-perkins-plan-a",
    "type": "references_external",
    "to": "federal-reference:20-usc-2342"
@@ -11378,6 +11523,11 @@
    "from": "ia-perkins-plan-b",
    "type": "references_external",
    "to": "federal-reference:20-usc-2302"
+  },
+  {
+   "from": "ia-perkins-plan-b",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2322"
   },
   {
    "from": "ia-perkins-plan-b",
@@ -11435,6 +11585,11 @@
    "to": "federal-reference:20-usc-2302"
   },
   {
+   "from": "ky-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2321"
+  },
+  {
    "from": "ky-perkins-plan-iii",
    "type": "references_external",
    "to": "federal-reference:20-usc-2342"
@@ -11453,6 +11608,11 @@
    "from": "ma-perkins-plan",
    "type": "references_external",
    "to": "federal-reference:20-usc-2302"
+  },
+  {
+   "from": "ma-perkins-plan",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2321"
   },
   {
    "from": "ma-perkins-plan",
@@ -11585,6 +11745,11 @@
    "to": "federal-reference:20-usc-2342"
   },
   {
+   "from": "nj-perkins-plan-b",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2344"
+  },
+  {
    "from": "nj-perkins-plan-c",
    "type": "references_external",
    "to": "federal-reference:20-usc-2322"
@@ -11600,9 +11765,19 @@
    "to": "federal-reference:20-usc-2352"
   },
   {
+   "from": "nj-perkins-plan-front",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2302"
+  },
+  {
    "from": "ny-perkins-plan-a",
    "type": "references_external",
    "to": "federal-reference:20-usc-2301"
+  },
+  {
+   "from": "ny-perkins-plan-a",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2342"
   },
   {
    "from": "ny-perkins-plan-a",
@@ -11631,6 +11806,16 @@
   },
   {
    "from": "ny-perkins-plan-forms",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2342"
+  },
+  {
+   "from": "nd-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2321"
+  },
+  {
+   "from": "oh-perkins-plan-a",
    "type": "references_external",
    "to": "federal-reference:20-usc-2342"
   },
@@ -11730,9 +11915,29 @@
    "to": "federal-reference:20-usc-2342"
   },
   {
+   "from": "tn-perkins-plan-b",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2344"
+  },
+  {
    "from": "tn-perkins-plan-c",
    "type": "references_external",
    "to": "federal-reference:20-usc-2301"
+  },
+  {
+   "from": "tn-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2322"
+  },
+  {
+   "from": "tn-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2351"
+  },
+  {
+   "from": "tn-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2352"
   },
   {
    "from": "tn-perkins-plan-c",
@@ -11815,6 +12020,11 @@
    "to": "federal-reference:20-usc-2354"
   },
   {
+   "from": "wi-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2321"
+  },
+  {
    "from": "wy-perkins-plan-b",
    "type": "references_external",
    "to": "federal-reference:20-usc-2342"
@@ -11822,7 +12032,17 @@
   {
    "from": "wy-perkins-plan-c",
    "type": "references_external",
+   "to": "federal-reference:20-usc-2321"
+  },
+  {
+   "from": "wy-perkins-plan-c",
+   "type": "references_external",
    "to": "federal-reference:20-usc-2344"
+  },
+  {
+   "from": "wy-perkins-plan-c",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2352"
   },
   {
    "from": "wy-perkins-plan-d",
