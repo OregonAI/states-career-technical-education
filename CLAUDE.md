@@ -14,12 +14,12 @@ document cites its official source. The states held are the files in `_meta/sour
 
 ## Workflow
 
-Seed list approved by the owner → ingest → `env -u PYTHONPATH scripts/gates.sh` green → PR → owner review.
-Branch off `main`, one PR per issue, rebase to update (the org squash-merges). The owner merges.
+Seed list proposed → ingest (only what the list names) → `env -u PYTHONPATH scripts/gates.sh` green → PR → owner review.
+Branch off `main`, one PR per issue, rebase to update (the org squash-merges). The owner merges, and the merge is the approval.
 
-**One state = one PR of new files:** `_meta/sources/<state>.yml`, `src/states/<state>.py`,
-`tests/<state>/`, `tests/fixtures/<state>/`, the documents and snapshots, `changelog.d/<state>-*.md`.
-No other shared file is edited, with two exceptions: a state PR may add terms to the CTE term list in
+**A PR holds one state, or up to five (owner ruling, 2026-12-14).** Each state is one commit of new files:
+`_meta/sources/<state>.yml`, `src/states/<state>.py`, `tests/<state>/`, `tests/fixtures/<state>/`, the documents
+and snapshots, `changelog.d/<state>-*.md`; a final commit regenerates the generated files. No other shared file is edited, with two exceptions: a state PR may add terms to the CTE term list in
 `_meta/domain.yml` when its seed list relies on one (the owner approves that in the PR review), and the
 first state's PR sets `source_manifest_path: "_meta/sources"` in `_meta/corpus.yml` (it is `null` while
 there is no state file; a test fails if it is not set then). Then run `scripts/regen.sh`: it rebuilds the
@@ -32,7 +32,8 @@ every rebase run it again: it is the whole resolution of a conflict in any of th
 
 1. **Source or stop.** Every word of a document comes from the fetched official source.
    When a source is unreachable or unparseable, make the entry a stub and say so.
-2. **The owner approves the seed list before any fetch.** Nothing enters by crawling.
+2. **The owner's merge approves the seed list and its documents together (ruling, 2026-12-14).** An agent may
+   fetch what its proposed seed list names, through `make_fetcher`. Nothing enters by crawling; refusals become stubs.
 3. **This repo holds content, not shared code.** A feature another policy domain would
    need belongs in `OregonAI/corpus-toolkit`. Code here is this domain's ingester and checks.
    `perkins_plan` is declared in `corpus.yml`; no toolkit change.

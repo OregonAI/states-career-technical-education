@@ -23,7 +23,11 @@ disagreement. It records the federal-reference commit it read. Refresh when fede
 CHOICES THE OWNER CAN OVERRIDE (issue #141 reported them):
 - "et seq." links the section the cite names (2301), never the rest of the chapter; a range ("2301-2414")
   links its first section only.
-- "the Act" is Perkins only in a document that says so ("(Perkins V or the Act)", "(Act)" after the Act's name).
+- "the Act" is Perkins only in a document that says so ("(Perkins V or the Act)", "(Act)" after the Act's name),
+  or, by the owner's ruling of 2026-12-14, in a document whose doc_type is perkins_plan, where "section N of the
+  Act" and "the Act, section N" cite Perkins even though the plan never defines it. There it is not Perkins when
+  the plan defines "the Act" as another act, or names another act (WIOA, ESEA, the Rehabilitation Act, IDEA, an
+  older Perkins Act ...) within 200 characters before the cite. Other doc types are unchanged.
 - "Perkins IV" cites are left out: they cite the Act as it read before the current amendments.
 - A cite that follows a public law other than 109-270 or 115-224 is left out (a 1984 section 113 is not the
   Code's current 2323).
@@ -142,6 +146,16 @@ _OF_ACT = re.compile(rf"{_SEC}\s+(?P<n>{_LIST})\s+of\s+{_ACT}{_TAIL}")
 _ACT_SEC = re.compile(rf"\b(?:{_ACT})\s*,?\s*{_SEC}\s+(?P<n>{_LIST})(?!\s*:)"
                       rf"(?!\s+of\s+(?!(?:the\s+)?(?:federal\s+)?(?:Carl|Perkins|Strengthening)))")
 _OF_THE_ACT = re.compile(rf"{_SEC}\s+(?P<n>{_LIST})\s+of\s+the\s+Act\b")
+_THE_ACT_SEC = re.compile(rf"\bthe\s+Act\s*,?\s*{_SEC}\s+(?P<n>{_LIST})(?!\s*:)(?!\s+of\s+(?!the\s+Act\b))")
+# another act named just before a bare "the Act" in a Perkins plan: the Act may be that one
+_OTHER_ACT = re.compile(
+    r"\bWIOA\b|Workforce\s+Innovation|\bESEA\b|\bESSA\b|Every\s+Student\s+Succeeds|"
+    r"Elementary\s+and\s+Secondary\s+Education\s+Act|Rehabilitation\s+Act|\bIDEA\b|"
+    r"Individuals\s+with\s+Disabilities|Higher\s+Education\s+Act|\bHEA\b|Americans\s+with\s+Disabilities|"
+    r"Wagner|Perkins\s+(?:III|IV)\b|Perkins[^.]{0,60}(?:1984|1990|1998)|Vocational\s+and\s+Applied\s+Technology|"
+    r"Trade\s+Adjustment|\bFERPA\b|Social\s+Security\s+Act|Adult\s+Education\s+and\s+Family\s+Literacy", re.I)
+_OTHER_ACT_WINDOW = 200
+PLAN = "perkins_plan"
 _DEFINES = re.compile(r"\((?:[^()]{0,80}?\bor\s+)?(?:the\s+)?[“\"]?(?:the\s+)?Act[”\"]?\s*\)")
 _DEFINES_CONTEXT = re.compile(r"Perkins|21\s?st\s+Century|Career\s+and\s+Technical\s+Education")
 _USC = re.compile(r"\b20\s*U\s?\.?\s?S\s?\.?\s?(?:C\s?\.?|Code)(?:A\.?)?\s*(?:§{1,2}|(?i:sec(?:tions?)?\.?))?\s*"
@@ -163,14 +177,29 @@ def _amended_by(text: str, at: int) -> bool:
     return bool(re.search(r"amended\s+by\s+$", text[max(0, at - 30):at], re.I))
 
 
-def find_cites(text: str, mapping: Mapping | None = None) -> list[Cite]:
-    """Every cite of the Perkins Act in `text`, in text order, resolved or not."""
+def _defines_other_act(text: str) -> bool:
+    """Does the document define "the Act" as something that is not Perkins?"""
+    return any(not _DEFINES_CONTEXT.search(text[max(0, m.start() - 250):m.start()]) for m in _DEFINES.finditer(text))
+
+
+def _bare_act_is_perkins(text: str, at: int) -> bool:
+    return not _OTHER_ACT.search(text[max(0, at - _OTHER_ACT_WINDOW):at])
+
+
+def find_cites(text: str, mapping: Mapping | None = None, doc_type: str | None = None) -> list[Cite]:
+    """Every cite of the Perkins Act in `text`, in text order, resolved or not. `doc_type` is the document's own:
+    in a perkins_plan "the Act" is Perkins without a definition (owner ruling, 2026-12-14)."""
     mapping = mapping or load_mapping()
     found: list[tuple[int, Cite]] = []
-    rxs = [_OF_ACT, _ACT_SEC] + ([_OF_THE_ACT] if defines_act(text) else [])
+    defined = defines_act(text)
+    bare = doc_type == PLAN and not defined and not _defines_other_act(text)
+    rxs = ([_OF_ACT, _ACT_SEC] + ([_OF_THE_ACT] if defined else [])
+           + ([_THE_ACT_SEC] if defined and doc_type == PLAN else []) + ([_OF_THE_ACT, _THE_ACT_SEC] if bare else []))
     for rx in rxs:
         for m in rx.finditer(text):
             if _amended_by(text, m.start()):
+                continue
+            if bare and rx in (_OF_THE_ACT, _THE_ACT_SEC) and not _bare_act_is_perkins(text, m.start()):
                 continue
             for n in _numbers(m.group("n")):
                 found.append((m.start(), Cite("act-section", re.sub(r"\s+", " ", m.group(0)), n,
@@ -190,10 +219,10 @@ def find_cites(text: str, mapping: Mapping | None = None) -> list[Cite]:
     return [c for _, c in sorted(found, key=lambda x: x[0])]
 
 
-def links_for(text: str, mapping: Mapping | None = None) -> list[str]:
+def links_for(text: str, mapping: Mapping | None = None, doc_type: str | None = None) -> list[str]:
     """The `references_external` entries the text earns: distinct, in Code order."""
     mapping = mapping or load_mapping()
-    ids = {c.id for c in find_cites(text, mapping) if c.id}
+    ids = {c.id for c in find_cites(text, mapping, doc_type) if c.id}
     return [PREFIX + i for i in sorted(ids, key=mapping.order.__getitem__)]
 
 
@@ -229,7 +258,7 @@ def derived_entries(path: Path, mapping: Mapping | None = None) -> tuple[list[st
     fm, body = parse_frontmatter(path)
     have = list((fm.get("relationships") or {}).get("references_external") or [])
     keep = [e for e in have if not e.startswith(PREFIX)]
-    return have, keep + links_for(full_text(body), mapping)
+    return have, keep + links_for(full_text(body), mapping, fm.get("doc_type"))
 
 
 def apply_to_file(path: Path, mapping: Mapping | None = None) -> bool:
@@ -258,7 +287,7 @@ def survey(mapping: Mapping | None = None) -> str:
     per_id, unresolved, linked = Counter(), [], 0
     for path in _documents():
         fm, body = parse_frontmatter(path)
-        cites = find_cites(full_text(body), mapping)
+        cites = find_cites(full_text(body), mapping, fm.get("doc_type"))
         ids = {c.id for c in cites if c.id}
         linked += bool(ids)
         per_id.update(ids)

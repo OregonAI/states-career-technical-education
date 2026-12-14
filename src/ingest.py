@@ -184,7 +184,7 @@ def frontmatter_for(src: dict, fmt: str, text: str, snap, path: Path, config=CON
         "conversion_notes": conversion_notes(src, fmt, text),
         "maintainer": src.get("maintainer", ""),
         "relationships": {"implements": [], "implemented_by": [],
-                          "references_external": perkins_links.links_for(text), "related": [], "supersedes": []},
+                          "references_external": perkins_links.links_for(text, doc_type=src["doc_type"]), "related": [], "supersedes": []},
         "tags": list(src["tags"]),
     }
     if src.get("erf_id"):          # the matching executive-regulatory-frameworks record(s): one id or a list
@@ -197,7 +197,7 @@ def link_problems(sid: str, fm: dict, text: str) -> list[str]:
     federal-reference links are not exactly the ones its text cites."""
     have = [e for e in (fm.get("relationships") or {}).get("references_external") or []
             if e.startswith(perkins_links.PREFIX)]
-    want = perkins_links.links_for(text)
+    want = perkins_links.links_for(text, doc_type=fm.get("doc_type"))
     if have == want:
         return []
     return [f"{sid}: references_external has federal-reference links {have}, its text cites {want} "

@@ -34,6 +34,7 @@ relationships:
   implements: []
   implemented_by: []
   references_external:
+  - federal-reference:20-usc-2322
   - federal-reference:20-usc-2351
   - federal-reference:20-usc-2352
   related: []

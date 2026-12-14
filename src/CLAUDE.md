@@ -35,7 +35,13 @@
 - Search, filters, `compare` and `coverage` are toolkit features: build them in `OregonAI/corpus-toolkit`
   and move this repo's pin.
 - **Perkins Act links (#141) are derived from the document's own text** by `src/perkins_links.py` (cites by the Act's
-  section number beside its name, and 20 U.S.C. cites; never from a plan block's position). `ingest.frontmatter_for`
-  writes them, `ingest --check` fails a document whose links differ, `python3 src/perkins_links.py` rewrites the
+  section number beside its name, and 20 U.S.C. cites; never from a plan block's position). "The Act" alone is Perkins
+  where the document defines it so, and, by the owner's ruling of 2026-12-14, in every document whose `doc_type` is
+  `perkins_plan` ("section N of the Act", "the Act, section N"), unless the plan defines "the Act" as another act or
+  names another act (WIOA, ESEA, the Rehabilitation Act, IDEA, an older Perkins Act) within 200 characters before
+  the cite (a plan that defines "the Act" as Perkins links both forms with no guard); every other doc type still needs
+  the Act named or defined. The ruling added 45 links to 28 plans (87 cites in 30 plans; no held plan trips the
+  other-act guard). `ingest.frontmatter_for`
+  writes the links, `ingest --check` fails a document whose links differ, `python3 src/perkins_links.py` rewrites the
   frontmatter of ingested documents (the text is not touched). The section list `_meta/perkins-act-sections.yml` is
   generated from a checkout of OregonAI/federal-reference with `--refresh PATH` and records its commit.
