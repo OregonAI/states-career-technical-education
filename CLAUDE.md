@@ -7,6 +7,7 @@ document cites its official source. The states held are the files in `_meta/sour
 - **What and why:** `docs/spec.md`. Its Corpus rules and Perkins plans sections are what every seed
   list and ingester follows; read them before seeding or fetching. Scope, inclusion test, CTE term list and tags:
   `_meta/domain.yml`. The owner's decisions behind the spec: issue #6.
+- **Adding a jurisdiction:** `docs/playbook-add-a-jurisdiction.md` (the procedure, step by step).
 - **Work queue:** GitHub issues on `OregonAI/states-career-technical-education` (`docs/agents/issue-tracker.md`).
 - **Folder rules** load when you work there: `_meta/`, `src/`, `docs/`, and
   `.claude/rules/documents.md` for the six content folders.
