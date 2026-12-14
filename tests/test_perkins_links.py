@@ -197,7 +197,7 @@ def test_the_act_in_a_perkins_plan_is_perkins_though_the_plan_never_defines_it(d
 
 
 @pytest.mark.parametrize("doc, doc_type, sentence", [
-    ("ak-perkins-plan-c", "policy", "Alaska will distribute the funds allocated in Section 111 of the Act to districts"),
+    ("made-up doc_type, real sentence of ak-perkins-plan-c", "policy", "Alaska will distribute the funds allocated in Section 111 of the Act to districts"),
     ("made-up: a procedure", "procedure", "as set out in the Act, Section 131(a), the district applies"),
     ("made-up: a statute", "statute", "the amount under section 131 of the Act shall be paid"),
     ("made-up: no doc_type", None, "the amount under section 131 of the Act shall be paid"),
@@ -210,14 +210,25 @@ def test_the_act_outside_a_perkins_plan_is_still_perkins_only_where_the_document
     "Section 504 of the Rehabilitation Act of 1973 applies, and funds under section 131 of the Act are allocated",
     "under section 116 of WIOA and section 113 of the Act, the State reports",
     "the Elementary and Secondary Education Act (ESEA) requires, and section 131 of the Act",
-    "services under the Individuals with Disabilities Education Act (IDEA) as set out in section 612 of the Act",
-    "the Workforce Innovation and Opportunity Act (WIOA), as described in the Act, section 101",
+    "services under the Individuals with Disabilities Education Act (IDEA) as set out in section 135 of the Act",
+    "the Workforce Innovation and Opportunity Act (WIOA), as described in the Act, section 131",
     "the Carl D. Perkins Vocational and Technical Education Act of 1998 ... section 135 of the Act",
     "as Perkins IV required in section 135 of the Act",
 ])
 def test_the_act_in_a_perkins_plan_that_follows_another_named_act_is_not_linked(sentence):
     # made-up: no held plan has another act named within 200 characters before a "the Act" cite (measured 2026-12-14)
     assert plan(sentence) == []
+
+
+def test_the_act_section_form_links_in_a_plan_that_defines_the_act_too():
+    # vt-perkins-plan-2020 defines "(Act)" and says "under the Act, Section 131(e) requires"
+    assert plan(VT_DEFINES + " ... under the Act, Section 131(e) requires") == ["federal-reference:20-usc-2351"]
+    assert pl.links_for(VT_DEFINES + " ... under the Act, Section 131(e) requires") == []   # other doc types unchanged
+
+
+def test_the_act_section_form_does_not_take_another_acts_section():
+    # made-up: the section belongs to another act named after it
+    assert plan("as the Act, section 131 of the Rehabilitation Act of 1973, provides") == []
 
 
 def test_the_act_in_a_perkins_plan_that_defines_it_as_another_act_is_not_perkins():

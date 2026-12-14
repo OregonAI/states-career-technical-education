@@ -146,7 +146,7 @@ _OF_ACT = re.compile(rf"{_SEC}\s+(?P<n>{_LIST})\s+of\s+{_ACT}{_TAIL}")
 _ACT_SEC = re.compile(rf"\b(?:{_ACT})\s*,?\s*{_SEC}\s+(?P<n>{_LIST})(?!\s*:)"
                       rf"(?!\s+of\s+(?!(?:the\s+)?(?:federal\s+)?(?:Carl|Perkins|Strengthening)))")
 _OF_THE_ACT = re.compile(rf"{_SEC}\s+(?P<n>{_LIST})\s+of\s+the\s+Act\b")
-_THE_ACT_SEC = re.compile(rf"\bthe\s+Act\s*,?\s*{_SEC}\s+(?P<n>{_LIST})(?!\s*:)")
+_THE_ACT_SEC = re.compile(rf"\bthe\s+Act\s*,?\s*{_SEC}\s+(?P<n>{_LIST})(?!\s*:)(?!\s+of\s+(?!the\s+Act\b))")
 # another act named just before a bare "the Act" in a Perkins plan: the Act may be that one
 _OTHER_ACT = re.compile(
     r"\bWIOA\b|Workforce\s+Innovation|\bESEA\b|\bESSA\b|Every\s+Student\s+Succeeds|"
@@ -193,7 +193,8 @@ def find_cites(text: str, mapping: Mapping | None = None, doc_type: str | None =
     found: list[tuple[int, Cite]] = []
     defined = defines_act(text)
     bare = doc_type == PLAN and not defined and not _defines_other_act(text)
-    rxs = [_OF_ACT, _ACT_SEC] + ([_OF_THE_ACT] if defined else []) + ([_OF_THE_ACT, _THE_ACT_SEC] if bare else [])
+    rxs = ([_OF_ACT, _ACT_SEC] + ([_OF_THE_ACT] if defined else [])
+           + ([_THE_ACT_SEC] if defined and doc_type == PLAN else []) + ([_OF_THE_ACT, _THE_ACT_SEC] if bare else []))
     for rx in rxs:
         for m in rx.finditer(text):
             if _amended_by(text, m.start()):
