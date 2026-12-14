@@ -40,7 +40,7 @@
   `perkins_plan` ("section N of the Act", "the Act, section N"), unless the plan defines "the Act" as another act or
   names another act (WIOA, ESEA, the Rehabilitation Act, IDEA, an older Perkins Act) within 200 characters before
   the cite; every other doc type still needs the Act named or defined. The ruling added 44 links to 27 plans (86 cites
-  in 29 plans; no held plan trips the other-act guard) `ingest.frontmatter_for`
-  writes them, `ingest --check` fails a document whose links differ, `python3 src/perkins_links.py` rewrites the
+  in 29 plans; no held plan trips the other-act guard). `ingest.frontmatter_for`
+  writes the links, `ingest --check` fails a document whose links differ, `python3 src/perkins_links.py` rewrites the
   frontmatter of ingested documents (the text is not touched). The section list `_meta/perkins-act-sections.yml` is
   generated from a checkout of OregonAI/federal-reference with `--refresh PATH` and records its commit.
