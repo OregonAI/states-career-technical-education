@@ -24,6 +24,7 @@ Oregon is next, then Washington, Wisconsin and Minnesota. [STATUS.md](STATUS.md)
 | [CLAUDE.md](CLAUDE.md) | Rules for agents working here |
 | [llms.txt](llms.txt) | Machine-readable index |
 | [STATUS.md](STATUS.md) | Generated health: freshness, coverage |
+| [docs/playbook-add-a-jurisdiction.md](docs/playbook-add-a-jurisdiction.md) | How a jurisdiction is added, from what the waves did |
 | [docs/research/](docs/research/) | Prior art, source availability, domain taxonomy |
 
 ## Local setup
