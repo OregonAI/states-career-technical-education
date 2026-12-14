@@ -22,8 +22,8 @@ is asked to know, compare or report (`docs/research/05-analyst-questions.md`).
 
 ## Scope
 
-**States.** The files in `_meta/sources/`, one per jurisdiction. The owner approves a new jurisdiction in its own PR;
-the seed file is the approval gate.
+**States.** The files in `_meta/sources/`, one per jurisdiction. The owner approves a new jurisdiction by merging its PR (ruling, 2026-12-14);
+the seed file is what the merge approves.
 - **Pilot:** Oregon, Washington, Wisconsin, Minnesota. Each governs CTE differently:
   - Oregon splits it between the K-12 agency and HECC;
   - in Washington the Perkins agency is a workforce board;
@@ -140,7 +140,9 @@ refer to it. The rules are kept in the shared register, OregonAI/.github#11. For
 ## Corpus rules
 
 1. **Seed list per state.** Every document enters through a seed list that an agent proposes and the owner
-   approves. Nothing enters by crawling. A seed entry names:
+   approves. Since the owner's ruling of 2026-12-14 the owner's merge is that approval: an agent may fetch what its
+   proposed list names, through `make_fetcher`, and the merge approves the list and the documents together.
+   Nothing enters by crawling. A seed entry names:
    - the instrument and its citation;
    - its official URL;
    - its instrument type;
@@ -247,6 +249,7 @@ No outside baseline is run: note 01 found no comparable tool, and Vaquill covers
 5. The test set: expected documents, then the check.
 6. Deploy.
 7. Rollout: the other 48 jurisdictions in waves of 12, three at a time, one PR per wave, following a playbook issue.
+   Ruled 2026-12-14: a PR holds up to five states, one commit per state and a final regenerate commit (see `docs/playbook-add-a-jurisdiction.md`).
    One ticket per state carries that state's plan location from note 06.
 
 ## Open

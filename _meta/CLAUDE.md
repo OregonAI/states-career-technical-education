@@ -14,8 +14,9 @@ instrument that state holds or is known to have. `corpus.yml` is toolkit configu
   official page and not seeded, with the reason). `src/check_seed_list.py` requires the record, refuses a
   url that is both seeded and left out, and refuses a left-out line beginning `id:` or `sha256:` (the
   toolkit edits those lines by regex).
-- **An entry exists before its document does.** Propose entries in a PR; the owner's merge is the approval
-  to fetch.
+- **An entry exists before its document does.** Propose entries in a PR. An agent may fetch what its
+  proposed list names, through `make_fetcher`; the owner's merge approves the list and the documents together
+  (ruling, 2026-12-14). Nothing else is fetched.
 - **Find every instrument, then list it.** For each state, in this order: the current Perkins plan (a
   combined plan's Perkins sections from the DOL WIOA portal, a Perkins-only plan from the eligible agency's
   own file); CTE statutes, secondary and postsecondary; CTE rules; executive orders in force on CTE; state

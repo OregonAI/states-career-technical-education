@@ -1,13 +1,14 @@
 # Playbook: adding one jurisdiction
 
-How a state, DC or territory is added to this corpus, as the rollout waves actually did it. It is proposed to replace the
+How a state, DC or territory is added to this corpus, as the rollout waves actually did it. It replaces the
 procedure text of issue #23 (spec, Build order step 7), which was written before the pilot and never updated.
 Each step can be checked. Evidence is cited by PR and issue number; where practice and #23 differ, the
-difference is listed at the end for the owner to rule on.
+difference is listed at the end, with the owner's ruling of 2026-12-14 where there is one.
 
 The rules this repo holds as rules are in `../CLAUDE.md` (Hard rules), `../src/CLAUDE.md`, `../_meta/CLAUDE.md`
 and `spec.md` (Perkins plans, Corpus rules). This file does not restate them; it says in what order they are
-applied and what the waves learned. A step marked **PROPOSAL** is not a rule until the owner says so.
+applied and what the waves learned. A step marked **PROPOSAL** is not a rule until the owner says so; the three
+rulings of 2026-12-14 (PR size, approval, done) are rules.
 
 State of the rollout, measured on `main`: 51 seed files in `_meta/sources/` (every jurisdiction but Puerto Rico,
 which has none because no fetched page printed an official address, #94). Nothing else is left to "start":
@@ -17,12 +18,12 @@ every later change to a jurisdiction is a follow-up to its ticket, built the sam
 
 - [ ] **The ticket exists** (`Add <jurisdiction>: seed list and ingest`) and carries the leads from
   `research/06-current-plan-sweep.md`. Leads are for discovery; no title, citation, date or URL is copied from them (#23, #84).
-- [ ] **The seed list is the owner's to approve, before a fetch.** Hard rule 2; `_meta/CLAUDE.md`: "An entry
-  exists before its document does. Propose entries in a PR; the owner's merge is the approval to fetch."
-  Where the owner approves a host or a route in a comment or a ruling, the seed file's header records the
+- [ ] **The owner's merge approves the seed list and the documents together (ruling, 2026-12-14).** Hard rule 2;
+  `_meta/CLAUDE.md`. An agent may fetch what its proposed seed list names, through `make_fetcher`; nothing
+  enters by crawling, and a refusal becomes a stub. Where the owner approves a host or a route in a comment or a ruling, the seed file's header records the
   approval and the date (Montana's two hosts, #125; Connecticut and Illinois, #111).
-  - Practice did not always meet this: wave 1 (#84) was fetched "on the owner's instruction to run the wave
-    overnight, with approval to happen here", and says so. See "Differs from #23 as written".
+  - Wave 1 (#84) was fetched "on the owner's instruction to run the wave
+    overnight, with approval to happen here", and says so. The ruling of 2026-12-14 makes that the rule. See "Differs from #23 as written".
 - [ ] **An address that no fetched page prints is not requested.** Two waves had agents request addresses
   they had built or remembered (#93 and #94 say so; #93 says of its other states that none did): Michigan, Mississippi and Massachusetts (#93), Pennsylvania's mistyped PDF
   names (#94). Each was disclosed and some were dropped. A state that prints none gets no seed file and no
@@ -133,7 +134,7 @@ first fix path was a separate PR on shared code.
 
 ## 8. The PR
 
-- [ ] **One PR per group of jurisdictions, off `main`, one commit per state of only that state's files, then
+- [ ] **One PR per group of at most five jurisdictions (ruling, 2026-12-14), off `main`, one commit per state of only that state's files, then
   one regen commit** (#84). **One PR at a time:** open the next group only off `main`, not off an open PR. Rebase to update; the org squash-merges, so do not stack PRs. The owner merges.
 - [ ] **The PR body gives:** counts per jurisdiction by type; every stub with its reason, grouped; every
   left-out item the owner must rule on; blocked hosts; process incidents; new terms; what was checked and what
@@ -157,7 +158,7 @@ on 2026-12-11 and found four of them with remaining work: Minnesota #19, Alabama
 or one of the four things (Perkins plan blocks A to D, statutes, rules, agency policy or procedure) not held. From
 wave 1 on (#84) the wave PRs say `Refs` (#84: "not closed by this PR"; #94 to #96: "each stays open").
 
-**PROPOSAL (not a rule until the owner rules): a jurisdiction is done when**
+**Rule (owner ruling, 2026-12-14; it was this file's proposal): a jurisdiction is done when**
 
 1. the gate prints `ALL GATES PASSED` on the clean tree (as now); and
 2. for each of the four things, the seed file holds a document or says why none is held (a stub, or a `left_out:` item
@@ -179,10 +180,10 @@ The ticket is closed by the owner, not by the PR that merges it.
 | Four waves of 12 jurisdictions, A to D, by the lists in #23 | Eight first-pass PRs of 2 to 15 states, not in the alphabetical lists: 4 (#79, two pilot), 2 (#81), 5 (#84), 10 (#88), 15 (#93), 5 (#94), 5 (#95), 4 (#96); then single-state or small follow-ups (#107 New York, #111, #125, #131) | PR titles and bodies |
 | "Three at a time" | The PR bodies do not record concurrency; what they record is one worktree per state off `main` | #84 |
 | "One PR per wave", branches "combined" | Matches, with a PR that replaced others (#88 replaced #85 and #86; #93 replaced #92) | #88, #93 |
-| `CLAUDE.md`: "One state = one PR" | Wave PRs hold several states, one commit each plus one regen commit. The two rules are both in force and disagree | #84, `../CLAUDE.md` |
+| `CLAUDE.md`: "One state = one PR" | Wave PRs hold several states, one commit each plus one regen commit. Ruled 2026-12-14: a PR may hold several states, one commit per state plus a final regenerate commit, capped at five states; `../CLAUDE.md` now says so | #84, `../CLAUDE.md` |
 | "`scripts/regen.sh` runs after combining" | Matches; it is also the last commit and rerun after each rebase | #84, `../CLAUDE.md` |
-| "Owner approves the seed list before any fetch" (Hard rule 2) | Wave 1 was fetched on a standing overnight instruction, approval at the PR; the PR says so. Later wave bodies do not state when the approval was given | #84 |
-| "Done when `gates.sh` passes" | Not enough; see "Done" | #121 |
+| "Owner approves the seed list before any fetch" (Hard rule 2) | Wave 1 was fetched on a standing overnight instruction, approval at the PR; the PR says so. Later wave bodies do not state when the approval was given. Ruled 2026-12-14: the owner's merge is the approval; an agent may fetch what its proposed list names, through `make_fetcher`; the merge approves the list and the documents together | #84 |
+| "Done when `gates.sh` passes" | Not enough. Ruled 2026-12-14: the five-part rule in "Done" | #121 |
 | "Each jurisdiction has its own ticket ... closes" | Wave PRs used `Closes` for the first two (#79, #81), then `Refs` | #79, #81, #84 |
 | "Blocked hosts become stubs, with no workarounds" | Matches, and the owner then approved remedies case by case: chain supplements (#90, #106), the Excel reader (#106), Montana's hosts (#125) | cited |
 | Not in #23: shared reader fixes, the owner's rulings, the toolkit pin | Each became its own PR (#89, #106, #109, #115, #118, #123, #132, #133, #135; pins #91, #112, #113, #124, #136) | cited |
