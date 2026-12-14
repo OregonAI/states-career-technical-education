@@ -135,7 +135,7 @@ def test_a_cite_to_a_section_federal_reference_does_not_hold_is_reported_not_lin
     ("made-up: older Act", "under section 135 of Perkins II the State shall"),
     ("made-up: 1984 Act", "Section 113 of the Perkins Act of 1984 requires"),
     ("made-up: regulations", "Section 3 of the Perkins V regulations defines"),
-    ("ak-perkins-plan-c", "Alaska will distribute the funds allocated in Section 111 of the Act to districts"),   # "the Act" never defined
+    ("ak-perkins-plan-c", "Alaska will distribute the funds allocated in Section 111 of the Act to districts"),   # no doc_type given: "the Act" never defined
 ])
 def test_a_section_number_that_is_not_the_perkins_acts_is_not_linked(doc, sentence):
     assert refs(sentence) == [], doc
@@ -172,6 +172,94 @@ def test_the_act_is_not_perkins_where_the_document_never_says_so():
 
 def test_a_definition_that_names_another_act_does_not_make_the_act_perkins():
     assert refs('the Education Code (the “Act”). Section 135 of the Act applies') == []
+
+
+# ---- "the Act" in a Perkins plan (owner ruling of 2026-12-14) ----------------------------------------------------
+# In a document whose doc_type is perkins_plan, "section N of the Act" and "the Act, section N" cite the Perkins Act
+# even where the document never defines "the Act". Other doc types are unchanged. Sentences are real, from held
+# perkins_plan documents that never define "the Act", except "made-up" cases.
+
+def plan(text):
+    return pl.links_for(text, doc_type="perkins_plan")
+
+
+@pytest.mark.parametrize("doc, sentence, want", [
+    ("ak-perkins-plan-c", "Alaska will distribute the funds allocated in Section 111 of the Act to districts", ["2321"]),
+    ("tn-perkins-plan-c", "using the formula as outlined in section 131(a) of the Act.", ["2351"]),
+    ("tn-perkins-plan-c", "per Section 132 (b) of the Act. No postsecondary institution", ["2352"]),
+    ("fl-perkins-plan-c", "calculated based on Section 131 and Section 112 (c) of the Act. In Florida", ["2322", "2351"]),
+    ("al-perkins-plan-c", "Funds are allocated according to the formula given in the Act, Section 131(a)(1)(2). Based on", ["2351"]),
+    ("nj-perkins-plan-front", "is introduced in Section 3 of the Act and is", ["2302"]),
+    ("ct-perkins-plan-cover", "consistent with section 122(c) of Perkins V. Pursuant to section 122(b)(1) of the Act.", ["2342"]),
+])
+def test_the_act_in_a_perkins_plan_is_perkins_though_the_plan_never_defines_it(doc, sentence, want):
+    assert plan(sentence) == [f"federal-reference:20-usc-{i}" for i in want], doc
+
+
+@pytest.mark.parametrize("doc, doc_type, sentence", [
+    ("ak-perkins-plan-c", "policy", "Alaska will distribute the funds allocated in Section 111 of the Act to districts"),
+    ("made-up: a procedure", "procedure", "as set out in the Act, Section 131(a), the district applies"),
+    ("made-up: a statute", "statute", "the amount under section 131 of the Act shall be paid"),
+    ("made-up: no doc_type", None, "the amount under section 131 of the Act shall be paid"),
+])
+def test_the_act_outside_a_perkins_plan_is_still_perkins_only_where_the_document_says_so(doc, doc_type, sentence):
+    assert pl.links_for(sentence, doc_type=doc_type) == [], doc
+
+
+@pytest.mark.parametrize("sentence", [
+    "Section 504 of the Rehabilitation Act of 1973 applies, and funds under section 131 of the Act are allocated",
+    "under section 116 of WIOA and section 113 of the Act, the State reports",
+    "the Elementary and Secondary Education Act (ESEA) requires, and section 131 of the Act",
+    "services under the Individuals with Disabilities Education Act (IDEA) as set out in section 612 of the Act",
+    "the Workforce Innovation and Opportunity Act (WIOA), as described in the Act, section 101",
+    "the Carl D. Perkins Vocational and Technical Education Act of 1998 ... section 135 of the Act",
+    "as Perkins IV required in section 135 of the Act",
+])
+def test_the_act_in_a_perkins_plan_that_follows_another_named_act_is_not_linked(sentence):
+    # made-up: no held plan has another act named within 200 characters before a "the Act" cite (measured 2026-12-14)
+    assert plan(sentence) == []
+
+
+def test_the_act_in_a_perkins_plan_that_defines_it_as_another_act_is_not_perkins():
+    assert plan('the Education Code (the \u201cAct\u201d). Section 135 of the Act applies') == []
+
+
+def test_a_named_perkins_cite_in_a_plan_is_unchanged_by_the_ruling():
+    assert plan("section 122 of Perkins V and section 131 of the Act") == ["federal-reference:20-usc-2342",
+                                                                          "federal-reference:20-usc-2351"]
+
+
+def test_a_plan_the_ingester_writes_and_checks_links_the_act(tmp_path, monkeypatch):
+    from src import ingest
+    src = {"id": "xx-perkins-plan-c", "jurisdiction": "oregon", "title": "Demo", "doc_type": "perkins_plan",
+           "citation": "Demo 1", "url": "https://example.org/x", "tags": ["a"], "issuing_body": "", "why_relevant": "w"}
+
+    class Snap:
+        fresh = True
+        sha256 = "0" * 64
+        raw_path = tmp_path / "x"
+
+    monkeypatch.setattr(ingest, "conversion_notes", lambda *a: "notes")
+    monkeypatch.setattr(ingest, "doc_dates", lambda *a: (None, ""))
+    text = "funds under Section 111 of the Act to districts"
+    fm = ingest.frontmatter_for(src, "html", text, Snap(), tmp_path / "xx-perkins-plan-c.md")
+    assert fm["relationships"]["references_external"] == ["federal-reference:20-usc-2321"]
+    assert ingest.link_problems("xx-perkins-plan-c", fm, text) == []
+    assert ingest.link_problems("xx-perkins-plan-c", {**fm, "doc_type": "policy"}, text) != []
+
+
+def test_the_pass_links_the_act_in_a_plan_and_touches_nothing_else(tmp_path):
+    from corpus_toolkit.repo import parse_frontmatter
+    doc = tmp_path / "plan.md"
+    doc.write_text("---\nid: xx-plan\ndoc_type: perkins_plan\nrelationships:\n  implements: []\n"
+                   "  references_external: []\n  related: []\n---\n\n## Full text\n\n"
+                   "Funds under Section 111 of the Act go to districts.\n", encoding="utf-8")
+    before = doc.read_text()
+    assert pl.apply_to_file(doc) is True
+    after = doc.read_text()
+    assert after.replace("  references_external:\n  - federal-reference:20-usc-2321\n",
+                         "  references_external: []\n") == before
+    assert pl.apply_to_file(doc) is False
 
 
 # ---- cites by the U.S. Code ---------------------------------------------------------------------------------------
@@ -365,7 +453,7 @@ def test_every_committed_document_carries_exactly_the_links_its_text_cites():
     for path in content_files(config):
         fm, body = parse_frontmatter(path)
         have = (fm.get("relationships") or {}).get("references_external") or []
-        want = pl.links_for(pl.full_text(body))
+        want = pl.links_for(pl.full_text(body), doc_type=fm.get("doc_type"))
         if [h for h in have if h.startswith("federal-reference:")] != want:
             wrong.append(path.name)
     assert wrong == []
