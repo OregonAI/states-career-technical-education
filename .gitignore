@@ -31,9 +31,8 @@ credentials.json
 
 .DS_Store
 
-# The semantic-search artifact (vectors.i8.npy, chunks.jsonl, meta.json). Built on a GPU machine
-# and bind-mounted read-only at /repo/_meta/embeddings by platform-deploy; never committed and
-# never baked. It must be ignored: populating the mount would otherwise add `?? _meta/embeddings/`
-# to `git status --porcelain`, which is half of the FTS cache key, so the index stamped at image
-# build would be judged stale and rebuilt on the first request (same rule as oregon-kpm).
+# A local copy of the semantic-search index (vectors.i8.npy, chunks.jsonl, meta.json), for tools that
+# look for it in the tree (src/eval_questions.py --report). Never committed. The image builds its own
+# index into /embeddings, outside the tree (Dockerfile). Keep the line: populating this folder would
+# otherwise add `?? _meta/embeddings/` to `git status --porcelain`, half of the FTS cache key.
 _meta/embeddings/

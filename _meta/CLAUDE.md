@@ -67,10 +67,14 @@ instrument that state holds or is known to have. `corpus.yml` is toolkit configu
     each miss into "nothing returned" and "other documents returned" (only the second says anything about ranking).
     "Short headings" runs the research note's own short title of each question (for example
     "Secondary and postsecondary shares of Perkins formula funds") as a labelled sensitivity figure.
-  - The hybrid leg the issue asks for is not gated (CI has no embedder). It was run once on 2026-12-11 with embeddings
-    built locally (BAAI/bge-m3): 69 of 87 cells with the full question. To repeat it, build `_meta/embeddings` on the
-    GPU machine (`python3 -m corpus_toolkit.semantic.build --config _meta/corpus.yml --backend sentence-transformers`)
-    and run `--report`. Whether that rate meets spec Done item 1 is the owner's call.
+  - The hybrid leg the issue asks for is not gated (CI has no encoder). It was run on 2026-12-13 against the index
+    a real image build made on the static CPU model `minishlab/potion-retrieval-32M` (1,833 documents, 20,488
+    chunks, corpus-toolkit v1.41.0), on the full question at cut-off 5: 75 of 87 cells. An earlier run on
+    2026-12-11 with a hand-built BAAI/bge-m3 index (1,798 documents, toolkit v1.40) gave 69 of 87; the two differ in
+    model, toolkit and corpus size, so the gap is not a clean model comparison. To repeat it, copy `/embeddings` out of the built image
+    into `_meta/embeddings` (gitignored), run the shared static encoder, set `CORPUS_EMBEDDINGS_DIR` and
+    `CORPUS_SEMANTIC_ENCODER_URL`, and run `--report`; do not build an index by hand (the pin in `_meta/corpus.yml`
+    would not match it). Whether that rate meets spec Done item 1 is the owner's call.
   - Do not compare the full-question keyword rate with the sibling corpus's (states-government-it): its questions
     average 14 words and these average 33, so the two rates measure different queries.
 - `ligature-clearances.yml` records PDFs whose wide single-letter glyphs (a possible "tt" ligature read as "t") were
