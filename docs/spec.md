@@ -249,8 +249,8 @@ No outside baseline is run: note 01 found no comparable tool, and Vaquill covers
 5. The test set: expected documents, then the check.
 6. Deploy.
 7. Rollout: the other 48 jurisdictions in waves of 12, three at a time, one PR per wave, following a playbook issue.
-   Ruled 2026-12-14: a PR holds up to five states, one commit per state and a final regenerate commit (see `docs/playbook-add-a-jurisdiction.md`).
    One ticket per state carries that state's plan location from note 06.
+   Ruled 2026-12-14: a PR holds up to five states, one commit per state and a final regenerate commit (see `docs/playbook-add-a-jurisdiction.md`).
 
 ## Open
 

@@ -19,8 +19,7 @@ Branch off `main`, one PR per issue, rebase to update (the org squash-merges). T
 
 **A PR holds one state, or up to five (owner ruling, 2026-12-14).** Each state is one commit of new files:
 `_meta/sources/<state>.yml`, `src/states/<state>.py`, `tests/<state>/`, `tests/fixtures/<state>/`, the documents
-and snapshots, `changelog.d/<state>-*.md`; a final commit regenerates the generated files. More than five
-states go in a second PR, opened off `main`. No other shared file is edited, with two exceptions: a state PR may add terms to the CTE term list in
+and snapshots, `changelog.d/<state>-*.md`; a final commit regenerates the generated files. No other shared file is edited, with two exceptions: a state PR may add terms to the CTE term list in
 `_meta/domain.yml` when its seed list relies on one (the owner approves that in the PR review), and the
 first state's PR sets `source_manifest_path: "_meta/sources"` in `_meta/corpus.yml` (it is `null` while
 there is no state file; a test fails if it is not set then). Then run `scripts/regen.sh`: it rebuilds the
