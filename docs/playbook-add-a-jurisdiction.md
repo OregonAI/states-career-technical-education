@@ -1,6 +1,6 @@
 # Playbook: adding one jurisdiction
 
-How a state, DC or territory is added to this corpus, as the rollout waves actually did it. It replaces the
+How a state, DC or territory is added to this corpus, as the rollout waves actually did it. It is proposed to replace the
 procedure text of issue #23 (spec, Build order step 7), which was written before the pilot and never updated.
 Each step can be checked. Evidence is cited by PR and issue number; where practice and #23 differ, the
 difference is listed at the end for the owner to rule on.
@@ -23,8 +23,8 @@ every later change to a jurisdiction is a follow-up to its ticket, built the sam
   approval and the date (Montana's two hosts, #125; Connecticut and Illinois, #111).
   - Practice did not always meet this: wave 1 (#84) was fetched "on the owner's instruction to run the wave
     overnight, with approval to happen here", and says so. See "Differs from #23 as written".
-- [ ] **An address that no fetched page prints is not requested.** Waves 4 to 9 had agents request addresses
-  they had built or remembered: Michigan, Mississippi and Massachusetts (#93), Pennsylvania's mistyped PDF
+- [ ] **An address that no fetched page prints is not requested.** Two waves had agents request addresses
+  they had built or remembered (#93 and #94 say so; #93 says of its other states that none did): Michigan, Mississippi and Massachusetts (#93), Pennsylvania's mistyped PDF
   names (#94). Each was disclosed and some were dropped. A state that prints none gets no seed file and no
   request (Puerto Rico, #94); ask the owner for the address (#125 did, and the owner approved two hosts).
 
@@ -62,6 +62,8 @@ designation lists, then the index page for each as `watch_only`.
 - [ ] **Perkins plan source.** A combined plan comes from the DOL WIOA portal, cut to its Perkins sections; a
   Perkins-only plan comes from the agency's own file. Plan Guide prompt wording is not mirrored: a block that
   still carries it stays a stub, with the lines named (#94 Pennsylvania, #95 South Dakota and Texas, #132).
+- [ ] **Text that is not the page's words is not mirrored as if it were.** OCR under screenshots, ligature code
+  points and unlabelled scans are open as #120; a document carrying one is reported, not silently cleaned.
 - [ ] **A reader gap is not patched in the state.** See step 6.
 
 ## 4. Fetch
@@ -83,16 +85,17 @@ A stub is a seed entry with `stub: true`, `stub_reason` and a non-empty `issuing
 - [ ] **Blocked hosts are recorded, never worked around.** The first wave's table of host, what was seen
   (403 and a Cloudflare challenge, an incomplete TLS chain, a captcha page served as 200, a 500) and what is
   missing because of it is the model (#84). A remedy goes to the owner as a decision: TLS chain supplements for
-  Arkansas, Connecticut and Illinois hosts were approved and built (#90), as New York's was (#101).
+  Arkansas, Connecticut and Illinois hosts were approved and built (#90), as New York's was (#106; #101, the
+  first PR for it, was closed unmerged).
 - [ ] **Other true reasons seen in the waves:** script-loaded shell with no text (Alabama and Indiana codes,
   Montana's rules host, #125, #121); scanned PDF with no OCR (#121 Alaska); copy-protected file; blank form or
   template (out by type); `.doc` with no reader (25 stubs, #133); the ED portal, held only in ED's log-in portal (#11).
 - [ ] **A reason is re-checked when the snapshot is kept.** Stubs were lifted later without a fetch once a reader
-  could read the kept snapshot (#106, #128, #132, #133). A stub whose snapshot was not kept needs a fetch, and
+  could read the kept snapshot (#106, #132, #133). A stub whose snapshot was not kept needs a fetch, and
   is listed for one (#97, #103).
 - [ ] **A 404 is not a withdrawal.** Arizona's A.R.S. 15-781.01 answered 404; it was left out only because the
   Title 15 index of record lists no such row (`_meta/sources/arizona.yml`, `left_out`). Illinois's ICCB site
-  answered 404 on every request; the entry is a stub that says the site appears to have moved
+  answered 404 on the one request made to it; the entry is a stub that says the site appears to have moved
   (`_meta/sources/illinois.yml`). Before a document is removed or a source declared gone, read the listing of
   record and the number; a replacement is checked for what it says it replaces. (The last clause is
   **PROPOSAL**; the repo's rules say only "in force only".)
@@ -106,8 +109,7 @@ first fix path was a separate PR on shared code.
 
 - [ ] **A reader defect is fixed once, in the shared reader, test first,** with a fixture cut from a snapshot
   already in the repo: `html_reader.py`, `dol_portal.py`, `pdf_pages.py`, `perkins_pdf.py`, `ingest_common.py`; Word
-  and Excel readers are the toolkit's (Hard rule 9). Never in a state hook: #100, #108 and #116 each moved
-  private parsers, decodes and regex flatteners back onto the shared readers, because a private copy does not
+  and Excel readers are the toolkit's (Hard rule 9). Never in a state hook: issues #100, #108 and #116 (#116 is still open) each asked for private parsers, decodes and regex flatteners to move onto the shared readers (done in PRs #109, #115, #118 and #123), because a private copy does not
   receive the next fix and a replacing decode can write U+FFFD.
 - [ ] **A fix lists every document whose text changes, and the reason.** A document may change only where the new
   text is more faithful to the snapshot bytes: #135 changed 314 rows in nine documents, each a single leading space;
@@ -121,7 +123,7 @@ first fix path was a separate PR on shared code.
 
 - [ ] **Test first.** Failing test, then code (`../src/CLAUDE.md`). A check must be able to fail.
 - [ ] **A review separate from the build** read the seed list and re-derived documents from snapshot bytes (#79,
-  #84, #93 to #96, #107: Opus, code-review skill). A fix pass followed and, as the PR bodies say, was usually not
+  #84, #93 to #96, #107: Opus reviewers under the code-review skill; #79 used three, Standards, Spec and Records). A fix pass followed and, as the PR bodies say, was usually not
   reviewed again; say so in the PR.
 - [ ] **Regen is the last commit.** `env -u PYTHONPATH scripts/regen.sh`, then `git add -A`. After every rebase run
   it again; it is the whole resolution of a conflict in a generated file (`../CLAUDE.md`).
@@ -132,7 +134,7 @@ first fix path was a separate PR on shared code.
 ## 8. The PR
 
 - [ ] **One PR per group of jurisdictions, off `main`, one commit per state of only that state's files, then
-  one regen commit** (#84). Rebase to update; the org squash-merges, so do not stack PRs. The owner merges.
+  one regen commit** (#84). **One PR at a time:** open the next group only off `main`, not off an open PR. Rebase to update; the org squash-merges, so do not stack PRs. The owner merges.
 - [ ] **The PR body gives:** counts per jurisdiction by type; every stub with its reason, grouped; every
   left-out item the owner must rule on; blocked hosts; process incidents; new terms; what was checked and what
   was not (#84, #93, #94, #95, #96).
@@ -149,11 +151,11 @@ first fix path was a separate PR on shared code.
 
 What #23 says: "`scripts/gates.sh` passes on a clean tree after the wave is combined."
 
-What the waves show: that line was met by every wave PR, and four tickets were closed on it (#79 closed #17, #18,
-#36 and #38; #81 closed #24 and #25) while stubs and a missing instrument type remained. Issue #121 measured it
-on 2026-12-11: Minnesota #19, Alabama #24, Alaska #25 and Indiana #38 each had stubs that were not blank forms,
+What the waves show: that line was met by every wave PR, and six tickets were closed on it (#79 closed #17, #18,
+#36 and #38; #81 closed #24 and #25; pilot #77 closed #19). Issue #121 measured it
+on 2026-12-11 and found four of them with remaining work: Minnesota #19, Alabama #24, Alaska #25 and Indiana #38 each had stubs that were not blank forms,
 or one of the four things (Perkins plan blocks A to D, statutes, rules, agency policy or procedure) not held. From
-wave 1 on (#84) the wave PRs say `Refs`, "each stays open".
+wave 1 on (#84) the wave PRs say `Refs` (#84: "not closed by this PR"; #94 to #96: "each stays open").
 
 **PROPOSAL (not a rule until the owner rules): a jurisdiction is done when**
 
@@ -182,6 +184,6 @@ The ticket is closed by the owner, not by the PR that merges it.
 | "Owner approves the seed list before any fetch" (Hard rule 2) | Wave 1 was fetched on a standing overnight instruction, approval at the PR; the PR says so. Later wave bodies do not state when the approval was given | #84 |
 | "Done when `gates.sh` passes" | Not enough; see "Done" | #121 |
 | "Each jurisdiction has its own ticket ... closes" | Wave PRs used `Closes` for the first two (#79, #81), then `Refs` | #79, #81, #84 |
-| "Blocked hosts become stubs, with no workarounds" | Matches, and the owner then approved remedies case by case: chain supplements (#90, #101), the Excel reader (#106), Montana's hosts (#125) | cited |
-| Not in #23: shared reader fixes, the owner's rulings, the toolkit pin | Each became its own PR (#89, #106, #108, #115, #118, #132, #133, #135; pins #91, #112, #113, #124, #136) | cited |
+| "Blocked hosts become stubs, with no workarounds" | Matches, and the owner then approved remedies case by case: chain supplements (#90, #106), the Excel reader (#106), Montana's hosts (#125) | cited |
+| Not in #23: shared reader fixes, the owner's rulings, the toolkit pin | Each became its own PR (#89, #106, #109, #115, #118, #123, #132, #133, #135; pins #91, #112, #113, #124, #136) | cited |
 | Spec Build order step 7: "following a playbook issue" | The playbook is a file here (the sibling's playbook is its issue #13). `docs/CLAUDE.md` says "work items are GitHub issues, not files here": a procedure is not a work item, so the file is in `docs/`, named like the spec's own word for it | `docs/CLAUDE.md` |
