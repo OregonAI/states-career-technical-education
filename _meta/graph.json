@@ -1,8 +1,8 @@
 {
  "corpus": "states-career-technical-education",
  "n_nodes": 1833,
- "n_edges": 328,
- "n_edges_external": 326,
+ "n_edges": 329,
+ "n_edges_external": 327,
  "nodes": [
   {
    "id": "ak-as-14-17-420",
@@ -11978,6 +11978,11 @@
    "from": "vt-perkins-plan-2020",
    "type": "references_external",
    "to": "federal-reference:20-usc-2342"
+  },
+  {
+   "from": "vt-perkins-plan-2020",
+   "type": "references_external",
+   "to": "federal-reference:20-usc-2351"
   },
   {
    "from": "vt-perkins-plan-2020",
