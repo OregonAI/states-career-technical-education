@@ -67,11 +67,11 @@ instrument that state holds or is known to have. `corpus.yml` is toolkit configu
     each miss into "nothing returned" and "other documents returned" (only the second says anything about ranking).
     "Short headings" runs the research note's own short title of each question (for example
     "Secondary and postsecondary shares of Perkins formula funds") as a labelled sensitivity figure.
-  - The hybrid leg the issue asks for is not gated (CI has no encoder). It was run on 2026-12-11 with two indexes,
-    both on the full question at cut-off 5: 69 of 87 cells with the earlier hand-built BAAI/bge-m3 index (1,798
-    documents), and 65 of 87 with the index the image build makes on the static CPU model
-    `minishlab/potion-retrieval-32M` (1,828 documents, 20,336 chunks). The two runs differ in model and in corpus
-    size, so the 4-cell gap is not a clean model comparison. To repeat it, copy `/embeddings` out of the built image
+  - The hybrid leg the issue asks for is not gated (CI has no encoder). It was run on 2026-12-13 against the index
+    a real image build made on the static CPU model `minishlab/potion-retrieval-32M` (1,833 documents, 20,488
+    chunks, corpus-toolkit v1.41.0), on the full question at cut-off 5: 75 of 87 cells. An earlier run on
+    2026-12-11 with a hand-built BAAI/bge-m3 index (1,798 documents, toolkit v1.40) gave 69 of 87; the two differ in
+    model, toolkit and corpus size, so the gap is not a clean model comparison. To repeat it, copy `/embeddings` out of the built image
     into `_meta/embeddings` (gitignored), run the shared static encoder, set `CORPUS_EMBEDDINGS_DIR` and
     `CORPUS_SEMANTIC_ENCODER_URL`, and run `--report`; do not build an index by hand (the pin in `_meta/corpus.yml`
     would not match it). Whether that rate meets spec Done item 1 is the owner's call.

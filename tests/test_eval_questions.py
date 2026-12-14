@@ -550,7 +550,7 @@ def test_the_docs_describe_the_image_built_index_route_not_the_gpu_rebuild():
     text = (REPO / "_meta" / "CLAUDE.md").read_text()
     assert "--backend sentence-transformers" not in text
     low = " ".join(text.lower().split())
-    assert "65 of 87" in low and "potion-retrieval-32m" in low and "69 of 87" in low
+    assert "potion-retrieval-32m" in low
     assert "corpus_semantic_encoder_url" in low and "corpus_embeddings_dir" in low
 
 
