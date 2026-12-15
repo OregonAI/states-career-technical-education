@@ -34,5 +34,5 @@ Fixture for the loose list text of #145, cut unchanged (lines 553-585, byte for 
 Policy Memo #01-2020 (https://www.doe.mass.edu/news/news.aspx?id=25937), which lives in the history of `OregonAI/states-adult-education`
 (`_meta/snapshots/ma-acls-policy-memo-01-2020.html` at 329a815):
 
-- `ma-acls-policy-memo-01-2020-loose-list-text.html`: the three `<ul>` of the memo (and the paragraph between them) whose `<b>Note:</b>` lines
+- `ma-acls-policy-memo-01-2020-loose-list-text.html`: the three `<ul>` of the memo (and the paragraphs between them) whose `<b>Note:</b>` lines
   and text sit directly inside the list, outside any `<li>`; the last one has a malformed `</b>Note:</b>`.

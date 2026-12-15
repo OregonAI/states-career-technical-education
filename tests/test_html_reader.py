@@ -398,6 +398,11 @@ def test_blank_space_between_items_is_not_a_line():
     assert lines == ["- One.", "- Two."]
 
 
+def test_loose_inline_elements_and_text_between_items_join_into_one_line():
+    lines = html_reader.render(html_reader.parse_text("<ul><li>a</li><b>X</b> <i>Y</i><li>b</li></ul>"))
+    assert lines == ["- a", "X Y", "- b"]
+
+
 def test_a_malformed_closing_tag_before_the_note_still_reads_as_the_notes_words():
     lines = html_reader.render(html_reader.parse_text("<ul><li>One.</li></b>Note:</b> What HAS NOT changed: x. \n</ul>"))
     assert lines == ["- One.", "Note: What HAS NOT changed: x."]
@@ -419,3 +424,8 @@ def test_the_known_memo_keeps_the_passages_it_lost_in_source_order():
         found = text.find(passage)
         assert found > at, passage
         at = found
+
+
+def test_the_known_memos_malformed_note_reads_on_the_line_of_the_text_before_it():
+    """A browser lays `</b>Note:</b>` out inline after the text before it, so the memo reads it on that line."""
+    assert any("measurable skill gains (MSG) outcomes. Note: What HAS NOT changed: Students enrolled in STAR classes must be pre- and post-tested in reading." in l for l in memo_lines())
