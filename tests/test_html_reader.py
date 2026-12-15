@@ -373,3 +373,59 @@ def test_line_reads_a_markup_fragment_or_a_node_as_one_line_of_its_words():
     assert line('<b>a</b>\n  <i title="x>y">b</i>\xa0c<br>d') == "a b c d"
     node = parse_text("<p>one <b>two</b></p>")
     assert line(node) == "one two"
+
+
+MEMO = (FIXTURES / "ma-acls-policy-memo-01-2020-loose-list-text.html").read_bytes()
+
+
+def memo_lines():
+    return html_reader.render(html_reader.parse(MEMO))
+
+
+def test_text_set_directly_in_a_list_is_kept_between_its_items():
+    """#145: `<ul><li>One.</li><b>Note:</b> loose text here.<li>Two.</li></ul>` lost "loose text here."."""
+    lines = html_reader.render(html_reader.parse_text("<ul><li>One.</li><b>Note:</b> loose text here.<li>Two.</li></ul>"))
+    assert lines == ["- One.", "Note: loose text here.", "- Two."]
+
+
+def test_loose_text_with_no_element_before_it_is_its_own_line_between_items():
+    lines = html_reader.render(html_reader.parse_text("<ol><li>One.</li>loose text<li>Two.</li></ol>"))
+    assert lines == ["1. One.", "loose text", "2. Two."]
+
+
+def test_blank_space_between_items_is_not_a_line():
+    lines = html_reader.render(html_reader.parse_text("<ul>\n <li>One.</li>\n <li>Two.</li>\n</ul>"))
+    assert lines == ["- One.", "- Two."]
+
+
+def test_loose_inline_elements_and_text_between_items_join_into_one_line():
+    lines = html_reader.render(html_reader.parse_text("<ul><li>a</li><b>X</b> <i>Y</i><li>b</li></ul>"))
+    assert lines == ["- a", "X Y", "- b"]
+
+
+def test_a_malformed_closing_tag_before_the_note_still_reads_as_the_notes_words():
+    lines = html_reader.render(html_reader.parse_text("<ul><li>One.</li></b>Note:</b> What HAS NOT changed: x. \n</ul>"))
+    assert lines == ["- One.", "Note: What HAS NOT changed: x."]
+
+
+def test_the_known_memo_keeps_the_passages_it_lost_in_source_order():
+    text = "\n".join(memo_lines())
+    passages = [
+        "Note: ACLS recommends entering attendance every day during class.",
+        "Note: ACLS recommends enrolling students before they start classes to ensure that teachers can enter students' attendance in up-to-date rosters on their first day of class.",
+        "Note: In FY21 and going forward, programs will submit all sheets in the workbook.",
+        "Program specialists will log desk review submissions, review them for accuracy, identify areas of concern (e.g., low enrollment), and contact programs if necessary.)",
+        "Note: What HAS changed: ABE students at levels 3 (GLE 4-5.9), 4 (GLE 6-8.9), and 5 (GLE 9-10.9) must be pre- and post-tested tested with either the MAPT-CCR for Reading or MAPT-CCR for Math.",
+        "However, programs are encouraged to pre- and post-test students at these levels in both reading and math to increase the likelihood of measurable skill gains (MSG) outcomes.",
+        "Note: What HAS NOT changed: Students enrolled in STAR classes must be pre- and post-tested in reading.",
+    ]
+    at = -1
+    for passage in passages:
+        found = text.find(passage)
+        assert found > at, passage
+        at = found
+
+
+def test_the_known_memos_malformed_note_reads_on_the_line_of_the_text_before_it():
+    """A browser lays `</b>Note:</b>` out inline after the text before it, so the memo reads it on that line."""
+    assert any("measurable skill gains (MSG) outcomes. Note: What HAS NOT changed: Students enrolled in STAR classes must be pre- and post-tested in reading." in l for l in memo_lines())

@@ -29,3 +29,10 @@ Fixtures added for the table and list work of #97 (part 2), each cut unchanged (
 - `sd-doe-cte-teacher-certification-buttons-table.html`: the one `<table>` of `_meta/snapshots/sd-doe-cte-teacher-certification.html` (verbatim cut): seven cells the page writes with no `<tr>` of their own.
 - `al-perkins-plan-c-corner-cell-table.html`: the second `<table>` of `_meta/snapshots/al-perkins-plan-c.html` (verbatim cut): a header row whose first cell is empty.
 - `fl-perkins-plan-b-nested-list-cell-row.html`: one `<tr>` of `_meta/snapshots/fl-perkins-plan-b.html` (verbatim cut, wrapped in `<table>` and `</table>`): a cell holding a list with a nested item followed by two top-level items.
+
+Fixture for the loose list text of #145, cut unchanged (lines 553-585, byte for byte) from the snapshot of the Massachusetts ACLS
+Policy Memo #01-2020 (https://www.doe.mass.edu/news/news.aspx?id=25937), which lives in the history of `OregonAI/states-adult-education`
+(`_meta/snapshots/ma-acls-policy-memo-01-2020.html` at 329a815):
+
+- `ma-acls-policy-memo-01-2020-loose-list-text.html`: the three `<ul>` of the memo (and the paragraphs between them) whose `<b>Note:</b>` lines
+  and text sit directly inside the list, outside any `<li>`; the last one has a malformed `</b>Note:</b>`.

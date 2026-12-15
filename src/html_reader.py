@@ -342,6 +342,8 @@ class Writer:
                     self.marker = None
                 elif isinstance(li, Node) and li.tag not in SKIP and not self.skip(li):
                     self.element(li, n)
+                elif isinstance(li, str) and (li.strip() or self.cur):     # text set directly in the list: kept in place, and joined to a loose inline element before it
+                    self.cur.append(li)
             self.depth -= 1
             self.flush()
         elif tag == "li":                              # a list item outside any list: a bullet
