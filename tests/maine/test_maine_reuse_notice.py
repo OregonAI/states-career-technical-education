@@ -46,3 +46,13 @@ def test_the_claim_matches_the_held_snapshots():
         assert "reserved by the State of Maine" not in s and "Maine Law &amp; Disclaimer" in s, p.name
     for ch in ("ch229", "ch313"):
         assert DISCLAIMER_OPENING in " ".join((SNAP / f"me-ms-20a-{ch}.txt").read_text(encoding="utf-8").split())
+
+
+def test_a_section_page_note_does_not_say_the_page_prints_no_disclaimer_text_of_any_kind():
+    # the footer prints a different sentence (no legal advice); only the State's republication disclaimer is absent
+    n = note({}, "ms-4725.html", "html")
+    assert "prints no disclaimer text" not in n
+    assert "prints none of that disclaimer's text" in n
+    footer = "cannot provide legal advice or interpretation of Maine law to the public"
+    for p in sorted(SNAP.glob("me-ms-20a-*.html")):
+        assert footer in " ".join(p.read_text(encoding="utf-8", errors="replace").split()), p.name

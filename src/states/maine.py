@@ -220,7 +220,7 @@ def _plan_notes(src):
 # that is all); the two chapter PDFs print the State's disclaimer in their text. Owner ruling 2026-12-15: statutes are held and
 # the state's notice is printed on the document, but only as that document's own snapshot prints it, never borrowed from another.
 _NO_DISCLAIMER = (" The State of Maine requires a disclaimer on republished statutes, and this section page prints no republication disclaimer: its menu "
-                  "links 'Maine Law & Disclaimer' and the page prints no disclaimer text, so none is copied here. The chapter "
+                  "links 'Maine Law & Disclaimer' and the page prints none of that disclaimer's text (its footer prints only a different sentence, that the Revisor's Office cannot provide legal advice), so none is copied here. The chapter "
                   "documents me-ms-20a-ch229 and me-ms-20a-ch313 print the State's disclaimer in their full text.")
 
 
