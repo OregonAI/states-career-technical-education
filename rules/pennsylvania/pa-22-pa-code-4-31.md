@@ -22,7 +22,9 @@ conversion_notes: 'Text taken from the section page''s text window (div#pacode-t
   section, and its Authority, Source and Cross References notes. The menus and breadcrumb around the window
   and the site notices at its foot (a reproduction notice, a note that the page may differ slightly from
   the official printed version, and the Top and Bottom links) are not read. A numeric character reference
-  is read as the character it names (&#146; as the apostrophe).'
+  is read as the character it names (&#146; as the apostrophe). The page prints this reproduction notice,
+  left out of the text above: ''No part of the information on this site may be reproduced for profit or
+  sold for profit.'''
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -70,4 +72,4 @@ This section cited in 22 Pa. Code § 4.23 (relating to high school education); 2
 
 ## Curator notes
 
-Text taken from the section page's text window (div#pacode-text-window) of the Pennsylvania Code and Bulletin, one line per paragraph: the group heading the Code prints above the section, the section, and its Authority, Source and Cross References notes. The menus and breadcrumb around the window and the site notices at its foot (a reproduction notice, a note that the page may differ slightly from the official printed version, and the Top and Bottom links) are not read. A numeric character reference is read as the character it names (&#146; as the apostrophe).
+Text taken from the section page's text window (div#pacode-text-window) of the Pennsylvania Code and Bulletin, one line per paragraph: the group heading the Code prints above the section, the section, and its Authority, Source and Cross References notes. The menus and breadcrumb around the window and the site notices at its foot (a reproduction notice, a note that the page may differ slightly from the official printed version, and the Top and Bottom links) are not read. A numeric character reference is read as the character it names (&#146; as the apostrophe). The page prints this reproduction notice, left out of the text above: 'No part of the information on this site may be reproduced for profit or sold for profit.'

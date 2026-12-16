@@ -17,12 +17,14 @@ effective_date: null
 source_version: ''
 status: current
 content_mode: verbatim
-conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
+conversion_notes: 'Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
-  letters). Cut from the first line that begins '3. Locally designed Career and Technical Education (CATE)
-  courses funded with state or federal\nCATE monies must be approved by the SCDE’s CATE office.' to the
-  line before 'I. A school may award credit for the American Sign Language course as the required unit
-  in a'; the rest of the file at the source url is not part of this document.
+  letters). Cut from the first line that begins ''3. Locally designed Career and Technical Education (CATE)
+  courses funded with state or federal\nCATE monies must be approved by the SCDE’s CATE office.'' to the
+  line before ''I. A school may award credit for the American Sign Language course as the required unit
+  in a''; the rest of the file at the source url is not part of this document. The Legislature''s disclaimer
+  page (https://www.scstatehouse.gov/disclaimer.php, read 2026-12-15) prints: ''This information is intended
+  for personal, not commercial, uses.'' In this document''s source, the PDF does not print the sentence.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -53,4 +55,4 @@ The one item of 43-234 (Defined Program, Grades 9-12 and Graduation Requirements
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). Cut from the first line that begins '3. Locally designed Career and Technical Education (CATE) courses funded with state or federal\nCATE monies must be approved by the SCDE’s CATE office.' to the line before 'I. A school may award credit for the American Sign Language course as the required unit in a'; the rest of the file at the source url is not part of this document.
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). Cut from the first line that begins '3. Locally designed Career and Technical Education (CATE) courses funded with state or federal\nCATE monies must be approved by the SCDE’s CATE office.' to the line before 'I. A school may award credit for the American Sign Language course as the required unit in a'; the rest of the file at the source url is not part of this document. The Legislature's disclaimer page (https://www.scstatehouse.gov/disclaimer.php, read 2026-12-15) prints: 'This information is intended for personal, not commercial, uses.' In this document's source, the PDF does not print the sentence.

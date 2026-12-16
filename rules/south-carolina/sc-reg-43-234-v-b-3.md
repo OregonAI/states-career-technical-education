@@ -22,7 +22,9 @@ conversion_notes: 'Text extracted with pdftotext -layout (page headers, footers 
   letters). Cut from the first line that begins ''3. Career and technology education: Schools must offer
   CATE courses. Students who plan to'' to the line before ''4. Driver education: Schools must provide
   a complete program of driver education, including''; the rest of the file at the source url is not part
-  of this document.'
+  of this document. The Legislature''s disclaimer page (https://www.scstatehouse.gov/disclaimer.php, read
+  2026-12-15) prints: ''This information is intended for personal, not commercial, uses.'' In this document''s
+  source, the PDF does not print the sentence.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -54,4 +56,4 @@ The one item of 43-234 that requires every school to offer CATE courses and defi
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). Cut from the first line that begins '3. Career and technology education: Schools must offer CATE courses. Students who plan to' to the line before '4. Driver education: Schools must provide a complete program of driver education, including'; the rest of the file at the source url is not part of this document.
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). Cut from the first line that begins '3. Career and technology education: Schools must offer CATE courses. Students who plan to' to the line before '4. Driver education: Schools must provide a complete program of driver education, including'; the rest of the file at the source url is not part of this document. The Legislature's disclaimer page (https://www.scstatehouse.gov/disclaimer.php, read 2026-12-15) prints: 'This information is intended for personal, not commercial, uses.' In this document's source, the PDF does not print the sentence.
