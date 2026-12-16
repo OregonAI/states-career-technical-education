@@ -74,3 +74,35 @@ def test_the_counseling_model_note_says_why_it_is_held_and_what_it_measured():
     n = states.hook("south-carolina", "extra_notes")(src, "pdf", "", None, None)
     assert "pre-K-12" in n and "all students" in n and "owner's decision of 2026-12-05" in n
     assert "'CTE' 3" in n and "'work-based learning' 10" in n and "59-59-40" in n
+
+
+# Owner ruling 2026-12-15: statutes and rules are held and the state's notice is printed on the document. The Legislature's
+# disclaimer page (read 2026-12-15) prints the sentence; the held snapshots link that page or print nothing of it.
+LEGISLATURE_NOTICE = ("The Legislature's disclaimer page (https://www.scstatehouse.gov/disclaimer.php, read 2026-12-15) prints: "
+                      "'This information is intended for personal, not commercial, uses.'")
+
+
+def test_a_legislature_code_page_note_prints_the_disclaimer_pages_sentence_and_attributes_it_to_that_page():
+    n = note({"doc_type": "statute", "url": "https://www.scstatehouse.gov/code/t59c059.php"}, "t59c059-chapter.html", "html")
+    assert LEGISLATURE_NOTICE in n and "the page does not print the sentence" in n
+
+
+def test_a_legislature_regulations_pdf_note_prints_it_too():
+    slice_ = {"section_start": "43–236. Career or Technology Centers/Comprehensive High Schools.",
+              "section_end_before": "43–237.1. Adult Education Program."}
+    n = note({"doc_type": "rule", "slice": slice_, "url": "https://www.scstatehouse.gov/coderegs/Chapter 43.pdf"},
+             "chapter-43-pages.pdf", "pdf")
+    assert LEGISLATURE_NOTICE in n and "the PDF does not print the sentence" in n
+
+
+def test_an_education_department_document_is_not_touched():
+    n = note({"doc_type": "procedure", "url": "https://ed.sc.gov/x.pdf"}, "supplanting-vs-supplementing.pdf", "pdf")
+    assert "personal, not commercial" not in n and "disclaimer" not in n.lower()
+
+
+def test_the_claim_matches_the_held_snapshots():
+    root = Path(__file__).resolve().parent.parent.parent
+    for p in sorted((root / "_meta" / "snapshots").glob("sc-code-*.html")):
+        s = p.read_text(encoding="utf-8", errors="replace")
+        assert 'href="/disclaimer.php">Disclaimer</a>' in s and "personal, not commercial" not in s, p.name
+    assert all("personal, not commercial" not in p.read_text(encoding="utf-8") for p in (root / "_meta" / "snapshots").glob("sc-reg-*.txt"))

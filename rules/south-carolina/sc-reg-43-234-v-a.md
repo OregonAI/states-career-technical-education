@@ -17,11 +17,13 @@ effective_date: null
 source_version: ''
 status: current
 content_mode: verbatim
-conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
+conversion_notes: 'Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
-  letters). Cut from the first line that begins 'A.   Career Clusters' to the line before 'B.     Schools
-  must also offer instruction in each of the following areas:'; the rest of the file at the source url
-  is not part of this document.
+  letters). Cut from the first line that begins ''A.   Career Clusters'' to the line before ''B.     Schools
+  must also offer instruction in each of the following areas:''; the rest of the file at the source url
+  is not part of this document. The Legislature''s disclaimer page (https://www.scstatehouse.gov/disclaimer.php,
+  read 2026-12-15) prints: ''This information is intended for personal, not commercial, uses.'' In this
+  document''s source, the PDF does not print the sentence.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -70,4 +72,4 @@ The paragraph of 43-234 that requires school districts to use the state's career
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). Cut from the first line that begins 'A.   Career Clusters' to the line before 'B.     Schools must also offer instruction in each of the following areas:'; the rest of the file at the source url is not part of this document.
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). Cut from the first line that begins 'A.   Career Clusters' to the line before 'B.     Schools must also offer instruction in each of the following areas:'; the rest of the file at the source url is not part of this document. The Legislature's disclaimer page (https://www.scstatehouse.gov/disclaimer.php, read 2026-12-15) prints: 'This information is intended for personal, not commercial, uses.' In this document's source, the PDF does not print the sentence.

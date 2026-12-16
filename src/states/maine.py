@@ -216,15 +216,29 @@ def _plan_notes(src):
                f"no text here: {pictures}." if pictures else "This block has no pictures that carry text."))
 
 
+# The Legislature's 18 held section pages only link the State's republication disclaimer; the two held chapter PDFs of the
+# same Title print it. Owner ruling 2026-12-15: statutes are held and the state's notice is printed on the document, so
+# each section page's note quotes it as the chapter PDFs print it and says so.
+_DISCLAIMER = ("All copyrights and other rights to statutory text are reserved by the State of Maine. The text included in this "
+               "publication reflects changes made through the Second Regular Session of the 132nd Maine Legislature and is current "
+               "through October 1, 2026. The text is subject to change without notice. It is a version that has not been officially "
+               "certified by the Secretary of State. Refer to the Maine Revised Statutes Annotated and supplements for certified text.")
+_DISCLAIMER_NOTE = (f" The State of Maine requires this disclaimer on republished statutes: '{_DISCLAIMER}' This section page links it "
+                    "('Maine Law & Disclaimer') and does not print it; it is quoted as the Legislature's PDFs of chapters 229 and 313 "
+                    "of the same Title print it (documents me-ms-20a-ch229 and me-ms-20a-ch313).")
+
+
 def extra_notes(src, fmt, text, eff, version):
     if src["doc_type"] == "perkins_plan" and src.get("slice"):
         return _plan_notes(src)
-    if src["doc_type"] == "statute" and fmt == "html" and src.get("slice"):
-        sl = src["slice"]
-        return (f" This document is one part of the section: its heading, then the lines from the first line that begins "
-                f"'{sl['section_start']}' to the line before the first later line that begins '{sl['section_end_before']}'. "
-                "The rest of the section and its section history are not part of it (the section is general law; "
-                "docs/spec.md, Scope: general education law is cut to its CTE-specific provisions).")
+    if src["doc_type"] == "statute" and fmt == "html":
+        cut = ""
+        if sl := src.get("slice"):
+            cut = (f" This document is one part of the section: its heading, then the lines from the first line that begins "
+                   f"'{sl['section_start']}' to the line before the first later line that begins '{sl['section_end_before']}'. "
+                   "The rest of the section and its section history are not part of it (the section is general law; "
+                   "docs/spec.md, Scope: general education law is cut to its CTE-specific provisions).")
+        return cut + _DISCLAIMER_NOTE
     return ""
 
 

@@ -16,11 +16,13 @@ effective_date: null
 source_version: ''
 status: current
 content_mode: verbatim
-conversion_notes: Text taken from the page's content block (the Title and chapter headings and the sections
-  under them); the General Assembly's menus, footer and scripts around it are not read. One line per paragraph,
-  heading or table row (a row's cells are joined by ' | '); markup and spacing are removed. HISTORY lines,
-  Editor's Notes, Code Commissioner's Notes and Effect of Amendment notes are printed under their sections
-  and are kept.
+conversion_notes: 'Text taken from the page''s content block (the Title and chapter headings and the sections
+  under them); the General Assembly''s menus, footer and scripts around it are not read. One line per
+  paragraph, heading or table row (a row''s cells are joined by '' | ''); markup and spacing are removed.
+  HISTORY lines, Editor''s Notes, Code Commissioner''s Notes and Effect of Amendment notes are printed
+  under their sections and are kept. The Legislature''s disclaimer page (https://www.scstatehouse.gov/disclaimer.php,
+  read 2026-12-15) prints: ''This information is intended for personal, not commercial, uses.'' In this
+  document''s source, its footer links the disclaimer page and the page does not print the sentence.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -112,4 +114,4 @@ The 2005 amendment in the introductory paragraph and in item (1), substituted "c
 
 ## Curator notes
 
-Text taken from the page's content block (the Title and chapter headings and the sections under them); the General Assembly's menus, footer and scripts around it are not read. One line per paragraph, heading or table row (a row's cells are joined by ' | '); markup and spacing are removed. HISTORY lines, Editor's Notes, Code Commissioner's Notes and Effect of Amendment notes are printed under their sections and are kept.
+Text taken from the page's content block (the Title and chapter headings and the sections under them); the General Assembly's menus, footer and scripts around it are not read. One line per paragraph, heading or table row (a row's cells are joined by ' | '); markup and spacing are removed. HISTORY lines, Editor's Notes, Code Commissioner's Notes and Effect of Amendment notes are printed under their sections and are kept. The Legislature's disclaimer page (https://www.scstatehouse.gov/disclaimer.php, read 2026-12-15) prints: 'This information is intended for personal, not commercial, uses.' In this document's source, its footer links the disclaimer page and the page does not print the sentence.

@@ -22,7 +22,9 @@ conversion_notes: 'Text extracted with pdftotext -layout (page headers, footers 
   letters). The state posts the chapter as one PDF; this document is Subchapter C. Career and Technical
   Education Certification: the lines from the first printed ''Subchapter C. CAREER AND TECHNICAL EDUCATION
   CERTIFICATION'' to the line before the first printed ''Subchapter D. OUT-OF-STATE APPLICANTS'', with
-  the page heads and feet that fall inside the cut.'
+  the page heads and feet that fall inside the cut. The PDF does not print the site''s reproduction notice;
+  the site''s section pages print it, as the seed file records (_meta/sources/pennsylvania.yml): ''No
+  part of the information on this site may be reproduced for profit or sold for profit''.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -455,4 +457,4 @@ preceding text appears at serial pages (227876) to (227877).
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). The state posts the chapter as one PDF; this document is Subchapter C. Career and Technical Education Certification: the lines from the first printed 'Subchapter C. CAREER AND TECHNICAL EDUCATION CERTIFICATION' to the line before the first printed 'Subchapter D. OUT-OF-STATE APPLICANTS', with the page heads and feet that fall inside the cut.
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). The state posts the chapter as one PDF; this document is Subchapter C. Career and Technical Education Certification: the lines from the first printed 'Subchapter C. CAREER AND TECHNICAL EDUCATION CERTIFICATION' to the line before the first printed 'Subchapter D. OUT-OF-STATE APPLICANTS', with the page heads and feet that fall inside the cut. The PDF does not print the site's reproduction notice; the site's section pages print it, as the seed file records (_meta/sources/pennsylvania.yml): 'No part of the information on this site may be reproduced for profit or sold for profit'.

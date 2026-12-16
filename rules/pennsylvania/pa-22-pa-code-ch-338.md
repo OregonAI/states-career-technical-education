@@ -17,9 +17,11 @@ effective_date: null
 source_version: ''
 status: current
 content_mode: verbatim
-conversion_notes: Text extracted with pdftotext -layout (page headers, footers and column layout kept
+conversion_notes: 'Text extracted with pdftotext -layout (page headers, footers and column layout kept
   as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their
-  letters).
+  letters). The PDF does not print the site''s reproduction notice; the site''s section pages print it,
+  as the seed file records (_meta/sources/pennsylvania.yml): ''No part of the information on this site
+  may be reproduced for profit or sold for profit''.'
 last_verified: ''
 verified_by: ''
 maintainer: ''
@@ -363,4 +365,4 @@ Department prior to September 1, 2008, and September 1 of each year thereafter.
 
 ## Curator notes
 
-Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters).
+Text extracted with pdftotext -layout (page headers, footers and column layout kept as extracted; form feeds and trailing spaces removed; ligature glyphs such as fi and fl written as their letters). The PDF does not print the site's reproduction notice; the site's section pages print it, as the seed file records (_meta/sources/pennsylvania.yml): 'No part of the information on this site may be reproduced for profit or sold for profit'.
