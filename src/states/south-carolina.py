@@ -5,6 +5,7 @@ Whole PDFs and Word files are the shared readers' (`ingest_common`, `corpus_tool
 from __future__ import annotations
 
 import re
+import urllib.parse
 
 from src import html_reader, perkins_pdf
 from src.ingest_common import _MONTHS, _squash, restored_note
@@ -197,20 +198,33 @@ _EXTRA_NOTES = {"sc-scde-school-counseling-career-guidance-model-2026": (
     "'Environmental and Natural Resources' / '030101' / 'Management'. Nothing is moved: each code stays where the page prints it.")}
 
 
+def _legislature_notice(src, fmt):
+    """Owner ruling 2026-12-15: statutes and rules are held and the state's notice is printed on the document. The
+    Legislature's disclaimer page (read 2026-12-15) prints the sentence; the held code pages only link that page
+    ('Disclaimer' in the footer) and the regulations PDF prints nothing of it. Only the Legislature's own site: the
+    Department of Education's documents (ed.sc.gov) are not decided and get no sentence."""
+    if urllib.parse.urlsplit(src.get("url") or "").hostname != "www.scstatehouse.gov":
+        return ""
+    own = ("its footer links the disclaimer page and the page does not print the sentence" if fmt == "html"
+           else "the PDF does not print the sentence")
+    return (" The Legislature's disclaimer page (https://www.scstatehouse.gov/disclaimer.php, read 2026-12-15) prints: "
+            f"'This information is intended for personal, not commercial, uses.' In this document's source, {own}.")
+
+
 def extra_notes(src, fmt, text, eff, version):
     """For a slice: the two printed markers it was cut between, and that what is outside them is not part of the document.
-    For a PDF with screenshots: the pages they are on."""
+    For a PDF with screenshots: the pages they are on. For the Legislature's pages: its disclaimer sentence."""
     out = _EXTRA_NOTES.get(src["id"], "") + restored_note(src["id"])
     if pages := _SCREENSHOT_PAGES.get(src["id"]):
         out += (f" PDF pages {', '.join(str(p) for p in pages[:-1])} and {pages[-1]} hold screenshots of the PowerSchool "
                 f"CTE page (dropdown lists and a Quick Export dialog); the pictures have no text layer and add no text here.")
     sl = src.get("slice")
-    if not sl:
-        return out
-    end = ("the end of the file" if sl["section_end_before"] == _END_OF_FILE
-           else f"the line before {sl['section_end_before']!r}")
-    return out + (f" Cut from the first line that begins {sl['section_start']!r} to {end}; the rest of the file at the source "
-                  f"url is not part of this document.")
+    if sl:
+        end = ("the end of the file" if sl["section_end_before"] == _END_OF_FILE
+               else f"the line before {sl['section_end_before']!r}")
+        out += (f" Cut from the first line that begins {sl['section_start']!r} to {end}; the rest of the file at the source "
+                f"url is not part of this document.")
+    return out + _legislature_notice(src, fmt)
 
 
 def effective_date(text, doc_type):

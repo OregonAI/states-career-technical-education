@@ -7,6 +7,7 @@ this module holds only what is particular to Pennsylvania's sources."""
 from __future__ import annotations
 
 import re
+import urllib.parse
 
 from src import dol_portal, html_reader as hr, perkins_pdf
 from src.ingest_common import _LONG_DATE, _MONTHS, _squash, pdf_to_text, restored_note
@@ -184,11 +185,26 @@ def notes(src, fmt, text):
     return None
 
 
+_REPRODUCTION_NOTICE = "No part of the information on this site may be reproduced for profit or sold for profit"
+
+
+def _reproduction_notice(src, fmt):
+    """Owner ruling 2026-12-15: the Code's rules are held and the site's notice is printed on the document. A section page
+    prints it (its own div.disclaimer-hide, as quoted); a chapter PDF prints none, so the seed file's record of the site is
+    quoted (without the full stop the record leaves off) and the note says the site's pages print it."""
+    if src["doc_type"] != "rule" or urllib.parse.urlsplit(src.get("url") or "").hostname != "www.pacodeandbulletin.gov":
+        return ""
+    if fmt == "html":
+        return f" The page prints this reproduction notice, left out of the text above: '{_REPRODUCTION_NOTICE}.'"
+    return (f" The PDF does not print the site's reproduction notice; the site's section pages print it, as the seed file records "
+            f"(_meta/sources/pennsylvania.yml): '{_REPRODUCTION_NOTICE}'.")
+
+
 def extra_notes(src, fmt, text, eff, version):
     if fmt == "pdf" and src.get("slice") and src["doc_type"] == "rule":
         sl = src["slice"]
         mark = lambda m: " ".join(m.split())
         return (f" The state posts the chapter as one PDF; this document is {src['title']}: the lines from the first printed "
                 f"'{mark(sl['section_start'])}' to the line before the first printed '{mark(sl['section_end_before'])}', "
-                "with the page heads and feet that fall inside the cut.")
-    return restored_note(src["id"])
+                "with the page heads and feet that fall inside the cut." + _reproduction_notice(src, fmt))
+    return restored_note(src["id"]) + _reproduction_notice(src, fmt)

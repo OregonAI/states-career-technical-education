@@ -216,15 +216,25 @@ def _plan_notes(src):
                f"no text here: {pictures}." if pictures else "This block has no pictures that carry text."))
 
 
+# The Legislature's section pages print no republication disclaimer (18 held pages; the menu links "Maine Law & Disclaimer" and
+# that is all); the two chapter PDFs print the State's disclaimer in their text. Owner ruling 2026-12-15: statutes are held and
+# the state's notice is printed on the document, but only as that document's own snapshot prints it, never borrowed from another.
+_NO_DISCLAIMER = (" The State of Maine requires a disclaimer on republished statutes, and this section page prints no republication disclaimer: its menu "
+                  "links 'Maine Law & Disclaimer' and the page prints no disclaimer text, so none is copied here. The chapter "
+                  "documents me-ms-20a-ch229 and me-ms-20a-ch313 print the State's disclaimer in their full text.")
+
+
 def extra_notes(src, fmt, text, eff, version):
     if src["doc_type"] == "perkins_plan" and src.get("slice"):
         return _plan_notes(src)
-    if src["doc_type"] == "statute" and fmt == "html" and src.get("slice"):
-        sl = src["slice"]
-        return (f" This document is one part of the section: its heading, then the lines from the first line that begins "
-                f"'{sl['section_start']}' to the line before the first later line that begins '{sl['section_end_before']}'. "
-                "The rest of the section and its section history are not part of it (the section is general law; "
-                "docs/spec.md, Scope: general education law is cut to its CTE-specific provisions).")
+    if src["doc_type"] == "statute" and fmt == "html":
+        cut = ""
+        if sl := src.get("slice"):
+            cut = (f" This document is one part of the section: its heading, then the lines from the first line that begins "
+                   f"'{sl['section_start']}' to the line before the first later line that begins '{sl['section_end_before']}'. "
+                   "The rest of the section and its section history are not part of it (the section is general law; "
+                   "docs/spec.md, Scope: general education law is cut to its CTE-specific provisions).")
+        return cut + _NO_DISCLAIMER
     return ""
 
 

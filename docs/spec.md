@@ -172,6 +172,14 @@ refer to it. The rules are kept in the shared register, OregonAI/.github#11. For
    - Florida's frameworks incorporated by rule stay out until counsel answers (#11).
 10. **Check the bytes.** An HTTP 200 is not proof: the ingester checks that the bytes are the cited instrument
     (title or number printed in the file), since firewall pages, soft 404s and landing pages answer 200 (06).
+11. **Reuse notices (owner ruling, 2026-12-15).** Statutes and rules are held even where the official site prints a
+    general reuse notice, and the state's own notice or disclaimer is printed on the document, in its curator notes, as that
+    document's own snapshot prints it (never borrowed from another page; where the snapshot does not print it, the note says
+    so). Nothing is removed. Done for the Maine Legislature's section pages (the page prints no disclaimer; the chapter PDFs
+    print it in their text), the Pennsylvania Code and Bulletin and the South Carolina Legislature. Not decided, and not touched
+    or written about as if decided: agency documents whose terms forbid copying (South Carolina's ed.sc.gov documents), and
+    sites that ask not to be scraped (Maryland's regs.maryland.gov, which prints a CC BY-NC-SA 4.0 licence and "Please do not
+    scrape."; the District of Columbia's code.dccouncil.gov).
 
 ## Tools
 
