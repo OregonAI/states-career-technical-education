@@ -216,12 +216,16 @@ def _plan_notes(src):
                f"no text here: {pictures}." if pictures else "This block has no pictures that carry text."))
 
 
-# The Legislature's section pages print no republication disclaimer (18 held pages; the menu links "Maine Law & Disclaimer" and
-# that is all); the two chapter PDFs print the State's disclaimer in their text. Owner ruling 2026-12-15: statutes are held and
-# the state's notice is printed on the document, but only as that document's own snapshot prints it, never borrowed from another.
-_NO_DISCLAIMER = (" The State of Maine requires a disclaimer on republished statutes, and this section page prints no republication disclaimer: its menu "
-                  "links 'Maine Law & Disclaimer' and the page prints none of that disclaimer's text (its footer prints only a different sentence, that the Revisor's Office cannot provide legal advice), so none is copied here. The chapter "
-                  "documents me-ms-20a-ch229 and me-ms-20a-ch313 print the State's disclaimer in their full text.")
+# The Legislature's 18 held section pages only link the State's republication disclaimer; the two held chapter PDFs of the
+# same Title print it. Owner ruling 2026-12-15: statutes are held and the state's notice is printed on the document, so
+# each section page's note quotes it as the chapter PDFs print it and says so.
+_DISCLAIMER = ("All copyrights and other rights to statutory text are reserved by the State of Maine. The text included in this "
+               "publication reflects changes made through the Second Regular Session of the 132nd Maine Legislature and is current "
+               "through October 1, 2026. The text is subject to change without notice. It is a version that has not been officially "
+               "certified by the Secretary of State. Refer to the Maine Revised Statutes Annotated and supplements for certified text.")
+_DISCLAIMER_NOTE = (f" The State of Maine requires this disclaimer on republished statutes: '{_DISCLAIMER}' This section page links it "
+                    "('Maine Law & Disclaimer') and does not print it; it is quoted as the Legislature's PDFs of chapters 229 and 313 "
+                    "of the same Title print it (documents me-ms-20a-ch229 and me-ms-20a-ch313).")
 
 
 def extra_notes(src, fmt, text, eff, version):
@@ -234,7 +238,7 @@ def extra_notes(src, fmt, text, eff, version):
                    f"'{sl['section_start']}' to the line before the first later line that begins '{sl['section_end_before']}'. "
                    "The rest of the section and its section history are not part of it (the section is general law; "
                    "docs/spec.md, Scope: general education law is cut to its CTE-specific provisions).")
-        return cut + _NO_DISCLAIMER
+        return cut + _DISCLAIMER_NOTE
     return ""
 
 
