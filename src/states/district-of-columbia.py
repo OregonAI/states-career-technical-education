@@ -1,4 +1,4 @@
-"""District of Columbia: the D.C. Law Library's section pages (code.dccouncil.gov), the Perkins V state plan cut from
+"""District of Columbia: the Council's bulk XML of the D.C. Code (one file per section), the Perkins V state plan cut from
 OSSE's one PDF, and the identity checks and printed dates for them. PDFs (whole) are the shared reader's
 (`ingest_common`). Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
@@ -6,40 +6,30 @@ from __future__ import annotations
 import re
 import subprocess
 
-from src import html_reader, perkins_pdf
+from src import open_law_xml as olx, perkins_pdf
 from src.ingest_common import _LIGATURES, _MONTHS as _MONTH_NAMES, MIN_PDF_WORDS, _squash, restore_ligature_holes, tool_text
 from src.states import UNHANDLED
 
 
-# ---- the D.C. Law Library's section pages ------------------------------------------------------
+# ---- the Council's bulk XML: one file per section of the Code ------------------------------------------------
 
 _SECTION_HEAD = re.compile(r"^§ (\d+)[–-](\d+(?:\.\d+)?)\.")
 
 
-def _code_parts(raw: bytes):
-    page = html_reader.decode(raw)
-    art = re.search(r'<article\b[^>]*>(.*?)</article>', page, flags=re.S)
-    head = re.search(r"<h1\b[^>]*>(.*?)</h1>", art.group(1), flags=re.S) if art else None
-    if not head or not _SECTION_HEAD.match(html_reader.line(head.group(1))):
-        raise ValueError("D.C. Code page has no section heading: the page layout changed or it is not a Code section")
-    body = art.group(1)[head.end():]
-    aside = re.search(r'<aside\b[^>]*class="annotations"[^>]*>', body)
-    main, notes = (body[:aside.start()], body[aside.end():]) if aside else (body, "")
-    text = html_reader.line
-    paragraphs = [t for p in re.findall(r"<p\b[^>]*>(.*?)</p>", main, flags=re.S) if (t := text(p))]
-    credit = re.search(r"<p\b[^>]*>(.*?)</p>", notes, flags=re.S)
-    return text(head.group(1)), paragraphs, (text(credit.group(1)) if credit else "")
-
-
-def code_html_to_text(raw: bytes, slice_: dict | None = None) -> str:
-    """The section's heading (`<h1>`), its paragraphs (`<p>` of the article, one line each, the numbering spans
-    joined to their text as printed) and the credit line, which is the first paragraph of the page's
-    `annotations` block. The editors' notes after the credit (section references, effect of amendments, emergency
-    and temporary legislation), the menus and the previous/next links are not the section.
+def code_xml_to_text(raw: bytes, slice_: dict | None = None) -> str:
+    """The section's heading (`§ <number>. <heading>`), its paragraphs (one line each, the numbering joined to its text,
+    `src/open_law_xml.py`) and the credit line: the History annotations the file shows, in parentheses and joined by
+    semicolons, as the Law Library's page printed them. The editors' annotations (section references, effect of
+    amendments, emergency and temporary legislation and the like) are not read.
     A slice (a paragraph or subsection of a long section) is the heading and the printed paragraphs from the first
     line that begins with `section_start` to the line before the first one after it that begins with
     `section_end_before`; the credit line belongs to the whole section and is left out of a slice."""
-    heading, paragraphs, credit = _code_parts(raw)
+    sec = olx.read_section(raw, olx.sole_number(raw))
+    heading = f"§ {sec.number}. {sec.heading}"
+    paragraphs = sec.lines
+    if any(a.kind != "History" for a in sec.annotations):
+        raise ValueError("a section file carries an annotation the reader shows that is not History: no ruling for it")
+    credit = "(" + "; ".join(a.text for a in sec.annotations) + ")" if sec.annotations else ""
     if slice_:
         starts = [i for i, l in enumerate(paragraphs) if _squash(l).startswith(_squash(slice_["section_start"]))]
         if not starts:
@@ -57,12 +47,15 @@ _CITED_SECTION = re.compile(r"D\.C\. Code § (\d+-\d+(?:\.\d+)?)")
 
 
 def _check_statute(src, text, what_is):
-    """The page's heading is the section the entry cites: `§ 38–2612.` is § 38-2612 and not § 38-2612.01."""
+    """The heading is the section the entry cites (`§ 38-2612.` is § 38-2612 and not § 38-2612.01), and the file's address
+    in the repository is that section's."""
     m = _CITED_SECTION.match(src["citation"])
     first = text.splitlines()[0] if text.strip() else ""
     printed = _SECTION_HEAD.match(first)
-    if not m or not printed or f"{printed.group(1)}-{printed.group(2)}" != m.group(1):
-        raise ValueError(f"{src['id']}: {what_is} is not {src['citation']}: its heading is {first[:60]!r}")
+    if (not m or not printed or f"{printed.group(1)}-{printed.group(2)}" != m.group(1)
+            or not (src.get("url") or "").endswith(f"/titles/{printed.group(1)}/sections/{m.group(1)}.xml")):
+        raise ValueError(f"{src['id']}: {what_is} is not {src['citation']}: its heading is {first[:60]!r} "
+                         f"and its address {src.get('url')!r}")
     return False                  # the shared check then needs the title or identity_text in the text
 
 
@@ -293,8 +286,8 @@ def _plan_source_version(text):
 # ---- hooks (see src/states/__init__.py) ----------------------------------------
 
 def to_text(raw, fmt, doc_type, slice_, host):
-    if fmt == "html" and doc_type == "statute":
-        return code_html_to_text(raw, slice_)
+    if fmt == "xml" and doc_type == "statute":
+        return code_xml_to_text(raw, slice_)
     if fmt == "pdf" and doc_type == "perkins_plan" and slice_:
         return plan_pdf_to_text(raw, slice_)
     return None
@@ -354,19 +347,42 @@ def extra_notes(src, fmt, text, eff, version):
     return ""
 
 
+_PINNED = re.compile(r"https://raw\.githubusercontent\.com/DCCouncil/law-xml-codified/([0-9a-f]{40})/"
+                     r"(us/dc/council/code/titles/(\d+)/sections/(\d+-\d+(?:\.\d+)?)\.xml)")
+_BRANCHES = {"16f4863fb21ba899769dd630c2f2c3747a599c16": "publication/2026-05-23.2026-12-15"}
+# What the Law Library's section pages printed in their footer when this corpus read them on 2026-12-04 (snapshots now retired).
+_SITE_NOTICE = ("The codes and laws on this website are in the public domain. Please do not scrape. Instead, bulk download the "
+                "HTML or XML.")
+
+
 def notes(src, fmt, text):
-    if src["doc_type"] != "statute":
+    if src["doc_type"] != "statute" or fmt != "xml":
         return None
-    read = ("Text taken from the section's page in the D.C. Law Library (code.dccouncil.gov, the Council's official "
-            "publication of the Code): the section heading, one line per paragraph, with the numbering joined to its text as "
-            "the page prints it")
-    left_out = ("The editors' annotations the page prints after the credit line (Section References, Effect of Amendments, "
-                "Emergency Legislation, Temporary Legislation and the like), the menus and the previous and next links are "
-                "not read.")
+    m = _PINNED.fullmatch(src.get("url") or "")
+    if not m or m.group(1) not in _BRANCHES:
+        raise ValueError(f"{src['id']}: the url is not a file pinned to a commit of the Council's repository that the curator "
+                         f"note knows: {src.get('url')!r}")
+    commit, path, _, number = m.groups()
+    read = (f"Text read from the Council's XML of the section in the repository github.com/DCCouncil/law-xml-codified, the file {path} "
+            f"at commit {commit} (the repository's branch {_BRANCHES[commit]}), which is this document's source_url. Read with the Open Law "
+            "XML reader (src/open_law_xml.py): the section heading, one line per paragraph, with the numbering joined to its text as the "
+            "file has it (whitespace squashed)")
+    credit = ("The credit line is the file's History annotations that the page showed (those the file does not mark display=\"false\"), "
+              "in parentheses and joined by semicolons; the section sign, the parentheses and the semicolons are the page's way of printing "
+              "them and are not in the file. An amendment the file records only as the attributes of an empty History annotation is "
+              "written from them as the file has them (the words, then the date, the law and the section), and the volume and page of its "
+              "D.C. Register cite, which the file does not hold, are not supplied. ")
+    left_out = ("The editors' annotations the file holds after the credit (Section References, Effect of Amendments, Emergency Legislation, "
+                "Temporary Legislation and the like) are not read.")
     if src.get("slice"):
         sl = src["slice"]
-        return (f"{read}, here only the heading and the printed lines from the first printed paragraph beginning "
+        body = (f"{read}, here only the heading and the printed lines from the first printed paragraph beginning "
                 f"'{sl['section_start']}' to the line before the first beginning '{sl['section_end_before']}'. The rest "
                 "of the section is not this instrument's CTE provision, and the credit line (the session-law history in "
                 f"parentheses), which belongs to the whole section, is left out. {left_out}")
-    return (f"{read}, and the credit line (the session-law history in parentheses) that follows the text. {left_out}")
+    else:
+        body = (f"{read}, and the credit line (the session-law history in parentheses) that follows the text. {credit}{left_out}")
+    return (f"{body} The Law Library's official page for the section is https://code.dccouncil.gov/us/dc/council/code/sections/{number} "
+            "(not requested: the site asks not to be scraped and points to the bulk download; the address is given as text for a reader "
+            f"to open). That site's section pages printed, when this corpus read them on 2026-12-04: '{_SITE_NOTICE}' The repository "
+            "holds no licence file at this commit; the notice above is the Council's statement.")
