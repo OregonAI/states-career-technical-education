@@ -1,12 +1,16 @@
 # Maryland seed list: every instrument this state's part of the corpus holds or knows about.
 # Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
-# Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
+# Every title and citation below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made. The urls of the 13
+# regulation and order entries were changed on 2026-12-16 to the files of the official bulk download (owner ruling of 2026-12-16), each fetched once through the Fetcher.
 # Maryland files Perkins alone (the DOL portal's Maryland PYs 2024-2027 combined plan lists no Perkins program), so the plan of record is the State
 # Department of Education's own file. Blocked: marylandpublicschools.org (the Department's site) refused the Fetcher with HTTP 403 (Cloudflare managed
 # challenge), so the plan is a stub and no Department page is mirrored or watched.
 # Statutes are the General Assembly's page for one section of the Education Article (mgaleg.maryland.gov, StatuteText). Regulations and the executive order
-# are the Library of Maryland Regulations' page for one regulation or order (regs.maryland.gov). Section 2-205(h) is a slice: section_start and
-# section_end_before are strings that begin a line of the page's text (see src/states/maryland.py).
+# are read from the Division of State Documents' bulk XML (github.com/maryland-dsd/law-xml-codified, the one commit named in each url, whose license.md
+# dedicates the content to the public domain 180 days after its publication on 2026-06-19): one file per COMAR chapter (13A/04/02, 13A/04/10, 13A/12/03) or
+# per year of executive orders (01/01/2023), so each entry is a slice of its file: section_start is the regulation's or order's number (`.01`, `.22`) and
+# section_end_before the number of the section that follows it in the file, or `<end of file>` for the last (src/states/maryland.py checks it). Section
+# 2-205(h) is a slice of a page: its section_start and section_end_before are strings that begin a line of the page's text.
 # Terms added to cte_terms in _meta/domain.yml: career and technology education (the Education Article's own wording in sections 21-101 and 2-205(h)).
 sources:
 - id: md-ed-21-101
@@ -315,9 +319,12 @@ sources:
     section_end_before: §18–1901.
   why_relevant: 'Title 18, Subtitle 18 (Apprenticeship Incentive Program and Youth Apprenticeship Program): grants, made by the Maryland Department of Labor with the State Superintendent of Schools and the Secretary of Higher Education, for a "youth apprenticeship program approved by the State Superintendent of Schools that involves students attending the public schools of the State" (18-1803(b)(2)), to "Foster the expansion of structured, school-to-work transition programs that link secondary school applied learning experiences with" skilled jobs and "Postsecondary technical and occupational work experiences" (18-1803(c)(1)) and to support "competency based instructional programs that encompass secondary and postsecondary institutions" (18-1803(c)(4)). Held by the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml): it governs youth apprenticeship as part of a secondary and postsecondary program. The grant program is run by the Department of Labor and its grants also go to employers, unions and sponsors of registered apprenticeship (18-1803(a), (b)(1)), which is labour-side; the supervisor ruled the subtitle in as one run on the strength of 18-1803(b)(2) and (c), and the owner may reverse it. Cut from the Education Article PDF the Legislature publishes (the address recorded in this seed list since 2026-12-04; one request on 2026-12-09, 200), kept as this entry''s snapshot.'
 - id: md-comar-13a-04-02-01
-  sha256: "38c734997f470b400923af457a02397f2c9f96954161db7bf3222d6536c87238"
-  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.02.01
-  format: html
+  sha256: "496e565f54e7c10c9981b63c613832871811a6f7b3feb55bff394f03b1a73462"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/13A/04/02.xml
+  format: xml
+  slice:
+    section_start: ".01"
+    section_end_before: ".02"
   citation: COMAR 13A.04.02.01
   title: 'Secondary School Career and Technical Education: .01 Scope.'
   identity_text: .01 Scope.
@@ -336,9 +343,12 @@ sources:
     career and technical student organizations and unbiased program information are equally available; programs are developed under
     the standards in regulation .03.
 - id: md-comar-13a-04-02-02
-  sha256: "17f0ef6867bab252e4b802837c31b39e66166a464d434256f33e8fe6f7765990"
-  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.02.02
-  format: html
+  sha256: "496e565f54e7c10c9981b63c613832871811a6f7b3feb55bff394f03b1a73462"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/13A/04/02.xml
+  format: xml
+  slice:
+    section_start: ".02"
+    section_end_before: ".03"
   citation: COMAR 13A.04.02.02
   title: 'Secondary School Career and Technical Education: .02 Definitions.'
   identity_text: .02 Definitions.
@@ -355,9 +365,12 @@ sources:
     CTE concentrator, CTE completer, eligible recipient (which incorporates Education Article 2-205(h) and 21-203 by reference),
     liquidation and value-added opportunities.'
 - id: md-comar-13a-04-02-03
-  sha256: "e1ec3b51782ad4bcdd93012d36ea2b91a77fd5aa88388113e6f19329dc78c2f5"
-  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.02.03
-  format: html
+  sha256: "496e565f54e7c10c9981b63c613832871811a6f7b3feb55bff394f03b1a73462"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/13A/04/02.xml
+  format: xml
+  slice:
+    section_start: ".03"
+    section_end_before: ".04"
   citation: COMAR 13A.04.02.03
   title: 'Secondary School Career and Technical Education: .03 Career and Technical Education Development Standards.'
   identity_text: .03 Career and Technical Education Development Standards.
@@ -376,9 +389,12 @@ sources:
     stakeholder collaboration, career clusters, student organizations, value-added opportunities, articulation, outcome data and
     federal requirements.'
 - id: md-comar-13a-04-02-04
-  sha256: "512b77d57e23364e25ead31f2ce9a9ab8f5594d45ddca529d5dca80ab10b8b72"
-  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.02.04
-  format: html
+  sha256: "496e565f54e7c10c9981b63c613832871811a6f7b3feb55bff394f03b1a73462"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/13A/04/02.xml
+  format: xml
+  slice:
+    section_start: ".04"
+    section_end_before: ".05"
   citation: COMAR 13A.04.02.04
   title: 'Secondary School Career and Technical Education: .04 Enrollment Criteria.'
   identity_text: .04 Enrollment Criteria.
@@ -395,9 +411,12 @@ sources:
     equal access to CTE programs and that programs are readily available from all geographic sections of the school system and
     community college area.
 - id: md-comar-13a-04-02-05
-  sha256: "85ae1c89669907796cfb3d6c718713e10f60cbf474a0dbdecebff4ec22ae409e"
-  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.02.05
-  format: html
+  sha256: "496e565f54e7c10c9981b63c613832871811a6f7b3feb55bff394f03b1a73462"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/13A/04/02.xml
+  format: xml
+  slice:
+    section_start: ".05"
+    section_end_before: ".06"
   citation: COMAR 13A.04.02.05
   title: 'Secondary School Career and Technical Education: .05 Selection Criteria.'
   identity_text: .05 Selection Criteria.
@@ -413,9 +432,12 @@ sources:
     students who intend to seek related employment and not excluding students preparing for work and further education) and must
     make career awareness, exploratory experiences, student organizations and program information equally available.
 - id: md-comar-13a-04-02-06
-  sha256: "4a2c1731f20a0103ed234a4a73a91309beeb6369f0aadfe225db4be216a1982a"
-  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.02.06
-  format: html
+  sha256: "496e565f54e7c10c9981b63c613832871811a6f7b3feb55bff394f03b1a73462"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/13A/04/02.xml
+  format: xml
+  slice:
+    section_start: ".06"
+    section_end_before: "<end of file>"
   citation: COMAR 13A.04.02.06
   title: 'Secondary School Career and Technical Education: .06 Federal Funds.'
   identity_text: .06 Federal Funds.
@@ -433,9 +455,12 @@ sources:
     comprehensive local needs assessment), collaborative planning, maintenance of fiscal effort, financial reporting, liquidation,
     equipment inventories, program reports and equity (Title VI, Title IX and Section 504).'
 - id: md-comar-13a-12-03-01
-  sha256: "18ed24a420ccefe5d7a1d785d480caa09b7ad1420486dc88d3008dc50b174634"
-  url: https://regs.maryland.gov/us/md/exec/comar/13A.12.03.01
-  format: html
+  sha256: "14e78b420179cf416196d37fd8fa57f7c6465c386092e7c43ea88e1c6d3dd022"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/13A/12/03.xml
+  format: xml
+  slice:
+    section_start: ".01"
+    section_end_before: ".02"
   citation: COMAR 13A.12.03.01
   title: 'Professional and Technical Education and Specialized Areas for Fine Arts: .01 Purpose.'
   identity_text: .01 Purpose.
@@ -450,9 +475,12 @@ sources:
     may be used in, who requests it and who may renew it. The chapter covers Professional and Technical Education, the licence
     for CTE teachers, together with fine arts specialist licences.
 - id: md-comar-13a-12-03-02
-  sha256: "ed246e2a4538d61112e43c461b5cf0a85bc0c38503c481607d89fe312c30ab4c"
-  url: https://regs.maryland.gov/us/md/exec/comar/13A.12.03.02
-  format: html
+  sha256: "14e78b420179cf416196d37fd8fa57f7c6465c386092e7c43ea88e1c6d3dd022"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/13A/12/03.xml
+  format: xml
+  slice:
+    section_start: ".02"
+    section_end_before: ".03"
   citation: COMAR 13A.12.03.02
   title: 'Professional and Technical Education and Specialized Areas for Fine Arts: .02 Licenses and Pathways for Professional
     and Technical Education and Specialized Areas for Fine Arts.'
@@ -468,9 +496,12 @@ sources:
     adjunct) and the pathways to licensure, including the occupational-experience pathway and the National Board pathway for CTE,
     and endorsements.
 - id: md-comar-13a-12-03-03
-  sha256: "907130673abdfc36aeefea75c3d9273ccb156197b6028686907549d024628e9c"
-  url: https://regs.maryland.gov/us/md/exec/comar/13A.12.03.03
-  format: html
+  sha256: "14e78b420179cf416196d37fd8fa57f7c6465c386092e7c43ea88e1c6d3dd022"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/13A/12/03.xml
+  format: xml
+  slice:
+    section_start: ".03"
+    section_end_before: ".04"
   citation: COMAR 13A.12.03.03
   title: 'Professional and Technical Education and Specialized Areas for Fine Arts: .03 Renewal and Advancement of a Professional
     and Technical Education/Specialized Areas for Fine Arts License.'
@@ -485,9 +516,12 @@ sources:
   why_relevant: 'How a Professional and Technical Education licence is renewed and advanced: professional development points, the
     application and documentation, and audit.'
 - id: md-comar-13a-12-03-04
-  sha256: "e3cd28e61ebedfc4270e84aa508bde0ee918cf2ab5a08b9ccd825928d76d3ee7"
-  url: https://regs.maryland.gov/us/md/exec/comar/13A.12.03.04
-  format: html
+  sha256: "14e78b420179cf416196d37fd8fa57f7c6465c386092e7c43ea88e1c6d3dd022"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/13A/12/03.xml
+  format: xml
+  slice:
+    section_start: ".04"
+    section_end_before: ".05"
   citation: COMAR 13A.12.03.04
   title: 'Professional and Technical Education and Specialized Areas for Fine Arts: .04 Individual Professional Development Plans
     — Professional and Technical Education/Specialized Areas for Fine Arts.'
@@ -503,9 +537,12 @@ sources:
   why_relevant: The individual professional development plan an educator needs for each licence term (90 points), its approval
     by the supervisor and review of a rejected plan.
 - id: md-comar-13a-12-03-05
-  sha256: "d03d569e652ccc6b0bf8fb8565f460152ef24ba36f8b96c4a41141e3642bd6df"
-  url: https://regs.maryland.gov/us/md/exec/comar/13A.12.03.05
-  format: html
+  sha256: "14e78b420179cf416196d37fd8fa57f7c6465c386092e7c43ea88e1c6d3dd022"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/13A/12/03.xml
+  format: xml
+  slice:
+    section_start: ".05"
+    section_end_before: "<end of file>"
   citation: COMAR 13A.12.03.05
   title: 'Professional and Technical Education and Specialized Areas for Fine Arts: .05 Professional Development Points- Professional
     and Technical Education/Specialized Areas for Fine Arts.'
@@ -520,9 +557,12 @@ sources:
   why_relevant: How professional development points are measured and earned for renewal of a Professional and Technical Education
     licence, including up to 15 points for occupational experience in the career area taught.
 - id: md-comar-13a-04-10-01
-  sha256: "e7ba717d4da6fce78da7e27cdafdb91aaa2211324842a0844b0c145231ed3f2b"
-  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.10.01
-  format: html
+  sha256: "82965843e60ad0491d2ba65f6aaa380c00be7832841f65d66d25741088e9ea0c"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/13A/04/10.xml
+  format: xml
+  slice:
+    section_start: ".01"
+    section_end_before: ".02"
   citation: COMAR 13A.04.10.01
   title: 'Program of Instruction in Career Development for College and Career Readiness: .01 Requirement — Career Development for
     Instruction in Grades Prekindergarten—12.'
@@ -541,12 +581,15 @@ sources:
     Development Framework, both incorporated by reference, and must ensure each student develops an individual academic and career
     plan before grade 9.
 - id: md-comar-01-01-2023-22
-  sha256: "980b85a7f0757699cc652bd8bb7a4a44e09e4d8ebf15fc4c58689da3a0146121"
-  url: https://regs.maryland.gov/us/md/exec/comar/01.01.2023.22
-  format: html
+  sha256: "9fbe2c5ed87861e47df1e8ce35ee0a7310d3989bc970875579763e8269b07582"
+  url: https://raw.githubusercontent.com/maryland-dsd/law-xml-codified/24036759808448b5626880d37ff6ab49d16b06e8/us/md/exec/comar/01/01/2023.xml
+  format: xml
+  slice:
+    section_start: ".22"
+    section_end_before: ".21"
   citation: COMAR 01.01.2023.22
   title: Governor's Workforce Development Board
-  identity_text: Executive Order 01.01.2023.22
+  identity_text: Executive Order .22
   doc_type: executive_order
   jurisdiction: maryland
   issuing_body: Governor of Maryland (Executive Order 01.01.2023.22, codified in COMAR Title 01, Subtitle 01)
@@ -605,90 +648,7 @@ sources:
   watch_only: true
   why_relevant: The General Assembly's own list of every section of the Education Article (the statutes page's section selector).
     A section added to or removed from Title 21 or any other title shows up here.
-- id: watch-md-comar-13a-04
-  url: https://regs.maryland.gov/us/md/exec/comar/13A.04
-  format: html
-  citation: 'COMAR Title 13A, Subtitle 04 (Specific Subjects): chapters'
-  title: Subtitle 04 Specific Subjects
-  doc_type: rule
-  jurisdiction: maryland
-  issuing_body: Maryland State Board of Education
-  tags:
-  - governance
-  recheck: monthly
-  watch_only: true
-  why_relevant: The chapters of COMAR 13A.04, which holds the secondary CTE chapter (13A.04.02), the career development chapter
-    (13A.04.10) and the cosmetology and barber program chapters. A new or repealed chapter appears here.
-- id: watch-md-comar-13a-04-02
-  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.02
-  format: html
-  citation: 'COMAR 13A.04.02 (Secondary School Career and Technical Education): table of contents and administrative history'
-  title: Chapter 02 Secondary School Career and Technical Education
-  doc_type: rule
-  jurisdiction: maryland
-  issuing_body: Maryland State Board of Education
-  tags:
-  - governance
-  recheck: monthly
-  watch_only: true
-  why_relevant: The chapter's table of contents and administrative history. A new regulation or an amendment of one of .01 to .06
-    shows up in the history first.
-- id: watch-md-comar-13a-04-10
-  url: https://regs.maryland.gov/us/md/exec/comar/13A.04.10
-  format: html
-  citation: 'COMAR 13A.04.10 (Program of Instruction in Career Development for College and Career Readiness): table of contents
-    and administrative history'
-  title: Chapter 10 Program of Instruction in Career Development for College and Career Readiness
-  doc_type: rule
-  jurisdiction: maryland
-  issuing_body: Maryland State Board of Education
-  tags:
-  - governance
-  recheck: monthly
-  watch_only: true
-  why_relevant: The chapter's table of contents and administrative history. An amendment of .01 (seeded), which incorporates the
-    CTE four-year state plan, shows up in the history first.
-- id: watch-md-comar-13a-12-03
-  url: https://regs.maryland.gov/us/md/exec/comar/13A.12.03
-  format: html
-  citation: 'COMAR 13A.12.03 (Professional and Technical Education and Specialized Areas for Fine Arts): table of contents and
-    administrative history'
-  title: Chapter 03 Professional and Technical Education and Specialized Areas for Fine Arts
-  doc_type: rule
-  jurisdiction: maryland
-  issuing_body: Maryland State Board of Education
-  tags:
-  - educators
-  recheck: monthly
-  watch_only: true
-  why_relevant: The CTE teacher licence chapter's table of contents and administrative history.
-- id: watch-md-comar-01-01
-  url: https://regs.maryland.gov/us/md/exec/comar/01.01
-  format: html
-  citation: 'COMAR Title 01, Subtitle 01 (Executive Orders): years'
-  title: Subtitle 01 Executive Orders
-  doc_type: executive_order
-  jurisdiction: maryland
-  issuing_body: Governor of Maryland
-  tags:
-  - governance
-  recheck: monthly
-  watch_only: true
-  why_relevant: The list of years of the Governor's executive orders in COMAR. A new year's chapter appears here.
-- id: watch-md-comar-01-01-2026
-  url: https://regs.maryland.gov/us/md/exec/comar/01.01.2026
-  format: html
-  citation: 'COMAR 01.01.2026: executive orders of 2026'
-  title: Executive Orders 2026
-  doc_type: executive_order
-  jurisdiction: maryland
-  issuing_body: Governor of Maryland
-  tags:
-  - governance
-  recheck: monthly
-  watch_only: true
-  why_relevant: The executive orders of the current year. A new order on CTE or on the Governor's Workforce Development Board would
-    be listed here.
+
 left_out:
 - text: 'Perkins plan, the State Department of Education''s pages: the ticket''s lead, the Department''s Perkins V general page
     (its address is the url of the stub md-perkins-plan), was refused by the Fetcher with HTTP 403 (Cloudflare managed challenge,
@@ -752,13 +712,7 @@ left_out:
     and Procedures for Implementing Career and Technical Student Organizations in Maryland'' (COMAR 13A.04.02.02B(3)). They are
     Maryland State Department of Education documents on a host that refused the Fetcher; no address of any of them is printed in
     a page fetched in this run. The plan is the stub md-perkins-plan.'
-- text: 'Code of Maryland Regulations, the Library of Maryland Regulations'' request: every page footer reads ''Please do not scrape.
-    Instead, bulk download the CC BY-NC-SA-4.0 HTML or XML or CC0 HTML or XML'' from github.com/maryland-dsd (the CC0 copies lag
-    the live text by 180 days). About 80 pages of regs.maryland.gov (the 13 seeded pages, the tables of contents of Title 13A and
-    its subtitles 01 to 08 and 12, Title 13B, 13B.02 and 13B.07, Title 01 and its executive-order years, and the regulation pages
-    read to decide what is CTE) were fetched one at a time, two seconds apart, through the Fetcher, as a reading for a curated
-    seed list and not a crawl; regs.maryland.gov/robots.txt carries ''Content-signal: search=yes,ai-train=no'' and no ai-input
-    restriction, which this corpus''s use (reference and retrieval, no training) respects. The owner should confirm this reading.'
+- text: 'Code of Maryland Regulations, the Library of Maryland Regulations (regs.maryland.gov): every page footer reads ''Please do not scrape. Instead, bulk download the CC BY-NC-SA-4.0 HTML or XML or CC0 HTML or XML'' from github.com/maryland-dsd, and robots.txt carries ''Content-signal: search=yes,ai-train=no''. About 80 pages of the site (the 13 seeded pages, the tables of contents of Title 13A and its subtitles 01 to 08 and 12, Title 13B, 13B.02 and 13B.07, Title 01 and its executive-order years, and the regulation pages read to decide what is CTE) were fetched one at a time on 2026-12-04, two seconds apart, through the Fetcher, as a reading for a curated seed list. By the owner''s ruling of 2026-12-16 no page of the site is requested again: the 13 regulation and order documents are read from the official bulk download (github.com/maryland-dsd/law-xml-codified, commit 24036759808448b5626880d37ff6ab49d16b06e8, published 2026-06-19, whose license.md dedicates it to the public domain under CC0 1.0 180 days after publication, that is from 2026-12-16), and the six watch entries on the site (the chapter lists of 13A.04, 13A.04.02, 13A.04.10 and 13A.12.03, and the executive-order list of Title 01 and its 2026 year) are gone. A new regulation or order is checked for by hand: the repository''s publication branches name the date of each publication and a new COMAR chapter or year file shows in them; no page of the repository is watched, because a watch entry is an index page of the official host that the drift run fetches and hashes, and the repository''s branch pages change with every publication and are not an index of the regulations. The repository also has a branch named trailing-180-days-cc0 whose newest commit (published 2026-06-19) holds the same files; the commit named above is the one the owner''s ruling pinned.'
 - text: 'Maryland statute pages: the Annotated Code is held as one section per page on mgaleg.maryland.gov (https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ged&section=<n>&enactments=false,
     the address pattern the statutes page''s own script builds; only 2-205 and 21-203 are printed as links in a fetched page, the
     other twelve addresses were built from that pattern, and each snapshot prints its own address in its share links, which is how

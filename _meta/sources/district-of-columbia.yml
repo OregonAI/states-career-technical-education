@@ -2,9 +2,9 @@
 # Key reference: _meta/sources/README.md. Rules: _meta/CLAUDE.md, docs/spec.md (Corpus rules, Perkins plans).
 # Every title, citation and url below was copied from bytes the Fetcher (src/ingest.py make_fetcher) returned on 2026-12-04; no drift run was made.
 # The District files Perkins alone (Perkins-only plan: OSSE's own PDF is the source of record; the DOL WIOA portal's District plans print no Perkins section).
-# The D.C. Code urls are the D.C. Law Library's section pages (code.dccouncil.gov). A section is one entry; a paragraph or subsection of a long section is a slice
+# The D.C. Code urls are the Council's bulk XML (github.com/DCCouncil/law-xml-codified, one file per section, pinned to the commit 16f4863fb21ba899769dd630c2f2c3747a599c16 of the branch publication/2026-05-23.2026-12-15), which the Law Library's own footer (code.dccouncil.gov) asks to be used in place of scraping (owner ruling of 2026-12-16); each was fetched once through the Fetcher on 2026-12-16. A section is one entry; a paragraph or subsection of a long section is a slice
 # (section_start, section_end_before: the printed beginning of the first paragraph, and of the first paragraph after the slice). Chapter 10A (adult technical
-# career training) is held section by section because the Law Library's chapter page lists titles only. The DCMR (www.dcregs.dc.gov) serves rule text only by form postback,
+# career training) is held section by section. The DCMR (www.dcregs.dc.gov) serves rule text only by form postback,
 # so its CTE chapter is a stub. Honoured content signals: code.dccouncil.gov's robots.txt prints `Content-signal: search=yes,ai-train=no` (this corpus is for reference and retrieval, never training); www.dcregs.dc.gov and osse.dc.gov print no content signal (dcregs' robots.txt only disallows the meta-externalagent crawler).
 # Plan slices (slice: section_start, section_end_before) are whole printed lines of `pdftotext -layout` output of the file at `url` (two or more lines
 # separated by a newline; case and spacing ignored; a table-of-contents row that merely begins with the same words is not a match). The state's to_text hook cuts
@@ -601,9 +601,9 @@ sources:
   - level-secondary
   why_relevant: Listed on OSSE's Carl D. Perkins Application Forms page as a form LEAs complete for Perkins funding and program approval.
 - id: dc-code-38-2611
-  sha256: "dd4bc018fba554bed7b87f7ff139f6e9e055813f53e379cf0ea1f6924a250abf"
-  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-2611
-  format: html
+  sha256: "4a663bf9e53aeae1badd8eeed9464ffdc0b41865198363cc7f9228f43ad4bbce"
+  url: https://raw.githubusercontent.com/DCCouncil/law-xml-codified/16f4863fb21ba899769dd630c2f2c3747a599c16/us/dc/council/code/titles/38/sections/38-2611.xml
+  format: xml
   citation: D.C. Code § 38-2611
   title: CTE grant program
   doc_type: statute
@@ -617,9 +617,9 @@ sources:
   why_relevant: Establishes the District's own CTE grant program, administered by OSSE, to give DCPS and public charter schools supplemental funds for CTE programs, over and above formula, federal and other
     funds.
 - id: dc-code-38-2612
-  sha256: "9dedfe36125f3f3ed176675e2e2daa0ad008032c083d8141f1491ed875381cd4"
-  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-2612
-  format: html
+  sha256: "e7e4762a7deed9eb14183efb5eeb214faf6bdd6db78cb3ceaaeeade425655873"
+  url: https://raw.githubusercontent.com/DCCouncil/law-xml-codified/16f4863fb21ba899769dd630c2f2c3747a599c16/us/dc/council/code/titles/38/sections/38-2612.xml
+  format: xml
   citation: D.C. Code § 38-2612
   title: CTE Grant Program Fund
   doc_type: statute
@@ -631,9 +631,9 @@ sources:
   - level-secondary
   why_relevant: Establishes the CTE Grant Program Fund that pays for the CTE grant program, with its sources, the 5 percent limit on administrative costs and its non-reverting status.
 - id: dc-code-38-2612-01
-  sha256: "acfc4923956bc1c48608f2b59a77a8d3383222b60ab1577bf8f832703a9d1126"
-  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-2612.01
-  format: html
+  sha256: "80b3c480e67edaca7685fc945749a652477dacd7d5cac4035d1f8c0d5d2bcef4"
+  url: https://raw.githubusercontent.com/DCCouncil/law-xml-codified/16f4863fb21ba899769dd630c2f2c3747a599c16/us/dc/council/code/titles/38/sections/38-2612.01.xml
+  format: xml
   citation: D.C. Code § 38-2612.01
   title: CTE and dual enrollment reporting
   doc_type: statute
@@ -649,9 +649,9 @@ sources:
   why_relevant: Requires OSSE to publish each March 1 the CTE enrollment, work-based learning, industry credential, college credit, graduation and postsecondary enrollment figures of CTE concentrators,
     and defines CTE concentrator, CTE pathway and Advanced Technical Center.
 - id: dc-code-38-2612-02
-  sha256: "6ebda60936792c0c39c2bf3cc8eca97f1207d008c5b3769f4fddf9c1431a184a"
-  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-2612.02
-  format: html
+  sha256: "b6a14abf7222d7e0e296c9f6baebbf02488a75dc00ce9726214092ef81dbd8f1"
+  url: https://raw.githubusercontent.com/DCCouncil/law-xml-codified/16f4863fb21ba899769dd630c2f2c3747a599c16/us/dc/council/code/titles/38/sections/38-2612.02.xml
+  format: xml
   citation: D.C. Code § 38-2612.02
   title: Advanced Technical Centers Fund
   doc_type: statute
@@ -665,12 +665,12 @@ sources:
   why_relevant: Establishes the special fund that pays OSSE's cost of operating the Advanced Technical Centers, the OSSE-operated open-enrollment CTE centers for DCPS and charter high school students (the
     definition is in § 38-2612.01(d)(1)).
 - id: dc-code-38-2602-b-21
-  sha256: "67e70d8b1e2ac38e6a0dddf32344b1408224a4d2b64a385019b930c69fac2c0e"
-  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-2602
-  format: html
+  sha256: "801d54498b36b713eadaaec98e05580270607e6169d89ae19cd10bfca8dd6be0"
+  url: https://raw.githubusercontent.com/DCCouncil/law-xml-codified/16f4863fb21ba899769dd630c2f2c3747a599c16/us/dc/council/code/titles/38/sections/38-2602.xml
+  format: xml
   citation: D.C. Code § 38-2602(b)(21)
   title: 'Responsibilities (paragraph (21): the CTE grant program and fund)'
-  identity_text: § 38–2602. Responsibilities.
+  identity_text: § 38-2602. Responsibilities.
   doc_type: statute
   jurisdiction: district-of-columbia
   issuing_body: Council of the District of Columbia (D.C. Code)
@@ -685,12 +685,12 @@ sources:
   why_relevant: Makes OSSE the agency that implements and administers the CTE grant program and the CTE Grant Program Fund. Paragraph (21) of OSSE's list of responsibilities, cut as a section slice from
     § 38-2602 (the rest of the section is general state-agency law).
 - id: dc-code-38-2602-b-29
-  sha256: "67e70d8b1e2ac38e6a0dddf32344b1408224a4d2b64a385019b930c69fac2c0e"
-  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-2602
-  format: html
+  sha256: "801d54498b36b713eadaaec98e05580270607e6169d89ae19cd10bfca8dd6be0"
+  url: https://raw.githubusercontent.com/DCCouncil/law-xml-codified/16f4863fb21ba899769dd630c2f2c3747a599c16/us/dc/council/code/titles/38/sections/38-2602.xml
+  format: xml
   citation: D.C. Code § 38-2602(b)(29)
   title: 'Responsibilities (paragraph (29): grants for career and postsecondary education opportunities)'
-  identity_text: § 38–2602. Responsibilities.
+  identity_text: § 38-2602. Responsibilities.
   doc_type: statute
   jurisdiction: district-of-columbia
   issuing_body: Council of the District of Columbia (D.C. Code)
@@ -707,12 +707,12 @@ sources:
   why_relevant: Gives OSSE authority to issue grants to schools, LEAs, institutions of higher education and nonprofits to increase access to postsecondary and career education opportunities, including programs
     implementing career and technical education. Paragraph (29), cut as a section slice from § 38-2602 (its dual enrollment and test preparation items stay with it, as printed).
 - id: dc-code-38-2608-f
-  sha256: "77d873c24814bbacf0bf16daad3719726715efed10f3d437c6b0502ecae95064"
-  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-2608
-  format: html
+  sha256: "6771c9a763e1e5bb50b6eb9bb9657e7a601ae2dd84774a0b50acabeb0a71cc03"
+  url: https://raw.githubusercontent.com/DCCouncil/law-xml-codified/16f4863fb21ba899769dd630c2f2c3747a599c16/us/dc/council/code/titles/38/sections/38-2608.xml
+  format: xml
   citation: D.C. Code § 38-2608(f)
   title: 'Supervision of adult education program (subsection (f): 24-hour vocational education programs)'
-  identity_text: § 38–2608. Supervision of adult education program.
+  identity_text: § 38-2608. Supervision of adult education program.
   doc_type: statute
   jurisdiction: district-of-columbia
   issuing_body: Council of the District of Columbia (D.C. Code)
@@ -729,9 +729,9 @@ sources:
   why_relevant: Requires OSSE to fund all costs of the 24-hour vocational education programs at Phelps, Cardozo and Roosevelt high schools, including two career technical educators at Cardozo and Phelps.
     Subsection (f), cut as a section slice from § 38-2608 (the rest is adult education and literacy, which corpus 2 owns).
 - id: dc-code-38-1011-01
-  sha256: "e77ea3e017ce089d1600717f4e8e702900bbf4a75a7a86d7c7a8ce43b82317b9"
-  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-1011.01
-  format: html
+  sha256: "b3077712f693f117a4e3c3896616bb56bbd750f050637d0e45dc8bb821ce6c2e"
+  url: https://raw.githubusercontent.com/DCCouncil/law-xml-codified/16f4863fb21ba899769dd630c2f2c3747a599c16/us/dc/council/code/titles/38/sections/38-1011.01.xml
+  format: xml
   citation: D.C. Code § 38-1011.01
   title: Establishment of evening, weekend, and summer adult technical career training program
   doc_type: statute
@@ -745,9 +745,9 @@ sources:
   why_relevant: 'Chapter 10A (Adult Technical Career Training) in full: the Mayor''s evening, weekend and summer adult technical career training program at Phelps, Cardozo and Roosevelt high schools. Adult
     CTE; uses the term ''adult technical career training'', added to cte_terms.'
 - id: dc-code-38-1011-03
-  sha256: "310d55b246c3623527465edcc9ab56ba5e2d0646cb151aa347a919dda3d20365"
-  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-1011.03
-  format: html
+  sha256: "c76fb947f174555bad5f85aeb0654a0028ca4e4cdd72655f83ea0226c233fec9"
+  url: https://raw.githubusercontent.com/DCCouncil/law-xml-codified/16f4863fb21ba899769dd630c2f2c3747a599c16/us/dc/council/code/titles/38/sections/38-1011.03.xml
+  format: xml
   citation: D.C. Code § 38-1011.03
   title: Instructional expertise in implementation of the Program
   doc_type: statute
@@ -760,9 +760,9 @@ sources:
   why_relevant: 'Chapter 10A: the Mayor selects the trade associations, unions and other groups certified to provide adult technical career training, and UDC works with the Hospitality Public Charter High
     School to open it for night, weekend and summer classes.'
 - id: dc-code-38-1011-04
-  sha256: "d4cb17528eb46893568ccd3bf4659bad2c83ead3aeebf5dd72cffb6cf1ac9c73"
-  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-1011.04
-  format: html
+  sha256: "219888450f2c7f841cc5b5b420c044ae942429bdadeb453280f87ec144912c9a"
+  url: https://raw.githubusercontent.com/DCCouncil/law-xml-codified/16f4863fb21ba899769dd630c2f2c3747a599c16/us/dc/council/code/titles/38/sections/38-1011.04.xml
+  format: xml
   citation: D.C. Code § 38-1011.04
   title: Sources of funding
   doc_type: statute
@@ -775,9 +775,9 @@ sources:
   why_relevant: 'Chapter 10A: the Mayor applies for Workforce Investment Act and Carl D. Perkins Career and Technical Education Act funds for the program, and providers qualify by competitive proposals
     matched to District employment needs.'
 - id: dc-code-38-1011-05
-  sha256: "6c536e7fc5019b69b60d7f1676e200575c8a23e9c1c47d9aee37c6eea821be3e"
-  url: https://code.dccouncil.gov/us/dc/council/code/sections/38-1011.05
-  format: html
+  sha256: "c087ac48961d6694edbe1e2142899bf1be023845743e5d1e23821b01c7801e45"
+  url: https://raw.githubusercontent.com/DCCouncil/law-xml-codified/16f4863fb21ba899769dd630c2f2c3747a599c16/us/dc/council/code/titles/38/sections/38-1011.05.xml
+  format: xml
   citation: D.C. Code § 38-1011.05
   title: Rules
   doc_type: statute
@@ -846,31 +846,6 @@ sources:
   tags:
   - governance
   why_relevant: The District's current WIOA plan node. It prints no Perkins partner program today; a Perkins section appearing here would put the plan of record in the DOL portal (spec, Perkins plans 4).
-- id: watch-dc-code-title-38-ch-26
-  url: https://code.dccouncil.gov/us/dc/council/code/titles/38/chapters/26
-  format: html
-  citation: D.C. Code title 38, chapter 26
-  title: 'D.C. Law Library: Title 38, Chapter 26, Office of the State Superintendent of Education'
-  doc_type: statute
-  jurisdiction: district-of-columbia
-  recheck: quarterly
-  watch_only: true
-  tags:
-  - governance
-  why_relevant: The chapter that holds the CTE grant program, fund, reporting and Advanced Technical Centers Fund sections (§§ 38-2611 to 38-2612.02) and OSSE's responsibilities; a new CTE section appears
-    in its list.
-- id: watch-dc-code-title-38-ch-10a
-  url: https://code.dccouncil.gov/us/dc/council/code/titles/38/chapters/10A
-  format: html
-  citation: D.C. Code title 38, chapter 10A
-  title: 'D.C. Law Library: Title 38, Chapter 10A, Adult Technical Career Training'
-  doc_type: statute
-  jurisdiction: district-of-columbia
-  recheck: quarterly
-  watch_only: true
-  tags:
-  - governance
-  why_relevant: The adult technical career training chapter (§§ 38-1011.01 to 38-1011.05, § 38-1011.02 repealed).
 - id: watch-dc-dcmr-5-a-chapters
   url: https://www.dcregs.dc.gov/Common/DCMR/ChapterList.aspx?subtitleNum=5-A
   format: html
@@ -913,6 +888,7 @@ left_out:
     for teachers and school administrators, 5-A22 graduation, 5-A24 dual enrollment, 5-A81 postsecondary non-degree schools) were listed on the chapter list but their sections could not be read for the
     same reason; dual enrollment goes to corpus 4 and graduation and educator licensure are general education law (spec, Out). Title 5-A lists 5-A1 to 5-A84 (with gaps) on the chapter list the watch entry
     follows.'
+- text: 'D.C. Code, the D.C. Law Library (code.dccouncil.gov): its footer prints ''The codes and laws on this website are in the public domain. Please do not scrape. Instead, bulk download the HTML or XML.'' By the owner''s ruling of 2026-12-16 no page of the site is requested again: the 11 D.C. Code documents are read from the Council''s bulk XML (github.com/DCCouncil/law-xml-codified, the repository of the codified Code, commit 16f4863fb21ba899769dd630c2f2c3747a599c16 of the branch publication/2026-05-23.2026-12-15; the site''s footer links the repository github.com/dccouncil/law-xml, whose files are not the codified Code in force), and the two watch entries on the site (the chapter lists of title 38 chapters 26 and 10A) are gone. A new section of chapter 26 or 10A is checked for by hand: the repository''s publication branches name each publication, and a watch entry is an index page of the official host that the drift run fetches and hashes, which a branch page of the repository is not. The repository holds no licence file at that commit; the Council''s statement of public domain is the footer sentence above, as the section pages printed it when this corpus read them on 2026-12-04.'
 - text: 'D.C. Code, title 38, reviewed by chapter: chapters 1B, 7B, 10A, 11, 12, 12A, 18A, 26, 26A and 29 were read from the Law Library''s chapter pages and the sections that print a CTE term were read. Left
     out: § 38-1011.02 (repealed, Targeted Program areas); § 38-2601.02 (OSSE definitions: it defines ''CTE grant program'' and ''Fund'' by reference to §§ 38-2611 and 38-2612, which are seeded, and the
     section is otherwise general); title 38 chapter 11, subchapter II (§§ 38-1121 to 38-1125, Washington Technical Institute and its Board of Vocational Education) because the Code''s own note on § 38-1122

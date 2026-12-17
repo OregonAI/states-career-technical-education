@@ -76,7 +76,9 @@ designation lists, then the index page for each as `watch_only`.
   and one refusal not retried; #125 and #131 name each address fetched.
 - [ ] **Content signals are honoured.** Maryland's `regs.maryland.gov` printed "Please do not scrape" and
   `ai-train=no, use=reference` was met by reading about 80 pages one at a time; the owner was asked to rule
-  rather than the agent deciding (#93).
+  rather than the agent deciding (#93). The owner's ruling of 2026-12-16: a site that asks not to be scraped is read from the
+  official bulk download it points to, one request per file, pinned to a commit, and no page of the site is requested again
+  (spec, Corpus rules 11; Maryland's regulations and the D.C. Code are held that way, through `src/open_law_xml.py`).
 - [ ] **No drift runs, no API endpoints, no unofficial copies** (Hard rule 8; spec, Corpus rules 2).
 
 ## 5. Stubs and left-out items

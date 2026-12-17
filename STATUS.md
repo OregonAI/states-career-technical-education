@@ -1,6 +1,6 @@
 # STATUS — State Career and Technical Education Policy
 
-Generated 2026-12-15. Non-authoritative; see DISCLAIMER.md.
+Generated 2026-12-16. Non-authoritative; see DISCLAIMER.md.
 
 ## Documents by type
 
@@ -17,7 +17,7 @@ Generated 2026-12-15. Non-authoritative; see DISCLAIMER.md.
 
 ## Source manifest
 
-2697 declared source(s) across 51 group(s) in `sources`.
+2689 declared source(s) across 51 group(s) in `sources`.
 
 ## Freshness (reverify every 90 days)
 
