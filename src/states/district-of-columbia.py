@@ -368,8 +368,9 @@ def notes(src, fmt, text):
             "XML reader (src/open_law_xml.py): the section heading, one line per paragraph, with the numbering joined to its text as the "
             "file has it (whitespace squashed)")
     credit = ("The credit line is the file's History annotations that the page showed (those the file does not mark display=\"false\"), "
-              "in parentheses and joined by semicolons; the section sign, the parentheses and the semicolons are the page's way of printing "
-              "them and are not in the file. An amendment the file records only as the attributes of an empty History annotation is "
+              "in parentheses and joined by semicolons; the parentheses and the semicolons are the page's way of printing "
+              "them and are not in the file, and a section sign in a credit is the file's own only where the file prints it in the "
+              "annotation's text. An amendment the file records only as the attributes of an empty History annotation is "
               "written from them as the file has them (the words, then the date, the law and the section), and the volume and page of its "
               "D.C. Register cite, which the file does not hold, are not supplied. ")
     left_out = ("The editors' annotations the file holds after the credit (Section References, Effect of Amendments, Emergency Legislation, "

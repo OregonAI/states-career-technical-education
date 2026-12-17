@@ -169,10 +169,13 @@ def _xml_notes(src) -> str:
             f"this document is the one {'order' if order else 'regulation'} numbered {src['slice']['section_start']} in that file. "
             "Read with the Open Law XML reader (src/open_law_xml.py): the "
             f"{'year' if order else 'chapter'}'s heading, the section's number and heading, each paragraph one line with its letter "
-            "or number first and its words as the file has them (whitespace squashed), and the section's own Administrative History "
-            "note. The file's notes that belong to the whole "
-            f"{'year' if order else 'chapter'} (its Authority and administrative history) are not read, and the lists of cross references "
-            "that the official page prints are computed by the site and are not in the file."
+            "or number first and its words as the file has them (whitespace squashed)"
+            + (", and the section's own Administrative History note. The year's file holds no notes at the level of the whole year, "
+               "so none is left out of it."
+               if order else
+               ". The regulation has no note of its own in the file. The file's notes that belong to the whole chapter (its Authority "
+               "and administrative history) are not read.")
+            + " The lists of cross references that the official page prints are computed by the site and are not in the file."
             + ("" if order else " The title and subtitle names the official page printed above the regulation are not in the "
                "chapter file and are not read."))
     licence = (f" The repository's license.md at that commit says: '{_LICENCE}' (its link markup left out). 180 days after {published} is "
