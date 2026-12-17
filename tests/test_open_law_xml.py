@@ -226,3 +226,41 @@ def test_a_file_whose_root_is_one_section_names_its_own_number_and_a_container_h
     assert olx.sole_number(dc("38-2612.01")) == "38-2612.01"
     with pytest.raises(ValueError, match="container"):
         olx.sole_number(md("comar-13a-04-02.xml"))
+
+
+# ---- what the reader must refuse rather than drop (review of cte-bulk) ---------------------------------------
+
+def test_an_unknown_element_inside_a_nested_paragraph_is_an_error():
+    raw = swap(dc("38-2612"), b"<num>(2)</num>", b"<num>(2)</num><table/>")
+    with pytest.raises(ValueError, match="table"):
+        olx.read_section(raw, "38-2612")
+
+
+@pytest.mark.parametrize("old,new", [
+    (b"<heading>CTE Grant Program Fund.</heading>", b"<heading>CTE Grant Program Fund.</heading>stray words"),
+    (b"<para>", b"<para>stray words"),
+    (b"<annotations>", b"<annotations>stray words"),
+])
+def test_words_set_loose_in_a_section_a_paragraph_or_the_annotations_are_an_error_not_a_drop(old, new):
+    raw = swap(dc("38-2612"), old, new)
+    with pytest.raises(ValueError, match="loose text"):
+        olx.read_section(raw, "38-2612")
+
+
+def test_loose_words_after_a_child_of_a_paragraph_are_an_error():
+    raw = swap(dc("38-2612"), b"<num>(d)</num>", b"<num>(d)</num>stray words")
+    with pytest.raises(ValueError, match="loose text"):
+        olx.read_section(raw, "38-2612")
+
+
+def test_aftertext_in_a_paragraph_is_a_line_of_its_own():
+    raw = swap(dc("38-2612"), b"<para>\n    <num>(d)</num>",
+               b"<para>\n    <num>(z)</num><text>Zed.</text><aftertext>After words.</aftertext></para><para>\n    <num>(d)</num>")
+    lines = olx.read_section(raw, "38-2612").lines
+    assert lines[lines.index("(z) Zed.") + 1] == "After words."
+
+
+def test_a_history_annotation_the_file_leaves_incomplete_is_a_value_error():
+    raw = swap(dc("38-2612.02"), b'doc="D.C. Law 26-189"', b'')
+    with pytest.raises(ValueError, match="History"):
+        olx.read_section(raw, "38-2612.02")

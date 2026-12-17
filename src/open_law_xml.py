@@ -100,9 +100,18 @@ class _Lines:
         self.carry = ""
 
 
+def _no_loose(el, where: str, tail: bool = False):
+    """Words set directly in an element between its children (or after a child, `tail`) belong to no element the reader
+    reads: refuse them rather than drop them."""
+    if (el.tail if tail else el.text) and (el.tail if tail else el.text).strip():
+        raise ValueError(f"loose text {(el.tail if tail else el.text).strip()[:40]!r} in {where} is not one the reader reads")
+
+
 def _para(el, acc: _Lines):
     num, used = "", False
+    _no_loose(el, "a paragraph")
     for child in el:
+        _no_loose(child, "a paragraph", tail=True)
         name = _local(child.tag)
         if name == "num":
             num = _squash("".join(child.itertext()))
@@ -133,7 +142,10 @@ def _annotation(el):
         raise ValueError(f"annotation type {kind!r} is not one the reader has a ruling for")
     text = _text(el)
     if not text and el.get("prefix"):
-        text = ", ".join([f"{el.get('prefix')} {el.get('eff') or el.get('app')}", el.get("doc"), el.get("path")])
+        when, doc, path = el.get("eff") or el.get("app"), el.get("doc"), el.get("path")
+        if not (when and doc and path):
+            raise ValueError(f"a History annotation with no words lacks its date, doc or path attribute: {dict(el.attrib)}")
+        text = ", ".join([f"{el.get('prefix')} {when}", doc, path])
     return Annotation(kind, subtype, text) if text else None
 
 
@@ -142,7 +154,9 @@ def read_section(raw: bytes, number: str) -> Section:
     sec = _find(root, number)
     prefix = heading = ""
     acc, notes = _Lines(), []
+    _no_loose(sec, f"section {number}")
     for child in sec:
+        _no_loose(child, f"section {number}", tail=True)
         name = _local(child.tag)
         if name == "num":
             continue
@@ -155,9 +169,11 @@ def read_section(raw: bytes, number: str) -> Section:
         elif name == "para":
             _para(child, acc)
         elif name == "annotations":
+            _no_loose(child, "the annotations")
             for a in child:
+                _no_loose(a, "the annotations", tail=True)
                 aname = _local(a.tag)
-                if aname not in ("annotation", "text"):
+                if aname not in ("annotation", "text"):   # a `text` with a type is how the Council files carry notes
                     raise ValueError(f"element <{aname}> inside the annotations is not one the reader knows")
                 if (n := _annotation(a)) is not None:
                     notes.append(n)
