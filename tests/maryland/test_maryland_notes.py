@@ -1,4 +1,4 @@
-"""Seam: src.ingest.conversion_notes for Maryland's html sources: the curator note says how each page was read."""
+"""Seam: src.ingest.conversion_notes for Maryland's html statute pages (the regulations are read from XML: test_maryland_comar_xml.py): the curator note says how each page was read."""
 from pathlib import Path
 
 import pytest
@@ -17,13 +17,6 @@ def note(doc_type, fixture):
 def test_a_statute_note_says_the_section_text_box_was_read_and_the_buttons_and_menus_were_not():
     n = note("statute", "ed-21-203.html")
     assert "StatuteText" in n and "Previous and Next" in n and "menus" in n
-
-
-@pytest.mark.parametrize("doc_type, fixture", [("rule", "comar-13a-04-02-01.html"),
-                                               ("executive_order", "comar-eo-01-01-2023-22.html")])
-def test_a_regulation_note_says_the_titles_above_it_and_the_pages_own_notes_were_read(doc_type, fixture):
-    n = note(doc_type, fixture)
-    assert "titles the page lists above" in n and "cross references" in n and "footer" in n
 
 
 def test_a_sliced_statute_note_names_the_cut_and_says_the_rest_of_the_section_is_not_here():
