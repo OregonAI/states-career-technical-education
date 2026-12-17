@@ -178,9 +178,17 @@ refer to it. The rules are kept in the shared register, OregonAI/.github#11. For
     the seed file records it, and the note says which (never from another site). Nothing is removed. Done for the Maine
     Legislature's section pages (the State's disclaimer, quoted from the chapter PDFs of the same Title, which
     print it in their text), the Pennsylvania Code and Bulletin and the South Carolina Legislature. Not decided, and not touched
-    or written about as if decided: agency documents whose terms forbid copying (South Carolina's ed.sc.gov documents), and
-    sites that ask not to be scraped (Maryland's regs.maryland.gov, which prints a CC BY-NC-SA 4.0 licence and "Please do not
-    scrape."; the District of Columbia's code.dccouncil.gov).
+    or written about as if decided: agency documents whose terms forbid copying (South Carolina's ed.sc.gov documents).
+    Decided (owner ruling, 2026-12-16): sites that ask not to be scraped are read from the official bulk download they point
+    to, and no page of the site is requested again, by a source or a watch entry. Maryland's regulations and executive order
+    (regs.maryland.gov prints a CC BY-NC-SA 4.0 licence and "Please do not scrape.") are read from the Division of State
+    Documents' XML (github.com/maryland-dsd/law-xml-codified) at the one commit whose `license.md` dedicates the content to the public
+    domain under CC0 1.0 180 days after its publication on 2026-06-19, that is from 2026-12-16; later commits are under a licence
+    that does not fit this corpus and nothing is held from them. The District of Columbia's code (code.dccouncil.gov prints
+    "in the public domain. Please do not scrape. Instead, bulk download the HTML or XML.") is read from the Council's XML
+    (github.com/DCCouncil/law-xml-codified), pinned to a commit. Each document's `source_url` is the pinned file and its curator
+    note names the repository, the commit, the licence words and the official page's address as text. The two sites' index
+    pages are no longer watched: a new publication is checked by hand (their seed files' `left_out`).
 
 ## Tools
 
