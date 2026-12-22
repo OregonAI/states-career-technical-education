@@ -2,6 +2,7 @@
 mirrored text is replaced exactly when the fetched bytes differ from what was held (the committed raw file, else the
 manifest's `sha256`), and not otherwise.
 The last tests pin that the manifest `sha256` is the hash record_snapshot compares (corpus-toolkit v1.40.0, #241)."""
+import subprocess
 import sys
 import textwrap
 import time
@@ -166,6 +167,45 @@ def test_a_hook_that_returns_unchanged_bytes_as_fresh_moves_neither_retrieved_no
     hook_returns(cfg, monkeypatch, V1)
     assert doc.read_bytes() == before
     assert consistent(cfg, "rf-handbook", doc)
+
+
+@pytest.mark.parametrize("error", [subprocess.CalledProcessError(1, "pdftotext"), IndexError("changed page"),
+                                   KeyboardInterrupt(), ValueError("refused")], ids=lambda e: type(e).__name__)
+@pytest.mark.parametrize("through", ["hook", "fetcher"])
+def test_a_refetch_that_dies_reading_the_new_bytes_leaves_what_was_held(tmp_path, monkeypatch, through, error):
+    """Otherwise the next run reads the new bytes as held and `retrieved` keeps its old date (#151)."""
+    cfg, doc = first_ingest(tmp_path)
+    held = {p.name: p.read_bytes() for p in cfg.snapshot_dir.iterdir()}
+
+    def refetch():
+        if through == "hook":
+            hook_returns(cfg, monkeypatch, V2)
+        else:
+            ingest_once(cfg, V2, True)
+
+    def dies(src, raw):
+        raise error
+    with monkeypatch.context() as m:
+        m.setattr(ing, "derive", dies)
+        with pytest.raises(type(error)):
+            refetch()
+    assert {p.name: p.read_bytes() for p in cfg.snapshot_dir.iterdir()} == held
+    refetch()
+    fm, body = parse_frontmatter(doc)
+    assert "approved by the council" in body
+    assert fm["retrieved"] == today()
+    assert consistent(cfg, "rf-handbook", doc)
+
+
+def test_a_first_fetch_that_dies_reading_the_bytes_leaves_no_snapshot(tmp_path, monkeypatch):
+    cfg = make_corpus(tmp_path, [dict(SRC, sha256="")])
+
+    def dies(src, raw):
+        raise IndexError("changed page")
+    monkeypatch.setattr(ing, "derive", dies)
+    with pytest.raises(IndexError):
+        hook_returns(cfg, monkeypatch, V1)
+    assert not list(cfg.snapshot_dir.iterdir())
 
 
 # ---- the manifest `sha256` is the content_hash record_snapshot compares, for every format this corpus holds ----

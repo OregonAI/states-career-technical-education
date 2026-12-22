@@ -208,7 +208,9 @@ def ingest(src: dict, fetcher: Fetcher, refetch: bool, config=CONFIG) -> Path:
     sid = src["id"]
     declared = src.get("format") or "html"
     snap_path = config.snapshot_dir / f"{sid}.{declared}"
+    txt_path = config.snapshot_dir / f"{sid}.txt"
     held = snap_path.read_bytes() if snap_path.is_file() else None      # before a hook or the fetch overwrites it
+    held_txt = txt_path.read_bytes() if txt_path.is_file() else None    # Fetcher.snapshot drops it on changed bytes
     custom = states.hook(src["jurisdiction"], "snapshot")      # fetching that is not one GET of the url
     got = custom(src, fetcher, snap_path, refetch) if custom else None
     if got is None:
@@ -216,9 +218,14 @@ def ingest(src: dict, fetcher: Fetcher, refetch: bool, config=CONFIG) -> Path:
     raw, fresh = got
     try:
         fmt, text = derive(src, raw)
-    except ValueError:
-        if fresh:                                    # leave no snapshot for a source we refuse
-            snap_path.unlink(missing_ok=True)
+    except BaseException:                            # a refusal, a reader bug, pdftotext failing, Ctrl-C
+        # Keep no snapshot of bytes that were never read: the next run would take them for what was held (#151).
+        if fresh:
+            for path, before in ((snap_path, held), (txt_path, held_txt)):
+                if before is None:
+                    path.unlink(missing_ok=True)
+                else:
+                    path.write_bytes(before)
         raise
     # What was held before this fetch: the hash of the committed raw file, else the manifest's `sha256` (a source with no
     # raw file on disk). The file comes first because a drift run may already have moved the baseline to the new bytes
@@ -230,7 +237,7 @@ def ingest(src: dict, fetcher: Fetcher, refetch: bool, config=CONFIG) -> Path:
         # did not drop the old .txt. A change the drift hash ignores (markup, layout) reads as not fresh below, and the
         # old .txt, its source_sha256 and `retrieved` would stay while the body is written from this run's text.
         # Dropping it makes record_snapshot write the text this run derived, so body, .txt and hash always agree.
-        (config.snapshot_dir / f"{sid}.txt").unlink(missing_ok=True)
+        txt_path.unlink(missing_ok=True)
     snap = record_snapshot(config, sid, raw, fmt, text, previous_content_hash=previous)
     path = doc_path(src, config)
     return write_document(config, path, frontmatter_for(src, fmt, text, snap, path, config),
