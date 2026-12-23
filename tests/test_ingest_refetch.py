@@ -1,6 +1,8 @@
 """Seam: src.ingest.ingest on a re-fetch (the network is faked with httpx.MockTransport): `retrieved` advances and the
-mirrored text is replaced exactly when the fetched bytes differ from what the manifest recorded, and not otherwise.
+mirrored text is replaced exactly when the fetched bytes differ from what was held (the committed raw file, else the
+manifest's `sha256`), and not otherwise.
 The last tests pin that the manifest `sha256` is the hash record_snapshot compares (corpus-toolkit v1.40.0, #241)."""
+import subprocess
 import sys
 import textwrap
 import time
@@ -9,6 +11,7 @@ from pathlib import Path
 import pytest
 from corpus_toolkit import config as config_mod
 from corpus_toolkit.repo import content_hash, hash_snapshot, parse_frontmatter
+from corpus_toolkit.sources.manifest import record_baseline
 from corpus_toolkit.sources.snapshots import record_snapshot
 
 from seedutil import make_corpus, make_fetcher
@@ -105,8 +108,8 @@ def test_a_refetch_that_brings_identical_bytes_moves_nothing(tmp_path):
     assert {p.name: p.read_bytes() for p in [doc, *cfg.snapshot_dir.iterdir()]} == before
 
 
-def test_a_hook_that_returns_a_plain_tuple_is_judged_from_the_manifest_baseline(tmp_path, monkeypatch):
-    """A state's own `snapshot` hook returns (raw, fresh), which has no previous_content_hash: the manifest `sha256` is used."""
+def test_a_hook_that_returns_a_plain_tuple_is_judged_from_the_held_raw_file(tmp_path, monkeypatch):
+    """A state's own `snapshot` hook returns (raw, fresh), which has no previous_content_hash: the held raw file is used."""
     cfg, doc = first_ingest(tmp_path)
     hook = {"value": None}
 
@@ -121,6 +124,88 @@ def test_a_hook_that_returns_a_plain_tuple_is_judged_from_the_manifest_baseline(
             ing.ingest(entry(cfg, "rf-handbook"), f, True, cfg)
         fm, text = parse_frontmatter(doc)
         assert (fm["retrieved"], want in text) == (want_date, True)
+
+
+def hook_returns(cfg, monkeypatch, body):
+    """Re-fetch through a `snapshot` hook that writes `body` to the raw file and returns it as a plain tuple."""
+    def snapshot(src, fetcher, dest, refetch):
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(body.encode())
+        return body.encode(), True
+    real = states.hook
+    monkeypatch.setattr(states, "hook", lambda j, name: snapshot if name == "snapshot" else real(j, name))
+    with make_fetcher(cfg, {}) as f:
+        ing.ingest(entry(cfg, "rf-handbook"), f, True, cfg)
+
+
+def test_a_hook_refetch_advances_retrieved_when_the_baseline_was_already_moved_to_the_new_bytes(tmp_path, monkeypatch):
+    """A drift run can refresh the manifest `sha256` before the re-fetch: what was held is the committed raw file (#151)."""
+    cfg, doc = first_ingest(tmp_path)
+    assert (cfg.snapshot_dir / "rf-handbook.html").read_bytes() == V1.encode()
+    record_baseline(cfg, "rf-handbook", content_hash(V2.encode(), "html"))
+    hook_returns(cfg, monkeypatch, V2)
+    fm, body = parse_frontmatter(doc)
+    assert "approved by the council" in body
+    assert fm["retrieved"] == today()
+
+
+def test_a_first_fetch_through_a_hook_holds_nothing_and_is_dated_today(tmp_path, monkeypatch):
+    cfg = make_corpus(tmp_path, [dict(SRC, sha256="")])
+    assert not (cfg.snapshot_dir / "rf-handbook.html").exists()
+    hook_returns(cfg, monkeypatch, V1)
+    doc = next(tmp_path.rglob("rf-handbook.md"))
+    assert parse_frontmatter(doc)[0]["retrieved"] == today()
+    assert consistent(cfg, "rf-handbook", doc)
+
+
+@pytest.mark.parametrize("baseline", [V1, V2], ids=["baseline-of-the-held-bytes", "baseline-of-other-bytes"])
+def test_a_hook_that_returns_unchanged_bytes_as_fresh_moves_neither_retrieved_nor_the_text(tmp_path, monkeypatch, baseline):
+    """Some hooks say True on every re-fetch: the held bytes decide, whatever the manifest `sha256` says."""
+    cfg, doc = first_ingest(tmp_path)
+    record_baseline(cfg, "rf-handbook", content_hash(baseline.encode(), "html"))
+    before = doc.read_bytes()
+    hook_returns(cfg, monkeypatch, V1)
+    assert doc.read_bytes() == before
+    assert consistent(cfg, "rf-handbook", doc)
+
+
+@pytest.mark.parametrize("error", [subprocess.CalledProcessError(1, "pdftotext"), IndexError("changed page"),
+                                   KeyboardInterrupt(), ValueError("refused")], ids=lambda e: type(e).__name__)
+@pytest.mark.parametrize("through", ["hook", "fetcher"])
+def test_a_refetch_that_dies_reading_the_new_bytes_leaves_what_was_held(tmp_path, monkeypatch, through, error):
+    """Otherwise the next run reads the new bytes as held and `retrieved` keeps its old date (#151)."""
+    cfg, doc = first_ingest(tmp_path)
+    held = {p.name: p.read_bytes() for p in cfg.snapshot_dir.iterdir()}
+
+    def refetch():
+        if through == "hook":
+            hook_returns(cfg, monkeypatch, V2)
+        else:
+            ingest_once(cfg, V2, True)
+
+    def dies(src, raw):
+        raise error
+    with monkeypatch.context() as m:
+        m.setattr(ing, "derive", dies)
+        with pytest.raises(type(error)):
+            refetch()
+    assert {p.name: p.read_bytes() for p in cfg.snapshot_dir.iterdir()} == held
+    refetch()
+    fm, body = parse_frontmatter(doc)
+    assert "approved by the council" in body
+    assert fm["retrieved"] == today()
+    assert consistent(cfg, "rf-handbook", doc)
+
+
+def test_a_first_fetch_that_dies_reading_the_bytes_leaves_no_snapshot(tmp_path, monkeypatch):
+    cfg = make_corpus(tmp_path, [dict(SRC, sha256="")])
+
+    def dies(src, raw):
+        raise IndexError("changed page")
+    monkeypatch.setattr(ing, "derive", dies)
+    with pytest.raises(IndexError):
+        hook_returns(cfg, monkeypatch, V1)
+    assert not list(cfg.snapshot_dir.iterdir())
 
 
 # ---- the manifest `sha256` is the content_hash record_snapshot compares, for every format this corpus holds ----

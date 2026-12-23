@@ -32,7 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))   # `python3 src
 
 from corpus_toolkit import config as config_mod
 from corpus_toolkit.documents import DocumentError, write_document
-from corpus_toolkit.repo import parse_frontmatter
+from corpus_toolkit.repo import content_hash, parse_frontmatter
 from corpus_toolkit.sources.fetch import UNSUPPORTED, FetchError, Fetcher, sniff
 from corpus_toolkit.sources.snapshots import record_snapshot, retrieved_date
 
@@ -208,6 +208,9 @@ def ingest(src: dict, fetcher: Fetcher, refetch: bool, config=CONFIG) -> Path:
     sid = src["id"]
     declared = src.get("format") or "html"
     snap_path = config.snapshot_dir / f"{sid}.{declared}"
+    txt_path = config.snapshot_dir / f"{sid}.txt"
+    held = snap_path.read_bytes() if snap_path.is_file() else None      # before a hook or the fetch overwrites it
+    held_txt = txt_path.read_bytes() if txt_path.is_file() else None    # Fetcher.snapshot drops it on changed bytes
     custom = states.hook(src["jurisdiction"], "snapshot")      # fetching that is not one GET of the url
     got = custom(src, fetcher, snap_path, refetch) if custom else None
     if got is None:
@@ -215,20 +218,26 @@ def ingest(src: dict, fetcher: Fetcher, refetch: bool, config=CONFIG) -> Path:
     raw, fresh = got
     try:
         fmt, text = derive(src, raw)
-    except ValueError:
-        if fresh:                                    # leave no snapshot for a source we refuse
-            snap_path.unlink(missing_ok=True)
+    except BaseException:                            # a refusal, a reader bug, pdftotext failing, Ctrl-C
+        # Keep no snapshot of bytes that were never read: the next run would take them for what was held (#151).
+        if fresh:
+            for path, before in ((snap_path, held), (txt_path, held_txt)):
+                if before is None:
+                    path.unlink(missing_ok=True)
+                else:
+                    path.write_bytes(before)
         raise
-    # What was held before this fetch: the Fetcher's hash of the old file, else the manifest's `sha256` (a state hook
-    # returns a plain tuple; a source with no raw file yet has none on disk). `record_snapshot` then judges `fresh`
-    # from that hash, so `retrieved` advances and a stale .txt is replaced when a re-fetch brings changed bytes.
-    previous = getattr(got, "previous_content_hash", None) or src.get("sha256") or None
+    # What was held before this fetch: the hash of the committed raw file, else the manifest's `sha256` (a source with no
+    # raw file on disk). The file comes first because a drift run may already have moved the baseline to the new bytes
+    # (#151). `record_snapshot` then judges `fresh` from that hash, so `retrieved` advances and a stale .txt is replaced
+    # when a re-fetch brings changed bytes.
+    previous = content_hash(held, fmt, config.volatile_patterns) if held is not None else src.get("sha256") or None
     if fresh and not hasattr(got, "previous_content_hash"):
         # A state hook that returns a plain tuple has already written the new raw file and, unlike Fetcher.snapshot,
         # did not drop the old .txt. A change the drift hash ignores (markup, layout) reads as not fresh below, and the
         # old .txt, its source_sha256 and `retrieved` would stay while the body is written from this run's text.
         # Dropping it makes record_snapshot write the text this run derived, so body, .txt and hash always agree.
-        (config.snapshot_dir / f"{sid}.txt").unlink(missing_ok=True)
+        txt_path.unlink(missing_ok=True)
     snap = record_snapshot(config, sid, raw, fmt, text, previous_content_hash=previous)
     path = doc_path(src, config)
     return write_document(config, path, frontmatter_for(src, fmt, text, snap, path, config),
