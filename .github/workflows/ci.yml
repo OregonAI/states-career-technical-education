@@ -32,6 +32,10 @@ jobs:
         policies
         perkins-plans
         procedures
+      # One address, linked only from CHANGELOG.md among the files this job reads. The site is up, but it timed out from the
+      # runner on 2026-12-22 and 2026-12-23; the second time that failed ci on main, so the image build was skipped.
+      exclude-urls: |
+        ^https://archive.legmt.gov/bills/mca/$
       # The six content folders are excluded because "## Full text" is the official text
       # verbatim, including the links the state printed in it. Some of those are dead at the
       # source (WaTech policies still link ocio.wa.gov pages that 404), and many state sites
