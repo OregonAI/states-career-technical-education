@@ -102,7 +102,7 @@ def _raw_page(raw: bytes, number: int) -> str:
 def _plan_pages(raw: bytes) -> list[str]:
     """The PDF's pages as `pdftotext -layout` prints them, with the prompt lines removed, after the checks that the
     file is the plan and has a text layer."""
-    from src.pdf_ligatures import wide_glyph_uses
+    from corpus_toolkit.pdf_ligatures import wide_glyph_uses
     drawn = {(g.font, g.code) for g in wide_glyph_uses(raw)}
     proof = {glyph: uses for glyph, uses in LIGATURE_GLYPHS.items() if glyph in drawn}       # the check refuses a proof of a glyph the PDF never draws
     pages = perkins_pdf.layout_pages(raw, ligature_glyphs=proof)
@@ -211,7 +211,7 @@ LIGATURE_HOLES = {
 
 # The "tt" glyph that reads as "t" (CTE ligature check). The same font maps a third ligature glyph, "tt" (code 0x01A9, ToUnicode "t"),
 # to ONE letter, so `pdftotext` writes "Commitee" for "Committee" and "atained" for "attained"; no replacement character marks it.
-# `src/pdf_ligatures.py` finds it by its width (634 against 335 for the plain "t" of the same font, 1.89 times) and refuses the PDF
+# `corpus_toolkit.pdf_ligatures` finds it by its width (634 against 335 for the plain "t" of the same font, 1.89 times) and refuses the PDF
 # unless the caller proves the glyph. Proven for each of its five occurrences, by page, in four ways that agree:
 #   1. The content stream: code 0x01A9 is drawn exactly five times in the whole PDF, twice on page 47 and three times on page 48. Read
 #      through the font's ToUnicode map, each use is inside "ommi[0x01A9]ee" (the capital C of a sentence-initial word is a run of its

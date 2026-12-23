@@ -16,7 +16,8 @@ from pathlib import Path
 import pytest
 import yaml
 
-from src import pdf_ligatures, states
+from corpus_toolkit import pdf_ligatures
+from src import states
 
 NY = importlib.import_module("src.states.new-york")
 ROOT = Path(__file__).resolve().parent.parent.parent

@@ -5,7 +5,7 @@ import importlib
 
 import pytest
 
-from src.html_reader import UndecodableBytes
+from corpus_toolkit.html_reader import UndecodableBytes
 
 BAD = b'<html><head><meta charset="windows-1252"></head><body><main><h1>Title</h1><p>bad \x81 byte</p></main></body></html>'
 

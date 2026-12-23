@@ -7,8 +7,8 @@ import re
 import urllib.parse
 
 from src import dol_portal
-from src import html_reader as hr
-from src.html_reader import SKIP, Node, find_all
+from corpus_toolkit import html_reader as hr
+from corpus_toolkit.html_reader import SKIP, Node, find_all
 from src.ingest_common import _squash
 
 
@@ -55,7 +55,7 @@ def fs_html_to_text(raw: bytes, slice_: dict | None = None) -> str:
     return "\n".join(lines) + "\n"
 
 # ---- the Perkins V plan: one node of the plan on the DOL WIOA State Plan Portal --------------------------------------
-# (the HTML tree reader is the shared one, `src/html_reader.py`; the portal reader is `src/dol_portal.py`, issue #87)
+# (the HTML tree reader is the shared one, `corpus_toolkit.html_reader`; the portal reader is `src/dol_portal.py`, issue #87)
 
 # Florida pastes the federal Plan Guide's prompts into its answer, each a paragraph set wholly in bold and opening with
 # the item's label (`A.1.`, `B.2.c.iv.`); a sub-item of a prompt (`a. each eligible recipient ...`, `ii. will not ...`)

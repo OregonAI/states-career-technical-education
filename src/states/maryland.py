@@ -1,13 +1,13 @@
 """Maryland: the General Assembly's Annotated Code pages (one section per page), the Division of State Documents'
 bulk XML for a regulation and an executive order, and the identity checks and printed dates for them. Whole PDFs are the
-shared reader's (`ingest_common`), the HTML tree is `src/html_reader.py`. Hooks are described in src/states/__init__.py."""
+shared reader's (`ingest_common`), the HTML tree is `corpus_toolkit.html_reader`. Hooks are described in src/states/__init__.py."""
 from __future__ import annotations
 
 import datetime
 import re
 
 from src import open_law_xml as olx
-from src.html_reader import Node, find, parse, render
+from corpus_toolkit.html_reader import Node, find, parse, render
 from src.ingest_common import pdf_to_text
 from src.perkins_pdf import cut_lines
 

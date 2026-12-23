@@ -6,7 +6,7 @@ from pathlib import Path
 import pytest
 
 from src import states
-from src.html_reader import UndecodableBytes
+from corpus_toolkit.html_reader import UndecodableBytes
 
 PAGE = (Path(__file__).resolve().parent.parent / "fixtures" / "arizona" / "ars-15-781.html").read_bytes()
 ANCHOR = b"In this article,"

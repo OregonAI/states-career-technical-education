@@ -1,0 +1,3 @@
+type: Verified
+
+The PDF and HTML format readers are the toolkit's (`corpus_toolkit.pdf_to_text`, `pdf_pages`, `pdf_ligatures`, `html_reader`; corpus-toolkit#267, ADR-0020, released in v1.42.0). This repo's copies, their tests and the fixtures only they used are deleted. The recorded ligature clearances stay here and are passed in. `pypdf` comes from the toolkit's `[pdf]` extra. No document's text changes: every one is re-derived from its snapshot. The conversion notes of 12 documents (11 of Missouri, 1 of South Carolina) name the reader `corpus_toolkit.pdf_pages` instead of `src/pdf_pages.py`.

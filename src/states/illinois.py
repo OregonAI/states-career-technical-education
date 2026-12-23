@@ -6,7 +6,8 @@ from __future__ import annotations
 
 import re
 
-from src import html_reader, perkins_pdf
+from corpus_toolkit import html_reader
+from src import perkins_pdf
 
 _PLAN_FILE = "Illinois Perkins V State Plan"
 END_OF_FILE = "[end of the file]"      # a slice's section_end_before for a block that runs to the last page

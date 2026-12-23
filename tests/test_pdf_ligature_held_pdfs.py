@@ -1,4 +1,4 @@
-"""Seam: `src.pdf_ligatures.check_ligature_glyphs` over every PDF snapshot the repo holds.
+"""Seam: `corpus_toolkit.pdf_ligatures.check_ligature_glyphs` over every PDF snapshot the repo holds.
 
 A held PDF that draws a wide single-letter glyph must be accounted for: proven by the module that reads it (the District of
 Columbia plan's "tt" glyph), cleared by a record in `_meta/ligature-clearances.yml`, or the PDF of a stub. This is what makes
@@ -11,7 +11,8 @@ from pathlib import Path
 import yaml
 
 import pdfsynth as syn
-from src import pdf_ligatures
+from corpus_toolkit import pdf_ligatures
+from src.ingest_common import ligature_clearances
 
 ROOT = Path(__file__).resolve().parent.parent
 DC = importlib.import_module("src.states.district-of-columbia")
@@ -47,14 +48,14 @@ def unaccounted(snapshots: Path, clearances: list[dict]) -> list[str]:
 
 
 def test_every_held_pdf_is_proven_cleared_or_a_stub():
-    assert unaccounted(ROOT / "_meta" / "snapshots", pdf_ligatures.load_clearances()) == []
+    assert unaccounted(ROOT / "_meta" / "snapshots", ligature_clearances()) == []
 
 
 def test_without_the_clearances_the_check_refuses_the_three_files_they_clear(tmp_path):
     for sid in ("hi-har-8-54-9-6", "id-eo-2026-05", "ak-cte-plan-2018-addendum"):
         (tmp_path / f"{sid}.pdf").write_bytes((ROOT / "_meta" / "snapshots" / f"{sid}.pdf").read_bytes())
     assert unaccounted(tmp_path, []) == ["ak-cte-plan-2018-addendum.pdf", "hi-har-8-54-9-6.pdf", "id-eo-2026-05.pdf"]
-    assert unaccounted(tmp_path, pdf_ligatures.load_clearances()) == []
+    assert unaccounted(tmp_path, ligature_clearances()) == []
 
 
 def test_a_pdf_added_with_a_wide_glyph_is_not_accounted_for(tmp_path):
@@ -64,7 +65,7 @@ def test_a_pdf_added_with_a_wide_glyph_is_not_accounted_for(tmp_path):
 
 
 def test_every_clearance_matches_a_held_file_and_what_the_check_finds_in_it_now():
-    for rec in pdf_ligatures.load_clearances():
+    for rec in ligature_clearances():
         for sid in rec["snapshots"]:
             raw = (ROOT / "_meta" / "snapshots" / f"{sid}.pdf").read_bytes()
             assert hashlib.sha256(raw).hexdigest() == rec["pdf_sha256"], rec["name"]
@@ -96,5 +97,5 @@ def test_the_hawaii_har_pdf_is_flagged_and_cleared_as_a_scan_with_recognised_tex
     found = pdf_ligatures.wide_glyph_uses(raw)
     assert (len(found), sum(g.uses for g in found)) == (22, 22917)
     assert max(g.width for g in found) == 598
-    [rec] = [r for r in pdf_ligatures.load_clearances() if "hi-har" in r["name"]]
+    [rec] = [r for r in ligature_clearances() if "hi-har" in r["name"]]
     assert rec["snapshots"] == ["hi-har-8-54-9-6"] and "ClearScan" in rec["evidence"] and "scan" in rec["evidence"]

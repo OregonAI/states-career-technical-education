@@ -7,7 +7,8 @@ from __future__ import annotations
 import re
 import urllib.parse
 
-from src import html_reader, perkins_pdf
+from corpus_toolkit import html_reader
+from src import perkins_pdf
 from src.ingest_common import _MONTHS, _squash, restored_note
 from src.states import UNHANDLED
 
@@ -189,7 +190,7 @@ _EXTRA_NOTES = {"sc-scde-school-counseling-career-guidance-model-2026": (
     "sc-scde-perkins-v-nontraditional-programs": (
     " The page is two lists side by side, programs nontraditional for females on the left and for males on the right, each under "
     "its own 'CIP Code | Program Title' header and set on its own line grid, under a full-width title. pdftotext -layout prints them "
-    "interleaved line by line, so the shared PDF reader (src/pdf_pages.py) reads the strip of the page that holds the two lists as "
+    "interleaved line by line, so the shared PDF reader (the toolkit's corpus_toolkit.pdf_pages) reads the strip of the page that holds the two lists as "
     "two panels, the left list top to bottom and then the right list top to bottom, one after the other, each as pdftotext -layout "
     "prints that half of the page; the title above is read across the page. The note under the male list is in the right panel. "
     "The letters and digits of the result are those of the page as pdftotext prints it, in another order. Two titles wrap onto a "

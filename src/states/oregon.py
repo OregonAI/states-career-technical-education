@@ -7,7 +7,7 @@ from __future__ import annotations
 import datetime
 import re
 
-from src import html_reader as hr
+from corpus_toolkit import html_reader as hr
 from src.ingest_common import _squash
 from src.states import UNHANDLED
 

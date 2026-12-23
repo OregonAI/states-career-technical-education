@@ -8,11 +8,11 @@ from __future__ import annotations
 import html as html_mod
 import re
 import subprocess
-import tempfile
-from pathlib import Path
 from typing import NamedTuple
 
-from src.ingest_common import _LIGATURES, _squash, tool_text
+from corpus_toolkit.pdf_ligatures import check_ligature_glyphs
+from corpus_toolkit.pdf_pages import pdftohtml_xml, repair_pages  # noqa: F401 (the state modules call perkins_pdf.pdftohtml_xml)
+from src.ingest_common import _LIGATURES, _squash, ligature_clearances, tool_text
 
 
 def key(line: str) -> str:
@@ -23,7 +23,7 @@ def key(line: str) -> str:
 def layout_pages(raw: bytes, ligature_glyphs: dict[tuple[str, int], dict[int, int]] | None = None) -> list[str]:
     """The PDF's pages as `pdftotext -layout` prints them, ligature glyphs written as their letters; the empty string
     after the last form feed is not a page. Readers that cut pages from here do not repair a doubled text layer or two
-    panels side by side (`src/pdf_pages.py`, which `ingest_common.pdf_to_text` applies): their cuts and checks are tied to the
+    panels side by side (`corpus_toolkit.pdf_pages`, which `ingest_common.pdf_to_text` applies): their cuts and checks are tied to the
     lines `pdftotext -layout` prints. A PDF with a page the shared rule would have changed is therefore refused (ValueError,
     so the source becomes a stub) and never published unrepaired. No held document has such a page. A U+FFFD in the text is NOT refused here: the readers that restore it from a proven
     mapping (District of Columbia, Wisconsin's DWD list) read it through this function."""
@@ -32,24 +32,12 @@ def layout_pages(raw: bytes, ligature_glyphs: dict[tuple[str, int], dict[int, in
     pages = text.split("\f")
     if len(pages) > 1 and not pages[-1].strip():
         pages.pop()
-    from src.pdf_pages import repair_pages            # imported here: pdf_pages imports ingest_common, as this module does
     changed = [n for n, (page, repaired) in enumerate(zip(pages, repair_pages(raw, pages)), 1) if page != repaired]
     if changed:
         raise ValueError(f"PDF page(s) {', '.join(str(n) for n in changed)} have a doubled text layer or two panels side by side "
                          "that this reader would publish unrepaired: make the entry a stub")
-    from src.pdf_ligatures import check_ligature_glyphs
-    check_ligature_glyphs(raw, ligature_glyphs)
+    check_ligature_glyphs(raw, ligature_glyphs, ligature_clearances())
     return pages
-
-
-def pdftohtml_xml(raw: bytes, zoom: float | None = None) -> str:
-    """`pdftohtml -xml`: every piece of text with its position and font. `zoom=1` makes the units points (poppler's default
-    is 1.5)."""
-    with tempfile.TemporaryDirectory() as tmp:                 # pdftohtml cannot read standard input
-        pdf = Path(tmp) / "plan.pdf"
-        pdf.write_bytes(raw)
-        return tool_text(subprocess.run(["pdftohtml", "-xml", "-i", *(["-zoom", str(zoom)] if zoom else []), "-stdout", str(pdf)],
-                              capture_output=True, check=True).stdout, "pdftohtml")
 
 
 class Element(NamedTuple):

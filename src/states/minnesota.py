@@ -3,7 +3,7 @@ pages, and the U.S. Department of Labor WIOA State Plan Portal's Perkins blocks,
 printed dates. Hooks are described in src/states/__init__.py. Word files are the toolkit's
 (`corpus_toolkit.docx_to_text`) and PDFs the shared reader's (`ingest_common`); Minnesota seeds none.
 
-All three kinds of page are read by the shared HTML reader (`src/html_reader.py`): a tree built with the standard
+All three kinds of page are read by the shared HTML reader (`corpus_toolkit.html_reader`): a tree built with the standard
 library's parser, then rendered one line per block (paragraph, heading, list item, table row). What differs is
 the region each site's text sits in and the furniture around it."""
 from __future__ import annotations
@@ -12,7 +12,7 @@ import datetime
 import re
 
 from src import dol_portal
-from src.html_reader import Glue, find, parse, render
+from corpus_toolkit.html_reader import Glue, find, parse, render
 from src.ingest_common import _squash
 from src.states import UNHANDLED
 

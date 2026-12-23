@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import re
 
-from src import html_reader
+from corpus_toolkit import html_reader
 
 
 def statute_page_to_text(raw: bytes) -> str:

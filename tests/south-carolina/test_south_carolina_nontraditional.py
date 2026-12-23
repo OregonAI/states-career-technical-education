@@ -1,5 +1,5 @@
 """Seam: the document built from SCDE's Nontraditional CTE Programs list (sc-scde-perkins-v-nontraditional-programs), a one-page PDF
-of two lists side by side, read by the shared panel rule (src/pdf_pages.py). The fixture is the committed snapshot, fetched
+of two lists side by side, read by the shared panel rule (corpus_toolkit.pdf_pages). The fixture is the committed snapshot, fetched
 2026-12-04. Expected values are copied from the printed page."""
 from pathlib import Path
 

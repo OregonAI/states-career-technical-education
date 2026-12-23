@@ -6,7 +6,7 @@ from __future__ import annotations
 
 import re
 
-from src import html_reader as hr
+from corpus_toolkit import html_reader as hr
 
 _LAST_UPDATED = "Last Updated:"
 

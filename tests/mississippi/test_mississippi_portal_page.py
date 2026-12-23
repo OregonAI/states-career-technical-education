@@ -9,7 +9,7 @@ the seed file and was read from the published plan, not from this page."""
 import re
 from pathlib import Path
 
-from src.html_reader import find_all, parse
+from corpus_toolkit.html_reader import find_all, parse
 
 FIX = Path(__file__).resolve().parent.parent / "fixtures" / "mississippi"
 PAGE = (FIX / "portal-452016-sections.html").read_bytes()

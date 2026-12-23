@@ -66,7 +66,7 @@ def test_no_seed_text_calls_a_lifted_rule_a_stub():
     assert "5 CSR 20-200.190 (a stub here)" not in text
 
 
-# ---- the two IRC guidance PDFs, lifted 2026-12-12 (issue #103, src/pdf_pages.py rule 3) ----------------------------------------------
+# ---- the two IRC guidance PDFs, lifted 2026-12-12 (issue #103, corpus_toolkit.pdf_pages rule 3) ----------------------------------------------
 
 IRC = {"mo-irc-guidance-2026-27": ("15 to 20, 43 and 47", "ghost-pages"), "mo-irc-guidance-previous": ("8, 9 and 24", "ghost-pages")}
 
@@ -98,7 +98,7 @@ def test_no_irc_document_prints_the_overlaid_words_twice_or_run_together():
 
 
 def test_the_pages_the_notes_name_are_the_pages_the_band_rule_refuses():
-    from src import pdf_pages
+    from corpus_toolkit import pdf_pages
     for sid in IRC:
         refused = []
         for n, els in enumerate(pdf_pages._xml_pages((ROOT / "_meta" / "snapshots" / f"{sid}.pdf").read_bytes()), 1):

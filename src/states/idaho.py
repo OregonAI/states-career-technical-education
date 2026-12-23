@@ -7,7 +7,7 @@ import json
 import re
 
 from src import dol_portal
-from src import html_reader as hr
+from corpus_toolkit import html_reader as hr
 from src.ingest_common import _EFFECTIVE_LABEL, _MONTHS, _squash, pdf_to_text
 from src.states import UNHANDLED
 

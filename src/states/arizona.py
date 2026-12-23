@@ -6,7 +6,7 @@ from __future__ import annotations
 
 import re
 
-from src import html_reader
+from corpus_toolkit import html_reader
 
 
 _SECTION_NUMBER = re.compile(r"\d+-\d+(?:\.\d+)?\s*\.?")

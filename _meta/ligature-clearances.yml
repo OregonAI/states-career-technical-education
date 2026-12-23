@@ -1,4 +1,4 @@
-# Recorded clearances of the PDF ligature-glyph check (src/pdf_ligatures.py).
+# Recorded clearances of the PDF ligature-glyph check (corpus_toolkit.pdf_ligatures).
 #
 # The check refuses a PDF that draws a glyph its font reads as one of t f i l h and sets at least 1.3 times as wide as the narrowest
 # code the PDF draws for that letter in that font (its plain glyph): it may be a ligature ("tt") whose second letter the text layer lacks ("Commitee" for "Committee").
