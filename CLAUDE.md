@@ -44,8 +44,9 @@ every rebase run it again: it is the whole resolution of a conflict in any of th
 7. **Fetch only through `src/ingest.py` `make_fetcher`.** It follows states-government-it's toolkit
    fetch rules (spec, Corpus rules 9). Nothing else is done to get past a refusal.
 8. **No drift runs** from a build or review task (`corpus-detect-changes` writes `DRIFT.md` and state files).
-9. **Word files are read by the toolkit** (`corpus_toolkit.docx_to_text`, ADR-0020). A change to how
-   they are read is a toolkit change; nothing here copies the reader.
+9. **Word, PDF and HTML files are read by the toolkit** (`corpus_toolkit.docx_to_text`, ADR-0020;
+   `pdf_to_text`, `pdf_pages`, `pdf_ligatures` and `html_reader`, corpus-toolkit#267). A change to how
+   they are read is a toolkit change; nothing here copies the readers.
 10. **Extra document fields go under `mcp:` in `corpus.yml`, never `plugins:`** (states-government-it#68).
 
 ## Found a defect? Fix it in the change you are making.
