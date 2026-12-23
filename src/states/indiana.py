@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import re
 
-from src import html_reader as hr
+from corpus_toolkit import html_reader as hr
 from src.ingest_common import pdf_to_text
 
 # ---- Indiana Code: one title per file, headings and paragraphs in source order ------------------

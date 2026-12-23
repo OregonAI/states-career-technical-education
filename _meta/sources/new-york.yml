@@ -18,7 +18,7 @@
 # Reproduction: the Department's terms of use (https://www.nysed.gov/terms-of-use, fetched 2026-12-05) grant permission to copy, use and distribute its materials for personal, private
 # and educational purposes, not for profit or commercial use, with credit to the Department, and print no notice against automated clients. This corpus is a non-commercial reference
 # mirror that credits the source on every document; the owner confirms that reading.
-# The pages are read through src/html_reader.py (the content column only), the Part 100 sections as cuts of the Department's page, PDFs and the Excel workbook through the shared readers.
+# The pages are read through corpus_toolkit.html_reader (the content column only), the Part 100 sections as cuts of the Department's page, PDFs and the Excel workbook through the shared readers.
 # No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms ("career and technical education", "CTE", "technical education", "program of study",
 # "work-based learning", "career education", "career center" is not used).
 sources:

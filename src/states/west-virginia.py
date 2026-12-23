@@ -3,7 +3,7 @@ for it. The Council's rule is one whole PDF, read by the shared reader (`ingest_
 src/states/__init__.py."""
 from __future__ import annotations
 
-from src import html_reader
+from corpus_toolkit import html_reader
 
 
 def _is_inquiry_form(node) -> bool:

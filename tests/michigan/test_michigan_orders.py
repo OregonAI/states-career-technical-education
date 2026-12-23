@@ -76,6 +76,6 @@ def test_an_order_must_print_its_number_and_title():
 
 
 def test_the_shared_reader_reads_eo_2007_4_as_paragraphs_not_a_few_lines():
-    from src import html_reader
+    from corpus_toolkit import html_reader
     lines = html_reader.render(html_reader.parse((FIX / "eo-2007-04.html").read_bytes()))
     assert len(lines) > 20

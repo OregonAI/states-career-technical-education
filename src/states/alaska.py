@@ -9,7 +9,8 @@ from __future__ import annotations
 import html as html_mod
 import re
 
-from src import html_reader, perkins_pdf
+from corpus_toolkit import html_reader
+from src import perkins_pdf
 from src.ingest_common import _MONTHS as _MONTH_NAMES, MIN_PDF_WORDS, _squash
 from src.states import UNHANDLED
 

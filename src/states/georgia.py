@@ -6,7 +6,7 @@ checks. Hooks are described in src/states/__init__.py. PDFs are read by the shar
 document accepts another's text.
 
 The portal reader is the shared one (`src/dol_portal.py`, issue #87), and so is the HTML tree reader
-(`src/html_reader.py`) the rules reader builds on.
+(`corpus_toolkit.html_reader`) the rules reader builds on.
 
 The statute site (Lexis) and the TCSG policy manual (Confluence) serve a JavaScript application with no text, so
 Georgia's statutes and TCSG policies are stubs and nothing here reads them.
@@ -14,7 +14,7 @@ Georgia's statutes and TCSG policies are stubs and nothing here reads them.
 from __future__ import annotations
 
 from src import dol_portal
-from src.html_reader import BLOCK, SKIP, TABLE_PARTS, Node, find, parse
+from corpus_toolkit.html_reader import BLOCK, SKIP, TABLE_PARTS, Node, find, parse
 from src.ingest_common import _squash
 
 

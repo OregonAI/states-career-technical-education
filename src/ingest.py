@@ -37,7 +37,7 @@ from corpus_toolkit.sources.fetch import UNSUPPORTED, FetchError, Fetcher, sniff
 from corpus_toolkit.sources.snapshots import record_snapshot, retrieved_date
 
 from src import perkins_links, states
-from src.html_reader import UndecodableBytes
+from corpus_toolkit.html_reader import UndecodableBytes
 from src.ingest_common import CONFIG, ROOT, _printed_version
 from corpus_toolkit.docx_to_text import same_words
 from src.states import check_identity, effective_date, source_version, to_text

@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import re
 
-from src import html_reader
+from corpus_toolkit import html_reader
 from src.ingest_common import _MONTHS, restored_note
 from src.states import UNHANDLED
 

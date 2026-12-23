@@ -111,8 +111,8 @@ State agents were told to stub the affected source and report, never to patch sh
 first fix path was a separate PR on shared code.
 
 - [ ] **A reader defect is fixed once, in the shared reader, test first,** with a fixture cut from a snapshot
-  already in the repo: `html_reader.py`, `dol_portal.py`, `pdf_pages.py`, `perkins_pdf.py`, `ingest_common.py`; Word
-  and Excel readers are the toolkit's (Hard rule 9). Never in a state hook: issues #100, #108 and #116 (#116 is still open) each asked for private parsers, decodes and regex flatteners to move onto the shared readers (done in PRs #109, #115, #118 and #123), because a private copy does not
+  already in the repo: `dol_portal.py`, `perkins_pdf.py`, `ingest_common.py`; the PDF,
+  HTML, Word and Excel readers are the toolkit's and are fixed there (toolkit ADR-0020). Never in a state hook: issues #100, #108 and #116 (#116 is still open) each asked for private parsers, decodes and regex flatteners to move onto the shared readers (done in PRs #109, #115, #118 and #123), because a private copy does not
   receive the next fix and a replacing decode can write U+FFFD.
 - [ ] **A fix lists every document whose text changes, and the reason.** A document may change only where the new
   text is more faithful to the snapshot bytes: #135 changed 314 rows in nine documents, each a single leading space;

@@ -9,7 +9,7 @@ from __future__ import annotations
 import urllib.parse
 
 from src import dol_portal
-from src.html_reader import parse, render
+from corpus_toolkit.html_reader import parse, render
 from src.ingest_common import _squash
 
 

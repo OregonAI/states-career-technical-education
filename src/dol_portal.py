@@ -3,7 +3,7 @@ the copies in the state modules (issue #87); a state module calls these and neve
 
 Two readers, because the portal's answer markup was read two ways before it was shared and each keeps its output:
 
-* `portal_to_text` reads the page as a tree (`src.html_reader`) and writes the plan and section names, the block's
+* `portal_to_text` reads the page as a tree (`corpus_toolkit.html_reader`) and writes the plan and section names, the block's
   heading and the state's answer one line per paragraph, list item and table row (Alabama, Arkansas, Florida,
   Georgia, Minnesota). The portal prints the federal Plan Guide's prompt apart from the answer (`div.plan-description`),
   and some states pasted it into their answer as well; `prompt` is the state's rule for leaving such text out
@@ -20,7 +20,7 @@ from collections.abc import Iterable
 from dataclasses import dataclass
 from pathlib import Path
 
-from src import html_reader as hr
+from corpus_toolkit import html_reader as hr
 from src.ingest_common import _squash
 
 PORTAL_HOST = "wioaplans.dol.gov"

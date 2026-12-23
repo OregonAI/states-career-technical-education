@@ -2,13 +2,13 @@
 Utah Code's section and part PDFs (the Legislature's own, read whole by the shared PDF reader), with their identity
 checks. Hooks are described in src/states/__init__.py. Word files are the toolkit's and PDFs the shared reader's
 (`ingest_common`); the portal reader is the shared one (`src/dol_portal.py`) and the HTML tree reader is the shared one
-(`src/html_reader.py`). This module holds only what is particular to Utah's pages."""
+(`corpus_toolkit.html_reader`). This module holds only what is particular to Utah's pages."""
 from __future__ import annotations
 
 import re
 
 from src import dol_portal
-from src.html_reader import find, parse, render
+from corpus_toolkit.html_reader import find, parse, render
 
 
 # ---- USBE rule pages -----------------------------------------------------------------------------

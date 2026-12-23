@@ -7,7 +7,8 @@ from __future__ import annotations
 import re
 from collections import Counter
 
-from src import html_reader, perkins_pdf
+from corpus_toolkit import html_reader
+from src import perkins_pdf
 from src.ingest_common import _squash
 
 _NYSED = "www.nysed.gov"
@@ -162,7 +163,7 @@ def plan_pdf_to_text(raw: bytes, slice_: dict) -> str:
 #      (t 335 + i 229 = 564) "ti".
 #   2. Code 0x01A9 of both faces is mapped to a single "t" but is the "tt" ligature: 634 wide in the regular face (plain t 335), 656
 #      in the bold (plain t 347). It is drawn 23 times (page 1 twice, pages 2 to 15 twenty-one times), so "Cattaraugus" reads
-#      "Cataraugus" and "Plattsburgh" "Platsburgh". The shared check (`src/pdf_ligatures.py`) finds both faces' glyph and refuses the PDF
+#      "Cataraugus" and "Plattsburgh" "Platsburgh". The shared check (`corpus_toolkit.pdf_ligatures`) finds both faces' glyph and refuses the PDF
 #      unless the caller proves it (`LIGATURE_GLYPHS`: font, code, page and uses, which the PDF must show exactly).
 # Evidence for each use, in four ways that agree: (a) the content stream: the code drawn at that place, read through the font's
 # ToUnicode map, sits in the run named in PROVEN_WORDS ("Sco" + 0x019F + "a"); (b) the glyph's width against the plain letters, above;

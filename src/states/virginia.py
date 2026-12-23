@@ -11,7 +11,7 @@ import re
 import urllib.parse
 
 from src import dol_portal
-from src.html_reader import find, parse, render
+from corpus_toolkit.html_reader import find, parse, render
 from src.ingest_common import _MONTHS, _squash
 from src.states import UNHANDLED
 

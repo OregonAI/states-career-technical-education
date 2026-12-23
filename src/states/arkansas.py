@@ -3,7 +3,7 @@ Secretary of State's official codification, read one section page at a time and 
 appendices a part links), and the identity checks for them. Hooks are described in src/states/__init__.py. PDFs are
 read by the shared reader (`ingest_common.pdf_to_text`).
 
-The portal reader and the HTML tree reader are the shared ones (`src/dol_portal.py`, `src/html_reader.py`, issue #87).
+The portal reader and the HTML tree reader are the shared ones (`src/dol_portal.py`, `corpus_toolkit.html_reader`, issue #87).
 """
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ import re
 import urllib.parse
 
 from src import dol_portal
-from src.html_reader import find, parse, render
+from corpus_toolkit.html_reader import find, parse, render
 from src.ingest_common import _squash, pdf_to_text
 
 

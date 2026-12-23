@@ -6,7 +6,7 @@ from pathlib import Path
 import pytest
 
 from src import states
-from src.html_reader import UndecodableBytes
+from corpus_toolkit.html_reader import UndecodableBytes
 
 PAGE = (Path(__file__).resolve().parent.parent / "fixtures" / "new-jersey" / "cte-dms-overview.html").read_bytes()
 ANCHOR = b"The CTE-DMS is designed"

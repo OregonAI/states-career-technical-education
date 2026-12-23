@@ -12,17 +12,17 @@ def _lines():
     return [l.strip() for l in (ROOT / "requirements.txt").read_text().splitlines() if l.strip() and not l.startswith("#")]
 
 
-def test_the_toolkit_pin_names_the_installed_release_with_the_xlsx_extra():
+def test_the_toolkit_pin_names_the_installed_release_with_the_reader_extras():
     pins = [l for l in _lines() if l.startswith("corpus-toolkit")]
     assert len(pins) == 1
     m = re.fullmatch(r"corpus-toolkit\[([a-z,]+)\] @ git\+https://github\.com/OregonAI/corpus-toolkit@v(\S+)", pins[0])
     assert m, pins[0]
-    assert {"mcp", "semantic", "xlsx"} <= set(m.group(1).split(","))
+    assert {"mcp", "semantic", "xlsx", "pdf"} <= set(m.group(1).split(","))
     assert m.group(2) == version("corpus-toolkit")
 
 
-def test_openpyxl_comes_from_the_toolkits_xlsx_extra_not_a_pin_of_this_repo():
-    assert not [l for l in _lines() if l.lower().startswith("openpyxl")]
+def test_openpyxl_and_pypdf_come_from_the_toolkits_extras_not_a_pin_of_this_repo():
+    assert not [l for l in _lines() if l.lower().startswith(("openpyxl", "pypdf"))]
 
 
 def test_this_repo_does_not_lock_its_dependency_tree_so_et_xmlfile_comes_in_unpinned_with_openpyxl():

@@ -7,7 +7,8 @@ from __future__ import annotations
 
 import re
 
-from src import html_reader, perkins_pdf
+from corpus_toolkit import html_reader
+from src import perkins_pdf
 from src.ingest_common import _MONTHS, MIN_PDF_WORDS, _squash
 from src.states import UNHANDLED
 

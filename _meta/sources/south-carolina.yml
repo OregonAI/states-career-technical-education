@@ -645,7 +645,7 @@ sources:
   why_relevant: The list of CIP-coded programs that are nontraditional for females and for males. Linked from SCDE's Programs,
     Courses, and Credentials page; the state plan says nontraditional participation crosswalks were refined under Perkins V (block
     B) and reports a nontraditional program enrollment indicator (block D). The page links no newer list.
-  currency_note: 'Fetched through the Fetcher on 2026-12-04 and restored from git history on 2026-12-05 (commit 7f6dcb1, raw sha256 78c14342fb6c13347766e68bf4266bf4c30cef4c9cbae7780f161a6afd9a59d9), one PDF page; read on 2026-12-11 with the shared panel reader (src/pdf_pages.py, issue #103), the left list and then the right list. The 2019 date is not printed in the file (its file properties give CreationDate 2019-10-08 and ModDate 2023-04-05), so no date is transcribed.'
+  currency_note: 'Fetched through the Fetcher on 2026-12-04 and restored from git history on 2026-12-05 (commit 7f6dcb1, raw sha256 78c14342fb6c13347766e68bf4266bf4c30cef4c9cbae7780f161a6afd9a59d9), one PDF page; read on 2026-12-11 with the shared panel reader (corpus_toolkit.pdf_pages, issue #103), the left list and then the right list. The 2019 date is not printed in the file (its file properties give CreationDate 2019-10-08 and ModDate 2023-04-05), so no date is transcribed.'
 - id: sc-scde-cte-local-plan-assurances
   url: https://ed.sc.gov/sites/scdoe/assets/File/programs-services/162/documents/Assurances91412.pdf
   format: pdf

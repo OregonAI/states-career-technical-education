@@ -2,14 +2,15 @@
 Bulletin's section pages, one slice of a Pennsylvania Code chapter PDF, and the Department of Education's guideline
 page, with the identity checks for them. Hooks are described in src/states/__init__.py. Whole PDFs are read by the
 shared reader (`ingest_common.pdf_to_text`), Word files by the toolkit (`corpus_toolkit.docx_to_text`), the portal
-by the shared portal reader (`src/dol_portal.py`) and the HTML tree by the shared reader (`src/html_reader.py`);
+by the shared portal reader (`src/dol_portal.py`) and the HTML tree by the shared reader (`corpus_toolkit.html_reader`);
 this module holds only what is particular to Pennsylvania's sources."""
 from __future__ import annotations
 
 import re
 import urllib.parse
 
-from src import dol_portal, html_reader as hr, perkins_pdf
+from corpus_toolkit import html_reader as hr
+from src import dol_portal, perkins_pdf
 from src.ingest_common import _LONG_DATE, _MONTHS, _squash, pdf_to_text, restored_note
 from src.states import UNHANDLED
 
