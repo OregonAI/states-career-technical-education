@@ -191,6 +191,7 @@ sources:
     CTE-teacher pathway is the subject; the dual-credit half of the section belongs to corpus 4 and the section is held whole here (spec,
     Boundaries).
 - id: ne-92-nac-47
+  sha256: "73fccdb7fc823808b52abbddff55c854ce2ebf403724603d71408488c003ec0b"
   url: https://rules.nebraska.gov/rules?agencyId=24&titleId=58
   format: html
   citation: Title 92, Nebraska Administrative Code, Chapter 47 (effective 07/19/2026)
@@ -595,6 +596,7 @@ sources:
   currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 17,400 bytes, an Excel 2007+ workbook;
     visible sheets: Course Content; Reference Sheet; Additional Sources; Contributors; Dates).'
 - id: ne-perkins-annual-grant-narrative
+  sha256: "5c0259928e643696f32a240f8872f267af1d5b0bda87b1fd2ad04fead2f3226c"
   url: https://www.education.ne.gov/wp-content/uploads/2026/01/FINAL_2025-2026Perkins-Annual-Narrative.docx
   format: docx
   citation: Perkins Annual Grant Narrative 2025-2026
@@ -615,6 +617,7 @@ sources:
   why_relevant: The narrative form local Perkins subrecipients submit each year in GMS with the budget (required uses of funds, performance
     improvement plans, application amendments and the Rule 47 career academy report).
 - id: ne-perkins-application-amendment-cover-page
+  sha256: "2506a33726620c24b5c18503de52c3faceab3d8e0c75bc014ea3cb7bd95630e3"
   url: https://www.education.ne.gov/wp-content/uploads/2026/01/FINAL_2024-2028_Application-Amendment-Cover-Page.docx
   format: docx
   citation: Perkins 2024-2028 Application Amendment Cover Page
@@ -635,6 +638,7 @@ sources:
     not a document (spec, Scope, Out).
   why_relevant: The cover page a local subrecipient uploads with a local application amendment.
 - id: ne-perkins-local-application-template-standalone
+  sha256: "38790b0136cb3fc22a3ef4b44c9751a89d0fda08b5717b52804a0f045f747947"
   url: https://www.education.ne.gov/wp-content/uploads/2024/02/TEMPLATE_Local-Perkins-Application_2024-2028_StandAlone.docx
   format: docx
   citation: Local Perkins Application 2024-2028 template (standalone)
@@ -655,6 +659,7 @@ sources:
     not a document (spec, Scope, Out).
   why_relevant: The 2024-2028 local Perkins application template for standalone recipients.
 - id: ne-perkins-local-application-template-consortia
+  sha256: "8ddf7082ae147ad8eac7a808d46281e1c0de62680cdf78f30bea3dfbcc5723df"
   url: https://www.education.ne.gov/wp-content/uploads/2024/02/TEMPLATE_Local-Perkins-Application_2024-2028_Consortia.docx
   format: docx
   citation: Local Perkins Application 2024-2028 template (consortia)
@@ -675,6 +680,7 @@ sources:
     stub, not a document (spec, Scope, Out).
   why_relevant: The 2024-2028 local Perkins application template for consortia recipients.
 - id: ne-perkins-local-application-template-community-college
+  sha256: "97bd5dbb6c7728085ca589f176233ffd7dba357c92404a67b5054ca48c1c2d45"
   url: https://www.education.ne.gov/wp-content/uploads/2024/02/TEMPLATE_Local-Perkins-Application_2024-2028_Community-Collge.docx
   format: docx
   citation: Local Perkins Application 2024-2028 template (community college)
@@ -695,6 +701,7 @@ sources:
     as a stub, not a document (spec, Scope, Out).
   why_relevant: The 2024-2028 local Perkins application template for community college recipients.
 - id: ne-perkins-budget-template
+  sha256: "d72f6665def84bb924c93d62eebcb8f987896e6329fb585248139bfa9299dc07"
   url: https://www.education.ne.gov/wp-content/uploads/2026/01/FINAL_Perkins_Budget_Template_2026_2027.xlsx
   format: xlsx
   citation: Perkins Annual Budget Template 2026-2027
@@ -712,6 +719,7 @@ sources:
     file as 'Perkins Annual Budget Template 2026-2027'. A spreadsheet template, which the corpus can read (with the shared toolkit reader). A blank form or template is kept as a stub, not a document (spec, Scope, Out).
   why_relevant: The annual budget template for the Perkins grant.
 - id: ne-state-cte-grant-budget-template
+  sha256: "150c991a6588f0c3d39a35b03880715b0b8d1bb822713ef1653e39c332200cd8"
   url: https://www.education.ne.gov/wp-content/uploads/2026/01/FINAL_State-CTE_Budget_Template_2026_2027.xlsx
   format: xlsx
   citation: State CTE Grant Budget Template 2026-2027
@@ -779,6 +787,7 @@ sources:
   identity_text: Perkins V Consolidated Monitoring & Technical Assistance Manual Community College Recipient
   why_relevant: 'NDE''s monitoring manual for community college Perkins recipients: the purposes of monitoring (risk-based, to determine compliance with the Perkins assurances in the local application), each assurance under review with the evidence NDE looks for, and the fiscal compliance, program performance and data reporting worksheets. NDE''s Perkins Grant Monitoring page links it. The worksheets are part of the printed document and are held as printed, with their entry fields empty, as the reVISION Workbook is. The Guide''s section 3.5 (Monitoring & Technical Assistance) states the process at the summary level.'
 - id: ne-refresh-worksheets
+  sha256: "c3f5490f8ecb41c4759de5af1df90029bd9ae70bb79d74cd2aef68d543f3b37e"
   url: https://www.education.ne.gov/wp-content/uploads/2025/12/FINAL_reFRESH-2026-Worksheets.docx
   format: docx
   citation: reVISION reFRESH 2026 Worksheets
@@ -797,6 +806,7 @@ sources:
     A blank form or template is kept as a stub, not a document (spec, Scope, Out).'
   why_relevant: The worksheets for the biennial reVISION reFRESH update.
 - id: ne-revision-action-grant-application-template
+  sha256: "959703864b4063b8d0002828836196cba6d586ba6da54d652b5150a0b1bcff25"
   url: https://www.education.ne.gov/wp-content/uploads/2025/12/FINAL_Action_Grant-26-27-App-Template.docx
   format: docx
   citation: reVISION Action Grant 26-27 Application Template
@@ -815,6 +825,7 @@ sources:
     label says it is a template. A blank form or template is kept as a stub, not a document (spec, Scope, Out).
   why_relevant: The application template for the reVISION Action Grant.
 - id: ne-revision-action-grant-final-report-template
+  sha256: "59e31e8991dcc6ba8dd0fccd4bd67c39eb94abc812c90085926efaf9bd35e4b3"
   url: https://www.education.ne.gov/wp-content/uploads/2026/03/reVISION-Action-Final-Report-Template.docx
   format: docx
   citation: reVISION Action Final Report Template
@@ -834,6 +845,7 @@ sources:
     it is a template. A blank form or template is kept as a stub, not a document (spec, Scope, Out).
   why_relevant: The final report template for the reVISION Action Grant.
 - id: watch-ne-nde-perkins-state-plan-page
+  sha256: "c83a17d21bd58392a21120dd489c745656d86ddc7a1825d5e030ceafae0837a8"
   url: https://www.education.ne.gov/nce/perkins-v-state-plan/
   format: html
   citation: Nebraska Department of Education, Perkins V State Plan page
@@ -848,6 +860,7 @@ sources:
   why_relevant: 'The plan page of record: links the state plan file, the 2020 strategic priorities and the funding distribution infographic.
     A working plan link, a new plan or a revision shows up here first.'
 - id: watch-ne-nde-perkins-grant
+  sha256: "e919daeeec2085162b29f49d4c633d863aa4f12ed72534376fd8c509cfbae74b"
   url: https://www.education.ne.gov/nce/perkins-administration/
   format: html
   citation: Nebraska Department of Education, Perkins V (Perkins Grant) page
@@ -862,6 +875,7 @@ sources:
   why_relevant: 'NDE''s Perkins Grant page: the CTE Administrators'' Guide, allocations, application and budget templates, monitoring
     manuals and the strategic priorities flyer.'
 - id: watch-ne-nde-state-cte-grant
+  sha256: "2b84a0be11e3fc9c18580deb89e4f1afa366f1a328a95682463865641db51da3"
   url: https://www.education.ne.gov/nce/state-cte-grant/
   format: html
   citation: Nebraska Department of Education, State CTE Grant page
@@ -875,6 +889,7 @@ sources:
   watch_only: true
   why_relevant: 'NDE''s State CTE Grant page: the Guide, allocations and the budget template.'
 - id: watch-ne-nde-cte-grants
+  sha256: "c4576e743112837f3668d4db1d6c4f85cabc9ff6fc866633f9736f9d229baf00"
   url: https://www.education.ne.gov/nce/cte-grants/
   format: html
   citation: Nebraska Department of Education, CTE Grants page
@@ -888,6 +903,7 @@ sources:
   watch_only: true
   why_relevant: 'The one-stop CTE grants page: the Guide, the annual CTE grants calendar and the grant administration meetings.'
 - id: watch-ne-nde-revision
+  sha256: "36146983d898048809982e7650e8c57c457f63d5db840697c0dc88ec85bb0e56"
   url: https://www.education.ne.gov/nce/revision/
   format: html
   citation: Nebraska Department of Education, reVISION page
@@ -901,6 +917,7 @@ sources:
   watch_only: true
   why_relevant: 'The reVISION page: the comprehensive local needs assessment requirement, the workbook and the reFRESH worksheets.'
 - id: watch-ne-nde-action-grant
+  sha256: "d35851a8639946c5db3d67c07a8b0cfb0c1f2723f0a61a320d7936410668d4e8"
   url: https://www.education.ne.gov/nce/action-grant/
   format: html
   citation: Nebraska Department of Education, reVISION Action Grant page
@@ -914,6 +931,7 @@ sources:
   watch_only: true
   why_relevant: 'The reVISION Action Grant page: the guidelines, application template, calendar and reimbursement instructions.'
 - id: watch-ne-nde-programs-of-study
+  sha256: "876e00e7a4fffb3155c9570620e8cb1fc8f39523586bd5a7ef34bb4aabb1d7fd"
   url: https://www.education.ne.gov/nce/state-model-programs-of-study/
   format: html
   citation: Nebraska Department of Education, State Model Programs of Study page
@@ -927,6 +945,7 @@ sources:
   watch_only: true
   why_relevant: 'The programs of study page: the overview matrix and the six career fields'' standards (and their Excel versions).'
 - id: watch-ne-nde-career-academies
+  sha256: "e9de31f9b3ad7ebd8218d7a309fe76fae658e31633952c204e49b94ff6564cd9"
   url: https://www.education.ne.gov/nce/nebraska-career-academy-programs/
   format: html
   citation: Nebraska Department of Education, Nebraska Career Academy Programs page
@@ -940,6 +959,7 @@ sources:
   watch_only: true
   why_relevant: 'The Rule 47 career academy page: the approved career academies list, the application and the pointer to Rule 47.'
 - id: watch-ne-nde-rules-index
+  sha256: "7b9312d18b2819e9b564f9350582498fd112fea769c15e80d3c90feb0e8e65c5"
   url: https://www.education.ne.gov/legal/current-nde-rules-regulations/
   format: html
   citation: Nebraska Department of Education, Current NDE Rules and Regulations page
@@ -954,6 +974,7 @@ sources:
   why_relevant: NDE's index of Title 92 and Title 93 chapters with effective dates; a new, repealed or amended chapter (47 Career Academies,
     21, 24, 10) shows up here.
 - id: watch-ne-nde-board-policies
+  sha256: "35c02795547976cde1e3e00a63ee4676fae644ace4e320929373e00090f4838f"
   url: https://www.education.ne.gov/stateboard/state-board-of-education-bylaws-and-policies/
   format: html
   citation: Nebraska State Board of Education, through the Nebraska Department of Education, State Board of Education Bylaws and Policies
@@ -969,6 +990,7 @@ sources:
   why_relevant: 'The State Board''s bylaws, board operating policies and agency management policies (read in this run: none uses a CTE
     term). A new CTE policy would be linked here.'
 - id: watch-ne-nde-guidance-index
+  sha256: "5a2f02b625f587b28f187aa79cb267dfbb37778bb31ddc4bf837ea124c94e15b"
   url: https://www.education.ne.gov/guidance-document-index/
   format: html
   citation: Nebraska Department of Education, Guidance Documents page
@@ -985,6 +1007,7 @@ sources:
     and Education; Nebraska Career Education; Skilled and Technical Sciences; Work-Based Learning; Educators Rising) each said no documents
     are listed. A document under one of them would show up here.
 - id: watch-ne-nde-guidance-teacher-certification
+  sha256: "7bd168a2e33c330aa70cc7017b59873112adc9ac3de4c901d0e75cc3f1fc84c0"
   url: https://www.education.ne.gov/guidance/teacher-certification
   format: html
   citation: Nebraska Department of Education, Teacher Certification guidance documents page
@@ -998,6 +1021,7 @@ sources:
   watch_only: true
   why_relevant: The Teacher Certification guidance list, which holds the Career Education Teaching Permit instructions.
 - id: watch-ne-legislature-chapter-79
+  sha256: "83911c31ba67a4a2fd49933332c63211e74713290ebdcdadc027ce5ecae5eeec"
   url: https://nebraskalegislature.gov/laws/browse-chapters.php?chapter=79
   format: html
   citation: Nebraska Legislature (Revisor of Statutes), Nebraska Revised Statutes, Chapter 79 (Schools) index page
@@ -1012,6 +1036,7 @@ sources:
   why_relevant: The section index of chapter 79, read in this run by section title for CTE terms (79-745 and 79-777 are seeded). A new
     or repealed section shows up here.
 - id: watch-ne-legislature-chapter-85
+  sha256: "77e704a64d950cb3c4cedd9c0b9216b0ce112bea4ed050b1630e4c6126788246"
   url: https://nebraskalegislature.gov/laws/browse-chapters.php?chapter=85
   format: html
   citation: Nebraska Legislature (Revisor of Statutes), Nebraska Revised Statutes, Chapter 85 (Universities and State Colleges) index

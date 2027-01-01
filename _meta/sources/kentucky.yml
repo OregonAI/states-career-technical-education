@@ -2332,6 +2332,7 @@ sources:
   currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 42,375 bytes, an Excel 2007+ workbook;
     visible sheets: 26-27 v1.2).'
 - id: watch-ky-kde-perkins-page
+  sha256: "790c5e26e9f68131f1411405143654896ecec5a4e035fc9b8086eebf2a6462cb"
   url: https://education.ky.gov/CTE/perkins/Pages/default.aspx
   format: html
   citation: KDE, Perkins V Accountability page
@@ -2346,6 +2347,7 @@ sources:
   why_relevant: 'The plan page of record: the plan, the revised levels, the grant management procedure manual and the CLNA,
     local application and advisory committee resources. A new plan, revision or manual shows up here first.'
 - id: watch-ky-kde-cte-resources
+  sha256: "822ffac08e6e4e35546b340e2711015981325eb62074f13fb04beeddd1669964"
   url: https://education.ky.gov/CTE/cter/Pages/default.aspx
   format: html
   citation: KDE, CTE Resources page
@@ -2360,6 +2362,7 @@ sources:
   why_relevant: Posts the programs of study directories, valid industry certification lists, supplemental funding allocations
     and weights, and the strategic plan (every row reconciled in seeds or left_out).
 - id: watch-ky-kde-cte-accountability
+  sha256: "71d9585038b3bd3989d1b01a5ae38022c25aab4c7c4fde7b58121051fb939ac4"
   url: https://education.ky.gov/CTE/Pages/CTE-St-Acc.aspx
   format: html
   citation: KDE, Accountability and Postsecondary Readiness in CTE page
@@ -2374,6 +2377,7 @@ sources:
   why_relevant: Posts the Work-Based Learning Manual, the career pathway request guidance and the dual credit guidance (left
     to corpus 4).
 - id: watch-ky-kde-cte-home
+  sha256: "73f2560b1c47843adbff645e1d065b1bc3e8580510d916d46474b61d7bbeb20d"
   url: https://education.ky.gov/CTE/Pages/default.aspx
   format: html
   citation: KDE, Career and Technical Education home page
@@ -2387,6 +2391,7 @@ sources:
   watch_only: true
   why_relevant: 'KDE''s CTE home page: the program areas and the section links.'
 - id: watch-ky-kbe-home
+  sha256: "1298568529f862dfbe5c12a1a35a9cded562e0a37fe8843b2ef838d72d94974c"
   url: https://education.ky.gov/KBE/Pages/default.aspx
   format: html
   citation: KDE, Kentucky Board of Education page
@@ -2400,6 +2405,7 @@ sources:
   watch_only: true
   why_relevant: 'Posts the Board''s policy manual (read: no CTE policy in it) and resolutions.'
 - id: watch-ky-krs-ch156
+  sha256: "ba59637b2c7d1dc95be1a66a92932d8d458146d521f9f199da5b0c5bcd05d62e"
   url: https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37825
   format: html
   citation: Legislative Research Commission, KRS Chapter 156 index
@@ -2414,6 +2420,7 @@ sources:
   watch_only: true
   why_relevant: 'The chapter''s section index: a new or repealed section on CTE shows up here first.'
 - id: watch-ky-krs-ch157
+  sha256: "904c3bf383a7512de469578af89c659e0a52604ff581b38687940e67a4c454eb"
   url: https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37840
   format: html
   citation: Legislative Research Commission, KRS Chapter 157 index
@@ -2428,6 +2435,7 @@ sources:
   watch_only: true
   why_relevant: 'The chapter''s section index: a new or repealed section on CTE shows up here first.'
 - id: watch-ky-krs-ch158
+  sha256: "a35964a6189d2e36236a9088e57a0dbdf06add3bb008eebc84693d3f97fd8713"
   url: https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37853
   format: html
   citation: Legislative Research Commission, KRS Chapter 158 index
@@ -2442,6 +2450,7 @@ sources:
   watch_only: true
   why_relevant: 'The chapter''s section index: a new or repealed section on CTE shows up here first.'
 - id: watch-ky-krs-ch164
+  sha256: "b2e24cec39c918e4187b6ea2a2cc5ca847b3fb856979d13c18077d9a08a12514"
   url: https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37900
   format: html
   citation: Legislative Research Commission, KRS Chapter 164 index
@@ -2456,6 +2465,7 @@ sources:
   watch_only: true
   why_relevant: 'The chapter''s section index: a new or repealed section on CTE shows up here first.'
 - id: watch-ky-krs-ch151b
+  sha256: "26b13d239b9d3cff05b76ee64db809c875894851c114ecc0d058cf6d99162ee8"
   url: https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=37740
   format: html
   citation: Legislative Research Commission, KRS Chapter 151B index
@@ -2470,6 +2480,7 @@ sources:
   watch_only: true
   why_relevant: 'The chapter''s section index: a new or repealed section on CTE shows up here first.'
 - id: watch-ky-kar-705-4
+  sha256: "d6235644539684a4432ac600a66991b0fdc662764b1f78a37f5ed29955ed1a7f"
   url: https://apps.legislature.ky.gov/law/kar/titles/705/004
   format: html
   citation: Legislative Research Commission, 705 KAR Chapter 4 index
@@ -2484,6 +2495,7 @@ sources:
   watch_only: true
   why_relevant: The chapter's regulation index with each regulation's status (current, proposed, repealed).
 - id: watch-ky-kar-780-2
+  sha256: "66a18471d8371ff39326614518dc421b07d04954e404403db8b565b0a807a3d2"
   url: https://apps.legislature.ky.gov/law/kar/titles/780/002
   format: html
   citation: Legislative Research Commission, 780 KAR Chapter 2 index
@@ -2498,6 +2510,7 @@ sources:
   watch_only: true
   why_relevant: The chapter's regulation index with each regulation's status (current, proposed, repealed).
 - id: watch-ky-kar-780-3
+  sha256: "ccc93baa7276633d9ab1c26f8b8d764a5d38f421b07955deaae9f1e2bfbe5bdd"
   url: https://apps.legislature.ky.gov/law/kar/titles/780/003
   format: html
   citation: Legislative Research Commission, 780 KAR Chapter 3 index
@@ -2512,6 +2525,7 @@ sources:
   watch_only: true
   why_relevant: The chapter's regulation index with each regulation's status (current, proposed, repealed).
 - id: watch-ky-kar-780-7
+  sha256: "9262c4e8ccef6dcae8f684d97d6ae282b975ec03b226dc956346c363add9ef5c"
   url: https://apps.legislature.ky.gov/law/kar/titles/780/007
   format: html
   citation: Legislative Research Commission, 780 KAR Chapter 7 index
@@ -2526,6 +2540,7 @@ sources:
   watch_only: true
   why_relevant: The chapter's regulation index with each regulation's status (current, proposed, repealed).
 - id: watch-ky-kar-16-2
+  sha256: "7f6caa63fa41db2d295163d22574cf86f72be33866f97e921c285201ab712054"
   url: https://apps.legislature.ky.gov/law/kar/titles/016/002
   format: html
   citation: Legislative Research Commission, 16 KAR Chapter 2 index
@@ -2540,6 +2555,7 @@ sources:
   watch_only: true
   why_relevant: The chapter's regulation index with each regulation's status (current, proposed, repealed).
 - id: watch-ky-kctcs-policies
+  sha256: "802bd5d9beaa9d9a58fd745579f293e438fb4256ec3c564f047dd9c13bdd53c8"
   url: https://secure4.compliancebridge.com/kctc/public/index.php?fuseaction=app.main&selected=7&lvl=1&msg=
   format: html
   citation: KCTCS, Board of Regents policy index

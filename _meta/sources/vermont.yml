@@ -1205,6 +1205,7 @@ sources:
   currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 38,382 bytes, an Excel 2007+ workbook;
     visible sheets: Safety Foundation Tier 1). The workbook prints no school year; the address names it 2026-27.'
 - id: vt-cte-tier-2-list
+  sha256: "e192359e648daa4a6c8af622011a9a6a9681d6984e2a7e462e5078729170f8f0"
   url: https://education.vermont.gov/sites/aoe/files/documents/edu-post-secondary-credentials-tier-2-irc-sy-2026-27.xlsx
   format: xlsx
   citation: Vermont Agency of Education, Vermont CTE Programs Approved Post-Secondary Credentials (Tier 2), SY 2026-27
@@ -1243,6 +1244,7 @@ sources:
     visible sheets: How to Use the PQM Chart; PQM Chart). The workbook prints no school year; the address records the chart as Program
     Quality Minimums, SY 2026-2027 (the seed title).'
 - id: vt-cte-new-program-interest-form
+  sha256: "96668a179131bbd2aa311e54574a9fc5e0c4959985684be56dd262d05e94f785"
   url: https://forms.office.com/Pages/ResponsePage.aspx?id=O5O0IK26PEOcAnDtzHVZxhRSI3LzJkJFkE1B0-6uuOBURU1RQjBIMDZBVEVPMkkxTUQzMFlITjVLRS4u
   format: html
   citation: Vermont Agency of Education, New Program Approval Interest Form
@@ -1260,6 +1262,7 @@ sources:
     the application form.'
   jurisdiction: vermont
 - id: vt-perkins-public-comment-form
+  sha256: "eb083addc5ac502ef6287fe6d017670084a9cd4ebdefda5757016e16f7c1409b"
   url: https://forms.office.com/Pages/ResponsePage.aspx?id=O5O0IK26PEOcAnDtzHVZxnlodZZLtgtInA8iYeuuSJtUMlEwUVdJNjZGVERCRjhWNk9WWVZHSVBJRS4u
   format: html
   citation: Vermont Agency of Education, Public Comment Form for the proposed revisions to the Perkins V State Plan
@@ -1279,6 +1282,7 @@ sources:
   why_relevant: How the public commented on the 2024 proposed revisions (comments closed April 1, 2024).
   jurisdiction: vermont
 - id: watch-vt-aoe-cte-page
+  sha256: "826e09024056566480955881a45c1dc0919471ac1997f049ce3feadaee52c605"
   url: https://education.vermont.gov/learning/flexible-pathways/career-technical-education/career-and-technical-education
   format: html
   citation: Agency of Education, Career Technical Education Programs page
@@ -1294,6 +1298,7 @@ sources:
     or left_out).'
   jurisdiction: vermont
 - id: watch-vt-aoe-perkins-v-page
+  sha256: "86491a24002674dfffc12d287fcba99c840faa7383701ca4661b69827c213afe"
   url: https://education.vermont.gov/learning/flexible-pathways/career-technical-education/perkins-v
   format: html
   citation: Agency of Education, Perkins V page
@@ -1309,6 +1314,7 @@ sources:
     in seeded entries or left_out).'
   jurisdiction: vermont
 - id: watch-vt-aoe-cte-regulations-page
+  sha256: "98a4da890cd633e30594e3c3b832c26fb610cc2da089e45d17070c17264bfe0c"
   url: https://education.vermont.gov/learning/flexible-pathways/career-technical-education/career-and-technical-education-regulations
   format: html
   citation: Agency of Education, Career and Technical Education Regulations page
@@ -1324,6 +1330,7 @@ sources:
     reconciled in seeded entries or left_out).'
   jurisdiction: vermont
 - id: watch-vt-sbe-rules-index
+  sha256: "8142bac7195401f5e8bd0ce5603261bd3ddce5730299533c43b6e44efd8f6e49"
   url: https://education.vermont.gov/state-board-councils/state-board/rules
   format: html
   citation: Agency of Education, State Board Rules page
@@ -1338,6 +1345,7 @@ sources:
     a newly posted edition of Series 2370 or 2000, shows up here first (every row reconciled in seeded entries or left_out).'
   jurisdiction: vermont
 - id: watch-vt-perkins-plan-page
+  sha256: "b7a7c409a873c9e276ced1df22c143924af7254a1123c7f0b6acab7c3c4b7ee9"
   url: https://education.vermont.gov/documents/vermont-perkins-v-state-plan-2020-2024
   format: html
   citation: Agency of Education, Vermont Perkins V State Plan 2020-2024 document page
@@ -1351,6 +1359,7 @@ sources:
   why_relevant: 'The document page of record for the plan PDF: a re-posted or replaced plan changes it.'
   jurisdiction: vermont
 - id: watch-vt-perkins-revisions-page
+  sha256: "19a1aac50b8c705f42adca7c63d227ae1684244fd3ffdfe39efd055a76b6e20b"
   url: https://education.vermont.gov/documents/perkins-v-state-plan-public-comment-2024
   format: html
   citation: Agency of Education, Perkins V State Plan for Public Comment 2024 document page
@@ -1365,6 +1374,7 @@ sources:
     would show up here or on a sibling page.'
   jurisdiction: vermont
 - id: watch-vt-vsa-ch-37
+  sha256: "e390963ebab7457b6e67eef6e452f49697084cbc48fdd90b97d6b2beaa216520"
   url: https://legislature.vermont.gov/statutes/chapter/16/037
   format: html
   citation: Vermont Statutes Online, Title 16 chapter 37 section list
@@ -1379,6 +1389,7 @@ sources:
   why_relevant: 'The chapter''s section list: a section added or repealed shows up here.'
   jurisdiction: vermont
 - id: watch-vt-vsa-ch-39
+  sha256: "2595fffa00d7da0c242e24e53dae03d91c96327cd394225cd390782a8219cdc2"
   url: https://legislature.vermont.gov/statutes/chapter/16/039
   format: html
   citation: Vermont Statutes Online, Title 16 chapter 39 section list
@@ -1393,6 +1404,7 @@ sources:
   why_relevant: 'The chapter''s section list: a section added or repealed shows up here.'
   jurisdiction: vermont
 - id: watch-vt-vsbpe-licensing-rules-page
+  sha256: "317d487dabac29548b6bfa2fdad2ce821a0730ce5957f1699ca69cfcf655ed93"
   url: https://education.vermont.gov/documents/vsbpe-rules-governing-the-licensing-of-educators-and-preparation-of-educational-professionals-6-11-2021
   format: html
   citation: Agency of Education, Rules Governing the Licensing of Educators document page

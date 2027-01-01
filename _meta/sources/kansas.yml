@@ -251,6 +251,7 @@ sources:
     is an earlier, 56-page version (see left_out); whether these appendices belong to that version or to the approved one is not
     stated. Read through the Fetcher on 2026-12-04.'
 - id: ks-governors-letter-of-support
+  sha256: "8047e8690aa2928d7c4bcea7e89f8f8366b5372975d490902f1e6c9ece10b718"
   url: https://kansasregents.gov/resources/Governors_Letter_of_Support_-_Kansas_State_Plan.pdf
   format: pdf
   citation: Governor of Kansas, letter of support for the Kansas State Plan
@@ -467,6 +468,7 @@ sources:
     to be compliant with alignment requirements and that 'program alignment is one of the criteria for Perkins funding eligibility'.
     Read through the Fetcher on 2026-12-04.
 - id: ks-program-alignment-summary-2024
+  sha256: "f1718a5b0f45b148f02b301b1862e3f1987bebe56ab2cbf1369f4aa1690d61ae"
   url: https://kansasregents.gov/resources/PDF/Program_Alignment/Program_Alignment_Summary_Fall_2024.pdf
   format: pdf
   citation: KBOR, Program Alignment Summary (August 1, 2024)
@@ -2180,6 +2182,7 @@ sources:
     it as '74-32,470. Kansas technical college operating grant fund; expenditures'; read from the Revisor of Statutes' page for
     the section, fetched through the Fetcher on 2026-12-04.
 - id: ks-perkins-sdlp-adopted-revisions
+  sha256: "476451838b54d73511fc8695571312a58b2ff7648a1c23407b6085db80bc579c"
   url: https://perkins.ed.gov/
   format: html
   citation: Kansas Perkins V State Plan, annual revisions of the State Determined Levels of Performance (SDLP), as filed in ED's log-in portal
@@ -2206,6 +2209,7 @@ sources:
   why_relevant: The State determined levels of performance in force for each core indicator are a required part of the plan and
     its yearly revisions (Perkins V section 113(b)(3)); the form the plan holds covers FY 2020 to FY 2023.
 - id: ks-perkins-v-handbook
+  sha256: "afa51c9c5d3fdb370e99da8770b7685a44ef2deb30e8148f1c01cca7ec9462c5"
   url: https://kansasregents.gov/resources/Perkins_V_Handbook_-_Updated_FY26.pdf
   format: pdf
   citation: KBOR, Perkins V Local Grant Handbook (revised March 2025; FY26)
@@ -2226,6 +2230,7 @@ sources:
   why_relevant: 'The Board''s handbook for subrecipients of Perkins V local grants (the Perkins grants page links it as ''Perkins
     V Handbook''): eligibility, allocation, the local needs assessment and application, reporting and allowable expenditures.'
 - id: ks-excel-in-cte-fees-ay27
+  sha256: "38a6618ff1d8e819e04f3e83398e3ffcceb9dcee7cc69a00b6ed943bde57331d"
   url: https://kansasregents.gov/resources/PDF/Workforce/Academic_Year_2027_Excel_in_CTE_Fees.xlsx
   format: xlsx
   citation: TEA, Academic Year 2027 Excel in CTE Fees (approved by the Technical Education Authority)
@@ -2241,6 +2246,7 @@ sources:
   why_relevant: The list of separate per-program fees the Technical Education Authority approved for Academic Year 2027 for the
     Excel in CTE initiative (the Excel in CTE page links it as 'Academic Year 2027 Excel in CTE Fees').
 - id: ks-perkins-local-grant-2025-26-appendix-1
+  sha256: "aebdc77f5c917372a345bf76fa941b4de551e7e0a0e809e89bb2b36f8b7d7736"
   url: https://kansasregents.gov/resources/APPENDIX_1_Cover_Page.docx
   format: docx
   citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 1 Cover Page
@@ -2256,6 +2262,7 @@ sources:
   why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
     page links ('Appendix 1 Cover Page').
 - id: ks-perkins-local-grant-2025-26-appendix-2
+  sha256: "da9057aaa352ba3948b218fb785a278338980fa964fd1888c3bfc827f7e9ce4f"
   url: https://kansasregents.gov/resources/APPENDIX_2_Updated_Contractual_Provisions_Assurances_Certifications.docx
   format: docx
   citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 2 Updated Contractual Provisions Assurances Certifications
@@ -2271,6 +2278,7 @@ sources:
   why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
     page links ('Appendix 2 Updated Contractual Provisions Assurances Certifications').
 - id: ks-perkins-local-grant-2025-26-appendix-2-1
+  sha256: "95366808e4a69927c4c0833b883bb41326d5374ad2acda2ee86eb92711294c7e"
   url: https://kansasregents.gov/resources/APPENDIX_2.1_Consortium_Guidelines_and_Agreement.docx
   format: docx
   citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 2.1 Consortium Guidelines and Agreement
@@ -2286,6 +2294,7 @@ sources:
   why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
     page links ('Appendix 2.1 Consortium Guidelines and Agreement').
 - id: ks-perkins-local-grant-2025-26-appendix-3
+  sha256: "7eaf746c2303029e883332f96218fe6ec7b9fe47c9693b2e685f24b06b096fb3"
   url: https://kansasregents.gov/resources/APPENDIX_3_Local_Grant_Goals_w_Corrections_and_Integrating_Academics.docx
   format: docx
   citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 3 Local Grant Goals w Corrections and Integrating Academics
@@ -2301,6 +2310,7 @@ sources:
   why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
     page links ('Appendix 3 Local Grant Goals w Corrections and Integrating Academics').
 - id: ks-perkins-local-grant-2025-26-appendix-4
+  sha256: "e8b79dd21155656d8d18c4745f64efcfc987da9454c7c180a88b4bc22e978492"
   url: https://kansasregents.gov/resources/APPENDIX_4_Expenditure_Matrix_.xlsx
   format: xlsx
   citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 4 Expenditure Matrix
@@ -2316,6 +2326,7 @@ sources:
   why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
     page links ('Appendix 4 Expenditure Matrix').
 - id: ks-perkins-local-grant-2025-26-appendix-4-1
+  sha256: "c0ff98f54f1e5cdfb2ce9197c61db6e47a595a80062075172949a1c87a30311d"
   url: https://kansasregents.gov/resources/APPENDIX_4.1_Expenditure_Matrix_w_Supplemental_Grants_and_Integ_Acad.xlsx
   format: xlsx
   citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 4.1 Expenditure Matrix w Supplemental Grants and Integ Acad
@@ -2331,6 +2342,7 @@ sources:
   why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
     page links ('Appendix 4.1 Expenditure Matrix w Supplemental Grants and Integ Acad').
 - id: ks-perkins-local-grant-2025-26-appendix-5
+  sha256: "5ffd982a6b446d25ee46f5abae698261af7010be8c92da09653745eb3b0f788c"
   url: https://kansasregents.gov/resources/APPENDIX_5_Budget_Breakdown_w_Corrections_and_Integ_Acad.xlsx
   format: xlsx
   citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 5 Budget Breakdown w Corrections and Integ Acad
@@ -2346,6 +2358,7 @@ sources:
   why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
     page links ('Appendix 5 Budget Breakdown w Corrections and Integ Acad').
 - id: ks-perkins-local-grant-2025-26-appendix-6
+  sha256: "0d780094ba13aa7c8fb403744e3f864acbd5ee9aa7f7068aa4ad2ddc4623ee78"
   url: https://kansasregents.gov/resources/APPENDIX_6_Local_Grant_and_Supplemental_Equipment.xlsx
   format: xlsx
   citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 6 Local Grant and Supplemental Equipment
@@ -2361,6 +2374,7 @@ sources:
   why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
     page links ('Appendix 6 Local Grant and Supplemental Equipment').
 - id: ks-perkins-local-grant-2025-26-appendix-7
+  sha256: "598b2739e6429c428372c9ff2369e7944ddc793d08fe95171f3b96dff591cd87"
   url: https://kansasregents.gov/resources/APPENDIX_7_Resources_Computing_Devices_Software_Subscriptions.xlsx
   format: xlsx
   citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 7 Resources Computing Devices Software Subscriptions
@@ -2376,6 +2390,7 @@ sources:
   why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
     page links ('Appendix 7 Resources Computing Devices Software Subscriptions').
 - id: ks-perkins-local-grant-2025-26-appendix-8
+  sha256: "3ff4caf39d4dbcf1e2595e2d866685e718067fdfb576ee1c6133606113276356"
   url: https://kansasregents.gov/resources/APPENDIX_8_Professional_Development_w_Outcomes.xlsx
   format: xlsx
   citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 8 Professional Development w Outcomes
@@ -2391,6 +2406,7 @@ sources:
   why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
     page links ('Appendix 8 Professional Development w Outcomes').
 - id: ks-perkins-local-grant-2025-26-appendix-9
+  sha256: "3aa71b24ce4a455d8fcd5694fc2f552d4657f71c50175204e484e180a3366fe2"
   url: https://kansasregents.gov/resources/APPENDIX_9_Time_and_Effort_Certification.docx
   format: docx
   citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 9 Time and Effort Certification
@@ -2406,6 +2422,7 @@ sources:
   why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
     page links ('Appendix 9 Time and Effort Certification').
 - id: ks-perkins-local-grant-2025-26-appendix-10
+  sha256: "129316e7852dfc70c6e09571e985675c24fff472f1d9b8190d97a7438a2256f2"
   url: https://kansasregents.gov/resources/APPENDIX_10_Program_Income.xlsx
   format: xlsx
   citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 10 Program Income
@@ -2421,6 +2438,7 @@ sources:
   why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
     page links ('Appendix 10 Program Income').
 - id: ks-perkins-local-grant-2025-26-appendix-11
+  sha256: "3f0856ca5aa46e5434f10008f7f32128b3fa0304ba2f644355c1f065e3cad065"
   url: https://kansasregents.gov/resources/APPENDIX_11_Advisory_Committee_Report.xlsx
   format: xlsx
   citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 11 Advisory Committee Report
@@ -2436,6 +2454,7 @@ sources:
   why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
     page links ('Appendix 11 Advisory Committee Report').
 - id: ks-perkins-local-grant-2025-26-appendix-12
+  sha256: "8f0ff35e228ca752690663a0c6098f1d94d65d29ecf625d7b62148c4ea54cda0"
   url: https://kansasregents.gov/resources/APPENDIX_12_Revision_Request.docx
   format: docx
   citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 12 Revision Requests
@@ -2451,6 +2470,7 @@ sources:
   why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
     page links ('Appendix 12 Revision Requests').
 - id: ks-perkins-local-grant-2025-26-appendix-13
+  sha256: "9ea92e851a558a5c7b28a5416896c2b809a1a303e2aca2cb055f34fa46f7547d"
   url: https://kansasregents.gov/resources/APPENDIX_13_Final_Report_Narrative_Updated_July_2024.docx
   format: docx
   citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 13 Final Report Narrative Updated July 2024
@@ -2466,6 +2486,7 @@ sources:
   why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
     page links ('Appendix 13 Final Report Narrative Updated July 2024').
 - id: ks-perkins-local-grant-2025-26-appendix-14
+  sha256: "45bbdd7ee8475673004b4dc75d5142ab3d1e492eef178d5326858665bb447d95"
   url: https://kansasregents.gov/resources/APPENDIX_14_Equipment_Disposal_Form.docx
   format: docx
   citation: KBOR, 2025-2026 Perkins V Local Grant, Appendix 14 Equipment Disposal Form
@@ -2481,6 +2502,7 @@ sources:
   why_relevant: One of the sixteen forms of the 2025-2026 Perkins V local grant application and reporting set the Perkins grants
     page links ('Appendix 14 Equipment Disposal Form').
 - id: ks-fy27-kansas-talent-development-grant-application-and-budget-forms
+  sha256: "903390431558a5c5c3fed04d1bdc44528a59f95f848c72a25f10f9c3e008f6f8"
   url: https://kansasregents.gov/resources/FY27_Kansas_Talent_Development_Grant_-_Application_and_Budget_Forms.docx
   format: docx
   citation: KBOR, FY27 Kansas Talent Development Grant - Application and Budget Forms
@@ -2496,6 +2518,7 @@ sources:
   why_relevant: A form of the FY27 Perkins reserve fund grant ('FY27 Kansas Talent Development Grant - Application and Budget Forms')
     that the Perkins grants page links.
 - id: ks-fy27-kansas-talent-development-grant-budget-revision-form
+  sha256: "4286146e1e6ce2c8cf8bf12e2412d08c573f4ace041944bde0793a70afae2e23"
   url: https://kansasregents.gov/resources/FY27_Kansas_Talent_Development_Grant_-_Budget_Revision_Form.xlsx
   format: xlsx
   citation: KBOR, FY27 Kansas Talent Development Grant - Budget Revision Form
@@ -2511,6 +2534,7 @@ sources:
   why_relevant: A form of the FY27 Perkins reserve fund grant ('FY27 Kansas Talent Development Grant - Budget Revision Form') that
     the Perkins grants page links.
 - id: ks-fy26-perkins-reserve-grant-application-and-budget-forms
+  sha256: "bfbb31a232841f9ece8739449b17e71ec578dac5381724bf77fb3ac123f92ef8"
   url: https://kansasregents.gov/resources/FY26_Perkins_Reserve_Grant_Application_and_Budget_Forms.docx
   format: docx
   citation: KBOR, FY26 Perkins Reserve Grant Application and Budget Forms
@@ -2526,6 +2550,7 @@ sources:
   why_relevant: A form of the FY26 Perkins reserve fund grant ('FY26 Perkins Reserve Grant Application and Budget Forms') that
     the Perkins grants page links.
 - id: ks-fy26-perkins-reserve-grant-budget-revision-form
+  sha256: "9dccc805c14fd257484b6526a303b22797b52dd8ee7f8b15a0482a7739bdbbb2"
   url: https://kansasregents.gov/resources/FY26_Reserve_Grant_Budget_Revision_Form.xlsx
   format: xlsx
   citation: KBOR, FY26 Perkins Reserve Grant - Budget Revision Form
@@ -2541,6 +2566,7 @@ sources:
   why_relevant: A form of the FY26 Perkins reserve fund grant ('FY26 Perkins Reserve Grant - Budget Revision Form') that the Perkins
     grants page links.
 - id: ks-fy26-perkins-reserve-equipment-form
+  sha256: "b5aaeb66653f5f42d4f1feb01983af1739062fe986af7cad1877642316aaeaed"
   url: https://kansasregents.gov/resources/FY26_Perkins_Reserve_-_Equipment_Form.xlsx
   format: xlsx
   citation: KBOR, FY26 Perkins Reserve - Equipment Form
@@ -2556,6 +2582,7 @@ sources:
   why_relevant: A form of the FY26 Perkins reserve fund grant ('FY26 Perkins Reserve - Equipment Form') that the Perkins grants
     page links.
 - id: ks-fy26-perkins-reserve-final-expenditure-report
+  sha256: "78e7607de5e9aac38e612efc2b69668b240a3c7ecab4e777874d40a7a5baa165"
   url: https://kansasregents.gov/resources/FY26_Perkins_Reserve_-_Final_Expenditure_Report.xlsx
   format: xlsx
   citation: KBOR, FY26 Perkins Reserve - Final Expenditure Report
@@ -2571,6 +2598,7 @@ sources:
   why_relevant: A form of the FY26 Perkins reserve fund grant ('FY26 Perkins Reserve - Final Expenditure Report') that the Perkins
     grants page links.
 - id: ks-fy26-perkins-reserve-final-report-narrative
+  sha256: "91bd0188c0d1294155eb68895cd6d0644994e9fe8282e086eca828eeb691e6f0"
   url: https://kansasregents.gov/resources/FY26_Perkins_Reserve_-_Final_Report_Narrative.docx
   format: docx
   citation: KBOR, FY26 Perkins Reserve - Final Report Narrative
@@ -2586,6 +2614,7 @@ sources:
   why_relevant: A form of the FY26 Perkins reserve fund grant ('FY26 Perkins Reserve - Final Report Narrative') that the Perkins
     grants page links.
 - id: ks-fy26-perkins-reserve-time-and-effort-certification
+  sha256: "fb12c182acc5d71e69833b7ca4517a821625edae860cde139ecd05bbcea980dd"
   url: https://kansasregents.gov/resources/FY26_Perkins_Reserve_-_Time_and_Effort_Certification.docx
   format: docx
   citation: KBOR, FY26 Perkins Reserve - Time and Effort Certification
@@ -2601,6 +2630,7 @@ sources:
   why_relevant: A form of the FY26 Perkins reserve fund grant ('FY26 Perkins Reserve - Time and Effort Certification') that the
     Perkins grants page links.
 - id: watch-ks-kbor-perkins-v
+  sha256: "129808a14fac09e1e1ddd6cceeb3a6b992fda12076752caac83d9c7e265b50ed"
   url: https://kansasregents.gov/workforce_development/perkins_grants/perkins-v
   format: html
   citation: KBOR, Perkins V state plan page
@@ -2615,6 +2645,7 @@ sources:
   why_relevant: 'The Board of Regents'' Perkins V page: it links the plan and its appendices and the regional needs assessments.
     A new plan or revision shows up here first.'
 - id: watch-ks-kbor-perkins-grants
+  sha256: "0046c4421df85ed281c8886c6e3dede65d3fd3345cb87d98aeeafccfdaa13db4"
   url: https://kansasregents.gov/workforce_development/perkins_grants
   format: html
   citation: KBOR, Perkins Grants page
@@ -2630,6 +2661,7 @@ sources:
   why_relevant: 'The Perkins grants page: the approved state plan and approval letter, the handbooks, the local grant forms and
     the reserve fund requests for proposals.'
 - id: watch-ks-kbor-program-alignment
+  sha256: "a505a02e090d5873ae0ae4bbb0026947b15ed357960cf67a8d3d8563985b15a3"
   url: https://kansasregents.gov/workforce_development/program-alignment
   format: html
   citation: KBOR, Program Alignment page
@@ -2644,6 +2676,7 @@ sources:
   why_relevant: The index of the 25 aligned programs and the alignment handbook, summary, FAQ and webinar. A new or changed aligned
     program shows up here.
 - id: watch-ks-kbor-tea
+  sha256: "620d6243ac1c617b2e4cb212ce6867c3af3799a691ebef6daa5958ae762a46f1"
   url: https://kansasregents.gov/workforce_development/technical_education_authority
   format: html
   citation: KBOR, Technical Education Authority page
@@ -2659,6 +2692,7 @@ sources:
   why_relevant: 'The Postsecondary Technical Education Authority''s page: its vision and mission and the technical program criteria,
     the decision tree and the CIP codes list.'
 - id: watch-ks-kbor-excel-in-cte
+  sha256: "d1094e30638fb6860caf40f221775fc2146ec1e0463b4efc68cd343f68b9df61"
   url: https://kansasregents.gov/workforce_development/excel-in-career-technical-education-initiative-senate-bill-155
   format: html
   citation: KBOR, Excel in CTE page
@@ -2674,6 +2708,7 @@ sources:
   why_relevant: 'The Excel in CTE page: the qualifying credential lists, the determination process, the fees list and the SB 123
     credential list.'
 - id: watch-ks-kbor-moa-program
+  sha256: "9d4407226951bf39360d322cdfbfad5783ca960dbb06e445d555959822ac4a27"
   url: https://kansasregents.gov/workforce_development/perkins_grants/moa-program
   format: html
   citation: KBOR, Methods of Administration program page
@@ -2688,6 +2723,7 @@ sources:
   watch_only: true
   why_relevant: The page for the MOA plan, the on-site coordinator's manual and the regions for plan review.
 - id: watch-ks-kbor-workforce-development
+  sha256: "cfb64fc0ac83fcb8dba47dade0273a540aa11b92fc515f73c085e18f103e0401"
   url: https://kansasregents.gov/workforce_development
   format: html
   citation: KBOR, Workforce Development page
@@ -2702,6 +2738,7 @@ sources:
   why_relevant: The Board of Regents' workforce development page; it links the WIOA plan portal, the Kansas Framework for Growth
     and Building a Future.
 - id: watch-ks-kbor-rules-regulations
+  sha256: "240253311cbf99cb0ba24a97b728dba3e0bd085465e47853d7a551dc5ebab65a"
   url: https://kansasregents.gov/about/rules-regulations
   format: html
   citation: KBOR, Rules & Regulations index
@@ -2715,6 +2752,7 @@ sources:
   watch_only: true
   why_relevant: 'The index of the Board of Regents'' rules and regulations: Coordinated Institutions, AO-K to Work and others.'
 - id: watch-ks-kbor-policy-manual
+  sha256: "f1aed5f2d44f90afe0f4b40b8e651e30a839c41b765ba15040603871a9af3ea6"
   url: https://kansasregents.gov/about/policies-by-laws-missions/board_policy_manual_2
   format: html
   citation: KBOR, Board Policy Manual page
@@ -2742,6 +2780,7 @@ sources:
   why_relevant: The Secretary of State's page for the Kansas Administrative Regulations (the regulations themselves are served
     by a script-loaded site, see left_out).
 - id: watch-ks-revisor-ksa-ch71
+  sha256: "9028692adc6a19e7b2dae0be45238ee5b5ad7c6d56a05a20dbd4bb83b1e6a453"
   url: https://www.ksrevisor.gov/statutes/ksa_ch71.html
   format: html
   citation: Revisor of Statutes, K.S.A. chapter 71 index
@@ -2756,6 +2795,7 @@ sources:
   why_relevant: The Revisor of Statutes' index of every section of K.S.A. chapter 71, from which the CTE sections were chosen.
     A new CTE section shows up here.
 - id: watch-ks-revisor-ksa-ch72
+  sha256: "9fbbdab437de6135ed75e53c2c8afccb269c13bbf7f5295f96b1e6cd129af13f"
   url: https://www.ksrevisor.gov/statutes/ksa_ch72.html
   format: html
   citation: Revisor of Statutes, K.S.A. chapter 72 index
@@ -2770,6 +2810,7 @@ sources:
   why_relevant: The Revisor of Statutes' index of every section of K.S.A. chapter 72, from which the CTE sections were chosen.
     A new CTE section shows up here.
 - id: watch-ks-revisor-ksa-ch74
+  sha256: "ba7461b1262fe19b5adf05746cfc5103f55dcb879f1f80647230d94643e671c6"
   url: https://www.ksrevisor.gov/statutes/ksa_ch74.html
   format: html
   citation: Revisor of Statutes, K.S.A. chapter 74 index

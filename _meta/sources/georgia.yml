@@ -151,6 +151,7 @@ sources:
     which drops a block of the answer whose words are the prompt's. The block's 'View corresponding narrative from PYs 2022-2023
     (Mod)' link, the replaced edition, is not seeded (spec, Perkins plans 3).
 - id: ga-perkins-plan-portal
+  sha256: "476451838b54d73511fc8695571312a58b2ff7648a1c23407b6085db80bc579c"
   url: https://perkins.ed.gov/
   format: html
   citation: Georgia Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the Perkins
@@ -190,6 +191,7 @@ sources:
   why_relevant: The plan page that lists the Perkins blocks (nodes 543716, 544001, 544286, 544571). A change here (a new Mod, a
     new edition, a new block) raises a review of the seed list.
 - id: watch-ga-gadoe-perkins-page
+  sha256: "6fd2cb193a3aad48712a3b0547efffcec1866399cd02fb372022847300227a94"
   url: https://gadoe.org/ctae/perkins-v-state-plan/
   format: html
   citation: 'GaDOE CTAE: Perkins V State Plan page'
@@ -494,6 +496,7 @@ sources:
     board ('State Board of Technical and Adult Education') are printed as the rule has them and the page prints no effective date.
     Whether the rule is applied by TCSG today is UNVERIFIED.
 - id: watch-ga-sos-160-1
+  sha256: "66019856128c0590e2a221f302ca4dc58902f60d2f57309aa4d19618dc28505a"
   url: https://rules.sos.ga.gov/gac/160-1
   format: html
   citation: Rules and Regulations of the State of Georgia, Chapter 160-1
@@ -508,6 +511,7 @@ sources:
   why_relevant: The subject list of Chapter 160-1 (general rules and grant programs). A new subject, or a retitled or repealed
     one, raises a review of the seed list.
 - id: watch-ga-sos-160-4
+  sha256: "a883a1fe1ad5559c2fea3e5102373be4079e8f0a5a5e3ba09cdce8a86a49b9db"
   url: https://rules.sos.ga.gov/gac/160-4
   format: html
   citation: Rules and Regulations of the State of Georgia, Chapter 160-4
@@ -522,6 +526,7 @@ sources:
   why_relevant: 'The subject list of Chapter 160-4 (programs: general instruction, secondary vocational education, student support,
     innovative projects, vocational evaluation). A new subject, or a retitled or repealed one, raises a review of the seed list.'
 - id: watch-ga-sos-160-5
+  sha256: "fbf0e6885b67460cab735e403cdac255ddd41b251ba6cacddc2cf2c9e28e44c9"
   url: https://rules.sos.ga.gov/gac/160-5
   format: html
   citation: Rules and Regulations of the State of Georgia, Chapter 160-5
@@ -536,6 +541,7 @@ sources:
   why_relevant: The subject list of Chapter 160-5 (regional educational services and school operations). A new subject, or a retitled
     or repealed one, raises a review of the seed list.
 - id: watch-ga-sos-668
+  sha256: "90cc76a4f1df208a37b064a186af54d5b9365cc0bf2ec5caeff64171f59a0a71"
   url: https://rules.sos.ga.gov/gac/668
   format: html
   citation: Rules and Regulations of the State of Georgia, Department 668
@@ -550,6 +556,7 @@ sources:
   watch_only: true
   why_relevant: The chapter list of the department whose rule .01 is seeded. A new chapter raises a review of the seed list.
 - id: ga-ocga-20-4-11
+  sha256: "ad4c109ecd4082b755f2ce0be7145cb921bdea1e362c68a6ace222f641a67f42"
   url: http://www.lexisnexis.com/hottopics/gacode
   format: html
   citation: O.C.G.A. § 20-4-11
@@ -570,6 +577,7 @@ sources:
     and number as the TCSG Policy Manual page prints them under ''General Guidelines for Interpretation'': ''Statute O.C.G.A. §
     20-4-11 | Powers of Board''. The section''s text was not read, so whether all of it is CTE law is UNVERIFIED.'
 - id: ga-ocga-20-4-14
+  sha256: "68eb00cd179b72ac5a6b0d484403cb440d1da01d9eff5880eedaf797c5eb014e"
   url: http://www.lexisnexis.com/hottopics/gacode
   format: html
   citation: O.C.G.A. § 20-4-14
@@ -591,6 +599,7 @@ sources:
     for Interpretation'': ''Statute O.C.G.A. § 20-4-14 | TCSG Powers and Duties''. The section''s text was not read, so whether
     all of it is CTE law is UNVERIFIED.'
 - id: ga-tcsg-policy-2-1-3
+  sha256: "a086100eedb38960feb471e92bd85395aac6be015c9525905ee217be35b74df9"
   url: https://tcsg.atlassian.net/wiki/spaces/policymanual/overview
   format: html
   citation: TCSG Policy 2.1.3
@@ -611,6 +620,7 @@ sources:
   why_relevant: The State Board's own statement of its responsibilities and authority over the technical colleges. Number and title
     as the Policy Manual page prints them; the text was not read, so its use of a CTE term is UNVERIFIED.
 - id: ga-tcsg-policy-5-1-2
+  sha256: "0f22dea9b844ae5c2207536d7e362dfee3542b97c62ff13edebcd3b6e698c5b6"
   url: https://tcsg.atlassian.net/wiki/spaces/policymanual/overview
   format: html
   citation: TCSG Policy 5.1.2
@@ -633,6 +643,7 @@ sources:
     is seeded as ga-tcsg-general-program-standards). Number and title as the Policy Manual page prints them; the text was not read,
     so its use of a CTE term is UNVERIFIED.
 - id: ga-tcsg-policy-5-1-3
+  sha256: "a1006d3209dcd99978b08f97952aaf7eb05f5fc5bb3c338b38e4f6ea62f6f306"
   url: https://tcsg.atlassian.net/wiki/spaces/policymanual/overview
   format: html
   citation: TCSG Policy 5.1.3
@@ -654,6 +665,7 @@ sources:
   why_relevant: Technical advisory committees for technical college programs. Number and title as the Policy Manual page prints
     them; the text was not read, so its use of a CTE term is UNVERIFIED.
 - id: ga-tcsg-policy-5-1-4
+  sha256: "8b13b6a68764e962ee0324b1c68d63211ec94584b54bde77c61a0acc0939992c"
   url: https://tcsg.atlassian.net/wiki/spaces/policymanual/overview
   format: html
   citation: TCSG Policy 5.1.4
@@ -674,6 +686,7 @@ sources:
   why_relevant: The service delivery areas of the technical colleges. Number and title as the Policy Manual page prints them; the
     text was not read, so its use of a CTE term is UNVERIFIED.
 - id: ga-tcsg-policy-5-1-6
+  sha256: "7e6c3ce277c58db88cfa4f43847f6f00d4f5705d23d22605373a2a9601aea716"
   url: https://tcsg.atlassian.net/wiki/spaces/policymanual/overview
   format: html
   citation: TCSG Policy 5.1.6
@@ -695,6 +708,7 @@ sources:
   why_relevant: The structure of the technical college awards (degree, diploma, technical certificate of credit). Number and title
     as the Policy Manual page prints them; the text was not read, so its use of a CTE term is UNVERIFIED.
 - id: ga-tcsg-procedure-5-1-6p
+  sha256: "1b00d130a4340b6d2fbc63a1594a006e35fe02fbaa6bdf55f4eb3a2ab56ba770"
   url: https://tcsg.atlassian.net/wiki/spaces/policymanual/overview
   format: html
   citation: TCSG Procedure 5.1.6p
@@ -716,6 +730,7 @@ sources:
   why_relevant: The procedure under Policy 5.1.6. Number and title as the Policy Manual page prints them; the text was not read,
     so its use of a CTE term is UNVERIFIED.
 - id: ga-tcsg-policy-5-1-9
+  sha256: "4537b5aec7a32b292ca1566470cb81040a756c20dd1be73bfe2f06ba084adf70"
   url: https://tcsg.atlassian.net/wiki/spaces/policymanual/overview
   format: html
   citation: TCSG Policy 5.1.9
@@ -736,6 +751,7 @@ sources:
   why_relevant: How technical college programs are approved and terminated. Number and title as the Policy Manual page prints them;
     the text was not read, so its use of a CTE term is UNVERIFIED.
 - id: ga-tcsg-procedure-5-1-9p
+  sha256: "36c057f93658ce5726fe82cd76797d2c55cd53da7dfc9190267b17ca4355b808"
   url: https://tcsg.atlassian.net/wiki/spaces/policymanual/overview
   format: html
   citation: TCSG Procedure 5.1.9p
@@ -756,6 +772,7 @@ sources:
   why_relevant: The procedure under Policy 5.1.9. Number and title as the Policy Manual page prints them; the text was not read,
     so its use of a CTE term is UNVERIFIED.
 - id: watch-ga-tcsg-policy-manual
+  sha256: "366be9f67789343cf96e2c286901bd566cc7b75a69fabe4ae6afa6b0e8b7e7c6"
   url: https://www.tcsg.edu/about-tcsg/state-board/policy-manual/
   format: html
   citation: TCSG Policy Manual page
@@ -849,6 +866,7 @@ sources:
     Date'' and ''Implementation Date'' blank. That it is the current text of the standards Policy 5.1.2 refers to is UNVERIFIED
     (the policy''s text is unreadable, see ga-tcsg-policy-5-1-2).'
 - id: watch-ga-tcsg-manuals
+  sha256: "485297970a2ad9677582b90bf3af10aa7e63eea2bf1c92372e8c4759841da24c"
   url: https://intranet.tcsg.edu/teched/aie-resources/manuals/
   format: html
   citation: 'TCSG Accountability & IE Resources: Manuals page'
@@ -862,6 +880,7 @@ sources:
   watch_only: true
   why_relevant: The page that links the seeded TCSG handbook or standards. A new or replaced file raises a review of the seed list.
 - id: watch-ga-tcsg-academic-resources
+  sha256: "f98e24c9207434d1dd1f378e5eab132a110134fa3be57ce02893e8b183cc03d0"
   url: https://intranet.tcsg.edu/teched/academic-affairs/resources/
   format: html
   citation: 'TCSG Academic Affairs: Resources page'
@@ -875,6 +894,7 @@ sources:
   watch_only: true
   why_relevant: The page that links the seeded TCSG handbook or standards. A new or replaced file raises a review of the seed list.
 - id: watch-ga-gadoe-ctae
+  sha256: "dd97717b57320752c9fa9b755578538a78a7457c8c5deaccf214a695bdf3b430"
   url: https://gadoe.org/ctae/
   format: html
   citation: GaDOE Career, Technical, & Agricultural Education page
@@ -890,6 +910,7 @@ sources:
     economic and workforce development, the Perkins V plan, work-based learning). A new page or a new binding document raises a
     review of the seed list.
 - id: watch-ga-governor-executive-orders
+  sha256: "c61346ea95c63753cb47db5d9fd889c71bf814cf8746a0733db87e6c271c5883"
   url: https://gov.georgia.gov/executive-action/executive-orders
   format: html
   citation: Governor's Executive Orders index

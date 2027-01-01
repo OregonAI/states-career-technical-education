@@ -135,6 +135,7 @@ sources:
   why_relevant: 'The state-determined performance levels for each Perkins V secondary and postsecondary core indicator for 2024-25 to 2027-28 school years, with each indicator''s cohort, numerator and denominator and the concentrator definitions. Linked as "Accountability Indicators Targets" under State Plan on SD DOE''s Perkins V page; the PDF is titled "Perkins V 2024 through 2028 Trajectories". It is a published file of the plan, so one document per file (spec, Perkins plans 1).'
   currency_note: 'Fetched through the Fetcher on 2026-12-04 (HTTP 200, 2 pages). The PDF prints "As submitted to US ED, May 10, 2024"; the combined plan block d on the portal cites the same indicators. Whether the owner counts this file as part of the plan or as a separate instrument is an owner decision (see the build report).' 
 - id: sd-perkins-plan-cover-assurances-budget
+  sha256: "476451838b54d73511fc8695571312a58b2ff7648a1c23407b6085db80bc579c"
   url: https://perkins.ed.gov/
   format: html
   citation: South Dakota PYs 2026-2027 (Mod), Perkins V plan cover page, assurances and certifications, and budget
@@ -155,6 +156,7 @@ sources:
   stub_reason: 'These parts of a Perkins V plan are held in ED''s Perkins Web Portal (federal Plan Guide; spec, Perkins plans 4), not on the DOL WIOA portal: the plan page and its four Perkins nodes (a to d), fetched through the Fetcher on 2026-12-04, hold only the narrative blocks. The url is ED''s Perkins site, as other states'' stubs use (not fetched; the plan page''s own node/590531 is only its plan-type item for the Perkins partner program). No page fetched in this run prints an address for them and none was guessed. A stub until the portal exports are obtained (#11).'
   why_relevant: Cover page, assurances and certifications and the budget are required parts of the plan submission that South Dakota does not publish on the DOL portal.
 - id: sd-arsd-24-59-01
+  sha256: "75c5b56e59108750dbfdd8c0388fabceb05a38d295d2660b54c173cf57f16b68"
   url: http://sdlegislature.gov/Rules/DisplayRule.aspx?Rule=24:59:01
   format: html
   citation: South Dakota Administrative Rule 24:59:01
@@ -201,6 +203,7 @@ sources:
   watch_only: true
   why_relevant: The plan page that lists the Perkins blocks (nodes 688286, 688571, 688856, 689141). A change here (a new Mod, a new edition, a new block) raises a review of the seed list.
 - id: watch-sd-doe-perkins-page
+  sha256: "1f778c5df00d98e0cf15150e39d70f173311091cc9455de5a2f4752d1f7cd8ba"
   url: https://doe.sd.gov/CTE/PerkinsV.aspx
   format: html
   citation: Perkins V, SD Department of Education (page)

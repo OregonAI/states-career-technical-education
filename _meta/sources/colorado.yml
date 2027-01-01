@@ -400,6 +400,7 @@ sources:
   why_relevant: The comprehensive local needs assessment worksheets (Perkins V section 134(c)) that recipients complete; the plan includes
     the template as Appendix D2 (plan item II.B.2.g).
 - id: co-perkins-plan-portal
+  sha256: "476451838b54d73511fc8695571312a58b2ff7648a1c23407b6085db80bc579c"
   url: https://perkins.ed.gov/
   format: html
   citation: Colorado Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the Perkins Web
@@ -631,6 +632,7 @@ sources:
   why_relevant: 'The procedure under BP 9-73: how institutions are selected for Perkins and Career and Technical Act monitoring, the
     audit types and the review of single audits.'
 - id: co-crs-23-8
+  sha256: "38a56a401fd716d8bef6b30ed31563569171b1c908b9034419e1ce6c0602832b"
   url: https://advance.lexis.com/documentpage/?pdmfid=1000516&crid=75f8aeac-0e10-4a63-b935-0ec148efdb8b&pdistocdocslideraccess=true&config=014FJAAyNGJkY2Y4Zi1mNjgyLTRkN2YtYmE4OS03NTYzNzYzOTg0OGEKAFBvZENhdGFsb2d592qv2Kywlf8caKqYROP5&pddocfullpath=%2fshared%2fdocument%2fstatutes-legislation%2furn%3acontentItem%3a6C45-6VD3-RRW2-536T-00008-00&pdcomponentid=234177&pdtocnodeidentifier=AAXAACAABAATAABAAD&ecomp=t2vckkk&prid=6b377135-b0eb-4f85-a5d8-d22b8282bcaa
   format: html
   citation: C.R.S. 23-8-101 et seq.
@@ -654,6 +656,7 @@ sources:
   why_relevant: 'The Career and Technical Act (formerly the Colorado Vocational Act of 1970; C.R.S. title 23, article 8): state assistance
     to school districts operating CTE programs approved by the SBCCOE, which 8 CCR 1504-2 administers.'
 - id: co-dcts-application
+  sha256: "648c13ca83f2f58214b1ad26fb5d4058f2cd025dda1aa416ded2bed770f19b9a"
   url: https://cteincolorado.org/wp-content/uploads/2025/12/DCTS_application_for_eligibility-2019.pdf
   format: pdf
   citation: CCCS, Application for Eligibility as a Designated Career and Technical School (DCTS)
@@ -674,6 +677,7 @@ sources:
     section 4.0 of 8 CCR 1504-2. No document is written from it.'
   why_relevant: The form a school submits by April 1 of its expiration year to be designated; the designation list is held as co-dcts-approved-schools.
 - id: co-postsecondary-credential-application-initial
+  sha256: "6c1f21b76dcc44e2c5c0f0e4501239133cc6a4748dd5d721f88e3516d439606f"
   url: https://cteincolorado.org/wp-content/uploads/2026/10/InitialCredentialApplication-12-20-13-1.docx
   format: docx
   citation: CCCS, Initial Credential Application (postsecondary CTE credential)
@@ -693,6 +697,7 @@ sources:
     handbook (co-cte-administrators-handbook, section 4.1).'
   why_relevant: The application a postsecondary CTE instructor files with the college's credentialing officer.
 - id: co-postsecondary-credential-application-renewal
+  sha256: "68eaa53142e4efe5274eae0f29665804083c3f8cf8b4e9e4df370f001a74d576"
   url: https://cteincolorado.org/wp-content/uploads/2026/10/RenewalCredentialApplication-12-20-13.docx
   format: docx
   citation: CCCS, Renewal Credential Application (postsecondary CTE credential)
@@ -807,6 +812,7 @@ sources:
   why_relevant: Describes the postsecondary program approval steps in the CTE Gateway and links the Dean and Faculty Vault for the system's
     curriculum management.
 - id: watch-co-cccs-policies
+  sha256: "c23bda620a8d26dd00a8ec498f09818a94743115a8a49a08ac366847654cee1c"
   url: https://cccs.edu/about/governance/policies-procedures/
   format: html
   citation: CCCS, Board Policies and System Procedures index
@@ -820,6 +826,7 @@ sources:
   why_relevant: 'The index of the SBCCOE''s policies (BP) and the system procedures (SP) by series: a new or renamed CTE policy shows
     up here.'
 - id: watch-co-governor-orders
+  sha256: "e67ed64bb753b671678f01d37234375e5e039e452d7158e5856b0659de67118f"
   url: https://www.colorado.gov/governor/executive-orders
   format: html
   citation: Office of the Governor, Executive Orders index
@@ -832,6 +839,7 @@ sources:
   watch_only: true
   why_relevant: The Governor's executive orders by year (2019 to 2026 on 2026-12-03); an order on CTE would appear here.
 - id: watch-co-crs
+  sha256: "81f15d3650c0a99d5386b6189a19ee8e0cea63e471dbec85197757a8ba764883"
   url: https://leg.colorado.gov/laws/colorado-revised-statutes
   format: html
   citation: Colorado General Assembly, Colorado Revised Statutes page
@@ -844,6 +852,7 @@ sources:
   watch_only: true
   why_relevant: The General Assembly's page for the C.R.S., which links only to LexisNexis on 2026-12-03.
 - id: co-eo-d-2026-022
+  sha256: "56a271ea5ffb46f8fb1a685fe2688c7f1c939e4f3b700197c3ade8bf04a8d5e0"
   url: https://drive.google.com/file/d/1mph8DwEG_CThtnTmzHp4nNP7lDwisP7v/view?usp=sharing
   format: pdf
   citation: D 2026 022

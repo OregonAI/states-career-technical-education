@@ -19,6 +19,7 @@
 # approval | Here").
 sources:
 - id: wv-perkins-state-plan
+  sha256: "6d85ade9644bcc6ea8fec68606614c61b9cad200773e1cb868ae5f1043fd5255"
   url: https://wvctcs.edu/resources/carl-d-perkins-act/
   format: html
   citation: West Virginia Perkins V State Plan (WVCTCS and WVDE)
@@ -91,6 +92,7 @@ sources:
     the Governor''s Office decision and State certification, and the completion, placement and value-added standards a program must meet.
     It is a web page, not a rule or a handbook, and no instrument makes it binding. It prints no term from cte_terms and is here because the spec''s Boundaries table puts Workforce Pell program approval in this corpus; the owner decides whether it stays (see the report).'
 - id: watch-wv-ctcs-rules-policies
+  sha256: "e639aee839b85852b350d4ad7b6c7398bf4aac8876cd399d80091483601958e6"
   url: https://wvctcs.edu/about/rules-policies/
   format: html
   citation: WVCTCS, Rules & Policies page

@@ -280,6 +280,7 @@ sources:
   why_relevant: The rule the plan makes the standard for state approval of secondary CTE programs and for Perkins eligibility
     ('meet RIDE's CTE Regulations from 2012', blocks II.B and II.C).
 - id: ri-cte-program-standards-2015
+  sha256: "c44611de653271c23cbafbcfeb7d1b8308da7752e64aaf8be0e8b8712559c139"
   url: https://www.ride.ri.gov/Portals/0/Uploads/Documents/Students-and-Families-Great-Schools/Educational-Programming/Career-and-Tech/Revised%20Standards%20and%20Evidence%202015F.pdf?ver=2015-06-30-152436-017
   format: pdf
   citation: 'RIDE CTE Program Standards (as the Perkins plan links it: ''Revised Standards and Evidence 2015F'')'
@@ -388,6 +389,7 @@ sources:
   why_relevant: The plan page that links the Perkins blocks (nodes 543881, 544166, 544451, 544736). A change here (a new modification,
     a new edition, a new block) raises a review of the seed list.
 - id: watch-ri-title-16-index
+  sha256: "c23d8822ca6f23148fd47330d73c003d0183a232e08e3d30b887c4359bf7cdb2"
   url: https://webserver.rilegislature.gov/Statutes/TITLE16/INDEX.HTM
   format: html
   citation: R.I. Gen. Laws Title 16 Education, index of chapters

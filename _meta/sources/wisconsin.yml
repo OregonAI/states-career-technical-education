@@ -1942,6 +1942,7 @@ sources:
   currency_note: Read from the PDF fetched through the Fetcher on 2026-11-19; the Grant Resources and Forms page lists it under "WTCS Grant Application
     Rubrics (FY2027-2028)" (Uploaded 07/29/2026).
 - id: wi-perkins-plan-portal
+  sha256: "476451838b54d73511fc8695571312a58b2ff7648a1c23407b6085db80bc579c"
   url: https://perkins.ed.gov/
   format: html
   citation: 'Wisconsin Perkins V State Plan: assurances, certifications and budget, as filed in the Perkins Web Portal'
@@ -1968,6 +1969,7 @@ sources:
   why_relevant: The assurances, certifications and budget are required parts of the plan submission (federal Plan Guide) that the eligible agency
     does not publish in its plan file.
 - id: wi-esm-form-3-1
+  sha256: "e29a73acee083a34eb99e45d426e11769c76802e36a808f1f45449502accb085"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-3-1-Concept-Approval-Criteria-Accessibility-Version.pdf
   format: pdf
   citation: WTCS ESM Form 3-1
@@ -1985,6 +1987,7 @@ sources:
   why_relevant: The form for the criteria a college addresses to propose a new program (ESM Chapter 3); the Educational Services Manual (wi-wtcs-esm)
     says when it is submitted.
 - id: wi-esm-form-3-2
+  sha256: "6bb76c10f7ffd3970be6b94d1938916efefadc754e4318101d20742e24bd0a27"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-3-2-Program-Approval-Criteria-Accessible.pdf
   format: pdf
   citation: WTCS ESM Form 3-2
@@ -2002,6 +2005,7 @@ sources:
   why_relevant: The form for the criteria a college addresses to propose a new program (ESM Chapter 3); the Educational Services Manual (wi-wtcs-esm)
     says when it is submitted.
 - id: wi-esm-form-4-1
+  sha256: "a56c322198ed435fb2ed6aebaa7ec29e6f028ad72a92ac5e1e489989a6c491d0"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-4-1-Proposal-for-ETD-or-PW-Accessible-Version.pdf
   format: pdf
   citation: WTCS ESM Form 4-1
@@ -2020,6 +2024,7 @@ sources:
   why_relevant: The form for embedded technical diplomas and WTCS Pathway Certificates (ESM Chapter 4); the Educational Services Manual (wi-wtcs-esm)
     says when it is submitted.
 - id: wi-esm-form-4-2
+  sha256: "aeea3cf2030cbe8cf4f6cd7b2678b88b3ca4a1ef348595c7419417fbaf8c88e7"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2022/11/Form-4-2-Embedded-Proposed-Curriculum-Acces.pdf
   format: pdf
   citation: WTCS ESM Form 4-2
@@ -2038,6 +2043,7 @@ sources:
   why_relevant: The form for embedded technical diplomas and WTCS Pathway Certificates (ESM Chapter 4); the Educational Services Manual (wi-wtcs-esm)
     says when it is submitted.
 - id: wi-esm-form-6-1
+  sha256: "ac9cad6749b568dc043e4edd0950551c19fc507561324a000eceeb6f9e66edf6"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-6-1-Program-Title-Number-Change-Form.pdf
   format: pdf
   citation: WTCS ESM Form 6-1
@@ -2055,6 +2061,7 @@ sources:
   why_relevant: The form for program modification, suspension and discontinuance (ESM Chapter 6); the Educational Services Manual (wi-wtcs-esm)
     says when it is submitted.
 - id: wi-esm-form-6-3
+  sha256: "4f81615146304cdf985b89decc889ff1af3987c753b9d67d97745c61b0be4f0b"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/08/Form-6-3-Program-Suspension-1.pdf
   format: pdf
   citation: WTCS ESM Form 6-3
@@ -2072,6 +2079,7 @@ sources:
   why_relevant: The form for program modification, suspension and discontinuance (ESM Chapter 6); the Educational Services Manual (wi-wtcs-esm)
     says when it is submitted.
 - id: wi-esm-form-6-4
+  sha256: "8b626e799059cb3139e58bbd93034de25ccd91b883013fbac207cb26b81d788e"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/04/Form-6-4-Program-Discontinuance-2021-0826.pdf
   format: pdf
   citation: WTCS ESM Form 6-4
@@ -2089,6 +2097,7 @@ sources:
   why_relevant: The form for program modification, suspension and discontinuance (ESM Chapter 6); the Educational Services Manual (wi-wtcs-esm)
     says when it is submitted.
 - id: wi-esm-form-6-6
+  sha256: "5dbe579e314478df825dd84d9507cf584557619f111df39040226f41259ebfd4"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-6-6-Embedded-Parent-Change-Accessible-Version.pdf
   format: pdf
   citation: WTCS ESM Form 6-6
@@ -2106,6 +2115,7 @@ sources:
   why_relevant: The form for program modification, suspension and discontinuance (ESM Chapter 6); the Educational Services Manual (wi-wtcs-esm)
     says when it is submitted.
 - id: wi-esm-form-6-7
+  sha256: "5fba0c0580f66f4002e7fbae7d58ca3d6ec8dc68292ba924a702b68151248a98"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-6-7-Embed-Existing-Tech-Diploma-Accessible.pdf
   format: pdf
   citation: WTCS ESM Form 6-7
@@ -2123,6 +2133,7 @@ sources:
   why_relevant: The form for program modification, suspension and discontinuance (ESM Chapter 6); the Educational Services Manual (wi-wtcs-esm)
     says when it is submitted.
 - id: wi-esm-form-8-1
+  sha256: "716c887fe92ffb14ae8c31d81f5b40cdd816416077056025b9b73e9d2910a6ee"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/05/ESM-Form-8-1-New-Apprenticeship-Program-Approval-2026-0529-1.pdf
   format: pdf
   citation: WTCS ESM Form 8-1
@@ -2142,6 +2153,7 @@ sources:
   why_relevant: The form for apprenticeship program approval and the Bureau of Apprenticeship Standards (ESM Chapter 8); the Educational Services
     Manual (wi-wtcs-esm) says when it is submitted.
 - id: wi-esm-form-8-2
+  sha256: "c36c405ef4ab3059b5c906136a079aed0bc2ca38a79afb022437217dc3022b1d"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/12/ESM-Form-8-2-Accessible.pdf
   format: pdf
   citation: WTCS ESM Form 8-2
@@ -2161,6 +2173,7 @@ sources:
   why_relevant: The form for apprenticeship program approval and the Bureau of Apprenticeship Standards (ESM Chapter 8); the Educational Services
     Manual (wi-wtcs-esm) says when it is submitted.
 - id: wi-esm-form-9-1
+  sha256: "ac71cc79912bc81c61170c6d7e508b1ddca42d9bcd3374a12fdee0692b39db03"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-9-1-Phase-1-Accessible.pdf
   format: pdf
   citation: WTCS ESM Form 9-1
@@ -2179,6 +2192,7 @@ sources:
   why_relevant: The form for technical skills attainment assessment plans (ESM Chapter 9); the Educational Services Manual (wi-wtcs-esm) says
     when it is submitted.
 - id: wi-esm-form-9-2
+  sha256: "4b9eb9e2a888fcc412e42d40ccc111f5dc94b8f4c60df590f518e60d995df05e"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-9-2-Phase-2-Accessible.pdf
   format: pdf
   citation: WTCS ESM Form 9-2
@@ -2197,6 +2211,7 @@ sources:
   why_relevant: The form for technical skills attainment assessment plans (ESM Chapter 9); the Educational Services Manual (wi-wtcs-esm) says
     when it is submitted.
 - id: wi-esm-form-9-3
+  sha256: "5c12ee385741890f4e9fb92540f53572bbb4a3bb86c11a84c3c93797433a8941"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2021/01/Form-9-3-Third-Party-Accessible.pdf
   format: pdf
   citation: WTCS ESM Form 9-3
@@ -2215,6 +2230,7 @@ sources:
   why_relevant: The form for technical skills attainment assessment plans (ESM Chapter 9); the Educational Services Manual (wi-wtcs-esm) says
     when it is submitted.
 - id: wi-esm-form-9-4
+  sha256: "758c9730468232831920a87c1b29e7acf9b3abc53436f0e58f27388ad18d9096"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-9-4-Phase-1-Revision-Accessible.pdf
   format: pdf
   citation: WTCS ESM Form 9-4
@@ -2233,6 +2249,7 @@ sources:
   why_relevant: The form for technical skills attainment assessment plans (ESM Chapter 9); the Educational Services Manual (wi-wtcs-esm) says
     when it is submitted.
 - id: wi-esm-form-9-5
+  sha256: "e61167cbf59ffde8e16aef345f265b66ff67873ab61b12e4eeb4229e9e93211c"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-9-5-Phase-2-Revision-Accessible.pdf
   format: pdf
   citation: WTCS ESM Form 9-5
@@ -2251,6 +2268,7 @@ sources:
   why_relevant: The form for technical skills attainment assessment plans (ESM Chapter 9); the Educational Services Manual (wi-wtcs-esm) says
     when it is submitted.
 - id: wi-esm-form-12-1
+  sha256: "083fc239a4482b3b2c0af7fe5d33937f3b64a1f5ba0d5686398884096ae1f72f"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2021/01/Form-12-1-Articulation-Cover-Page-Accessible.pdf
   format: pdf
   citation: WTCS ESM Form 12-1
@@ -2269,6 +2287,7 @@ sources:
   why_relevant: The form for system-wide articulation agreements (ESM Chapter 12); the Educational Services Manual (wi-wtcs-esm) says when it
     is submitted.
 - id: wi-esm-form-13-1
+  sha256: "6b147efb4016b37be3343173f75d6eb4e3ccab75ba6e5747e05b7384035b8036"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-13-1-ITS-Program-Plan-Accessible.pdf
   format: pdf
   citation: WTCS ESM Form 13-1
@@ -2286,6 +2305,7 @@ sources:
   why_relevant: The form for the individualized technical studies degree (ESM Chapter 13); the Educational Services Manual (wi-wtcs-esm) says
     when it is submitted.
 - id: wi-esm-form-16-1
+  sha256: "0c6795f8c1bc35e76ff3be72d379821af733bd6cbd18a089a8baa4a8964fb6a5"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-16-1-Agreement-Creation-Accessible-Version.pdf
   format: pdf
   citation: WTCS ESM Form 16-1
@@ -2304,6 +2324,7 @@ sources:
   why_relevant: The form for shared program agreements between colleges (ESM Chapter 16); the Educational Services Manual (wi-wtcs-esm) says when
     it is submitted.
 - id: wi-esm-form-16-2
+  sha256: "0f0375a9e9235449ad039629206c295c7dc6ac4c6f346a6eb3a367a0f25c11eb"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-16-2-Shared-Program-Financial-Aid-Agreement-Accessible-Version.pdf
   format: pdf
   citation: WTCS ESM Form 16-2
@@ -2322,6 +2343,7 @@ sources:
   why_relevant: The form for shared program agreements between colleges (ESM Chapter 16); the Educational Services Manual (wi-wtcs-esm) says when
     it is submitted.
 - id: wi-esm-form-16-3
+  sha256: "34ffd3241ccbd431cf0a9d9e809113af14d3c59f840eec747a5277ef2eb4ef49"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-16-3-Shared-Agreement-Courses-Accessible.pdf
   format: pdf
   citation: WTCS ESM Form 16-3
@@ -2340,6 +2362,7 @@ sources:
   why_relevant: The form for shared program agreements between colleges (ESM Chapter 16); the Educational Services Manual (wi-wtcs-esm) says when
     it is submitted.
 - id: wi-esm-form-16-4
+  sha256: "2c540fc9258ef6297c4fcea85c6314c2c7f7ac0b2a9632b503fc233c6ac36dc6"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/04/Form-16-4-Agreement-Dissolution-Accessible-Version.pdf
   format: pdf
   citation: WTCS ESM Form 16-4
@@ -2358,6 +2381,7 @@ sources:
   why_relevant: The form for shared program agreements between colleges (ESM Chapter 16); the Educational Services Manual (wi-wtcs-esm) says when
     it is submitted.
 - id: wi-dpi-equivalency-form-ag
+  sha256: "4b32d5d4e852fce299a00013fa2c00517bac07388206eb184bb1d08f2dfea0af"
   url: https://dpi.wi.gov/media/55488/download?inline
   format: pdf
   citation: DPI form PI-1803-AG (Rev. 04-26)
@@ -2376,6 +2400,7 @@ sources:
   why_relevant: The form a district submits to DPI with its committee list and crosswalk to request CTE equivalency credit (wi-dpi-cte-equivalency
     describes the process).
 - id: wi-dpi-equivalency-form-fs
+  sha256: "c580238e2333f12e397409b2e6c19cb410c1b71c2cbf0983631482177529c460"
   url: https://dpi.wi.gov/media/55489/download?inline
   format: pdf
   citation: DPI form PI-1803-FS (Rev. 04-26)
@@ -2394,6 +2419,7 @@ sources:
   why_relevant: The form a district submits to DPI with its committee list and crosswalk to request CTE equivalency credit (wi-dpi-cte-equivalency
     describes the process).
 - id: wi-dpi-equivalency-form-te
+  sha256: "ecb6d665ac97c2abf4e1e3303d5e01bcbaa167b53a3bfd4492cc4335cabf138c"
   url: https://dpi.wi.gov/media/55490/download?inline
   format: pdf
   citation: DPI form PI-1803-TE (Rev. 04-26)
@@ -2412,6 +2438,7 @@ sources:
   why_relevant: The form a district submits to DPI with its committee list and crosswalk to request CTE equivalency credit (wi-dpi-cte-equivalency
     describes the process).
 - id: wi-dpi-equivalency-crosswalk-ag
+  sha256: "4e19dcd7fca745cc5187e39daaf1e7c747e403a2a427f19fbd1ddb62577880ea"
   url: https://dpi.wi.gov/media/55484/download?inline
   format: docx
   citation: DPI CTE science equivalency crosswalk template
@@ -2429,6 +2456,7 @@ sources:
     the Fetcher on 2026-11-19; the file opens "Agriculture, Food, and Natural Resources (AFNR) Education / Science Equivalency EXAMPLE Crosswalk".'
   why_relevant: The example crosswalk template a district committee completes to compare a CTE course to the science standards (wi-dpi-cte-equivalency).
 - id: wi-dpi-equivalency-crosswalk-fcs
+  sha256: "2c37f368b2d7c704af6b7166859c9bca976493a0d599b5b8a9a3e378a2a3d15a"
   url: https://dpi.wi.gov/media/55486/download?inline
   format: docx
   citation: DPI CTE science equivalency crosswalk template
@@ -2446,6 +2474,7 @@ sources:
     the Fetcher on 2026-11-19; the file opens "Family & Consumer Sciences (FCS) Education Food Science Equivalency EXAMPLE Crosswalk".'
   why_relevant: The example crosswalk template a district committee completes to compare a CTE course to the science standards (wi-dpi-cte-equivalency).
 - id: wi-dpi-equivalency-crosswalk-te
+  sha256: "16870621fe021f53372ab0444ecd0517f6abe04b643ac7805031a875e218dc74"
   url: https://dpi.wi.gov/media/55487/download?inline
   format: docx
   citation: DPI CTE science equivalency crosswalk template
@@ -2482,6 +2511,7 @@ sources:
   currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 38,558 bytes, an Excel 2007+ workbook;
     visible sheets: Equivalency Master List).'
 - id: wi-wtcs-perkins-clna-template
+  sha256: "e37a2ba9b27dc9f0ed2bf53c822b960066e9c51e84a5803ad8b903b0ff5a7051"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2026/09/CLNA_Template_2026_withCitations.docx
   format: docx
   citation: WTCS Perkins V Comprehensive Local Needs Assessment 2026-27
@@ -2500,6 +2530,7 @@ sources:
   why_relevant: The template each college completes for its postsecondary Comprehensive Local Needs Assessment (the data guide, wi-wtcs-perkins-clna-data-guide,
     is a document).
 - id: wi-wtcs-perkins-local-plan-template
+  sha256: "2d453c73168b255d8c3650789aee963df00b69d4467d73c29c7a158fe6a80792"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2023/08/Perkins-Local-Plan-Template-1.docx
   format: docx
   citation: WTCS Perkins Local Plan Template FY2025-28
@@ -2518,6 +2549,7 @@ sources:
   why_relevant: The template for the Local Perkins Plan, "an overview of college activities used to promote a culture of equity and continuous
     improvement" (the grant guidelines, wi-wtcs-perkins-grant-guidelines, set when it is due).
 - id: wi-wtcs-perkins-improvement-plan-template
+  sha256: "f683626fc5de30902754fdff25fe6aef84108ce73453f0289445a751c4fe6722"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2020/04/Perkins-Local-Improvement-Plan.docx
   format: docx
   citation: WTCS Perkins Local Improvement Plan
@@ -2534,6 +2566,7 @@ sources:
     the file opens "Do a separate Improvement Plan for each missed indicator".'
   why_relevant: The template for the improvement plan a college files for each Perkins indicator it missed by 5 percent or more.
 - id: wi-wtcs-perkins-data-template
+  sha256: "bb11eda5b124a0a69afd96c18149d8c89178c00b6ea1d468eee16e2c59d674d5"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/05/PerkinsStrengtheningPrograms_data_template-1.xlsx
   format: xlsx
   citation: WTCS Perkins Data Template for Measurable Objectives
@@ -2550,6 +2583,7 @@ sources:
     Kept as a stub rather than converted by hand.'
   why_relevant: The workbook for the measurable objectives of a Strengthening Programs project.
 - id: wi-wtcs-apprenticeship-grant-report
+  sha256: "c157512c978ca13e6237db225ab1ceeb40ad383c47783ef5846b4475a21de11b"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2023/11/Apprenticeship-Grant-Report.docx
   format: docx
   citation: WTCS Apprenticeship Grant Report template
@@ -2568,6 +2602,7 @@ sources:
     2026-11-19; the file opens "Date of current report:".'
   why_relevant: The report a recipient of an apprentice-related instruction state grant files.
 - id: wi-wtcs-perkins-grant-report
+  sha256: "d6d16efee8e1dc091618d64411fc123ddedcc33aa4262dbd42217f3180a853fc"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2023/11/Perkins-Grant-Report.docx
   format: docx
   citation: WTCS Perkins Grant Report template
@@ -2585,6 +2620,7 @@ sources:
     2026-11-19; the file opens "Date of report:".'
   why_relevant: The report a college files on its postsecondary Perkins grant.
 - id: wi-wtcs-perkins-grant-report-gaps
+  sha256: "2bee5687e8f94aa3203a82a8b3056b8cf78c51d75804fdc32798a7bb8b6d579b"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2025/07/Perkins-Grant-Report-Targeting-Attainment-Gaps.docx
   format: docx
   citation: WTCS Perkins Grant Report template, Targeting Attainment Gaps
@@ -2603,6 +2639,7 @@ sources:
     2026-11-19; the file opens "Date of report:".'
   why_relevant: The report for the Perkins Targeting Attainment Gaps in CTE grant category.
 - id: wi-wtcs-state-grant-report-1
+  sha256: "2fa069792817aff574d13bf0c9c6bc86bc40bb1d955ef3f7f8ca1f13e4f7977f"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/10/State-Grant-Report-1-Year-Grants.docx
   format: docx
   citation: WTCS State Grant Report template (1-Year Grants)
@@ -2620,6 +2657,7 @@ sources:
     2026-11-19; the file opens "Date of current report:".'
   why_relevant: The report a recipient of a one-year WTCS state grant files in the Apply Portal.
 - id: wi-wtcs-state-grant-report-2
+  sha256: "3758b309622153cca16e4d43830973ded3dad31e57b65b52c68d5e3d36ddecc6"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2024/10/State-Grant-Report-2-Year-Grants.docx
   format: docx
   citation: WTCS State Grant Report template (2-Year Grants)
@@ -2637,6 +2675,7 @@ sources:
     2026-11-19; the file opens "Date of current report:".'
   why_relevant: The report a recipient of a two-year WTCS state grant files in the Apply Portal.
 - id: wi-wtcs-occupational-competency-portfolio
+  sha256: "9925570cfcdcfcb1d844b6c49188da9219029550331df38917cc94b7b66acd14"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2021/05/Occupational-Competency-Participant-Portfolio.docx
   format: docx
   citation: WTCS Occupational Competency Participant Portfolio template
@@ -2654,6 +2693,7 @@ sources:
   why_relevant: The portfolio evaluation a technical college faculty member in the Occupational Competency program submits ("As stated in the
     Professional Growth guidelines").
 - id: wi-wtcs-occupational-competency-form
+  sha256: "eb13620af80a0d19dd8a665831f4ff43e39fff6e2b1f3cf16452d573a0dd0d7f"
   url: https://mywtcs.wtcsystem.edu/wp-content/uploads/2020/04/Occupational-Competency-Participant-Form-Accessible.xlsx
   format: xlsx
   citation: WTCS Occupational Competency Participant Form
@@ -2670,6 +2710,7 @@ sources:
     Kept as a stub rather than converted by hand.'
   why_relevant: The participant form for the Occupational Competency program.
 - id: wi-mou-cte-career-pathways-2016
+  sha256: "aebd3fcb6542f4033cc04e970bd285902e1f08340440e213adc195d704670a8e"
   url: https://www.wtcsystem.edu/assets/Perkins-V-State-of-Wisconsin-Plan-April-2026.pdf
   format: pdf
   citation: Wisconsin memorandum of understanding on career and technical education and career pathways (September 2016)
@@ -2720,6 +2761,7 @@ sources:
     The agreement is a known instrument kept as a stub (spec, Out: interagency agreements and memorandums); the link is the statute that
     requires it.'
 - id: watch-wi-wtcs-perkins-plan-page
+  sha256: "cdf63da94fd479a38cd055d952c6aa5938f09000c21d4fb2fb38962c4973c0de"
   url: https://www.wtcsystem.edu/impact/priorities/perkins-state-plan/
   format: html
   citation: Perkins State Plan | WTCS
@@ -2734,6 +2776,7 @@ sources:
   why_relevant: The eligible agency's Perkins plan page; links the plan PDF (April 2026), so a new file or revision shows here. The annual re-fetch
     of the plan does not depend on this page changing.
 - id: watch-wi-wtcs-board-policies
+  sha256: "3541169ecac0e66e8903fa2387809d3d0b428c30f039a3432cac6a4b12e1de43"
   url: https://www.wtcsystem.edu/about/wtcs-board/board-policies/
   format: html
   citation: Board Policies | WTCS
@@ -2748,6 +2791,7 @@ sources:
   why_relevant: The index of the WTCS Board Policy Manual (one PDF, "Current as of November 2026"); a new edition or a changed link shows here.
     The ten policies seeded and the twenty left out are listed in this file.
 - id: watch-wi-wtcs-esm-page
+  sha256: "588092baaf39f3dca9b3ae07b162c41541adc763d502530a0ad9fffbb17d0986"
   url: https://mywtcs.wtcsystem.edu/educational-services/instructional-resources/educational-services-manual/
   format: html
   citation: Educational Services Manual |
@@ -2762,6 +2806,7 @@ sources:
   why_relevant: 'The Educational Services Manual page: the manual (monthly updates), its release notes, archived summaries of policy updates,
     the Related Guidance files and the TCS 10.07 guidance; a new file or a new upload date shows here.'
 - id: watch-wi-wtcs-esm-forms
+  sha256: "ac638c461798e7fc3a06be9cc77b6217a0e3c97ea9fd8bceffbbb9deaef352eb"
   url: https://mywtcs.wtcsystem.edu/educational-services/instructional-resources/educational-services-manual/esm-forms/
   format: html
   citation: ESM Forms |
@@ -2775,6 +2820,7 @@ sources:
   watch_only: true
   why_relevant: 'The ESM forms page (23 forms by chapter: 22 stubs and Form 5-1, left out); a new form or revision shows here.'
 - id: watch-wi-wtcs-tsa-cip
+  sha256: "b170b72d35635d1c21f479855687474b7bbba3c39a82dcd83701abadc8078dbd"
   url: https://mywtcs.wtcsystem.edu/educational-services/instructional-resources/technical-skills-attainment-cip/
   format: html
   citation: Technical Skill Attainment, CIP & SOC Codes |
@@ -2790,6 +2836,7 @@ sources:
   why_relevant: 'The Technical Skill Attainment, CIP & SOC Codes page: links the CIP SOC protocol seeded as wi-wtcs-cip-soc-protocol and the TSA
     instructions (ESM Chapter 9).'
 - id: watch-wi-wtcs-perkins-grant-guidelines
+  sha256: "3115bf54a6c4439974f4235d8b8ef17aa2ef28c96562c0b9f37258e78a3f02cc"
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/perkins/grant-guidelines/
   format: html
   citation: Grant Guidelines |
@@ -2804,6 +2851,7 @@ sources:
   why_relevant: 'The Perkins Grant Guidelines page: a new fiscal-year edition (FY 2027-2028 is seeded; FY 2026-2027 and the archived FY 2025-2026
     are left out) shows here.'
 - id: watch-wi-wtcs-perkins-resources
+  sha256: "ca35e391b9ce049c9860a094e0cafbd3ac01d38834182df40921e2bc18c77478"
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/perkins/resources/
   format: html
   citation: Perkins Resources |
@@ -2818,6 +2866,7 @@ sources:
   why_relevant: 'The Perkins Resources page: the monitoring procedure, CLNA data guide and templates, local plan template and improvement plan
     template.'
 - id: watch-wi-wtcs-perkins-accountability
+  sha256: "be14dd585c845e03a0c91d568ac5499a6965832f9e94dce78daf7cd3d2ee61bf"
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/perkins/accountability/
   format: html
   citation: Accountability |
@@ -2831,6 +2880,7 @@ sources:
   watch_only: true
   why_relevant: 'The Perkins Accountability page: the Accountability Guide and the special populations guidance.'
 - id: watch-wi-wtcs-grant-resources
+  sha256: "d3be55313041db75c6e06cb83de58a7c82b4d66966a7c7935d7232b232746106"
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/application-forms/
   format: html
   citation: Grant Resources and Forms |
@@ -2845,6 +2895,7 @@ sources:
   why_relevant: 'The Grant Resources and Forms page: the FY2027-2028 grant rubrics, the Q&A, general forms and the reporting templates; a new
     rubric or template shows here.'
 - id: watch-wi-wtcs-state-grants
+  sha256: "d8b4f9460e0d22281b8944b9462b6422deddfd5518fe0fa0d1af48209783d3d5"
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/state-grants/
   format: html
   citation: State Grants |
@@ -2859,6 +2910,7 @@ sources:
   why_relevant: 'The State Grants page: the descriptions of the state grant categories (apprentice-related instruction, career pathways, core
     industry, developing markets, professional growth, completion, workforce advancement training, work-based learning grants to tribal colleges).'
 - id: watch-wi-wtcs-state-grant-guidelines
+  sha256: "46f7e4ec28d1fa0716e2becf0f4b42c4551fd614b0ec71dfc365f1c379e5d01b"
   url: https://mywtcs.wtcsystem.edu/grants-data-reporting/grants/state-grants/grant-guidelines/
   format: html
   citation: Grant Guidelines |
@@ -2873,6 +2925,7 @@ sources:
   why_relevant: 'The State Grants Grant Guidelines page: it lists the FY 2027-2028 State Grant Guidelines (seeded) above the FY 2026-2027 and archived FY
     2025-2026 editions and the grant guidelines of single programs; a new fiscal-year edition shows here.'
 - id: watch-wi-wtcs-legislation-policy
+  sha256: "6aca76c178ad371765f6c739d96f9472fdf2a6bf2f44aff66084e21072286438"
   url: https://mywtcs.wtcsystem.edu/priorities-policies/state-law-policy/
   format: html
   citation: Legislation & Policy |
@@ -2887,6 +2940,7 @@ sources:
   why_relevant: The Legislation & Policy page; it still links an older upload of the Board Policy Manual (see left_out), so a change in what it
     links shows here.
 - id: watch-wi-wtcs-fqas
+  sha256: "abe676770cac2606589df8a381bc785c3128c22cb99ed41935de02636ab52f8f"
   url: https://mywtcs.wtcsystem.edu/educational-services/fqas/
   format: html
   citation: Faculty Quality Assurance System |
@@ -2957,6 +3011,7 @@ sources:
     here as a new page and not on the page of the previous governor, so the parent index is the one watched. It lists the governors only; a
     drift run cannot see a new CTE order by its title.'
 - id: watch-wi-dpi-cte
+  sha256: "e2e158d2984d3196465e7a8de9c6180d2de9d82753cc355211389de6f49a884a"
   url: https://dpi.wi.gov/cte
   format: html
   citation: Career and Technical Education | Department of Public Instruction
@@ -2971,6 +3026,7 @@ sources:
   why_relevant: DPI's Career and Technical Education page, the index of the secondary CTE pages (academic programs, career clusters and pathways,
     work-based learning, dual enrollment, grants, Perkins, data).
 - id: watch-wi-dpi-perkins-formula-grants
+  sha256: "6fc49699f7fafd5388c8de3c2481ce55be9d758c9ec37b586408bb4ebdb869d1"
   url: https://dpi.wi.gov/cte/carl-perkins/grants/formula-grants
   format: html
   citation: Perkins Formula Grants | Department of Public Instruction
@@ -2985,6 +3041,7 @@ sources:
   why_relevant: 'DPI''s Perkins Formula Grants page: the CLNA guide, application instructions, size, scope and quality appendix and the other
     application resources.'
 - id: watch-wi-dpi-perkins-finance
+  sha256: "6401e15361e227552bd62ce8bc845854438339b4e83291ff73ea3b682c1f94a6"
   url: https://dpi.wi.gov/cte/carl-perkins/finance
   format: html
   citation: Carl Perkins Finance Information | Department of Public Instruction
@@ -2999,6 +3056,7 @@ sources:
   why_relevant: 'DPI''s Perkins finance page: allocations, the fiscal agent policy, consortium FAQ and the allowable cost and supplanting handouts
     (left out; see left_out).'
 - id: watch-wi-dpi-incentive-grants
+  sha256: "95beeb6ee5c0edceb281474603f74764c7f3b19c385c9c65c817041ad2608f7a"
   url: https://dpi.wi.gov/cte/technical-incentive
   format: html
   citation: CTE Incentive Grants | Department of Public Instruction
@@ -3013,6 +3071,7 @@ sources:
   watch_only: true
   why_relevant: DPI's CTE Incentive Grants page; the claims guidance DPI posts for the program Wis. Stat. 106.273 sets up.
 - id: watch-wi-dpi-career-clusters
+  sha256: "d6c10bc1f3b2e4edaba53f9a163d669774964c60685d17d9b783dbbc50d8e4d9"
   url: https://dpi.wi.gov/cte/career-clusters
   format: html
   citation: Career Clusters | Department of Public Instruction
@@ -3027,6 +3086,7 @@ sources:
   why_relevant: 'DPI''s Career Clusters page: the transition from 16 clusters to the modernized 14-cluster National Career Cluster Framework (2026-27
     school year), with the cluster descriptions document.'
 - id: watch-wi-dpi-technical-education-diploma
+  sha256: "93c10564137ee3ad3d8dab9bce26395fe7095f523333e5c63a3e65e9ef0cd1f5"
   url: https://dpi.wi.gov/cte/resources/technical-education
   format: html
   citation: Technical Education High School Diploma | Department of Public Instruction
@@ -3042,6 +3102,7 @@ sources:
   why_relevant: DPI's Technical Education High School Diploma page, which explains the option in Wis. Stat. 118.33 (1) (g) and links DPI's FAQs
     and list of industry-recognized certifications.
 - id: watch-wi-dpi-youth-apprenticeship
+  sha256: "13ebc1ef101efcfe8b9af5da27cc940bf2b3a9d7a8bfc95c64b14675a95b83af"
   url: https://dpi.wi.gov/cte/youth-apprenticeship
   format: html
   citation: Youth Apprenticeship | Department of Public Instruction

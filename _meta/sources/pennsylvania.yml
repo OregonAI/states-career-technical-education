@@ -518,6 +518,7 @@ sources:
     the PIMS manual, and the occupational advisory committee minutes the application must carry.'
   currency_note: Read from the page that PDE's Industry-Recognized Credentials page links, fetched through the Fetcher on 2026-12-04.
 - id: pa-public-school-code-art-18
+  sha256: "7d379c3c687a336c4837a53b791afd9e344c3cdaf57a8a7dc72014b98ca7d2a1"
   url: https://www.palegis.us/statutes/unconsolidated/law-information?SessYr=1949&SessInd=0&ActNum=014.
   format: html
   citation: Article XVIII of the Public School Code of 1949 (24 P. S. §§ 18-1801—18-1855)
@@ -544,6 +545,7 @@ sources:
   why_relevant: 'The statute under which Chapter 339''s vocational education standards are issued: area vocational-technical schools,
     technical institutes and the state subsidy.'
 - id: pa-career-objective-form
+  sha256: "b6b487246d3755c4f073f65e39d1dc548f3d52395fa6949df0bff24a01bf82a9"
   url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/career-and-technical-education/program-approval/career%20objective%20form-fillable.pdf
   format: pdf
   citation: Pennsylvania Department of Education, Bureau of Career and Technical Education, Career Objective Form
@@ -560,6 +562,7 @@ sources:
     the page that lists it prints (resolved against that page''s host); the file was not fetched.'
   why_relevant: A fillable form linked from PDE's Program Approval page.
 - id: pa-establish-renew-cip-form
+  sha256: "596d99297e885771df880f61e99c1063137e23867dbfbb36bd9574105095ee78"
   url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/career-and-technical-education/administrative-resources/establish%20and%20renewal%20of%20classification%20of%20program%20code.pdf
   format: pdf
   citation: Pennsylvania Department of Education, Bureau of Career and Technical Education, Establish or Renew a CIP Form
@@ -577,6 +580,7 @@ sources:
   why_relevant: The form a school uses to establish or renew a Classification of Instructional Program code for a CTE program,
     linked from PDE's Administrative Resources page.
 - id: pa-application-industry-credentials
+  sha256: "d759a28b29c12de198c044496dac727c30c1636353dc8f741f821651cf79630a"
   url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/career-and-technical-education/teacher-resources/industry-recognized/application%20for%20industry%20credentials.pdf
   format: pdf
   citation: Pennsylvania Department of Education, Bureau of Career and Technical Education, Application for Industry Credentials
@@ -594,6 +598,7 @@ sources:
   why_relevant: The application a school submits under the Process for Requesting New Industry Credentials, linked from PDE's Industry-Recognized
     Credentials page.
 - id: pa-perkins-statewide-articulation-agreement
+  sha256: "4be443d46bd4a43eb023115587f49f387baabcdb380d5fcdad7320b213781edb"
   url: https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/career-and-technical-education/programs-of-study/perkins%20statewide%20articulation%20agreement.pdf
   format: pdf
   citation: Pennsylvania Department of Education, Perkins Statewide Articulation Agreement
@@ -626,6 +631,7 @@ sources:
   why_relevant: 'The plan page of record: its contents list the Perkins block nodes, and a new plan year, a modification or a changed
     Perkins section shows up here first.'
 - id: watch-pa-pde-cte
+  sha256: "4036d19fe45eec36f547616a2ae9d865260016d81ddebc2d768244a6430f0b1f"
   url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education
   format: html
   citation: PDE, Career and Technical Education page
@@ -641,6 +647,7 @@ sources:
     industry-recognized credentials, ILC, nurse aide training, Perkins, program approval, programs of study, school staff resources),
     every one reconciled in the seeded entries or in left_out.'
 - id: watch-pa-pde-perkins
+  sha256: "6ba17eaf00bd3de46fb7d3c8ed79671f6f410bad62e88053ac5657625f5f92ea"
   url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/perkins
   format: html
   citation: PDE, Perkins page
@@ -656,6 +663,7 @@ sources:
   why_relevant: 'Lists the 4-Year State Plan PDF, the plan modification notice, the Perkins V supporting documents, the Perkins
     V local application funding guidelines and the annual allocations: a new plan, guideline or allocation shows up here first.'
 - id: watch-pa-pde-program-approval
+  sha256: "39b2aba9fc39d9969754bc3ae0eea9d7e603923a1478b592ef0d3eb03e77ef84"
   url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/program-approval
   format: html
   citation: PDE, Program Approval page
@@ -670,6 +678,7 @@ sources:
   why_relevant: 'Lists the secondary program approval guidance, forms and the approved program search: a new or retired approval
     procedure shows up here first.'
 - id: watch-pa-pde-accreditation
+  sha256: "4a560ceff44c5844dbdc201a6962e17f9c54f7f611752508afb7d46c0ab61251"
   url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/accreditation-system-for-public-postsecondary-vocational-education
   format: html
   citation: PDE, Accreditation System for Public Postsecondary Career and Technical Education page
@@ -683,6 +692,7 @@ sources:
   watch_only: true
   why_relevant: Links the Accreditation Guidelines and lists the accredited, current and resigned institutions with their dates.
 - id: watch-pa-pde-grants
+  sha256: "3f9a0a7123f16554ca15194385efa19f4a14f92203970f3b5f4f4394a58238e0"
   url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/grants
   format: html
   citation: PDE, Career and Technical Education Grants page
@@ -697,6 +707,7 @@ sources:
   why_relevant: 'Lists the competitive and supplemental equipment grant guidelines and the Perkins local application funding guidelines,
     with the awardees: a new year''s guideline shows up here first.'
 - id: watch-pa-pde-assessments
+  sha256: "c17406cb09f387f1f669176cdc45e7797f928b3eb7e5d4735b05a389a624c573"
   url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/assessment-information
   format: html
   citation: PDE, Assessments page
@@ -711,6 +722,7 @@ sources:
   why_relevant: States the requirement of student occupational competency testing, the customized NOCTI test usage policy and the
     cut scores, and links the guide and the annual testing data.
 - id: watch-pa-pde-cte-teacher-certification
+  sha256: "ee15cbc87b0bd88713a06f8caef28f3ae713fc83328c9fc43a2d39490231f0bf"
   url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/cte-teacher-certification
   format: html
   citation: PDE, CTE Teacher Certification page
@@ -725,6 +737,7 @@ sources:
   why_relevant: Links Chapter 49, the Career and Technical Certification page and the Occupational Competency Assessment Policy
     Manual.
 - id: watch-pa-pde-industry-credentials
+  sha256: "3aabf67754c69c382e537259615f2390104a06e1d0669b724f22676e9a97a1cf"
   url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/industry-recognized-credentials-for-career-and-technical-education-programs
   format: html
   citation: PDE, Industry-Recognized Credentials page
@@ -739,6 +752,7 @@ sources:
   why_relevant: Describes the industry-recognized credentials resource guide, links the request process and application, and points
     to the credential list in the PIMS manual.
 - id: watch-pa-pde-soar
+  sha256: "23b682fa277152cdb554054ce7561fa60a4ef82809e0e4d9bf1711fe17d907f0"
   url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/programs-of-study-soar
   format: html
   citation: PDE, SOAR (Students Occupationally and Academically Ready) page
@@ -754,6 +768,7 @@ sources:
   why_relevant: Describes the statewide secondary-to-postsecondary articulation of CTE programs of study and links the framework,
     the agreement and student documentation.
 - id: watch-pa-pde-school-staff-resources
+  sha256: "46c8a6422556277cb3f5d451c9006aab78df456a43d0a00b0ec4b44d39139eab"
   url: https://www.pa.gov/agencies/education/programs-and-services/instruction/career-and-technical-education/school-staff-resources
   format: html
   citation: PDE, School Staff Resources page
@@ -767,6 +782,7 @@ sources:
   watch_only: true
   why_relevant: The index of the administrative, teacher and school counselor resource pages.
 - id: watch-pa-pde-policies-acts-laws
+  sha256: "c1233b7bb94756a13a1f9617109c96b95d181e1974b179006d823750e8cf22e5"
   url: https://www.pa.gov/agencies/education/resources/policies-acts-and-laws
   format: html
   citation: PDE, Policy, Acts, and Laws page
@@ -781,6 +797,7 @@ sources:
   why_relevant: 'PDE''s index of the Education regulations (Title 22), the Public School Code and the Chapter 339 link: a new CTE
     law or regulation link shows up here first.'
 - id: watch-pa-code-title-22
+  sha256: "265651a2a8040776277e110bd1a8099b2101cae3b0446a19c792c5151e6f824c"
   url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/022toc.html&d=reduce
   format: html
   citation: Pennsylvania Code, Title 22 (Education) contents
@@ -794,6 +811,7 @@ sources:
   watch_only: true
   why_relevant: 'The rule index: a new or repealed chapter of Title 22 shows up here first.'
 - id: watch-pa-code-ch-4
+  sha256: "4da7e9c4706394fd5233a81325dd8b0b2139dd4d97d95a62b5da9d028223d0bd"
   url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter4/chap4toc.html&d=reduce
   format: html
   citation: Pennsylvania Code, 22 Pa. Code Chapter 4 contents
@@ -807,6 +825,7 @@ sources:
   watch_only: true
   why_relevant: The section list of Chapter 4, which holds the Career and Technical Education sections 4.31 to 4.35.
 - id: watch-pa-code-ch-49
+  sha256: "9fb620cdb87527dc7a0d2452d46dbedebb5316153bfc47adc20621344158c39c"
   url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter49/chap49toc.html&d=reduce
   format: html
   citation: Pennsylvania Code, 22 Pa. Code Chapter 49 contents
@@ -820,6 +839,7 @@ sources:
   watch_only: true
   why_relevant: The subchapter list of Chapter 49, which holds Subchapter C, Career and Technical Education Certification.
 - id: watch-pa-code-ch-339
+  sha256: "9666b0dff9668314a7fea98b8c030b7df305042c9c98478c18d5c6e1179992d1"
   url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter339/chap339toc.html&d=reduce
   format: html
   citation: Pennsylvania Code, 22 Pa. Code Chapter 339 contents
@@ -833,6 +853,7 @@ sources:
   watch_only: true
   why_relevant: 'The section list of Chapter 339: a new section or a section that stops being reserved shows up here first.'
 - id: watch-pa-code-ch-338
+  sha256: "370a2ed866d6efeab9eb3c4b02ff10725b108c96d2fbdeb445ed30f6b041dc20"
   url: https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/022/chapter338/chap338toc.html&d=reduce
   format: html
   citation: Pennsylvania Code, 22 Pa. Code Chapter 338 contents

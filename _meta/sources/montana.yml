@@ -387,6 +387,7 @@ sources:
     days. Its Appendix A is a blank Monitoring Review Sheet (the separately linked Review Sheet is left out as a form). The applications page links it as
     ''Monitoring Process for the State of Montana'' with no date or note, and whether it is in force beside the Guide is an owner decision.'
 - id: watch-mt-perkins-state-plan
+  sha256: "fbed3febf44d00f85902c134ca276b96090a13e88fb0f6f3d6096f7302f4a24a"
   url: https://www.mus.edu/Perkins/state-plan.html
   format: html
   citation: OCHE, Perkins State Plan Committee page
@@ -401,6 +402,7 @@ sources:
   why_relevant: 'The plan page of record: links the 2024-2027 plan and its executive summary, the 2020-2023 plan and its summary, the
     committee and its public meetings. A new plan or revision shows up here first.'
 - id: watch-mt-perkins-resources
+  sha256: "04c7e1e070584afe82dfa7af7a92f9dc943426dc68c402c8a3281a813726ec1c"
   url: https://www.mus.edu/Perkins/resources.html
   format: html
   citation: OCHE, Perkins Resources & State Reports page
@@ -415,6 +417,7 @@ sources:
   why_relevant: 'OCHE''s library of Perkins resources: the allowable-uses guidance, regional CLNA summaries, the plan files, consolidated
     annual reports, legislative reports and archives (every link reconciled in left_out or seeded).'
 - id: watch-mt-perkins-applications
+  sha256: "49a509aebf0ed8ea13a72053bded2f2a6125d2fa616208be9591417e093ee00e"
   url: https://www.mus.edu/Perkins/grant_apps.html
   format: html
   citation: OCHE, Perkins Applications, Templates & Forms page
@@ -429,6 +432,7 @@ sources:
   why_relevant: OCHE's page of local application guides, request-for-proposals documents, time and effort forms, CLNA worksheets, data
     templates and monitoring documents (every link reconciled in left_out or seeded).
 - id: watch-mt-bor-policy-manual
+  sha256: "99ed264ce936a559f72ff976064e5b953d55c1eecde87ebea0363be18bb7e59a"
   url: https://www.mus.edu/borpol/index.html
   format: html
   citation: Board of Regents Policy and Procedures Manual (index of sections)
@@ -443,6 +447,7 @@ sources:
   why_relevant: 'The index of the Regents'' policy manual''s sections: a new section or a CTE policy added to a section not read for
     this list would show up here.'
 - id: watch-mt-bor-policy-200
+  sha256: "d3d1ddf38cdb2428cd950dc519899397f1d29724bf07464ed9f790a9e255018d"
   url: https://www.mus.edu/borpol/bor200/index.html
   format: html
   citation: Board of Regents Policy and Procedures Manual, Section 200
@@ -457,6 +462,7 @@ sources:
   why_relevant: The section that holds Policy 272, Perkins Act Program, and the community-college governance policies (every row reconciled
     in seeded or left_out).
 - id: watch-mt-bor-policy-300
+  sha256: "584025889a65a1971176a558da021bbeb8cf678a5bb1eea8a932fedc9eedfee4"
   url: https://www.mus.edu/borpol/bor300/index.html
   format: html
   citation: Board of Regents Policy and Procedures Manual, Section 300

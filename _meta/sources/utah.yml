@@ -513,6 +513,7 @@ sources:
     offer, and the name changes from the applied technology colleges. Section 53H-3-1201 is printed as
     Reserved.'
 - id: watch-ut-code-53e-3-507
+  sha256: "6c70cad45851d82f4fee51eecc51038ab959499673e1b88d58f8d176b18b1bc8"
   url: https://le.utah.gov/xcode/Title53E/Chapter3/53E-3-S507.html
   format: html
   citation: Utah Code 53E-3-507, page on le.utah.gov
@@ -529,6 +530,7 @@ sources:
     longer the current text.
   jurisdiction: utah
 - id: watch-ut-code-53e-3-515
+  sha256: "ce916be7941e637da796ae171e306a5484dca188425df4675118f1a9582bda3f"
   url: https://le.utah.gov/xcode/Title53E/Chapter3/53E-3-S515.html
   format: html
   citation: Utah Code 53E-3-515, page on le.utah.gov
@@ -545,6 +547,7 @@ sources:
     longer the current text.
   jurisdiction: utah
 - id: watch-ut-code-53f-2-311
+  sha256: "173c6a477ab7e30d226d1af8b41067acc44b843631438805741163efbe95defd"
   url: https://le.utah.gov/xcode/Title53F/Chapter2/53F-2-S311.html
   format: html
   citation: Utah Code 53F-2-311, page on le.utah.gov
@@ -561,6 +564,7 @@ sources:
     longer the current text.
   jurisdiction: utah
 - id: watch-ut-code-53f-5-224
+  sha256: "1de66cd2fcebd761a39ec37b8f2bb40e29e56bbec943ded109222258e5f82bb6"
   url: https://le.utah.gov/xcode/Title53F/Chapter5/53F-5-S224.html
   format: html
   citation: Utah Code 53F-5-224, page on le.utah.gov
@@ -577,6 +581,7 @@ sources:
     longer the current text.
   jurisdiction: utah
 - id: watch-ut-code-53e-10-310
+  sha256: "da8414cc4f369fd1bf56e97b47a87a17fe6ffcb2439f682da5ca76db06d15f50"
   url: https://le.utah.gov/xcode/Title53E/Chapter10/53E-10-S310.html
   format: html
   citation: Utah Code 53E-10-310, page on le.utah.gov
@@ -593,6 +598,7 @@ sources:
     is no longer the current text.
   jurisdiction: utah
 - id: watch-ut-code-53h-3-608
+  sha256: "9d8bed70d23dd0a4bd1700335ac80ad49002583f4b7d73246b2bd1e488fa2ba0"
   url: https://le.utah.gov/xcode/Title53H/Chapter3/53H-3-S608.html
   format: html
   citation: Utah Code 53H-3-608, page on le.utah.gov
@@ -609,6 +615,7 @@ sources:
     longer the current text.
   jurisdiction: utah
 - id: watch-ut-code-53h-3-part-12
+  sha256: "d264648973ed187b4d623fbaa184a8aa968d8483192b193a8848e315116faf0e"
   url: https://le.utah.gov/xcode/Title53H/Chapter3/53H-3-P12.html
   format: html
   citation: Utah Code Part 12 (53H-3-1201 to 1204), page on le.utah.gov
@@ -760,6 +767,7 @@ sources:
   why_relevant: USBE's memorandum to LEAs and institutions of higher education requiring a review of CDL
     training programs offered under Perkins-funded CTE.
 - id: ut-cte-pathways-list-2026
+  sha256: "96196c29adb24e63db71614201dbe77e081d1d61df0744c920025652cc0196ab"
   url: https://schools.utah.gov/cte/_cte/pathways/PathwaysList2026.pdf
   format: pdf
   citation: USBE Utah CTE Career Pathways, School Year 2026-2027
@@ -779,6 +787,7 @@ sources:
   why_relevant: The list of state-recognized CTE career clusters and pathways for 2026-2027 that approved
     programs must offer (R277-911, Perkins programs of study).
 - id: ut-perkins-methods-of-administration
+  sha256: "87632cbcbf94582feec7f91390338ffd6d0c196ced3acd4858263e01cdf24a39"
   url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVMethods.pdf
   format: pdf
   citation: USBE State of Utah Methods of Administration Plan (revised 2020; USBE approved September 3,
@@ -802,6 +811,7 @@ sources:
   why_relevant: 'Utah''s civil rights compliance plan for CTE subrecipients (OCR Methods of Administration
     Guidelines): oversight and technical assistance.'
 - id: ut-cte-quality-review-specialist
+  sha256: "355d0c40bce855bef922bb07163fc7da8a31bb272d09df2d92e90234bea14a3d"
   url: https://schools.utah.gov/cte/_cte/programapproval/ProgramQualityReviewSpecialist.pdf
   format: pdf
   citation: USBE Utah CTE Program of Quality Review, Specialist Evaluation
@@ -822,6 +832,7 @@ sources:
   why_relevant: The standards the state CTE specialist applies in an on-site review of an LEA's CTE program,
     the companion of ut-cte-quality-review-administration.
 - id: ut-cte-credentials-of-value
+  sha256: "7d1331f38b4a855ce3d8b9e3aa98eb17a246168a715c73a64a2ec8d87c527f02"
   url: https://schools.utah.gov/cte/_cte/pathways/CredentialsOfValue.pdf
   format: pdf
   citation: 'USBE Career and Technical Education: Credentials of Value (CTE Skill Certificate Exams)'
@@ -837,6 +848,7 @@ sources:
   why_relevant: The list of CTE skill certificate exams and industry exams that earn skill-certification
     funding under R277-911-8, by career cluster.
 - id: ut-cte-state-funding-minimum-requirements
+  sha256: "84b29f833b8fcc188442ec1ad312bb85ae4a8bb7cf9cb29f5c276293df1de3b6"
   url: https://schools.utah.gov/cte/_cte/perkins/CTEStateFundingMinimumRequirements.pdf
   format: pdf
   citation: 'USBE State Funding - HS Programs: Minimum requirement for approved CTE program'
@@ -855,6 +867,7 @@ sources:
   why_relevant: The table of minimum requirements (WPU, CTSO, cluster areas, courses, pathway concentration
     and completion) for an approved high school CTE program or tech center.
 - id: ut-perkins-local-application-consortium-fy2027
+  sha256: "80e3f612267f06cac72a21d3878f494959613ab51a227ff56ea8da9f6af1fc81"
   url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVApplicationConsortium2027.pdf
   format: pdf
   citation: 'USBE Perkins V Local Application: Consortium, Fiscal Year 2027'
@@ -871,6 +884,7 @@ sources:
     on 2026-12-04): a form or template is a stub (spec, Out).'
   why_relevant: Perkins V local application form for eligible recipients.
 - id: ut-perkins-local-application-single-entity-fy2027
+  sha256: "83741c4809cee9c3a295b2f87904c0958cdaa45542a137da8e5b060a77e8e134"
   url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVApplicationSingleEntity2027.pdf
   format: pdf
   citation: 'USBE Perkins V Local Application: Single Entity, Fiscal Year 2027'
@@ -887,6 +901,7 @@ sources:
     on 2026-12-04): a form or template is a stub (spec, Out).'
   why_relevant: Perkins V local application form for eligible recipients.
 - id: ut-perkins-local-application-special-project-fy2027
+  sha256: "47110c2a7bd734d37f7a92ec452612c28a671261351087801e6334c16b967a88"
   url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVApplicationSpecialProject2027.pdf
   format: pdf
   citation: USBE Special Project Grant FY27 Application
@@ -903,6 +918,7 @@ sources:
     on 2026-12-04): a form or template is a stub (spec, Out).'
   why_relevant: Perkins V local application form for eligible recipients.
 - id: ut-perkins-capital-equipment-request
+  sha256: "a9fba2b0e55473e2bc3135bbd47793e133d20ea7a4bb9db40053c597a6c9ff92"
   url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVCapitalEquipment2027.pdf
   format: pdf
   citation: USBE Capital Equipment Approval Request
@@ -920,6 +936,7 @@ sources:
     a form or template is a stub (spec, Out).'
   why_relevant: Form an LEA submits for prior approval of a capital equipment purchase under Perkins.
 - id: ut-perkins-needs-assessment-worksheets
+  sha256: "faaabbfa63345f1b205864d39a32d8ff9c142a06a0c433994b45219d347dd5f2"
   url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVNeedsAssessmentWorksheets2025.pdf
   format: pdf
   citation: USBE FY25 Comprehensive Local Needs Assessment Worksheets (Appendix A)
@@ -937,6 +954,7 @@ sources:
     a form or template is a stub (spec, Out).'
   why_relevant: Worksheets for the comprehensive local needs assessment.
 - id: ut-perkins-data-review-improvement-plan
+  sha256: "89fd53af66f117119a27d751388d479f41fd166e0b50bfbe1b0470dbe0c419ba"
   url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVDataReviewImprovementPlan.pdf
   format: pdf
   citation: USBE Perkins Performance LDPLs Data Review
@@ -954,6 +972,7 @@ sources:
     a form or template is a stub (spec, Out).'
   why_relevant: Form an LEA completes for each missed local performance level.
 - id: ut-cte-regional-pathway-agreement
+  sha256: "059df4515784e16d393e73b44debc5bea5080e070e4d2a8e898e29466791d828"
   url: https://schools.utah.gov/cte/_cte/pathways/RegionPathwayAgreement.pdf
   format: pdf
   citation: USBE Regional Career Pathway/Program of Study (POS) Agreement
@@ -972,6 +991,7 @@ sources:
   why_relevant: The blank agreement form that secondary and postsecondary partners sign for a region's
     pathway.
 - id: ut-perkins-equipment-inventory-template
+  sha256: "11d92ca6c1187eb176e6e0b75167ddab3779c3213548cf9f1eb0299e60dbaa40"
   url: https://schools.utah.gov/cte/_cte/perkins/PerkinsVEquipmentInventoryTemplate.xlsx
   format: xlsx
   citation: USBE Perkins V Equipment and Supplies Requirements (Inventory Template)
@@ -987,6 +1007,7 @@ sources:
   stub_reason: 'An Excel template (.xlsx): a blank template is a stub (spec, Out) and it is out by type, not for want of an Excel reader. Not requested in this run; the title is the link text on the Perkins V page.'
   why_relevant: Spreadsheet template for the equipment inventory.
 - id: ut-ushe-board-policies
+  sha256: "c8084d7bf94427300e88c9f62fa5561228596df0dc235eaa67d01f504c25c765"
   url: https://public.powerdms.com/Uta7295
   format: html
   citation: Utah Board of Higher Education Policies (PowerDMS public site)
@@ -1007,6 +1028,7 @@ sources:
   why_relevant: The Utah Board of Higher Education's policy library, which would hold its policies on
     the technical colleges and technical education.
 - id: watch-ut-usbe-cte-home
+  sha256: "8b7769eb9311428acff2ec8aa67aefadebf87d4328a22cdcc1cdf2155e7ea027"
   url: https://schools.utah.gov/cte/index.php
   format: html
   citation: USBE, Career and Technical Education (CTE) home page
@@ -1021,6 +1043,7 @@ sources:
     Program Approval, Funding, Educator Endorsements, Pathways, Work-Based Learning, First Credential).
   jurisdiction: utah
 - id: watch-ut-usbe-perkins-v
+  sha256: "a23072531d591e912178d65a508c90831e75d56ed8417329417eda32ba594888"
   url: https://schools.utah.gov/cte/perkinsv
   format: html
   citation: USBE, Perkins V page
@@ -1037,6 +1060,7 @@ sources:
     reports. Every link is reconciled in the seed list or left_out.'
   jurisdiction: utah
 - id: watch-ut-usbe-program-approval
+  sha256: "343c1f570d94db0fb1a2ae2464aae6d2ec93fac6a44f6e38f445a147f6ff7cc6"
   url: https://schools.utah.gov/cte/programapproval.php
   format: html
   citation: USBE, Program Approval page
@@ -1052,6 +1076,7 @@ sources:
     review, and links R277-911, the new-program application and the two review documents.
   jurisdiction: utah
 - id: watch-ut-usbe-funding
+  sha256: "c00c1251d2686fc898aaee3a2c496fecd486ecb433779d14ea8e1913b3022853"
   url: https://schools.utah.gov/cte/funding.php
   format: html
   citation: USBE, CTE Funding page
@@ -1067,6 +1092,7 @@ sources:
     the local applications and the allocation tables.'
   jurisdiction: utah
 - id: watch-ut-usbe-educator-endorsements
+  sha256: "a0a2581d8fcb2b37daac77cf76053adce26c5d20b1f4d348cc8fb2049ade1c8a"
   url: https://schools.utah.gov/cte/educatorendorsements.php
   format: html
   citation: USBE, CTE Educator Endorsements page
@@ -1082,6 +1108,7 @@ sources:
     testing and the CTE Orientation course.
   jurisdiction: utah
 - id: watch-ut-usbe-admin-rules
+  sha256: "6d6103db4d2b735701a1a351486d209ce5afbf5602f5b19486f93601f3f3486a"
   url: https://schools.utah.gov/adminrules/index.php
   format: html
   citation: USBE, Administrative Rules index (Effective Education Rules)
@@ -1097,6 +1124,7 @@ sources:
     or out by subject).'
   jurisdiction: utah
 - id: watch-ut-usbe-rules-in-process
+  sha256: "4241374c480cbb59b4a383f462a356d1d3347eec26fc3342e18ab2bff54322bc"
   url: https://schools.utah.gov/adminrules/administrativerules/rulesinprocess.php
   format: html
   citation: USBE, Rules in Process
@@ -1111,6 +1139,7 @@ sources:
     An amendment becoming effective changes the seeded text.
   jurisdiction: utah
 - id: watch-ut-usbe-documents-incorporated
+  sha256: "66951827babc53336005e14453838b44f78bcf0260cb50bc09e9712a166ffa7d"
   url: https://schools.utah.gov/adminrules/administrativerules/documentsincorporated.php
   format: html
   citation: USBE, Documents Incorporated by Reference

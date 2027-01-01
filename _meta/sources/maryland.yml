@@ -635,6 +635,7 @@ sources:
   why_relevant: The state's Perkins V plan is the document every state comparison starts from. Maryland's regulation incorporates
     the plan by reference, so its text is binding.
 - id: watch-md-ed-sections
+  sha256: "2121eeec5c374ab2c97e2fe8f8cd466d630b601554942b8669e2b6f92303a39f"
   url: https://mgaleg.maryland.gov/mgawebsite/api/Laws/GetSections?articleCode=ged&enactments=false
   format: json
   citation: 'General Assembly, Annotated Code of Maryland, Education Article: list of sections'

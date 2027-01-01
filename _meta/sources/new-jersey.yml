@@ -671,6 +671,7 @@ sources:
   currency_note: Fetched on 2026-12-04 through the link NJDOE's 'Contracting with a District Board of Education' page prints. The
     memo prints its date (June 1, 2024) in its header, not as an effective date.
 - id: nj-njsa-title-18a-county-vocational-schools
+  sha256: "167cb4af1cff5db866b8fb48b3e400383040216880e432d21c16010593f7a6ee"
   url: https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu
   format: html
   citation: N.J.S.A. 18A:54-2, 18A:54-5 et seq., 18A:54-12, 18A:54-20.1, 18A:54-23.4 and 18A:54-24
@@ -774,6 +775,7 @@ sources:
   currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 62,411 bytes, an Excel 2007+ workbook;
     visible sheets: Postsecondary College CTE Progr).'
 - id: nj-clna-summary-form
+  sha256: "e9dd98fc4c10cbf49032e65cc22c8d8613ec434b2ef90ce27921a1b8cd56e275"
   url: https://www.nj.gov/education/cte/perkins/docs/clnasummaryform.docx
   format: docx
   citation: 'NJDOE Office of Career Readiness, Form B: Comprehensive Local Needs Assessment Summary'
@@ -795,6 +797,7 @@ sources:
   why_relevant: The required summary form a Perkins grantee uploads with its local application after the Comprehensive Local Needs
     Assessment.
 - id: watch-nj-doe-perkins-page
+  sha256: "1b4d52c11d3fe6f39a03a87d95038136c2702df65444fadbb68bde1833cdca5b"
   url: https://www.nj.gov/education/cte/perkins/index.shtml
   format: html
   citation: NJDOE, Perkins V page
@@ -810,6 +813,7 @@ sources:
     State-determined levels, the Comprehensive Local Needs Assessment guide and form, the guidelines on allowable costs and the
     office hours. A new plan, a new levels table or a new guide shows up here first.'
 - id: watch-nj-doe-perkins-revisions
+  sha256: "9829fdf60515e14fccaf704d6e3cad1e66779bf6f43512ca63dc56432d1fad64"
   url: https://www.nj.gov/education/cte/perkins/publiccomment.shtml
   format: html
   citation: NJDOE, Revisions to Perkins V New Jersey State Plan (Performance Targets)
@@ -825,6 +829,7 @@ sources:
     public comment before the April 30, 2026 submission. A proposal is not in force, so it is watched, not held: its final levels
     will replace the FY 26 table.'
 - id: watch-nj-doe-code-current-rules
+  sha256: "7214742d2379011c74d508d022a1afbc90d97f996a23f4954902645d58f7440f"
   url: https://www.nj.gov/education/code/current/index.shtml
   format: html
   citation: NJDOE, Current Rules (Title 6A)
@@ -839,6 +844,7 @@ sources:
   why_relevant: 'The rule index: every chapter of N.J.A.C. Title 6A in effect, with its sunset and posting dates (chapter 19 sunsets
     6/5/27). Every row is reconciled in left_out or seeded.'
 - id: watch-nj-doe-code-proposed-rules
+  sha256: "e6adb1551659d8df7232eaf84a9f19cb40c2194de392cc6f7e534e4f077bc3a1"
   url: https://www.nj.gov/education/code/proposed/index.shtml
   format: html
   citation: NJDOE, Proposed Rules (current)
@@ -854,6 +860,7 @@ sources:
     of 6A:9B or 6A:8 would show here first (its one row when fetched on 2026-12-04 was chapter 10, Educator Effectiveness, not
     CTE).'
 - id: watch-nj-doe-cte-certification
+  sha256: "be89249e001a32d9b46a375348ee22749c728e4d9e20892e650b8b8fd48155a0"
   url: https://www.nj.gov/education/certification/cte/index.shtml
   format: html
   citation: NJDOE, Career and Technical Education (CTE) Teachers
@@ -868,6 +875,7 @@ sources:
   why_relevant: 'The index of CTE teacher certification: the traditional and alternate routes and the candidate pages (the endorsement
     crosswalk and the approved teaching experience substitutes are seeded).'
 - id: watch-nj-doe-postsecondary-college-cte
+  sha256: "90b407eb53f47d76920ddbe227b21c2c77e219c5c080518d8e2c95263d9e8b19"
   url: https://www.nj.gov/education/cte/postsec/pcollegecte/
   format: html
   citation: NJDOE, Postsecondary College CTE Programs
@@ -882,6 +890,7 @@ sources:
   why_relevant: 'The page for the county colleges'' Perkins-eligible programs: its statement of how Perkins eligibility is determined
     and the link to the list (the stub nj-perkins-eligible-college-programs).'
 - id: watch-nj-doe-private-career-schools
+  sha256: "f3a7abee251dfb5e5786fe008cadc820ca39398228b421649e418e28a1d503e8"
   url: https://www.nj.gov/education/cte/postsec/ppcs/
   format: html
   citation: NJDOE, Postsecondary Private Career Schools
@@ -896,6 +905,7 @@ sources:
   why_relevant: 'The page for private career school approval: which approvals are NJDOE''s under N.J.A.C. 6A:19-7.1 and which are
     the Department of Labor''s under N.J.A.C. 12:41, and the links to the rules and the unit''s resources.'
 - id: watch-nj-doe-work-based-learning
+  sha256: "754898c49e50af78c6501e8fb3c961a3da0366a75e177cb7887afad7813fb340"
   url: https://www.nj.gov/education/cte/secondary/wbl/
   format: html
   citation: NJDOE, Work-Based Learning

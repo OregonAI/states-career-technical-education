@@ -1101,6 +1101,7 @@ sources:
     Added Codes for FY28; Deleted Codes for FY28). The workbook''s tabs for fiscal year 2028 (''Added Codes for FY28'' and ''Deleted Codes
     for FY28'') are read with the rest; the Department''s page labels its FY28 matrix a draft.'
 - id: oh-ode-cte-36-form
+  sha256: "9b08382d3b593a649920b68413412a97e665ec4ad99c92e7bf71bb96ed41dfb4"
   url: https://education.ohio.gov/getattachment/Topics/Career-Tech/start-a-new-cte-program/CTE-Teacher-Prep-and-Licensure/CTE-36-Qualification-Evaluation-Form.pdf.aspx?lang=en-US
   format: pdf
   citation: Ohio Department of Education and Workforce, CTE-36 Qualification Evaluation Form
@@ -1121,6 +1122,7 @@ sources:
   why_relevant: The form a district uses to evaluate a career-technical teacher candidate's qualifications for a provisional or
     supplemental license.
 - id: oh-ode-panel-of-experts-form
+  sha256: "fff195e2d677ed4802fc2d2902ae4b01a96c0ba1373c12b8d4a759221002686a"
   url: https://education.ohio.gov/getattachment/Topics/Career-Tech/start-a-new-cte-program/CTE-Teacher-Prep-and-Licensure/Panel-of-Experts.pdf.aspx?lang=en-US
   format: pdf
   citation: Ohio Department of Education and Workforce, Panel of Experts Review Form
@@ -1140,6 +1142,7 @@ sources:
     the licensure guide describes the panel process.'
   why_relevant: The form on which a panel of experts validates a career-technical teacher candidate's equivalent work experience.
 - id: oh-sboe-ctwd-licenses
+  sha256: "7a0e4108176af97597ca774238ea66f8e85978d049dce6687263a311f5687c7e"
   url: https://sboe.ohio.gov/educator-licensure/licensure-pathways/career-technical-workforce-development-(CTWD)-licenses
   format: html
   citation: State Board of Education of Ohio, Career-Technical Workforce Development (CTWD) Licenses page
@@ -1161,6 +1164,7 @@ sources:
   why_relevant: The State Board of Education's instructions for applying for a career-technical workforce development teaching
     license; the Department's Career Tech Teacher Preparation and Licenses page points teachers to it for the CTE-37 process.
 - id: watch-oh-ode-perkins-plan
+  sha256: "7aedab52857351eca4ffb16edaabd74f29ac0e444721c67b269e5c1b1ed6da90"
   url: https://education.ohio.gov/Topics/Career-Tech/CTE-Data-and-Accountability/Perkins-V-State-Plan
   format: html
   citation: Ohio Department of Education and Workforce, Perkins V State Plan page
@@ -1191,6 +1195,7 @@ sources:
   why_relevant: 'The combined plan''s index on the DOL portal: its table of contents links the four Perkins nodes held as oh-perkins-plan-a
     to oh-perkins-plan-d. A new modification or a new Perkins node shows up here first.'
 - id: watch-oh-oac-3301-61
+  sha256: "67ce9241646a2aae061f532a1904269ec4275c204e922320adee29877d32f720"
   url: https://codes.ohio.gov/ohio-administrative-code/chapter-3301-61
   format: html
   citation: Ohio Administrative Code chapter 3301-61, Vocational Education (rule index)
@@ -1205,6 +1210,7 @@ sources:
   why_relevant: 'The rule index of the Department''s Vocational Education chapter: rules 3301-61-02, 3301-61-03 and 3301-61-06
     (all seeded). A new or rescinded rule shows up here.'
 - id: watch-oh-oac-3302-24
+  sha256: "e3c80fd74a79a6ca235126484368edd17aeb1fb9bb6f765c64044c37de0e19c2"
   url: https://codes.ohio.gov/ohio-administrative-code/chapter-3302-24
   format: html
   citation: Ohio Administrative Code chapter 3302-24, Licensing and Education Programs (rule index)
@@ -1219,6 +1225,7 @@ sources:
   why_relevant: The State Board of Education's licensing rule index; rule 3302-24-22 (career-technical workforce development teaching
     licenses) is the CTE rule in it and is seeded.
 - id: watch-oh-ode-career-tech
+  sha256: "496ab6b0a427a975ddcb213b9db680e6cfc350bb44ac1184b938887cb21e8af3"
   url: https://education.ohio.gov/Topics/Career-Tech
   format: html
   citation: Ohio Department of Education and Workforce, Career Tech page
@@ -1233,6 +1240,7 @@ sources:
   why_relevant: 'The Department''s CTE hub: links the start-a-program steps, the career fields, program enhancements, planning,
     funding and accountability, standards and licensure, and contacts (every link reconciled in left_out or seeded).'
 - id: watch-oh-ode-planning-funding
+  sha256: "98fc61ecccaf9da633a2b92f3956b7dbfc70d929a9b6b39940f099a7659563a0"
   url: https://education.ohio.gov/Topics/Career-Tech/Planning-Funding-and-Accountability
   format: html
   citation: Ohio Department of Education and Workforce, Planning, Funding and Accountability page
@@ -1247,6 +1255,7 @@ sources:
   why_relevant: The index of size, scope and quality, CTAG/ITAG weighting, the Perkins V plan, CTE-26, the Innovative Pathway
     program, the program matrix and quality program review.
 - id: watch-oh-ode-standards-licensure
+  sha256: "748f8a1eb59657c59c4e94fe9ca7a860a942c8eb2767ccda40e88d8a3bb7e50e"
   url: https://education.ohio.gov/Topics/Career-Tech/Standards-Assessments-and-Licensure
   format: html
   citation: Ohio Department of Education and Workforce, Standards, Assessments and Licensure page
@@ -1261,6 +1270,7 @@ sources:
   why_relevant: The index of career-technical articulation verification, content standards revision, the assessment system, teacher
     preparation and licensure and middle grade programming.
 - id: watch-oh-ode-career-fields
+  sha256: "fa3af8d95d7bc71a6cca70359474aa737122f04ec1e4f052fe8f1d32430702d1"
   url: https://education.ohio.gov/Topics/Career-Tech/Career-Fields
   format: html
   citation: Ohio Department of Education and Workforce, Career Fields page
@@ -1275,6 +1285,7 @@ sources:
   why_relevant: The index of Ohio's 17 listed career fields, each page carrying its technical content standards, course titles
     and outlines (not seeded; see left_out).
 - id: watch-oh-ctpd-map
+  sha256: "f7baefe1d3a5dfd13aa612460d5867d558ae85ef602682cee8dc56764fd92acd"
   url: https://education.ohio.gov/Topics/Finance-and-Funding/School-Payment-Reports/State-Funding-For-Schools/Career-Tech-Planning-and-Funding
   format: html
   citation: Ohio Department of Education and Workforce, Career-Technical Education Perkins Planning and Funding page

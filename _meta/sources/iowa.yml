@@ -570,6 +570,7 @@ sources:
   currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 306,106 bytes, an Excel 2007+ workbook;
     visible sheets: Purpose; Tier 1; Tier 2; Tier 3; New for 2026-2027).'
 - id: ia-secondary-cte-self-study-template
+  sha256: "f4213e8fb86d175f8b16f42a93129b81d870b84ea7e625136b2367cbb417e717"
   url: https://docs.google.com/document/d/1hMl6fyFllHi75bRy8tQOHTgRZK4G5LUAXF_ApuKjG_s/copy
   format: html
   citation: Iowa Department of Education, Secondary Career and Technical Education Program Self-Study Template

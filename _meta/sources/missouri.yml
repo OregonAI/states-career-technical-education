@@ -651,6 +651,7 @@ sources:
     currency_note: Read from the PDF DESE's page 'Secondary CCQI Document' links, fetched through the Fetcher on 2026-12-04 (footer
       'Secondary Revised 2025'). The rubrics and Appendices A and B are the tool's own guidance; the binding part is Appendix C.
   - id: mo-perkins-v-state-plan
+    sha256: "290296dcc292833a54f9bb1405f016a0bc440701d6b5bf99023885d7b6215e1a"
     url: https://dese.mo.gov/sites/g/files/zuston521/files/media/pdf/2026/08/Perkins-V-Plan_AOD.pdf
     format: pdf
     citation: Missouri Perkins V State Plan, FY 2019-23 (U.S. Department of Education, Office of Career, Technical, and Adult Education)
@@ -852,6 +853,7 @@ sources:
     why_relevant: Sets the certification requirements for the career education certificate named in the title; the table of contents
       of the chapter file lists it as 5 CSR 20-400.690.
   - id: mo-eo-25-16
+    sha256: "ff3302fcd90aa7de1c316ab42d39bace7aee0938938b0c803df501cdd8bdf4ac"
     url: https://www.sos.mo.gov/library/reference/orders/2025/eo16
     format: html
     citation: Executive Order 25-16 (Governor Mike Kehoe, January 28, 2025)
@@ -880,6 +882,7 @@ sources:
       errors ('arid' for 'and', 'modem' for 'modern', 'm.' for 'III.', 'WI1NESS'), so it is not a faithful text either. Fetched
       2026-12-04.
   - id: mo-form-cte-program-application
+    sha256: "437905f9131186eaf00b2b044cf05ec04d0371694eea31e3a532ddf16ac749fc"
     url: https://dese.mo.gov/media/pdf/cte-program-application
     format: pdf
     citation: Application For Approval of Career and Technical Education Programs Secondary/Adult Only (Revised 2025)
@@ -897,6 +900,7 @@ sources:
     stub_reason: 'A form or blank application: forms and blank templates are kept as stubs (docs/spec.md, Scope, Out). The page
       DESE prints for it was not read into a document.'
   - id: mo-form-cte-new-program-expansion
+    sha256: "da56e3e3e5a8f7209d370f3305b46993ece6e1a6353ab40f50131950bcae91e9"
     url: https://dese.mo.gov/media/pdf/cte-new-program-or-career-pathway-expansion-form
     format: pdf
     citation: Career & Technical Education New/Expansion Program Form
@@ -915,6 +919,7 @@ sources:
     stub_reason: 'A form or blank application: forms and blank templates are kept as stubs (docs/spec.md, Scope, Out). The page
       DESE prints for it was not read into a document.'
   - id: mo-form-postsecondary-program-approval
+    sha256: "1866e8b953e27d836f952b3ef5f2a3a8effbb05c9db2c0126ccc875ddb6cd00c"
     url: https://dese.mo.gov/media/pdf/mo5002686
     format: pdf
     citation: Postsecondary Career Education Program Approval Request
@@ -931,6 +936,7 @@ sources:
     stub_reason: 'A form or blank application: forms and blank templates are kept as stubs (docs/spec.md, Scope, Out). The page
       DESE prints for it was not read into a document.'
   - id: watch-mo-dese-perkins-act
+    sha256: "9c12f89cbb14f2fd969bb058bf9f248e687034b8baeb0bbe042cb9195c024a41"
     url: https://dese.mo.gov/college-career-readiness/career-education/perkins-act
     format: html
     citation: Perkins Act
@@ -945,6 +951,7 @@ sources:
       local application documents. The drift run watches it.'
     watch_only: true
   - id: watch-mo-dese-perkins-state-plan
+    sha256: "9adc9ea7adebeaca0205c6475cdc077541168baa2fb07300badf846bd0a116bd"
     url: https://dese.mo.gov/college-career-readiness/career-education/perkins-act/state-plan
     format: html
     citation: State Plan
@@ -959,6 +966,7 @@ sources:
       it for a new plan.
     watch_only: true
   - id: watch-mo-dese-career-education
+    sha256: "045f000004e84001ffc484e78d9074fd68dca1ff8a7984b28baf8584befb64ac"
     url: https://dese.mo.gov/college-career-readiness/career-education
     format: html
     citation: Career and Technical Education
@@ -973,6 +981,7 @@ sources:
       documents.
     watch_only: true
   - id: watch-mo-dese-ccqi
+    sha256: "9b9ad874d8d6cb25f9c54dbe3b0c0af19f1d28635d194a9814bf8ad8d12643ea"
     url: https://dese.mo.gov/college-career-readiness/career-education/common-criteria-and-quality-indicators-ccqi
     format: html
     citation: CCQI
@@ -986,6 +995,7 @@ sources:
     why_relevant: Links the secondary and postsecondary Common Criteria and Quality Indicators documents and their FAQ.
     watch_only: true
   - id: watch-mo-dese-program-management
+    sha256: "d8c541634912d03955ce0334d624ed221600a85242e87d2fa7add6352801d87a"
     url: https://dese.mo.gov/college-career-readiness/career-education/program-management-accountability-finance
     format: html
     citation: Program Management, Accountability, & Finance
@@ -1000,6 +1010,7 @@ sources:
       finance and forms pages.
     watch_only: true
   - id: watch-mo-dese-admin-rules
+    sha256: "0ea20968f4a873bd7adb5e93d22513f52d41db05383a015ad4a83b6a8a6b24ee"
     url: https://dese.mo.gov/governmental-affairs/dese-administrative-rules
     format: html
     citation: DESE Administrative Rules
@@ -1013,6 +1024,7 @@ sources:
     why_relevant: 'DESE''s rules page: Code of State Regulations, the Missouri Register and incorporated-by-reference materials.'
     watch_only: true
   - id: watch-mo-dese-incorporated-reference
+    sha256: "09d19919af5b263068c6b9b4dc2f7ece2d6b1de3ac9d4c95a9cb85945f360fd3"
     url: https://dese.mo.gov/governmental-affairs/dese-administrative-rules/incorporated-reference-materials
     format: html
     citation: Incorporated By Reference Materials
@@ -1027,6 +1039,7 @@ sources:
       for Career Education for 5 CSR 20-200.160.
     watch_only: true
   - id: watch-mo-sos-5-csr
+    sha256: "588f46a17db0962ecc0557b36b83ab6bcc35fe3c82482c7d33f752459d32de26"
     url: https://www.sos.mo.gov/adrules/csr/current/5csr/5csr
     format: html
     citation: Title 5 CSR index
@@ -1041,6 +1054,7 @@ sources:
       Readiness and 20-400 Office of Educator Quality hold the CTE rules).
     watch_only: true
   - id: watch-mo-dese-executive-orders
+    sha256: "8123fb996dcde5cb8524ca47574b93c8ea4a8902bcbcf21ebd6825d44dac3346"
     url: https://dese.mo.gov/governor-kehoe-executive-orders
     format: html
     citation: Executive Orders
@@ -1054,6 +1068,7 @@ sources:
     why_relevant: DESE's list of the Governor's executive orders that affect it.
     watch_only: true
   - id: watch-mo-sos-executive-orders
+    sha256: "448ece5296861f2473fdd6059d607c287a0eca82135ec790bf96d527d44110be"
     url: https://www.sos.mo.gov/library/reference/orders/default
     format: html
     citation: Governor's Executive Orders
@@ -1067,6 +1082,7 @@ sources:
     why_relevant: The Secretary of State's index of the Governor's executive orders by year.
     watch_only: true
   - id: watch-mo-dese-public-school-laws
+    sha256: "73111444e35f50840fc9a8f6ed7ae4a25971ea4538369d8428907067ccf70151"
     url: https://dese.mo.gov/governmental-affairs/public-school-laws-missouri
     format: html
     citation: Public School Laws of Missouri
@@ -1080,6 +1096,7 @@ sources:
     why_relevant: DESE's list of the Revised Statutes of Missouri chapters that hold the public school laws.
     watch_only: true
   - id: watch-mo-revisor-ch161
+    sha256: "b4424b81b18be9a59012301b31f0bdd73c53945e9496b4f0c7be3a6712f50083"
     url: https://revisor.mo.gov/main/OneChapter.aspx?chapter=161
     format: html
     citation: RSMo chapter 161
@@ -1094,6 +1111,7 @@ sources:
       new or repealed section.
     watch_only: true
   - id: watch-mo-revisor-ch162
+    sha256: "c3eb56954e57c0220be2eacf5a5be4fdb17bb72f0b088b0f008889213f6ce4c8"
     url: https://revisor.mo.gov/main/OneChapter.aspx?chapter=162
     format: html
     citation: RSMo chapter 162
@@ -1108,6 +1126,7 @@ sources:
       new or repealed section.
     watch_only: true
   - id: watch-mo-revisor-ch167
+    sha256: "977ed8fd517995b2db4c2aaf3c8815b61bf8a81dbcb5ac16e34b96045f82f56b"
     url: https://revisor.mo.gov/main/OneChapter.aspx?chapter=167
     format: html
     citation: RSMo chapter 167
@@ -1122,6 +1141,7 @@ sources:
       new or repealed section.
     watch_only: true
   - id: watch-mo-revisor-ch170
+    sha256: "8b28d84d2c02a2445db635022aeef7de198113fa07fc3a1646b5e71680eb23d5"
     url: https://revisor.mo.gov/main/OneChapter.aspx?chapter=170
     format: html
     citation: RSMo chapter 170
@@ -1136,6 +1156,7 @@ sources:
       new or repealed section.
     watch_only: true
   - id: watch-mo-revisor-ch178
+    sha256: "273bdc1d77a4a26a846db2d3bf8ee44f30436ef89c7f07becc7e3f339cb39453"
     url: https://revisor.mo.gov/main/OneChapter.aspx?chapter=178
     format: html
     citation: RSMo chapter 178

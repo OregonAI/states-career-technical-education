@@ -27,6 +27,7 @@
 # "work-based learning").
 sources:
 - id: nc-perkins-plan
+  sha256: "d8dcbb9fe442058b622906517f6c34b4abcf866bc0c5dd2560a043e0f74b1eb7"
   url: https://cte.ed.gov/pcrn/explorer
   format: html
   citation: North Carolina Perkins V State Plan, 2024-2027 (collaborative plan of NCDPI and NCCCS)
@@ -262,6 +263,7 @@ sources:
     Acceptance and Statement of Assurances (not public). Owner decision: whether a handbook whose binding instrument is not public is a
     procedure for this corpus (see the report).'
 - id: nc-sbe-policy-cted-004
+  sha256: "180231413067ecd56e4044550c219a4e8900aa37d96b9a27a5382e8817ea8194"
   url: https://simbli.eboardsolutions.com/ePolicy/policy.aspx?PC=CTED-004&Sch=10399&S=10399&C=&RevNo=2.85&T=A&Z=P&St=ADOPTED&PG=6&SN=true
   format: html
   citation: State Board of Education Policy CTED-004
@@ -283,6 +285,7 @@ sources:
   why_relevant: The State Board's policy that sets the CTE licensure policies and procedures the Fiscal and Policy Guide's Appendix B (Licensure
     Requirements) and Appendix J (adjunct work experience criteria) apply.
 - id: nc-hs-cc-cte-articulation-policies
+  sha256: "e81fdba4ae61a7a912664e83cd4c7fd30284c2360dcf67573644db026a121bac"
   url: https://wordpress.nccommunitycolleges.edu/wp-content/uploads/2026/06/Articulation-Agreement-Policies-Final-11-30-22.pdf
   format: pdf
   citation: NCCCS and NCDPI, North Carolina High School to Community College Career and Technical Education (CTE) Articulation Agreement - Policies (November 2022)
@@ -305,6 +308,7 @@ sources:
   why_relevant: 'The CTE-only articulated credit rules (spec, Boundaries: CTE-only dual and articulated credit rules stay here) for the high
     school courses that earn community college credit on enrolment within two years of graduation.'
 - id: watch-nc-dpi-cte
+  sha256: "4b643e690e25e4bde8b5b6e2f2deb6be850f79f95711b2b2eca62d864a1f9dcd"
   url: https://www.dpi.nc.gov/districts-schools/classroom-resources/career-and-technical-education
   format: html
   citation: NCDPI, Career and Technical Education page
@@ -320,6 +324,7 @@ sources:
     learning, credentials and reporting, CTE grants, professional development, regional services, special populations); every sub-page
     link was read and reconciled in this file. It links no Perkins plan.'
 - id: watch-nc-dpi-cte-curriculum
+  sha256: "894e9250945e1a02ab2d932733c27e2c5a5f1553828ef73e52fcb830e9bff614"
   url: https://www.dpi.nc.gov/districts-schools/classroom-resources/career-and-technical-education/curriculum
   format: html
   citation: NCDPI, CTE Curriculum page
@@ -333,6 +338,7 @@ sources:
   watch_only: true
   why_relevant: The page that posts the CTE Course Inventory editions (2026-27 and 2027-28 on 2026-12-04); a new edition shows here first.
 - id: watch-nc-dpi-cte-regional-services
+  sha256: "2f83cce5753bfd8a9c0750c46d3724193f0ae8fee9094d3d8ec1eb7316f83656"
   url: https://www.dpi.nc.gov/districts-schools/classroom-resources/career-and-technical-education/regional-services
   format: html
   citation: NCDPI, CTE Regional Services page
@@ -346,6 +352,7 @@ sources:
   watch_only: true
   why_relevant: The page that posts the Fiscal and Policy Guide (August 2026 on 2026-12-04, updated each January and August per the guide's change log).
 - id: watch-nc-ncccs-perkins-grant
+  sha256: "73cffced5976ae8438604dc5568e264ee201ab3fe8d333a0cf54fbe3aca14798"
   url: https://nccommunitycolleges.edu/college-faculty-staff/federal-programs/perkins-grant
   format: html
   citation: NCCCS, Perkins Grant Administration page
@@ -360,6 +367,7 @@ sources:
   watch_only: true
   why_relevant: 'NCCCS''s page for the postsecondary Perkins grant: the handbook, the grant management documents, compliance guidance, the CLNA, the Local Application and Local Plan and Budget, and programs of study. A new handbook version or a state plan link shows here.'
 - id: watch-nc-ncccs-state-board-code
+  sha256: "603bdace866fdf2723b4a86059587ec776d80176931db49dd3736387c862cad5"
   url: https://www.nccommunitycolleges.edu/about-us/state-board/state-board-code/
   format: html
   citation: NCCCS, State Board of Community Colleges Code page
@@ -373,6 +381,7 @@ sources:
   watch_only: true
   why_relevant: The page that posts the Code PDF (ENTIRE-CODE-01NOV26 on 2026-12-04); a new Code edition shows here.
 - id: watch-nc-gs-115c-sections
+  sha256: "df3c1d45ec3e5848ac59a12dc3b1264d79f941e20624b7f92ca3366ea9b77888"
   url: https://www.ncleg.gov/Laws/GeneralStatuteSections/Chapter115C
   format: html
   citation: N.C. General Statutes, Chapter 115C section list
@@ -387,6 +396,7 @@ sources:
   why_relevant: The General Assembly's list of every section and article of Chapter 115C, with the Article and section PDF addresses; a new or
     renamed section in Article 10 or Article 6C, or a new CTE section elsewhere in the chapter, shows here.
 - id: watch-nc-gs-115d-sections
+  sha256: "df213dd307f669d0e009e91d3fa62c449a2114c78b80e3cfc0b34edde87328b7"
   url: https://www.ncleg.gov/Laws/GeneralStatuteSections/Chapter115D
   format: html
   citation: N.C. General Statutes, Chapter 115D section list

@@ -428,6 +428,7 @@ sources:
   why_relevant: 'The U.S. Secretary of Education''s approval of the District''s new four-year state plan for FY 2024-2027 (July 9, 2024), bound at the end of OSSE''s PDF: the evidence that the plan is in
     force, and the reminder that approval is not a civil rights determination (Methods of Administration).'
 - id: dc-perkins-plan-app-b
+  sha256: "3b18256fb72e75e1f6074a7d48bbf1480aeaa56ef53c8552b64ed936935e2c48"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
   format: pdf
   citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), Appendix B
@@ -452,6 +453,7 @@ sources:
   - level-middle-grades
   why_relevant: 'The plan''s example of the course-level standards package OSSE requires for each state-approved program of study (here, Culinary Arts: Program of Study Standards).'
 - id: dc-perkins-plan-app-i
+  sha256: "3b18256fb72e75e1f6074a7d48bbf1480aeaa56ef53c8552b64ed936935e2c48"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20State%20Plan%20Final%207.9.24.pdf
   format: pdf
   citation: District of Columbia Perkins V State Plan, FY 2024-27 (OSSE, May 10, 2024; approved by the U.S. Secretary of Education July 9, 2024), Appendix I
@@ -474,6 +476,7 @@ sources:
   - level-middle-grades
   why_relevant: The Mayor's letter of May 10, 2024 supporting the plan and submitting it to the Secretary of Education (the Governor's joint signature the cover page refers to).
 - id: dc-perkins-plan-portal
+  sha256: "476451838b54d73511fc8695571312a58b2ff7648a1c23407b6085db80bc579c"
   url: https://perkins.ed.gov/
   format: html
   citation: District of Columbia Perkins V State Plan, assurances and certifications, and current budget, as filed in the Perkins Web Portal
@@ -496,6 +499,7 @@ sources:
   why_relevant: The signed assurances and certifications and the budget as filed are required parts of the plan submission (federal Plan Guide) that OSSE's PDF prints only as the Guide's unsigned wording
     (check boxes empty) and a FY 2025 budget form.
 - id: dc-dcmr-5-a70
+  sha256: "2d0a12374d7310fcbca386a4c3cd90cfe8b965f39bc6ae19aaab36c98b427de8"
   url: https://www.dcregs.dc.gov/Common/DCMR/RuleList.aspx?ChapterNum=5-A70
   format: html
   citation: 5-A DCMR chapter 70 (§§ 7000 to 7099)
@@ -516,6 +520,7 @@ sources:
   why_relevant: 'OSSE''s rules for the CTE grant program and fund that D.C. Code §§ 38-2611 and 38-2612 require: general provisions, the fund, application requirements, grant award notification, accountability
     and reporting, termination or remedial procedures and definitions (7 sections, effective 12/19/2014, final rulemaking at 61 DCR 12775).'
 - id: dc-osse-form-pos-template
+  sha256: "c0c63900c1c3fcb7b5aadabaee5a0acd796d9468a5021f2cf2e171f50274bd3d"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/Program%20of%20Study%20Template.docx
   format: docx
   citation: OSSE, Program of Study Template
@@ -533,6 +538,7 @@ sources:
   - level-secondary
   why_relevant: Listed on OSSE's Carl D. Perkins Application Forms page as a form LEAs complete for Perkins funding and program approval.
 - id: dc-osse-form-principal-attestation
+  sha256: "143ee8dd1f5233ee3c3a9e6b47a5dcb222631caace0af95419ba377c1a8da54b"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/Perkins%20Principal%20Attestation_0.docx
   format: docx
   citation: OSSE, Perkins Principal Attestation
@@ -550,6 +556,7 @@ sources:
   - level-secondary
   why_relevant: Listed on OSSE's Carl D. Perkins Application Forms page as a form LEAs complete for Perkins funding and program approval.
 - id: dc-osse-form-cte-program-matrix
+  sha256: "c0b7bddc52635dcc26ce0f12c25341acae686938cd9d52305d726667d2d5800c"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20Program%20Matrix.docx
   format: docx
   citation: OSSE, CTE Program Matrix
@@ -567,6 +574,7 @@ sources:
   - level-secondary
   why_relevant: Listed on OSSE's Carl D. Perkins Application Forms page as a form LEAs complete for Perkins funding and program approval.
 - id: dc-osse-form-program-availability
+  sha256: "bf787e75ec3dbdddc2a9a2f047262b27810a2b03c84909917c4e7e175933fff3"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/GY%2018-19%20Program%20Availability.xlsx
   format: xlsx
   citation: OSSE, GY 18-19 Program Availability
@@ -584,6 +592,7 @@ sources:
   - level-secondary
   why_relevant: Listed on OSSE's Carl D. Perkins Application Forms page as a form LEAs complete for Perkins funding and program approval.
 - id: dc-osse-form-course-sequence-chart
+  sha256: "ab817316fb714056c033220a572b898589002074563004dbe3b754eff735548e"
   url: https://osse.dc.gov/sites/default/files/dc/sites/osse/publication/attachments/CTE%20Course%20Sequence%20Chart.xlsx
   format: xlsx
   citation: OSSE, CTE Course Sequence Chart
@@ -810,6 +819,7 @@ sources:
   currency_note: A 4-page PDF whose pages are footed 'March 2018' and 'February 2018'. It is the one of OSSE's 2012-2018 administration documents listed on the Perkins forms page that sets a rule with no
     end date of its own (the others are year-bound or Perkins IV five-year documents, see left_out). Whether it is still applied is UNVERIFIED.
 - id: watch-dc-osse-cte-state-plan-page
+  sha256: "191c296488c61baef29353040873b3cce6da3b2de97e8640ac3f4cd37312318c"
   url: https://osse.dc.gov/publication/cte-state-plan
   format: html
   citation: OSSE, CTE State Plan
@@ -822,6 +832,7 @@ sources:
   - governance
   why_relevant: 'The plan page of record: one link, the ''CTE State Plan'' PDF (dated Friday, May 10, 2024). A new plan, a restated plan or an approved revision shows up here first.'
 - id: watch-dc-osse-perkins-application-forms-page
+  sha256: "22d3d057cb60fb8f0f38f40535b95eee154a697e48e903f16f8db3399d04cfd3"
   url: https://osse.dc.gov/publication/carl-d-perkins-application-forms
   format: html
   citation: OSSE, Carl D. Perkins Application Forms
@@ -847,6 +858,7 @@ sources:
   - governance
   why_relevant: The District's current WIOA plan node. It prints no Perkins partner program today; a Perkins section appearing here would put the plan of record in the DOL portal (spec, Perkins plans 4).
 - id: watch-dc-dcmr-5-a-chapters
+  sha256: "f590cae0702198dbbec1966fbd2d9f810a6da2ec242001066d9cc2301775626f"
   url: https://www.dcregs.dc.gov/Common/DCMR/ChapterList.aspx?subtitleNum=5-A
   format: html
   citation: 5-A DCMR chapter list

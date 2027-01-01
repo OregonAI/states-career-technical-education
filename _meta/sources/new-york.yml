@@ -145,6 +145,7 @@ sources:
     section_start: C. FISCAL RESPONSIBILITY
     section_end_before: 'PART D: ACCOUNTABILITY FOR RESULTS'
 - id: ny-perkins-plan-d
+  sha256: "54515eeb2b7f6df3d3a7fa385adef178b4881c215d01463b02638604c50cb2e8"
   url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/final-revised-perkins-v-new-york-states-four-year-plan.pdf
   format: pdf
   citation: 'New York State Perkins V Plan: 2020-21 to 2023-2024, Part D'
@@ -1158,6 +1159,7 @@ sources:
   why_relevant: The Department's table of each recipient's 2026-27 secondary Perkins allocation, with the formula's source.
   jurisdiction: new-york
 - id: ny-perkins-application-form-2026-27
+  sha256: "04d4a183bbe71e725c9acd449bdf0b3fceec2efe5cabd525ac905e094f8e41ba"
   url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/2026-2027-secondary-perkins-application.docx
   format: docx
   citation: NYSED, 2026-27 Perkins Application
@@ -1174,6 +1176,7 @@ sources:
   why_relevant: A form the Department requires of Perkins applicants (2026-27 Perkins Application).
   jurisdiction: new-york
 - id: ny-perkins-application-form-adult-2026-27
+  sha256: "4a01d674611a71ad45e02f6c495ca3d9831c9bae4d7b798f08a30cf2316dc91c"
   url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/2026-2027-adult-perkins-application.docx
   format: docx
   citation: NYSED, 2026-27 Adult Perkins Application
@@ -1190,6 +1193,7 @@ sources:
   why_relevant: A form the Department requires of Perkins applicants (2026-27 Adult Perkins Application).
   jurisdiction: new-york
 - id: ny-perkins-final-narrative-template-2025-26
+  sha256: "3faef827c31a9c86ee0c438cf2a72945a141fbeb067f00296b24225f5ce23cac"
   url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/2025-2026-final-narrative-template.docx
   format: docx
   citation: NYSED, 2025-26 Final Narrative Template
@@ -1206,6 +1210,7 @@ sources:
   why_relevant: A form the Department requires of Perkins applicants (2025-26 Final Narrative Template).
   jurisdiction: new-york
 - id: ny-perkins-clna-workbook-2025-26
+  sha256: "910421db9b90eaaa7d357227eedb2f74bb72ceebbb3a1998a7e8a90332aaa149"
   url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/2025-26-comprehensive-local-needs-assessment-workbook.xlsx
   format: xlsx
   citation: NYSED, 2025-26 Comprehensive Local Needs Assessment Workbook
@@ -1222,6 +1227,7 @@ sources:
   why_relevant: A form the Department requires of Perkins applicants (2025-26 Comprehensive Local Needs Assessment Workbook).
   jurisdiction: new-york
 - id: ny-perkins-clna-workbook-adult
+  sha256: "af22bc4179dfcd7493137e29bdb00b6b2f1430e09a0b1f74a809085c4452e4f5"
   url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/adult-comprehernsive-local-needs-assessment.xlsx
   format: xlsx
   citation: NYSED, Adult Comprehensive Local Needs Assessment Workbook
@@ -1238,6 +1244,7 @@ sources:
   why_relevant: A form the Department requires of Perkins applicants (Adult Comprehensive Local Needs Assessment Workbook).
   jurisdiction: new-york
 - id: ny-perkins-fund-use-agreement-form
+  sha256: "cba19d20c6ff4eb117b384efcbb90476cd087b10f7ffedfa7aed55fd4ddb0b1a"
   url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/perkins-v-fund-use-agreement-form.docx
   format: docx
   citation: NYSED, Perkins V Fund Use Agreement Form
@@ -1254,6 +1261,7 @@ sources:
   why_relevant: A form the Department requires of Perkins applicants (Perkins V Fund Use Agreement Form).
   jurisdiction: new-york
 - id: ny-cte-program-approval-workbook
+  sha256: "91535ee816a6c84f6c09cd64c52c18fbaa81ac0ec8d99734a087a8a417bc0913"
   url: https://www.nysed.gov/sites/default/files/programs/career-technical-education/cte-program-approval-workbook.xlsx
   format: xlsx
   citation: NYSED, CTE Program Approval Workbook
@@ -1271,6 +1279,7 @@ sources:
     or an application.
   jurisdiction: new-york
 - id: watch-ny-cte-policy-and-guidance
+  sha256: "38e287c3602c00e30b3d9e911eab7a2c5afebd4d762be54eb814c9895f3f6dd3"
   url: https://www.nysed.gov/career-technical-education/cte-policy-and-guidance
   format: html
   citation: 'NYSED Office of Career and Technical Education: CTE Policy and Guidance'
@@ -1288,6 +1297,7 @@ sources:
     The bytes are kept as _meta/snapshots/watch-ny-cte-policy-and-guidance.html as served, tied to the build's request log by address and length. No drift
     run was made.
 - id: watch-ny-part-100-index
+  sha256: "62b844c8f0fe140fae80e80007bab9e4d3fae831a0dd8ae5ba3b85c4f017f296"
   url: https://www.nysed.gov/standards-instruction/part-100-regulations-commissioner-education
   format: html
   citation: NYSED, Part 100 Regulations of the Commissioner of Education (index)
@@ -1307,6 +1317,7 @@ sources:
     as served, tied to the build's request log by address and length. The address in the url field is the page's own canonical address; the request was
     for /curriculum-instruction/1004-program-requirements-grades-5-through-8, which redirected here. No drift run was made.
 - id: watch-ny-technology-education-regulations
+  sha256: "d7f13c15ea196e58bc618ba6d487bb441f072dfe01634902ca1dd28bb458f62c"
   url: https://www.nysed.gov/career-technical-education/commissioners-regulations-relating-technology-education
   format: html
   citation: 'NYSED Office of Career and Technical Education: Commissioner''s Regulations Relating to Technology Education'
@@ -1325,6 +1336,7 @@ sources:
     The bytes are kept as _meta/snapshots/watch-ny-technology-education-regulations.html as served, tied to the build's request log by address and length.
     No drift run was made.
 - id: watch-ny-terms-of-use
+  sha256: "4867a8286056a538f35be348587c6dbdc0c1df58524f0f8cfa213abb78759c14"
   url: https://www.nysed.gov/terms-of-use
   format: html
   citation: NYSED, Terms of Use
@@ -1342,6 +1354,7 @@ sources:
     The bytes are kept as _meta/snapshots/watch-ny-terms-of-use.html as served, tied to the build's request log by address and length. No drift run was
     made.
 - id: watch-ny-cte-program-approval-guidelines
+  sha256: "71087a497efdf5d0a0603efc44ca6c10a8f89808349a60dc4d8e4a6ce609406e"
   url: https://www.nysed.gov/career-technical-education/guidelines-cte-program-approval
   format: html
   citation: 'NYSED Office of Career and Technical Education: Guidelines for CTE Program Approval'
@@ -1362,6 +1375,7 @@ sources:
     2026-12-05 (HTTP 200, 74,354 bytes, sha256 242ce90dda0a1de7d95ecda395a8308eb4a0ba25995562057075e3e3039b0c0f); the bytes are kept as _meta/snapshots/watch-ny-cte-program-approval-guidelines.html
     as served. No drift run was made.
 - id: watch-ny-perkins-archived
+  sha256: "323b4a7d47d318ad01d29a6652da17dfdac2e44b0883efed8e4a323c92738b5a"
   url: https://www.nysed.gov/career-technical-education/archived-perkins-materials
   format: html
   citation: 'NYSED Office of Career and Technical Education: Archived Perkins Materials'
