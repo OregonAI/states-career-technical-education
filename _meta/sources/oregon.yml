@@ -1596,6 +1596,7 @@ sources:
   issuing_body: Oregon Department of Education, in partnership with the Higher Education Coordinating Commission
   recheck: quarterly
 - id: or-perkins-plan-portal
+  sha256: "476451838b54d73511fc8695571312a58b2ff7648a1c23407b6085db80bc579c"
   url: https://perkins.ed.gov/
   format: html
   citation: Oregon Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the
@@ -1869,6 +1870,7 @@ sources:
   currency_note: 'File modified 2023-12-27. Doc type ''policy'' is the closest fit: it is a charter jointly sponsored by
     two offices, not a board policy (open question for the owner).'
 - id: watch-or-2026-orlaw-ar
+  sha256: "c48b7e123248d125b7b581f8c3f9341436f17c3dedc7990037388e77f6cc3958"
   url: https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026OrLawAR.pdf
   format: pdf
   citation: 2026 Oregon Laws A&R table
@@ -1883,6 +1885,7 @@ sources:
   why_relevant: Lists the ORS sections amended or repealed in the 2026 session; the way a change to a seeded ORS section
     after the 2025 Edition shows up (it lists 344.755, c.42 §15, HB 4066).
 - id: watch-or-ors-329
+  sha256: "f75b1b048afc7ae2fd94a8573ae4920e5677585cbdf31a0479d9fce0a14acebe"
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors329.html
   format: html
   citation: ORS chapter 329
@@ -1897,6 +1900,7 @@ sources:
   why_relevant: Chapter page watched for edition or session amendments; ORS 329.885 (school-to-work, left out) and 329.451
     (diploma, left out) are in it.
 - id: watch-or-ors-350
+  sha256: "9ca213e24b6cb2659a0990e2ddeecc2197d4b24c04a51898dc26f8cb1b21fdd9"
   url: https://www.oregonlegislature.gov/bills_laws/ors/ors350.html
   format: html
   citation: ORS chapter 350
@@ -2050,6 +2054,7 @@ sources:
   why_relevant: OARD division page watched for new filings (history lines show date and type). 715-017-0005, accelerated
     learning definitions (left out).
 - id: watch-or-hecc-rules-statutes
+  sha256: "e474782c58c0350dada570e003dae72c8a10aaa548bf53c690d46783577cadb4"
   url: https://www.oregon.gov/highered/about/Pages/rules-statutes.aspx
   format: html
   citation: 'Higher Education Coordinating Commission : Oregon Administrative Rules and Statutes'
@@ -2063,6 +2068,7 @@ sources:
   watch_only: true
   why_relevant: Which ORS and OAR chapters HECC administers.
 - id: watch-or-hecc-hearings
+  sha256: "6ffc428ae5b5fefb0fe004adbc6b2079efef6998904e2b3f7d02cf863b48febe"
   url: https://www.oregon.gov/highered/public-engagement/Pages/oar-hearings.aspx
   format: html
   citation: 'Higher Education Coordinating Commission : Rulemaking Processes and Hearings'
@@ -2076,6 +2082,7 @@ sources:
   watch_only: true
   why_relevant: Proposed CCWD and HECC rules before filing.
 - id: watch-or-hecc-program-approval
+  sha256: "7928dd3d2d414df321c966004ed1e96132613a9dba371b77a02ae1d8fe926144"
   url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/pages/community-college-program-approval.aspx
   format: html
   citation: 'Higher Education Coordinating Commission : Community College Program Approval'
@@ -2089,6 +2096,7 @@ sources:
   watch_only: true
   why_relevant: The Policy and Process Book edition, forms (left out) and approval process.
 - id: watch-or-hecc-postsecondary-cte
+  sha256: "38b3c234bbfc871d4957caa9f9a7b2316ca020027a09ecb4819f70b07bff0fc0"
   url: https://www.oregon.gov/highered/about/community-colleges-workforce-development/Pages/career-technical-education.aspx
   format: html
   citation: 'Higher Education Coordinating Commission : Postsecondary Career and Technical Education Administration'
@@ -2102,6 +2110,7 @@ sources:
   watch_only: true
   why_relevant: Which guidebook edition HECC points to (its 2024-25 link is left out as older than ODE's) and the plan link.
 - id: watch-or-ode-state-plan
+  sha256: "bc87159e46e311abf42f34bc52aa5b273677ac8d79cad06d44759dead6a51e29"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/Oregon-CTE-State-Plan.aspx
   format: html
   citation: 'Oregon Department of Education : Oregon CTE State Plan'
@@ -2116,6 +2125,7 @@ sources:
   why_relevant: A new plan, revisions, appendices and adoption dates; also lists the earlier plans and accomplishment reports
     (left out).
 - id: watch-or-ode-perkins-v
+  sha256: "d1c83cfa7999848e11786b3779aa66363bb0acd8fe2a30357cbf83a063ae9122"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/Perkins-V.aspx
   format: html
   citation: 'Oregon Department of Education : Perkins V'
@@ -2130,6 +2140,7 @@ sources:
   why_relevant: Plan link and Perkins resources (the Work-Based Learning Handbook link; the performance indicators file,
     left out).
 - id: watch-or-ode-perkins-application
+  sha256: "5626050b5199f95b0cdde07c1f833926385a1cde51e7c2f76928cd995637d5bd"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/Perkins-Implementation-2023-2025.aspx
   format: html
   citation: 'Oregon Department of Education : Perkins Grant Application Resources 2025-2027'
@@ -2143,6 +2154,7 @@ sources:
   watch_only: true
   why_relevant: Local application and needs-assessment guidance; page says 2027-29 application updates are coming soon.
 - id: watch-or-ode-pos-application
+  sha256: "dd3218fda5532e2af7cd1380daaa8e32df0ace1aedcb6b1e6645639f54d27d90"
   url: https://www.oregon.gov/ode/learning-options/CTE/resources/Pages/CTEPOS_Application_Resources.aspx
   format: html
   citation: 'Oregon Department of Education : CTE Programs of Study Application Resources'
@@ -2156,6 +2168,7 @@ sources:
   watch_only: true
   why_relevant: The Application Guide for Secondary CTE Programs and its renewal cycle.
 - id: watch-or-ode-irc
+  sha256: "b83da0732b875dd4884d70c07bfd4d5b849c6d0c78839a2fdd3f35a8109211ef"
   url: https://www.oregon.gov/ode/learning-options/CTE/resources/Pages/Industry-Recognized-Credentials.aspx
   format: html
   citation: 'Oregon Department of Education : CTE Industry Recognized Credentials'
@@ -2169,6 +2182,7 @@ sources:
   watch_only: true
   why_relevant: A new year's approved credential list (the stubbed spreadsheet).
 - id: watch-or-ode-scp
+  sha256: "9d8a0239000278aac017ebce0e076ee7d1346fb5c7b077fd6fb04c2c3aada959"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/Secondary-Career-Pathway.aspx
   format: html
   citation: 'Oregon Department of Education : Secondary Career Pathway'
@@ -2182,6 +2196,7 @@ sources:
   watch_only: true
   why_relevant: Funding guidance and the posted rules for Secondary Career Pathway.
 - id: watch-or-ode-revitalization
+  sha256: "6247e9650b58c5f3baa44154ba1be6692efa8b5ae4953ef68985ef66c4746871"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/CTE-Revitalization-Grant.aspx
   format: html
   citation: 'Oregon Department of Education : CTE Revitalization Grant'
@@ -2196,6 +2211,7 @@ sources:
   why_relevant: The grant cycle (the page carries 'Update 10/6/2026'); a request for application for 2025-2027 is not posted,
     only the notice of intent to award.
 - id: watch-or-ode-advisory-council
+  sha256: "7ed75ce4f41f97a668aadbc8b21f16dd988d4d010c781a34bb3e2305f6b70303"
   url: https://www.oregon.gov/ode/learning-options/CTE/FedFund/Pages/Statewide-CTE-Advisory-Council.aspx
   format: html
   citation: 'Oregon Department of Education : Statewide CTE Advisory Council'
@@ -2209,6 +2225,7 @@ sources:
   watch_only: true
   why_relevant: A new charter or membership document for the council (minutes are not instruments and are left out).
 - id: watch-or-octae-state-plans
+  sha256: "ab133fc6f017a3bdbc85eeef00e42415f03294e4b0cabf282a81a82cef253590"
   url: https://octae.ed.gov/cte/grants/state-formula-grants/state-plan
   format: html
   citation: State Plans | Office of Career, Technical, and Adult Education
@@ -2222,6 +2239,7 @@ sources:
   watch_only: true
   why_relevant: Federal plan requirements, memoranda and the Plan Guide.
 - id: watch-or-pcrn-explorer
+  sha256: "d8dcbb9fe442058b622906517f6c34b4abcf866bc0c5dd2560a043e0f74b1eb7"
   url: https://octae.ed.gov/pcrn/explorer
   format: html
   citation: PCRN
@@ -2237,6 +2255,7 @@ sources:
     JavaScript to continue using this application'': a JavaScript shell with no text to compare, so a drift run reads nothing
     here.'
 - id: watch-or-governor-executive-orders
+  sha256: "2bd0a17257c18dd94e48396a023bc6abb1205446164c60b50dec98013af6651e"
   url: https://www.oregon.gov/gov/Pages/executive-orders.aspx
   format: html
   citation: 'Governor of Oregon : Executive Orders'

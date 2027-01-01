@@ -172,6 +172,7 @@ sources:
     of Career, Technical, and Adult Education that the portal''s own footer prints; it was not fetched.'
   why_relevant: Cover page, assurances and certifications and the budget are required parts of the plan submission that Virginia does not publish on the DOL portal.
 - id: va-perkins-local-application-secondary
+  sha256: "00826b0d54c34adc69f176755a9d6e20ed0d07be7ea31fc64d905f4d7740fce9"
   url: https://www.cteresource.org/media/0ata1utb/2024-2025-cte-local-plan.xlsm
   format: xlsx
   citation: Virginia Perkins V Local Application, 2024-2025 Perkins Secondary Local Plan and Budget Application
@@ -934,6 +935,7 @@ sources:
   watch_only: true
   why_relevant: The section page that lists the Perkins blocks (nodes 543921, 544206, 544491, 544776). A new block or node raises a review of the seed list.
 - id: watch-va-code-22-1-chapter-13
+  sha256: "2ff050966616795fae1833b15275cb0f20d193d44ad85ab120713496fe8073a8"
   url: http://law.lis.virginia.gov/vacode/title22.1/chapter13/
   format: html
   citation: Code of Virginia, Title 22.1, Chapter 13
@@ -948,6 +950,7 @@ sources:
   why_relevant: The section index of the chapter that holds the CTE articles (Article 4, 22.1-227 to 22.1-227.2, and Article 5, 22.1-228 to 22.1-237) and 22.1-237.5. A new or repealed section raises a seed-list
     review.
 - id: watch-va-code-22-1-chapter-13-2
+  sha256: "a3c6afe954242ecf373dd5afcaa93622abcadc6fc7a2c3b133e1996c51857d37"
   url: http://law.lis.virginia.gov/vacode/title22.1/chapter13.2/
   format: html
   citation: Code of Virginia, Title 22.1, Chapter 13.2
@@ -961,6 +964,7 @@ sources:
   watch_only: true
   why_relevant: The section index of the Standards of Quality, whose Standard 1 holds three sliced CTE documents. A change here raises a seed-list review.
 - id: watch-va-code-22-1-chapter-15
+  sha256: "062f8f08cba61b10dcc6e92bb4d466c607ed3feb5354296b46673f295a178bc0"
   url: http://law.lis.virginia.gov/vacode/title22.1/chapter15/
   format: html
   citation: Code of Virginia, Title 22.1, Chapter 15
@@ -974,6 +978,7 @@ sources:
   watch_only: true
   why_relevant: The section index of the chapter that holds the CTE licence sections (22.1-299.5 to 22.1-299.6:1). A new CTE licence section raises a seed-list review.
 - id: watch-va-code-23-1-chapter-29
+  sha256: "b1947a3fd68049e6c146f8df74c031d1c3a9dabdc3e43a3c72ac5eed4a6bd000"
   url: http://law.lis.virginia.gov/vacode/title23.1/chapter29/
   format: html
   citation: Code of Virginia, Title 23.1, Chapter 29
@@ -987,6 +992,7 @@ sources:
   watch_only: true
   why_relevant: The section index of the community college system's chapter (23.1-2904 is held, as a slice). A change here raises a seed-list review.
 - id: watch-va-admincode-8vac20
+  sha256: "089a50d8695c1d6ad990a1ddb93a04823dd2b64e88792e70b12814ef09e2ac5b"
   url: http://law.lis.virginia.gov/admincode/title8/agency20/
   format: html
   citation: Virginia Administrative Code, Title 8, Agency 20
@@ -1000,6 +1006,7 @@ sources:
   watch_only: true
   why_relevant: The chapter index of the Board of Education's regulations. A new chapter on CTE raises a seed-list review.
 - id: watch-va-admincode-8vac20-120
+  sha256: "41c505a61dfc08869705fb9b87386ef4fcfefee1c15e89d18af287c164c70a4e"
   url: http://law.lis.virginia.gov/admincode/title8/agency20/chapter120/
   format: html
   citation: 8VAC20-120 (chapter page)
@@ -1014,6 +1021,7 @@ sources:
   why_relevant: The chapter page that lists sections 10 to 170 and the documents incorporated by reference. A new section or incorporated document raises a seed-list
     review.
 - id: watch-va-admincode-8vac20-23
+  sha256: "ef783ec50428f4a79144cb2f1ebabd7b65e008b50f5825c733e5498781c1057f"
   url: http://law.lis.virginia.gov/admincode/title8/agency20/chapter23/
   format: html
   citation: 8VAC20-23 (chapter page)

@@ -123,6 +123,7 @@ sources:
     left out (see left_out) because the combined plan is filed on the DOL portal, the source of record (spec, Perkins plans
     4).
 - id: wa-perkins-plan-portal
+  sha256: "476451838b54d73511fc8695571312a58b2ff7648a1c23407b6085db80bc579c"
   url: https://perkins.ed.gov/
   format: html
   citation: Washington Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the
@@ -1100,6 +1101,7 @@ sources:
     A designation list made binding by statute.
   currency_note: Read from the page fetched through the Fetcher on 2026-11-19; the list is an HTML table.
 - id: wa-ospi-cte-curriculum-framework
+  sha256: "c504a110cb455c17b79a1f2cb01cb66ed29938b9be0dac2c375e42f9a2cdc5be"
   url: https://ospi.k12.wa.us/sites/default/files/2023-10/cte_curriculum_framework.docx
   format: docx
   citation: 'OSPI, Course Approvals: CTE Curriculum Framework (template)'
@@ -1118,6 +1120,7 @@ sources:
   why_relevant: The framework template that CTE course applications (the approval process in wa-ospi-cte-approval) are written
     on.
 - id: wa-ospi-preparatory-course-criteria-form
+  sha256: "7dbaa8287339d105e30be9daf828fbc2d79cb82393a3f04b2267f5059e7beabe"
   url: https://ospi.k12.wa.us/sites/default/files/2023-08/preparatory-course-criteria-form_0.docx
   format: docx
   citation: OSPI, Preparatory Course Criteria Form
@@ -1135,6 +1138,7 @@ sources:
     are stubs (spec, Out).
   why_relevant: The form a district uses to show that a preparatory CTE course meets the criteria of RCW 28A.700.030.
 - id: watch-wa-rcw-title-28a
+  sha256: "134ed223b03abb25bab84c9a77df3642c0c08c985099d4dcc1b6bfd3edf6c52b"
   url: https://app.leg.wa.gov/RCW/default.aspx?Cite=28A
   format: html
   citation: RCW Title 28A
@@ -1150,6 +1154,7 @@ sources:
     whole, sections of 28A.150, 28A.230, 28A.300 and 28A.410 are seeded, and the other rows are in left_out. A new CTE chapter
     would show here.'
 - id: watch-wa-rcw-title-28b
+  sha256: "b7f00f230dad3ab564a7e18432749cfcd8b0d2a45599aebc11f361a69e9ee4e5"
   url: https://app.leg.wa.gov/RCW/default.aspx?Cite=28B
   format: html
   citation: RCW Title 28B
@@ -1164,6 +1169,7 @@ sources:
   why_relevant: 'The chapter list of Title 28B (community and technical colleges are chapter 28B.50): sections of 28B.50 are
     seeded, the other rows are in left_out.'
 - id: watch-wa-rcw-title-28c
+  sha256: "e342040cebcc764df966d907a7135afaae7d850a58ead8f152b416612d40fe9d"
   url: https://app.leg.wa.gov/RCW/default.aspx?Cite=28C
   format: html
   citation: RCW Title 28C
@@ -1179,6 +1185,7 @@ sources:
     schools), 28C.18 (Workforce training and education) and 28C.30 (Career connected learning): sections of 28C.04 and 28C.18
     are seeded, the other rows are in left_out.'
 - id: watch-wa-wac-title-392
+  sha256: "28a8b37bec143ba01b02e9ef0309eff20a6a2fa32981890f42499c8df2460722"
   url: https://app.leg.wa.gov/WAC/default.aspx?Cite=392
   format: html
   citation: WAC Title 392
@@ -1193,6 +1200,7 @@ sources:
   why_relevant: 'The chapter list of OSPI''s rules: chapter 392-600 (skill centers) is seeded whole and sections of 392-121
     are seeded; the other rows are in left_out.'
 - id: watch-wa-wac-title-180
+  sha256: "26e3ca4bc622234ffca7923f69d9770f8dcdaf76c6efb710460c79d5ab7b5445"
   url: https://app.leg.wa.gov/WAC/default.aspx?Cite=180
   format: html
   citation: WAC Title 180
@@ -1207,6 +1215,7 @@ sources:
   why_relevant: 'The chapter list of the State Board of Education''s rules: WAC 180-18-100 is seeded; the other rows are in
     left_out.'
 - id: watch-wa-wac-title-181
+  sha256: "832686138b333d0f4c15695d8447bf6d80670b601f79f55e440c357a7b2026b3"
   url: https://app.leg.wa.gov/WAC/default.aspx?Cite=181
   format: html
   citation: WAC Title 181
@@ -1221,6 +1230,7 @@ sources:
   why_relevant: 'The chapter list of the Professional Educator Standards Board''s rules: chapters 181-77 and 181-77A (CTE
     certification) are seeded whole; the other rows are in left_out.'
 - id: watch-wa-wac-title-131
+  sha256: "a920018512ef21d2123b56dddf12643bc2bd83b0b246736dc20bce90d96e8f16"
   url: https://app.leg.wa.gov/WAC/default.aspx?Cite=131
   format: html
   citation: WAC Title 131
@@ -1234,6 +1244,7 @@ sources:
   watch_only: true
   why_relevant: 'The chapter list of SBCTC''s rules: sections of 131-16 are seeded; the other rows are in left_out.'
 - id: watch-wa-wtb-perkins
+  sha256: "40e28d7a2cb34b048dd430a1bc8583f1195c87b2d93ffe121c2cc69fcc28757a"
   url: https://wtb.wa.gov/about-us/carl-perkins-cte/
   format: html
   citation: 'Workforce Board: Carl Perkins & CTE'
@@ -1263,6 +1274,7 @@ sources:
   why_relevant: 'The combined plan''s node: lists its partner programs and the child nodes for the Perkins blocks (seeded);
     a new plan year or modification shows here.'
 - id: watch-wa-sbctc-policy-manual
+  sha256: "cb3d7479ac7e321f9b167206926bf467ec710fb809eddaed429eb7169d716644"
   url: https://www.sbctc.edu/colleges-staff/policies-rules/policy-manual/default.aspx
   format: html
   citation: SBCTC Policy Manual table of contents
@@ -1277,6 +1289,7 @@ sources:
   why_relevant: Index to the Policy Manual chapters (policies 2.20.30, 4.20.10, 4.40 and 4.60.30 are seeded as slices of chapters
     2 and 4; other chapters were read and are in left_out).
 - id: watch-wa-sbctc-professional-technical
+  sha256: "d46c51ecff1efc4e99eb274c05008a966bd7c4d0b57764d3011ba8d63232b98f"
   url: https://www.sbctc.edu/colleges-staff/programs-services/professional-technical/default.aspx
   format: html
   citation: 'SBCTC: Professional-Technical Programs'
@@ -1291,6 +1304,7 @@ sources:
   why_relevant: 'The page of the professional-technical program approval process: PAR Guidelines (seeded), advisory committee
     materials and the task force papers (left out).'
 - id: watch-wa-sbctc-cte-dual-credit
+  sha256: "0aa8063f03649a21975a07515f3b13b29ce817b236a0c94040ff5414ae1ebae9"
   url: https://www.sbctc.edu/colleges-staff/programs-services/cte-dual-credit/default.aspx
   format: html
   citation: 'SBCTC: Career and Technical Education (CTE) Dual Credit'
@@ -1305,6 +1319,7 @@ sources:
   why_relevant: 'The CTE Dual Credit page: consortium agreements, articulation forms, the WA CTE Dual Credit Guidebook (left
     out) and training materials.'
 - id: watch-wa-sbctc-career-launch
+  sha256: "3182f0a51ecb83c07ea1d8206675c2a20ef82f7425be7cfbf6064bd9b260d8d1"
   url: https://www.sbctc.edu/career-launch/career-launch-endorsement-review.aspx
   format: html
   citation: 'SBCTC: Career Launch Endorsement Review (CLER)'
@@ -1319,6 +1334,7 @@ sources:
   why_relevant: 'The page of the Career Launch endorsement review that SBCTC Policy 4.70 describes: overview, the tracking
     list of endorsed programs and the program applications (left out).'
 - id: watch-wa-sbctc-perkins-grant
+  sha256: "fd0df0e04b324696760f8d12545af38f2fe2392eaaec89e6ee85cb0d74bb87af"
   url: https://www.sbctc.edu/colleges-staff/grants/perkins-grant.aspx
   format: html
   citation: 'SBCTC: Perkins Plan (grants)'
@@ -1333,6 +1349,7 @@ sources:
   why_relevant: 'SBCTC''s postsecondary Perkins grant page: the yearly Grant Guidelines (the 2026-27 edition is seeded), the
     performance level files and training material (left out).'
 - id: watch-wa-ospi-cte
+  sha256: "4acbb4909fef24c090b02ca26c9697ef46f3def734bfebf0e20394bf77057c0c"
   url: https://ospi.k12.wa.us/student-success/career-technical-education-cte
   format: html
   citation: 'OSPI: Career & Technical Education (CTE)'
@@ -1347,6 +1364,7 @@ sources:
   why_relevant: The CTE section's index (approval, Perkins, programs of study, resources, skill centers); a new approval or
     guidance page shows here.
 - id: watch-wa-ospi-skill-centers
+  sha256: "1d41512251393da403bd0162ff8c0b265fa0ed1c1e6d2578fe518d518099c4b5"
   url: https://ospi.k12.wa.us/student-success/career-technical-education-cte/cte-skills-centers
   format: html
   citation: 'OSPI: CTE Skills Centers'
@@ -1361,6 +1379,7 @@ sources:
   why_relevant: The list of the skill centers and the OSPI skill center rules copy, the new campus request form and summer
     school guidance (left out).
 - id: watch-wa-ospi-perkins
+  sha256: "7feae9c7b4ce72218304063ad3b20ece656439c968826efa450e68f1ab5dd195"
   url: https://ospi.k12.wa.us/student-success/career-technical-education-cte/carl-d-perkins-act
   format: html
   citation: 'OSPI: Carl D. Perkins Act'
@@ -1375,6 +1394,7 @@ sources:
   why_relevant: 'The secondary Perkins page: the application user guide, CLNA template, allowable costs and the state targets
     file (left out).'
 - id: watch-wa-ospi-cip-codes
+  sha256: "e356d9beb39b3e6f3c9acd0f7343cfd9c43bffc0fcb1e900b4f53b4b5c72839e"
   url: https://ospi.k12.wa.us/student-success/career-technical-education-cte/cte-resources-essentials/cip-codes
   format: html
   citation: 'OSPI: CTE CIP Codes'
@@ -1388,6 +1408,7 @@ sources:
   watch_only: true
   why_relevant: The CTE CIP code and V-code lists (the charts are Excel files, left out).
 - id: watch-wa-governor-executive-orders
+  sha256: "d90ebcb4dfe7148eb0c575649e9a1b2bce702b65771a679bd88bb9d9d93ccf32"
   url: https://governor.wa.gov/office-governor/official-actions/executive-orders
   format: html
   citation: 'Governor of Washington: Executive Orders'

@@ -535,6 +535,7 @@ sources:
     Certificate, and abolishes the Council for Career Preparation Standards. The Legislature still compiles it, unrepealed, at
     MCL 408.213; whether the Council still operates is not shown by the page (see the seed header).
 - id: watch-mi-mcl-act-258-of-2000
+  sha256: "8e86caea5426b6a17dabc8436578234b54eea9ed14b7973fad16421da73d392e"
   url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Act-258-of-2000
   format: html
   citation: Career and Technical Preparation Act (Act 258 of 2000), section index
@@ -548,6 +549,7 @@ sources:
   watch_only: true
   why_relevant: 'The Legislature''s index of the whole act that is seeded: a new, renumbered or repealed section shows here.'
 - id: watch-mi-mcl-451-1976-part-7
+  sha256: "8fa90266eeb55d6ec1d5688b2a7a836c3deb75513a9af2399b0cf711755e45d9"
   url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-451-1976-1-7
   format: html
   citation: Revised School Code, Article 1, Part 7 (Intermediate School Districts), section index
@@ -562,6 +564,7 @@ sources:
   why_relevant: 'The index of the part that holds the area career and technical education sections 380.681 to 380.692 (seeded:
     681 to 688 and 690; 692 is left out as expired). A new, repealed or retitled section shows here.'
 - id: watch-mi-mcl-94-1979-article-1
+  sha256: "0c8110e03cbfab4724f2133bc7334d7bd1e503425435b644a04939622c16dcac"
   url: https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-94-1979-I
   format: html
   citation: State School Aid Act of 1979, Article I (State Aid to Public Schools, Early Childhood, and Adult Education), section
@@ -578,6 +581,7 @@ sources:
     one-year earmarks such as 61j and 61v are left out). The act is amended every year, so a new CTE earmark shows here (the page
     is about 185 KB; its section rows are what is watched).
 - id: watch-mi-executive-orders
+  sha256: "0b36cc7d6143a71a1b3e16ecdea9a919424e66a9387091ac8678fcbb60b0107e"
   url: https://www.legislature.mi.gov/Laws/ExecutiveOrders
   format: html
   citation: Executive Orders (Michigan Legislature archive, current year)
@@ -593,6 +597,7 @@ sources:
     is the current one), so it shows a new order of the current year; the earlier years are reached by the page's year selector
     and by its key word search, which found the orders seeded here.
 - id: watch-mi-admin-code
+  sha256: "484f2d54eb9243bc7b231086340a1fd59db74d07e677455a4088d9131824dca7"
   url: https://ars.apps.lara.state.mi.us/AdminCode/AdminCode
   format: html
   citation: Michigan Administrative Code (ARS, Office of Administrative Hearings and Rules), search page

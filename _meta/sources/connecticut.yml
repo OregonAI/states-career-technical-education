@@ -267,6 +267,7 @@ sources:
   why_relevant: 'Appendix D: CSDE''s guide and templates for the comprehensive local needs assessment that every secondary and
     postsecondary recipient completes.'
 - id: ct-perkins-plan-app-e
+  sha256: "69552833e6089861e1ab5c2e237ed54c6ad7ae69bf0d7c0e20ba46775b2f24df"
   url: https://portal.ct.gov/-/media/sde/cte/connecticut-perkins-state-plan-2026-2029.pdf
   format: pdf
   citation: Connecticut Perkins V State Plan 2026-2029, VII. Appendices, Appendix E
@@ -290,6 +291,7 @@ sources:
     and templates stay stubs (spec, Instrument types).'
   why_relevant: 'Appendix E: the CLNA update form a recipient completes every two years; blank.'
 - id: ct-perkins-plan-portal
+  sha256: "476451838b54d73511fc8695571312a58b2ff7648a1c23407b6085db80bc579c"
   url: https://perkins.ed.gov/
   format: html
   citation: Connecticut Perkins V State Plan 2026-2029, cover page, assurances and certifications, and budget as filed in the
@@ -1467,6 +1469,7 @@ sources:
     applicants to list only courses within the 14 approved career clusters, with their SCED codes, so the list designates which
     courses count.
 - id: ct-clna-appendix-c
+  sha256: "e9f594e389ef513db479e44f1c935462204ffad5beff982ece7150a48878417a"
   url: https://portal.ct.gov/-/media/sde/cte/files/perkins-v/clna-appendix-c.xlsx
   format: xlsx
   citation: CSDE, CLNA Appendix C
@@ -1485,6 +1488,7 @@ sources:
   why_relevant: A spreadsheet that CSDE's Perkins V page links as 'CLNA Appendix C', a workbook for the comprehensive local needs
     assessment.
 - id: ct-clna-update-template
+  sha256: "a2c734b13b0c43912b7983a7c9ab8d41baa395c87e29c681c45c7f9552b4a792"
   url: https://portal.ct.gov/-/media/sde/cte/files/perkins-v/clna-biannual-update-template.docx
   format: docx
   citation: CSDE, CLNA Biannual Update Template
@@ -1502,6 +1506,7 @@ sources:
     the recipient''s name, the person completing it and the meeting dates. Blank forms stay stubs (spec, Instrument types).'
   why_relevant: The Word form a recipient completes for its CLNA update.
 - id: watch-ct-csde-perkins-v
+  sha256: "e4d34efd8187ab74f59ffee3ea82a885d2138d16186b7d28225058c2f5443988"
   url: https://portal.ct.gov/sde/career-and-technical-education/career-and-technical-education/perkins-v
   format: html
   citation: CSDE, Perkins V page
@@ -1517,6 +1522,7 @@ sources:
     templates, the application documents and the size, scope and quality, consortium and teacher endorsement files (every link
     reconciled in left_out or seeded). A new plan, a revision or a new file shows up here first.'
 - id: watch-ct-csde-cte
+  sha256: "f8d79a79468b5e5b52d879f52f4d4bb434b8f09610878b90fbeab69e4120f4c5"
   url: https://portal.ct.gov/sde/career-and-technical-education/career-and-technical-education
   format: html
   citation: CSDE, Career and Technical Education page
@@ -1531,6 +1537,7 @@ sources:
   why_relevant: 'CSDE''s CTE home page: the index to the Perkins V, Career Pathways and CTE Framework, work-based learning, student
     organizations, middle school CTE and credentials pages (reconciled in left_out).'
 - id: watch-ct-ctecs-policies
+  sha256: "c756abeae165577f19f769e24fd6827f09b73e788d03a8d72065101cc5262d09"
   url: https://www.cttech.org/policies-resources-and-handbooks
   format: html
   citation: CTECS, Policies, Resources, and Handbooks page
@@ -1545,6 +1552,7 @@ sources:
   why_relevant: The index of the technical high school system's board policies and handbooks (every row reconciled in left_out
     or seeded).
 - id: watch-ct-bor-policies
+  sha256: "0691c4ddb6507b822cf7c3bd9fa9a1e7c7361d5cc2de184c4355bdf966a0fad0"
   url: https://www.ct.edu/policies
   format: html
   citation: Connecticut State Colleges and Universities, Board of Regents Policies page
@@ -1559,6 +1567,7 @@ sources:
   why_relevant: The index of the Board of Regents' policies for the state's community colleges and universities, which administer
     postsecondary Perkins V funds (rows reconciled in left_out).
 - id: watch-ct-governor-eos
+  sha256: "7ce3de9389012d04593286d9e800ad4db1af25c4c91809ec864cbe7cfb3fc4ff"
   url: https://portal.ct.gov/governor/governors-actions/executive-orders
   format: html
   citation: Governor of Connecticut, Executive Orders page
@@ -1573,6 +1582,7 @@ sources:
   why_relevant: The Governor's index of executive orders (230 results); a new order on career pathways or CTE shows up here first
     (No. 26-2, the Career Pathways Commission, is reconciled in left_out).
 - id: watch-ct-sbe-position-statements
+  sha256: "1f9e8ee47b43d67a19eccdd636c6728df486619b8d3f969394fb8e42a68e157e"
   url: https://portal.ct.gov/sde/board/state-board-of-education-position-statements
   format: html
   citation: Connecticut State Board of Education, Position Statements page

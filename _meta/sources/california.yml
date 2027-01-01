@@ -11,6 +11,7 @@
 # No scope term was added to _meta/domain.yml: every entry relies on terms already in cte_terms.
 sources:
 - id: ca-perkins-plan
+  sha256: "d46b7b77fbdb8cc5e9c730299378e0bd13b754171c48605058dc8c8e494ea06e"
   url: https://www.cde.ca.gov/ci/ct/gi/documents/cwpjacapr24item01att01.docx
   format: docx
   citation: California Federal Perkins V State Plan, FY 2024-27 (posted by the California Department of Education, April 2024)
@@ -57,6 +58,7 @@ sources:
   jurisdiction: california
   recheck: quarterly
 - id: ca-perkins-plan-portal
+  sha256: "476451838b54d73511fc8695571312a58b2ff7648a1c23407b6085db80bc579c"
   url: https://perkins.ed.gov/
   format: html
   citation: California Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the
@@ -333,6 +335,7 @@ sources:
   jurisdiction: california
   recheck: quarterly
 - id: ca-form-cde-perkins-intent-to-apply
+  sha256: "dd352a39bc54a5fb54a8a99bf7b9035309970fad7417c8cb6e0b838c1a5c1902"
   url: https://www.cde.ca.gov/ci/ct/pk/documents/perkinsapplyform.pdf
   format: pdf
   citation: California Department of Education, Intent to Apply Form-Perkins (revised Aug-2024)
@@ -353,6 +356,7 @@ sources:
   jurisdiction: california
   recheck: quarterly
 - id: ca-form-cde-perkins-self-assessment
+  sha256: "c9764583e4a020964f8c808a7d8da17014f1b84f8a362d832655f5e1392caf7c"
   url: https://www.cde.ca.gov/ci/ct/pk/documents/perkinsvselfassess.docx
   format: docx
   citation: California Department of Education, Perkins V Local Educational Agency (LEA) Self-Assessment (posted December
@@ -373,6 +377,7 @@ sources:
   jurisdiction: california
   recheck: quarterly
 - id: ca-form-cccco-perkins-travel
+  sha256: "5a26e91ba3e4b60397bfe5f4b38047907b14d826b488e70852e46415684f7926"
   url: https://www.cccco.edu/-/media/CCCCO-Website/docs/perkins/perkins-v-out-of-state-travel-authorization-form-a11y.pdf
   format: pdf
   citation: California Community Colleges Chancellor's Office, Perkins Out-of-State Travel Request Authorization Form
@@ -390,6 +395,7 @@ sources:
   jurisdiction: california
   recheck: quarterly
 - id: ca-form-cccco-clna-framework
+  sha256: "28c9e345b18a27f747188351dc8e5fd387a4d66c679af0a5aad3e45e72234a61"
   url: https://www.cccco.edu/-/media/CCCCO-Website/docs/perkins/perkinsclnaframework202627002a11y.pdf
   format: pdf
   citation: California Community Colleges Chancellor's Office, Perkins V CLNA Reporting Framework for California Community
@@ -408,6 +414,7 @@ sources:
   jurisdiction: california
   recheck: quarterly
 - id: watch-ca-cde-perkins
+  sha256: "d516790ff1f533b72ba6eb6245ee6ac8a8ab495822af746252a97ede3b2ebaea"
   url: https://www.cde.ca.gov/ci/ct/pk/
   format: html
   citation: California Department of Education, Perkins (Career Technical Education) page
@@ -423,6 +430,7 @@ sources:
   jurisdiction: california
   recheck: quarterly
 - id: watch-ca-cccco-perkins
+  sha256: "c16c7036036ceff67e72021000002daf04b8685b918acf908ed577f9a94dd0da"
   url: https://www.cccco.edu/About-Us/Chancellors-Office/Divisions/Workforce-and-Economic-Development/Career-Education-Practices
   format: html
   citation: California Community Colleges Chancellor's Office, Strengthening Career and Technical Education for the 21st Century
@@ -439,6 +447,7 @@ sources:
   jurisdiction: california
   recheck: quarterly
 - id: watch-ca-ctc-leaflets
+  sha256: "42d0865c328a3176671e5f1c5966f9a84948901c6f31cf9f7bd71145e09f7f5c"
   url: https://www.ctc.ca.gov/credentials/leaflets
   format: html
   citation: Commission on Teacher Credentialing, Applications, Forms, and Leaflets page
@@ -476,6 +485,7 @@ sources:
   jurisdiction: california
   recheck: quarterly
 - id: watch-ca-cccco-cte-state-plan
+  sha256: "8cccc262024a29225d193be94aceb340ab126ff45a227820c2ab653e19d71f74"
   url: https://www.cccco.edu/About-Us/Chancellors-Office/Divisions/Workforce-and-Economic-Development/cte-state-plan
   format: html
   citation: California Community Colleges Chancellor's Office, Career Technical Education (CTE) State Plan page
@@ -490,6 +500,7 @@ sources:
   jurisdiction: california
   recheck: quarterly
 - id: watch-ca-cccco-swp
+  sha256: "5230485ed163f5a7293bf91bc2a134057197dfd3fb5db3a59aaa6f1b1ec57367"
   url: https://www.cccco.edu/About-Us/Chancellors-Office/Divisions/Workforce-and-Economic-Development/Strong-Workforce-Program
   format: html
   citation: California Community Colleges Chancellor's Office, Strong Workforce Program (SWP) page
@@ -505,6 +516,7 @@ sources:
   jurisdiction: california
   recheck: quarterly
 - id: watch-ca-cccco-k12-swp
+  sha256: "ae50a23b6deec3c2d846157f0bcfc7654543371eb9aacafd83e436514c42eb83"
   url: https://www.cccco.edu/About-Us/Chancellors-Office/Divisions/Workforce-and-Economic-Development/K12-Strong-Workforce
   format: html
   citation: California Community Colleges Chancellor's Office, K12 Strong Workforce Program (K12 SWP) page

@@ -608,6 +608,7 @@ sources:
     open questions). The text contains zero-width spaces after the criteria numbers, as the PDF has them. The effective date is
     printed as a month and year only, so effective_date is left empty.
 - id: wy-ptsb-rule-ch-6
+  sha256: "8a6ed743fff6613b3dd4d72ab788b8aa14cf6c712e93622ff2ed88239ec86ccf"
   url: https://acrobat.adobe.com/id/urn:aaid:sc:US:4e3df680-a1e2-403f-9375-8de9a19b0bcb
   format: pdf
   citation: Wyoming Professional Teaching Standards Board, Rules and Regulations, Chapter 6 Permits (filed 10/15/2025)
@@ -651,6 +652,7 @@ sources:
     programs, including career and technical programs (W.S. 21-18-202); its CTE scope has not been read and the owner should
     confirm it once a readable copy exists.
 - id: watch-wy-wde-cte-page
+  sha256: "84c2177f5727ff63ea62bb74b69b3507d7e1c9d5257e222de104e0770dd4aeb5"
   url: https://edu.wyoming.gov/college-career-ready/cte/
   format: html
   citation: Wyoming Department of Education, Career & Technical Education page
@@ -666,6 +668,7 @@ sources:
     the Wyoming Education Statutes and Agency Rules pages. A new plan, a restated plan or new guidance shows up here first. Its
     two CTE document links are seeded; every other link is a menu, footer or social-media link (see left_out).'
 - id: watch-wy-wde-content-areas
+  sha256: "05aae46d8c08a637516673d8490b5bb909f93c1e839e7216fdce6cb67f8ec88c"
   url: https://edu.wyoming.gov/transparency/content-performance-standards/content-areas/
   format: html
   citation: Wyoming Department of Education, Content Areas (content and performance standards) page
@@ -680,6 +683,7 @@ sources:
   why_relevant: The index of the State Board's content and performance standards by area; its 'Career & Technical Education (CTE)'
     row is the 2014 standards (seeded). A new CTE standards edition would show up here (rows reconciled in left_out).
 - id: watch-wy-sbe-standards-page
+  sha256: "55a44f78b9b79d8753799b42a16fb7a4fded5f176d51132f94a11293bc888fb8"
   url: https://wyboardofeducation.org/220183_2
   format: html
   citation: Wyoming State Board of Education, Standards page

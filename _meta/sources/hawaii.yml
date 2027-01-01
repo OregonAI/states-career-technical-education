@@ -75,6 +75,7 @@ sources:
     and in-demand definitions, the five priority areas, performance measures and monitoring, civil rights compliance, how Perkins V
     funds are distributed and the local needs assessment and local application cycle.'
 - id: hi-perkins-plan-app-a
+  sha256: "ed86a3528cefa66bbab95cae205e2b54b53904a75529133f76406d32169eed25"
   url: https://www.hawaiip20.org/wp-content/uploads/2025/05/Hawai%CA%BBi-State-CTE-Plan-Final-5.9.25.pdf
   format: pdf
   citation: Hawaiʻi State CTE Plan (Perkins V), Appendix A
@@ -135,6 +136,7 @@ sources:
     areas: professional development, program advisory committees, work-based learning, career advising resources and support for special
     populations.'
 - id: hi-perkins-plan-app-c
+  sha256: "ed86a3528cefa66bbab95cae205e2b54b53904a75529133f76406d32169eed25"
   url: https://www.hawaiip20.org/wp-content/uploads/2025/05/Hawai%CA%BBi-State-CTE-Plan-Final-5.9.25.pdf
   format: pdf
   citation: Hawaiʻi State CTE Plan (Perkins V), Appendix C
@@ -364,6 +366,7 @@ sources:
       '
   why_relevant: The labor market data sources the state names for aligning CTE programs with high-skill, high-wage or in-demand occupations.
 - id: hi-perkins-plan-app-h
+  sha256: "ed86a3528cefa66bbab95cae205e2b54b53904a75529133f76406d32169eed25"
   url: https://www.hawaiip20.org/wp-content/uploads/2025/05/Hawai%CA%BBi-State-CTE-Plan-Final-5.9.25.pdf
   format: pdf
   citation: Hawaiʻi State CTE Plan (Perkins V), Appendix H
@@ -419,6 +422,7 @@ sources:
       '
   why_relevant: Who developed the plan (the Project Lead Team's members) and which stakeholder groups were engaged.
 - id: hi-perkins-plan-app-j
+  sha256: "ed86a3528cefa66bbab95cae205e2b54b53904a75529133f76406d32169eed25"
   url: https://www.hawaiip20.org/wp-content/uploads/2025/05/Hawai%CA%BBi-State-CTE-Plan-Final-5.9.25.pdf
   format: pdf
   citation: Hawaiʻi State CTE Plan (Perkins V), Appendix J
@@ -475,6 +479,7 @@ sources:
   why_relevant: The comments received on the draft plan from February 1 to March 3, 2025, and the state's response to each (for example
     on size, scope and quality, the high-wage definition and staffing).
 - id: hi-perkins-plan-app-l
+  sha256: "ed86a3528cefa66bbab95cae205e2b54b53904a75529133f76406d32169eed25"
   url: https://www.hawaiip20.org/wp-content/uploads/2025/05/Hawai%CA%BBi-State-CTE-Plan-Final-5.9.25.pdf
   format: pdf
   citation: Hawaiʻi State CTE Plan (Perkins V), Appendix L
@@ -615,6 +620,7 @@ sources:
     legislatively created Career and Technical Education Coordinating Advisory Council (CTECAC), which oversee and advise the state's
     CTE system.
 - id: hi-doe-annual-notice-cte
+  sha256: "0554eed3f47553c9b0e19974504e6ab441a96e5c5ef1cfe320e87333288d2136"
   url: https://hawaiipublicschools.org/wp-content/uploads/AnnualNoticeCTE.pdf
   format: pdf
   citation: HIDOE CTE Annual Notice of Nondiscrimination
@@ -633,6 +639,7 @@ sources:
     and the public before each school year: that vocational opportunities are offered without regard to race, color, national origin,
     sex or handicap. The page says it is translated into 14 languages.'
 - id: hi-p20-reserve-funds-rfp-2026-27
+  sha256: "54c5dc081b27aee0e998a6c22d31f43d3a23ab222bfad988dd04a9774b93c44d"
   url: https://www.hawaiip20.org/wp-content/uploads/2026/01/Perkins-V-Reserve-Funds-Proposal-Template-2026-2027_Fillable.pdf
   format: pdf
   citation: Hawaiʻi State Perkins V Reserve Funds 2026-2027 Request For Proposals (RFP) Form
@@ -652,6 +659,7 @@ sources:
   why_relevant: 'The reserve-funds request for proposals the state ran for 2026-27 (due March 27, 2026): its two targeted need areas
     (a new program of study in a workforce need area, or HIDOE-UHCC CTE program alignment) and the form applicants fill in.'
 - id: hi-p20-clna-template-secondary-2025
+  sha256: "7d9321a0de1741380ebef14b261652d963572f1eca02a69229f008b0884e38f5"
   url: https://www.hawaiip20.org/wp-content/uploads/2025/08/CLNA-Secondary-Template-2025.pdf
   format: pdf
   citation: Hawaiʻi Secondary 2025 CLNA Template
@@ -672,6 +680,7 @@ sources:
   why_relevant: The 2025 template each HIDOE high school completes for its Comprehensive Local Needs Assessment, which Perkins V requires
     every two years.
 - id: hi-p20-clna-template-postsecondary-2025
+  sha256: "33ebf5bc0f503c3d74db35626fdf34b625b5b207308ba10b51eab786582a1064"
   url: https://www.hawaiip20.org/wp-content/uploads/2025/08/CLNA-Postsecondary-Template-2025.pdf
   format: pdf
   citation: Hawaiʻi Postsecondary 2025 CLNA Template
@@ -692,6 +701,7 @@ sources:
   why_relevant: The 2025 template each UH Community College campus completes for its Comprehensive Local Needs Assessment, which Perkins
     V requires every two years.
 - id: watch-hi-p20-state-plan
+  sha256: "7eeab680716e6d4be568b22288aafea3251f35845d5de48a10eaf35f36fbcedf"
   url: https://www.hawaiip20.org/career-and-technical-education/hawaii-state-cte-plan/
   format: html
   citation: Hawaiʻi P-20, Hawaiʻi State CTE Plan page
@@ -706,6 +716,7 @@ sources:
   why_relevant: 'The plan page of record: the ''State Plan Update'' text and the link to the full final plan PDF (final 5.9.25). A new
     plan or a revision shows up here first.'
 - id: watch-hi-p20-perkins-v
+  sha256: "0cc7a8bcea46780efa639ffc1d955c334fe99745594aaaa89f06ba03e8b4537b"
   url: https://www.hawaiip20.org/career-and-technical-education/perkins-v/
   format: html
   citation: Hawaiʻi P-20, Perkins V page
@@ -719,6 +730,7 @@ sources:
   watch_only: true
   why_relevant: 'Lists the Perkins V documents: the state plan, the reserve funds RFP (2026-27) and the full needs assessment report.'
 - id: watch-hi-p20-clna
+  sha256: "d59334b13f368f88dd3d0e247cc3b141b6442b7f03204e629f42601ac7002eee"
   url: https://www.hawaiip20.org/career-and-technical-education/clna/
   format: html
   citation: Hawaiʻi P-20, Comprehensive Local Needs Assessment page
@@ -733,6 +745,7 @@ sources:
   why_relevant: Lists the 2025 needs assessment report, the secondary and postsecondary 2025 templates, the submission form and the
     2023 report.
 - id: watch-hi-p20-cte
+  sha256: "88421febeea95e9cef55fdb587b856e294b3cd918717b838510b4bbcbca5577f"
   url: https://www.hawaiip20.org/career-and-technical-education/
   format: html
   citation: Hawaiʻi P-20, Career and Technical Education page
@@ -746,6 +759,7 @@ sources:
   watch_only: true
   why_relevant: 'The CTE section''s home page: links to the plan, best practices, the needs assessment, Perkins V and CTE publications.'
 - id: watch-hi-doe-cte
+  sha256: "765b442d5382c8e81680562225d156abcd2f5b58a2e6faf03cc007e074b3630e"
   url: https://hawaiipublicschools.org/academics/secondary-middle-high-school/career-technical-education/
   format: html
   citation: Hawaiʻi State Department of Education, Career & Technical Education page
@@ -760,6 +774,7 @@ sources:
   why_relevant: 'The DOE''s CTE page: the 13 career pathways and programs of study, the Honors Recognition Certificate requirements,
     pathway advisory councils, the CTSOs and the annual notice.'
 - id: watch-hi-doe-cte-standards
+  sha256: "e89314c22af2be326081f1528073a729aea1b90498cf7e07f112de3b145b169f"
   url: https://hawaiipublicschools.org/academics/secondary-middle-high-school/career-technical-education/cte-pathways-and-program-standards/
   format: html
   citation: Hawaiʻi State Department of Education, CTE Pathways and Programs Standards page
@@ -774,6 +789,7 @@ sources:
   why_relevant: The list of the DOE's programs of study by pathway, each linked to a shared-drive folder of its standards (see left_out);
     a program added or removed shows up here.
 - id: watch-hi-boe-policies
+  sha256: "4a9ab6f1814572f65dad3c0139553be79c6492f61a23597c17eb7c172a808a1d"
   url: https://boe.hawaii.gov/board-policies/
   format: html
   citation: Hawaiʻi State Board of Education, Board Policies page
@@ -788,6 +804,7 @@ sources:
   why_relevant: The Board's policy index (series 100 to 900 and the overarching policies). A new or amended policy on CTE, graduation,
     credits or high school education would appear here.
 - id: watch-hi-boe-admin-rules
+  sha256: "735ccb320b98ad3aa41f26a6b7dfa4ec6a1bd135807b3dc365cda957d3678c59"
   url: https://boe.hawaii.gov/administrative-rules/
   format: html
   citation: Hawaiʻi State Board of Education, Administrative Rules page
@@ -802,6 +819,7 @@ sources:
   why_relevant: The index of the Department of Education's Hawaii Administrative Rules, Title 8, by chapter, with the proposed changes.
     Chapter 8-54 (teacher licensing) is linked from here.
 - id: watch-hi-boe-statutes
+  sha256: "269b02561a1a29056c6fcdae0ba4b996ee6ac73f19117734335299eb397947a5"
   url: https://boe.hawaii.gov/statutes/
   format: html
   citation: Hawaiʻi State Board of Education, Statutes page
@@ -815,6 +833,7 @@ sources:
   watch_only: true
   why_relevant: The Board's list of its statutes (HRS chapters 302A, 302D and 312), linked to the capitol.hawaii.gov host.
 - id: watch-hi-uhcc-policies
+  sha256: "7edaf62f4f5e25b5adbce1f56d521a099dd4bdd7072174d476cb7d710cbb6826"
   url: https://uhcc.hawaii.edu/ovpcc/resources/policies-and-procedures.php
   format: html
   citation: University of Hawaiʻi Community Colleges, Policies & Procedures page
@@ -828,6 +847,7 @@ sources:
   watch_only: true
   why_relevant: The index of UHCC policies (chapters 1 to 11) and guidelines, and the links to the Board of Regents and systemwide policies.
 - id: watch-hi-gov-executive-orders
+  sha256: "870065c9698605c7e8e8a832e729b1ae71797e59635762040e5d1a971ea3498a"
   url: https://governor.hawaii.gov/category/newsroom/executive-orders/
   format: html
   citation: Office of the Governor, Executive Orders page

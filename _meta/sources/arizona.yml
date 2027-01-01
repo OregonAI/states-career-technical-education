@@ -713,6 +713,7 @@ sources:
   why_relevant: The current Perkins V state plan is the central instrument of a state's CTE governance. Arizona's is held only
     as a stub until azed.gov can be fetched honestly or the owner supplies the file.
 - id: watch-az-ars-title-15
+  sha256: "701a2ae9a2107ad1c94642970140f129abc8f7bf5752c75225a4dfd4a8d8ad9e"
   url: https://www.azleg.gov/arsDetail/?title=15
   format: html
   citation: Arizona Revised Statutes, Title 15 (Education), section index
@@ -729,6 +730,7 @@ sources:
     college sections listed in the seed. A new or repealed section shows here (the page is about 330 KB; its section rows are
     what is watched).'
 - id: watch-az-governor-executive-orders
+  sha256: "503f78205a9b16d5a048dfedf9319634df3d258b784efdeeb0fa50e529284fb2"
   url: https://azgovernor.gov/executive-orders
   format: html
   citation: Executive Orders (Office of the Arizona Governor)

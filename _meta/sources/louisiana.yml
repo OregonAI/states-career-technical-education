@@ -541,6 +541,7 @@ sources:
     of 194 pages posted by LCTCS, cut at the Plan Guide''s own blocks and at the plan''s own appendices. The federal Plan Guide''s
     prompt wording is left out of the text by the ingester''s hook (spec, Perkins plans 2).'
 - id: la-perkins-plan-app-j
+  sha256: "70e3f49d126de4e2cad5278d32f5ba16719c972754f9de60c5ac70d85fd931ba"
   url: https://www.lctcs.edu/cte/files/documents/Louisiana%20Perkins%20V%20State%20Plan.pdf#page=187
   format: pdf
   citation: Louisiana Perkins V State Plan, 2020-2023, Appendix J
@@ -865,6 +866,7 @@ sources:
     all programs, not only CTE, but it is the approval path of the system''s technical credentials; the owner may move it to
     the academic program approval corpus (spec, Boundaries).'
 - id: la-lctcs-form-1-024-program-request
+  sha256: "8108b1d2114a16c257c9ddcb40c1a48e3fc366fdbccd7f760c11e714b6145051"
   url: https://www.lctcs.edu/files/documents/policies/1.024FORM.docx
   format: docx
   citation: LCTCS Policy 1.024, request form
@@ -883,6 +885,7 @@ sources:
     and Curriculum Modifications''. The file itself was not fetched.'
   why_relevant: The form that Policy 1.024 requires for every new program, modification or adoption request.
 - id: la-lctcs-form-workforce-program-approval
+  sha256: "d278b71706663ec7e0a86855115fafe456cc632c90184d6c09e0bd7af834fa18"
   url: http://form.jotform.com/260544743172153
   format: html
   citation: LCTCS Education, Training, and Student Affairs page, form link
@@ -923,6 +926,7 @@ sources:
     visible sheets: State Focus List; LDOE Bundles). The whole workbook is mirrored (the seed title named only its first sheet; the second,
     ''LDOE Bundles'', prints ''Louisiana Industry-Based Certification Bundles'').'
 - id: watch-la-lac-index
+  sha256: "fa12c8d90d05b495b9d9b69afd60fe50fbd81ed13afa6e646acedb6f9eaa9369"
   url: https://www.doa.la.gov/doa/osr/louisiana-administrative-code/
   format: html
   citation: Office of the State Register, Louisiana Administrative Code page
@@ -937,6 +941,7 @@ sources:
   why_relevant: 'The rule index of record: one Word file per Title or Part of the Code. A new, replaced or repealed Part of
     Title 28 (the BESE Bulletins) shows up here, and the CTE Parts seeded as la-lac-28-bulletin-* are read from it.'
 - id: watch-la-bese-policy
+  sha256: "c7569816ace2e7ce929384e903d508acb70c07519aedfdab2dff135f912b98ea"
   url: https://bese.louisiana.gov/policy
   format: html
   citation: BESE, Policies/Bulletins page
@@ -951,6 +956,7 @@ sources:
   why_relevant: BESE's own list of its bulletins (Part CXXXIII, Bulletin 1674, shows 'Revised January 2007' here), with the
     revision month of each, and its rulemaking docket link. A bulletin added or revised shows up here.
 - id: watch-la-lctcs-policies
+  sha256: "f86a43e3be66da7db19f314d31635b9c25b547787bbcdb5d825edc8f29086858"
   url: https://www.lctcs.edu/policies
   format: html
   citation: LCTCS, Policies page
@@ -966,6 +972,7 @@ sources:
     date, and the forms and templates attached to them. The CTE policies seeded as la-lctcs-policy-* are read from it; a new
     or revised policy shows up here.'
 - id: watch-la-lctcs-etsa
+  sha256: "c7389a92cf2e245ed5129168bb8e4e2100bd42aa74708e31703e35e276067c40"
   url: https://www.lctcs.edu/education-training-and-student-affairs
   format: html
   citation: LCTCS, Education, Training, and Student Affairs page
@@ -982,6 +989,7 @@ sources:
     Focus List) and the workforce program approval form: where a new LCTCS procedure for CTE programs or credentials would be
     posted.'
 - id: watch-la-ldoe-jump-start
+  sha256: "e8f7b6785fdfdec62544990b1ffcdf75773dd635e4387476ed97274e65abdbca"
   url: https://doe.louisiana.gov/school-system-leaders/ccr/jump-start
   format: html
   citation: LDOE, Jump Start page
@@ -997,6 +1005,7 @@ sources:
   why_relevant: 'LDOE''s Jump Start page: the IBC State Focus List, the student transcript IBC matrix, the credential fact sheets
     and the work-based learning guidance, with links to the policy and graduation pathways pages.'
 - id: watch-la-ldoe-jump-start-policy
+  sha256: "961a110b43deafb94afd8f512d9eef6c7c65b068e6dd5439035d1589921a4523"
   url: https://doe.louisiana.gov/school-system-leaders/ccr/jump-start/policy-and-program-implementation
   format: html
   citation: LDOE, Jump Start Policy and Program Implementation page
@@ -1013,6 +1022,7 @@ sources:
     the Jump Start funding guidance and the Perkins technical support, consortium and CLNA documents. A new Perkins document,
     bulletin or funding guidance shows up here.
 - id: watch-la-ldoe-jump-start-pathways
+  sha256: "a0ffea6d1cba73e38f0bc08b90da0d8322c33cbed44ff2d33627fb5025600f6c"
   url: https://doe.louisiana.gov/school-system-leaders/ccr/jump-start/jump-start-graduation-pathways
   format: html
   citation: LDOE, Jump Start Graduation Pathways page
@@ -1029,6 +1039,7 @@ sources:
     the Universal Course List, which Bulletin 741 section 2319 and Bulletin 138 refer to as the approved pathways and courses.
     A new or changed pathway shows up here.
 - id: watch-la-legis-revised-statutes
+  sha256: "833078718e317d0e8825b99dd3c4024d3b6c8eb1bc5e9c7c2d704357043d4f9a"
   url: https://legis.la.gov/legis/Laws_Toc.aspx?folder=75&level=Parent
   format: html
   citation: Louisiana Legislature, Revised Statutes table of contents

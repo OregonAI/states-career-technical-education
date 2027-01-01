@@ -144,6 +144,7 @@ sources:
     type Combined Plan). The answers restate the 2024 plan''s narrative (the portal links ''View corresponding narrative from PYs
     2024-2027''); the plan page does not show an approval status.'
 - id: de-perkins-plan-portal
+  sha256: "476451838b54d73511fc8695571312a58b2ff7648a1c23407b6085db80bc579c"
   url: https://perkins.ed.gov/
   format: html
   citation: Delaware Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the Perkins
@@ -505,6 +506,7 @@ sources:
   currency_note: Read through the Fetcher on 2026-12-04 from the Delaware Code Online page for Title 19 chapter 2 (the page prints
     each section's history note and no effective date). § 205 is the last section of the chapter page.
 - id: watch-de-delcode-title14
+  sha256: "901aca778df4371409668764724f47e346b5b7764b58d02522ec135218987be8"
   url: https://delcode.delaware.gov/title14/index.html
   format: html
   citation: Delaware Code Online, Title 14 Education, table of chapters
@@ -520,6 +522,7 @@ sources:
     education, vocational schools or teacher academies would show up here (every chapter whose text uses a CTE term is reconciled
     in the seeded entries or in left_out).'
 - id: de-14-admin-525
+  sha256: "fa1ce14132e1e9c0dd2861d4bf3102c62d06cee0fc530fbf1a1f9d86449c8965"
   url: https://regulations.delaware.gov/AdminCode/title14/500/525.shtml
   format: html
   citation: 14 DE Admin. Code 525
@@ -545,6 +548,7 @@ sources:
   why_relevant: 'The plan''s block b says CTE programs of study are planned and approved according to this rule and that local
     education agencies seek approval under it: the state''s program-approval rule for secondary CTE.'
 - id: de-14-admin-1559
+  sha256: "fa1ce14132e1e9c0dd2861d4bf3102c62d06cee0fc530fbf1a1f9d86449c8965"
   url: https://regulations.delaware.gov/AdminCode/title14/1500/1559.shtml
   format: html
   citation: 14 DE Admin. Code 1559
@@ -568,6 +572,7 @@ sources:
   why_relevant: 'The plan''s block b names this rule as the route by which industry professionals become CTE teachers (teacher
     and faculty preparation): CTE educator licensure.'
 - id: de-cte-policies-procedures
+  sha256: "36489c55a137ddc6da527233195ba5a0c147a442399e11a6671773913b3d3cbf"
   url: https://k12de.sharepoint.com/:f:/s/DOEPublic/EkeT76Jd_jJIifbfBxwvC-EBjEt1_xdgQ0KrmIWnawvhvg?e=vbqp71
   format: html
   citation: Delaware Department of Education, Career & Technical Education Policies and Procedures
@@ -628,6 +633,7 @@ sources:
     letters read as digits); it is mirrored as extracted. The order prints 'APPROVED this 21st day of January, 2025' and no effective
     date.
 - id: de-eo-markell-61
+  sha256: "7ffe61c836bc54a5d2f949d2fd396b2dbba4ddae34b7319f1487b6a6a8c52e3c"
   url: https://archives.delaware.gov/executive-orders/governor-jack-markell/
   format: html
   citation: Executive Order Number 61 (Governor Jack Markell, August 11, 2016)
@@ -650,6 +656,7 @@ sources:
   why_relevant: Creates the Delaware Pathways Steering Committee for the Pathways to Prosperity career pathways initiative that
     the Perkins plan's block b builds on (the plan cites Delaware Pathways).
 - id: watch-de-governor-eos
+  sha256: "5d3d3694706fc20631995b8f4f01cf9cbdf392fd8c147ff08449682aea940d91"
   url: https://governor.delaware.gov/executive-orders/
   format: html
   citation: Office of the Governor, Executive Orders

@@ -726,6 +726,7 @@ sources:
     statement of how that binding list is used in CTE; the list itself is the OWINN page (see watch-nv-owinn-irc and the left_out item
     on the list).'
 - id: nv-cte-articulated-credit-mou
+  sha256: "013baa9d739ce97b786166304ffeb404f2106ae9518dabd07f28b693d98758a5"
   url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/CTE_Articulated_Credit_Policy2014_4544228c1f.pdf
   format: pdf
   citation: Memorandum of Understanding between the Board of Regents of the Nevada System of Higher Education and the Nevada Department
@@ -747,6 +748,7 @@ sources:
     interagency agreements and memorandums as stubs (spec, Out; Corpus rules 6). Its link text on the Department's page calls it a policy;
     the file prints 'MEMORANDUM OF UNDERSTANDING'.
 - id: nv-cte-wbl-application
+  sha256: "820cb81d1cfef06a99db7f6562c8f946a6ce7eb488365c2c9f3b9ad4ff0e5ff6"
   url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/Work_based_Learning_Application_a5f1094aaa.pdf
   format: pdf
   citation: Work-based Learning (WBL) Application (form)
@@ -766,6 +768,7 @@ sources:
     Forms and blank templates are kept as stubs (spec, Out; Corpus rules 6). What the application must contain is in NAC 389.825 (nv-nac-389-825)
     and the guide (nv-cte-work-based-learning-guide).
 - id: nv-cte-wbl-host-vetting-rubric
+  sha256: "5a75e7409e3ce47c2ac8e88850aa4542e47864620712c3830305469dc5f81f74"
   url: https://webapp-strapi-paas-prod-nde-001.azurewebsites.net/uploads/Nevada_Employer_Host_Vetting_Rubric_1_280b3730a0.pdf
   format: pdf
   citation: Nevada Employer Host Vetting Rubric (form)
@@ -781,6 +784,7 @@ sources:
   stub_reason: A blank form (one page, a fillable PDF with form fields, fetched through the Fetcher on 2026-12-04). Forms and blank
     templates are kept as stubs (spec, Out; Corpus rules 6). The guide reproduces it as an appendix (nv-cte-work-based-learning-guide).
 - id: watch-nv-nde-perkins-v
+  sha256: "055d90a6e6e2b01638d5f1cd6087b8f082db7afa4a5df685cb0fceb275e031ee"
   url: https://doe.nv.gov/offices/craleo/cte/perkins-v
   format: html
   citation: Perkins V (Nevada Department of Education)
@@ -796,6 +800,7 @@ sources:
   why_relevant: 'The Department''s Perkins V page: the plan link (''Perkins V State Plan''), the Nevada Perkins V State Plan strategic goals
     and the revisions to them, and the Comprehensive Local Needs Assessment and Local Application. A new plan or revision is a seed-list change.'
 - id: watch-nv-nde-cte
+  sha256: "a937a1b4a6670624adba37cf2cdfd26be32d9c110998d25fd2d22c969848fc2f"
   url: https://doe.nv.gov/offices/craleo/cte
   format: html
   citation: Career and Technical Education (Nevada Department of Education)
@@ -811,6 +816,7 @@ sources:
   why_relevant: 'The Department''s CTE index page: the career cluster pages, the course catalog, program resources, assessments, college
     credit, accountability, grants administration, career guidance, CTSOs, middle school, Perkins V, TACPP and work-based learning.'
 - id: watch-nv-nde-program-resources
+  sha256: "99a9801335c77871342de891e3bf52477761d3832d6aed7b2fda48f120692309"
   url: https://doe.nv.gov/offices/craleo/cte/program-resources-documents-and-publications/
   format: html
   citation: Program Resources, Documents, and Publications
@@ -826,6 +832,7 @@ sources:
   why_relevant: The index of the CTE Quality Program Review, the programs of study and program standards, the program addition and closure
     notifications, program reference codes, curriculum frameworks, equipment lists and the academic credit manual.
 - id: watch-nv-nde-accountability
+  sha256: "2f643d4add755442ee313fc6fc37c906730dc20ad9eba985265bfd49c11c4cd8"
   url: https://doe.nv.gov/offices/craleo/cte/accountability/
   format: html
   citation: CTE Accountability
@@ -839,6 +846,7 @@ sources:
   watch_only: true
   why_relevant: The index of the Perkins V Data Manual, the CAR report summaries, the data summary and the performance indicator links.
 - id: watch-nv-nde-grants-administration
+  sha256: "65b1da124181eb17cf97fa7e43c894a765d721e6d06db5e9d38fb85061b36841"
   url: https://doe.nv.gov/offices/craleo/cte/grants-administration/
   format: html
   citation: Grants Administration
@@ -852,6 +860,7 @@ sources:
   watch_only: true
   why_relevant: The index of the Perkins and state CTE grants, their uses of funds guidance, allocation tables and grants calendars.
 - id: watch-nv-nde-college-credit
+  sha256: "016b9978bff9a2fea36b4c4eb79021b583bc43750a73806cb871e6a25f6740f1"
   url: https://doe.nv.gov/offices/craleo/cte/college-credit/
   format: html
   citation: CTE College Credit
@@ -868,6 +877,7 @@ sources:
   why_relevant: 'The index of the CTE College Credit system between NSHE and the Department: the memorandum, the questions and answers
     and the four colleges'' pages.'
 - id: watch-nv-nde-work-based-learning
+  sha256: "e9e0f79d70ff2aeb10ae5005458aea10c461cc92111edd2a8ce0300039567c12"
   url: https://doe.nv.gov/offices/craleo/cte/work-based-learning/
   format: html
   citation: Work-based Learning
@@ -882,6 +892,7 @@ sources:
   why_relevant: 'The index of the district work-based learning requirements: the user guide, the application and the employer host vetting
     rubric.'
 - id: watch-nv-nde-cte-course-catalog
+  sha256: "e560ecf4bedea907816824963b768e604f99b21a53c95fac6cac742f3743eb22"
   url: https://doe.nv.gov/offices/craleo/cte/cte-course-catalog/
   format: html
   citation: Career and Technical Education (CTE) Course Catalog
@@ -896,6 +907,7 @@ sources:
   watch_only: true
   why_relevant: The index of the CTE Course Catalog editions and change notices; a new edition replaces the one held.
 - id: watch-nv-nde-state-board
+  sha256: "a904b6aac1fc99c46f68aba811f0ade2602a6cc3ff576b2ed67dbc69fc48e715"
   url: https://doe.nv.gov/boards-commissions-councils/state-board-of-education
   format: html
   citation: Nevada State Board of Education
@@ -910,6 +922,7 @@ sources:
   why_relevant: 'The State Board''s page: its statutory basis (NRS 385.021), vision and goals, strategic improvement plans and meeting
     materials. It lists no CTE policy; a CTE policy added there is a seed-list change.'
 - id: watch-nv-owinn-irc
+  sha256: "6d0f905ace3c1357f699df0ceba18714f2026b090868154e3e57296b6467d24e"
   url: https://owinn.nv.gov/workforce-development-matters/nv-industry-recognized-credentials/
   format: html
   citation: Nevada's Industry Recognized Credentials (Governor's Office of Workforce Innovation)

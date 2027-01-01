@@ -115,6 +115,7 @@ sources:
   why_relevant: 'Block II.D: the state determined performance levels and how the state holds eligible recipients accountable for
     the Perkins V core indicators.'
 - id: ar-perkins-plan-portal
+  sha256: "476451838b54d73511fc8695571312a58b2ff7648a1c23407b6085db80bc579c"
   url: https://perkins.ed.gov/
   format: html
   citation: Arkansas Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the Perkins
@@ -141,6 +142,7 @@ sources:
   why_relevant: Cover page, assurances and certifications and the budget are required parts of the plan submission (federal Plan
     Guide) that Arkansas does not publish on the DOL portal.
 - id: ar-perkins-plan-dcte
+  sha256: "36dbaf594b76c8e4c8c7fc417061de16574c50138234f9790e1885efe0bc4f7c"
   url: https://dcte.ade.arkansas.gov/Page/PerkinsAndAccountability
   format: html
   citation: Arkansas Perkins V State Plan (the plan the state entered into on July 1, 2025) and the State Determined Performance
@@ -271,6 +273,7 @@ sources:
   why_relevant: Defines technical education and the criteria (programs, faculty, facilities, advisory committees) for a postsecondary
     technical institute, with the AAS occupational curriculum guide and the minimum standards for technical instructional personnel.
 - id: watch-ar-car-6-ch-153-sub-196
+  sha256: "7b0abfc521f7710f1d3627e1865eb2c0035069ed07fdbf8e9d61aa5dfcd17f41"
   url: https://codeofarrules.arkansas.gov/Home/GetRulesTreeViewData?levelType=PART&titleID=6&chapterID=153&subchapterID=196&partID=&subpartID=
   format: json
   citation: 6 CAR Chapter II, Subchapter A (parts 300 to 302), list of parts as the Code of Arkansas Rules serves it
@@ -285,6 +288,7 @@ sources:
   why_relevant: The list of parts in this subchapter of Title 6 (Education). The site's pages are script-loaded shells; this is
     the data its own menu loads. A part added, renamed or repealed here raises a review of the seed list.
 - id: watch-ar-car-6-ch-104-sub-136
+  sha256: "135a809d6698d0bf00f287f29d07c8053f6e15177d4d43594764df17fbd2c45d"
   url: https://codeofarrules.arkansas.gov/Home/GetRulesTreeViewData?levelType=PART&titleID=6&chapterID=104&subchapterID=136&partID=&subpartID=
   format: json
   citation: 6 CAR Chapter XIV, Subchapter A (parts 500 and 501), list of parts as the Code of Arkansas Rules serves it
@@ -299,6 +303,7 @@ sources:
   why_relevant: The list of parts in this subchapter of Title 6 (Education). The site's pages are script-loaded shells; this is
     the data its own menu loads. A part added, renamed or repealed here raises a review of the seed list.
 - id: watch-ar-car-6-ch-56-sub-75
+  sha256: "2c24e4808ef0cee0d275f1f757e63120b19f8dfe0e3643b9c48090d6cb8aab91"
   url: https://codeofarrules.arkansas.gov/Home/GetRulesTreeViewData?levelType=PART&titleID=6&chapterID=56&subchapterID=75&partID=&subpartID=
   format: json
   citation: 6 CAR Chapter IV, Subchapter A (parts 360 to 375), list of parts as the Code of Arkansas Rules serves it
@@ -313,6 +318,7 @@ sources:
   why_relevant: The list of parts in this subchapter of Title 6 (Education). The site's pages are script-loaded shells; this is
     the data its own menu loads. A part added, renamed or repealed here raises a review of the seed list.
 - id: watch-ar-car-6-ch-47-sub-67
+  sha256: "4e762910324c1638af355b7b28bb9c13800b999001069b2f52a9dab13d97de9f"
   url: https://codeofarrules.arkansas.gov/Home/GetRulesTreeViewData?levelType=PART&titleID=6&chapterID=47&subchapterID=67&partID=&subpartID=
   format: json
   citation: 6 CAR Chapter I, Subchapter D (parts 90 to 108), list of parts as the Code of Arkansas Rules serves it
@@ -327,6 +333,7 @@ sources:
   why_relevant: The list of parts in this subchapter of Title 6 (Education). The site's pages are script-loaded shells; this is
     the data its own menu loads. A part added, renamed or repealed here raises a review of the seed list.
 - id: ar-eo-23-16
+  sha256: "c355ad25d3af24832773cf7e3e7a619ded32e1fb24529ec17f4384d1ee857752"
   url: https://governor.arkansas.gov/wp-content/uploads/EO-23-16-Chief-Workforce-Cabinet28.pdf
   format: pdf
   citation: Executive Order 23-16
@@ -350,6 +357,7 @@ sources:
     and workforce development across the six state agencies that provide or coordinate it ('in full force and effect until amended
     or rescinded'; no amendment or rescission was found in the Governor's executive-order list, pages 1 to 10, read 2026-12-03).
 - id: ar-dcte-policies-procedures
+  sha256: "179e6e9177f20998ac0b49cbf5b9be1977721ba09b54f0cccbb44f77b24f8752"
   url: https://dcte.ade.arkansas.gov/
   format: html
   citation: 'Division of Career and Technical Education policies and procedures (6 CAR pt. 300 codification notes: ''Policies and
@@ -751,6 +759,7 @@ sources:
     Northeast 3S & 2S+D; Northwest 3S & 2S+D; Southeast 3S & 2S+D; Southwest 3S & 2S+D; West Central 3S & 2S+D; West 3S & 2S+D). The Overview
     sheet prints ''Last Updated 6.3.26''.'
 - id: watch-ar-adhe-perkins-handbook
+  sha256: "cd2a4fa454d9011fe05525f981cc47c5bb80f63eb8d44d949930c72378d97c0d"
   url: https://perkins.adhe.edu/handbook/
   format: html
   citation: 'ADHE Perkins site: Handbook page'
@@ -765,6 +774,7 @@ sources:
   why_relevant: The page that lists the handbook sections (ten PDFs, two marked updated July 2023). A section added, replaced or
     removed raises a review of the seed list.
 - id: watch-ar-adhe-perkins-guidance
+  sha256: "19372c7cb5b634279f5b49a78dedd3695c0f53afff41539d4712931634da064d"
   url: https://perkins.adhe.edu/guidance/
   format: html
   citation: 'ADHE Perkins site: Guidance page'
@@ -779,6 +789,7 @@ sources:
   why_relevant: The page that lists the Perkins guidance PG-001 to PG-006 and the federal and EDGAR guidance links. A guidance
     document added or replaced raises a review of the seed list.
 - id: watch-ar-adhe-perkins-reference
+  sha256: "8f39e827785de84910d54f008eb395b99c9aa4d4c8ec9fa286ea5199d99ca813"
   url: https://perkins.adhe.edu/reference/
   format: html
   citation: 'ADHE Perkins site: Reference page'
@@ -835,6 +846,7 @@ sources:
   why_relevant: The index of the Higher Education Coordinating Board policy book and the policy pages (board and fiscal, academic
     affairs, two-year colleges, financial aid, pending policies and rules).
 - id: ar-ark-code-6-51-303
+  sha256: "07a985446d5038e535897d9f79736508fff48531c9151c10c681a3557303f9d0"
   url: http://www.lexisnexis.com/hottopics/arcode/
   format: html
   citation: Ark. Code Ann. § 6-51-303
@@ -857,6 +869,7 @@ sources:
     Code's own chapter titles were not readable. The rest of Titles 6 and 25's CTE provisions could not be listed from an official
     page (see left_out).
 - id: ar-ark-code-6-51-202
+  sha256: "7f709a41e23910c9cee96208513260a4e0745d8550368ee64b6939be7c097fd9"
   url: http://www.lexisnexis.com/hottopics/arcode/
   format: html
   citation: Ark. Code Ann. § 6-51-202
@@ -878,6 +891,7 @@ sources:
     Code's own chapter titles were not readable. The rest of Titles 6 and 25's CTE provisions could not be listed from an official
     page (see left_out).
 - id: ar-ark-code-6-16-1801
+  sha256: "c74014ddb342c9005cec9af8d5d60c3fbed27b7685c7cf71842c7c1636b774d3"
   url: http://www.lexisnexis.com/hottopics/arcode/
   format: html
   citation: Ark. Code Ann. § 6-16-1801 et seq.
@@ -902,6 +916,7 @@ sources:
     106-106 authority § 6-16-1803)); the title is the citation, since the Code's own chapter titles were not readable. The rest
     of Titles 6 and 25's CTE provisions could not be listed from an official page (see left_out).
 - id: ar-ark-code-25-30-107
+  sha256: "13781fefc0b2c6f473eb216d03911ee9b8e6bd574b398015ee97788b6ca9bebd"
   url: http://www.lexisnexis.com/hottopics/arcode/
   format: html
   citation: Ark. Code Ann. § 25-30-107

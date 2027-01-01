@@ -171,6 +171,7 @@ sources:
     leadership, local formula distribution and the state match). It is a text table in the PDF, so it is held here rather than
     as a stub.'
 - id: sc-perkins-plan-portal
+  sha256: "476451838b54d73511fc8695571312a58b2ff7648a1c23407b6085db80bc579c"
   url: https://perkins.ed.gov/
   format: html
   citation: South Carolina Perkins V State Plan, cover page and assurances, as filed in the Perkins Web Portal
@@ -647,6 +648,7 @@ sources:
     B) and reports a nontraditional program enrollment indicator (block D). The page links no newer list.
   currency_note: 'Fetched through the Fetcher on 2026-12-04 and restored from git history on 2026-12-05 (commit 7f6dcb1, raw sha256 78c14342fb6c13347766e68bf4266bf4c30cef4c9cbae7780f161a6afd9a59d9), one PDF page; read on 2026-12-11 with the shared panel reader (corpus_toolkit.pdf_pages, issue #103), the left list and then the right list. The 2019 date is not printed in the file (its file properties give CreationDate 2019-10-08 and ModDate 2023-04-05), so no date is transcribed.'
 - id: sc-scde-cte-local-plan-assurances
+  sha256: "375eaccc9dd1a2e9af20d19293abcc169080d4f2e176fa9c51b6b3d5c722aabf"
   url: https://ed.sc.gov/sites/scdoe/assets/File/programs-services/162/documents/Assurances91412.pdf
   format: pdf
   citation: SCDE CTE Local Plan Assurances (PDF, created 2012-09-24)
@@ -666,6 +668,7 @@ sources:
     not written as a document.
   why_relevant: The local plan assurances the CTE Administrative Provisions page asks recipients of local plan funds to provide.
 - id: sc-scde-program-of-study-form
+  sha256: "1d6ee6acdc8b5e9b5bd5ada926d313106ab6bf10e53dbc2c21abaefaa66c401d"
   url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/program-of-study-form/
   format: docx
   citation: SCDE Program of Study Form (linked from the Perkins V and CTE Local Application pages)
@@ -684,6 +687,7 @@ sources:
   why_relevant: The form that records a state-approved program of study; the Perkins V Guidelines require each recipient to have
     at least one.
 - id: sc-scde-fy26-consortium
+  sha256: "84097f387b8ad36cdaba83a37f77c6e1f895f06bf89b2a815ce599d2a0701306"
   url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/cte-local-application/fy-23-consortium-agreement/
   format: pdf
   citation: SCDE CTE Local Application, FY26 Consortium (PDF 7/05/2022 as listed; the link's address names an FY23 consortium agreement)
@@ -700,6 +704,7 @@ sources:
     is the link printed on SCDE's CTE Local Application page, fetched 2026-12-04; the file itself was not requested.
   why_relevant: The consortium agreement a group of recipients uses to pool Perkins funds.
 - id: sc-scde-wbl-training-agreement
+  sha256: "d35c1fb5e8e7855974ef263ae8a4028b2b887cd53958fa9c9c512ad92ac69440"
   url: https://ed.sc.gov/instruction/career-and-technical-education/career-guidance/work-based-learning/work-based-learning-training-agreement-and-evaluation-plan-sheet/
   format: pdf
   citation: SCDE Work Based Learning Training Agreement and Evaluation Plan sheet
@@ -716,6 +721,7 @@ sources:
     The address is the link printed on SCDE's Work-Based Learning page, fetched 2026-12-04; the file itself was not requested.
   why_relevant: The training agreement and evaluation plan that the WBL Implementation Guide requires as documentation of evidence.
 - id: sc-scde-approved-tiered-certification-list
+  sha256: "cddcc397f30f67cf65cf922a9d253229ead0b079541014c41d9faf1d5c58dc86"
   url: https://docs.google.com/spreadsheets/d/1j4Wn_tF7qB6ZBXKHsVsJmj9puhUHzY7M/edit?usp=sharing&ouid=100510109500105069025&rtpof=true&sd=true
   format: xlsx
   citation: SCDE South Carolina Approved Tiered Certification List (approved by the Education Oversight Committee)
@@ -847,6 +853,7 @@ sources:
   identity_text: School Counseling and Career Guidance Model
   why_relevant: 'The state''s school counseling and career guidance model, linked from the CTE home page; it sets the duties of school counselors, career specialists and Regional Career Specialists, including career-center and CTE services under Perkins V and the Education and Economic Development Act. A pre-K-12 framework for all students, not a CTE-only instrument: held whole on the owner''s decision of 2026-12-05.'
 - id: sc-scde-cte-innovative-course-application-signature-page
+  sha256: "dd4115d5ec3585ee47024fb21b8cc3cc319bdd5802676ed27c3687c20bda3084"
   url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/cte-innovative-course-application-signature-page/
   format: pdf
   citation: SCDE CTE Innovative Course Application Signature Page (PDF, 2 pages)
@@ -862,6 +869,7 @@ sources:
   stub_reason: 'A blank page that applicants print, sign and upload (it asks for names and signatures under Required Signatures), so it is out by type (forms and blank templates are stubs, spec Scope). Fetched through the Fetcher on 2026-12-05 (200, application/pdf, 2 pages) from the address printed on SCDE''s Programs page; not written as a document.'
   why_relevant: The page applicants sign and upload with the innovative course or program application.
 - id: sc-scde-3rd-year-innovative-course-renewal-summary-template
+  sha256: "6651412dace2c175375ffcda4c63a4e5248f3c42bd52b937a7361e4fe064e7cb"
   url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/3rd-year-innovative-course-renewal-summary-template/
   format: xlsx
   citation: SCDE 3rd Year Innovative Course Renewal Summary Template (Excel workbook)
@@ -877,6 +885,7 @@ sources:
   stub_reason: 'A blank spreadsheet template a district fills in (the Renewal CTE Innovative Course Application Instructions, held, require the summary), so it is out by type (forms and blank templates are stubs, spec Scope), (the corpus reads Excel workbooks, so the stub is by type only). Fetched through the Fetcher on 2026-12-05 (200, an .xlsx workbook, 411,850 bytes) from the address printed on SCDE''s Programs page; not written as a document.'
   why_relevant: 'The workbook a district completes for the Renewal Cycle Summary at the end of an innovative course''s third year.'
 - id: watch-sc-scde-perkins-v-page
+  sha256: "b0c116a5bf5ddcbb100e8ad2a25e7ebe3bb028ec2bf762b6f097e8111385501f"
   url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/perkins-v/
   format: html
   citation: SCDE, Perkins V page
@@ -892,6 +901,7 @@ sources:
     team''s Perkins V Guidelines, CLNA, local application, monitoring and program of study form. A new plan or revision shows up
     here first.'
 - id: watch-sc-scde-cte-administration
+  sha256: "f227c70a9b2137822c46ad5c89730b81a21eae95df5b6ddd678d087e559e1586"
   url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/
   format: html
   citation: SCDE, CTE Administration page
@@ -906,6 +916,7 @@ sources:
   why_relevant: 'SCDE''s CTE Administration page: the Perkins program, local plan and funding, data collection and reporting and
     LEA monitoring (every link reconciled in seeded, stubbed or left_out).'
 - id: watch-sc-scde-cte-local-application
+  sha256: "1c45e7a665ad015ad6396031da7998902590dde86c452489c009b7c23fded7a3"
   url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/cte-local-application/
   format: html
   citation: SCDE, CTE Local Application page
@@ -920,6 +931,7 @@ sources:
   why_relevant: 'The local plan and funding page: the Perkins guidelines, consortium, users guide, supplanting notice, budget spreadsheet,
     program of study form and GAPS guide.'
 - id: watch-sc-scde-cte-administrative-provisions
+  sha256: "9d6f142739e6c6567ea8168646245dd5ebba565e80704a067f7730162f2163c7"
   url: https://ed.sc.gov/instruction/career-and-technical-education/cte-administration/cte-administrative-provisions/
   format: html
   citation: SCDE, CTE Administrative Provisions page
@@ -934,6 +946,7 @@ sources:
   why_relevant: The page that requires local plan assurances and lists the CATE equipment guidelines, local plan assurances and
     the student reporting procedures.
 - id: watch-sc-scde-cte-data-collection
+  sha256: "946c0638469f869c97de18907bfef6fcd69598794bc9e1ab9c6ebe25428e7135"
   url: https://ed.sc.gov/instruction/career-and-technical-education/performance-accountability/cte-data-collection-and-reporting/
   format: html
   citation: SCDE, CTE Data Collection and Reporting page
@@ -948,6 +961,7 @@ sources:
   why_relevant: The index of the Student Reporting Procedures Guide editions, the CTE Course and Program Guide, the Modernized
     CTE Programs Guide and FAQ and the Tiered Certification Framework materials and list.
 - id: watch-sc-scde-cate-programs
+  sha256: "29ae02654b3dcf489288018c93b7ec66e4b4439667250687379be6f5ef504f51"
   url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/cate-programs/
   format: html
   citation: SCDE, CTE Programs page
@@ -964,6 +978,7 @@ sources:
     the New Cluster Framework), the Student Reporting Procedures Guide, the Course and Program Guide and the Modernized Programs
     Guide. Every row the page links is reconciled in this seed file as a document, a stub, a watched page or a left_out item (the Programs-page items in left_out name each printed address).
 - id: watch-sc-scde-programs-and-courses
+  sha256: "5c346a2b1b97cfaa50470e9bf97a3f4fc7cb7a31929a9f098bc97e6af09d2a2a"
   url: https://ed.sc.gov/instruction/career-and-technical-education/programs-and-courses/
   format: html
   citation: SCDE, Programs, Courses, and Credentials page
@@ -978,6 +993,7 @@ sources:
   why_relevant: The index of the nontraditional crosswalk list, CTE course delivery methods, priority standards, career clusters,
     course standards and student organizations.
 - id: watch-sc-scde-work-based-learning
+  sha256: "dec72d188bcde890e920e9f6fafc038206d1e3da7f03de34556064c59642de56"
   url: https://ed.sc.gov/instruction/career-and-technical-education/career-guidance/work-based-learning/
   format: html
   citation: SCDE, Work-Based Learning page
@@ -991,6 +1007,7 @@ sources:
   watch_only: true
   why_relevant: The page that links the yearly Work-Based Learning Implementation Guide and the training agreement.
 - id: watch-sc-scde-technical-skill-assessments
+  sha256: "ef82774196f4acdaf3ad36fd891e57b5b9afd8d86a3631a096208864d441268d"
   url: https://ed.sc.gov/instruction/career-and-technical-education/performance-accountability/career-and-technical-education-technical-skill-assessments/
   format: html
   citation: SCDE, CTE Technical Skill Assessments page
@@ -1006,6 +1023,7 @@ sources:
   why_relevant: The page that names the state-approved technical skill assessment for each program of study; see left_out for why
     it is watched and not held.
 - id: watch-sc-sbe-regulations-table-of-contents
+  sha256: "ad88f656f953cdb06577a1975183bf47abfdee100ae5eaf7387e91d133f579e7"
   url: https://ed.sc.gov/state-board/state-board-of-education/about-state-board/regulations-table-of-contents/
   format: html
   citation: State Board of Education, Regulations Table of Contents (SCDE)
@@ -1020,6 +1038,7 @@ sources:
   why_relevant: The State Board of Education's own index of its regulations in Chapter 43 of the Code of Regulations, with each
     rule's effective date; every row is reconciled in sources or left_out.
 - id: watch-sc-code-of-regulations
+  sha256: "ea16a9bf55e1047c8d1bc5897136ec983b8b3e05a823547868710b5771371ef0"
   url: https://www.scstatehouse.gov/coderegs/statmast.php
   format: html
   citation: General Assembly, South Carolina Code of Regulations index
@@ -1034,6 +1053,7 @@ sources:
   why_relevant: The Legislative Services Agency's index of every chapter of the Code of Regulations, by agency; the source of the
     Chapter 43 PDF.
 - id: watch-sc-code-of-laws
+  sha256: "db46c614540e7324cf949cadb02edf78efa1dbedbfcc397ab34d1503ae19081e"
   url: https://www.scstatehouse.gov/code/statmast.php
   format: html
   citation: General Assembly, South Carolina Code of Laws index
@@ -1048,6 +1068,7 @@ sources:
   why_relevant: The index of every title of the Code of Laws. Every General Assembly page fetched in this run links it as 'Code
     of Laws'. Only Title 59 was opened (the index names titles, not chapters); a title outside 59 that holds CTE law would be found from here.
 - id: watch-sc-code-title-59
+  sha256: "6daa243c3fd1247b3f40293286d23ed7c5ea072e39a92309e615201931f4d212"
   url: https://www.scstatehouse.gov/code/title59.php
   format: html
   citation: General Assembly, Code of Laws Title 59 index
@@ -1061,6 +1082,7 @@ sources:
   watch_only: true
   why_relevant: The index of the chapters of Title 59 (Education), the title that holds the state's CTE statutes.
 - id: watch-sc-sbe-model-policies
+  sha256: "a2422594914654cd409251cde58a3fd72d71fb114e7b03ec278b9b72eb7baadb"
   url: https://ed.sc.gov/policy/state-board-policy/
   format: html
   citation: State Board of Education, State Board Policy (model policies) page

@@ -972,6 +972,7 @@ sources:
   why_relevant: 'The Department''s rules for the Emerging Technology program: allowed uses of funds, the 20 percent training cap,
     approval of equipment and modules and the consortium requirements.'
 - id: nd-perkins-local-application-template
+  sha256: "2045e29e4a14172f6120982aa8edafdc12de53c5c39df31939c0f002370ce65a"
   url: https://www.cte.nd.gov/sites/default/files/documents/Perkins/Perkins_Local_Application.pdf
   format: pdf
   citation: ND CTE, Perkins V Local Application Template
@@ -991,6 +992,7 @@ sources:
   why_relevant: The template the eligible agency requires of recipients under section 134(b); the plan (II.B.2.f) says the application
     is collected in the BRP portal.
 - id: nd-perkins-consortium-agreement-form
+  sha256: "53e535cb59867877dd40c269b01d2e6eb1179fe4a05794c1420f60ce607a41c4"
   url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/PerkinsConsortiumAgreement.pdf
   format: pdf
   citation: ND CTE, Consortium Agreement Form
@@ -1009,6 +1011,7 @@ sources:
     on the cte.nd.gov Perkins V State Plan page as 'Consortium Agreement Form'; not fetched in this run.
   why_relevant: The form a Perkins consortium's members sign.
 - id: nd-perkins-consortium-change-form
+  sha256: "0d3a129568a176eb1dd044290b30a368b3dea9b5ae9c50ebe4e074eb6a9a9597"
   url: https://www.cte.nd.gov/sites/www/files/documents/Perkins/PerkinsConsortiumChangeForm.pdf
   format: pdf
   citation: ND CTE, Consortium Membership Change Form
@@ -1027,6 +1030,7 @@ sources:
     Perkins V State Plan page as 'Consortium Membership Change Form'; not fetched in this run.
   why_relevant: The form the Consortium Membership Change Requirements name as step 1.
 - id: nd-vision-visit-checklist
+  sha256: "1c337f28dd6f4a043c17be447a53cc6322e9e746d1a9a947f05876467ba40df5"
   url: https://www.cte.nd.gov/sites/www/files/documents/Evaluations/Checklist.pdf
   format: pdf
   citation: ND CTE, Vision Visit Checklist (printed 6/19/2026)
@@ -1044,6 +1048,7 @@ sources:
     with its own check boxes, printed 6/19/2026); the spec keeps forms and blank templates as stubs.'
   why_relevant: The school's checklist for a Team Vision Visit; the visit's procedure is nd-vision-visit-overview.
 - id: nd-new-program-approval-process
+  sha256: "5a3f827dca8768f86677f097a8c66544ee355059b7037e38613d3c313dc9a4cb"
   url: https://www.cte.nd.gov/sites/www/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/ProgramApprovalProcess.pdf
   format: pdf
   citation: ND CTE, New Program Approval Process (6/29/2022)
@@ -1063,6 +1068,7 @@ sources:
   why_relevant: The Department's process for approving a new program, linked as 'Program Approval Process' next to the Program
     Approval Policy.
 - id: nd-equipment-request-form-sfn-15263
+  sha256: "28b1ba4462c2464bf6b2f8454dbded3a543549151af75d961acca8189d143f2a"
   url: https://www.cte.nd.gov/sites/www/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/Equip_Instructional_Material_15263.pdf
   format: pdf
   citation: ND CTE, Equipment and Instructional Materials Request (SFN 15263)
@@ -1081,6 +1087,7 @@ sources:
     run.
   why_relevant: The form named by the Equipment and Instructional Materials Policies and Procedures.
 - id: nd-interim-reimbursement-form-sfn-15251
+  sha256: "f8295a56eab815f745b6b183239ec391811d43ec9657b7444dfa46bc92e6a92d"
   url: https://www.cte.nd.gov/sites/www/files/documents/Budget%20%26%20Finance/State-Carl%20Perkins/Request_Interim_Reimburs_15251.pdf
   format: pdf
   citation: ND CTE, Request for Interim Reimbursement (SFN 15251)
@@ -1098,6 +1105,7 @@ sources:
     Linked on the cte.nd.gov Budgeting & Finance page as 'Request for Interim Reimbursement, SFN 15251'; not fetched in this run.
   why_relevant: The form the Perkins V Procedural Methods require for federal funds before a final reimbursement claim.
 - id: nd-licensing-renewal-application-sfn-61255
+  sha256: "305aa4d68b1dcc323af19a5f8ba6c05a7dc036789f320e08ec268b705f2babcc"
   url: https://www.cte.nd.gov/sites/www/files/documents/Educators/TeacherCert/admin_ps_renewal_app_61255.pdf
   format: pdf
   citation: ND CTE, Five-Year Renewal Application (SFN 61255)
@@ -1114,6 +1122,7 @@ sources:
     Linked on the cte.nd.gov Teacher Licensing page as 'Five-Year Renewal Application, SFN 61255'; not fetched in this run.
   why_relevant: The postsecondary instructor's five-year renewal application.
 - id: nd-marketing-minor-equivalency-sfn-58266
+  sha256: "152f1a716f5e8fcf6937286d6f45a34bd1a6dfe2c36718f500b59cd81f93de24"
   url: https://www.cte.nd.gov/sites/www/files/documents/Educators/TeacherCert/Marketing_Minor_Equivalency_Endorsement_58266.pdf
   format: pdf
   citation: ND CTE, Content Area Minor Equivalency Endorsement (SFN 58266)
@@ -1131,6 +1140,7 @@ sources:
     this run.
   why_relevant: The Marketing Education minor equivalency endorsement application.
 - id: nd-occupational-work-experience-verification-sfn-50986
+  sha256: "eff4dd8401982cd34edb728ed72f5bde9b46c06a3426d459b3d4334e390c6d11"
   url: https://www.cte.nd.gov/sites/www/files/documents/Educators/TeacherCert/Occupational_Work_Experience_Verification_50986.pdf
   format: pdf
   citation: ND CTE, Occupational Work Experience Verification (SFN 50986)
@@ -1149,6 +1159,7 @@ sources:
     run.
   why_relevant: The form that verifies the work experience a licence requires.
 - id: nd-tutor-credential-application-sfn-59309
+  sha256: "399e4006fd9e2e2d01b6da5ceebb58757ca31a74cc361f65d2be2e8f29d9f780"
   url: https://www.cte.nd.gov/sites/www/files/documents/Educators/TeacherCert/Special_Populations_Tutor_Credential_59309.pdf
   format: pdf
   citation: ND CTE, Tutor Credential Application (SFN 59309)
@@ -1166,6 +1177,7 @@ sources:
     Linked on the cte.nd.gov Teacher Licensing page as 'Tutor Credential Application, SFN 59309'; not fetched in this run.
   why_relevant: The special populations tutor credential application.
 - id: nd-secondary-license-checklist
+  sha256: "5ad03448d9847374c48a57d5069411f57ef2919c41b9cddd0145da00970572fb"
   url: https://www.cte.nd.gov/sites/www/files/documents/Educators/TeacherCert/ChecklistSecondaryLicense.pdf
   format: pdf
   citation: ND CTE, Secondary Health Sciences and Trade, Industry & Technical Education License Checklist
@@ -1183,6 +1195,7 @@ sources:
     not fetched in this run.
   why_relevant: The applicant's checklist for the secondary health sciences and trade, industry and technical licence.
 - id: nd-postsecondary-credential-checklist
+  sha256: "6a35a19d21b887de5883f43d75940abd04d45c2b9b92266b93437e02a2abcd04"
   url: https://www.cte.nd.gov/sites/default/files/documents/Educators/TeacherCert/ChecklistPostsecondaryCredential.pdf
   format: pdf
   citation: ND CTE, Postsecondary Health Sciences and Trade, Industry & Technical Education Licence Checklist
@@ -1200,6 +1213,7 @@ sources:
     Checklist'; not fetched in this run.
   why_relevant: The applicant's checklist for the postsecondary credential.
 - id: watch-nd-perkins-state-plan
+  sha256: "641f22380abaf9e22bfc98d830e56d4b8af6209536b148c20e28db1b31741370"
   url: https://www.cte.nd.gov/PerkinsStatePlan
   format: html
   citation: ND CTE, Perkins V State Plan page
@@ -1214,6 +1228,7 @@ sources:
   why_relevant: 'The plan page of record: the plan export, the SDPL revision files, the CLNA, local application and consortium
     documents, and the resource links. A new plan or revision shows up here first.'
 - id: watch-nd-budgeting-finance
+  sha256: "2281c0891aba976d40c12e24c327943dd36db22047d5209b8a37f66e4f338342"
   url: https://www.cte.nd.gov/budgeting-finance
   format: html
   citation: ND CTE, Budgeting & Finance page
@@ -1228,6 +1243,7 @@ sources:
   why_relevant: 'The policy and procedure library for funding: the program approval and funding policies, consortium and equipment
     policies, the BRP, forms and travel.'
 - id: watch-nd-teacher-licensing
+  sha256: "cb8d5c934c1e628ba0a7224f77060187d3fa4e7d3c3712ac4047a23ece3aa556"
   url: https://www.cte.nd.gov/teacher-licensing
   format: html
   citation: ND CTE, Teacher Licensing page
@@ -1242,6 +1258,7 @@ sources:
   why_relevant: The State Board's licensing policy and postsecondary certification standards, the application forms and the credential
     pathways.
 - id: watch-nd-program-vision-visits
+  sha256: "b395ac47d0157a4b6d5c4b915143ae93aa1746757d278df2a28719f673517696"
   url: https://www.cte.nd.gov/program-vision-visits
   format: html
   citation: ND CTE, Program Vision Visits page
@@ -1255,6 +1272,7 @@ sources:
   watch_only: true
   why_relevant: The Vision Visit procedures, standards, checklist and the five-year schedule.
 - id: watch-nd-about-board
+  sha256: "82af1c86f1850ee9566df067d9a920706e91eae97cecb5b1fe58b991155c90d5"
   url: https://www.cte.nd.gov/about
   format: html
   citation: ND CTE, About page (State Board and Board Documents)
@@ -1269,6 +1287,7 @@ sources:
   why_relevant: Lists the Board's members and its Board documents (Monitoring Calendar, Student Outcome Goals, Theory of Action
     and Board Guardrails).
 - id: watch-nd-board-meetings
+  sha256: "3f392b3f51cf74a85d9b03ae73db23e2a20e2bfec3212e23ea1392d158a58c69"
   url: https://www.cte.nd.gov/cte-meetings
   format: html
   citation: ND CTE, CTE Meetings page (State Board meetings, packets and minutes)
@@ -1283,6 +1302,7 @@ sources:
   why_relevant: The Board's packets and minutes, where a policy's adoption or change is recorded (the Board's Policy and Procedure
     Manual subcommittees meet in 2025 and 2026).
 - id: watch-nd-administration
+  sha256: "292a7b9a3355d762af13e4b80d28c9c21cdb59665254dae820d30bf4caad4a1e"
   url: https://www.cte.nd.gov/EducAdm
   format: html
   citation: ND CTE, Administration page
@@ -1296,6 +1316,7 @@ sources:
   watch_only: true
   why_relevant: STARS reporting, Area Center Guidelines, civil rights compliance, grant opportunities and forms.
 - id: watch-nd-work-based-learning
+  sha256: "0e28588027314e16616eb6da86f51a7c15d36086cfec48ac07a44c48c247123f"
   url: https://www.cte.nd.gov/WBL
   format: html
   citation: ND CTE, Work-based Learning page
@@ -1309,6 +1330,7 @@ sources:
   watch_only: true
   why_relevant: The work-based learning guidance, coordinator endorsement and grant documents.
 - id: watch-nd-standards-frameworks
+  sha256: "52f8d7d2f36331993eb745332a0b3810207fa0399f11b9f896c7cc9627a12f32"
   url: https://www.cte.nd.gov/standards-frameworks-course-codes
   format: html
   citation: ND CTE, Standards, Frameworks & Course Codes page
@@ -1323,6 +1345,7 @@ sources:
   why_relevant: The program-area standards and per-course frameworks the Department publishes (left out of the seed list, see left_out);
     a change here is a question for the owner.
 - id: watch-nd-coordinated-plans-of-study
+  sha256: "0d24466fdc36d12aba040267bc0ab9ad2f67aae69d556f262d610c53a1608ca2"
   url: https://www.cte.nd.gov/coordinated-plans-study
   format: html
   citation: ND CTE, Coordinated Plans of Study page
@@ -1336,6 +1359,7 @@ sources:
   watch_only: true
   why_relevant: The yearly coordinated plans of study by program area (left out, see left_out).
 - id: watch-nd-century-code-index
+  sha256: "3f45e1ed9e56bbde9eda823a7676dc14f31b6be3416f80cfcc4fed29b98ac852"
   url: https://ndlegis.gov/general-information/north-dakota-century-code/index.html
   format: html
   citation: North Dakota Legislative Branch, Century Code index
@@ -1350,6 +1374,7 @@ sources:
   why_relevant: The Century Code's table of contents, which prints each chapter's PDF address; read for every chapter and section
     name with a CTE term. A very large page (about 9.5 MB).
 - id: watch-nd-admin-code-index
+  sha256: "fe8e1335ae424675d120be855529b812a4d62b1db25699f4bb612e3eb60396bb"
   url: https://ndlegis.gov/agency-rules/north-dakota-administrative-code/index.html
   format: html
   citation: North Dakota Legislative Branch, Administrative Code index

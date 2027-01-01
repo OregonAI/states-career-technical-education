@@ -44,6 +44,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-mgl-c74
+  sha256: "9ad1685eeb284bb5a9a4bdb87889242467cb926238fe824741b0036d9c35d722"
   url: http://www.malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter74
   format: html
   citation: M.G.L. c. 74
@@ -89,6 +90,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-mgl-c74a
+  sha256: "9ad1685eeb284bb5a9a4bdb87889242467cb926238fe824741b0036d9c35d722"
   url: http://www.malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter74a
   format: html
   citation: M.G.L. c. 74A
@@ -508,6 +510,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-cte-model-admissions-policy
+  sha256: "343f473fa8946fc43bfd1e18e46c0ba6b8cf6b508876c9da0a7bcbd8d500ca42"
   url: https://www.doe.mass.edu/ccte/policies/admissions/cte-model-policy-template.docx
   format: docx
   citation: DESE, Recruitment, Admission, and Retention Model Policy Template
@@ -526,6 +529,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-cte-admissions-attestation
+  sha256: "3c3d45f0b8206890eba4e4bcce06d412c53e01954eb035454647100b3da68aaf"
   url: https://www.doe.mass.edu/ccte/policies/admissions/cte-attestation-form.docx
   format: docx
   citation: DESE, CTE Recruitment, Admission, and Retention Policies and Practices Superintendent Attestation Form
@@ -544,6 +548,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-submission-deadline-waiver
+  sha256: "a7395c2b7c7661dd96892d37ec2eb4c6757bf2d752674905cfda3ae06f562b31"
   url: https://www.doe.mass.edu/ccte/policies/admissions/submission-deadline-waiver.docx
   format: docx
   citation: DESE, Submission Request for Extension (CTE admissions policy and Middle School Pathway Exploration Policy)
@@ -565,6 +570,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-cte-nonresident-application
+  sha256: "a80a70a2f70c96556228fabedae38e8cd9a88c0a000cd0366a2e396521f4ad89"
   url: https://www.doe.mass.edu/ccte/policies/admissions/nonres-app.docx
   format: docx
   citation: DESE, Career Technical Education Chapter 74 Program Nonresident Student Tuition Application
@@ -582,6 +588,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-cte-nonresident-review-request
+  sha256: "898ac48d8317e37f4ebad417ef9f8d6a74e255c4010b2a7e4198c4ccd1785ab8"
   url: https://www.doe.mass.edu/ccte/policies/admissions/nonresident-request-for-review.docx
   format: docx
   citation: DESE, Nonresident-Student Tuition Request for Review Form
@@ -599,6 +606,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-middle-school-model-policy
+  sha256: "9552cdc0246b860455e5487505ac74b3bbb091ee691e4b0474dff2d00aad9e18"
   url: https://www.doe.mass.edu/ccte/policies/admissions/ms-pathway-model-policy-template.docx
   format: docx
   citation: DESE, Middle School Pathway Exploration Model Policy Template
@@ -617,6 +625,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-middle-school-attestation
+  sha256: "cc017fbb8b4a5f6fb26fc5612a0b536654e99a9fc34e4aec5c180f1dbc22864c"
   url: https://www.doe.mass.edu/ccte/policies/admissions/ms-pathway-attestation-form.docx
   format: docx
   citation: DESE, Middle School Pathway Exploration Superintendent Attestation Form
@@ -636,6 +645,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-cte-closure-plan-model
+  sha256: "0cb53adbc8356fb62b2cd2a0c45134c857bb5d7f205edc354330aa4652309da1"
   url: https://www.doe.mass.edu/ccte/pathways/cte/closure-plan-model.docx
   format: docx
   citation: DESE, Closure Plan Model (Word file, an example plan for Business Technology)
@@ -654,6 +664,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-icp-designees
+  sha256: "fbca6a1399e8f7e0e7bf4700dcf004d35d9e1a22434154323746b613167e298c"
   url: https://www.doe.mass.edu/ccte/pathways/innovation-pathways/designees.xlsx
   format: xlsx
   citation: DESE, Innovation Career Pathways designees list (Excel workbook)
@@ -670,6 +681,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-cte-nonresident-tuition-rates-fy2027
+  sha256: "81146a4a4b93206ecfb33799b7f93580c423172c6e799e52885edcb2004fc111"
   url: https://www.doe.mass.edu/ccte/policies/admissions/fy2027-trates.xlsx
   format: xlsx
   citation: DESE, Career Technical Education Chapter 74 Nonresident Tuition Rates for School Year 2026-2027 (Excel workbook)
@@ -686,6 +698,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-middle-school-districts
+  sha256: "258dee4f6b6d6b33d9e6919b5ceac17cc15b4e6704f0b730d488ba6d24356d51"
   url: https://www.doe.mass.edu/ccte/policies/admissions/ms-pathway-districts.xlsx
   format: xlsx
   citation: DESE, Districts for Middle School Pathway Exploration Policies (Excel workbook)
@@ -702,6 +715,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-perkins-self-assessment-tool
+  sha256: "dbda3f1bf70115570f03bb1679491aa7ff8b60a9979f0e6dce44aa9376bfc96d"
   url: https://www.doe.mass.edu/ccte/policies/perkins-v/self-assessment-tool.docx
   format: docx
   citation: DESE, Comprehensive Local Needs Assessment self-assessment tool (secondary, Word file)
@@ -721,6 +735,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: ma-perkins-postsecondary-clna
+  sha256: "dde9c7a7bf79693fc5d82684b6d907ca428a82e4fbcb6b0557272ed9ce4395c6"
   url: https://www.doe.mass.edu/ccte/pathways/postsecondary/clna.docx
   format: docx
   citation: DESE, Postsecondary Comprehensive Local Needs Assessment (CLNA) Guide and Worksheets (Word file, last updated February
@@ -741,6 +756,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: watch-ma-dese-perkins-page
+  sha256: "33417a4118624ea8107b98188474cb41b5340ad069d89d23ae533f0b045b82e8"
   url: https://www.doe.mass.edu/ccte/policies/perkins-v/
   format: html
   citation: 'DESE, Perkins Funding (Perkins V: Federal Funding page)'
@@ -756,6 +772,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: watch-ma-dese-policies-index
+  sha256: "a8e442eae85cacca23949739e5620e3cd7df4f261bca9cec1cdd2f0919a42ed5"
   url: https://www.doe.mass.edu/ccte/policies/default.html
   format: html
   citation: DESE, Federal & State Policies index page
@@ -769,6 +786,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: watch-ma-dese-state-regulations
+  sha256: "d6087ea3042c7532ef2aa1c14d23f770f6b93c3425635bf1d3fa831f6c6563c2"
   url: https://www.doe.mass.edu/lawsregs/stateregs.html
   format: html
   citation: DESE, State Regulations index (603 CMR)
@@ -782,6 +800,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: watch-ma-dese-state-laws
+  sha256: "3f1936bcbdc0cf3ac35f4023f21189da6f3d63ae53a9a4bea8011d19802af05f"
   url: https://www.doe.mass.edu/lawsregs/statelaws.html
   format: html
   citation: DESE, State Laws index
@@ -796,6 +815,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: watch-ma-dese-cte-programs
+  sha256: "0afbd45011f8955a90827c8414a002b9b2990a8917b520a6e11f03fa826ae673"
   url: https://www.doe.mass.edu/ccte/pathways/cte/default.html
   format: html
   citation: DESE, State Designated Career Technical Education page
@@ -810,6 +830,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: watch-ma-dese-innovation-pathways
+  sha256: "cfdd0e0963d6fc46e1d8db0ed44e82b7df3cc9f78db28c81cde65c7c1b161a72"
   url: https://www.doe.mass.edu/ccte/pathways/innovation-pathways/default.html
   format: html
   citation: DESE, Innovation Career Pathways page
@@ -823,6 +844,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: watch-ma-dese-cte-frameworks
+  sha256: "2318b0aa5cc34785ee4f812b895b532cc21bd7ddddfa086a4668ac1285f8e424"
   url: https://www.doe.mass.edu/ccte/frameworks/frameworks.html
   format: html
   citation: DESE, Career Technical Education Frameworks library page
@@ -837,6 +859,7 @@ sources:
   jurisdiction: massachusetts
   recheck: monthly
 - id: watch-ma-bese-cte-advisory-council
+  sha256: "ab0f1f8078dfc3e7af9674c8a2d28317b10f42d82234ab3a8c862a588827f991"
   url: https://www.doe.mass.edu/bese/councils/vte.html
   format: html
   citation: BESE, Career and Technical Education (CTE) Advisory Council page

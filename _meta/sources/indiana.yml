@@ -226,6 +226,7 @@ sources:
     pages), posted on the plan page as 'Response to Public Comment'. It records the consultation the plan's block A describes.
     Comments are printed 'in their entirety and were not edited'.
 - id: in-perkins-plan-portal
+  sha256: "476451838b54d73511fc8695571312a58b2ff7648a1c23407b6085db80bc579c"
   url: https://perkins.ed.gov/
   format: html
   citation: Indiana Perkins V State Plan, cover page, assurances and certifications, and current budget, as filed in the Perkins
@@ -1321,6 +1322,7 @@ sources:
   currency_note: 'Fetched through the Fetcher on 2026-12-05 from the address recorded here (HTTP 200, 104,059 bytes, an Excel 2007+ workbook;
     visible sheets: 26-27). The workbook prints no title; its one sheet is named ''26-27''.'
 - id: in-credentials-of-value-2026-27
+  sha256: "b112a2671a2c5fd9222fe0033b2f8bf89689fdf60e9789567c80501f8df44785"
   url: https://docs.google.com/spreadsheets/d/1etdJzhDjpyURB0x5GbcQ9AG77O0_q-vUuCnwoxCXkrE/edit?gid=1598172342
   format: html
   citation: Commission for Higher Education, 2026-2027 Credentials of Value List
@@ -1371,6 +1373,7 @@ sources:
     older 'InTERS Waiver Directions' (January 2024, the screen-by-screen InTERS directions, see left_out) beside it.
 
 - id: in-cte-student-release-form
+  sha256: "420772de45683932a2a706bb9e40708e8ec5f2083d31b0392f948923b0aed739"
   url: https://www.in.gov/dA/d270af442f/CTE-Student-Release-Form_7.28.21.pdf
   format: pdf
   citation: Career and Technical Education Student Information Release Form, a Governor's Workforce Cabinet form posted by the Commission for Higher Education (file dated 7.28.21; prints IC 20-20-38-14.5)
@@ -1422,6 +1425,7 @@ sources:
     as a picture. There is no OCR in this corpus yet, so a PDF with no text layer is a stub (src/CLAUDE.md).'
   why_relevant: The eligibility flowchart the Workforce Pell policy and the CHE page tell applicants to review before applying.
 - id: in-iac-511-17-1-2
+  sha256: "f91bd4e755d1cdd991a3c6c49cafcb41ce95c73c936848728f71d2abb611c17b"
   url: https://iar.iga.in.gov/code/2026/511/17
   format: html
   citation: 511 IAC 17-1-2 (workplace specialist license), named in IC 20-18-2-27 'or its successor rule'
@@ -1443,6 +1447,7 @@ sources:
   why_relevant: The rule that describes the workplace specialist license, the CTE licence route IC 20-28-5-22.5 sets eligibility
     for.
 - id: watch-in-che-about-cte
+  sha256: "692423b445e886d5302ab61ab76bd97ddb04d4a78f1465225e6bb91161d4580f"
   url: https://www.in.gov/che/cte/about-cte/
   format: html
   citation: 'CHE, Career and Technical Education: About CTE (state plan page)'
@@ -1458,6 +1463,7 @@ sources:
     to public comment, and the awards. A change here (a revised plan, an approval date, a CTE Strategic Plan) raises ''review
     the seed list''.'
 - id: watch-in-che-cte-resources
+  sha256: "e9e29c819bc61211783e9d3e2a04bc34d24c718e3956d092d3419a53ebaadd22"
   url: https://www.in.gov/che/cte/cte-resources
   format: html
   citation: CHE, CTE Resources
@@ -1472,6 +1478,7 @@ sources:
   why_relevant: The library of CTE guidance, funding memos, course lists and the credential and dual credit lists; the source
     of the procedures and designation lists seeded or stubbed here and of the files left out.
 - id: watch-in-che-cte-programs-of-study
+  sha256: "ab419f43f6f44c671cebe7e9c99f798600d536ebbc9e8fea6419a20c759b24d5"
   url: https://www.in.gov/che/cte/career-pathways-programs-of-study
   format: html
   citation: CHE, Career Pathways / Programs of Study
@@ -1486,6 +1493,7 @@ sources:
   why_relevant: 'The programs of study page: course titles and descriptions, the master pathways list, assignment codes, the
     adoption instructions and the NLPS review document.'
 - id: watch-in-che-cte-grants
+  sha256: "122c009c4612109c289a41cd7d9d37128d604bb2375fbd0cdb80887b95ef3fe1"
   url: https://www.in.gov/che/cte/grants-administration-and-compliance
   format: html
   citation: CHE, Grants Administration and Compliance
@@ -1500,6 +1508,7 @@ sources:
   why_relevant: 'The Perkins grants page: the CLNA guidebook, local application guidance, monitoring, size, scope and quality
     definition and rubric, allocations, forms and templates.'
 - id: watch-in-che-cte-inters
+  sha256: "12293a42059fe033cd0e17d5b2c76f3eef9696444669460ec0db6129dc4cda70"
   url: https://www.in.gov/che/cte/intersperformance-and-accountability
   format: html
   citation: CHE, InTERS/Performance and Accountability
@@ -1514,6 +1523,7 @@ sources:
   why_relevant: 'The CTE data and accountability page: InTERS guides, the work based learning reporting guidance and template,
     certification reimbursement reports and the release forms.'
 - id: watch-in-che-workforce-pell
+  sha256: "4076799009b34564379a50fb79160ffe8bdcb3cfe17ac4fd80a882e8ec7de547"
   url: https://www.in.gov/che/state-financial-aid/state-financial-aid-by-program/workforce-pell
   format: html
   citation: CHE, Workforce Pell
@@ -1546,6 +1556,7 @@ sources:
   why_relevant: 'The Commission''s 1999 decision on how Ivy Tech builds credit-bearing programs on apprenticeships: each Industrial Apprenticeship Technology program is "approved as a Technical Certificate (T.C.) and as an Associate in Applied Science (A.A.S.)", follows a model curriculum for twelve trade specialties (a general education core, a specialty core, on-the-job training of 2 or 12 credits), must be approved by the U.S. Bureau of Apprenticeship and Training, and gets the Commission''s action within 60 days if it conforms. Held by the apprenticeship scope rule (owner decision 2026-12-09, _meta/domain.yml): it governs apprenticeship as part of a postsecondary program, and its college-side credit rules are the kind the spec keeps in. Linked from the Commission Policies page (held as a watch entry).'
   currency_note: Fetched on 2026-12-09 through the link the Commission Policies page prints. The decision item prints its date (Friday, August 13, 1999) and the document's date (August 3, 1999); the page lists it among the Commission's policies and no later decision replacing it was seen. The only sign that it is in force is that listing; no page says it is current, and it names the bodies by their 1999 names (Ivy Tech State College, the U.S. Bureau of Apprenticeship and Training). The in/out call is unchanged.
 - id: watch-in-che-commission-policies
+  sha256: "8bf4394744cecee5f9d1931679a447a516e0c74e686de39934750ec3ad8b3c64"
   url: https://www.in.gov/che/policy-and-legislation/commission-policies
   format: html
   citation: CHE, Commission Policies
@@ -1561,6 +1572,7 @@ sources:
     degree programs and regional campuses belong to sibling corpora and a 1999 apprenticeship technology decision item is
     left out (see left_out). A new CTE policy would appear here.
 - id: watch-in-iac-index
+  sha256: "f91bd4e755d1cdd991a3c6c49cafcb41ce95c73c936848728f71d2abb611c17b"
   url: http://www.in.gov/legislative/iac/
   format: html
   citation: Indiana Administrative Code (the index address the CHE CTE pages link in their footers)
@@ -1578,6 +1590,7 @@ sources:
     course list (511 IAC 6.1-5-4.5, cited by the IDOE 2027-2028 course list) and IC 20-43-8-7.5(c) speaks of a CTE program created by rule.'
 
 - id: watch-in-gwc-wioa-plan
+  sha256: "798e93ab60a50d5cfa33e0ad25b1cb507ce062016f5ab7f52bb6a40a68e60bfa"
   url: https://www.in.gov/gwc/about-the-cabinet/wioa-state-plan/
   format: html
   citation: Governor's Workforce Cabinet, WIOA State Plan
@@ -1593,6 +1606,7 @@ sources:
     the state returns to a combined plan with a Perkins section, the plan source of record moves to the DOL WIOA portal (spec,
     Perkins plans 4).'
 - id: watch-in-gov-executive-orders
+  sha256: "acd20d14d78def3a59e6b274e150aa93e90c7d831193239d41399a399b62905a"
   url: https://www.in.gov/gov/newsroom/executive-orders/
   format: html
   citation: Governor of Indiana, Executive Orders and Reports
@@ -1607,6 +1621,7 @@ sources:
   why_relevant: The index of executive orders. Every title was read on 2026-11-19 and none is on CTE (see left_out); a new
     order on education or workforce would appear here.
 - id: watch-in-sboe-meetings
+  sha256: "37b4883a4b2544741bf55a8b12d8a757699be9d7faefce79465aa676c720778e"
   url: https://www.in.gov/sboe/board-meetings-and-materials/board-meetings-and-materials
   format: html
   citation: Indiana State Board of Education, Board Meetings and Materials
@@ -1621,6 +1636,7 @@ sources:
   why_relevant: The Board's meeting pages. IC 20-43-8-7.5 has the Board review and approve the CTE funding memo each December
     (the December 10, 2025 page posts it), and IC 20-20.5-10 gives it CTE duties.
 - id: watch-in-ic-title-20
+  sha256: "56a1644892976714e5528309f227ac801b75962ee767a568c06d8a5c604b540d"
   url: https://iga.in.gov/ic/2026/Title_20.json
   format: json
   citation: Indiana Code Title 20 (Education), 2026 table of contents
@@ -1636,6 +1652,7 @@ sources:
     It is the index that was reconciled row by row for this seed list; a new or renumbered section shows here. The text itself
     is read from the Title_20.html file the statute entries use. The 2027 edition is a new address.'
 - id: watch-in-ic-title-21
+  sha256: "e58cc6f90853cf563b554d1781bb8e0f37ef9fdf3e453ea46dcbdd3bc83f8db3"
   url: https://iga.in.gov/ic/2026/Title_21.json
   format: json
   citation: Indiana Code Title 21 (Higher Education), 2026 table of contents
@@ -1651,6 +1668,7 @@ sources:
     caption). It is the index that was reconciled row by row for this seed list; a new or renumbered section shows here. The
     text itself is read from the Title_21.html file the statute entries use. The 2027 edition is a new address.'
 - id: watch-in-ic-title-22
+  sha256: "a8b2a3c6b24bc3c1ad20e83e4da93dad0743b18fbb9ff16d9aa9fc0e9c62a008"
   url: https://iga.in.gov/ic/2026/Title_22.json
   format: json
   citation: Indiana Code Title 22 (Labor and Safety), 2026 table of contents
@@ -1666,6 +1684,7 @@ sources:
     caption). It is the index that was reconciled row by row for this seed list; a new or renumbered section shows here. The
     text itself is read from the Title_22.html file the statute entries use. The 2027 edition is a new address.'
 - id: watch-in-ic-title-11
+  sha256: "fc0f78ab751c7e8756f10ca5e950dba112b1c60680471c1b64a79bf8fe8100b8"
   url: https://iga.in.gov/ic/2026/Title_11.json
   format: json
   citation: Indiana Code Title 11 (Corrections), 2026 table of contents
@@ -1681,6 +1700,7 @@ sources:
     It is the index that was reconciled row by row for this seed list; a new or renumbered section shows here. The text itself
     is read from the Title_11.html file the statute entries use. The 2027 edition is a new address.'
 - id: watch-in-ic-title-16
+  sha256: "49e05b65b9c3ce3cb7e2eca4b6ff52dcb5810c869ac16e0c9088077059d3c6d2"
   url: https://iga.in.gov/ic/2026/Title_16.json
   format: json
   citation: Indiana Code Title 16 (Health), 2026 table of contents
